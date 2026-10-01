@@ -1,0 +1,107 @@
+{
+  "status": "APPLIED_4_EXACT_RAW",
+  "script_sha256": "742a5f28549c57c0a2245b55b9385870ce770a280a778ce003d4236ed51f0775",
+  "argv": [
+    ".orchestration/reports/BACKEND-OCR-001-observer-apply-11.py"
+  ],
+  "interpreter": "C:\\Dev\\qa-visual-automation\\.pytest_cache\\agent-clean-win\\Scripts\\python.exe",
+  "interpreter_sha256": "0b471133e110cfb53a061cad528ce8e517d7b9ac41a0a396c39ad795a487fc14",
+  "version": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "flags": "sys.flags(debug=0, inspect=0, interactive=0, optimize=0, dont_write_bytecode=0, no_user_site=1, no_site=1, ignore_environment=1, verbose=0, bytes_warning=0, quiet=0, hash_randomization=1, isolated=1, dev_mode=False, utf8_mode=0, warn_default_encoding=0, safe_path=True, int_max_str_digits=4300)",
+  "tool_approval": "require_escalated execution reached; tool outcome recorded separately",
+  "writes": [
+    {
+      "target": "backend/app/workers/ocr_child_environment.py",
+      "proposal": "BACKEND-OCR-001-observer-environment-proposed-09.py",
+      "before": {
+        "exists": false
+      },
+      "state": "APPLIED_EXACT_RAW",
+      "after": {
+        "exists": true,
+        "bytes": 741,
+        "sha256": "4329d761e0885c40635abe4eba7c1f99114b7dd5ccfc6bb2a52492cad4d757eb",
+        "lf_sha256": "06f2ca8428fca1740d77b3b9dd7515eeecbf28d9760cc87b3688f6501fd23c0d"
+      }
+    },
+    {
+      "target": "backend/app/workers/ocr.py",
+      "proposal": "BACKEND-OCR-001-observer-runner-proposed-09.py",
+      "before": {
+        "exists": true,
+        "bytes": 18199,
+        "sha256": "115cbbf2d685f4d637b2f4a352cb0ba67e064058583b460b48218bf580622a82",
+        "lf_sha256": "beb0151967587f2197089f3119dd423623b8c642f590e7b7647500a85f723e2f"
+      },
+      "state": "APPLIED_EXACT_RAW",
+      "after": {
+        "exists": true,
+        "bytes": 17542,
+        "sha256": "b2fed1ebec25069821e3ddcd3f7c7368375dbf810575c232dad005b55a4fd314",
+        "lf_sha256": "3eecadf757f4ad945f67ff02c7f4347efda342e491ed85250780010d7d55d9f1"
+      }
+    },
+    {
+      "target": "tests/backend/test_ocr_containment.py",
+      "proposal": "BACKEND-OCR-001-observer-test-prospective-10.py",
+      "before": {
+        "exists": true,
+        "bytes": 29181,
+        "sha256": "e72c2fb79a9bc3b0c0e08f155b5c78f16173d8e02ecc9f8349f2ecab3674af45",
+        "lf_sha256": "52349c96c31b6c373d8d8c99471b21df64ea5dea4a0a77f52539a884492e0f02"
+      },
+      "state": "APPLIED_EXACT_RAW",
+      "after": {
+        "exists": true,
+        "bytes": 33330,
+        "sha256": "06a18c444f3013e3f0779c7281a0479f9648a158d562dc14c30bdbb021777a09",
+        "lf_sha256": "0df9a14848f66024eaa2aef8aa301ba35871f8c29c230df32d172030c18c689d"
+      }
+    },
+    {
+      "target": "tests/backend/test_ocr_child_environment.py",
+      "proposal": "BACKEND-OCR-001-observer-focused-tests-candidate-10.py",
+      "before": {
+        "exists": true,
+        "bytes": 3907,
+        "sha256": "66ee202f0843064138f87456d54002062ad6fa752d4e9e755c1d603a00dcc85b",
+        "lf_sha256": "66ee202f0843064138f87456d54002062ad6fa752d4e9e755c1d603a00dcc85b"
+      },
+      "state": "APPLIED_EXACT_RAW",
+      "after": {
+        "exists": true,
+        "bytes": 18409,
+        "sha256": "9af76bb156d689ce2b10361f7d689ce08bfcd50a63028e15b9a62f3b55a87068",
+        "lf_sha256": "9af76bb156d689ce2b10361f7d689ce08bfcd50a63028e15b9a62f3b55a87068"
+      }
+    }
+  ],
+  "tests_imports_collection": "NOT_RUN",
+  "prechecked_artifacts": 26,
+  "final_targets": {
+    "backend/app/workers/ocr_child_environment.py": {
+      "exists": true,
+      "bytes": 741,
+      "sha256": "4329d761e0885c40635abe4eba7c1f99114b7dd5ccfc6bb2a52492cad4d757eb",
+      "lf_sha256": "06f2ca8428fca1740d77b3b9dd7515eeecbf28d9760cc87b3688f6501fd23c0d"
+    },
+    "backend/app/workers/ocr.py": {
+      "exists": true,
+      "bytes": 17542,
+      "sha256": "b2fed1ebec25069821e3ddcd3f7c7368375dbf810575c232dad005b55a4fd314",
+      "lf_sha256": "3eecadf757f4ad945f67ff02c7f4347efda342e491ed85250780010d7d55d9f1"
+    },
+    "tests/backend/test_ocr_containment.py": {
+      "exists": true,
+      "bytes": 33330,
+      "sha256": "06a18c444f3013e3f0779c7281a0479f9648a158d562dc14c30bdbb021777a09",
+      "lf_sha256": "0df9a14848f66024eaa2aef8aa301ba35871f8c29c230df32d172030c18c689d"
+    },
+    "tests/backend/test_ocr_child_environment.py": {
+      "exists": true,
+      "bytes": 18409,
+      "sha256": "9af76bb156d689ce2b10361f7d689ce08bfcd50a63028e15b9a62f3b55a87068",
+      "lf_sha256": "9af76bb156d689ce2b10361f7d689ce08bfcd50a63028e15b9a62f3b55a87068"
+    }
+  }
+}

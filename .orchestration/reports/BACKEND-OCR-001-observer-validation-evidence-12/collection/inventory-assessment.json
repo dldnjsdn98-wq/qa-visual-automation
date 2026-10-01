@@ -1,0 +1,15 @@
+{
+  "collection_exit": 0,
+  "collected": 1,
+  "executed": 0,
+  "module_count": 345,
+  "full_root_inventory_parent_review": "stdlib and pytest/support/observer/test plus five expected backend modules; no app config/db/runner/provider/conftest",
+  "expected_backend_modules": [
+    "backend",
+    "backend.app",
+    "backend.app.workers",
+    "backend.app.workers.ocr_child_environment",
+    "backend.app.workers.ocr_containment"
+  ],
+  "limits": "snapshot at collection_finish only, finite denylist supplemented by full roots review; no environment values captured"
+}

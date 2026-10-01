@@ -1,0 +1,94 @@
+{
+  "schema_version": 20,
+  "status": "PARTIAL_PURE_SUBSET_CHECKPOINT",
+  "completeness": "INCOMPLETE_TOPOLOGY_HOLD",
+  "application": "NOT_READY_FOR_APPLICATION",
+  "evidence": "11 source/support entries reused from independent Boole check; five final evidence entries hashed by parent; manifest excludes itself.",
+  "entries": [
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-publication-core-claims-20.json",
+      "bytes": 2492,
+      "sha256": "04c83e6cc1f19b8eaa24a666800db17196004fcb4d229ddc6740fd20af1e0c6d"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-publication-core-wire-20.py",
+      "bytes": 27392,
+      "sha256": "e4574efb5e72ecd0ea8117c5150616352f7d931f047c81ddbbcf473520223951"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-publication-core-policy-20.py",
+      "bytes": 19149,
+      "sha256": "bbfd10584d6dc343769de1ce78a60a458b6f01b4db8863ce8f630be103375b63"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-publication-core-policy-notes-20.md",
+      "bytes": 4508,
+      "sha256": "37b358d1cdcf65703b74d5a736a4f7216ab2841df5e7d5cf1c3ea266d59e4d7f"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-publication-core-tests-20.py",
+      "bytes": 13216,
+      "sha256": "248b706ea60454a85810c3be1aba815cb928d88d9809e60477f61c821a20cde7"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-publication-core-tests-matrix-20.md",
+      "bytes": 5370,
+      "sha256": "ab3b3e3e1e8787103a0e3bdd6021985e214fc0185652b47b5692a81cec1a637e"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-publication-core-traceability-20.md",
+      "bytes": 6745,
+      "sha256": "622f37fda51939fbed38e94c5d0d286417d7901c478793ebeb72f3eb438fb995"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-publication-core-validation-boundary-20.md",
+      "bytes": 3000,
+      "sha256": "9740cd8c77f0e00fb5facae4800e1d42fe3568bb65ef314d0ea946045347860e"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-publication-core-static-20.py",
+      "bytes": 4291,
+      "sha256": "f48ee2e3202f999178138765871e5790f378dda3b076c7222c7e9e532b8424f4"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-publication-core-static-result-20.json",
+      "bytes": 1154,
+      "sha256": "7091ef49335c13707230c4345cb4b58feec623f680ea0ec171bea68eea81a0de"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-publication-core-application-map-20.json",
+      "bytes": 1329,
+      "sha256": "5c2c3e5fec4ae96d5331921c56e5c25734cb6469c95905e8161897515685062a"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-publication-core-final-20.md",
+      "bytes": 3952,
+      "sha256": "6a62e0f2846e8d7d078c115e1c8630d6e8639ac3660c3fca97ca3ac05e1746c6"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-publication-core-review-20.md",
+      "bytes": 6900,
+      "sha256": "249eb3c1eeb31dcf348f50888b1b81c0c4996363ef01edb947cfc70bdd613c99"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-publication-core-package-check-20.json",
+      "bytes": 2526,
+      "sha256": "3212e296282c40cd0d4a7aedbb63b2c7fbb9411cd3bfed284e1924ddb14d220d"
+    },
+    {
+      "path": ".orchestration/handoffs/BACKEND-OCR-001-publication-core-20-03.md",
+      "bytes": 2425,
+      "sha256": "ea28ec2f0ad5daa1d85ae6f76a67b1c6ca9b0328876fbdc552f15ba63fae2315"
+    },
+    {
+      "path": ".orchestration/reports/IMPACT-DESKTOP-BACKEND-001-03.md",
+      "bytes": 20508,
+      "sha256": "64bed9e0ad8c0fc7f2c5bcae844f92219e97ca2939c81bfbe244649f6928b105"
+    }
+  ],
+  "tests": "NOT_RUN",
+  "imports": "NOT_RUN",
+  "historical_inventory": "NOT_REPEATED",
+  "branch": null,
+  "commit": null
+}

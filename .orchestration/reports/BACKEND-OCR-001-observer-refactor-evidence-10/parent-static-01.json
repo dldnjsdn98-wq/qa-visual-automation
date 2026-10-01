@@ -1,0 +1,31 @@
+{
+  "scope": "stdlib AST/text/hash only; no proposal imports/execution",
+  "diagnostic_unique_raw_replacement": "PASS",
+  "inverse_full_bytes_and_ast09": "PASS",
+  "all_unrelated_bytes_including_timing_oracle_cleanup": "IDENTICAL09",
+  "crlf": 684,
+  "bare_lf": 0,
+  "proposal_raw": "06a18c444f3013e3f0779c7281a0479f9648a158d562dc14c30bdbb021777a09",
+  "proposal_lf": "0df9a14848f66024eaa2aef8aa301ba35871f8c29c230df32d172030c18c689d",
+  "capture_raw": "7f77286aa437b977bb1d8d6b99157b28b841b51ec4853071aa7cadf1889b073c",
+  "capture_only_test_lf_pin_changed": "PASS full raw inverse and AST normalized pin",
+  "noconftest_count": 1,
+  "patches": [
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-observer-diagnostics-10.patch",
+      "sha256": "4b828f9a335dc6bbed3b60fedb65681e57d570609d680b29bee39e920cbd6788",
+      "scope": "normalized text diff, raw proposal authoritative"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-observer-diagnostics-delta-10.patch",
+      "sha256": "6a460d8f46f4c4896697336833d23e5d1319039e2b42f4709bd939980609341e",
+      "scope": "normalized text diff, raw proposal authoritative"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-observer-capture-delta-10.patch",
+      "sha256": "15a29472490319e8d5ee063a1e7a98af3da3a953f7eab25f84698c7c007ddfcf",
+      "scope": "normalized text diff, raw proposal authoritative"
+    }
+  ],
+  "tests_imports_collection": "NOT_RUN"
+}

@@ -1,0 +1,2 @@
+.orchestration/reports/PROOF-DESKTOP-EXPORT-001-04.md : NO_DIAGNOSTICS exit=1 (expected no-index difference status)
+.orchestration/handoffs/PROOF-DESKTOP-EXPORT-001-04.md : NO_DIAGNOSTICS exit=1 (expected no-index difference status)

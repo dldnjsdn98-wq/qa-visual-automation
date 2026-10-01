@@ -1,0 +1,50 @@
+{
+  "schema_version": 20,
+  "status": "DECLARED_BEFORE_DRAFTING_UNAPPLIED",
+  "root": "C:/Dev/qa-visual-automation",
+  "activation_sha256": "d8f125d06e61f8cee43add3fda3ff2ce9a21b39401ab98e438d995dcd3203db5",
+  "claims": [
+    {
+      "target": "backend/tools/ocr_publication_wire.py",
+      "before_state": "ABSENT",
+      "before_sha256": null,
+      "proposal": ".orchestration/reports/BACKEND-OCR-001-publication-core-wire-20.py",
+      "owner": "Fermat",
+      "requested_model": "gpt-5.6-sol/high",
+      "actual_model": null
+    },
+    {
+      "target": "backend/tools/ocr_publication_policy.py",
+      "before_state": "ABSENT",
+      "before_sha256": null,
+      "proposal": ".orchestration/reports/BACKEND-OCR-001-publication-core-policy-20.py",
+      "owner": "Galileo",
+      "requested_model": "gpt-6-astra/medium",
+      "actual_model": null
+    },
+    {
+      "target": "tests/publication_execution/check_state.py",
+      "before_state": "ABSENT",
+      "before_sha256": null,
+      "proposal": ".orchestration/reports/BACKEND-OCR-001-publication-core-tests-20.py",
+      "owner": "Fermat",
+      "requested_model": "gpt-5.6-sol/high",
+      "actual_model": null
+    }
+  ],
+  "normative_dependencies": [
+    {"path":".orchestration/reports/ARCH-OCR-publication-execution-02-r2.md","sha256":"2ec99d009bbf43dba04a086aaaa960d232eaf615a8574ef81bccb906c34b0d12"},
+    {"path":".orchestration/reports/ARCH-OCR-publication-execution-02-r3.md","sha256":"49c8ebfe0b2c2a7879c46047c18387d7232d364f700d30c8008e54716c8b032f"},
+    {"path":".orchestration/reports/REVIEW-ARCH-OCR-HARNESS-001-08-r3.md","sha256":"0bf6f7692554f1668be223428cbd606b99384477d40431295eb7f27c6f8df20c"},
+    {"path":".orchestration/handoffs/PHASE-3-harness-design-disposition-01.md","sha256":"c4ada5cb188a0e5d48900fc667d3dc4fdb732b813ca9bf91b6ce3ce349bb56f5"},
+    {"path":".orchestration/reports/PM-harness-preservation-20260929-01.md","sha256":"5f44d1d3ac31c91026890cf1dc20379f8c5f9d9bd29a959f461f812a326d1323"}
+  ],
+  "preservation": "REUSE_PM_PASS_25_23_11_NO_REPEAT_INVENTORY",
+  "pure_boundary": "stdlib only; explicit synthetic time and typed observations; returns inert effect descriptions; no executable callback, native API, SQL, TLS or process call",
+  "reviewer": "Mill gpt-5.6-sol/high requested; actual unverified",
+  "packager": "Boole gpt-5.6-terra/high requested; actual unverified",
+  "test_execution": "NOT_RUN_NOT_AUTHORIZED",
+  "product_application": "HOLD",
+  "branch": null,
+  "commit": null
+}

@@ -1,0 +1,111 @@
+{
+  "schema_version": 19,
+  "task": "BACKEND-OCR-001",
+  "scope": "PINNED_PURE_FAKE39_SINGLE_INVOCATION",
+  "status": "PASS_SCOPED_PURE_FAKE",
+  "requested_model": "Sol/medium",
+  "actual_model": "unverified",
+  "attempts_authorized": 1,
+  "attempts_completed": 1,
+  "capture_window": {
+    "before_execution_utc": "2026-09-27T14:55:50.4563767Z",
+    "after_execution_utc": "2026-09-27T14:56:00.3490956Z",
+    "note": "Separate UTC probes bound the exact invocation; they include orchestration latency and are not asserted as process launch/exit timestamps."
+  },
+  "process_wall_time_seconds": 0.2675497,
+  "unittest_reported_seconds": 0.006,
+  "cwd": "C:/Dev/qa-visual-automation",
+  "command": "& .pytest_cache/agent-clean-win/Scripts/python.exe -I -S -B .orchestration/reports/BACKEND-OCR-001-publication-fake-tests-18.py -v",
+  "exit_code": 0,
+  "result": {
+    "tests_run": 39,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "verdict": "PASS"
+  },
+  "interpreter": {
+    "path": ".pytest_cache/agent-clean-win/Scripts/python.exe",
+    "sha256": "0b471133e110cfb53a061cad528ce8e517d7b9ac41a0a396c39ad795a487fc14",
+    "version": "3.12.14",
+    "implementation": "CPython",
+    "platform": "win32-AMD64",
+    "flags": {
+      "isolated": true,
+      "no_site": true,
+      "no_user_site": true,
+      "ignore_environment": true,
+      "dont_write_bytecode": true
+    }
+  },
+  "pinned_inputs_before_and_after": {
+    ".orchestration/handoffs/PHASE-3-publication-fake-validation-01.md": "8f2e793f81eecf347aa05e24a33a92f2a11a4034881b39c852b860886af027ee",
+    ".orchestration/reports/BACKEND-OCR-001-publication-fake-tests-18.py": "3ab7c2270b8c441710011aff017a226223c052839bc785985d0f3cbdc149a6e7",
+    ".orchestration/reports/BACKEND-OCR-001-publication-policy-18.py": "565fc684c03501786d0e1634e9ff8ca9ffbd7f0401c8e5b2113aceb357f26b3b"
+  },
+  "attempt_record": {
+    "path": ".orchestration/reports/BACKEND-OCR-001-publication-fake-attempt-19.json",
+    "sha256_after_execution": "9841faea5c23f281315185f5d6c2237df96f4506fe76fd6061be71336ffc8e1a",
+    "status_at_read": "ARMED_NOT_EXECUTED"
+  },
+  "preflight": {
+    "hashes_matched": true,
+    "cwd_matched": true,
+    "interpreter_matched": true,
+    "fixed_sibling_present": true,
+    "loader_calls": [
+      "importlib.util.spec_from_file_location",
+      "_SPEC.loader.exec_module"
+    ],
+    "test_imports": [
+      "base64",
+      "dataclasses",
+      "hashlib",
+      "importlib.util",
+      "json",
+      "pathlib",
+      "sys",
+      "unittest"
+    ],
+    "policy_imports": [
+      "base64",
+      "dataclasses",
+      "enum",
+      "hashlib",
+      "json",
+      "math",
+      "re"
+    ],
+    "forbidden_import_seen": false,
+    "method": "AST parse of exact pinned source without importing it"
+  },
+  "streams": {
+    "stdout": {
+      "complete": true,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "stderr": {
+      "complete": true,
+      "classification": "unittest.TextTestRunner default stream; execution tool returned the complete process output",
+      "saved_path": ".orchestration/reports/BACKEND-OCR-001-publication-fake-stderr-19.txt",
+      "saved_encoding": "UTF-8",
+      "saved_line_endings": "LF normalized from captured CRLF text",
+      "saved_bytes": 5775,
+      "saved_sha256": "73561b157b3b5b28de2dc156c6ae2c176e503d9ae17c6a1673d848b9a7eabc04"
+    }
+  },
+  "not_executed": [
+    "pytest or conftest",
+    "publication I/O helper or session/runtime adapter",
+    "native, database, Docker, model, network, filesystem qualification or process-loss behavior",
+    "historical fake42, capture14 or any other test"
+  ],
+  "limitations": [
+    "PASS establishes only pure controller decisions with synthetic in-memory inputs.",
+    "Real transport, bootstrap, helper isolation, live controller responsiveness, per-mutation executor serialization and actual cleanup remain unqualified.",
+    "No source application, build, runtime readiness, admission or AC-P3-01..04 acceptance follows from this result."
+  ],
+  "branch": null,
+  "commit": null
+}

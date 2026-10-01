@@ -1,0 +1,29 @@
+{
+  "status": "BUILD_AND_RESTRICTED_METADATA_PASS",
+  "image_id": "sha256:932ae646c7e8873083724512859bfa89ce0e3c3c7ee1093c6260788d76d66d51",
+  "platform": [
+    "linux",
+    "amd64"
+  ],
+  "actual_from_lines": [
+    "#5 [ 1/12] FROM docker.io/library/python:3.12.14-slim-trixie@sha256:f77ac9e44ae96ef2c90b8053ea08c31f8be030f824196b0ae4db6d462c84e51f",
+    "#5 resolve docker.io/library/python:3.12.14-slim-trixie@sha256:f77ac9e44ae96ef2c90b8053ea08c31f8be030f824196b0ae4db6d462c84e51f 0.0s done"
+  ],
+  "previous05_from_digest": "sha256:2f17fc044b579bab302c2e8054d3a686e2cb9a83de48e70534b94cd8ebbe06a9",
+  "mutable_base_changed": true,
+  "dependency_build_log_lines": [
+    "#10 [ 6/12] RUN python -m pip install --no-cache-dir --require-hashes -r backend/requirements.lock",
+    "#10 21.09 Collecting psycopg==3.3.5 (from -r backend/requirements.lock (line 448))",
+    "#10 22.66 Collecting pytest==9.1.1 (from -r backend/requirements.lock (line 650))",
+    "#10 24.12 Collecting sqlalchemy==2.0.52 (from -r backend/requirements.lock (line 689))",
+    "#10 44.44 Successfully installed PyYAML-6.0.2 aiohappyeyeballs-2.7.1 aiohttp-3.14.3 aiosignal-1.4.0 aistudio_sdk-0.3.9 alembic-1.19.2 annotated-doc-0.0.5 annotated-types-0.8.0 anyio-4.15.1 attrs-26.1.0 bce-python-sdk-0.9.79 certifi-2026.7.22 cffi-2.1.1 chardet-7.6.0 charset-normalizer-3.5.1 click-8.5.0 colorlog-6.12.0 crc32c-2.9.post0 cryptography-50.0.1 fastapi-0.141.1 filelock-4.0.3 frozenlist-1.8.0 fsspec-2026.9.0 future-1.0.0 greenlet-3.5.5 h11-0.16.0 hf-xet-1.6.0 httpcore-1.0.9 httpcore2-2.13.1 httptools-0.8.0 httpx-0.28.1 httpx2-2.13.1 huggingface_hub-2.0.0 idna-3.20 imagesize-2.0.1 iniconfig-2.3.0 mako-1.4.1 markupsafe-3.0.3 modelscope-1.40.1 modelscope-hub-0.4.5 multidict-6.9.1 networkx-3.7 numpy-2.3.5 opencv-contrib-python-4.10.0.84 opt-einsum-3.3.0 packaging-26.3 paddleocr-3.7.0 paddlepaddle-3.3.1 paddlex-3.7.2 pandas-3.0.6 pillow-12.3.0 pluggy-1.6.0 prettytable-3.18.0 propcache-0.5.4 protobuf-7.36.2 psutil-7.2.2 psycopg-3.3.5 psycopg-binary-3.3.5 py-cpuinfo-9.0.0 pyclipper-1.4.0 pycparser-3.0 pycryptodome-3.23.0 pydantic-2.13.5 pydantic-core-2.46.5 pydantic-settings-2.15.0 pygments-2.21.0 pypdfium2-5.13.0 pytest-9.1.1 python-bidi-0.6.11 python-dateutil-2.9.0.post0 python-dotenv-1.2.3 python-multipart-0.0.32 rapidfuzz-3.14.6 requests-2.34.2 rfc8785-0.1.4 ruamel.yaml-0.19.1 safetensors-0.8.0 setuptools-84.0.0 shapely-2.1.2 six-1.17.0 sqlalchemy-2.0.52 starlette-1.6.0 tqdm-4.70.1 truststore-0.10.4 typing-extensions-4.16.0 typing-inspection-0.4.4 ujson-6.0.0 urllib3-2.8.0 uvicorn-0.52.4 uvloop-0.22.1 watchfiles-1.2.0 wcwidth-0.9.1 websockets-17.1 yarl-1.25.1",
+    "#16 [12/12] RUN python -m pip install --no-deps --no-build-isolation . && python -m pip check",
+    "#16 0.893 Successfully installed qa-visual-automation-0.1.0",
+    "#16 1.258 No broken requirements found."
+  ],
+  "pip_check_no_broken_requirements": true,
+  "host_dependency_drift": "unchanged SQLAlchemy2.0.54/psycopg3.3.6; build log is separate evidence",
+  "image_internal_source_equality": "NOT_RUN",
+  "image_runtime_package_query": "NOT_RUN",
+  "native_container_execution": "NOT_RUN"
+}

@@ -1,0 +1,23 @@
+{
+  "schema_version": 20,
+  "record_kind": "COMPACT_TRANSCRIPTION_OF_ACTUAL_STDOUT",
+  "command": "& .pytest_cache/agent-clean-win/Scripts/python.exe -I -S -B .orchestration/reports/BACKEND-OCR-001-publication-core-static-20.py",
+  "exit_code": 0,
+  "scope": "AST_IMPORT_TEXT_HASH_ONLY",
+  "status": "PASS",
+  "errors": [],
+  "normative_dependency_hash_matches": 5,
+  "product_targets_expected_absent": 3,
+  "sources": [
+    {"name":"wire","bytes":27392,"sha256":"e4574efb5e72ecd0ea8117c5150616352f7d931f047c81ddbbcf473520223951","ast":"PASS"},
+    {"name":"policy","bytes":19149,"sha256":"bbfd10584d6dc343769de1ce78a60a458b6f01b4db8863ce8f630be103375b63","ast":"PASS"},
+    {"name":"tests","bytes":13216,"sha256":"248b706ea60454a85810c3be1aba815cb928d88d9809e60477f61c821a20cde7","ast":"PASS","authored_test_methods":32}
+  ],
+  "packet_completeness":"INCOMPLETE_TOPOLOGY_HOLD",
+  "application_readiness":"NOT_READY_FOR_APPLICATION",
+  "policy_limitation":"step calls missing _step; transitions unimplemented",
+  "candidate_import_execution":"NOT_RUN",
+  "tests":"NOT_RUN",
+  "runtime":"HOLD",
+  "historical_preservation":"PM_PASS_REUSED_NOT_REPEATED"
+}

@@ -1,0 +1,138 @@
+// Static JSON/schema/provenance checks and in-memory rejection cases only.
+import fs from 'node:fs';
+import crypto from 'node:crypto';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+import {CAPS,relative,rootArgument,below,fold,mapping,registerNamespace,budgetPath,parseSavedJSON,requireThat as check} from './model.mjs';
+const start=Date.now(),own=path.dirname(fileURLToPath(import.meta.url));
+const repo='C:/Dev/qa-visual-automation',base=repo+'/.orchestration/reports/PLAN-DESKTOP-DEPENDENCY-COPY-001-04/';
+const hash=b=>crypto.createHash('sha256').update(b).digest('hex');
+const read=p=>{const stat=fs.lstatSync(p);check(stat.isFile()&&!stat.isSymbolicLink()&&stat.size<=CAPS.inputBytes,'VERIFY_INPUT_CAP');return fs.readFileSync(p);};
+const json=p=>parseSavedJSON(read(p).toString('utf8'));
+const schema=json(own+'/schema.json'),manifest=json(own+'/manifest.json');
+const graph=json(base+'graph.json'),sourceFiles=json(base+'files.json'),binding=json(base+'lock-binding.json'),ui=json(own+'/ui-inputs.json');
+const same=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
+function shape(value,s,label='$'){
+ if(s.$ref){check(s.$ref.startsWith('#/$defs/'),'SCHEMA_REF');return shape(value,schema.$defs[s.$ref.slice(8)],label);}
+ if('const'in s)check(same(value,s.const),'SCHEMA_CONST:'+label);
+ if(s.enum)check(s.enum.some(v=>same(v,value)),'SCHEMA_ENUM:'+label);
+ if(s.type){const actual=Array.isArray(value)?'array':value===null?'null':typeof value;
+  check(s.type==='integer'?Number.isSafeInteger(value):actual===s.type,'SCHEMA_TYPE:'+label);}
+ if(typeof value==='string'&&s.pattern)check(new RegExp(s.pattern,'u').test(value),'SCHEMA_PATTERN:'+label);
+ if(typeof value==='number'){if('minimum'in s)check(value>=s.minimum,'SCHEMA_MIN:'+label);if('maximum'in s)check(value<=s.maximum,'SCHEMA_MAX:'+label);}
+ if(Array.isArray(value)){if('minItems'in s)check(value.length>=s.minItems,'SCHEMA_ARRAY_MIN:'+label);if('maxItems'in s)check(value.length<=s.maxItems,'SCHEMA_ARRAY_MAX:'+label);if(s.items)value.forEach((v,i)=>shape(v,s.items,label+'['+i+']'));}
+ else if(value!==null&&typeof value==='object'){
+  for(const k of s.required||[])check(Object.hasOwn(value,k),'SCHEMA_REQUIRED:'+label+'.'+k);
+  if(s.additionalProperties===false)for(const k of Object.keys(value))check(Object.hasOwn(s.properties||{},k),'SCHEMA_UNKNOWN_PROPERTY:'+label+'.'+k);
+  for(const [k,v]of Object.entries(s.properties||{}))if(Object.hasOwn(value,k))shape(value[k],v,label+'.'+k);
+ }
+}
+const originalFiles=new Map(sourceFiles.map(f=>[f.path,f]));
+check(originalFiles.size===sourceFiles.length,'SAVED_SOURCE_DUPLICATE');
+const m=mapping(graph.nodes,graph.roots),ctx=new Map(binding.contexts.map(c=>[c.node,c]));
+function certify(v){
+ shape(v,schema);rootArgument(v.root.exact);check(same(v.caps,CAPS),'CAPS_CHANGED');
+ const entries=[],nodeIds=new Set(),seenFiles=new Set();
+ for(const p of v.physical){const n=m.byId.get(p.node);check(n&&!nodeIds.has(p.node),'PHYSICAL_NODE_SET');nodeIds.add(p.node);
+  check(p.sourceRoot===n.source&&p.name===n.name&&p.version===n.version&&p.virtualInstance===n.virtualInstance&&p.snapshotKey===ctx.get(n.id).snapshotKey&&p.contextKey===m.contexts.get(n.virtualInstance)&&p.destinationSuffix===m.canonical.get(n.id),'PHYSICAL_EXACT_IDENTITY');
+  check(same(p.sourceProviders,graph.edges.filter(e=>e.from===p.node&&e.target).map(e=>({slot:e.name,node:e.target}))),'PROVIDER_SET');entries.push([p.destinationSuffix,'directory']);}
+ const fileGroups=new Map(graph.nodes.map(n=>[n.id,[]]));
+ for(const f of v.files){const original=originalFiles.get(f.source.path);check(original&&!seenFiles.has(original.path)&&same(f.source,original),'SOURCE_PER_FILE_BASELINE');seenFiles.add(original.path);
+  check(f.node===original.node&&f.packageSuffix===below(original.path,m.byId.get(f.node).source)&&f.destinationSuffix===m.canonical.get(f.node)+'/'+f.packageSuffix,'FILE_EXACT_MAPPING');
+  check(f.category===(/\.(node|dll)$/i.test(f.packageSuffix)?'NATIVE_PAYLOAD':'PHYSICAL_PAYLOAD'),'FILE_CATEGORY');
+  budgetPath(v.root.exact,f.destinationSuffix);entries.push([f.destinationSuffix,'file']);fileGroups.get(f.node).push(f);
+ }
+ const linkEntries=new Map(graph.links.map(l=>[l.entry,l])),seenAliases=new Set();
+ let ingressKnownFilePaths=0,ingressMax=0;
+ for(const a of v.aliases){const l=linkEntries.get(a.sourceEntry),n=l&&m.bySource.get(l.target);
+  check(l&&!seenAliases.has(a.sourceEntry)&&a.sourceTarget===l.target&&a.savedKind===l.kind&&a.targetNode===n.id&&a.targetSuffix===m.canonical.get(n.id)&&a.destinationSuffix===m.translate(l.entry),'ALIAS_EXACT_PROVENANCE');seenAliases.add(a.sourceEntry);
+  const edgeIndices=graph.edges.map((e,i)=>[e,i]).filter(([e])=>e.target&&e.entry===l.entry).map(([,i])=>i);
+  const rootIndices=graph.roots.map((r,i)=>[r,i]).filter(([r])=>r.entry===l.entry).map(([,i])=>i);
+  const isRoot=!l.entry.startsWith('frontend/node_modules/.pnpm/');
+  check(same(a.provenance,{category:isRoot?'IMPORTER':'CONTEXT',edgeIndices,rootIndices}),'ALIAS_SLOT_PROVENANCE');
+  const targetFiles=fileGroups.get(a.targetNode);let longest='';
+  for(const f of targetFiles){const suffix=a.destinationSuffix+'/'+f.packageSuffix;budgetPath(v.root.exact,suffix);if(suffix.length>longest.length)longest=suffix;}
+  const maximum=(v.root.exact+'/'+longest).length;
+  check(a.ingressPayloadPaths.count===targetFiles.length&&a.ingressPayloadPaths.maxUtf16===maximum&&a.ingressPayloadPaths.longest===longest,'INGRESS_PATH_CERTIFICATE');
+  ingressKnownFilePaths+=targetFiles.length;ingressMax=Math.max(ingressMax,maximum);entries.push([a.destinationSuffix,'alias']);budgetPath(v.root.exact,a.destinationSuffix);
+ }
+ check(seenAliases.size===graph.links.length&&seenFiles.size===sourceFiles.length&&nodeIds.size===graph.nodes.length,'EXACT_SETS');
+ for(const e of graph.edges.filter(e=>e.target))check(v.aliases.some(a=>a.sourceEntry===e.entry&&a.targetNode===e.target),'MISSING_PRESENT_ALIAS');
+ for(const r of graph.roots)check(v.aliases.some(a=>a.sourceEntry===r.entry&&a.targetNode===r.node),'MISSING_IMPORTER_ALIAS');
+ for(let i=0;i<v.uiInputs.length;i++){const input=v.uiInputs[i];check(same(input,{...ui.inputs[i],category:'UI_CONFIG_INPUT',status:'NOT_MATERIALIZED'}),'UI_SAVED_MAPPING');budgetPath(v.root.exact,input.destinationSuffix);entries.push([input.destinationSuffix,'file']);}
+ check(same(v.copyOnlyDeltas,ui.copyOnlyDeltas),'UI_DELTA_CHANGED');
+ const namespaceObjects=registerNamespace(entries);
+ const graphNegatives=graph.edges.map((e,i)=>[e,i]).filter(([e])=>!e.target);
+ check(v.negativeWitnesses.length===graphNegatives.length,'NEGATIVE_SET');
+ for(let i=0;i<v.negativeWitnesses.length;i++){const w=v.negativeWitnesses[i],[e,index]=graphNegatives[i];
+  check(w.edgeIndex===index&&w.from===e.from&&w.slot===e.name&&same(w.preservedRecord,e),'NEGATIVE_WITNESS_SCOPE');
+  const candidates=e.candidates.map(source=>{try{return {source,translatedSuffix:m.translate(source),status:'DECLARATIVE_PATH_ONLY'};}catch(err){return {source,status:'UNBOUND_NAMESPACE_UNKNOWN',reason:err.message};}});
+  check(same(w.prospectiveCandidates,candidates),'NEGATIVE_TRANSLATION_STATUS');
+ }
+ check(same(v.snapshotSkips.observed,binding.skipped.filter(s=>s.observedAbsent===true))&&same(v.snapshotSkips.unknown,binding.skipped.filter(s=>s.observedAbsent===false)),'UNKNOWN_RECLASSIFICATION');
+ const histogram={};for(const f of sourceFiles)histogram[f.nlink]=(histogram[f.nlink]||0)+1;
+ check(same(v.totals.nlinkHistogram,histogram),'NLINK_HISTOGRAM');
+ const sums={physical:v.physical.length,contexts:m.contexts.size,aliases:v.aliases.length,
+ contextAliases:v.aliases.filter(a=>a.provenance.category==='CONTEXT').length,importerAliases:v.aliases.filter(a=>a.provenance.category==='IMPORTER').length,
+ files:v.files.length,bytes:v.files.reduce((s,f)=>s+f.source.size,0),uiFiles:v.uiInputs.length,uiBytes:v.uiInputs.reduce((s,i)=>s+i.size,0),positiveBindings:binding.checks.length,
+ graphNegatives:graphNegatives.length,snapshotObservedAbsences:56,snapshotUnknowns:1,namespaceObjects,ingressKnownFilePaths};
+ for(const[k,count]of Object.entries(sums))check(v.totals[k]===count,'SUMMARY:'+k);
+ check(v.enforcement.remainingFixtureByteAllowance===CAPS.bytes-sums.bytes-sums.uiBytes,'AGGREGATE_BYTE_ALLOWANCE');
+ const c=new Map(v.categories.map(c=>[c.category,c]));check(c.size===11,'CATEGORY_UNIQUE');
+ check(c.get('PHYSICAL_PAYLOAD').maxUtf16===Math.max(...v.files.map(f=>(v.root.exact+'/'+f.destinationSuffix).length)),'PHYSICAL_MAX');
+ check(c.get('ALIAS_ENTRY').maxUtf16===Math.max(...v.aliases.map(a=>(v.root.exact+'/'+a.destinationSuffix).length)),'ALIAS_ENTRY_MAX');
+ check(c.get('ALIAS_INGRESS_PAYLOAD').maxUtf16===ingressMax,'INGRESS_MAX');
+ check(c.get('UI_CONFIG_INPUT').maxUtf16===Math.max(...v.uiInputs.map(i=>(v.root.exact+'/'+i.destinationSuffix).length)),'UI_MAX');
+ for(const name of ['GENERATED_OUTPUT','EXPORT_OUTPUT','CACHE','TEMP','JOURNAL','LOG']){const category=c.get(name);relative(category.prefix);check(category.maxAdditionalSuffixUtf16===CAPS.path-v.root.exact.length-category.prefix.length-2&&category.certificate==='UNKNOWN_NOT_ENUMERATED','GENERATED_UNKNOWN_CAP');}
+ check(c.get('NATIVE_PAYLOAD').count===v.files.filter(f=>f.category==='NATIVE_PAYLOAD').length,'NATIVE_SAVED_COUNT');
+ check(new Set(v.blockers.map(b=>b.code)).size===10,'BLOCKER_SET');
+ check(Date.now()-start<=CAPS.generatorMs,'VERIFY_DEADLINE');return sums;
+}
+const originalEvidenceManifest=json(base+'evidence-manifest.json');
+const allowedPins=new Set([
+ ...originalEvidenceManifest.entries.map(e=>{relative(e.file);check(!e.file.includes('/'),'MANIFEST_LEAF');return base+e.file;}),base+'evidence-manifest.json',own.replaceAll('\\','/')+'/ui-inputs.json',
+ repo+'/.orchestration/reports/ARCH-DESKTOP-PROOF-ISOLATION-001-02.md',repo+'/.orchestration/handoffs/ARCH-DESKTOP-PROOF-ISOLATION-001-02.md',
+ repo+'/.orchestration/reports/REVIEW-DESKTOP-PROOF-ISOLATION-001-08.md',repo+'/.orchestration/handoffs/REVIEW-DESKTOP-PROOF-ISOLATION-001-08.md',
+ repo+'/.orchestration/reports/REVIEW-DESKTOP-DEPENDENCY-COPY-001-08-r2.md',repo+'/.orchestration/handoffs/REVIEW-DESKTOP-DEPENDENCY-COPY-001-08-r2.md',repo+'/docs/architecture/desktop-local-contract-r3.md']);
+const seenPins=new Set();
+for(const p of manifest.inputPins){const spelling=p.path.replaceAll('\\','/');check(allowedPins.has(spelling)&&!seenPins.has(spelling),'INPUT_PIN_SCOPE');seenPins.add(spelling);const b=read(p.path);check(b.length===p.size&&hash(b)===p.sha256,'PRESERVED_INPUT_PIN');}
+check(seenPins.size===allowedPins.size,'INPUT_PIN_SET');
+const totals=certify(manifest),cases=[];
+function rejectCase(name,fn,expected){let actual=null;try{fn();}catch(err){actual=err.message;}
+ check(actual&&(!expected||actual.includes(expected)),'REJECTION_CASE_FAILED:'+name);cases.push({name,expected:expected||'REJECT',actual,result:'PASS_REJECTED_IN_MEMORY'});}
+function mutated(name,change){const copy=structuredClone(manifest);change(copy);rejectCase(name,()=>certify(copy));}
+rejectCase('uuid placeholder',()=>rootArgument(manifest.root.exact.replace(/11111111-1111-4111-8111-111111111111$/,'<uuid>')),'UUID36_V4');
+rejectCase('component escape',()=>relative('x/../payload'),'COMPONENT_CONTAINMENT');
+rejectCase('ADS',()=>relative('x/file:stream'),'ADS_OR_INVALID_COMPONENT');
+rejectCase('reserved extension',()=>relative('x/CON.txt'),'RESERVED_COMPONENT');
+rejectCase('superscript device',()=>relative('x/COM¹.log'),'RESERVED_COMPONENT');
+rejectCase('trailing dot',()=>relative('x/file.'),'TRAILING_DOT_SPACE');
+rejectCase('unpaired surrogate',()=>relative('x/\ud800'),'PATH_STRING_OR_SURROGATE');
+rejectCase('nonASCII Windows-case unknown',()=>relative('x/é.js'),'NON_ASCII_WINDOWS_CASE_UNQUALIFIED');
+rejectCase('package prefix lookalike',()=>below('foo/package-extra/a','foo/package'),'STRICT_COMPONENT_PREFIX');
+rejectCase('case collision',()=>registerNamespace([['x/A.js','file'],['x/a.js','file']]),'CASE_OR_OBJECT_COLLISION');
+rejectCase('file ancestor collision',()=>registerNamespace([['x/assets','file'],['x/assets/icon','file']]),'CASE_OR_OBJECT_COLLISION');
+rejectCase('alias descendant physical write',()=>registerNamespace([['x/pkg','alias'],['x/pkg/a.js','file']]),'CASE_OR_OBJECT_COLLISION');
+rejectCase('unknown virtual context',()=>m.translate('frontend/node_modules/.pnpm/not-recorded/node_modules/a'),'UNBOUND_CONTEXT');
+rejectCase('unaccounted importer is UNKNOWN',()=>m.translate('frontend/node_modules/no-provider'),'UNACCOUNTED_IMPORTER_NAMESPACE');
+rejectCase('absolute ingress cap',()=>budgetPath(manifest.root.exact,'x/'.repeat(12)+'a'.repeat(150)),'PATH_CAP');
+rejectCase('JSON duplicate key',()=>parseSavedJSON('{"x":1,"x":2}'),'JSON_DUPLICATE_KEY');
+mutated('forged execution GO',v=>{v.executionGo=true;});
+mutated('wrong same-byte source identity',v=>{v.files[0].source.ino='1';});
+mutated('normalized source nlink2',v=>{v.files[0].source.nlink='2';});
+mutated('missing alias is not absence',v=>{v.aliases.pop();});
+mutated('alias wrong provider',v=>{v.aliases[0].targetNode='n008';});
+mutated('unknown skip promoted to absence',v=>{v.snapshotSkips.unknown[0].observedAbsent=true;});
+mutated('wrong summary',v=>{v.totals.bytes++;});
+const synthetic=mapping([{id:'n200',name:'a',virtualInstance:'v',source:'frontend/node_modules/.pnpm/v/node_modules/a'},
+ {id:'n199',name:'b',virtualInstance:'v',source:'frontend/node_modules/.pnpm/v/node_modules/b'}]);
+check(synthetic.contexts.get('v')==='n199'&&synthetic.canonical.get('n200')!==synthetic.canonical.get('n199'),'MULTIPACKAGE_CONTEXT');
+cases.push({name:'synthetic shared context multiple package roots',result:'PASS_SYNTHETIC_ONLY_NOT_SAVED_OBSERVATION'});
+const shared=['n000','n001','n002'].map(from=>graph.edges.find(e=>e.from===from&&e.name==='@testing-library/dom').target);
+check(shared.every(n=>n==='n013')&&new Set(shared.map(n=>m.canonical.get(n))).size===1,'SHARED_N013');
+for(const[a,b]of [['n014','n067'],['n047','n100'],['n040','n080']])check(m.canonical.get(a)!==m.canonical.get(b),'DISTINCT_INSTANCES');
+const result={status:'PASS_STATIC_ONLY',manifestSha256:hash(read(own+'/manifest.json')),schemaSha256:hash(read(own+'/schema.json')),
+ counts:totals,cases,sourceAndInputPins:'PRESERVED_SAVED_BYTES_ONLY',schemaValidation:'Built-in-only interpreter of the schema keywords used here; no external validator or package imported',
+ runtime:'NOT_RUN',materialization:'NOT_RUN',independentReview:'PENDING',executionGo:false,elapsedMs:Date.now()-start};
+fs.writeFileSync(own+'/validation.json',JSON.stringify(result,null,2)+'\n',{flag:'wx'});
+process.stdout.write(JSON.stringify({status:result.status,counts:totals,rejectionCases:cases.length,elapsedMs:result.elapsedMs})+'\n');

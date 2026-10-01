@@ -1,0 +1,17 @@
+{
+  "status": "PASS_PARENT_EXACT_INPUTS",
+  "pins_count": 115,
+  "context_members": 141,
+  "current_full_membership": "MATCH scope walk and historical+2",
+  "excluded_count": 23,
+  "tar_members_bytes_and_current_raw_lf": "PASS",
+  "capture_hash": "7f77286aa437b977bb1d8d6b99157b28b841b51ec4853071aa7cadf1889b073c",
+  "hardpins_required_initializers_applied4": "PASS",
+  "unchanged_recipe_lock_pyproject_alembic_dockerignore": "PASS",
+  "wrapper_ast": "PASS",
+  "wrapper_sha256": "d1e8a36351d17759e9bcef0b2aed5673b57eba853454ae7b416252159ec7d04b",
+  "pins_sha256": "3600a69758a30cd2829c74d5e785538562ddf10d6e06ff5fe23fb923da0e5f40",
+  "context_manifest_sha256": "b564f4f43a0a176515d734bb852f33217cab304759baf2c7bfcd096b2a5ae91f",
+  "archive_sha256": "acbf7b143efcd515be96d2f262202d1d247449af34e55e6f4f44d3e8bf0c882a",
+  "build_tests_native": "NOT_RUN"
+}

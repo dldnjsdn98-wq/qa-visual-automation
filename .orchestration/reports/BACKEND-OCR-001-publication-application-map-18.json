@@ -1,0 +1,72 @@
+{
+  "status": "PROSPECTIVE_UNAPPLIED",
+  "claims": [
+    {
+      "target": "tests/backend/conftest.py",
+      "expected_before_sha256": "5561e5cd0d490b9385075b9d8a34b725752223ffda695c8bf51c6c610e2da79b",
+      "expected_before_state": "FILE",
+      "prospective_path": ".orchestration/reports/BACKEND-OCR-001-realrunner-conftest-proposed-17.py",
+      "bytes": 4095,
+      "sha256": "d703687d35b974f95579da9dbc4999f6d161a55a832a4830b880ea0cc1de7347",
+      "applied": false
+    },
+    {
+      "target": "backend/tools/ocr_qualification_core.py",
+      "expected_before_sha256": null,
+      "expected_before_state": "ABSENT",
+      "prospective_path": ".orchestration/reports/BACKEND-OCR-001-realrunner-core-17.py",
+      "bytes": 8750,
+      "sha256": "c9afdbc33e26dac3df6284a39b2c867511817e78a96162e1883ed0c7ce598dd6",
+      "applied": false
+    },
+    {
+      "target": "backend/tools/ocr_qualification_runtime.py",
+      "expected_before_sha256": null,
+      "expected_before_state": "ABSENT",
+      "prospective_path": ".orchestration/reports/BACKEND-OCR-001-publication-runtime-18.py",
+      "bytes": 27746,
+      "sha256": "5d8b055ac301284bcc61a65efdf4ede7f0b47ac4c17e749a3898e1ef0b40ef6e",
+      "applied": false
+    },
+    {
+      "target": "backend/tools/ocr_qualification_wrapper.py",
+      "expected_before_sha256": null,
+      "expected_before_state": "ABSENT",
+      "prospective_path": ".orchestration/reports/BACKEND-OCR-001-publication-wrapper-18.py",
+      "bytes": 24137,
+      "sha256": "c0694f64472c31a23f823b8f544622d8ae55ff0ee93fb176587dc9d2afa9d1ba",
+      "applied": false
+    },
+    {
+      "target": "backend/tools/ocr_publication_policy.py",
+      "expected_before_sha256": null,
+      "expected_before_state": "ABSENT",
+      "prospective_path": ".orchestration/reports/BACKEND-OCR-001-publication-policy-18.py",
+      "bytes": 13712,
+      "sha256": "565fc684c03501786d0e1634e9ff8ca9ffbd7f0401c8e5b2113aceb357f26b3b",
+      "applied": false
+    },
+    {
+      "target": "backend/tools/ocr_publication_io.py",
+      "expected_before_sha256": null,
+      "expected_before_state": "ABSENT",
+      "prospective_path": ".orchestration/reports/BACKEND-OCR-001-publication-io-18.py",
+      "bytes": 12393,
+      "sha256": "6e84c574a7b88a54675089a3fad9d3bbd329e78bcdfae80d6b515ac5c834d3be",
+      "applied": false
+    },
+    {
+      "target": "backend/tools/ocr_publication_session.py",
+      "expected_before_sha256": null,
+      "expected_before_state": "ABSENT",
+      "prospective_path": ".orchestration/reports/BACKEND-OCR-001-publication-session-18.py",
+      "bytes": 20388,
+      "sha256": "a7ad2a6415d7ebe9f2c704555a6f93bf01549f6afa03df04a5d6b0ab07865c03",
+      "applied": false
+    }
+  ],
+  "source_count": 123,
+  "new_image_id": null,
+  "prospective_adapter_sha256": "891bba9438e8a2f9532063481f00bcf448d37d0bec94202efd0590178b842065",
+  "runtime_status": "HOLD_MISSING_QUALIFIED_LIVE_PORT_BOOTSTRAP_AND_EXTERNAL_INPUTS"
+}

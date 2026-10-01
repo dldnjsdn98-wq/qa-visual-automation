@@ -1,0 +1,12 @@
+# Handoff
+
+- Task / owner: BACKEND-OCR-001 core20 partial checkpoint / Backend03.
+- Status / activation evidence: PARTIAL_PURE_SUBSET_CHECKPOINT, UNAPPLIED, INCOMPLETE_TOPOLOGY_HOLD. Original PHASE-3-publication-core-implementation-01 narrowed by CR-DESKTOP-001 impact assessment; github-02/oss-03 additions planning only.
+- Changed files: own reports BACKEND-OCR-001-publication-core-*-20.* (claims, wire, policy checkpoint/notes, wire-only tests/matrix, traceability, validation boundary, AST utility/result, application map, independent review, package check, final/manifest), this handoff, IMPACT-DESKTOP-BACKEND-001-03.md. No product or historical17/18/19 modifications by this work.
+- Contract changes: none adopted. Topology schemas preserved as drafts; desktop placement/OS/release/OSS decisions pending02/PM. Policy `step` calls missing `_step`; no lifecycle transition completion.
+- Branch / commit: null / null.
+- Commands and PASS / FAIL / NOT_RUN: exact AST-only command and actual exit0 PASS in core-final20/static-result20; three source ASTs and five pinned dependencies checked,32 authored tests counted. Independent Mill scoped static PASS and Boole HASH_MAP_MATCH. All tests/candidate imports/runtime/build/install/DB/native/security execution NOT_RUN. Existing PM historical preservation PASS reused, no inventory/test reruns.
+- Acceptance IDs and evidence: AC-P3-01..04 and desktop AC NOT_RUN. No full-core20/desktop/runtime acceptance. Review and package evidence pinned in core-final20; final manifest records checkpoint bytes/hashes and excludes itself to avoid circular identity.
+- Blockers / risks: incomplete policy; topology-bound schemas and role/capacity model unvalidated; actual timer/scheduler/receive bounds unqualified; OS/UI/DB placement/release owner/signing/auth and exact OSS release provenance unresolved. Existing bothOS/Korean/Windows3/cleanup2/04/final08/admission holds retained.
+- Review requested / result: Mill exact wire/test snapshot PASS_SCOPED_STATIC_PRIMITIVES_AND_IMPORT_BOUNDARY,32 tests NOT_RUN. Boole11-file package HASH_MAP_MATCH. These are checkpoint-only conclusions.
+- Next owner / next action:02 integrate Backend impact with other roles; PM disposition and later explicit scoped activation. No application/test invocation or lifecycle work is activated by this handoff. Backend impact latest SHA25664bed9e0ad8c0fc7f2c5bcae844f92219e97ca2939c81bfbe244649f6928b105.

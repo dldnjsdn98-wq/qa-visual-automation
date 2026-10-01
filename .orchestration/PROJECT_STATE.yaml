@@ -1,13 +1,23 @@
 project_name: Game Multilingual QA Visual Automation System
 project_status: IN_PROGRESS
+operating_permission_policy_20261001:
+  source_thread: 01a0d49d-f040-7e93-954c-25fcebdae0a8
+  source_user_message: 01a0f761-45cb-78d1-8200-06fc2dd72f44
+  verification: PM read_thread confirmed direct human instruction
+  policy: In-scope necessary file edits and relevant site reads proceed without repeated permission;ownership and review gates retained
+  blocked_action: Alert exact target/command,purpose,original rejection and material risk;obtain specific approval,never infer completed approval or bypass
+  distinctions: Permission rejection is distinct from usage/runtime-language/dependency/design-review barriers
+  unchanged_prohibitions: Push/deploy/user-data deletion/DB reset/account-security changes
+  evidence: .orchestration/handoffs/PM-permission-policy-20261001-01.md
+  notifications: DELIVERED_TO_EXISTING_02_03_04_05_06_08;policy notices only,no new task activation or model override
 current_phase: 3
 bootstrap_status: COMPLETE
 active_roles:
 - '01'
 - '03'
+- '04'
 waiting_roles:
 - '02'
-- '04'
 - '05'
 - '06'
 - '07'
@@ -16,12 +26,12 @@ conditional_roles:
 - 08
 user_request_only_roles:
 - '10'
-current_milestone: Observer refactor09 source creation access denied; unchanged-source readback matched; unapplied proposals/static work continue
+current_milestone: Alternative design independently accepted;03 capability and04 static manifest preparation activated in parallel;fixture change/copy/build blocked
 pm_readiness:
-  result: OBSERVER_REFACTOR_SOURCE_WRITE_BLOCKED
+  result: SCOPED_LINUX_L1_PASS_PRODUCTION_GAPS_REMAIN
   phase: 3
   evidence: .orchestration/handoffs/PHASE-3-implementation-01.md
-  reason: New helper CreateNew denied; runner write not reached; dependency implementation/import checks held; no retry or workaround
+  reason: L1 attempted allocation and cleanup verified on image13; full runner/deployment/admission gates require focused disposition
 reviewer_dispatch:
   status: DONE
   task_id: REVIEW-ARCH-OCR-001
@@ -89,7 +99,7 @@ environment_issues:
   evidence: .orchestration/reports/R08-WEB-002-closure-08.md
   note: Full independent closure accepted; historical authentication failures and subsequent successes retained.
   resolved_on: '2026-09-13'
-last_updated: '2026-09-26'
+last_updated: '2026-10-01'
 phase1_completion_evidence: .orchestration/handoffs/PHASE-1-acceptance-01.md
 phase2_dispatch:
 - task_id: ARCH-UPLOAD-001
@@ -1574,3 +1584,661 @@ observer_refactor09_write_blocker:
   allowed_remaining: Own unapplied proposal/diff and static review; other successful edits preserved
   prohibited: Retry/escalation/alternate writer/ACL bypass under current scope
   actual_models: null
+
+user_requested_project_write_acl_checkpoint:
+  status: PARTIAL_ROOT_CONFIRMED_RECURSIVE_COMPLETION_UNCONFIRMED
+  authorization: User explicitly requested project-wide write permission
+  principal: wonwoo/CodexSandboxOnline
+  target: C:/Dev/qa-visual-automation
+  root_result: icacls root grant exit0; Write,Synchronize with ObjectInherit/ContainerInherit currently confirmed
+  recursive_result: Original session52017 no longer exists; no icacls process observed; grant log has access-denied paths and no final completion
+    summary
+  source_acl_readback: No explicit/inherited CodexSandboxOnline entry observed on backend/app/workers or tests/backend; effective write not probed
+  backup: Root SDDL saved; recursive backup file exists but backup log reports30 failures, completeness not established
+  logs: C:/Users/dldnj/AppData/Local/Temp/qa-visual-automation-tree-acl-70aad34aa0fe4105a2c41277d2e29536.txt.grant.log
+  limitation: Recursive script relied on exit code; backup log showed failures despite proceeding. No complete-backup claim.
+  action: No restart/retry/ACL mutation/write probe; preserve partial state and existing evidence; product-write HOLD
+  approval_review: No automatic approval rejection observed; filesystem operations returned Access denied
+
+observer09_final_disposition:
+  status: FINAL32_MATCHED_STATIC_BLOCKER_REWORK_AUTHORIZED_PRODUCT_HOLD
+  manifest_sha256: 3661f1ab6540cf26fe65cdff5eafa6953ee647353c57a1121b8641c33b6c3bb0
+  pm_check: All32 artifact sizes/hashes plus actual draft matched; Mill review read
+  blocker: Final authoritative current read/parse failure missing explicit null/type-only error
+  handoff: .orchestration/handoffs/PHASE-3-observer-static-rework-01.md
+  permitted: New versioned own proposals, static equivalence/review and packaging only
+  product_acl_runtime: HOLD; no retry or probes
+  actual_models: null
+
+observer10_final_disposition:
+  status: STATIC_PASS_FINAL26_MATCHED_APPLICATION_BLOCKED
+  manifest_sha256: f8852ddd3df44c469360fa5b861c5fc594608c10e0a4b174d1bea3d3a87133da
+  review_sha256: e7b0fc42f1691ebd294873a4fd2ecf0e18279d8d980fcc206e07f19d325fb9a4
+  pm_check: All26 artifact sizes/hashes matched; independent static PASS read
+  static_blocker: Resolved only in unapplied proposal10
+  actual_product: Helper absent; existing testdraft66ee retained; application NOT_RUN
+  runtime: All proposed25 tests, collection/build/native NOT_RUN
+  remaining: Explicit legitimate one-shot application authorization/context; no repeated ACL grant or alternate writer
+  actual_models: null
+
+observer_application_user_resume:
+  status: EXACT_APPLICATION_READY_PENDING_DELIVERY
+  authorization: User rr in response to concrete four-source one-shot ordinary permission approval question
+  handoff: .orchestration/handoffs/PHASE-3-observer-application-01.md
+  pm_preflight: 26 proposal artifacts,4 existing source hashes and absenthelper matched
+  scope: One ordinary elevated exact four-source application, then static verification only
+  acl_changes: NOT_AUTHORIZED
+  runtime: HOLD
+  actual_model: null
+
+observer_focused_validation_activation:
+  status: READY_PENDING_DELIVERY
+  handoff: .orchestration/handoffs/PHASE-3-observer-focused-validation-01.md
+  application_manifest: ebc8c81d093ea047aac9cdb8a0ea1243e1f83ce0e057f73a541f03af114274f3
+  pm_check: 16 artifacts and4 applied raw/LF pairs matched; applied static review read
+  scope: 24primary+1guarded reexport+12pure oracle and one exact-node collection; actual counts/results pending
+  product_application: COMPLETE_EXACT4
+  general_acl: NOT_REPAIRED_OR_PROVED
+  build_native: HOLD
+  actual_model: null
+
+observer_validation12_final:
+  status: FINAL41_MATCHED_HOST37_PASS
+  manifest_sha256: 79a464aaf2c2636f1e584720d20a3b3f99d1266327642b72660d985b038c0ffc
+  pm_check: 41 artifact sizes/hashes and4actual raw/LF pairs matched; JUnit24+1+12 PASS parsed; collection0execution
+  limits: Host SQLAlchemy/psycopg lock drift retained; not native validation
+  next_handoff: .orchestration/handoffs/PHASE-3-observer-pins-build-01.md
+  scope: New source/context pins plus independent review then conditional one new image build
+  native: HOLD
+  actual_model: null
+
+observer_build13_final:
+  status: FINAL25_MATCHED_CAPTURE14_READY
+  manifest_sha256: 447e1c02956c72391a561724a6cd58a335f0596db0e8781412ff8c1a720a53e9
+  image_id: sha256:932ae646c7e8873083724512859bfa89ce0e3c3c7ee1093c6260788d76d66d51
+  pm_check: 25 artifact sizes/hashes and unchanged capture matched; independent saved build review read
+  base_change: f77ac9e4 differs05 2f17fc04; no import-only causal comparison with08
+  handoff: .orchestration/handoffs/PHASE-3-observer-native-capture-01.md
+  execution: READY_NOT_YET_CONFIRMED
+  actual_model: null
+
+observer_native14_final:
+  status: FINAL18_MATCHED_PASS_SCOPED_L1
+  manifest_sha256: 5c66f009e27472588f164aa5a473794934be64749ab78562d60f56760bf6db91
+  pm_check: 18 artifact sizes/hashes,inner115pairs,JUnit1PASS,timing arithmetic and cleanup matched; independentreview read
+  elapsed_ns: 191809373
+  headroom_bytes: 135585792
+  witness: Attempted224MiB; retainedchild-9; oom_kill delta1; survivingobserver exit0
+  limits: Not full2GiB/300s production, model, admission or lease recovery; base drift bars import-only causality
+  next_handoff: .orchestration/handoffs/PHASE-3-runtime-qualification-gap-01.md
+  execution: Read-only02/03 planning only; no repeated14
+  actual_models: null
+
+runtime_plan15_disposition:
+  status: REPORT_HASH_MATCHED_PREPARATION_ONLY_READY
+  report_sha256: a2c5b99684e8864a02bfd83a193394367aaaada1a998759fb4fcd817e2051068
+  handoff_sha256: 4b8c15ae9639a26ede23e5a68a9b76536feb601b7e0ecc72842024ccd0a5c56a
+  compatibility: Owner reports100/103raw unchanged in two manifests; containment inverse fails; no full Linux equivalence inferred
+  next: .orchestration/handoffs/PHASE-3-realrunner-packet-prep-01.md
+  architect: Active waitingOnApproval observed; final platform/AC disposition pending
+  runtime: HOLD; model/DB/outer lifecycle unresolved
+  scope: Own exact realrunner wrapper/plan/static review only
+  actual_models: null
+
+realrunner_prep16_fixture_gap:
+  status: OWNER_IDENTIFIED_EXECUTION_BLOCKER
+  source: Backend03 prep16 static inventory
+  finding: conftest database UUID not externally published before CREATE; CREATE outside try/finally
+  disposition: No runtime; wrapper-only proof versus minimal unapplied fixture-change proposal required
+  forbidden: Guessing ownership by UUID/prefix, broad DB discovery/drop, hidden fixture substitution
+  model_db_access: UNKNOWN_NOT_PROBED
+  agents: Existing Fermat/Mill/Boole resumed owner-reported; no new creation
+  pm_verification: Owner finding recorded; independent review/final packet pending
+
+realrunner16_final_disposition:
+  status: FINAL12_MATCHED_PREPARATION_PASS_NOT_EXECUTABLE
+  manifest_sha256: eb4251a8210844fd798e6034aad3cfe7cbc2dad15fa79ec4e2782fd072382fe2
+  pm_check: 12 size/hash pairs and independent review read; actual conftest ownership gap confirmed
+  direction: Minimal opt-in fixture ownership instrumentation; new image after later application review
+  next_handoff: .orchestration/handoffs/PHASE-3-realrunner-lifecycle-design-01.md
+  scope: Own exact code proposals and reviewed fake-only tests; no source application
+  external_inputs: Model/DB/network/evidence and final platform disposition unresolved
+  runtime: HOLD
+  historical14_reference: 5c66f009 final packet versus ec8262ae inner execution; distinct layers
+  actual_models: null
+
+architect_runtime_gap_final:
+  status: FINAL_REPORT_HANDOFF_MATCHED
+  report_sha256: 2ebf376add5f084c8971e87f29986e163b6c3dd4f12b0c23af6d55f22de5b87b
+  handoff_sha256: 1e7b2e972102f1de74492016572a2d1ed9820d20c1d1804bba5ac10a8340819e
+  contract: Section10.3 requires Windows and Linux fixed budgets before AVAILABLE; exact target admission does not waive platform qualification
+  scope_decision: Preserve both-platform contract; no Linux-only amendment authorized
+  closed: Capture14 fixed scoped L1 gap; no repeat
+  remaining: Bounded containment semantic bridge, current fullrunner/newimage, Korean runtime bridge or separately reviewed smoke, Windows qualification,
+    admission and Web/independent acceptance
+  reuse: Historical279/37/Worker05/parentOOM retained with exact limits; no compulsory300s exhaustion or broad rerun
+  current_next: Proposal17 fixture/journal/wrapper and reviewed fake-only checks continue
+  actual_models: null
+
+realrunner17_fake_checkpoint:
+  status: SCOPED_FAKE42_PASS_FULL_STATIC_REVIEW_PENDING
+  pm_check: Saved1invocation exit0/log42OK,currentcore/tests hashes match; exact fakeboundary review read
+  tests: 42
+  core_sha256: c9afdbc33e26dac3df6284a39b2c867511817e78a96162e1883ed0c7ce598dd6
+  tests_sha256: 4f11dcd4991bf3bd704d5b9afedd91d3fcee27342ede905e488b01717bd43184
+  scope: In-memory fake core only; no fixture/runtimeadapter/database/native execution
+  remaining: Mill whole-proposal static review and final manifest
+  product_application: HOLD
+  actual_models: null
+
+realrunner17_review_followup:
+  status: OWNER_PROPOSAL_REWORK_FULL_REVIEW_PENDING
+  findings: Resource/mount/never-started/directory durability/sanitized facts and typed diagnostics
+  windows_supervisor: Owner reports fail-closed DIRECTORY_DURABILITY_UNSUPPORTED before resources; not PM runtime verification
+  remaining: Reviewed Windows publication adapter or separately approved supervision context unresolved
+  scope: Own17 proposal only; no new environment adoption/probe/source/runtime action
+  fake42: Unchanged earlier scoped result; no rerun or expanded coverage claim
+  product_windows_contract: Unchanged both-platform qualification gate
+
+realrunner17_final_disposition:
+  status: FINAL25_MATCHED_STATIC_PASS_UNAPPLIED_RUNTIME_HOLD
+  manifest_sha256: e172d7a8b17d56fbef3f0fe6ca318d5e8a19c4266ce602510c9995893ccdd92a
+  pm_check: All25 artifact sizes/hashes matched; final/handoff read; fake42 remains scoped
+  remaining: Current Windows publication interface unsupported in17; external model/DB/network/evidence inputs and new image unresolved
+  next_handoff: .orchestration/handoffs/PHASE-3-windows-publication-feasibility-01.md
+  backend_scope: Proposal17 complete; no rewrite/application/runtime activated
+  architect_scope: Narrow read-only Windows API/guarantee feasibility and minimum plan
+  actual_models: null
+
+windows_publication_policy_review:
+  status: ACCEPTED_ADOPTED_DESIGN_ONLY
+  architect_report_sha256: e86967f0b9e4d4c85c0d608bc34265a812ffe7f01bf206e85caeaa2d0aaabc5d
+  pm_check: Architect report/handoff hashes matched; supported-API/failure-domain limits read
+  task_id: REVIEW-OCR-HARNESS-POLICY-001
+  reviewer_thread: 01a06d9e-1f60-74e0-b8f2-c5af626c0f32
+  scope: Temporary supervisor process-interruption only; host/power failure quarantine, product DB durability unchanged
+  handoff: .orchestration/handoffs/REVIEW-OCR-HARNESS-POLICY-001-01.md
+  implementation_runtime: HOLD until separate concrete gates
+  requested_model: gpt-6-astra/medium
+  actual_model: null
+
+publication_adapter_design18:
+  task_id: BACKEND-OCR-001
+  status: COMPLETE_STATIC_PROPOSAL_ONLY
+  owner: '03'
+  policy_review: ACCEPTED
+  pm_adoption: Exact quoted policy adopted for prospective design/review only
+  report_sha256: f9b0e8a9629eb527e0f546796ed707f3954c3574f47936570ac1c85f2a6649c1
+  review_handoff_sha256: e411b9c891b5ea8e1ff3bc2d4273d5271e5236fd16221d2b8e3741430ae385d6
+  handoff: .orchestration/handoffs/PHASE-3-publication-adapter-design-01.md
+  delivery_status: DELIVERED
+  execution_status: COMPLETED_STATIC_PROPOSAL; final23 matched
+  requested_model: gpt-6-astra/medium
+  actual_model: null
+  source_build_runtime: HOLD
+  subagents: Owner03 reports existing Galileo/Fermat/Mill/Boole resumed; actual models unverified
+  claims_sha256: 6671dd51237f9ef7cb1f367eaa7481780698ec113bdd20b3f3ff62b7c628626e
+  callsites_sha256: ddf5dba4a81731fb6931012e937af8e0fffac08ec6fab13c557f047dc031fc0c
+  pm_checkpoint: Saved claims and callsites read; prospective only, no implementation acceptance
+
+publication_fake19:
+  task_id: BACKEND-OCR-001
+  status: COMPLETE_SCOPED_PURE_FAKE_PASS
+  handoff: .orchestration/handoffs/PHASE-3-publication-fake-validation-01.md
+  input_manifest_sha256: 43f8a86ba1b306f0c4acd656fe04729352a7e8217e3f8e614ffc0ceba7e5dc0d
+  pm_check: All23 hashes/sizes and immutable17 all25 matched; independent static review read
+  delivery_status: DELIVERED
+  execution: One pinned invocation39PASS; saved result independently reviewed
+  requested_model: gpt-5.6-sol/medium
+  actual_model: null
+  runtime_source_build: HOLD
+  final_manifest_sha256: bbea7f4dc3b7fabd5a6d5d47d62b67508b99e6f512751220f8a4900448befa35
+  pm_final_check: All11 size/hash pairs and stderr39OK matched; frozen18/17 manifest identities unchanged
+
+publication_execution_architecture:
+  task_id: ARCH-OCR-HARNESS-001
+  owner: '02'
+  status: DONE_DESIGN_ONLY
+  handoff: .orchestration/handoffs/PHASE-3-publication-execution-architecture-01.md
+  delivery_status: DELIVERED
+  requested_model: gpt-6-astra/medium
+  actual_model: null
+  implementation_runtime: HOLD
+  report_sha256: cdd69bdb05767ab95714fff70cab8c042a2cd9f3eca508dac5e8a2e6c5b80636
+  owner_handoff_sha256: 9981407b2bc2f18f1321fbab95e85ab51c53a23902a94bb0a8eb972d42d2af34
+  pm_check: Two submission hashes matched; full preservation inventory UNCONFIRMED after owner constrained-language rejection
+  topology_amendment: ADOPTED_EXACT_DESIGN_ONLY_IMPLEMENTATION_HOLD
+
+publication_execution_design_review:
+  task_id: REVIEW-ARCH-OCR-HARNESS-001
+  owner: '08'
+  status: DONE_DESIGN_ONLY
+  delivery_status: DELIVERED
+  handoff: .orchestration/handoffs/REVIEW-ARCH-OCR-HARNESS-001-01.md
+  requested_model: gpt-6-astra/medium
+  actual_model: null
+  implementation_runtime: HOLD
+  review_result: ACCEPTED_DESIGN_ONLY
+  report_sha256: e8694ee24f65e6cfed725b262ccdaed882ee14cc1766f509bd7a43753d01db2a
+  review_handoff_sha256: 1bb1b5d35d9b6423ff98d82ed1fc3b9c6549724ef0b14446added7989a70595c
+  findings: [R08-HARNESS-001, R08-HARNESS-002]
+  correction_handoff: .orchestration/handoffs/PHASE-3-publication-execution-rework-01.md
+  correction_delivery: DELIVERED
+  preservation: UNCONFIRMED; blocked-check retry not authorized
+  r2_report_sha256: 2ec99d009bbf43dba04a086aaaa960d232eaf615a8574ef81bccb906c34b0d12
+  r2_handoff_sha256: cc1c8595fabb4f5148b967c96fe0f5da0f6b6852008c492bd6d6535dc93be301
+  r2_pm_check: Exact two saved hashes matched; no finding closure inferred
+  rereview_handoff: .orchestration/handoffs/REVIEW-ARCH-OCR-HARNESS-001-r2-01.md
+  rereview_delivery: DELIVERED
+  r2_review_report_sha256: d332c2e4224147936eeb1e2e814e961668fdd68ff1ddc27fa877840d364aed16
+  r2_review_handoff_sha256: 5daf70de96f41f3796d021f3dfa39583b810e6c80fbdf2ea959ac4fddc9ba1dd
+  current_findings:
+    R08-HARNESS-001: ACCEPTED_DESIGN_ONLY
+    R08-HARNESS-002: ACCEPTED_DESIGN_ONLY
+  retirement_handoff: .orchestration/handoffs/PHASE-3-publication-retirement-rework-01.md
+  retirement_delivery: DELIVERED
+  r3_report_sha256: 49c8ebfe0b2c2a7879c46047c18387d7232d364f700d30c8008e54716c8b032f
+  r3_handoff_sha256: c1b30426e103a571b9b6fe9af86cf651e65e1556389f05c4b7b9cdb6fe088f26
+  r3_pm_check: Exact r2+r3 report/handoff hashes matched; no finding closure inferred
+  r3_review_handoff: .orchestration/handoffs/REVIEW-ARCH-OCR-HARNESS-001-r3-01.md
+  r3_delivery: DELIVERED
+  final_review_report_sha256: 0bf6f7692554f1668be223428cbd606b99384477d40431295eb7f27c6f8df20c
+  final_review_handoff_sha256: c774f23688f69c90a00f0b3362020fcf2746d0dbefb74a2421690b2cd9f46297
+  pm_disposition: .orchestration/handoffs/PHASE-3-harness-design-disposition-01.md
+  next_gate: Prospective pure core20 implementation and independent static review
+
+harness_preservation_20260929:
+  status: PASS_USER_AUTHORIZED_SINGLE_READ_ONLY_CHECK
+  evidence: .orchestration/reports/PM-harness-preservation-20260929-01.md
+  entries: [25, 23, 11]
+  result: Three manifests and all59 listed size/hash pairs matched; overlaps not deduplicated
+  prior_failure: Preserved historical constrained-language failure; no security change
+
+publication_core20:
+  task_id: BACKEND-OCR-001
+  status: PARTIAL_CHECKPOINT_TOPOLOGY_HOLD
+  scope: UNAPPLIED pure codec/lifecycle sources and tests authored; independent static review
+  handoff: .orchestration/handoffs/PHASE-3-publication-core-implementation-01.md
+  delivery_status: DELIVERED
+  requested_model: gpt-6-astra/medium
+  actual_model: null
+  product_application_runtime: HOLD
+
+desktop_change_request:
+  id: CR-DESKTOP-001
+  status: PLANNING
+  user_requirement: Installable desktop program; startup updates from reviewed Git
+    release pipeline; no external browser required
+  priority: Supersedes web delivery requirement
+  architecture_task: ARCH-DESKTOP-001
+  handoff: .orchestration/handoffs/CR-DESKTOP-001-01.md
+  core20: Preserve active artifacts; assess reuse before further topology-bound expansion
+  web_only_expansion: HOLD
+  implementation: HOLD_PENDING_ARCH_REVIEW_PM
+  unknowns:
+  - UI toolkit
+  - target OS and initial scope
+  - local/remote/hybrid service and DB topology
+  - release branch/channel
+  - hosting
+  - signing/key custody
+  - authentication/distribution policy
+  old_acceptance: Historical only; no automatic desktop promotion
+  delivery_status: DELIVERED_02_03_04_05_06_WORK_07_08_09_NOTICE
+  execution_status: Delivery confirmed; completion not inferred
+
+desktop_github_clarification:
+  handoff: .orchestration/handoffs/CR-DESKTOP-001-github-02.md
+  source_repository: https://github.com/dldnjsdn98-wq/qa-visual-automation.git
+  observed_local_branch: main
+  release_branch: null
+  workflow: User pushes version updates to existing repository; CI builds verified artifacts for startup updater
+  version_marker: Pending tag versus version-file design; existing package versions0.1.0 are not release authority
+  local_ci: No .github/workflows in current checkout; remote CI/Release not inspected
+  actual_commit_push_deploy: NOT_AUTHORIZED
+  clarification_delivery: DELIVERED_02_03_04_05_06_08_09
+
+desktop_oss_direction:
+  handoff: .orchestration/handoffs/CR-DESKTOP-001-oss-03.md
+  policy: Prefer mature licensed components and reference designs; pin sources and assess security/compatibility/distribution obligations
+  installation_execution: NOT_AUTHORIZED
+  delivery_status: DELIVERED_02_03_04_05_06_08_09
+
+desktop_backend_impact_submission:
+  status: READY_FOR_ARCHITECT_INTEGRATION
+  report: .orchestration/reports/IMPACT-DESKTOP-BACKEND-001-03.md
+  sha256: 9e8c334168403effc9b78b1fa5e375b78b5149101767223b176d23e5fabed425
+  pm_check: Saved hash matched; owner impact findings attributed, not runtime validation
+  core20: Incomplete policy including missing _step; topology-specific transitions held; already-assigned pure wire subset checkpoint only
+  database: PostgreSQL semantics retained; SQLite swap not approved; single migration owner and compatible rollback required
+  oss: Exact upstream licensing/security/redistribution evidence OPEN
+
+core20_final_checkpoint:
+  status: PARTIAL_PURE_SUBSET_CHECKPOINT
+  manifest_sha256: 7f6c7cfaf79a11c19f2dbbed46695216aadfb5dd88a4d46a8c301057eabcdec3
+  pm_check: All16 size/hash entries matched; independent scoped static review read
+  wire: Generic primitives and32 authored tests; tests NOT_RUN
+  policy: Missing _step and transitions; INCOMPLETE_TOPOLOGY_HOLD
+  application: NOT_READY_FOR_APPLICATION
+  impact_latest_sha256: 64bed9e0ad8c0fc7f2c5bcae844f92219e97ca2939c81bfbe244649f6928b105
+  next: Architect desktop reuse disposition, no further core implementation/test activation
+
+desktop_ocr_oss_update:
+  report: .orchestration/reports/IMPACT-DESKTOP-OCR-001-05.md
+  sha256: b6446b5e61cb1c273fb1c9428ab9f60177fd56b5b38600f5103252478feb7977
+  evidence: Owner upstream candidate/source/license observations; PM saved hash matched
+  adoption: None; exact dependency/model redistribution and security closure pending
+
+desktop_architecture_submission:
+  status: ACCEPTED_PLANNING_ONLY
+  proposal_sha256: 426d540c0c4cb460fe45acad7a1df38ed94f4a36e06540cb056e9412f91cdbc6
+  handoff_sha256: d8e515adcdb1d5edddd82207b33073b10e211513d97f572c3e25c725a7613511
+  pm_check: Seven exact proposal/handoff/impact hashes matched
+  review_task: REVIEW-ARCH-DESKTOP-001
+  review_handoff: .orchestration/handoffs/REVIEW-ARCH-DESKTOP-001-01.md
+  delivery_status: DELIVERED
+  requested_model: gpt-6-astra/medium
+  actual_model: null
+  adoption_implementation: HOLD
+
+coordination_authorization_20260929:
+  status: EXPLICIT_USER_STANDING_AUTHORIZATION
+  scope: Existing project role assignments, follow-ups, reports, handoffs and coordination without repeated consent
+  rule: AGENTS.md
+  excluded: Scope expansion, independent gate bypass, remote push/deploy/security/data deletion/blocked retries
+  reviewer_checkpoint: Existing desktop review active on inspection; final output absent, no duplicate dispatch
+
+desktop_planning_final:
+  review_report_sha256: 65c8cae883be436354d70ba6a42fd32dc7ec6d7a632024da1c3d70409b9a5050
+  review_handoff_sha256: 4a6ddd52ce1f8ab704ca0c757bd60709f6e27e48f3265b3d3fa0b38901da5b95
+  status: ACCEPTED_PLANNING_ONLY
+  disposition: .orchestration/handoffs/CR-DESKTOP-001-planning-disposition-01.md
+  adoption: MINIMUM_LOCAL_WINDOWS_SCOPE_ADOPTED_CONTRACT_WORK_ONLY
+  next: Initial platform/topology and version-push interaction; then explicit PM scope and file claims
+  source_runtime: HOLD
+
+desktop_release_user_choice:
+  status: SELECTED_VERSION_FILE_PLUS_MATCHING_TAG_PUSH
+  source: Explicit user choice relayed20260929
+  handoff: .orchestration/handoffs/CR-DESKTOP-001-release-choice-04.md
+  repository: Existing GitHub origin
+  tag_prefix: null
+  release_branch: null
+  version_file_path: null
+  platform_cpu_topology: Windows initial; per-PC independent local; CPU and Windows version unconfirmed
+  actual_git_ci_deploy: NOT_AUTHORIZED
+  delivery_status: DELIVERED_02_03_04
+
+desktop_local_scope_adoption:
+  status: ADOPTED_MINIMUM_SCOPE_CONTRACTS_READY
+  handoff: .orchestration/handoffs/CR-DESKTOP-001-local-adoption-05.md
+  topology: Per-PC independent local PostgreSQL/API/OCR/upload; no initial shared service or synchronization
+  platform: Windows initial; CPU/minimum OS pending qualification inputs; bothOS OCR obligations retained
+  shell: Electron existing React conditional feasibility baseline; no dependency adoption/install
+  data: Persistent data separate from replaceable slots; no QA data/secrets to GitHub
+  release: User version-file plus matching tag push; literal branch/prefix/path/signing unresolved
+  implementation_runtime: HOLD_PENDING_CONCRETE_CONTRACT_REVIEW_AND_SCOPED_ACTIVATION
+  delivery_status: DELIVERED_02_03_04_05_06
+
+desktop_ocr_inventory_interim:
+  status: OWNER_SUPPORT_REPORT_RECEIVED_NOT_FINAL
+  source_thread: 01a0ed5d-9c56-7050-9505-f545f934e8d4
+  owner_task: FEAS-DESKTOP-OCR-PACKAGE-001
+  evidence_scope: Attributed read-only inventory; PM did not repeat runtime or artifact audit
+  historical_platforms: Win11 x64 and Debian13 x86-64/glibc2.41; not desktop target adoption
+  hard_containment: Windows OS enforcement unproved by peak-RSS threshold evidence
+  redistribution: Exact bundled native dependencies and model rights UNKNOWN/unapproved
+  desktop_validation: NOT_RUN
+  next: Role05 final pinned feasibility report integrates source/version/profile identities and limits
+
+desktop_ocr_adversarial_interim:
+  source_thread: 01a0ed5d-9d70-71d1-aa85-3a2b27805ff1
+  status: ATTRIBUTED_STATIC_SUPPORT_NOT_FINAL_ACCEPTANCE
+  owner_task: FEAS-DESKTOP-OCR-PACKAGE-001
+  findings:
+  - Parent deadline, Windows Job and Linux cgroup accounting are distinct; no uniform kernel time/RSS or observed one-thread proof
+  - Existing DB job fencing is not release/update-generation fencing
+  - Frozen-child layout and network-disabled installed clean-machine proof absent
+  - Jobs freeze profile but lack release-slot-runtime-model routing; retaining admission alone does not retain runnable old payload
+  - OCR-aware update/rollback coordinator and reference-aware asset retirement not implemented
+  next: Owner05 pin evidence and integrate with02/03/04 contracts; no product change or execution activated
+  validation: All proposed desktop tests NOT_RUN
+
+desktop_contract_intake_20260929:
+  handoff: .orchestration/handoffs/CR-DESKTOP-001-input-checkpoint-06.md
+  status: SAVED_CHANGES_REQUESTED_AUTHOR_REWORK_DELIVERED
+  contract_sha256: d5118ef730d98663db8d72e804dcee5f4e62cc9577410ea6e25536c55cbf853b
+  architect_handoff_sha256: 0b5583cee624bdfb21f0422ad6e397d382789d351958fa0920e05ca35843c05e
+  local_sha256: 9a81fe32cc6592eabd16618620f9ac9f0a73c5aabc6712f7f176bdedcaa91972
+  shell_sha256: 8489f1f5ef182bb160e735c135448397f9482a16854064a1e1f9edad4018b312
+  shell_addendum_sha256: d5a45731b9980bd89b23a794f2949e1755e514af6f0ba5d5a6539f466cdd96a7
+  ocr_sha256: 15efba036c120858df66ab0b402126e6ce8c835ca7a46d74bc369c9137a30d80
+  queue_sha256: 166a5c9c4e3c152136c910da8652e07f98f628f5415a14f988616192eb927025
+  pm_check: Saved input hashes match owner submissions; read-only inspection, not runtime verification
+  delivery: Queue input delivered to02/03; all four final input pins and shell addendum delivered to02
+  review: Usage-limit failed turn; complete saved CHANGES_REQUESTED artifacts matched; exact corrected package required
+  implementation: HOLD; current source cannot satisfy desktop authentication/update/packaging contract
+  tests: NOT_RUN
+
+model_policy_20260930:
+  source: Explicit user replacement confirmed in coordinator read_thread
+  common_rule: AGENTS.md
+  assignment_record: .orchestration/TASKS.yaml
+  model: gpt-6.1-sol
+  reasoning_by_difficulty: {highest: xhigh, high: high, medium: medium, low: low}
+  historical_model_records: Preserved
+  actual_model: unverified
+  delivery: Policy notice delivered02/03/04/05/06; dormant roles read common rule on next activation
+  reviewer_notice: No resume sent while usage-limit failed and corrected entry evidence absent
+
+desktop_contract_rework_20260930:
+  handoff: .orchestration/handoffs/CR-DESKTOP-001-response-budget-rework-07.md
+  finding: R08-DESKTOP-CONTRACT-001
+  severity: P2
+  saved_review_result: CHANGES_REQUESTED
+  reviewer_execution: FAILED_USAGE_LIMIT; not completed acceptance
+  review_report_sha256: d64642a7b9009fa8d018226a9894414953b54cd9d5bc51b5ee4d2a73cf7cc78f
+  review_handoff_sha256: c44776e5a96e453c207d6b3c9d5b0ab262a2ec9b5dbeeee4890a5f437ff99cf2
+  author_task: ARCH-DESKTOP-CONTRACT-001
+  author_delivery: DELIVERED existing02 gpt-6.1-sol/high
+  author_execution: R2 final author documents submitted and13 package hashes verified; no independent acceptance
+  scope: Versioned complete r2 documents only; non-paginated JSON and aggregate buffering/compatibility closure
+  next: Exact r2 package -> PM check -> scoped independent08 reconsideration
+  failure_rule: If same usage-limit recurs, hold without repeated invocation or bypass
+  acceptance: Desktop/P3 AC NOT_RUN; Phase3 IN_PROGRESS; prior Phase1/2 acceptance preserved
+
+desktop_contract_r2_review_20260930:
+  contract: docs/architecture/desktop-local-contract-r2.md
+  contract_sha256: 81255ea38e5ec639bbe4b66299be01d5881393056fb5203d305cb6fef001e494
+  handoff_sha256: 4310f65cc313df7ace6490764563081549aaac49ee33897e914246f2d5f984b6
+  pm_check: 13 named hashes matched;12 sections complete;8 reviewed safety sections identical
+  activation: .orchestration/handoffs/REVIEW-DESKTOP-CONTRACT-001-r2-01.md
+  delivery: DELIVERED to existing08 gpt-6.1-sol/high
+  execution: Turn01a0f26b-f72c-7d42-9ebc-02bcc2fa7e8d COMPLETED_NO_ERROR; saved final report/handoff matched
+  actual_model: unverified
+  review_result: CHANGES_REQUESTED_EXACT_R2_DESIGN
+  accepted_finding: R08-DESKTOP-CONTRACT-001
+  open_finding: R08-DESKTOP-CONTRACT-002
+  report_sha256: 384a2547c9c40e83d131e97bb3e5e3bda1d3495a251f015f80ed087776b583c9
+  reviewer_handoff_sha256: af278782e006b157df5abf7c9e4b0afdfc76775bacd1a0593f08193b1dedb167
+  failure_policy: One revised-package resume; recurring usage-limit stops without repeated invocation/bypass
+  implementation_acceptance: HOLD; all desktop/P3 AC NOT_RUN
+
+desktop_contract_r3_rework_20260930:
+  handoff: .orchestration/handoffs/CR-DESKTOP-001-verification-page-rework-08.md
+  task: ARCH-DESKTOP-CONTRACT-001
+  finding: R08-DESKTOP-CONTRACT-002
+  disposition: Consequential50-row/four-text/8MiB incompatibility; accepted001 retained
+  delivery: DELIVERED existing02 gpt-6.1-sol/medium
+  execution: Complete r3 author submission verified; not independent002 closure
+  difficulty: Medium bounded arithmetic and existing pagination; preserve global ledger
+  actual_model: unverified
+  source_check: VerificationItem schema hash957b8950 matched; route accepts Pagination limit/offset
+  next: Exact complete r3 -> PM delta/hash check -> existing08 scoped002 reconsideration
+  review: R3 exact scoped002 reconsideration delivered and observed IN_PROGRESS;001 retained
+  implementation_acceptance: HOLD; Phase3 IN_PROGRESS; desktop/P3 AC NOT_RUN
+
+desktop_contract_r3_review_20260930:
+  contract_sha256: 2b4ee1f81fc877d074903ccbfea05afef164ea6e2e007031ef2023a78be2e0e3
+  author_handoff_sha256: 488afb25261e56bb128cb8d923eab38f8967a0d7c4ad10c827bc0d6b5da30503
+  pm_check: 18 exact pins passed;12 complete sections/10 unchanged;001 only002 exception references differ
+  activation: .orchestration/handoffs/REVIEW-DESKTOP-CONTRACT-001-r3-01.md
+  delivery: DELIVERED existing08 gpt-6.1-sol/medium
+  execution: Turn01a0f28b-7288-7571-be9c-55d680e0c903 COMPLETED_NO_ERROR; exact saved final matched
+  actual_model: unverified
+  review_result: ACCEPTED_EXACT_COMPLETE_R3_DESIGN_ONLY
+  finding: Both001/002 design-closed; qualification gates retained
+  report_sha256: ebd4b96fe9c6b2a1d2791042a6e94493779dfeafc1685f26f2d3efd9265b6649
+  reviewer_handoff_sha256: cbccf033efea2fe6ecd0c891fa70af3630800f877bc2fcafe8ff8f64aa14266e
+  acceptance: All desktop/P3 AC NOT_RUN; no implementation/phase acceptance
+
+desktop_contract_final_disposition_20260930:
+  handoff: .orchestration/handoffs/CR-DESKTOP-001-contract-disposition-09.md
+  adopted: Exact r3 normative design requirements; not product/runtime qualification
+  completed_tasks: ARCH-DESKTOP-CONTRACT-001,REVIEW-DESKTOP-CONTRACT-001 and four exact incorporated owner input notes
+  erratum: Reason enum25 chars;escaped enum312/detailed metadata3120;unchanged4096 reservation;accepted bytes preserved
+  phase: Phase3 IN_PROGRESS;Phase1/2 retained
+  next: PROOF-DESKTOP-EXPORT-001 StageB isolated existing-tool proof;StagesC..G remain gated
+
+desktop_export_proof_dispatch_20260930:
+  task: PROOF-DESKTOP-EXPORT-001
+  owner: '04'
+  requested_model: gpt-6.1-sol/medium
+  actual_model: unverified
+  delivery: DELIVERED existing04
+  execution: Turn01a0f298-f182-7d83-9fd7-ff99d9351337 COMPLETED_NO_ERROR;blocked entry,no copy/compiler/export
+  scope: Physical isolated UI/dependency copies;config-only typecheck/export;no installs/services or original-tree writes
+  entry: Existing tool/lock and safe copy separation preflight;no shared node_modules junction
+  review: REVIEW-DESKTOP-EXPORT-001 BLOCKED exact proof output and PM activation
+  acceptance: All desktop/P3 AC NOT_RUN;successful build alone not installed-app acceptance
+
+desktop_export_entry_disposition_20260930:
+  handoff: .orchestration/handoffs/CR-DESKTOP-001-export-pin-copy-disposition-10.md
+  preflight_report_sha256: fcb16ef81fad2c8a2271b1b570573cf7e24d6acc81e904e13b07761953672cf7
+  preflight_handoff_sha256: 8c57a0a3d8dbe5f332d9fedb94ab16d63d8212ca2bb168f2a62e213d27f5b881
+  evidence_manifest_sha256: 05acfa50337bd1e2ecb2f126104b438cb310704fe2edd7c0609e7cc83be8acb2
+  pm_check: 11 named evidence file size/hash/resolved-path checks passed;not full dependency closure
+  proof_status: BLOCKED_COPY_TYPECHECK_EXPORT_NOT_RUN
+  existing_proof_pin: frontend/node_modules/.pnpm/lock.yaml
+  proof_pin_sha256: 3ead58a377d1728351dc23bde6bcc6c64c666de020cf213c69c2ec08b2701d18
+  modules_metadata_sha256: 41f81f64cf5dc35d28f28f9f126a0afce116bb357e4a5756192107c3f3ee6653
+  selection: Existing virtual-store lock and exact content manifest authoritative for exploratory proof only
+  product_lock: Existing npm-lock mismatch retained;not rewritten or adopted as release policy
+  next_task: PLAN-DESKTOP-DEPENDENCY-COPY-001 existing04 gpt-6.1-sol/high DELIVERED
+  plan_execution: Fresh turn01a0f2a9-cbfb-7742-9f90-b2971b5fdb15 IN_PROGRESS observed
+  actual_model: unverified
+  review: Copy-plan review blocked exact plan/PM activation;full export review still blocked output
+  prohibited_now: No copy/compiler/install/runtime/package-import/shared-write/link creation
+  failure_classification: Environment topology/reproducibility issue;not model inadequacy or permission rejection
+
+desktop_copy_plan_intake_20260930:
+  report_sha256: 17107a2cf82402cc1bb662aa9482cf2281dd3b084f8893432e8266db1f4505af
+  handoff_sha256: c084f0abe08a5c4973f9f252080f9ad739c37e4a15b97b6db0d4474bdf6160b1
+  manifest_sha256: 62af2ef98e8dc800250891fdd1662e30f5aca994a4c51bcc88c1b953c1dca976
+  pm_check: All16 named evidence file size/hash/resolved paths match;not full graph/resolver qualification
+  author_outcome: Nested candidate NO-GO21 shared-instance splits plus4 optimistic path conflicts;general alternative UNKNOWN
+  proof: BLOCKED;no copy/build/export or source writes
+  independent_review: REVIEW-DESKTOP-DEPENDENCY-COPY-001 delivered existing08 gpt-6.1-sol/high
+  review_execution: Turn01a0f2c6-36c4-7b11-98bd-52ef8ca6a290 IN_PROGRESS observed
+  alternative_proposal: ARCH-DESKTOP-PROOF-ISOLATION-001 delivered existing02 gpt-6.1-sol/high
+  alternative_execution: Turn01a0f2c6-37c1-7990-9893-69f39bfdc884 IN_PROGRESS observed
+  separation: 08 evaluates saved rejected plan;02 considers distinct saved-graph-based alternative,not duplicate collection
+  actual_models: unverified
+  constraint: Current no-link/no-shared-write rules unchanged;clone-internal alias proposal UNADOPTED and not executable
+  next: Exact independent plan verdict and exact alternative proposal ->PM scope comparison ->independent alternative review before any fixture constraint disposition
+  acceptance: All desktop/P3 AC NOT_RUN;accepted001/002 and prior Phase1/2 preserved
+
+coordination_resume_checkpoint_20261001:
+  source: Existing coordinator in-scope resume notice;no PM duplicate dispatch
+  plan_input_check: Existing17107a2c report/c084f0ab handoff still match
+  reviewer_task: REVIEW-DESKTOP-DEPENDENCY-COPY-001
+  reviewer_turn: 01a0f75f-768a-7ab2-8561-a947376bf8ea
+  reviewer_execution: IN_PROGRESS observed;own agent resume marker,not final review
+  architect_task: ARCH-DESKTOP-PROOF-ISOLATION-001
+  architect_turn: 01a0f75f-7a1f-7913-90a2-c45f0ab8c3fd
+  architect_execution: IN_PROGRESS observed;partial reasoning/documents preserved
+  architect_operation_hold: PowerShell custom-object creation blocked;no retry/alternate-runtime reconstruction
+  outputs: Four exact pending output paths absent at initial PM check;no final package yet
+  requested_models: gpt-6.1-sol/high per coordinator;actual models unverified
+  actions: Read status/input hashes;record current execution and gates;no new messages/agent/collector/runtime
+  next: Saved08 review matched CHANGES_REQUESTED;04 scoped document rework activated;await02 exact alternative before distinct review
+  constraints: No-link conditions UNADOPTED_CHANGE;copy/build/export blocked;all desktop/P3 AC NOT_RUN
+
+desktop_copy_review_disposition_20261001:
+  review: REVIEW-DESKTOP-DEPENDENCY-COPY-001
+  result: CHANGES_REQUESTED
+  report_sha256: d21af1107c0ffc7e1ec6911e9eaf73fd93cfe50639c1b4ea516638002008db77
+  handoff_sha256: 7c7eef4e4b1c7d5397c73bb63663c71d42958846fc6f775c579cb2d4dfc26328
+  findings: Source nlink distribution/per-file baseline;56 observed and1 unobserved optional snapshot skip
+  next_owner: '04'
+  next_task: PLAN-DESKTOP-DEPENDENCY-COPY-001 same ID,narrow r2 document correction
+  assignment: gpt-6.1-sol/medium;actual unverified;DELIVERED existing04
+  execution: Owner04 exact r2 document outputs saved and PM pins matched;READY_FOR_REVIEW,not plan acceptance
+  handoff: .orchestration/handoffs/PLAN-DESKTOP-DEPENDENCY-COPY-001-rework-r2-01.md
+  parallel: Existing02 alternative remains IN_PROGRESS;no duplicate assignment
+  held: Rejected candidate NO-GO;general alternative UNKNOWN;all copy/runtime/AC gates retained
+
+desktop_copy_r2_review_activation_20261001:
+  owner_task: PLAN-DESKTOP-DEPENDENCY-COPY-001
+  owner_status: READY_FOR_REVIEW
+  report_sha256: 4919bb885fc0f661433fe7c3c19c68e053593b19e4ad3230b29d77c66a2aa5c9
+  ledger_sha256: 6f246fe1e0fde827823386d85d3a905fa35c902516bfd6b4f871a1debebb8c69
+  handoff_sha256: 325f90f7bb45f2012c98bdd193d941bcf31bedd900ecb69bd351288fed5ee24c
+  pm_check: Ten exact pins and16 saved evidence size/hash/confined-path checks PASS;no original dependency scan
+  reviewer_task: REVIEW-DESKTOP-DEPENDENCY-COPY-001 same ID,existing08
+  handoff: .orchestration/handoffs/REVIEW-DESKTOP-DEPENDENCY-COPY-001-r2-01.md
+  assignment: Medium gpt-6.1-sol/medium;actual unverified;DELIVERED existing08
+  execution: IN_PROGRESS observed turn01a0f779-efe6-78a3-90b1-3c871d4144a1;not complete
+  scope: Only001/002 correction coverage and evidence attribution;alternative design excluded
+  gates: Findings remain OPEN;copy/build/export BLOCKED;all desktop/P3 AC NOT_RUN
+  parallel02_checkpoint: Report observed4f620219...;handoff absent at check and turn still IN_PROGRESS;not final submitted or independently reviewed
+
+update_recovery_checkpoint_20261001:
+  human_source: Coordinator message01a0f77e-ee2b-7101-ba6e-80171e3b7550 verified by PM read_thread
+  action: Existing coordinator resumed02 high and08 medium;PM did not duplicate dispatch
+  reviewer_turn: 01a0f77f-be7e-7272-904a-fc63b34e6996 IN_PROGRESS observed
+  architect_turn: 01a0f77f-bdcf-7582-aa6a-c8278bd5b472;final exact02 author submission received after intake
+  alternative_report_sha256: 4f620219fe35295b9be471ad272fc925c0e5ec943828505fe68dc1b56f5cb702
+  alternative_handoff_sha256: 3e5ce545c4f2c86e3b1f0139e5618b25884c3187da4d520032eb0aba7e2b7afe
+  intake: Exact complete saved alternative plus14 named inputs matched;READY_FOR_REVIEW,UNADOPTED
+  separate_review: REVIEW-DESKTOP-PROOF-ISOLATION-001 DELIVERED and IN_PROGRESS after exact r2 completion/idle08 observed
+  conditions: Current no-link unchanged;copy/build/export NOT_RUN;all desktop/P3 AC NOT_RUN
+
+desktop_copy_r2_final_disposition_20261001:
+  result: ACCEPTED_EXACT_CORRECTED_BLOCKED_PLAN_ONLY
+  report_sha256: a4afafd84278f2b8f9729f96f7601e4a485ae7d6e186873c7e7380b54609d2b1
+  handoff_sha256: b4a934f11e6221770b2cc44abdbb50d268e5e923c9848b7f4d8ca617834c9cc3
+  pm_check: Complete final report/handoff and exact hashes matched;current08 turn completed/no error/idle observed
+  findings: Both001/002 CLOSED_DOCUMENT_CORRECTION_ONLY
+  task_completion: PLAN-DESKTOP-DEPENDENCY-COPY-001 and its exact r2 REVIEW DONE;original CHANGES_REQUESTED history retained
+  not_closed: Unknown sharp lookup,valid placement,resolver/Windows handle/ACL/native/write-confinement and actual copy/export gates
+  next: Existing08 high gpt-6.1-sol/high separate alternative proposal review;actual unverified
+
+desktop_isolation_review_dispatch_20261001:
+  task: REVIEW-DESKTOP-PROOF-ISOLATION-001
+  owner: 08
+  handoff: .orchestration/handoffs/REVIEW-DESKTOP-PROOF-ISOLATION-001-01.md
+  requested_model: gpt-6.1-sol
+  requested_reasoning_effort: high
+  actual_model: unverified
+  delivery: DELIVERED existing08;no new chat
+  observed_turn: 01a0f786-a109-73e0-bd69-ba075b085c72
+  execution: COMPLETED_NO_ERROR;exact final design-only acceptance matched
+  activation: Completed exact r2 and idle reviewer;new distinct alternative question only
+  held: Current no-link unchanged;no copy/build/runtime/security action;all desktop/P3 NOT_RUN
+
+desktop_isolation_design_disposition_20261001:
+  result: ACCEPTED_EXACT_PROPOSAL_AND_EXPLICIT_GATES_ONLY
+  report_sha256: 442cbbf79f3f2d9548f22e3bad36a9225b14f9c3025b0b40e680c3cfe1187105
+  handoff_sha256: 04be7676e05380bcf27135568bf241fe52a8067bdb7bd9840048ee12c6f76611
+  required_findings: []
+  pm_check: Complete saved final review and6 package hashes matched;completed08 turn/idle confirmed
+  fixture_choice: DEFER_JUNCTION_ADOPTION_PENDING_ADMISSIBLE_CAPABILITY_AND_MANIFEST_PACKAGES;current no-link retained
+  next: Parallel03 capability/admissibility package and04 prospective static manifest package;review before native probes or fixture actions
+  handoff: .orchestration/handoffs/PM-desktop-isolation-preparation-disposition-20261001-01.md
+  model_requests: Each preparation high gpt-6.1-sol/high;actual unverified
+  delivery: Both existing03/04 messages succeeded;no new chat
+  execution03: IN_PROGRESS observed turn01a0f79c-121d-7c80-b230-aa9155b0f6a6
+  execution04: IN_PROGRESS observed turn01a0f79c-1446-7423-ae72-c86d881d1494
+  diagnostic: Initial broad discovery exit1;03 OWNER_REPORTED Access denied os5 on unrelated protected historical temp dirs,no retry or prep blocker;04 cause pending,direct inputs available
+  held: PROOF-DESKTOP-EXPORT-001 BLOCKED;copy/compiler/runtime NOT_RUN;Phase3 IN_PROGRESS and12 desktop/P3 NOT_RUN

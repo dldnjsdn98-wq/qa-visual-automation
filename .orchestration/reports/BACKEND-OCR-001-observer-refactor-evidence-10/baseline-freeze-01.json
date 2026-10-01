@@ -1,0 +1,7 @@
+{
+  "frozen09_manifest_sha256": "3661f1ab6540cf26fe65cdff5eafa6953ee647353c57a1121b8641c33b6c3bb0",
+  "frozen09_artifacts_verified": 32,
+  "actual_draft_sha256": "66ee202f0843064138f87456d54002062ad6fa752d4e9e755c1d603a00dcc85b",
+  "helper_exists": false,
+  "scope": "hash/read only; product and runtime HOLD"
+}

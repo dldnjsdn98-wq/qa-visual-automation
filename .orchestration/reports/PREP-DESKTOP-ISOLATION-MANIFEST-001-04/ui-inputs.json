@@ -1,0 +1,436 @@
+{
+  "status": "NOT_MATERIALIZED",
+  "scope": "21 explicitly tracked frontend files only",
+  "excluded": [
+    ".env*",
+    "node_modules",
+    "existing .next/types",
+    "tsconfig.tsbuildinfo",
+    "public (not in tracked list)",
+    "Dockerfile",
+    ".dockerignore",
+    "README.md"
+  ],
+  "trackedListCommand": "git ls-files frontend",
+  "inputs": [
+    {
+      "source": "frontend/app/globals.css",
+      "destinationSuffix": "app/globals.css",
+      "size": 8027,
+      "sha256": "4a9f5dc22b65a12f8a8465cce9818032c2b98ee63f6099f9359a76a21211fad8",
+      "identity": {
+        "dev": "1923695939",
+        "ino": "1407374884106494",
+        "nlink": "1",
+        "mode": "33206",
+        "size": "8027",
+        "mtimeNs": "1790306009212672900",
+        "ctimeNs": "1790306009212672900",
+        "birthtimeNs": "1788571399973524500"
+      },
+      "aclBaseline": "UNKNOWN",
+      "copyIntent": "PROSPECTIVE"
+    },
+    {
+      "source": "frontend/app/layout.tsx",
+      "destinationSuffix": "app/layout.tsx",
+      "size": 345,
+      "sha256": "ca9d6259d656b39a6ce1048959ce7b2835df987f3f9e2d5e686d25370e16d9e3",
+      "identity": {
+        "dev": "1923695939",
+        "ino": "1407374884106495",
+        "nlink": "1",
+        "mode": "33206",
+        "size": "345",
+        "mtimeNs": "1788571398282207700",
+        "ctimeNs": "1788701363615951100",
+        "birthtimeNs": "1788571398282207700"
+      },
+      "aclBaseline": "UNKNOWN",
+      "copyIntent": "PROSPECTIVE"
+    },
+    {
+      "source": "frontend/app/page.tsx",
+      "destinationSuffix": "app/page.tsx",
+      "size": 106,
+      "sha256": "15f0c0cc6de2329220d710ae455a4a6ce0e15262a2359fe6cf54489baddc9cfb",
+      "identity": {
+        "dev": "1923695939",
+        "ino": "1407374884106496",
+        "nlink": "1",
+        "mode": "33206",
+        "size": "106",
+        "mtimeNs": "1788702868743689700",
+        "ctimeNs": "1788702868743689700",
+        "birthtimeNs": "1788571399119533500"
+      },
+      "aclBaseline": "UNKNOWN",
+      "copyIntent": "PROSPECTIVE"
+    },
+    {
+      "source": "frontend/components/catalog.tsx",
+      "destinationSuffix": "components/catalog.tsx",
+      "size": 9304,
+      "sha256": "4244738643e78aa74a119770c8eeffcd31edf661d8cb2b2c929cddf8c14020bc",
+      "identity": {
+        "dev": "1923695939",
+        "ino": "1407374884106498",
+        "nlink": "1",
+        "mode": "33206",
+        "size": "9304",
+        "mtimeNs": "1788701531844557200",
+        "ctimeNs": "1788701534760704500",
+        "birthtimeNs": "1788701531844557200"
+      },
+      "aclBaseline": "UNKNOWN",
+      "copyIntent": "PROSPECTIVE"
+    },
+    {
+      "source": "frontend/components/common.tsx",
+      "destinationSuffix": "components/common.tsx",
+      "size": 6098,
+      "sha256": "c92d73a68150297da8e74b10358f6887eb00bc839a44178d911d3aa1c4de4d16",
+      "identity": {
+        "dev": "1923695939",
+        "ino": "1407374884106499",
+        "nlink": "1",
+        "mode": "33206",
+        "size": "6098",
+        "mtimeNs": "1788789982756579900",
+        "ctimeNs": "1788789982756579900",
+        "birthtimeNs": "1788701529822137000"
+      },
+      "aclBaseline": "UNKNOWN",
+      "copyIntent": "PROSPECTIVE"
+    },
+    {
+      "source": "frontend/components/screenshots.tsx",
+      "destinationSuffix": "components/screenshots.tsx",
+      "size": 27894,
+      "sha256": "2f0dcddbf0be66eb8394219bee0a666d7727dacbf0b388f54f413dea41f203d4",
+      "identity": {
+        "dev": "1923695939",
+        "ino": "3377699721090945",
+        "nlink": "1",
+        "mode": "33206",
+        "size": "27894",
+        "mtimeNs": "1790306524665851600",
+        "ctimeNs": "1790306524665851600",
+        "birthtimeNs": "1788702724695702900"
+      },
+      "aclBaseline": "UNKNOWN",
+      "copyIntent": "PROSPECTIVE"
+    },
+    {
+      "source": "frontend/components/strings.tsx",
+      "destinationSuffix": "components/strings.tsx",
+      "size": 8578,
+      "sha256": "7eb5e71719d4ed101f85c4ae47f458e5b73538e3d8feeb7cc18addccbebad12a",
+      "identity": {
+        "dev": "1923695939",
+        "ino": "1407374884106500",
+        "nlink": "1",
+        "mode": "33206",
+        "size": "8578",
+        "mtimeNs": "1788701613016591900",
+        "ctimeNs": "1788701614283715800",
+        "birthtimeNs": "1788701613016591900"
+      },
+      "aclBaseline": "UNKNOWN",
+      "copyIntent": "PROSPECTIVE"
+    },
+    {
+      "source": "frontend/components/workspace.tsx",
+      "destinationSuffix": "components/workspace.tsx",
+      "size": 6841,
+      "sha256": "19f48b3aeb0c3197548060242f1e408370428044445f2845fdc88b4aa9be3413",
+      "identity": {
+        "dev": "1923695939",
+        "ino": "1407374884256323",
+        "nlink": "1",
+        "mode": "33206",
+        "size": "6841",
+        "mtimeNs": "1790305803209530800",
+        "ctimeNs": "1790305803209530800",
+        "birthtimeNs": "1788702868742689300"
+      },
+      "aclBaseline": "UNKNOWN",
+      "copyIntent": "PROSPECTIVE"
+    },
+    {
+      "source": "frontend/lib/api.ts",
+      "destinationSuffix": "lib/api.ts",
+      "size": 11838,
+      "sha256": "d6ef85996af23b93736d4fbfd09117ef24a6e3f2011edfbe17a80d65b0d356e5",
+      "identity": {
+        "dev": "1923695939",
+        "ino": "1407374884106502",
+        "nlink": "1",
+        "mode": "33206",
+        "size": "11838",
+        "mtimeNs": "1790306145532906400",
+        "ctimeNs": "1790306145532906400",
+        "birthtimeNs": "1788701345767329700"
+      },
+      "aclBaseline": "UNKNOWN",
+      "copyIntent": "PROSPECTIVE"
+    },
+    {
+      "source": "frontend/lib/navigation.ts",
+      "destinationSuffix": "lib/navigation.ts",
+      "size": 2269,
+      "sha256": "0d61220c5919007f218ac9d2200c6009aaa1f119370e9e14e2ef591b9e2c345c",
+      "identity": {
+        "dev": "1923695939",
+        "ino": "1407374884106503",
+        "nlink": "1",
+        "mode": "33206",
+        "size": "2269",
+        "mtimeNs": "1790305803208532100",
+        "ctimeNs": "1790305803208532100",
+        "birthtimeNs": "1788701530814288500"
+      },
+      "aclBaseline": "UNKNOWN",
+      "copyIntent": "PROSPECTIVE"
+    },
+    {
+      "source": "frontend/lib/types.ts",
+      "destinationSuffix": "lib/types.ts",
+      "size": 9859,
+      "sha256": "9b2168f035a08edaacb82dd6c47b1127eadac565249b4cbc08735b5bcc052757",
+      "identity": {
+        "dev": "1923695939",
+        "ino": "1407374884106504",
+        "nlink": "1",
+        "mode": "33206",
+        "size": "9859",
+        "mtimeNs": "1790306058609330400",
+        "ctimeNs": "1790306058609330400",
+        "birthtimeNs": "1788701344862630000"
+      },
+      "aclBaseline": "UNKNOWN",
+      "copyIntent": "PROSPECTIVE"
+    },
+    {
+      "source": "frontend/next-env.d.ts",
+      "destinationSuffix": "next-env.d.ts",
+      "size": 288,
+      "sha256": "1862ac4bbbc5192d4bf562161df66ea547ed3e67173100656ab606ae9797db2b",
+      "identity": {
+        "dev": "1923695939",
+        "ino": "1407374884106487",
+        "nlink": "1",
+        "mode": "33206",
+        "size": "288",
+        "mtimeNs": "1788571703789601100",
+        "ctimeNs": "1788701363617951400",
+        "birthtimeNs": "1788571395829106600"
+      },
+      "aclBaseline": "UNKNOWN",
+      "copyIntent": "PROSPECTIVE",
+      "text": "/// <reference types=\"next\" />\n/// <reference types=\"next/image-types/global\" />\nimport \"./.next/types/routes.d.ts\";\nimport \"./.next/types/root-params.d.ts\";\n\n// NOTE: This file should not be edited\n// see https://nextjs.org/docs/app/api-reference/config/typescript for more information.\n"
+    },
+    {
+      "source": "frontend/next.config.ts",
+      "destinationSuffix": "next.config.ts",
+      "size": 125,
+      "sha256": "0ea67e34956658f5876fe97a6b92bafb2896a2a92105c87a019936545ba9e66d",
+      "identity": {
+        "dev": "1923695939",
+        "ino": "1407374884106488",
+        "nlink": "1",
+        "mode": "33206",
+        "size": "125",
+        "mtimeNs": "1788571396760531000",
+        "ctimeNs": "1788701363617951400",
+        "birthtimeNs": "1788571396759533700"
+      },
+      "aclBaseline": "UNKNOWN",
+      "copyIntent": "PROSPECTIVE",
+      "text": "import type { NextConfig } from \"next\";\nconst nextConfig: NextConfig = { output: \"standalone\" };\nexport default nextConfig;\n\n"
+    },
+    {
+      "source": "frontend/package-lock.json",
+      "destinationSuffix": "package-lock.json",
+      "size": 98458,
+      "sha256": "052ff56ee2fdf803215cb0b7d347d76535f44c71b9a57aad509ed6ee70eb6d77",
+      "identity": {
+        "dev": "1923695939",
+        "ino": "1407374884106489",
+        "nlink": "1",
+        "mode": "33206",
+        "size": "98458",
+        "mtimeNs": "1788702717405831600",
+        "ctimeNs": "1788702717405831600",
+        "birthtimeNs": "1788571490764353800"
+      },
+      "aclBaseline": "UNKNOWN",
+      "copyIntent": "HISTORICAL_NONAUTHORITATIVE_ONLY"
+    },
+    {
+      "source": "frontend/package.json",
+      "destinationSuffix": "package.json",
+      "size": 793,
+      "sha256": "d0fc3711f372c21581a66757133f2171f34c05d5f6331f1b39db0a17956198bd",
+      "identity": {
+        "dev": "1923695939",
+        "ino": "1407374884106490",
+        "nlink": "1",
+        "mode": "33206",
+        "size": "793",
+        "mtimeNs": "1788774537166432500",
+        "ctimeNs": "1788774537166432500",
+        "birthtimeNs": "1788571394080638300"
+      },
+      "aclBaseline": "UNKNOWN",
+      "copyIntent": "PROSPECTIVE",
+      "text": "{\n  \"name\": \"qa-visual-automation-web\",\n  \"version\": \"0.1.0\",\n  \"private\": true,\n  \"scripts\": {\n    \"dev\": \"next dev --hostname 0.0.0.0 --port 3001\",\n    \"build\": \"next build --webpack\",\n    \"start\": \"next start --hostname 0.0.0.0 --port 3001\",\n    \"typecheck\": \"tsc --noEmit\",\n    \"test\": \"vitest run\",\n    \"test:integration\": \"vitest run tests/integration\"\n  },\n  \"dependencies\": {\n    \"next\": \"^16.1.0\",\n    \"react\": \"^19.2.0\",\n    \"react-dom\": \"^19.2.0\"\n  },\n  \"devDependencies\": {\n    \"@testing-library/jest-dom\": \"^7.0.1\",\n    \"@testing-library/react\": \"^16.3.3\",\n    \"@testing-library/user-event\": \"^14.6.7\",\n    \"@types/node\": \"^24.0.0\",\n    \"@types/react\": \"^19.2.0\",\n    \"@types/react-dom\": \"^19.2.0\",\n    \"jsdom\": \"^30.0.1\",\n    \"typescript\": \"^5.9.0\",\n    \"vitest\": \"^5.0.0\"\n  }\n}\n"
+    },
+    {
+      "source": "frontend/tests/api.test.ts",
+      "destinationSuffix": "tests/api.test.ts",
+      "size": 13372,
+      "sha256": "13950786ee324f9dc18d998d6dc97ba8c27273363b17838aace9bfb2f0842199",
+      "identity": {
+        "dev": "1923695939",
+        "ino": "4222124651333401",
+        "nlink": "1",
+        "mode": "33206",
+        "size": "13372",
+        "mtimeNs": "1790306208381638700",
+        "ctimeNs": "1790306208381638700",
+        "birthtimeNs": "1788774193432632400"
+      },
+      "aclBaseline": "UNKNOWN",
+      "copyIntent": "PROSPECTIVE"
+    },
+    {
+      "source": "frontend/tests/components.test.tsx",
+      "destinationSuffix": "tests/components.test.tsx",
+      "size": 21077,
+      "sha256": "6ff19229ebf3c8ee0b036afeca4a1b8fbd3ce78ec30e606cf0b6906268a727db",
+      "identity": {
+        "dev": "1923695939",
+        "ino": "1125899907522382",
+        "nlink": "1",
+        "mode": "33206",
+        "size": "21077",
+        "mtimeNs": "1790306584898058200",
+        "ctimeNs": "1790306584898058200",
+        "birthtimeNs": "1788774308416115200"
+      },
+      "aclBaseline": "UNKNOWN",
+      "copyIntent": "PROSPECTIVE"
+    },
+    {
+      "source": "frontend/tests/integration/contract.test.ts",
+      "destinationSuffix": "tests/integration/contract.test.ts",
+      "size": 11424,
+      "sha256": "72d9cf2522e27490c84dc3d53e4097ff10f2ec99c325d7204355e8d1084dd46b",
+      "identity": {
+        "dev": "1923695939",
+        "ino": "7036874418250199",
+        "nlink": "1",
+        "mode": "33206",
+        "size": "11424",
+        "mtimeNs": "1790305942747673700",
+        "ctimeNs": "1790305942747673700",
+        "birthtimeNs": "1788774537164433100"
+      },
+      "aclBaseline": "UNKNOWN",
+      "copyIntent": "PROSPECTIVE"
+    },
+    {
+      "source": "frontend/tests/setup.ts",
+      "destinationSuffix": "tests/setup.ts",
+      "size": 241,
+      "sha256": "1cf89837ad34176d1b92154f69be7cdcbdc2b9cb12e5b1480f4fbf9c18fc5513",
+      "identity": {
+        "dev": "1923695939",
+        "ino": "1407374884226840",
+        "nlink": "1",
+        "mode": "33206",
+        "size": "241",
+        "mtimeNs": "1788774308416115200",
+        "ctimeNs": "1790265176370868800",
+        "birthtimeNs": "1788774193431126900"
+      },
+      "aclBaseline": "UNKNOWN",
+      "copyIntent": "PROSPECTIVE"
+    },
+    {
+      "source": "frontend/tsconfig.json",
+      "destinationSuffix": "tsconfig.json",
+      "size": 640,
+      "sha256": "3314e0e726cb680f36a137b20587a1ca2ad6f9b194f85126e6b4fa390be2265a",
+      "identity": {
+        "dev": "1923695939",
+        "ino": "1407374884106491",
+        "nlink": "1",
+        "mode": "33206",
+        "size": "640",
+        "mtimeNs": "1788571703788522200",
+        "ctimeNs": "1788701366485760000",
+        "birthtimeNs": "1788571394925250700"
+      },
+      "aclBaseline": "UNKNOWN",
+      "copyIntent": "PROSPECTIVE",
+      "text": "{\n  \"compilerOptions\": {\n    \"target\": \"ES2017\",\n    \"lib\": [\n      \"dom\",\n      \"dom.iterable\",\n      \"esnext\"\n    ],\n    \"allowJs\": true,\n    \"skipLibCheck\": true,\n    \"strict\": true,\n    \"noEmit\": true,\n    \"esModuleInterop\": true,\n    \"module\": \"esnext\",\n    \"moduleResolution\": \"bundler\",\n    \"resolveJsonModule\": true,\n    \"isolatedModules\": true,\n    \"jsx\": \"react-jsx\",\n    \"incremental\": true,\n    \"plugins\": [\n      {\n        \"name\": \"next\"\n      }\n    ]\n  },\n  \"include\": [\n    \"next-env.d.ts\",\n    \"**/*.ts\",\n    \"**/*.tsx\",\n    \".next/types/**/*.ts\",\n    \".next/dev/types/**/*.ts\"\n  ],\n  \"exclude\": [\n    \"node_modules\"\n  ]\n}\r\n"
+    },
+    {
+      "source": "frontend/vitest.config.mts",
+      "destinationSuffix": "vitest.config.mts",
+      "size": 265,
+      "sha256": "bf3d742a3447fdb1cb11d3864801a52bb0bb1bb95f2257e020ec414d10f8e6b9",
+      "identity": {
+        "dev": "1923695939",
+        "ino": "15481123719577772",
+        "nlink": "1",
+        "mode": "33206",
+        "size": "265",
+        "mtimeNs": "1788789949108660300",
+        "ctimeNs": "1788789949108660300",
+        "birthtimeNs": "1788789949108660300"
+      },
+      "aclBaseline": "UNKNOWN",
+      "copyIntent": "PROSPECTIVE",
+      "text": "import { defineConfig } from \"vitest/config\";\nexport default defineConfig({ test: { environment: \"jsdom\", include: process.env.QA_API_BASE_URL ? [\"tests/integration/*.test.ts\"] : [\"tests/*.test.{ts,tsx}\"], setupFiles: [\"./tests/setup.ts\"], restoreMocks: true } });\n"
+    }
+  ],
+  "bytes": 237842,
+  "limits": {
+    "files": 128,
+    "fileBytes": 1048576,
+    "bytes": 4194304
+  },
+  "limitations": [
+    "Pathname metadata/hash snapshot only; not race/ACL proof",
+    "No current dependency preservation attestation"
+  ],
+  "copyOnlyDeltas": [
+    {
+      "file": "next.config.ts",
+      "before": "import type { NextConfig } from \"next\";\nconst nextConfig: NextConfig = { output: \"standalone\" };\nexport default nextConfig;",
+      "after": "import type { NextConfig } from \"next\";\nconst nextConfig: NextConfig = { output: \"export\" };\nexport default nextConfig;",
+      "status": "PROPOSED_NOT_APPLIED",
+      "reason": "Proof-only static export target; not an installed product decision"
+    },
+    {
+      "file": "next-env.d.ts",
+      "removeExactLines": [
+        "import \"./.next/types/routes.d.ts\";",
+        "import \"./.next/types/root-params.d.ts\";"
+      ],
+      "status": "PROPOSED_NOT_APPLIED",
+      "reason": "Existing generated type files are excluded; later copied typecheck must use reviewed generated-input policy"
+    },
+    {
+      "file": "tsconfig.json",
+      "set": {
+        "compilerOptions.tsBuildInfoFile": "./.proof-cache/tsc.tsbuildinfo"
+      },
+      "status": "PROPOSED_NOT_APPLIED",
+      "reason": "Bound copied incremental output to explicit generated category"
+    }
+  ]
+}

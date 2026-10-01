@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Preparation16 inputs; null means unresolved, never permission",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "nonce", "approved_model_source", "model_manifest_sha256", "approved_network", "approved_db_host", "approved_db_port", "approved_db_role", "db_server_attestation_sha256", "evidence_root", "lifecycle_review_sha256", "architect_disposition_sha256", "pm_execution_authorization_sha256"],
+  "$defs": {
+    "digest": {"type": ["string", "null"], "pattern": "^[0-9a-f]{64}$"},
+    "identifier": {"type": ["string", "null"], "pattern": "^[A-Za-z0-9_][A-Za-z0-9_.-]{0,126}$"},
+    "path": {"type": ["string", "null"], "minLength": 1, "maxLength": 1024, "pattern": "^[^,\\u0000-\\u001f]+$", "description": "Renderer additionally requires an absolute host path; never opened or probed."}
+  },
+  "properties": {
+    "schema_version": {"const": 1, "type": "integer"},
+    "nonce": {"type": ["string", "null"], "pattern": "^[0-9a-f]{32}$"},
+    "approved_model_source": {"$ref": "#/$defs/path"},
+    "model_manifest_sha256": {"$ref": "#/$defs/digest"},
+    "approved_network": {"$ref": "#/$defs/identifier"},
+    "approved_db_host": {"$ref": "#/$defs/identifier"},
+    "approved_db_port": {"type": ["integer", "null"], "minimum": 1, "maximum": 65535},
+    "approved_db_role": {"$ref": "#/$defs/identifier"},
+    "db_server_attestation_sha256": {"$ref": "#/$defs/digest"},
+    "evidence_root": {"$ref": "#/$defs/path"},
+    "lifecycle_review_sha256": {"$ref": "#/$defs/digest"},
+    "architect_disposition_sha256": {"$ref": "#/$defs/digest"},
+    "pm_execution_authorization_sha256": {"$ref": "#/$defs/digest"}
+  }
+}

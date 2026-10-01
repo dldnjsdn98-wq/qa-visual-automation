@@ -1,0 +1,16 @@
+{
+  "record_kind":"COMPACT_TRANSCRIPTION_OF_ACTUAL_STDOUT",
+  "command":"& .pytest_cache/agent-clean-win/Scripts/python.exe -I -S -B .orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03/static_validate.py",
+  "exit_code":0,
+  "scope":"STATIC_AST_JSON_ONLY",
+  "status":"PASS",
+  "cases":14,
+  "candidate_sha256":"de5f7e23ccafcd81343eb409e5881b867126f718400f1ce530c1d56304362e7f",
+  "candidate_bytes":9573,
+  "verification_history":["First static run PASS at candidate536cb490 (9561bytes)","Removed backup-semantics flag from regular self-file open; justified second static run PASS at current de5f7e23 (9573bytes)"],
+  "matrix_sha256":"b7a82e2fe8e8166eda427f97ebc817246e1b1ddb96e39512dd39b3b2af536eb6",
+  "matrix_bytes":3880,
+  "candidate_import":"NOT_RUN",
+  "native_execution":"NOT_RUN",
+  "behavioral_tests":"NOT_RUN"
+}

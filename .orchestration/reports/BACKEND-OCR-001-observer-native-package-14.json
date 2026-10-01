@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "status": "PACKAGED_STABLE_SAVED_EVIDENCE",
+  "generated_utc": "2026-09-26T02:51:51.493037+00:00",
+  "count": 14,
+  "group_counts": {
+    "native_evidence_direct": 7,
+    "outer_evidence_direct": 6,
+    "final_review": 1
+  },
+  "files": [
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-native-apply-linux-evidence-03-14/capture.py",
+      "bytes": 17522,
+      "sha256": "7f77286aa437b977bb1d8d6b99157b28b841b51ec4853071aa7cadf1889b073c"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-native-apply-linux-evidence-03-14/container.log",
+      "bytes": 98,
+      "sha256": "39a4f245c52d9585700fab9738ba6208a9305ab611e30bc812c05a82f49deb1f"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-native-apply-linux-evidence-03-14/inner-inputs.json",
+      "bytes": 26075,
+      "sha256": "0170c72c9c509e1d2b2f47fba0093f04315e7f1a969cad1f0fc6652eeb20b1c6"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-native-apply-linux-evidence-03-14/manifest.json",
+      "bytes": 64429,
+      "sha256": "ec8262ae18246c5e2cca3cc7b058bfe528355aab6f974a87815853d641426191"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-native-apply-linux-evidence-03-14/result.xml",
+      "bytes": 6804,
+      "sha256": "bab54baa310a8ddfc5aa780f22ae33b9e10d06bd47ab38ffb410b2d94403a26b"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-native-apply-linux-evidence-03-14/source-pins.json",
+      "bytes": 25731,
+      "sha256": "3600a69758a30cd2829c74d5e785538562ddf10d6e06ff5fe23fb923da0e5f40"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-native-apply-linux-evidence-03-14/terminal.json",
+      "bytes": 554,
+      "sha256": "2960de797dd4ea08a3c51ee02664267601ee7d1c736a58eea9c3f194b837595b"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-observer-native-outer-14/facts-extracted.json",
+      "bytes": 3782,
+      "sha256": "fa73dfd6154194bf5a5dd7bb691b32ab38c1e470b67c38364431a93ae4b2a091"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-observer-native-outer-14/parent-assessment.json",
+      "bytes": 1179,
+      "sha256": "0dae5a5ab527b701507002f331174f65d22e4dbbcc33ffe0a4f7fcbf0fd2697a"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-observer-native-outer-14/preflight.json",
+      "bytes": 27309,
+      "sha256": "b560d97acb907386f1ea54db91e9decd81e8278a1982a8a8f49a7e11b26f29be"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-observer-native-outer-14/result.json",
+      "bytes": 195,
+      "sha256": "17af808ce8682ec40bac2a71bca2579bbb42bcb4e18c6b3d55ef1721327fc362"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-observer-native-outer-14/stderr.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-observer-native-outer-14/stdout.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-observer-native-review-14.md",
+      "bytes": 9232,
+      "sha256": "ebd3bd94c658f919aacec837309ac7acc68b4e0ddbb969c085db2842c2eba6ed"
+    }
+  ],
+  "checks": {
+    "final_review_sha256": "ebd3bd94c658f919aacec837309ac7acc68b4e0ddbb969c085db2842c2eba6ed",
+    "review_table_bindings_matched": 11,
+    "manifest_artifact_hashes_matched": 4,
+    "saved_source_pairs_matched": 115,
+    "pins_and_capture_identity_matched": true,
+    "membership_and_bytes_stable": true
+  },
+  "recorded_manifest_status": "PASS_SCOPED_L1",
+  "review_disposition": [
+    "PASS_SCOPED_L1",
+    "PASS_KILLED_ATTEMPT"
+  ],
+  "missing_expected_files": [],
+  "issues": [],
+  "limits": [
+    "Hash packaging and saved JSON comparisons only; no source rehash, Docker, runtime, tests, product imports, ACL or extra live queries.",
+    "Raw manifest preserved unchanged, including observer_death annotation; annotation alone is not a finding of observer death.",
+    "PASS_SCOPED_L1 / PASS_KILLED_ATTEMPT is the frozen independent review disposition, not a new execution or production qualification.",
+    "Changed base prevents an08 matched-environment/import-only causal attribution. Numeric and lifecycle predicates unchanged.",
+    "No post-removal absence query inferred; successful exact-ID rm evidence remains distinct.",
+    "Parent final report/handoff/manifest and own outputs excluded; no recursive or historical scan. Actual model configuration unverified."
+  ]
+}

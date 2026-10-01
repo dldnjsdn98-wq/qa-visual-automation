@@ -1,4 +1,9 @@
 schema_version: 1
+permission_policy_checkpoint_20261001:
+  evidence: .orchestration/handoffs/PM-permission-policy-20261001-01.md
+  effect: Operational authorization only;no test result or acceptance change
+  preserved: Phase1/2 ACCEPTED;Phase3 IN_PROGRESS;AC-DESKTOP-01..08 and AC-P3-01..04 NOT_RUN
+  execution_gate: Copy/typecheck/export blocked pending corrected reviewed plan and explicit PM activation
 rules:
   criterion_statuses:
   - NOT_RUN
@@ -436,3 +441,272 @@ pm_resume_20260922:
   implementation_gate: BLOCKED_PENDING_INDEPENDENT_CONTRACT_REVIEW_AND_PM_FILE_CLAIMS
   mobile_proposal_owner_thread: 01a0c924-3005-7061-8e1d-de18985586f4
   mobile_exclusive_path: docs/architecture/mobile-platform-support-proposal.md
+
+pm_runtime_gap_disposition_20260927:
+  source: .orchestration/reports/ARCH-OCR-runtime-qualification-gap-02.md
+  phase3: IN_PROGRESS; AC-P3-01..04 NOT_RUN unchanged
+  available_gate: Contract10.3 Windows+Linux qualification remains mandatory; target-specific admission is not waiver
+  capture14: PASS scoped L1 only; not phase acceptance
+  current_work: Proposal17 lifecycle preparation/fake-only tests, no live Web/final review activation
+
+pm_publication_policy_adoption_20260927:
+  review_task: REVIEW-OCR-HARNESS-POLICY-001
+  policy: ACCEPTED and explicitly adopted for prospective design/review only
+  evidence: .orchestration/reports/REVIEW-OCR-HARNESS-POLICY-001-08.md
+  next: .orchestration/handoffs/PHASE-3-publication-adapter-design-01.md
+  phase3: IN_PROGRESS; AC-P3-01..04 NOT_RUN
+  product_application_build_runtime: HOLD
+  final_review_web: BLOCKED
+  tests: NOT_RUN; no historical test reclassified
+
+pm_publication18_disposition:
+  evidence: .orchestration/reports/BACKEND-OCR-001-publication-manifest-18.json
+  result: Exact23 static proposal files matched; immutable17 all25 retained
+  next: One separately activated pure-fake19 invocation; not yet executed
+  phase3: IN_PROGRESS; AC-P3-01..04 NOT_RUN
+  runtime: HOLD; missing concrete implementation and actual qualification
+
+pm_publication19_disposition_20260928:
+  evidence: .orchestration/reports/BACKEND-OCR-001-publication-fake-manifest-19.json
+  result: Saved single pure-policy39PASS matched; independent scoped review read
+  pm_checks: All11 sizes/hashes and saved39OK matched; tests not rerun
+  next: ARCH-OCR-HARNESS-001 concrete architecture only
+  phase3: IN_PROGRESS; AC-P3-01..04 NOT_RUN
+  runtime: HOLD; actual IPC/helper/executor/bridge remains unqualified
+
+pm_execution_architecture_review_20260928:
+  owner_submission: .orchestration/reports/ARCH-OCR-publication-execution-02.md
+  disposition: READY_FOR_REVIEW; host administrative topology amendment not adopted
+  review_task: REVIEW-ARCH-OCR-HARNESS-001
+  preservation: Current full17/18/19 inventory UNCONFIRMED; no blocked-check retry authorized
+  phase3: IN_PROGRESS; AC-P3-01..04 NOT_RUN
+  runtime_source_security_changes: HOLD
+
+pm_harness_design_rework_20260928:
+  review_task: REVIEW-ARCH-OCR-HARNESS-001
+  result: CHANGES_REQUESTED; exact final review hashes matched
+  evidence: .orchestration/reports/REVIEW-ARCH-OCR-HARNESS-001-08.md
+  findings: [R08-HARNESS-001, R08-HARNESS-002]
+  next: Architect02 versioned document correction then independent exact revision rereview
+  topology: PROPOSED_NOT_ADOPTED
+  phase3: IN_PROGRESS; AC-P3-01..04 NOT_RUN
+  tests: NOT_RUN; no historical verification repeated
+
+pm_harness_r2_review_activation:
+  evidence: .orchestration/reports/ARCH-OCR-publication-execution-02-r2.md
+  disposition: Exact submitted hashes matched; independent finding closure pending
+  last_review_result: CHANGES_REQUESTED
+  next: Existing Reviewer08 exact r2 reconsideration
+  phase3: IN_PROGRESS; AC-P3-01..04 NOT_RUN
+  topology: PROPOSED_NOT_ADOPTED
+
+pm_harness_r2_disposition:
+  evidence: .orchestration/reports/REVIEW-ARCH-OCR-HARNESS-001-08-r2.md
+  overall: CHANGES_REQUESTED
+  R08-HARNESS-001: ACCEPTED_DESIGN_ONLY
+  R08-HARNESS-002: Normal retirement and host terminal authority correction required
+  next: Architect02 narrow r3 then exact independent review
+  topology: PROPOSED_NOT_ADOPTED
+  phase3: IN_PROGRESS; AC-P3-01..04 NOT_RUN
+
+pm_harness_r3_review_activation_20260929:
+  evidence: .orchestration/reports/ARCH-OCR-publication-execution-02-r3.md
+  disposition: Exact r2+r3 submission hashes matched; independent002 reconsideration activated
+  last_review_result: CHANGES_REQUESTED;001 ACCEPTED_DESIGN_ONLY retained
+  topology: PROPOSED_NOT_ADOPTED
+  phase3: IN_PROGRESS; AC-P3-01..04 NOT_RUN
+
+pm_harness_design_final_20260929:
+  evidence: .orchestration/reports/REVIEW-ARCH-OCR-HARNESS-001-08-r3.md
+  result: Exact r2+r3 design ACCEPTED;001 and002 ACCEPTED_DESIGN_ONLY
+  topology: PM explicitly adopts exact intended harness design only; implementation not activated
+  next: Legitimate full preservation disposition before dependent implementation claims
+  preservation: UNCONFIRMED; no retry authorized
+  phase3: IN_PROGRESS; AC-P3-01..04 NOT_RUN
+  source_runtime_security: HOLD
+
+pm_preservation_resolution_20260929:
+  evidence: .orchestration/reports/PM-harness-preservation-20260929-01.md
+  result: User-authorized one read-only check PASS; full17/18/19 manifest entries match
+  scope: File preservation checkpoint only; no product test or native qualification
+  next: Pure core20 UNAPPLIED implementation/static review preparation
+  phase3: IN_PROGRESS; AC-P3-01..04 NOT_RUN
+
+desktop_transition:
+  change_request: CR-DESKTOP-001
+  status: NOT_STARTED
+  review_result: null
+  gate: Architect -> independent Reviewer08 -> PM adoption, then implementation and
+    acceptance; existing evidence only explicit reuse mapping
+  criteria:
+  - id: AC-DESKTOP-01
+    required: true
+    description: Install and launch application without requiring external browser;
+      approved platform and UI workflow evidence
+    status: NOT_RUN
+    evidence: []
+  - id: AC-DESKTOP-02
+    required: true
+    description: Eligible remote commit passes CI; immutable version/commit mapping
+      and signed artifact/metadata verified; local commit alone no remote update
+    status: NOT_RUN
+    evidence: []
+  - id: AC-DESKTOP-03
+    required: true
+    description: Bounded startup update check; offline/update failure starts existing
+      working version
+    status: NOT_RUN
+    evidence: []
+  - id: AC-DESKTOP-04
+    required: true
+    description: Interrupted download resumes safely; partial/corrupt/unsigned/tampered/wrong-platform
+      and unauthorized downgrade artifacts rejected
+    status: NOT_RUN
+    evidence: []
+  - id: AC-DESKTOP-05
+    required: true
+    description: Staged safe replacement/restart and failed-update rollback preserve
+      known-good executable
+    status: NOT_RUN
+    evidence: []
+  - id: AC-DESKTOP-06
+    required: true
+    description: DB schema compatibility and owned backup/recovery plan verified across
+      update/rollback; no automatic reset or incompatible downgrade
+    status: NOT_RUN
+    evidence: []
+  - id: AC-DESKTOP-07
+    required: true
+    description: Settings/original screenshots/multilingual metadata/persistent upload
+      queue survive update and rollback
+    status: NOT_RUN
+    evidence: []
+  - id: AC-DESKTOP-08
+    required: true
+    description: Capture/upload/OCR jobs reach safe checkpoint before replacement;
+      in-flight idempotency/recovery and multi-instance conflicts verified
+    status: NOT_RUN
+    evidence: []
+
+desktop_release_source_clarification:
+  repository: Existing origin GitHub project; no new repository
+  acceptance_note: Version trigger/branch and existing CI compatibility must be specified in architecture; no auto deploy of every commit
+  status: NOT_RUN
+
+desktop_dependency_review:
+  required: true
+  status: NOT_RUN
+  requirement: Selected reused components pin source/version/license and compatible distribution obligations; security/maintenance/OS/dependency rationale independently reviewed
+
+desktop_architecture_review_activation:
+  proposal: docs/architecture/desktop-transition-proposal.md
+  status: Independent design review activated; no adoption
+  input_check: Seven pinned artifacts match
+  criteria: AC-DESKTOP-01..08 NOT_RUN
+  existing_phase3: IN_PROGRESS; AC-P3-01..04 NOT_RUN
+
+desktop_planning_review_result:
+  evidence: .orchestration/reports/REVIEW-ARCH-DESKTOP-001-08.md
+  result: ACCEPTED_EXACT_PLANNING_ONLY
+  criteria: AC-DESKTOP-01..08 NOT_RUN; AC-P3-01..04 NOT_RUN
+  adoption_implementation: Pending user choices and explicit PM activation
+
+desktop_release_selected_interaction:
+  criterion: AC-DESKTOP-02
+  requirement: User-selected version-file change plus matching version tag pushed to existing repository; exact tag/file/commit identity and CI/signature gates required
+  unresolved: Exact file/tag prefix/branch/channel/signing/hosting configuration
+  status: NOT_RUN
+
+desktop_local_scope_acceptance_context:
+  selection: Independent local data per Windows PC; no shared server/sync MVP
+  preservation: Application replacement/rollback preserves local DB/originals/results/queue/settings; GitHub excludes user QA data and credentials
+  platform_limits: CPU/minimum Windows unknown; existing bothOS OCR contract retained
+  shell: Conditional Electron/React feasibility baseline
+  status: NOT_RUN
+  gate: Concrete contracts and feasibility -> independent review -> separate implementation activation
+
+desktop_concrete_input_checkpoint:
+  date: '2026-09-29'
+  evidence: .orchestration/handoffs/CR-DESKTOP-001-input-checkpoint-06.md
+  result: Initial saved failed-turn disposition retained; completed r2 closes001 design correction,002 blocks exact composition
+  acceptance: AC-DESKTOP-01..08 and AC-P3-01..04 remain NOT_RUN
+  phase_preservation: Phase1/2 acceptance retained; Phase3 IN_PROGRESS
+
+desktop_concrete_review_rework:
+  date: '2026-09-30'
+  finding: R08-DESKTOP-CONTRACT-001
+  status: ACCEPTED_DESIGN_CORRECTION_ONLY
+  evidence: .orchestration/reports/REVIEW-DESKTOP-CONTRACT-001-08.md
+  requirement: Close explicit non-paginated/aggregate JSON resource budgets while preserving maximum valid expected collections; exact revised independent review required
+  execution_limit: Saved design finding is actionable; failed reviewer turn is not completed approval
+  acceptance: AC-DESKTOP-01..08 and AC-P3-01..04 NOT_RUN
+  revised_evidence: docs/architecture/desktop-local-contract-r2.md
+  revised_sha256: 81255ea38e5ec639bbe4b66299be01d5881393056fb5203d305cb6fef001e494
+  independent_result: R08-DESKTOP-CONTRACT-001 ACCEPTED in completed exact r2 design review
+  independent_evidence: .orchestration/reports/REVIEW-DESKTOP-CONTRACT-001-08-r2.md
+
+desktop_verification_page_rework:
+  date: '2026-09-30'
+  finding: R08-DESKTOP-CONTRACT-002
+  status: ACCEPTED_DESIGN_CORRECTION_ONLY
+  evidence: .orchestration/reports/REVIEW-DESKTOP-CONTRACT-001-08-r2.md
+  requirement: Action-specific page/cap must accommodate four maximum valid Text fields under8MiB or revise all allocation budgets explicitly; complete row reachability preserved
+  author_assignment: .orchestration/handoffs/CR-DESKTOP-001-verification-page-rework-08.md
+  acceptance: All desktop/P3 AC NOT_RUN;001 design closure is not product/phase acceptance
+  revised_evidence: docs/architecture/desktop-local-contract-r3.md
+  revised_sha256: 2b4ee1f81fc877d074903ccbfea05afef164ea6e2e007031ef2023a78be2e0e3
+  independent_result: R08-DESKTOP-CONTRACT-002 ACCEPTED in completed exact r3 design review
+  independent_evidence: .orchestration/reports/REVIEW-DESKTOP-CONTRACT-001-08-r3.md
+
+desktop_complete_contract_disposition:
+  date: '2026-09-30'
+  result: ACCEPTED_EXACT_R3_DESIGN_ONLY
+  evidence: .orchestration/reports/REVIEW-DESKTOP-CONTRACT-001-08-r3.md
+  disposition: .orchestration/handoffs/CR-DESKTOP-001-contract-disposition-09.md
+  limitations: All actual parser/transport/installed-runtime/update/data-preservation and platform/release/native/rights proofs pending
+  next_scope: PROOF-DESKTOP-EXPORT-001 isolated existing-tool typecheck/static export;independent evidence review required
+  acceptance: AC-DESKTOP-01..08 andAC-P3-01..04 NOT_RUN;Phase3 IN_PROGRESS
+
+desktop_export_entry_blocker:
+  date: '2026-09-30'
+  status: BLOCKED
+  evidence: .orchestration/reports/PROOF-DESKTOP-EXPORT-001-04.md
+  observed: Filesystem preflight exit0;no copy/typecheck/export performed
+  conditions: Exact proof-only existing pnpm pin and independently reviewed complete link-free materialization plan before PM execution activation
+  limitation: npm-lock mismatch remains product/release reproducibility blocker;top-level matching versions not full closure
+  acceptance: Static export UNKNOWN;all desktop/P3 AC NOT_RUN
+
+desktop_copy_projection_gate:
+  date: '2026-09-30'
+  status: BLOCKED
+  evidence: .orchestration/reports/PLAN-DESKTOP-DEPENDENCY-COPY-001-04.md
+  candidate: NO-GO shared module identity/path preservation;no copied destination or runtime proof
+  review_scope: Independent correctness of blocked planning evidence only;not executable-copy acceptance
+  independent_result_20261001: CHANGES_REQUESTED
+  independent_report: .orchestration/reports/REVIEW-DESKTOP-DEPENDENCY-COPY-001-08.md
+  independent_report_sha256: d21af1107c0ffc7e1ec6911e9eaf73fd93cfe50639c1b4ea516638002008db77
+  open_findings: []
+  closed_document_findings: [R08-DESKTOP-DEPENDENCY-COPY-001, R08-DESKTOP-DEPENDENCY-COPY-002]
+  r2_result: ACCEPTED_EXACT_CORRECTED_BLOCKED_PLAN_ONLY
+  r2_review_report_sha256: a4afafd84278f2b8f9729f96f7601e4a485ae7d6e186873c7e7380b54609d2b1
+  r2_review_handoff_sha256: b4a934f11e6221770b2cc44abdbb50d268e5e923c9848b7f4d8ca617834c9cc3
+  correction_entry: PM scoped04 versioned document correction;not executable-copy activation
+  r2_correction: .orchestration/reports/PLAN-DESKTOP-DEPENDENCY-COPY-001-04-r2.md
+  r2_correction_sha256: 4919bb885fc0f661433fe7c3c19c68e053593b19e4ad3230b29d77c66a2aa5c9
+  r2_gate: Exact document correction independently ACCEPTED;unknown-slot closure and executable-copy gate unresolved
+  alternative_scope: Saved-graph fixture proposal only;any alias/constraint change unadopted until separately reviewed/PM disposition
+  acceptance: Copy/typecheck/export NOT_RUN;all desktop/P3 AC NOT_RUN
+
+desktop_isolation_alternative_gate_20261001:
+  evidence: .orchestration/reports/ARCH-DESKTOP-PROOF-ISOLATION-001-02.md
+  report_sha256: 4f620219fe35295b9be471ad272fc925c0e5ec943828505fe68dc1b56f5cb702
+  handoff_sha256: 3e5ce545c4f2c86e3b1f0139e5618b25884c3187da4d520032eb0aba7e2b7afe
+  status: ACCEPTED_EXACT_DESIGN_ONLY_JUNCTION_DELTA_UNADOPTED
+  review: REVIEW-DESKTOP-PROOF-ISOLATION-001;DONE scope-limited ACCEPTED
+  review_report_sha256: 442cbbf79f3f2d9548f22e3bad36a9225b14f9c3025b0b40e680c3cfe1187105
+  review_handoff_sha256: 04be7676e05380bcf27135568bf241fe52a8067bdb7bd9840048ee12c6f76611
+  required_findings: []
+  next_gate: Exact capability/admissibility and prospective manifest packages independently reviewed before native probes or fixture adoption
+  condition_delta: Same-clone manifest-listed directory junctions proposed;current no-link rule retained
+  limits: Algebra/path author reasoning only;full negative closure/Windows handle-race/native/resolver/write-confinement unqualified
+  acceptance: No copied fixture or product result;all desktop/P3 AC NOT_RUN;Phase3 IN_PROGRESS

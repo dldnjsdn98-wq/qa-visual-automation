@@ -1,0 +1,11 @@
+# Backend03 to PM: focused validation12 complete
+
+PASS_SCOPED_HOST_FOCUSED_VALIDATION. Four authorized invocations, once each, exit0. Actual primary24PASS/1deselected, separate guarded re-export1PASS/db_connect_calls0, pure oracle12PASS. Total37executed PASS,0failure/error/skip. Separate exact shortpeak collect-only1item/0executed; not another passing test. No rerun or source fix.
+
+Mill independent actual review reports no blocking discrepancy, SHA163ecb753cbceeec6c741073c91e405d0810039616b8db5cba15a71d0ddabd12. Collection plugin parent+Mill static reviewed before execution; independent plugin review67d99402d9f9bbfc69a50589b670231f51c560eb8ca01b481f1f8e2927a5ef4e. Full345name inventory has only expected backend packages/environment/containment plus stdlib and pytest support; conftest/config/db/fullrunner/provider absent. Finite collection snapshot limits preserved.
+
+Four applied raw/LF hashes unchanged;114 other baseline entries and16 frozen application11 artifacts match. Approved Python3.12.14 executable0b471133/pytest9.1.1. SQLAlchemy2.0.54 vs lock2.0.52, psycopg3.3.6 vs lock3.3.5 remain scoped-environment limitation. Re-export xunit2 record_property warning retained; zero-call property exists in XML. Guard is not a system-wide network audit.
+
+Reports: .orchestration/reports/BACKEND-OCR-001-observer-validation-final-12.md and observer-validation-review-12.md with BACKEND-OCR-001- prefix. Manifest: .orchestration/reports/BACKEND-OCR-001-observer-validation-manifest-12.json. Own evidence12 direct/lane outputs plus plugin/reports/reviews bound; synthetic temp/basetemp/pytest-temp preserved but excluded. Exact final identities accompany submission.
+
+Requested existing Sol/high executors Descartes/Fermat, Sol/high reviewer Mill, Terra/high packager Boole reused; actual models unverified. No product/lock/install/ACL/escalation/deniedretry/native/build/DBquery/model/commit/push operations. Actual application11 privilege approval was not generalized. Old06/07/08 failures/recovery, Windows3/cleanup2 and04/08/AC/admission unchanged. This completes only focused host gate; new exact source pins/image/build/native require separate disposition. No automatic next stage or favorable headroom/causal timing/production qualification claim.

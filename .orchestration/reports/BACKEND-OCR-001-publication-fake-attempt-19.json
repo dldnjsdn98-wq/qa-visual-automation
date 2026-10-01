@@ -1,0 +1,59 @@
+{
+  "schema_version": 19,
+  "task": "BACKEND-OCR-001",
+  "scope": "PINNED_PURE_FAKE39_SINGLE_INVOCATION",
+  "recorded_before_execution": "2026-09-27T23:54:26.4857235+09:00",
+  "status": "ARMED_NOT_EXECUTED",
+  "cwd": "C:/Dev/qa-visual-automation",
+  "command": "& .pytest_cache/agent-clean-win/Scripts/python.exe -I -S -B .orchestration/reports/BACKEND-OCR-001-publication-fake-tests-18.py -v",
+  "interpreter": {
+    "path": ".pytest_cache/agent-clean-win/Scripts/python.exe",
+    "sha256": "0b471133e110cfb53a061cad528ce8e517d7b9ac41a0a396c39ad795a487fc14",
+    "version": "3.12.14",
+    "implementation": "CPython",
+    "platform": "win-amd64",
+    "isolated": true,
+    "no_site": true,
+    "no_user_site": true,
+    "ignore_environment": true,
+    "dont_write_bytecode": true
+  },
+  "pinned_inputs": {
+    ".orchestration/reports/BACKEND-OCR-001-publication-fake-tests-18.py": "3ab7c2270b8c441710011aff017a226223c052839bc785985d0f3cbdc149a6e7",
+    ".orchestration/reports/BACKEND-OCR-001-publication-policy-18.py": "565fc684c03501786d0e1634e9ff8ca9ffbd7f0401c8e5b2113aceb357f26b3b",
+    ".orchestration/handoffs/PHASE-3-publication-fake-validation-01.md": "8f2e793f81eecf347aa05e24a33a92f2a11a4034881b39c852b860886af027ee"
+  },
+  "allowed_imports": [
+    "base64",
+    "dataclasses",
+    "enum",
+    "hashlib",
+    "importlib.util",
+    "json",
+    "math",
+    "pathlib",
+    "re",
+    "sys",
+    "unittest"
+  ],
+  "forbidden_reachability": [
+    "pytest",
+    "conftest",
+    "publication_io",
+    "publication_session",
+    "qualification_runtime",
+    "qualification_wrapper",
+    "subprocess",
+    "socket",
+    "threading",
+    "tempfile",
+    "docker",
+    "database",
+    "network",
+    "native_io"
+  ],
+  "attempt_limit": 1,
+  "attempts_completed": 0,
+  "branch": null,
+  "commit": null
+}

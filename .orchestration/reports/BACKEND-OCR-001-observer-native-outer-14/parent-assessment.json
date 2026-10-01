@@ -1,0 +1,53 @@
+{
+  "raw_status": "PASS_SCOPED_L1",
+  "junit": {
+    "passed": 1,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "inner115_raw_lf": "PASS",
+  "host115_raw_lf_unchanged": "PASS",
+  "outer_exit": 0,
+  "observer_container_exit": 0,
+  "child_exit": -9,
+  "docker_command_exits": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "lifecycle_counts": {
+    "create": 1,
+    "start": 1,
+    "stop": 0,
+    "rm": 1
+  },
+  "headroom_bytes": 135585792,
+  "headroom_MiB": 129.3046875,
+  "elapsed_upper_ns": 191809373,
+  "elapsed_ms": 191.809373,
+  "events_delta": {
+    "high": 0,
+    "low": 0,
+    "max": 288,
+    "oom": 2,
+    "oom_group_kill": 0,
+    "oom_kill": 1
+  },
+  "verdict": "PASS_KILLED_ATTEMPT",
+  "owned_child_cleanup": "True",
+  "external_cleanup": true,
+  "daemon_oomkilled": true,
+  "observer_loss": "NOT_OBSERVED observer exited0 and completeJUnit; OOMKilled true is not observer-death attribution",
+  "post_lifecycle_docker_queries": 0,
+  "comparison_limit": "basef77 differs08base2f17; not import-only matched comparison",
+  "tool_chunk": "de59e0",
+  "approval_requests": 1
+}

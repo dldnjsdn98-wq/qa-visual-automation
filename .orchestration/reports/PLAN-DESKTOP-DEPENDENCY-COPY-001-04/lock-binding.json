@@ -1,0 +1,2306 @@
+{
+  "importer": ".",
+  "lockfileVersion": "9.0",
+  "parserScope": "pinned scalar importer/snapshot maps only",
+  "contexts": [
+    {
+      "node": "n000",
+      "snapshotKey": "@testing-library/jest-dom@7.0.1(@testing-library/dom@10.4.2)(vitest@5.0.1(@types/node@24.13.6)(jsdom@30.1.1)(vite@8.3.0(@types/node@24.13.6)))",
+      "virtualInstance": "@testing-library+jest-dom@7_72395e5c9ec57558039495a64194c413"
+    },
+    {
+      "node": "n001",
+      "snapshotKey": "@testing-library/react@16.3.3(@testing-library/dom@10.4.2)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)",
+      "virtualInstance": "@testing-library+react@16.3_7c75ab20cc4ac7e43eae238a37408170"
+    },
+    {
+      "node": "n002",
+      "snapshotKey": "@testing-library/user-event@14.6.7(@testing-library/dom@10.4.2)",
+      "virtualInstance": "@testing-library+user-event_267787e53719c1168c3aa98effc69a20"
+    },
+    {
+      "node": "n003",
+      "snapshotKey": "@types/node@24.13.6",
+      "virtualInstance": "@types+node@24.13.6"
+    },
+    {
+      "node": "n004",
+      "snapshotKey": "@types/react@19.3.0",
+      "virtualInstance": "@types+react@19.3.0"
+    },
+    {
+      "node": "n005",
+      "snapshotKey": "@types/react-dom@19.3.0(@types/react@19.3.0)",
+      "virtualInstance": "@types+react-dom@19.3.0_@types+react@19.3.0"
+    },
+    {
+      "node": "n006",
+      "snapshotKey": "jsdom@30.1.1",
+      "virtualInstance": "jsdom@30.1.1"
+    },
+    {
+      "node": "n007",
+      "snapshotKey": "next@16.3.6(@types/node@24.13.6)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)",
+      "virtualInstance": "next@16.3.6_@types+node@24._da50992b59334c77a30e2c76b5f2fc01"
+    },
+    {
+      "node": "n008",
+      "snapshotKey": "react@19.3.0",
+      "virtualInstance": "react@19.3.0"
+    },
+    {
+      "node": "n009",
+      "snapshotKey": "react-dom@19.3.0(react@19.3.0)",
+      "virtualInstance": "react-dom@19.3.0_react@19.3.0"
+    },
+    {
+      "node": "n010",
+      "snapshotKey": "typescript@5.9.3",
+      "virtualInstance": "typescript@5.9.3"
+    },
+    {
+      "node": "n011",
+      "snapshotKey": "vitest@5.0.1(@types/node@24.13.6)(jsdom@30.1.1)(vite@8.3.0(@types/node@24.13.6))",
+      "virtualInstance": "vitest@5.0.1_@types+node@24_71598b4cda438733dd5a407c61ed089c"
+    },
+    {
+      "node": "n012",
+      "snapshotKey": "@adobe/css-tools@4.5.0",
+      "virtualInstance": "@adobe+css-tools@4.5.0"
+    },
+    {
+      "node": "n013",
+      "snapshotKey": "@testing-library/dom@10.4.2",
+      "virtualInstance": "@testing-library+dom@10.4.2"
+    },
+    {
+      "node": "n014",
+      "snapshotKey": "aria-query@5.3.2",
+      "virtualInstance": "aria-query@5.3.2"
+    },
+    {
+      "node": "n015",
+      "snapshotKey": "css.escape@1.5.1",
+      "virtualInstance": "css.escape@1.5.1"
+    },
+    {
+      "node": "n016",
+      "snapshotKey": "dom-accessibility-api@0.6.3",
+      "virtualInstance": "dom-accessibility-api@0.6.3"
+    },
+    {
+      "node": "n017",
+      "snapshotKey": "picocolors@1.1.1",
+      "virtualInstance": "picocolors@1.1.1"
+    },
+    {
+      "node": "n018",
+      "snapshotKey": "redent@3.0.0",
+      "virtualInstance": "redent@3.0.0"
+    },
+    {
+      "node": "n019",
+      "snapshotKey": "@babel/runtime@7.29.7",
+      "virtualInstance": "@babel+runtime@7.29.7"
+    },
+    {
+      "node": "n020",
+      "snapshotKey": "undici-types@7.18.2",
+      "virtualInstance": "undici-types@7.18.2"
+    },
+    {
+      "node": "n021",
+      "snapshotKey": "csstype@3.2.3",
+      "virtualInstance": "csstype@3.2.3"
+    },
+    {
+      "node": "n022",
+      "snapshotKey": "@asamuzakjp/css-color@7.0.1",
+      "virtualInstance": "@asamuzakjp+css-color@7.0.1"
+    },
+    {
+      "node": "n023",
+      "snapshotKey": "@asamuzakjp/dom-selector@9.2.1",
+      "virtualInstance": "@asamuzakjp+dom-selector@9.2.1"
+    },
+    {
+      "node": "n024",
+      "snapshotKey": "@bramus/specificity@2.4.2",
+      "virtualInstance": "@bramus+specificity@2.4.2"
+    },
+    {
+      "node": "n025",
+      "snapshotKey": "@csstools/css-syntax-patches-for-csstree@1.1.14(css-tree@3.2.1)",
+      "virtualInstance": "@csstools+css-syntax-patche_5621919104dbb96b20047855183bf66d"
+    },
+    {
+      "node": "n026",
+      "snapshotKey": "@exodus/bytes@1.16.0",
+      "virtualInstance": "@exodus+bytes@1.16.0"
+    },
+    {
+      "node": "n027",
+      "snapshotKey": "css-tree@3.2.1",
+      "virtualInstance": "css-tree@3.2.1"
+    },
+    {
+      "node": "n028",
+      "snapshotKey": "data-urls@7.0.0",
+      "virtualInstance": "data-urls@7.0.0"
+    },
+    {
+      "node": "n029",
+      "snapshotKey": "decimal.js@10.6.0",
+      "virtualInstance": "decimal.js@10.6.0"
+    },
+    {
+      "node": "n030",
+      "snapshotKey": "html-encoding-sniffer@7.0.0",
+      "virtualInstance": "html-encoding-sniffer@7.0.0"
+    },
+    {
+      "node": "n031",
+      "snapshotKey": "is-potential-custom-element-name@1.0.1",
+      "virtualInstance": "is-potential-custom-element-name@1.0.1"
+    },
+    {
+      "node": "n032",
+      "snapshotKey": "lru-cache@11.5.3",
+      "virtualInstance": "lru-cache@11.5.3"
+    },
+    {
+      "node": "n033",
+      "snapshotKey": "parse5@8.0.1",
+      "virtualInstance": "parse5@8.0.1"
+    },
+    {
+      "node": "n034",
+      "snapshotKey": "saxes@6.0.0",
+      "virtualInstance": "saxes@6.0.0"
+    },
+    {
+      "node": "n035",
+      "snapshotKey": "tough-cookie@6.0.2",
+      "virtualInstance": "tough-cookie@6.0.2"
+    },
+    {
+      "node": "n036",
+      "snapshotKey": "undici@8.11.0",
+      "virtualInstance": "undici@8.11.0"
+    },
+    {
+      "node": "n037",
+      "snapshotKey": "w3c-xmlserializer@6.0.0",
+      "virtualInstance": "w3c-xmlserializer@6.0.0"
+    },
+    {
+      "node": "n038",
+      "snapshotKey": "webidl-conversions@8.0.1",
+      "virtualInstance": "webidl-conversions@8.0.1"
+    },
+    {
+      "node": "n039",
+      "snapshotKey": "whatwg-mimetype@5.0.0",
+      "virtualInstance": "whatwg-mimetype@5.0.0"
+    },
+    {
+      "node": "n040",
+      "snapshotKey": "whatwg-url@17.1.2",
+      "virtualInstance": "whatwg-url@17.1.2"
+    },
+    {
+      "node": "n041",
+      "snapshotKey": "xml-name-validator@5.0.0",
+      "virtualInstance": "xml-name-validator@5.0.0"
+    },
+    {
+      "node": "n042",
+      "snapshotKey": "@next/env@16.3.6",
+      "virtualInstance": "@next+env@16.3.6"
+    },
+    {
+      "node": "n044",
+      "snapshotKey": "@swc/helpers@0.5.23",
+      "virtualInstance": "@swc+helpers@0.5.23"
+    },
+    {
+      "node": "n045",
+      "snapshotKey": "baseline-browser-mapping@2.11.25",
+      "virtualInstance": "baseline-browser-mapping@2.11.25"
+    },
+    {
+      "node": "n046",
+      "snapshotKey": "caniuse-lite@1.0.30001810",
+      "virtualInstance": "caniuse-lite@1.0.30001810"
+    },
+    {
+      "node": "n047",
+      "snapshotKey": "postcss@8.5.23",
+      "virtualInstance": "postcss@8.5.23"
+    },
+    {
+      "node": "n049",
+      "snapshotKey": "styled-jsx@5.1.6(react@19.3.0)",
+      "virtualInstance": "styled-jsx@5.1.6_react@19.3.0"
+    },
+    {
+      "node": "n043",
+      "snapshotKey": "@next/swc-win32-x64-msvc@16.3.6",
+      "virtualInstance": "@next+swc-win32-x64-msvc@16.3.6"
+    },
+    {
+      "node": "n048",
+      "snapshotKey": "sharp@0.35.4(@types/node@24.13.6)",
+      "virtualInstance": "sharp@0.35.4_@types+node@24.13.6"
+    },
+    {
+      "node": "n050",
+      "snapshotKey": "scheduler@0.28.0",
+      "virtualInstance": "scheduler@0.28.0"
+    },
+    {
+      "node": "n051",
+      "snapshotKey": "@types/chai@5.2.3",
+      "virtualInstance": "@types+chai@5.2.3"
+    },
+    {
+      "node": "n052",
+      "snapshotKey": "@vitest/mocker@5.0.1(vite@8.3.0(@types/node@24.13.6))",
+      "virtualInstance": "@vitest+mocker@5.0.1_vite@8.3.0_@types+node@24.13.6_"
+    },
+    {
+      "node": "n053",
+      "snapshotKey": "chai@6.2.2",
+      "virtualInstance": "chai@6.2.2"
+    },
+    {
+      "node": "n054",
+      "snapshotKey": "es-module-lexer@2.3.2",
+      "virtualInstance": "es-module-lexer@2.3.2"
+    },
+    {
+      "node": "n055",
+      "snapshotKey": "expect-type@1.4.0",
+      "virtualInstance": "expect-type@1.4.0"
+    },
+    {
+      "node": "n056",
+      "snapshotKey": "magic-string@1.4.2",
+      "virtualInstance": "magic-string@1.4.2"
+    },
+    {
+      "node": "n057",
+      "snapshotKey": "obug@2.2.1",
+      "virtualInstance": "obug@2.2.1"
+    },
+    {
+      "node": "n058",
+      "snapshotKey": "picomatch@4.0.7",
+      "virtualInstance": "picomatch@4.0.7"
+    },
+    {
+      "node": "n059",
+      "snapshotKey": "std-env@4.2.0",
+      "virtualInstance": "std-env@4.2.0"
+    },
+    {
+      "node": "n060",
+      "snapshotKey": "tinybench@6.1.4",
+      "virtualInstance": "tinybench@6.1.4"
+    },
+    {
+      "node": "n061",
+      "snapshotKey": "tinyexec@1.3.0",
+      "virtualInstance": "tinyexec@1.3.0"
+    },
+    {
+      "node": "n062",
+      "snapshotKey": "tinyglobby@0.2.17",
+      "virtualInstance": "tinyglobby@0.2.17"
+    },
+    {
+      "node": "n063",
+      "snapshotKey": "vite@8.3.0(@types/node@24.13.6)",
+      "virtualInstance": "vite@8.3.0_@types+node@24.13.6"
+    },
+    {
+      "node": "n064",
+      "snapshotKey": "why-is-node-running@2.3.0",
+      "virtualInstance": "why-is-node-running@2.3.0"
+    },
+    {
+      "node": "n065",
+      "snapshotKey": "@babel/code-frame@7.29.7",
+      "virtualInstance": "@babel+code-frame@7.29.7"
+    },
+    {
+      "node": "n066",
+      "snapshotKey": "@types/aria-query@5.0.4",
+      "virtualInstance": "@types+aria-query@5.0.4"
+    },
+    {
+      "node": "n067",
+      "snapshotKey": "aria-query@5.3.0",
+      "virtualInstance": "aria-query@5.3.0"
+    },
+    {
+      "node": "n068",
+      "snapshotKey": "dom-accessibility-api@0.5.16",
+      "virtualInstance": "dom-accessibility-api@0.5.16"
+    },
+    {
+      "node": "n069",
+      "snapshotKey": "lz-string@1.5.0",
+      "virtualInstance": "lz-string@1.5.0"
+    },
+    {
+      "node": "n070",
+      "snapshotKey": "pretty-format@27.5.1",
+      "virtualInstance": "pretty-format@27.5.1"
+    },
+    {
+      "node": "n071",
+      "snapshotKey": "indent-string@4.0.0",
+      "virtualInstance": "indent-string@4.0.0"
+    },
+    {
+      "node": "n072",
+      "snapshotKey": "strip-indent@3.0.0",
+      "virtualInstance": "strip-indent@3.0.0"
+    },
+    {
+      "node": "n073",
+      "snapshotKey": "@csstools/css-calc@3.4.0(@csstools/css-parser-algorithms@4.0.0(@csstools/css-tokenizer@4.0.1))(@csstools/css-tokenizer@4.0.1)",
+      "virtualInstance": "@csstools+css-calc@3.4.0_@c_2890c6a65aa9b6b5d7856150ce77fa7e"
+    },
+    {
+      "node": "n074",
+      "snapshotKey": "@csstools/css-color-parser@4.2.3(@csstools/css-parser-algorithms@4.0.0(@csstools/css-tokenizer@4.0.1))(@csstools/css-tokenizer@4.0.1)",
+      "virtualInstance": "@csstools+css-color-parser@_0211899857d0b31ddb20171e5feaa18a"
+    },
+    {
+      "node": "n075",
+      "snapshotKey": "@csstools/css-parser-algorithms@4.0.0(@csstools/css-tokenizer@4.0.1)",
+      "virtualInstance": "@csstools+css-parser-algori_b498bbb7c2a01fba2f8617425262c13a"
+    },
+    {
+      "node": "n076",
+      "snapshotKey": "@csstools/css-tokenizer@4.0.1",
+      "virtualInstance": "@csstools+css-tokenizer@4.0.1"
+    },
+    {
+      "node": "n077",
+      "snapshotKey": "bidi-js@1.1.0",
+      "virtualInstance": "bidi-js@1.1.0"
+    },
+    {
+      "node": "n078",
+      "snapshotKey": "mdn-data@2.27.1",
+      "virtualInstance": "mdn-data@2.27.1"
+    },
+    {
+      "node": "n079",
+      "snapshotKey": "source-map-js@1.2.1",
+      "virtualInstance": "source-map-js@1.2.1"
+    },
+    {
+      "node": "n080",
+      "snapshotKey": "whatwg-url@16.0.1",
+      "virtualInstance": "whatwg-url@16.0.1"
+    },
+    {
+      "node": "n081",
+      "snapshotKey": "entities@8.1.0",
+      "virtualInstance": "entities@8.1.0"
+    },
+    {
+      "node": "n082",
+      "snapshotKey": "xmlchars@2.2.0",
+      "virtualInstance": "xmlchars@2.2.0"
+    },
+    {
+      "node": "n083",
+      "snapshotKey": "tldts@7.4.15",
+      "virtualInstance": "tldts@7.4.15"
+    },
+    {
+      "node": "n084",
+      "snapshotKey": "tr46@6.0.0",
+      "virtualInstance": "tr46@6.0.0"
+    },
+    {
+      "node": "n085",
+      "snapshotKey": "tslib@2.8.1",
+      "virtualInstance": "tslib@2.8.1"
+    },
+    {
+      "node": "n086",
+      "snapshotKey": "nanoid@3.3.19",
+      "virtualInstance": "nanoid@3.3.19"
+    },
+    {
+      "node": "n091",
+      "snapshotKey": "client-only@0.0.1",
+      "virtualInstance": "client-only@0.0.1"
+    },
+    {
+      "node": "n087",
+      "snapshotKey": "@img/colour@1.1.0",
+      "virtualInstance": "@img+colour@1.1.0"
+    },
+    {
+      "node": "n089",
+      "snapshotKey": "detect-libc@2.1.2",
+      "virtualInstance": "detect-libc@2.1.2"
+    },
+    {
+      "node": "n090",
+      "snapshotKey": "semver@7.8.5",
+      "virtualInstance": "semver@7.8.5"
+    },
+    {
+      "node": "n088",
+      "snapshotKey": "@img/sharp-win32-x64@0.35.4",
+      "virtualInstance": "@img+sharp-win32-x64@0.35.4"
+    },
+    {
+      "node": "n092",
+      "snapshotKey": "@types/deep-eql@4.0.2",
+      "virtualInstance": "@types+deep-eql@4.0.2"
+    },
+    {
+      "node": "n093",
+      "snapshotKey": "assertion-error@2.0.1",
+      "virtualInstance": "assertion-error@2.0.1"
+    },
+    {
+      "node": "n094",
+      "snapshotKey": "@jridgewell/trace-mapping@0.3.31",
+      "virtualInstance": "@jridgewell+trace-mapping@0.3.31"
+    },
+    {
+      "node": "n095",
+      "snapshotKey": "@vitest/spy@5.0.1",
+      "virtualInstance": "@vitest+spy@5.0.1"
+    },
+    {
+      "node": "n096",
+      "snapshotKey": "estree-walker@3.0.3",
+      "virtualInstance": "estree-walker@3.0.3"
+    },
+    {
+      "node": "n097",
+      "snapshotKey": "@jridgewell/sourcemap-codec@1.6.0",
+      "virtualInstance": "@jridgewell+sourcemap-codec@1.6.0"
+    },
+    {
+      "node": "n098",
+      "snapshotKey": "fdir@6.5.0(picomatch@4.0.7)",
+      "virtualInstance": "fdir@6.5.0_picomatch@4.0.7"
+    },
+    {
+      "node": "n099",
+      "snapshotKey": "lightningcss@1.33.0",
+      "virtualInstance": "lightningcss@1.33.0"
+    },
+    {
+      "node": "n100",
+      "snapshotKey": "postcss@8.5.28",
+      "virtualInstance": "postcss@8.5.28"
+    },
+    {
+      "node": "n101",
+      "snapshotKey": "rolldown@1.2.10",
+      "virtualInstance": "rolldown@1.2.10"
+    },
+    {
+      "node": "n102",
+      "snapshotKey": "siginfo@2.0.0",
+      "virtualInstance": "siginfo@2.0.0"
+    },
+    {
+      "node": "n103",
+      "snapshotKey": "stackback@0.0.2",
+      "virtualInstance": "stackback@0.0.2"
+    },
+    {
+      "node": "n104",
+      "snapshotKey": "@babel/helper-validator-identifier@7.29.7",
+      "virtualInstance": "@babel+helper-validator-identifier@7.29.7"
+    },
+    {
+      "node": "n105",
+      "snapshotKey": "js-tokens@4.0.0",
+      "virtualInstance": "js-tokens@4.0.0"
+    },
+    {
+      "node": "n106",
+      "snapshotKey": "dequal@2.0.3",
+      "virtualInstance": "dequal@2.0.3"
+    },
+    {
+      "node": "n107",
+      "snapshotKey": "ansi-regex@5.0.1",
+      "virtualInstance": "ansi-regex@5.0.1"
+    },
+    {
+      "node": "n108",
+      "snapshotKey": "ansi-styles@5.2.0",
+      "virtualInstance": "ansi-styles@5.2.0"
+    },
+    {
+      "node": "n109",
+      "snapshotKey": "react-is@17.0.2",
+      "virtualInstance": "react-is@17.0.2"
+    },
+    {
+      "node": "n110",
+      "snapshotKey": "min-indent@1.0.1",
+      "virtualInstance": "min-indent@1.0.1"
+    },
+    {
+      "node": "n111",
+      "snapshotKey": "@csstools/color-helpers@6.1.1",
+      "virtualInstance": "@csstools+color-helpers@6.1.1"
+    },
+    {
+      "node": "n112",
+      "snapshotKey": "require-from-string@2.0.2",
+      "virtualInstance": "require-from-string@2.0.2"
+    },
+    {
+      "node": "n113",
+      "snapshotKey": "tldts-core@7.4.15",
+      "virtualInstance": "tldts-core@7.4.15"
+    },
+    {
+      "node": "n114",
+      "snapshotKey": "punycode@2.3.1",
+      "virtualInstance": "punycode@2.3.1"
+    },
+    {
+      "node": "n115",
+      "snapshotKey": "@jridgewell/resolve-uri@3.1.2",
+      "virtualInstance": "@jridgewell+resolve-uri@3.1.2"
+    },
+    {
+      "node": "n116",
+      "snapshotKey": "@types/estree@1.0.9",
+      "virtualInstance": "@types+estree@1.0.9"
+    },
+    {
+      "node": "n117",
+      "snapshotKey": "lightningcss-win32-x64-msvc@1.33.0",
+      "virtualInstance": "lightningcss-win32-x64-msvc@1.33.0"
+    },
+    {
+      "node": "n118",
+      "snapshotKey": "@oxc-project/types@0.151.0",
+      "virtualInstance": "@oxc-project+types@0.151.0"
+    },
+    {
+      "node": "n120",
+      "snapshotKey": "@rolldown/pluginutils@1.0.1",
+      "virtualInstance": "@rolldown+pluginutils@1.0.1"
+    },
+    {
+      "node": "n119",
+      "snapshotKey": "@rolldown/binding-win32-x64-msvc@1.2.10",
+      "virtualInstance": "@rolldown+binding-win32-x64-msvc@1.2.10"
+    }
+  ],
+  "checks": [
+    {
+      "from": "n000",
+      "name": "@adobe/css-tools",
+      "to": "n012",
+      "expectedSnapshot": "@adobe/css-tools@4.5.0",
+      "observedVersion": "4.5.0",
+      "virtualInstance": "@adobe+css-tools@4.5.0"
+    },
+    {
+      "from": "n000",
+      "name": "@testing-library/dom",
+      "to": "n013",
+      "expectedSnapshot": "@testing-library/dom@10.4.2",
+      "observedVersion": "10.4.2",
+      "virtualInstance": "@testing-library+dom@10.4.2"
+    },
+    {
+      "from": "n000",
+      "name": "aria-query",
+      "to": "n014",
+      "expectedSnapshot": "aria-query@5.3.2",
+      "observedVersion": "5.3.2",
+      "virtualInstance": "aria-query@5.3.2"
+    },
+    {
+      "from": "n000",
+      "name": "css.escape",
+      "to": "n015",
+      "expectedSnapshot": "css.escape@1.5.1",
+      "observedVersion": "1.5.1",
+      "virtualInstance": "css.escape@1.5.1"
+    },
+    {
+      "from": "n000",
+      "name": "dom-accessibility-api",
+      "to": "n016",
+      "expectedSnapshot": "dom-accessibility-api@0.6.3",
+      "observedVersion": "0.6.3",
+      "virtualInstance": "dom-accessibility-api@0.6.3"
+    },
+    {
+      "from": "n000",
+      "name": "picocolors",
+      "to": "n017",
+      "expectedSnapshot": "picocolors@1.1.1",
+      "observedVersion": "1.1.1",
+      "virtualInstance": "picocolors@1.1.1"
+    },
+    {
+      "from": "n000",
+      "name": "redent",
+      "to": "n018",
+      "expectedSnapshot": "redent@3.0.0",
+      "observedVersion": "3.0.0",
+      "virtualInstance": "redent@3.0.0"
+    },
+    {
+      "from": "n000",
+      "name": "vitest",
+      "to": "n011",
+      "expectedSnapshot": "vitest@5.0.1(@types/node@24.13.6)(jsdom@30.1.1)(vite@8.3.0(@types/node@24.13.6))",
+      "observedVersion": "5.0.1",
+      "virtualInstance": "vitest@5.0.1_@types+node@24_71598b4cda438733dd5a407c61ed089c"
+    },
+    {
+      "from": "n001",
+      "name": "@babel/runtime",
+      "to": "n019",
+      "expectedSnapshot": "@babel/runtime@7.29.7",
+      "observedVersion": "7.29.7",
+      "virtualInstance": "@babel+runtime@7.29.7"
+    },
+    {
+      "from": "n001",
+      "name": "@testing-library/dom",
+      "to": "n013",
+      "expectedSnapshot": "@testing-library/dom@10.4.2",
+      "observedVersion": "10.4.2",
+      "virtualInstance": "@testing-library+dom@10.4.2"
+    },
+    {
+      "from": "n001",
+      "name": "react",
+      "to": "n008",
+      "expectedSnapshot": "react@19.3.0",
+      "observedVersion": "19.3.0",
+      "virtualInstance": "react@19.3.0"
+    },
+    {
+      "from": "n001",
+      "name": "react-dom",
+      "to": "n009",
+      "expectedSnapshot": "react-dom@19.3.0(react@19.3.0)",
+      "observedVersion": "19.3.0",
+      "virtualInstance": "react-dom@19.3.0_react@19.3.0"
+    },
+    {
+      "from": "n001",
+      "name": "@types/react",
+      "to": "n004",
+      "expectedSnapshot": "@types/react@19.3.0",
+      "observedVersion": "19.3.0",
+      "virtualInstance": "@types+react@19.3.0"
+    },
+    {
+      "from": "n001",
+      "name": "@types/react-dom",
+      "to": "n005",
+      "expectedSnapshot": "@types/react-dom@19.3.0(@types/react@19.3.0)",
+      "observedVersion": "19.3.0",
+      "virtualInstance": "@types+react-dom@19.3.0_@types+react@19.3.0"
+    },
+    {
+      "from": "n002",
+      "name": "@testing-library/dom",
+      "to": "n013",
+      "expectedSnapshot": "@testing-library/dom@10.4.2",
+      "observedVersion": "10.4.2",
+      "virtualInstance": "@testing-library+dom@10.4.2"
+    },
+    {
+      "from": "n003",
+      "name": "undici-types",
+      "to": "n020",
+      "expectedSnapshot": "undici-types@7.18.2",
+      "observedVersion": "7.18.2",
+      "virtualInstance": "undici-types@7.18.2"
+    },
+    {
+      "from": "n004",
+      "name": "csstype",
+      "to": "n021",
+      "expectedSnapshot": "csstype@3.2.3",
+      "observedVersion": "3.2.3",
+      "virtualInstance": "csstype@3.2.3"
+    },
+    {
+      "from": "n005",
+      "name": "@types/react",
+      "to": "n004",
+      "expectedSnapshot": "@types/react@19.3.0",
+      "observedVersion": "19.3.0",
+      "virtualInstance": "@types+react@19.3.0"
+    },
+    {
+      "from": "n006",
+      "name": "@asamuzakjp/css-color",
+      "to": "n022",
+      "expectedSnapshot": "@asamuzakjp/css-color@7.0.1",
+      "observedVersion": "7.0.1",
+      "virtualInstance": "@asamuzakjp+css-color@7.0.1"
+    },
+    {
+      "from": "n006",
+      "name": "@asamuzakjp/dom-selector",
+      "to": "n023",
+      "expectedSnapshot": "@asamuzakjp/dom-selector@9.2.1",
+      "observedVersion": "9.2.1",
+      "virtualInstance": "@asamuzakjp+dom-selector@9.2.1"
+    },
+    {
+      "from": "n006",
+      "name": "@bramus/specificity",
+      "to": "n024",
+      "expectedSnapshot": "@bramus/specificity@2.4.2",
+      "observedVersion": "2.4.2",
+      "virtualInstance": "@bramus+specificity@2.4.2"
+    },
+    {
+      "from": "n006",
+      "name": "@csstools/css-syntax-patches-for-csstree",
+      "to": "n025",
+      "expectedSnapshot": "@csstools/css-syntax-patches-for-csstree@1.1.14(css-tree@3.2.1)",
+      "observedVersion": "1.1.14",
+      "virtualInstance": "@csstools+css-syntax-patche_5621919104dbb96b20047855183bf66d"
+    },
+    {
+      "from": "n006",
+      "name": "@exodus/bytes",
+      "to": "n026",
+      "expectedSnapshot": "@exodus/bytes@1.16.0",
+      "observedVersion": "1.16.0",
+      "virtualInstance": "@exodus+bytes@1.16.0"
+    },
+    {
+      "from": "n006",
+      "name": "css-tree",
+      "to": "n027",
+      "expectedSnapshot": "css-tree@3.2.1",
+      "observedVersion": "3.2.1",
+      "virtualInstance": "css-tree@3.2.1"
+    },
+    {
+      "from": "n006",
+      "name": "data-urls",
+      "to": "n028",
+      "expectedSnapshot": "data-urls@7.0.0",
+      "observedVersion": "7.0.0",
+      "virtualInstance": "data-urls@7.0.0"
+    },
+    {
+      "from": "n006",
+      "name": "decimal.js",
+      "to": "n029",
+      "expectedSnapshot": "decimal.js@10.6.0",
+      "observedVersion": "10.6.0",
+      "virtualInstance": "decimal.js@10.6.0"
+    },
+    {
+      "from": "n006",
+      "name": "html-encoding-sniffer",
+      "to": "n030",
+      "expectedSnapshot": "html-encoding-sniffer@7.0.0",
+      "observedVersion": "7.0.0",
+      "virtualInstance": "html-encoding-sniffer@7.0.0"
+    },
+    {
+      "from": "n006",
+      "name": "is-potential-custom-element-name",
+      "to": "n031",
+      "expectedSnapshot": "is-potential-custom-element-name@1.0.1",
+      "observedVersion": "1.0.1",
+      "virtualInstance": "is-potential-custom-element-name@1.0.1"
+    },
+    {
+      "from": "n006",
+      "name": "lru-cache",
+      "to": "n032",
+      "expectedSnapshot": "lru-cache@11.5.3",
+      "observedVersion": "11.5.3",
+      "virtualInstance": "lru-cache@11.5.3"
+    },
+    {
+      "from": "n006",
+      "name": "parse5",
+      "to": "n033",
+      "expectedSnapshot": "parse5@8.0.1",
+      "observedVersion": "8.0.1",
+      "virtualInstance": "parse5@8.0.1"
+    },
+    {
+      "from": "n006",
+      "name": "saxes",
+      "to": "n034",
+      "expectedSnapshot": "saxes@6.0.0",
+      "observedVersion": "6.0.0",
+      "virtualInstance": "saxes@6.0.0"
+    },
+    {
+      "from": "n006",
+      "name": "tough-cookie",
+      "to": "n035",
+      "expectedSnapshot": "tough-cookie@6.0.2",
+      "observedVersion": "6.0.2",
+      "virtualInstance": "tough-cookie@6.0.2"
+    },
+    {
+      "from": "n006",
+      "name": "undici",
+      "to": "n036",
+      "expectedSnapshot": "undici@8.11.0",
+      "observedVersion": "8.11.0",
+      "virtualInstance": "undici@8.11.0"
+    },
+    {
+      "from": "n006",
+      "name": "w3c-xmlserializer",
+      "to": "n037",
+      "expectedSnapshot": "w3c-xmlserializer@6.0.0",
+      "observedVersion": "6.0.0",
+      "virtualInstance": "w3c-xmlserializer@6.0.0"
+    },
+    {
+      "from": "n006",
+      "name": "webidl-conversions",
+      "to": "n038",
+      "expectedSnapshot": "webidl-conversions@8.0.1",
+      "observedVersion": "8.0.1",
+      "virtualInstance": "webidl-conversions@8.0.1"
+    },
+    {
+      "from": "n006",
+      "name": "whatwg-mimetype",
+      "to": "n039",
+      "expectedSnapshot": "whatwg-mimetype@5.0.0",
+      "observedVersion": "5.0.0",
+      "virtualInstance": "whatwg-mimetype@5.0.0"
+    },
+    {
+      "from": "n006",
+      "name": "whatwg-url",
+      "to": "n040",
+      "expectedSnapshot": "whatwg-url@17.1.2",
+      "observedVersion": "17.1.2",
+      "virtualInstance": "whatwg-url@17.1.2"
+    },
+    {
+      "from": "n006",
+      "name": "xml-name-validator",
+      "to": "n041",
+      "expectedSnapshot": "xml-name-validator@5.0.0",
+      "observedVersion": "5.0.0",
+      "virtualInstance": "xml-name-validator@5.0.0"
+    },
+    {
+      "from": "n007",
+      "name": "@next/env",
+      "to": "n042",
+      "expectedSnapshot": "@next/env@16.3.6",
+      "observedVersion": "16.3.6",
+      "virtualInstance": "@next+env@16.3.6"
+    },
+    {
+      "from": "n007",
+      "name": "@swc/helpers",
+      "to": "n044",
+      "expectedSnapshot": "@swc/helpers@0.5.23",
+      "observedVersion": "0.5.23",
+      "virtualInstance": "@swc+helpers@0.5.23"
+    },
+    {
+      "from": "n007",
+      "name": "baseline-browser-mapping",
+      "to": "n045",
+      "expectedSnapshot": "baseline-browser-mapping@2.11.25",
+      "observedVersion": "2.11.25",
+      "virtualInstance": "baseline-browser-mapping@2.11.25"
+    },
+    {
+      "from": "n007",
+      "name": "caniuse-lite",
+      "to": "n046",
+      "expectedSnapshot": "caniuse-lite@1.0.30001810",
+      "observedVersion": "1.0.30001810",
+      "virtualInstance": "caniuse-lite@1.0.30001810"
+    },
+    {
+      "from": "n007",
+      "name": "postcss",
+      "to": "n047",
+      "expectedSnapshot": "postcss@8.5.23",
+      "observedVersion": "8.5.23",
+      "virtualInstance": "postcss@8.5.23"
+    },
+    {
+      "from": "n007",
+      "name": "react",
+      "to": "n008",
+      "expectedSnapshot": "react@19.3.0",
+      "observedVersion": "19.3.0",
+      "virtualInstance": "react@19.3.0"
+    },
+    {
+      "from": "n007",
+      "name": "react-dom",
+      "to": "n009",
+      "expectedSnapshot": "react-dom@19.3.0(react@19.3.0)",
+      "observedVersion": "19.3.0",
+      "virtualInstance": "react-dom@19.3.0_react@19.3.0"
+    },
+    {
+      "from": "n007",
+      "name": "styled-jsx",
+      "to": "n049",
+      "expectedSnapshot": "styled-jsx@5.1.6(react@19.3.0)",
+      "observedVersion": "5.1.6",
+      "virtualInstance": "styled-jsx@5.1.6_react@19.3.0"
+    },
+    {
+      "from": "n007",
+      "name": "@next/swc-win32-x64-msvc",
+      "to": "n043",
+      "expectedSnapshot": "@next/swc-win32-x64-msvc@16.3.6",
+      "observedVersion": "16.3.6",
+      "virtualInstance": "@next+swc-win32-x64-msvc@16.3.6"
+    },
+    {
+      "from": "n007",
+      "name": "sharp",
+      "to": "n048",
+      "expectedSnapshot": "sharp@0.35.4(@types/node@24.13.6)",
+      "observedVersion": "0.35.4",
+      "virtualInstance": "sharp@0.35.4_@types+node@24.13.6"
+    },
+    {
+      "from": "n009",
+      "name": "react",
+      "to": "n008",
+      "expectedSnapshot": "react@19.3.0",
+      "observedVersion": "19.3.0",
+      "virtualInstance": "react@19.3.0"
+    },
+    {
+      "from": "n009",
+      "name": "scheduler",
+      "to": "n050",
+      "expectedSnapshot": "scheduler@0.28.0",
+      "observedVersion": "0.28.0",
+      "virtualInstance": "scheduler@0.28.0"
+    },
+    {
+      "from": "n011",
+      "name": "@types/chai",
+      "to": "n051",
+      "expectedSnapshot": "@types/chai@5.2.3",
+      "observedVersion": "5.2.3",
+      "virtualInstance": "@types+chai@5.2.3"
+    },
+    {
+      "from": "n011",
+      "name": "@vitest/mocker",
+      "to": "n052",
+      "expectedSnapshot": "@vitest/mocker@5.0.1(vite@8.3.0(@types/node@24.13.6))",
+      "observedVersion": "5.0.1",
+      "virtualInstance": "@vitest+mocker@5.0.1_vite@8.3.0_@types+node@24.13.6_"
+    },
+    {
+      "from": "n011",
+      "name": "chai",
+      "to": "n053",
+      "expectedSnapshot": "chai@6.2.2",
+      "observedVersion": "6.2.2",
+      "virtualInstance": "chai@6.2.2"
+    },
+    {
+      "from": "n011",
+      "name": "es-module-lexer",
+      "to": "n054",
+      "expectedSnapshot": "es-module-lexer@2.3.2",
+      "observedVersion": "2.3.2",
+      "virtualInstance": "es-module-lexer@2.3.2"
+    },
+    {
+      "from": "n011",
+      "name": "expect-type",
+      "to": "n055",
+      "expectedSnapshot": "expect-type@1.4.0",
+      "observedVersion": "1.4.0",
+      "virtualInstance": "expect-type@1.4.0"
+    },
+    {
+      "from": "n011",
+      "name": "magic-string",
+      "to": "n056",
+      "expectedSnapshot": "magic-string@1.4.2",
+      "observedVersion": "1.4.2",
+      "virtualInstance": "magic-string@1.4.2"
+    },
+    {
+      "from": "n011",
+      "name": "obug",
+      "to": "n057",
+      "expectedSnapshot": "obug@2.2.1",
+      "observedVersion": "2.2.1",
+      "virtualInstance": "obug@2.2.1"
+    },
+    {
+      "from": "n011",
+      "name": "picomatch",
+      "to": "n058",
+      "expectedSnapshot": "picomatch@4.0.7",
+      "observedVersion": "4.0.7",
+      "virtualInstance": "picomatch@4.0.7"
+    },
+    {
+      "from": "n011",
+      "name": "std-env",
+      "to": "n059",
+      "expectedSnapshot": "std-env@4.2.0",
+      "observedVersion": "4.2.0",
+      "virtualInstance": "std-env@4.2.0"
+    },
+    {
+      "from": "n011",
+      "name": "tinybench",
+      "to": "n060",
+      "expectedSnapshot": "tinybench@6.1.4",
+      "observedVersion": "6.1.4",
+      "virtualInstance": "tinybench@6.1.4"
+    },
+    {
+      "from": "n011",
+      "name": "tinyexec",
+      "to": "n061",
+      "expectedSnapshot": "tinyexec@1.3.0",
+      "observedVersion": "1.3.0",
+      "virtualInstance": "tinyexec@1.3.0"
+    },
+    {
+      "from": "n011",
+      "name": "tinyglobby",
+      "to": "n062",
+      "expectedSnapshot": "tinyglobby@0.2.17",
+      "observedVersion": "0.2.17",
+      "virtualInstance": "tinyglobby@0.2.17"
+    },
+    {
+      "from": "n011",
+      "name": "vite",
+      "to": "n063",
+      "expectedSnapshot": "vite@8.3.0(@types/node@24.13.6)",
+      "observedVersion": "8.3.0",
+      "virtualInstance": "vite@8.3.0_@types+node@24.13.6"
+    },
+    {
+      "from": "n011",
+      "name": "why-is-node-running",
+      "to": "n064",
+      "expectedSnapshot": "why-is-node-running@2.3.0",
+      "observedVersion": "2.3.0",
+      "virtualInstance": "why-is-node-running@2.3.0"
+    },
+    {
+      "from": "n011",
+      "name": "@types/node",
+      "to": "n003",
+      "expectedSnapshot": "@types/node@24.13.6",
+      "observedVersion": "24.13.6",
+      "virtualInstance": "@types+node@24.13.6"
+    },
+    {
+      "from": "n011",
+      "name": "jsdom",
+      "to": "n006",
+      "expectedSnapshot": "jsdom@30.1.1",
+      "observedVersion": "30.1.1",
+      "virtualInstance": "jsdom@30.1.1"
+    },
+    {
+      "from": "n013",
+      "name": "@babel/code-frame",
+      "to": "n065",
+      "expectedSnapshot": "@babel/code-frame@7.29.7",
+      "observedVersion": "7.29.7",
+      "virtualInstance": "@babel+code-frame@7.29.7"
+    },
+    {
+      "from": "n013",
+      "name": "@babel/runtime",
+      "to": "n019",
+      "expectedSnapshot": "@babel/runtime@7.29.7",
+      "observedVersion": "7.29.7",
+      "virtualInstance": "@babel+runtime@7.29.7"
+    },
+    {
+      "from": "n013",
+      "name": "@types/aria-query",
+      "to": "n066",
+      "expectedSnapshot": "@types/aria-query@5.0.4",
+      "observedVersion": "5.0.4",
+      "virtualInstance": "@types+aria-query@5.0.4"
+    },
+    {
+      "from": "n013",
+      "name": "aria-query",
+      "to": "n067",
+      "expectedSnapshot": "aria-query@5.3.0",
+      "observedVersion": "5.3.0",
+      "virtualInstance": "aria-query@5.3.0"
+    },
+    {
+      "from": "n013",
+      "name": "dom-accessibility-api",
+      "to": "n068",
+      "expectedSnapshot": "dom-accessibility-api@0.5.16",
+      "observedVersion": "0.5.16",
+      "virtualInstance": "dom-accessibility-api@0.5.16"
+    },
+    {
+      "from": "n013",
+      "name": "lz-string",
+      "to": "n069",
+      "expectedSnapshot": "lz-string@1.5.0",
+      "observedVersion": "1.5.0",
+      "virtualInstance": "lz-string@1.5.0"
+    },
+    {
+      "from": "n013",
+      "name": "picocolors",
+      "to": "n017",
+      "expectedSnapshot": "picocolors@1.1.1",
+      "observedVersion": "1.1.1",
+      "virtualInstance": "picocolors@1.1.1"
+    },
+    {
+      "from": "n013",
+      "name": "pretty-format",
+      "to": "n070",
+      "expectedSnapshot": "pretty-format@27.5.1",
+      "observedVersion": "27.5.1",
+      "virtualInstance": "pretty-format@27.5.1"
+    },
+    {
+      "from": "n018",
+      "name": "indent-string",
+      "to": "n071",
+      "expectedSnapshot": "indent-string@4.0.0",
+      "observedVersion": "4.0.0",
+      "virtualInstance": "indent-string@4.0.0"
+    },
+    {
+      "from": "n018",
+      "name": "strip-indent",
+      "to": "n072",
+      "expectedSnapshot": "strip-indent@3.0.0",
+      "observedVersion": "3.0.0",
+      "virtualInstance": "strip-indent@3.0.0"
+    },
+    {
+      "from": "n022",
+      "name": "@csstools/css-calc",
+      "to": "n073",
+      "expectedSnapshot": "@csstools/css-calc@3.4.0(@csstools/css-parser-algorithms@4.0.0(@csstools/css-tokenizer@4.0.1))(@csstools/css-tokenizer@4.0.1)",
+      "observedVersion": "3.4.0",
+      "virtualInstance": "@csstools+css-calc@3.4.0_@c_2890c6a65aa9b6b5d7856150ce77fa7e"
+    },
+    {
+      "from": "n022",
+      "name": "@csstools/css-color-parser",
+      "to": "n074",
+      "expectedSnapshot": "@csstools/css-color-parser@4.2.3(@csstools/css-parser-algorithms@4.0.0(@csstools/css-tokenizer@4.0.1))(@csstools/css-tokenizer@4.0.1)",
+      "observedVersion": "4.2.3",
+      "virtualInstance": "@csstools+css-color-parser@_0211899857d0b31ddb20171e5feaa18a"
+    },
+    {
+      "from": "n022",
+      "name": "@csstools/css-parser-algorithms",
+      "to": "n075",
+      "expectedSnapshot": "@csstools/css-parser-algorithms@4.0.0(@csstools/css-tokenizer@4.0.1)",
+      "observedVersion": "4.0.0",
+      "virtualInstance": "@csstools+css-parser-algori_b498bbb7c2a01fba2f8617425262c13a"
+    },
+    {
+      "from": "n022",
+      "name": "@csstools/css-tokenizer",
+      "to": "n076",
+      "expectedSnapshot": "@csstools/css-tokenizer@4.0.1",
+      "observedVersion": "4.0.1",
+      "virtualInstance": "@csstools+css-tokenizer@4.0.1"
+    },
+    {
+      "from": "n022",
+      "name": "lru-cache",
+      "to": "n032",
+      "expectedSnapshot": "lru-cache@11.5.3",
+      "observedVersion": "11.5.3",
+      "virtualInstance": "lru-cache@11.5.3"
+    },
+    {
+      "from": "n023",
+      "name": "bidi-js",
+      "to": "n077",
+      "expectedSnapshot": "bidi-js@1.1.0",
+      "observedVersion": "1.1.0",
+      "virtualInstance": "bidi-js@1.1.0"
+    },
+    {
+      "from": "n023",
+      "name": "css-tree",
+      "to": "n027",
+      "expectedSnapshot": "css-tree@3.2.1",
+      "observedVersion": "3.2.1",
+      "virtualInstance": "css-tree@3.2.1"
+    },
+    {
+      "from": "n023",
+      "name": "is-potential-custom-element-name",
+      "to": "n031",
+      "expectedSnapshot": "is-potential-custom-element-name@1.0.1",
+      "observedVersion": "1.0.1",
+      "virtualInstance": "is-potential-custom-element-name@1.0.1"
+    },
+    {
+      "from": "n023",
+      "name": "lru-cache",
+      "to": "n032",
+      "expectedSnapshot": "lru-cache@11.5.3",
+      "observedVersion": "11.5.3",
+      "virtualInstance": "lru-cache@11.5.3"
+    },
+    {
+      "from": "n024",
+      "name": "css-tree",
+      "to": "n027",
+      "expectedSnapshot": "css-tree@3.2.1",
+      "observedVersion": "3.2.1",
+      "virtualInstance": "css-tree@3.2.1"
+    },
+    {
+      "from": "n025",
+      "name": "css-tree",
+      "to": "n027",
+      "expectedSnapshot": "css-tree@3.2.1",
+      "observedVersion": "3.2.1",
+      "virtualInstance": "css-tree@3.2.1"
+    },
+    {
+      "from": "n027",
+      "name": "mdn-data",
+      "to": "n078",
+      "expectedSnapshot": "mdn-data@2.27.1",
+      "observedVersion": "2.27.1",
+      "virtualInstance": "mdn-data@2.27.1"
+    },
+    {
+      "from": "n027",
+      "name": "source-map-js",
+      "to": "n079",
+      "expectedSnapshot": "source-map-js@1.2.1",
+      "observedVersion": "1.2.1",
+      "virtualInstance": "source-map-js@1.2.1"
+    },
+    {
+      "from": "n028",
+      "name": "whatwg-mimetype",
+      "to": "n039",
+      "expectedSnapshot": "whatwg-mimetype@5.0.0",
+      "observedVersion": "5.0.0",
+      "virtualInstance": "whatwg-mimetype@5.0.0"
+    },
+    {
+      "from": "n028",
+      "name": "whatwg-url",
+      "to": "n080",
+      "expectedSnapshot": "whatwg-url@16.0.1",
+      "observedVersion": "16.0.1",
+      "virtualInstance": "whatwg-url@16.0.1"
+    },
+    {
+      "from": "n030",
+      "name": "@exodus/bytes",
+      "to": "n026",
+      "expectedSnapshot": "@exodus/bytes@1.16.0",
+      "observedVersion": "1.16.0",
+      "virtualInstance": "@exodus+bytes@1.16.0"
+    },
+    {
+      "from": "n033",
+      "name": "entities",
+      "to": "n081",
+      "expectedSnapshot": "entities@8.1.0",
+      "observedVersion": "8.1.0",
+      "virtualInstance": "entities@8.1.0"
+    },
+    {
+      "from": "n034",
+      "name": "xmlchars",
+      "to": "n082",
+      "expectedSnapshot": "xmlchars@2.2.0",
+      "observedVersion": "2.2.0",
+      "virtualInstance": "xmlchars@2.2.0"
+    },
+    {
+      "from": "n035",
+      "name": "tldts",
+      "to": "n083",
+      "expectedSnapshot": "tldts@7.4.15",
+      "observedVersion": "7.4.15",
+      "virtualInstance": "tldts@7.4.15"
+    },
+    {
+      "from": "n037",
+      "name": "xml-name-validator",
+      "to": "n041",
+      "expectedSnapshot": "xml-name-validator@5.0.0",
+      "observedVersion": "5.0.0",
+      "virtualInstance": "xml-name-validator@5.0.0"
+    },
+    {
+      "from": "n040",
+      "name": "@exodus/bytes",
+      "to": "n026",
+      "expectedSnapshot": "@exodus/bytes@1.16.0",
+      "observedVersion": "1.16.0",
+      "virtualInstance": "@exodus+bytes@1.16.0"
+    },
+    {
+      "from": "n040",
+      "name": "tr46",
+      "to": "n084",
+      "expectedSnapshot": "tr46@6.0.0",
+      "observedVersion": "6.0.0",
+      "virtualInstance": "tr46@6.0.0"
+    },
+    {
+      "from": "n040",
+      "name": "webidl-conversions",
+      "to": "n038",
+      "expectedSnapshot": "webidl-conversions@8.0.1",
+      "observedVersion": "8.0.1",
+      "virtualInstance": "webidl-conversions@8.0.1"
+    },
+    {
+      "from": "n044",
+      "name": "tslib",
+      "to": "n085",
+      "expectedSnapshot": "tslib@2.8.1",
+      "observedVersion": "2.8.1",
+      "virtualInstance": "tslib@2.8.1"
+    },
+    {
+      "from": "n047",
+      "name": "nanoid",
+      "to": "n086",
+      "expectedSnapshot": "nanoid@3.3.19",
+      "observedVersion": "3.3.19",
+      "virtualInstance": "nanoid@3.3.19"
+    },
+    {
+      "from": "n047",
+      "name": "picocolors",
+      "to": "n017",
+      "expectedSnapshot": "picocolors@1.1.1",
+      "observedVersion": "1.1.1",
+      "virtualInstance": "picocolors@1.1.1"
+    },
+    {
+      "from": "n047",
+      "name": "source-map-js",
+      "to": "n079",
+      "expectedSnapshot": "source-map-js@1.2.1",
+      "observedVersion": "1.2.1",
+      "virtualInstance": "source-map-js@1.2.1"
+    },
+    {
+      "from": "n049",
+      "name": "client-only",
+      "to": "n091",
+      "expectedSnapshot": "client-only@0.0.1",
+      "observedVersion": "0.0.1",
+      "virtualInstance": "client-only@0.0.1"
+    },
+    {
+      "from": "n049",
+      "name": "react",
+      "to": "n008",
+      "expectedSnapshot": "react@19.3.0",
+      "observedVersion": "19.3.0",
+      "virtualInstance": "react@19.3.0"
+    },
+    {
+      "from": "n048",
+      "name": "@img/colour",
+      "to": "n087",
+      "expectedSnapshot": "@img/colour@1.1.0",
+      "observedVersion": "1.1.0",
+      "virtualInstance": "@img+colour@1.1.0"
+    },
+    {
+      "from": "n048",
+      "name": "detect-libc",
+      "to": "n089",
+      "expectedSnapshot": "detect-libc@2.1.2",
+      "observedVersion": "2.1.2",
+      "virtualInstance": "detect-libc@2.1.2"
+    },
+    {
+      "from": "n048",
+      "name": "semver",
+      "to": "n090",
+      "expectedSnapshot": "semver@7.8.5",
+      "observedVersion": "7.8.5",
+      "virtualInstance": "semver@7.8.5"
+    },
+    {
+      "from": "n048",
+      "name": "@img/sharp-win32-x64",
+      "to": "n088",
+      "expectedSnapshot": "@img/sharp-win32-x64@0.35.4",
+      "observedVersion": "0.35.4",
+      "virtualInstance": "@img+sharp-win32-x64@0.35.4"
+    },
+    {
+      "from": "n051",
+      "name": "@types/deep-eql",
+      "to": "n092",
+      "expectedSnapshot": "@types/deep-eql@4.0.2",
+      "observedVersion": "4.0.2",
+      "virtualInstance": "@types+deep-eql@4.0.2"
+    },
+    {
+      "from": "n051",
+      "name": "assertion-error",
+      "to": "n093",
+      "expectedSnapshot": "assertion-error@2.0.1",
+      "observedVersion": "2.0.1",
+      "virtualInstance": "assertion-error@2.0.1"
+    },
+    {
+      "from": "n052",
+      "name": "@jridgewell/trace-mapping",
+      "to": "n094",
+      "expectedSnapshot": "@jridgewell/trace-mapping@0.3.31",
+      "observedVersion": "0.3.31",
+      "virtualInstance": "@jridgewell+trace-mapping@0.3.31"
+    },
+    {
+      "from": "n052",
+      "name": "@vitest/spy",
+      "to": "n095",
+      "expectedSnapshot": "@vitest/spy@5.0.1",
+      "observedVersion": "5.0.1",
+      "virtualInstance": "@vitest+spy@5.0.1"
+    },
+    {
+      "from": "n052",
+      "name": "estree-walker",
+      "to": "n096",
+      "expectedSnapshot": "estree-walker@3.0.3",
+      "observedVersion": "3.0.3",
+      "virtualInstance": "estree-walker@3.0.3"
+    },
+    {
+      "from": "n052",
+      "name": "magic-string",
+      "to": "n056",
+      "expectedSnapshot": "magic-string@1.4.2",
+      "observedVersion": "1.4.2",
+      "virtualInstance": "magic-string@1.4.2"
+    },
+    {
+      "from": "n052",
+      "name": "vite",
+      "to": "n063",
+      "expectedSnapshot": "vite@8.3.0(@types/node@24.13.6)",
+      "observedVersion": "8.3.0",
+      "virtualInstance": "vite@8.3.0_@types+node@24.13.6"
+    },
+    {
+      "from": "n056",
+      "name": "@jridgewell/sourcemap-codec",
+      "to": "n097",
+      "expectedSnapshot": "@jridgewell/sourcemap-codec@1.6.0",
+      "observedVersion": "1.6.0",
+      "virtualInstance": "@jridgewell+sourcemap-codec@1.6.0"
+    },
+    {
+      "from": "n062",
+      "name": "fdir",
+      "to": "n098",
+      "expectedSnapshot": "fdir@6.5.0(picomatch@4.0.7)",
+      "observedVersion": "6.5.0",
+      "virtualInstance": "fdir@6.5.0_picomatch@4.0.7"
+    },
+    {
+      "from": "n062",
+      "name": "picomatch",
+      "to": "n058",
+      "expectedSnapshot": "picomatch@4.0.7",
+      "observedVersion": "4.0.7",
+      "virtualInstance": "picomatch@4.0.7"
+    },
+    {
+      "from": "n063",
+      "name": "lightningcss",
+      "to": "n099",
+      "expectedSnapshot": "lightningcss@1.33.0",
+      "observedVersion": "1.33.0",
+      "virtualInstance": "lightningcss@1.33.0"
+    },
+    {
+      "from": "n063",
+      "name": "picomatch",
+      "to": "n058",
+      "expectedSnapshot": "picomatch@4.0.7",
+      "observedVersion": "4.0.7",
+      "virtualInstance": "picomatch@4.0.7"
+    },
+    {
+      "from": "n063",
+      "name": "postcss",
+      "to": "n100",
+      "expectedSnapshot": "postcss@8.5.28",
+      "observedVersion": "8.5.28",
+      "virtualInstance": "postcss@8.5.28"
+    },
+    {
+      "from": "n063",
+      "name": "rolldown",
+      "to": "n101",
+      "expectedSnapshot": "rolldown@1.2.10",
+      "observedVersion": "1.2.10",
+      "virtualInstance": "rolldown@1.2.10"
+    },
+    {
+      "from": "n063",
+      "name": "tinyglobby",
+      "to": "n062",
+      "expectedSnapshot": "tinyglobby@0.2.17",
+      "observedVersion": "0.2.17",
+      "virtualInstance": "tinyglobby@0.2.17"
+    },
+    {
+      "from": "n063",
+      "name": "@types/node",
+      "to": "n003",
+      "expectedSnapshot": "@types/node@24.13.6",
+      "observedVersion": "24.13.6",
+      "virtualInstance": "@types+node@24.13.6"
+    },
+    {
+      "from": "n064",
+      "name": "siginfo",
+      "to": "n102",
+      "expectedSnapshot": "siginfo@2.0.0",
+      "observedVersion": "2.0.0",
+      "virtualInstance": "siginfo@2.0.0"
+    },
+    {
+      "from": "n064",
+      "name": "stackback",
+      "to": "n103",
+      "expectedSnapshot": "stackback@0.0.2",
+      "observedVersion": "0.0.2",
+      "virtualInstance": "stackback@0.0.2"
+    },
+    {
+      "from": "n065",
+      "name": "@babel/helper-validator-identifier",
+      "to": "n104",
+      "expectedSnapshot": "@babel/helper-validator-identifier@7.29.7",
+      "observedVersion": "7.29.7",
+      "virtualInstance": "@babel+helper-validator-identifier@7.29.7"
+    },
+    {
+      "from": "n065",
+      "name": "js-tokens",
+      "to": "n105",
+      "expectedSnapshot": "js-tokens@4.0.0",
+      "observedVersion": "4.0.0",
+      "virtualInstance": "js-tokens@4.0.0"
+    },
+    {
+      "from": "n065",
+      "name": "picocolors",
+      "to": "n017",
+      "expectedSnapshot": "picocolors@1.1.1",
+      "observedVersion": "1.1.1",
+      "virtualInstance": "picocolors@1.1.1"
+    },
+    {
+      "from": "n067",
+      "name": "dequal",
+      "to": "n106",
+      "expectedSnapshot": "dequal@2.0.3",
+      "observedVersion": "2.0.3",
+      "virtualInstance": "dequal@2.0.3"
+    },
+    {
+      "from": "n070",
+      "name": "ansi-regex",
+      "to": "n107",
+      "expectedSnapshot": "ansi-regex@5.0.1",
+      "observedVersion": "5.0.1",
+      "virtualInstance": "ansi-regex@5.0.1"
+    },
+    {
+      "from": "n070",
+      "name": "ansi-styles",
+      "to": "n108",
+      "expectedSnapshot": "ansi-styles@5.2.0",
+      "observedVersion": "5.2.0",
+      "virtualInstance": "ansi-styles@5.2.0"
+    },
+    {
+      "from": "n070",
+      "name": "react-is",
+      "to": "n109",
+      "expectedSnapshot": "react-is@17.0.2",
+      "observedVersion": "17.0.2",
+      "virtualInstance": "react-is@17.0.2"
+    },
+    {
+      "from": "n072",
+      "name": "min-indent",
+      "to": "n110",
+      "expectedSnapshot": "min-indent@1.0.1",
+      "observedVersion": "1.0.1",
+      "virtualInstance": "min-indent@1.0.1"
+    },
+    {
+      "from": "n073",
+      "name": "@csstools/css-parser-algorithms",
+      "to": "n075",
+      "expectedSnapshot": "@csstools/css-parser-algorithms@4.0.0(@csstools/css-tokenizer@4.0.1)",
+      "observedVersion": "4.0.0",
+      "virtualInstance": "@csstools+css-parser-algori_b498bbb7c2a01fba2f8617425262c13a"
+    },
+    {
+      "from": "n073",
+      "name": "@csstools/css-tokenizer",
+      "to": "n076",
+      "expectedSnapshot": "@csstools/css-tokenizer@4.0.1",
+      "observedVersion": "4.0.1",
+      "virtualInstance": "@csstools+css-tokenizer@4.0.1"
+    },
+    {
+      "from": "n074",
+      "name": "@csstools/color-helpers",
+      "to": "n111",
+      "expectedSnapshot": "@csstools/color-helpers@6.1.1",
+      "observedVersion": "6.1.1",
+      "virtualInstance": "@csstools+color-helpers@6.1.1"
+    },
+    {
+      "from": "n074",
+      "name": "@csstools/css-calc",
+      "to": "n073",
+      "expectedSnapshot": "@csstools/css-calc@3.4.0(@csstools/css-parser-algorithms@4.0.0(@csstools/css-tokenizer@4.0.1))(@csstools/css-tokenizer@4.0.1)",
+      "observedVersion": "3.4.0",
+      "virtualInstance": "@csstools+css-calc@3.4.0_@c_2890c6a65aa9b6b5d7856150ce77fa7e"
+    },
+    {
+      "from": "n074",
+      "name": "@csstools/css-parser-algorithms",
+      "to": "n075",
+      "expectedSnapshot": "@csstools/css-parser-algorithms@4.0.0(@csstools/css-tokenizer@4.0.1)",
+      "observedVersion": "4.0.0",
+      "virtualInstance": "@csstools+css-parser-algori_b498bbb7c2a01fba2f8617425262c13a"
+    },
+    {
+      "from": "n074",
+      "name": "@csstools/css-tokenizer",
+      "to": "n076",
+      "expectedSnapshot": "@csstools/css-tokenizer@4.0.1",
+      "observedVersion": "4.0.1",
+      "virtualInstance": "@csstools+css-tokenizer@4.0.1"
+    },
+    {
+      "from": "n075",
+      "name": "@csstools/css-tokenizer",
+      "to": "n076",
+      "expectedSnapshot": "@csstools/css-tokenizer@4.0.1",
+      "observedVersion": "4.0.1",
+      "virtualInstance": "@csstools+css-tokenizer@4.0.1"
+    },
+    {
+      "from": "n077",
+      "name": "require-from-string",
+      "to": "n112",
+      "expectedSnapshot": "require-from-string@2.0.2",
+      "observedVersion": "2.0.2",
+      "virtualInstance": "require-from-string@2.0.2"
+    },
+    {
+      "from": "n080",
+      "name": "@exodus/bytes",
+      "to": "n026",
+      "expectedSnapshot": "@exodus/bytes@1.16.0",
+      "observedVersion": "1.16.0",
+      "virtualInstance": "@exodus+bytes@1.16.0"
+    },
+    {
+      "from": "n080",
+      "name": "tr46",
+      "to": "n084",
+      "expectedSnapshot": "tr46@6.0.0",
+      "observedVersion": "6.0.0",
+      "virtualInstance": "tr46@6.0.0"
+    },
+    {
+      "from": "n080",
+      "name": "webidl-conversions",
+      "to": "n038",
+      "expectedSnapshot": "webidl-conversions@8.0.1",
+      "observedVersion": "8.0.1",
+      "virtualInstance": "webidl-conversions@8.0.1"
+    },
+    {
+      "from": "n083",
+      "name": "tldts-core",
+      "to": "n113",
+      "expectedSnapshot": "tldts-core@7.4.15",
+      "observedVersion": "7.4.15",
+      "virtualInstance": "tldts-core@7.4.15"
+    },
+    {
+      "from": "n084",
+      "name": "punycode",
+      "to": "n114",
+      "expectedSnapshot": "punycode@2.3.1",
+      "observedVersion": "2.3.1",
+      "virtualInstance": "punycode@2.3.1"
+    },
+    {
+      "from": "n094",
+      "name": "@jridgewell/resolve-uri",
+      "to": "n115",
+      "expectedSnapshot": "@jridgewell/resolve-uri@3.1.2",
+      "observedVersion": "3.1.2",
+      "virtualInstance": "@jridgewell+resolve-uri@3.1.2"
+    },
+    {
+      "from": "n094",
+      "name": "@jridgewell/sourcemap-codec",
+      "to": "n097",
+      "expectedSnapshot": "@jridgewell/sourcemap-codec@1.6.0",
+      "observedVersion": "1.6.0",
+      "virtualInstance": "@jridgewell+sourcemap-codec@1.6.0"
+    },
+    {
+      "from": "n096",
+      "name": "@types/estree",
+      "to": "n116",
+      "expectedSnapshot": "@types/estree@1.0.9",
+      "observedVersion": "1.0.9",
+      "virtualInstance": "@types+estree@1.0.9"
+    },
+    {
+      "from": "n098",
+      "name": "picomatch",
+      "to": "n058",
+      "expectedSnapshot": "picomatch@4.0.7",
+      "observedVersion": "4.0.7",
+      "virtualInstance": "picomatch@4.0.7"
+    },
+    {
+      "from": "n099",
+      "name": "detect-libc",
+      "to": "n089",
+      "expectedSnapshot": "detect-libc@2.1.2",
+      "observedVersion": "2.1.2",
+      "virtualInstance": "detect-libc@2.1.2"
+    },
+    {
+      "from": "n099",
+      "name": "lightningcss-win32-x64-msvc",
+      "to": "n117",
+      "expectedSnapshot": "lightningcss-win32-x64-msvc@1.33.0",
+      "observedVersion": "1.33.0",
+      "virtualInstance": "lightningcss-win32-x64-msvc@1.33.0"
+    },
+    {
+      "from": "n100",
+      "name": "nanoid",
+      "to": "n086",
+      "expectedSnapshot": "nanoid@3.3.19",
+      "observedVersion": "3.3.19",
+      "virtualInstance": "nanoid@3.3.19"
+    },
+    {
+      "from": "n100",
+      "name": "picocolors",
+      "to": "n017",
+      "expectedSnapshot": "picocolors@1.1.1",
+      "observedVersion": "1.1.1",
+      "virtualInstance": "picocolors@1.1.1"
+    },
+    {
+      "from": "n100",
+      "name": "source-map-js",
+      "to": "n079",
+      "expectedSnapshot": "source-map-js@1.2.1",
+      "observedVersion": "1.2.1",
+      "virtualInstance": "source-map-js@1.2.1"
+    },
+    {
+      "from": "n101",
+      "name": "@oxc-project/types",
+      "to": "n118",
+      "expectedSnapshot": "@oxc-project/types@0.151.0",
+      "observedVersion": "0.151.0",
+      "virtualInstance": "@oxc-project+types@0.151.0"
+    },
+    {
+      "from": "n101",
+      "name": "@rolldown/pluginutils",
+      "to": "n120",
+      "expectedSnapshot": "@rolldown/pluginutils@1.0.1",
+      "observedVersion": "1.0.1",
+      "virtualInstance": "@rolldown+pluginutils@1.0.1"
+    },
+    {
+      "from": "n101",
+      "name": "@rolldown/binding-win32-x64-msvc",
+      "to": "n119",
+      "expectedSnapshot": "@rolldown/binding-win32-x64-msvc@1.2.10",
+      "observedVersion": "1.2.10",
+      "virtualInstance": "@rolldown+binding-win32-x64-msvc@1.2.10"
+    }
+  ],
+  "skipped": [
+    {
+      "from": "n007",
+      "name": "@next/swc-darwin-arm64",
+      "value": "16.3.6",
+      "optional": true,
+      "observedAbsent": true
+    },
+    {
+      "from": "n007",
+      "name": "@next/swc-darwin-x64",
+      "value": "16.3.6",
+      "optional": true,
+      "observedAbsent": true
+    },
+    {
+      "from": "n007",
+      "name": "@next/swc-linux-arm64-gnu",
+      "value": "16.3.6",
+      "optional": true,
+      "observedAbsent": true
+    },
+    {
+      "from": "n007",
+      "name": "@next/swc-linux-arm64-musl",
+      "value": "16.3.6",
+      "optional": true,
+      "observedAbsent": true
+    },
+    {
+      "from": "n007",
+      "name": "@next/swc-linux-x64-gnu",
+      "value": "16.3.6",
+      "optional": true,
+      "observedAbsent": true
+    },
+    {
+      "from": "n007",
+      "name": "@next/swc-linux-x64-musl",
+      "value": "16.3.6",
+      "optional": true,
+      "observedAbsent": true
+    },
+    {
+      "from": "n007",
+      "name": "@next/swc-win32-arm64-msvc",
+      "value": "16.3.6",
+      "optional": true,
+      "observedAbsent": true
+    },
+    {
+      "from": "n048",
+      "name": "@img/sharp-darwin-arm64",
+      "value": "0.35.4",
+      "optional": true,
+      "observedAbsent": true
+    },
+    {
+      "from": "n048",
+      "name": "@img/sharp-darwin-x64",
+      "value": "0.35.4",
+      "optional": true,
+      "observedAbsent": true
+    },
+    {
+      "from": "n048",
+      "name": "@img/sharp-freebsd-wasm32",
+      "value": "0.35.4",
+      "optional": true,
+      "observedAbsent": true
+    },
+    {
+      "from": "n048",
+      "name": "@img/sharp-libvips-darwin-arm64",
+      "value": "1.3.3",
+      "optional": true,
+      "observedAbsent": true
+    },
+    {
+      "from": "n048",
+      "name": "@img/sharp-libvips-darwin-x64",
+      "value": "1.3.3",
+      "optional": true,
+      "observedAbsent": true
+    },
+    {
+      "from": "n048",
+      "name": "@img/sharp-libvips-linux-arm",
+      "value": "1.3.3",
+      "optional": true,
+      "observedAbsent": true
+    },
+    {
+      "from": "n048",
+      "name": "@img/sharp-libvips-linux-arm64",
+      "value": "1.3.3",
+      "optional": true,
+      "observedAbsent": true
+    },
+    {
+      "from": "n048",
+      "name": "@img/sharp-libvips-linux-ppc64",
+      "value": "1.3.3",
+      "optional": true,
+      "observedAbsent": true
+    },
+    {
+      "from": "n048",
+      "name": "@img/sharp-libvips-linux-riscv64",
+      "value": "1.3.3",
+      "optional": true,
+      "observedAbsent": true
+    },
+    {
+      "from": "n048",
+      "name": "@img/sharp-libvips-linux-s390x",
+      "value": "1.3.3",
+      "optional": true,
+      "observedAbsent": true
+    },
+    {
+      "from": "n048",
+      "name": "@img/sharp-libvips-linux-x64",
+      "value": "1.3.3",
+      "optional": true,
+      "observedAbsent": true
+    },
+    {
+      "from": "n048",
+      "name": "@img/sharp-libvips-linuxmusl-arm64",
+      "value": "1.3.3",
+      "optional": true,
+      "observedAbsent": true
+    },
+    {
+      "from": "n048",
+      "name": "@img/sharp-libvips-linuxmusl-x64",
+      "value": "1.3.3",
+      "optional": true,
+      "observedAbsent": true
+    },
+    {
+      "from": "n048",
+      "name": "@img/sharp-linux-arm",
+      "value": "0.35.4",
+      "optional": true,
+      "observedAbsent": true
+    },
+    {
+      "from": "n048",
+      "name": "@img/sharp-linux-arm64",
+      "value": "0.35.4",
+      "optional": true,
+      "observedAbsent": true
+    },
+    {
+      "from": "n048",
+      "name": "@img/sharp-linux-ppc64",
+      "value": "0.35.4",
+      "optional": true,
+      "observedAbsent": true
+    },
+    {
+      "from": "n048",
+      "name": "@img/sharp-linux-riscv64",
+      "value": "0.35.4",
+      "optional": true,
+      "observedAbsent": true
+    },
+    {
+      "from": "n048",
+      "name": "@img/sharp-linux-s390x",
+      "value": "0.35.4",
+      "optional": true,
+      "observedAbsent": true
+    },
+    {
+      "from": "n048",
+      "name": "@img/sharp-linux-x64",
+      "value": "0.35.4",
+      "optional": true,
+      "observedAbsent": true
+    },
+    {
+      "from": "n048",
+      "name": "@img/sharp-linuxmusl-arm64",
+      "value": "0.35.4",
+      "optional": true,
+      "observedAbsent": true
+    },
+    {
+      "from": "n048",
+      "name": "@img/sharp-linuxmusl-x64",
+      "value": "0.35.4",
+      "optional": true,
+      "observedAbsent": true
+    },
+    {
+      "from": "n048",
+      "name": "@img/sharp-webcontainers-wasm32",
+      "value": "0.35.4",
+      "optional": true,
+      "observedAbsent": true
+    },
+    {
+      "from": "n048",
+      "name": "@img/sharp-win32-arm64",
+      "value": "0.35.4",
+      "optional": true,
+      "observedAbsent": true
+    },
+    {
+      "from": "n048",
+      "name": "@img/sharp-win32-ia32",
+      "value": "0.35.4",
+      "optional": true,
+      "observedAbsent": true
+    },
+    {
+      "from": "n048",
+      "name": "@types/node",
+      "value": "24.13.6",
+      "optional": true,
+      "observedAbsent": false
+    },
+    {
+      "from": "n063",
+      "name": "fsevents",
+      "value": "2.3.3",
+      "optional": true,
+      "observedAbsent": true
+    },
+    {
+      "from": "n099",
+      "name": "lightningcss-android-arm64",
+      "value": "1.33.0",
+      "optional": true,
+      "observedAbsent": true
+    },
+    {
+      "from": "n099",
+      "name": "lightningcss-darwin-arm64",
+      "value": "1.33.0",
+      "optional": true,
+      "observedAbsent": true
+    },
+    {
+      "from": "n099",
+      "name": "lightningcss-darwin-x64",
+      "value": "1.33.0",
+      "optional": true,
+      "observedAbsent": true
+    },
+    {
+      "from": "n099",
+      "name": "lightningcss-freebsd-x64",
+      "value": "1.33.0",
+      "optional": true,
+      "observedAbsent": true
+    },
+    {
+      "from": "n099",
+      "name": "lightningcss-linux-arm-gnueabihf",
+      "value": "1.33.0",
+      "optional": true,
+      "observedAbsent": true
+    },
+    {
+      "from": "n099",
+      "name": "lightningcss-linux-arm64-gnu",
+      "value": "1.33.0",
+      "optional": true,
+      "observedAbsent": true
+    },
+    {
+      "from": "n099",
+      "name": "lightningcss-linux-arm64-musl",
+      "value": "1.33.0",
+      "optional": true,
+      "observedAbsent": true
+    },
+    {
+      "from": "n099",
+      "name": "lightningcss-linux-x64-gnu",
+      "value": "1.33.0",
+      "optional": true,
+      "observedAbsent": true
+    },
+    {
+      "from": "n099",
+      "name": "lightningcss-linux-x64-musl",
+      "value": "1.33.0",
+      "optional": true,
+      "observedAbsent": true
+    },
+    {
+      "from": "n099",
+      "name": "lightningcss-win32-arm64-msvc",
+      "value": "1.33.0",
+      "optional": true,
+      "observedAbsent": true
+    },
+    {
+      "from": "n101",
+      "name": "@rolldown/binding-android-arm-eabi",
+      "value": "1.2.10",
+      "optional": true,
+      "observedAbsent": true
+    },
+    {
+      "from": "n101",
+      "name": "@rolldown/binding-android-arm64",
+      "value": "1.2.10",
+      "optional": true,
+      "observedAbsent": true
+    },
+    {
+      "from": "n101",
+      "name": "@rolldown/binding-darwin-arm64",
+      "value": "1.2.10",
+      "optional": true,
+      "observedAbsent": true
+    },
+    {
+      "from": "n101",
+      "name": "@rolldown/binding-darwin-x64",
+      "value": "1.2.10",
+      "optional": true,
+      "observedAbsent": true
+    },
+    {
+      "from": "n101",
+      "name": "@rolldown/binding-freebsd-x64",
+      "value": "1.2.10",
+      "optional": true,
+      "observedAbsent": true
+    },
+    {
+      "from": "n101",
+      "name": "@rolldown/binding-linux-arm-gnueabihf",
+      "value": "1.2.10",
+      "optional": true,
+      "observedAbsent": true
+    },
+    {
+      "from": "n101",
+      "name": "@rolldown/binding-linux-arm64-gnu",
+      "value": "1.2.10",
+      "optional": true,
+      "observedAbsent": true
+    },
+    {
+      "from": "n101",
+      "name": "@rolldown/binding-linux-arm64-musl",
+      "value": "1.2.10",
+      "optional": true,
+      "observedAbsent": true
+    },
+    {
+      "from": "n101",
+      "name": "@rolldown/binding-linux-ppc64-gnu",
+      "value": "1.2.10",
+      "optional": true,
+      "observedAbsent": true
+    },
+    {
+      "from": "n101",
+      "name": "@rolldown/binding-linux-s390x-gnu",
+      "value": "1.2.10",
+      "optional": true,
+      "observedAbsent": true
+    },
+    {
+      "from": "n101",
+      "name": "@rolldown/binding-linux-x64-gnu",
+      "value": "1.2.10",
+      "optional": true,
+      "observedAbsent": true
+    },
+    {
+      "from": "n101",
+      "name": "@rolldown/binding-linux-x64-musl",
+      "value": "1.2.10",
+      "optional": true,
+      "observedAbsent": true
+    },
+    {
+      "from": "n101",
+      "name": "@rolldown/binding-openharmony-arm64",
+      "value": "1.2.10",
+      "optional": true,
+      "observedAbsent": true
+    },
+    {
+      "from": "n101",
+      "name": "@rolldown/binding-win32-arm64-msvc",
+      "value": "1.2.10",
+      "optional": true,
+      "observedAbsent": true
+    }
+  ],
+  "unbound": [],
+  "conflicts": [],
+  "summary": {
+    "assigned": 121,
+    "observedNodes": 121,
+    "checks": 160,
+    "skipped": 57,
+    "unbound": 0,
+    "conflicts": 0
+  },
+  "result": "DECLARED_LOCK_EDGE_BINDING_MATCH"
+}

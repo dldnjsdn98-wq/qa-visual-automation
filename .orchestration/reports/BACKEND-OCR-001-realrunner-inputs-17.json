@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "nonce": null,
+  "new_image_id": null,
+  "source_manifest_sha256": null,
+  "model_source": null,
+  "model_manifest_sha256": null,
+  "network": null,
+  "db_host": null,
+  "db_port": null,
+  "db_role": null,
+  "db_server_id": null,
+  "approval_sha256": null,
+  "architect_sha256": null,
+  "evidence_dir": null,
+  "docker_executable": null,
+  "credential_env_name": null
+}

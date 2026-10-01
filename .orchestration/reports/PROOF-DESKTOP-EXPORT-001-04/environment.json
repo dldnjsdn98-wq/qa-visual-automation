@@ -1,0 +1,10 @@
+{
+  "PowerShell": "7.6.5",
+  "OSVersion": "Microsoft Windows NT 10.0.26200.0",
+  "ProcessArchitecture": "X64",
+  "NodeCommand": "C:\\Program Files\\nodejs\\node.exe",
+  "NpmCommand": "C:\\Program Files\\nodejs\\npm.cmd",
+  "NpmVersion": "11.17.0",
+  "NextTelemetry": "NOT_SET_NO_BUILD_PROCESS",
+  "Network": "NO_NETWORK_COMMAND"
+}

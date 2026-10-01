@@ -1,0 +1,11 @@
+{
+  "scope": "read/hash only",
+  "baseline116_unchanged": true,
+  "frozen09_manifest_and32_artifacts_unchanged": true,
+  "actual_draft_sha256": "66ee202f0843064138f87456d54002062ad6fa752d4e9e755c1d603a00dcc85b",
+  "helper_exists": false,
+  "source_write_attempts10": 0,
+  "runtime_tests": "NOT_RUN",
+  "permission_blocker": "UNCHANGED_HOLD",
+  "static_review": "PASS_STATIC_CANDIDATE_ONLY"
+}

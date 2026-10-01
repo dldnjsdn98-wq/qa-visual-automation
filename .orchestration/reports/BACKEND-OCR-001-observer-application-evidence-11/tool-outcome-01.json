@@ -1,0 +1,13 @@
+{
+  "command": "& .pytest_cache/agent-clean-win/Scripts/python.exe -I -S .orchestration/reports/BACKEND-OCR-001-observer-apply-11.py",
+  "cwd": "C:/Dev/qa-visual-automation",
+  "sandbox_permissions": "require_escalated",
+  "request_count": 1,
+  "tool_result": "executed successfully",
+  "exit_code": 0,
+  "chunk_id": "80da81",
+  "script_sha256": "742a5f28549c57c0a2245b55b9385870ce770a280a778ce003d4236ed51f0775",
+  "security_changes": false,
+  "retry": false,
+  "rollback": false
+}

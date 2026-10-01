@@ -1,0 +1,42 @@
+{
+  "argv": [
+    "C:\\Dev\\qa-visual-automation\\.pytest_cache\\agent-clean-win\\Scripts\\python.exe",
+    "-B",
+    "-m",
+    "pytest",
+    "--noconftest",
+    "-p",
+    "no:cacheprovider",
+    "-o",
+    "addopts=",
+    "-p",
+    "observer_inventory12",
+    "--collect-only",
+    "tests/backend/test_ocr_containment.py::test_native_pressure_and_owned_tree_cleanup[shortpeak]",
+    "--basetemp",
+    "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-observer-validation-evidence-12\\collection\\tmp",
+    "--junitxml",
+    "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-observer-validation-evidence-12\\collection\\result.xml"
+  ],
+  "cwd": "C:\\Dev\\qa-visual-automation",
+  "env_policy": {
+    "PYTEST_DISABLE_PLUGIN_AUTOLOAD": "1",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "PYTHONPATH": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-collection-observer-12",
+    "removed": [
+      "QA_OCR_NATIVE_CONTAINMENT_TEST",
+      "QA_OCR_NATIVE_PRESSURE_TEST",
+      "PYTEST_ADDOPTS",
+      "PYTEST_PLUGINS"
+    ]
+  },
+  "before": {
+    "backend/app/workers/ocr_child_environment.py": "4329d761e0885c40635abe4eba7c1f99114b7dd5ccfc6bb2a52492cad4d757eb",
+    "backend/app/workers/ocr.py": "b2fed1ebec25069821e3ddcd3f7c7368375dbf810575c232dad005b55a4fd314",
+    "tests/backend/test_ocr_containment.py": "06a18c444f3013e3f0779c7281a0479f9648a158d562dc14c30bdbb021777a09",
+    "tests/backend/test_ocr_child_environment.py": "9af76bb156d689ce2b10361f7d689ce08bfcd50a63028e15b9a62f3b55a87068"
+  },
+  "plugin_sha256": "3a2745f747f6bfdd42b8cb5ba465357a96931a3bf1b66d7fc42e1dd1b859dabe",
+  "plugin_independent_review": "67d99402d9f9bbfc69a50589b670231f51c560eb8ca01b481f1f8e2927a5ef4e",
+  "invocations": 1
+}

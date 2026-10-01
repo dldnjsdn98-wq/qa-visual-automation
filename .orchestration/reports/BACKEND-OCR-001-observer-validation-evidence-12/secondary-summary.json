@@ -1,0 +1,81 @@
+[
+  {
+    "lane": "reexport",
+    "exit_code": 0,
+    "elapsed_seconds": 1.4220000000000255,
+    "ended_utc": "2026-09-26T02:14:44.118527+00:00",
+    "sources_after": {
+      "backend/app/workers/ocr_child_environment.py": {
+        "sha256": "4329d761e0885c40635abe4eba7c1f99114b7dd5ccfc6bb2a52492cad4d757eb",
+        "lf_sha256": "06f2ca8428fca1740d77b3b9dd7515eeecbf28d9760cc87b3688f6501fd23c0d"
+      },
+      "backend/app/workers/ocr.py": {
+        "sha256": "b2fed1ebec25069821e3ddcd3f7c7368375dbf810575c232dad005b55a4fd314",
+        "lf_sha256": "3eecadf757f4ad945f67ff02c7f4347efda342e491ed85250780010d7d55d9f1"
+      },
+      "tests/backend/test_ocr_containment.py": {
+        "sha256": "06a18c444f3013e3f0779c7281a0479f9648a158d562dc14c30bdbb021777a09",
+        "lf_sha256": "0df9a14848f66024eaa2aef8aa301ba35871f8c29c230df32d172030c18c689d"
+      },
+      "tests/backend/test_ocr_child_environment.py": {
+        "sha256": "9af76bb156d689ce2b10361f7d689ce08bfcd50a63028e15b9a62f3b55a87068",
+        "lf_sha256": "9af76bb156d689ce2b10361f7d689ce08bfcd50a63028e15b9a62f3b55a87068"
+      }
+    },
+    "counts": {
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "properties": [
+      {
+        "name": "db_connect_calls",
+        "value": "0"
+      }
+    ],
+    "artifacts": {
+      "command.json": "a4437c36f678b2e456a0500264986f0f222c33b00c93f55de51723427ac4444c",
+      "junit.xml": "935c3f45b6244791480d1f0af5bbed06c36b39946154945c7226352cf92ea5e6",
+      "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout.log": "bddcf784bec39a7db8148a1cef55b8f600ddb1ba7ee3aa8cdb2515ffd46b0f98"
+    }
+  },
+  {
+    "lane": "oracle",
+    "exit_code": 0,
+    "elapsed_seconds": 0.31300000000010186,
+    "ended_utc": "2026-09-26T02:14:44.452234+00:00",
+    "sources_after": {
+      "backend/app/workers/ocr_child_environment.py": {
+        "sha256": "4329d761e0885c40635abe4eba7c1f99114b7dd5ccfc6bb2a52492cad4d757eb",
+        "lf_sha256": "06f2ca8428fca1740d77b3b9dd7515eeecbf28d9760cc87b3688f6501fd23c0d"
+      },
+      "backend/app/workers/ocr.py": {
+        "sha256": "b2fed1ebec25069821e3ddcd3f7c7368375dbf810575c232dad005b55a4fd314",
+        "lf_sha256": "3eecadf757f4ad945f67ff02c7f4347efda342e491ed85250780010d7d55d9f1"
+      },
+      "tests/backend/test_ocr_containment.py": {
+        "sha256": "06a18c444f3013e3f0779c7281a0479f9648a158d562dc14c30bdbb021777a09",
+        "lf_sha256": "0df9a14848f66024eaa2aef8aa301ba35871f8c29c230df32d172030c18c689d"
+      },
+      "tests/backend/test_ocr_child_environment.py": {
+        "sha256": "9af76bb156d689ce2b10361f7d689ce08bfcd50a63028e15b9a62f3b55a87068",
+        "lf_sha256": "9af76bb156d689ce2b10361f7d689ce08bfcd50a63028e15b9a62f3b55a87068"
+      }
+    },
+    "counts": {
+      "tests": 12,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "properties": [],
+    "artifacts": {
+      "command.json": "72fe27191802b3ae2c1014016d6158eab3eeaa90e4d5711caf13dba0e72ea720",
+      "junit.xml": "16c7aefe7a248c2ba92ef82da36496f99e49d42faf6a5d65daf03edde180d03c",
+      "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout.log": "d1cbb3ba22be39d584dc623667a3615dfe9fe8e20bffaff64ed24928e8aadeac"
+    }
+  }
+]

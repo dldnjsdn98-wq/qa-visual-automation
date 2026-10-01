@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "nonce": null,
+  "approved_model_source": null,
+  "model_manifest_sha256": null,
+  "approved_network": null,
+  "approved_db_host": null,
+  "approved_db_port": null,
+  "approved_db_role": null,
+  "db_server_attestation_sha256": null,
+  "evidence_root": null,
+  "lifecycle_review_sha256": null,
+  "architect_disposition_sha256": null,
+  "pm_execution_authorization_sha256": null
+}

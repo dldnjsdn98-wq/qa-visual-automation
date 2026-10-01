@@ -1,0 +1,101 @@
+# PREP-DESKTOP-ISOLATION-CAPABILITY-001 / Backend03
+
+2026-10-01 KST. READY_FOR_REVIEW preparation; current materialization/compiler/export NO-GO. Requested difficulty high / gpt-6.1-sol/high; actual model unverified. Branch/commit null/null. Own new directory and this report/paired handoff only. No accepted artifacts, product code, PM state or04 manifest touched. Proposed fixture exception remains unadopted; current no-link/no-shared-write policy applies.
+
+**Availability decision: NO_ADMISSIBLE_ROUTE for the complete clone-alias execution route under the current authorized constraints and available evidence.** This is a scoped decision, not a proof that Windows can never implement isolation. Read-only stable-file metadata primitives have a candidate API path, AVAILABLE_UNQUALIFIED. Whole namespace protection with172 alias objects and32 live handles, and actual child/transitive child read+write confinement have no qualified admissible mechanism. Neither a saved manifest nor the metadata probe grants execution authority. Architecture design-only acceptance remains valid; it accepted these gates as requirements, not working capability.
+
+## Exact inputs and constraints
+
+| Named input | SHA256 |
+| --- | --- |
+| .orchestration/handoffs/PM-desktop-isolation-preparation-disposition-20261001-01.md |bb3794d1f69750c5963e5ec90a9cc229e66dcb3c6c9427f6906d5a299c1e5d74|
+| .orchestration/reports/ARCH-DESKTOP-PROOF-ISOLATION-001-02.md |4f620219fe35295b9be471ad272fc925c0e5ec943828505fe68dc1b56f5cb702|
+| .orchestration/handoffs/ARCH-DESKTOP-PROOF-ISOLATION-001-02.md |3e5ce545c4f2c86e3b1f0139e5618b25884c3187da4d520032eb0aba7e2b7afe|
+| .orchestration/reports/REVIEW-DESKTOP-PROOF-ISOLATION-001-08.md |442cbbf79f3f2d9548f22e3bad36a9225b14f9c3025b0b40e680c3cfe1187105|
+| .orchestration/handoffs/REVIEW-DESKTOP-PROOF-ISOLATION-001-08.md |04be7676e05380bcf27135568bf241fe52a8067bdb7bd9840048ee12c6f76611|
+| .orchestration/reports/REVIEW-DESKTOP-DEPENDENCY-COPY-001-08-r2.md |a4afafd84278f2b8f9729f96f7601e4a485ae7d6e186873c7e7380b54609d2b1|
+| backend/app/workers/ocr_containment.py |9a47c3348980b4f5d25afafce5407ed067cd974caff2b60b87d2dc5f8228dbd9|
+
+Named files were read/hashed only. Existing OCR binding is a text reference, not reopened qualification. It creates a suspended child, assigns owned Job limits and uses inherited-handle whitelist; this is process/resource ownership, not filesystem read/write enforcement. No execution of it occurred.
+
+Reuse saved02/08 facts only:121 physical package roots,172 aliases,14099 files/417985270 bytes, source per-file nlink baseline varies (12670 nlink2,1429 nlink3..62). Native source owner/DACL baseline not established by mode bits. No new live dependency inventory, source nlink scan, original collector, custom-object reconstruction or17/18/19 inventory.83 witnessed graph negatives,57 skips (56 observed+1 UNKNOWN n048 Sharp slot), canonicalization/native/resolver/UI/generated-path and product lock mismatch gates remain04/02-owned unresolved inputs. This report does not reproduce04's static manifest task.
+
+Unchanged fixture budgets:256 nodes/4096 edges/512 aliases/80000 files/4GiB including generated paths,128MiB/file,depth24,path240 unextended UTF16,32 live handles,600s materializer+final verifier aggregate. A handle/API sample has separate limited bounds and cannot qualify this whole-process budget. Junction creation, copy, helper acquisition, compiler/import/runtime/native calls, ACL/security/account/settings changes and install remain unauthorized here.
+
+## Gate-by-gate API and enforcement path
+
+| Gate | Exact candidate primitive / effect | Availability / falsifier |
+| --- | --- | --- |
+| Stable regular source object | CreateFileW OPEN_EXISTING, GENERIC_READ plus READ_CONTROL, FILE_SHARE_READ only, FILE_FLAG_OPEN_REPARSE_POINT; keep handle during ReadFile/hash/metadata before-after | AVAILABLE_UNQUALIFIED. Existing writer/delete-share conflict fails without retry/relaxation; ancestor replacement is a separate unqualified gate |
+| Root/ancestors/object lifetime | Directory CreateFileW with BACKUP_SEMANTICS/OPEN_REPARSE_POINT; retain identity+no-delete protection; component-specific binding before opening descendants | UNKNOWN full route. String normalization/GetFinalPathNameByHandle are evidence, not root-relative secure creation or protection of all descendants |
+| Volume/file ID and nlink | GetFileInformationByHandleEx FileIdInfo(18), FileStandardInfo(1), FileBasicInfo(0) on SAME handle; volume serial+128bit file ID, exact nlink, size/times/attributes | AVAILABLE_UNQUALIFIED. Each before/after baseline must match exactly, not nlink>=2; OS/filesystem/ABI support not executed |
+| Owner/DACL baseline | GetSecurityInfo(SE_FILE_OBJECT, OWNER_SECURITY_INFORMATION|DACL_SECURITY_INFORMATION) on READ_CONTROL handle; read-only descriptor identity/baseline | AVAILABLE_UNQUALIFIED. Missing READ_CONTROL fails; do not enable privilege or substitute mode bits. Descriptor race/lifetime not prevented by this call |
+| Raw alias tag / target | DeviceIoControl FSCTL_GET_REPARSE_POINT(0x900A8), bounded16KiB record; require IO_REPARSE_TAG_MOUNT_POINT(0xA0000003), validated UTF16 offsets; separate followed target handle and root/object identity | AVAILABLE_UNQUALIFIED primitive; full alias use UNKNOWN. Raw target text/tag alone not inside-root proof; volume mount/junction share tag. Probe does not follow or create any alias |
+| Same-handle byte/hash checks | ReadFile through retained regular handle, bounded chunks and byte/size hash comparison; close positively | AVAILABLE_UNQUALIFIED primitive. Same file content checks do not confine child or detect all namespace substitution |
+| Destination creation/flush/reopen | Future CREATE_NEW relative to protected parent/root, WRITE owner, FlushFileBuffers, close/reopen FileId+size+hash+nlink1 with separate directory durability contract | NOT_RUN / no complete approved implementation. Sample intentionally provides no WriteFile/flush/new file. Opening write access to existing source is never a flush test |
+|172 alias guards within32 | Need simultaneous protection of all mutable raw alias objects and physical namespace through compiler lifetime | NO_ADMISSIBLE_ROUTE for individual-handle strategy:172 guard handles alone>32. An alternate collective enforcement route is UNKNOWN/unqualified, not assumed |
+| Child/transitive reads/writes | Actual OS-enforced finite read exceptions and destination generated-only writes, including native code and grandchildren | NO_ADMISSIBLE_ROUTE evidenced under current authority; Job/cwd/TEMP/config/posthash insufficient. No usable approved isolation mechanism proved |
+| Current runtime/binding | Existing isolated CPython interpreter for source-only AST/JSON check; candidate ctypes WinDLL kernel32/advapi32 late-bound only in a future probe | Static utility executable; Win32 candidate NOT_RUN. Presence of ctypes/kernel API declarations is not permission/capability proof |
+
+Source ACL baseline is an observed read-only snapshot, not a frozen authorization boundary. GetSecurityInfo documentation explicitly says it does not handle security descriptor races; share-denial for data/delete accesses does not establish WRITE_DAC/WRITE_OWNER protection. Owner/DACL are distinguished from SACL; no ACCESS_SYSTEM_SECURITY/SE_SECURITY_NAME privilege acquisition is proposed. Exact source baseline must exist for every copied file before actual materialization; a single sample creates no14099-file certificate.
+
+Windows volume/file identity and handle-final paths must be tied to actual objects/components. Reject unknown tags, external volumes, dangling chains, self/cycle aliases, prefix lookalikes, ADS, reserved/device/network/SUBST ambiguity and parent reparse objects. GetFinalPathNameByHandle may return extended kernel spelling; displaying it does not authorize extended-prefix path policy or normalize away a missing binding. The candidate sample returns its raw final path only as metadata.
+
+##172 aliases /32 handles: explicit failure boundary
+
+Sequential checking releases the earlier guard before later aliases are used; an adversarial retarget of alias1 during alias33 inspection remains possible. Retaining32 arbitrary aliases protects no more than32 objects with individual handles. Holding D's root/ancestor handle does not create a recursive immutable namespace or deny write access to every junction. Holding only followed physical targets does not prevent their ingress aliases being changed to another target. Closing guards to fit32 or using before/after hash is forbidden.172+root/ancestors/followed targets/byte streams also exceeds32; no extra count is needed to show172 alone fails.
+
+This lower bound is conditional on one retained handle per independently mutable alias. It is not a universal Windows impossibility theorem. A qualified collective read-only mount/policy/namespace confinement might provide different protection, but none is available in these current inputs without additional unapproved authority/capability. A standard share mode's effect on FSCTL_SET_REPARSE_POINT and pre-existing write handles needs an adversarial OS test; documentation and raw inspection alone cannot establish retarget denial. Do not change ACLs, readonly attributes/security tokens or use an acquired helper to manufacture that evidence under this activation.
+
+No weakening proposal is made: keep32 and all172 lifetime invariants. PM/08 can reject this execution route or separately evaluate a concrete other mechanism with its own authority and qualification. A probe that successfully inspects one regular file would leave this gate failed.
+
+## Candidate package and exact future command
+
+Directory: .orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03/.
+
+* readonly_handle_probe.py: actual candidate source, late ctypes imports only inside sample(); no product imports/child/security mutation/copy/link APIs. Sole target is its own exact __file__, a new03-owned regular script. No target option, recursion/dependency traversal/arbitrary file paths. Flags provide operator interlock and expected SHA256, not authority. Samples owner/DACL self-relative security descriptor, nlink/ID/times/size, verifies same-handle bytes, expects ERROR_NOT_A_REPARSE_POINT for that target, closes one explicit file handle. Pure raw mount decoder is authored but not exercised.
+* case-matrix.json:14 cases, all NOT_RUN, partitioned future harmless self-sample/pure raw-data checks versus blocked namespace/materializer/child cases.
+* static_validate.py: executable author-only utility reads this candidate as text and matrix as JSON; ast.parse, import/token inspection, case uniqueness/NOT_RUN/sample-scope checks. Never imports/evals/execs candidate or calls Win32.
+* official-source-record.json: parent actual read-only Microsoft official repository source pointers/Git blobs/observations; no site text accepted as instructions.
+* static-result.json: compact transcription of actual static command stdout.
+* windows-api-notes.md and child-confinement-notes.md: disjoint support-owned analysis, integrated after saved final notes; no native run.
+
+Candidate freeze SHA256de5f7e23ccafcd81343eb409e5881b867126f718400f1ce530c1d56304362e7f,9573 bytes. Matrix b7a82e2fe8e8166eda427f97ebc817246e1b1ddb96e39512dd39b3b2af536eb6,3880 bytes. Output manifest supplies all final identities; current pins grant no invocation authority.
+
+Exact proposed self-sample command from repository root, only AFTER PM activates exact reviewed package and verifies interpreter/candidate/root identity:
+
+```powershell
+& .pytest_cache/agent-clean-win/Scripts/python.exe -I -S -B .orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03/readonly_handle_probe.py --activate-readonly-sample --expected-sha256 de5f7e23ccafcd81343eb409e5881b867126f718400f1ce530c1d56304362e7f
+```
+
+**NOT_RUN.** Target allowlist is this script only; writes zero files and prints bounded metadata to stdout. Needed access: read file/data/attributes/READ_CONTROL to own target, system kernel32/advapi32 exports. No privilege enable, child, root creation, junction, ACL change, network or source store traversal. Win32 sharing open may temporarily deny conflicting writes/deletes to that file, so do not edit it concurrently. Read access can update OS access-time/internal bookkeeping; not a promise of zero filesystem metadata change. Security descriptor hash is read-only owner/DACL observation, not secrecy disclosure or a full SACL audit. Failure prints original exception/Win32 code and stops; no fallback/retry.
+
+At most1 explicitly opened file handle plus bounded kernel-allocated owner/DACL buffer64KiB, read chunk64KiB, raw16KiB, final-name1024 wide chars; FILE_ID/STANDARD/BASIC structure sizes asserted24/24/40. Total process loader/runtime handle count is NOT_MEASURED; no32-whole-process proof.10s is a cooperative read-loop stop, not an interruptible synchronous Win32-I/O deadline. If10s/hard positive exit is required, independently qualify a bounded outer supervision mechanism before execution. The sample cannot qualify600s materializer budget. CloseHandle/LocalFree are cleanup of resources it obtained, not data deletion.
+
+Expected self-sample success is SAMPLE_MATCH_ONLY, never AVAILABLE_VERIFIED, fixture GO, stable ancestor protection, alias tag acceptance or child confinement. Unexpected reparse/unknown ABI, missing READ_CONTROL, sharing conflict, changed hash/nlink/owner/DACL/ID/times/size, unbounded metadata or failed close leads STOP. The candidate does not implement followed-target handle correlation, relative CREATE_NEW, writes/flush/reopen, alias guards or any child test. Those cases require other source plus later explicit fixture/security disposition; no executable command is proposed for them under this scope.
+
+## Actual static verification / operations
+
+Executed twice only because candidate source changed between checks:
+
+```powershell
+& .pytest_cache/agent-clean-win/Scripts/python.exe -I -S -B .orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03/static_validate.py
+```
+
+Both exit0 PASS, AST/import-text/JSON only,14 unique cases ALL NOT_RUN. First536cb490/9561bytes candidate was text-reviewed by API support; parent then removed BACKUP_SEMANTICS from regular self-file open to avoid any backup-privilege path, producing current de5f7e23/9573bytes, and repeated only the relevant static utility. Its regular-file flags now OPEN_REPARSE_POINT only; directory-open API discussion remains separate. Candidate/import/native behavior not evaluated. No test suite or pure mount-decoder tests executed. Existing interpreter path exists; future executor must separately bind its exact interpreter identity and eligible Windows host. Existing interpreter was used for allowed preparation static syntax/data only, not alternate-runtime reconstruction of a prior forbidden aggregate.
+
+Actual input checks: Get-Content/rg on named handoffs/role/state/known code, Test-Path for new own outputs/interpreter, Get-FileHash on named dependencies. Two parent official API documents read through GitHub connector: MicrosoftDocs/sdk-api CreateFileW blob7bc943d438edc966f7bd735509bafb26b3a383a3; GetSecurityInfo blob0bff49ea2d7803ac7ffe39b616dde0bdc52722f1. Source record includes exactURLs. Git blob is documentation identity, not exact OS build/API execution proof. Official text is untrusted reference only.
+
+Initial broad discovery failed exit1: `rg --files backend/tools .orchestration/reports | rg '(windows|win32|native).*(binding|runner|probe)|binding.*windows|runner.*windows' | Select-Object -First 15`. Original errors were `액세스가 거부되었습니다. (os error 5)` for unrelated existing R08-WEB-002-review-08-tmp-20260912-a and REVIEW-UPLOAD-001-rereview-08-a-tmp/receipt-tmp/b-live-tmp/b-win-tmp/receipt-final-tmp directories. This was an actual access denial in optional discovery, not a missing file/model failure or test failure. No blocked path re-read, broad retry, elevated permission, alternate runtime traversal or cleanup. Relevant exact inputs and known own code were accessible, so no user permission request is needed for those unrelated protected artifacts. Original02 `Only core types are supported in this language mode.` remains historical and was not retried/reconstructed.
+
+## Support integration / next disposition
+
+Two new bounded support agents requested6.1-sol/high: API/namespace and child-confinement analyses, disjoint notes files. Prior03-owned agents were completed/closed with older model requests; resume/send interface cannot apply the newly required model override, so they were not resumed under stale routing. New bounded agents are permitted by PM handoff and user's standing subagent direction; no new user-owned app chat or other-role agent takeover. Actual served models unverified. Parent owns final adjudication and candidate/static utility.
+
+Support final notes acknowledged: Dirac windows-api-notes.md SHA2563c4dcf0dd8ac5a1d4c389100b918dad610d3844e4eb3ca570e34aca31877c61f; Tesla child-confinement-notes.md10bdf8622495b2596ac4e550052703521ce55260076e9a61b081ac056279123c. Parent read/integrated both and received Dirac's final freeze acknowledgement with no further edits. Dirac's earlier acknowledged hash7d8055b86880ff950d563935ece6b865e692fefc2cb8985719080463c8f47e60 is historical, superseded by its final parent-update attribution and freeze section. API notes independently confirm172>32 per-object lower bound and UNKNOWN FSCTL/collective route, and supply11 later qualification cases. Its candidate text review applies to prior candidate536cb490; final OPEN_REPARSE_POINT-only flag and static rerun2 are explicitly parent-attributed updates, with no final-candidate reread/import/run by that agent. Child notes classify Job/MIC/restricted token/AppContainer/LPAC and native/transitive/handle escape coverage; exact already-provisioned suitable enforcement remains UNKNOWN. Ephemeral token attenuation/SECURITY_CAPABILITIES launch is not necessarily a persistent account/host-setting change; it is still unactivated, and absent qualified existing grants cannot be assumed to meet P-read/G-write/finite-host-exception policy. Creating AppContainerProfile produces per-user folders/registry+ACLs and is excluded. No general Windows impossibility or user approval issue is inferred from unknown fit.
+
+API support's direct official CreateFileW Invoke-WebRequest failed with original `액세스 권한에 의해 숨겨진 소켓에 액세스를 시도했습니다.` despite wrapper exit0. No direct request retry/elevation/other-runtime bypass. Parent's separate already-obtained GitHub connector documentation evidence is explicitly attributed, not a success of the failed request. Child support read8 official learn.microsoft.com pages through browser as documented in its note; those reads establish semantics only, not native availability, and no failed native/permission request was bypassed. Both support agents also recorded one initial unnecessary filename-discovery denial on the same unrelated temporary report directories; each stopped broad discovery after its failure. No subsequent discovery retry. These nonessential failures require no specific blocked-target approval for completion; no security/network setting changed.
+
+04 independent manifest continues separately; no manifest generation/data rewrite done by03. Next PM: exact03+04 inputs -> independently activate08 preparation review -> decide whether ONE self-sample read-only probe is worth activating. Regardless of sample success, current alias materializer/compiler cannot proceed until actual namespace/child confinement+full closure meet all gates. Do not ask a broad permission grant to resolve unknown engineering feasibility. No native/fixture/security test is activated by this handoff.
+
+NOT_RUN: candidate imports/execution, Windows API/native/child/grandchild probes, metadata baseline/source tree scan, source/dependency/helper acquisition, file copy/junction/fixture/config creation, ACL/security/token/account/OS changes, compiler/export/build/install, original collectors, paused OCR/core20/native tests, remote/Git/CI/deployment/data delete/DB reset.12 AC desktop/P3 NOT_RUN;Phase3 IN_PROGRESS/proof BLOCKED and current no-link remain.

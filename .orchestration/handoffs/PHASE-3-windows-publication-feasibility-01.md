@@ -1,0 +1,16 @@
+# PM01 current-host publication prerequisite assessment
+
+2026-09-27. Architect02, existing task; C:/Dev/qa-visual-automation.
+PM matched17 manifeste172d7a8b17d56fbef3f0fe6ca318d5e8a19c4266ce602510c9995893ccdd92a and25 own artifacts. Proposal/fake42 complete; actual source and runtime still HOLD. Backend03 does not need another broad rewrite or duplicate review. This assignment targets only the remaining host publication requirement.
+
+Read17 final/handoff, exact wrapper/runtime publication and consumer barriers plus current accepted product contract and PM lifecycle handoffs. Requested highest Astra/medium for OS durability/uncertain ownership boundary; actual model separate/unverified. Own ARCH-OCR-windows-publication-feasibility-02.md report/handoff only.
+
+Determine the minimal necessary guarantee for this temporary qualification supervisor: distinguish process interruption, host crash and power loss, exact ownership/no destructive guess, complete file visibility, bounded calls and durable external intent before mutation. Cite which requirements are product contract versus test-harness policy. Do not silently remove currently reviewed safety invariants or invent stronger universal guarantees merely from a POSIX fsync design.
+
+Assess whether supported Windows APIs can implement the narrow publish_new/sync/consumer interface with honest supported-filesystem limits, collision/partial/failure behavior, and an independent supervisor. Use authoritative API documentation if available; identify unknowns explicitly. Do not assume generic directory open/fsync, administrator rights, network share behavior, or successful file rename proves directory durability. Do not write/run native probes, change ACL/accounts/security, relocate storage, use another host/WSL/container as workaround, or repeat denied calls. Existing read-only source/docs are enough to finish a design recommendation even if feasibility is unproved.
+
+Deliver one concrete recommendation: a minimal implementable current-host adapter with exact source/API/verification plan if justified; otherwise explicit unsupported guarantee and smallest proposed policy adjustment for independent review, including what risks/ownership invariants remain, or a genuinely required user/environment choice. No approval or implementation implied. Avoid open-ended infrastructure expansion. Keep both-platform product qualification separate; Linux-only product release not authorized.
+
+Proposed future checks should cover exclusive collision, incomplete publication, interruption/failed flush, exact nonce binding, consumer barrier, mutation prevented when uncertain, bounded cleanup. Separate fake tests from real filesystem/process-loss evidence; native probing would need later explicit exact activation. Report no runtime PASS from API text.
+
+All17 code remains frozen. Source application/image/modelDB/network prerequisites remain unresolved and no tests/runtime/DB/model/Docker/build/import or security operations authorized. Return a decision-ready narrow plan; no new user task, subagents may reuse existing read-only evidence without duplicate execution. Windows productpause3/historicalcleanup2/04/08/allAC/admission unchanged.

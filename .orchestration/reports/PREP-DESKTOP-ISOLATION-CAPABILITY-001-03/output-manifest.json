@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "task": "PREP-DESKTOP-ISOLATION-CAPABILITY-001",
+  "owner": "Backend03",
+  "date": "2026-10-01 KST",
+  "preparation_status": "READY_FOR_REVIEW",
+  "availability": "NO_ADMISSIBLE_ROUTE_CURRENT_COMPLETE_EXECUTION_ROUTE",
+  "candidate_execution": "NOT_RUN",
+  "native_execution": "NOT_RUN",
+  "independent_review": "NOT_ACTIVATED",
+  "requested_model": "gpt-6.1-sol",
+  "requested_reasoning": "high",
+  "actual_model": "unverified",
+  "path_base": "C:/Dev/qa-visual-automation",
+  "scope": "EXPLICIT_OWN_OUTPUTS_ONLY_NO_RECURSIVE_INVENTORY",
+  "self_excluded": true,
+  "files": [
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03/readonly_handle_probe.py",
+      "bytes": 9573,
+      "sha256": "de5f7e23ccafcd81343eb409e5881b867126f718400f1ce530c1d56304362e7f"
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03/case-matrix.json",
+      "bytes": 3880,
+      "sha256": "b7a82e2fe8e8166eda427f97ebc817246e1b1ddb96e39512dd39b3b2af536eb6"
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03/static_validate.py",
+      "bytes": 2146,
+      "sha256": "253d4965828bca2e93b1061b7c50299c6d9eafcf2ef312c0a9e6241c0687bf15"
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03/static-result.json",
+      "bytes": 834,
+      "sha256": "a390c4d30a2c7bd5c53a47447cae4c3703cfa62357c9214fb9e495fbbcd74897"
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03/official-source-record.json",
+      "bytes": 1140,
+      "sha256": "8bfc2936dec24695966ad044bef9d9834b67e98b8b29d08d0bff5f3088d39ca9"
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03/windows-api-notes.md",
+      "bytes": 40189,
+      "sha256": "3c4dcf0dd8ac5a1d4c389100b918dad610d3844e4eb3ca570e34aca31877c61f"
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03/child-confinement-notes.md",
+      "bytes": 23878,
+      "sha256": "10bdf8622495b2596ac4e550052703521ce55260076e9a61b081ac056279123c"
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03.md",
+      "bytes": 20278,
+      "sha256": "02101fce1ac2ac92e32048c27e800c375d8fef8dc65a71fb58384d88d6e469dd"
+    },
+    {
+      "path": ".orchestration/handoffs/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03.md",
+      "bytes": 7206,
+      "sha256": "6cde04a5070e2f76dbc9166e1b04277cb5352b49bd150ff27c89f818ae30b31a"
+    }
+  ]
+}

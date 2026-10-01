@@ -1,0 +1,130 @@
+{
+  "schema_version": 18,
+  "status": "FINAL_STATIC_DESIGN_PASS_UNAPPLIED_RUNTIME_HOLD",
+  "files_count": 23,
+  "files": [
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-publication-application-map-18.json",
+      "bytes": 2955,
+      "sha256": "d9e5dac0d3a4c984194d07c07d634adb7e5eae13463f8527c39d58cd08982065"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-publication-callsites-18.md",
+      "bytes": 6734,
+      "sha256": "43a44cb86086c3ff537926e9978d76459186361b9ebca64abe97d5ce5b3b3562"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-publication-claims-18.md",
+      "bytes": 4150,
+      "sha256": "afb9cc8fc814d60405d4da0c4a454be9416ec03641b364c5572c77864dab0564"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-publication-compose-18.py",
+      "bytes": 13947,
+      "sha256": "773011c585fa4d70c6860a46694411accaa31af4f2af31778d51d25795128c25"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-publication-fake-matrix-18.md",
+      "bytes": 10131,
+      "sha256": "5e806d2e88c4f3687c4d184b099f9ad0f3e53c08b090c5a9abfe1ac77dbcff06"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-publication-fake-tests-18.py",
+      "bytes": 23822,
+      "sha256": "3ab7c2270b8c441710011aff017a226223c052839bc785985d0f3cbdc149a6e7"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-publication-final-18.md",
+      "bytes": 5631,
+      "sha256": "11c539845b89686ed5bcfd91ce741390a36304ac319bd8f6b45fe55b71829714"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-publication-inputs-18.json",
+      "bytes": 647,
+      "sha256": "acb5c96ca4c1aae9be8bbb9de24141bdcb8cd0448c3018bd8250ac58cbcc7de9"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-publication-integration-18.md",
+      "bytes": 7268,
+      "sha256": "1564bcaa9cd32d89d41ef22e7032a11fc5259ec18d1c1e93bf1b157781ecb880"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-publication-io-18.py",
+      "bytes": 12393,
+      "sha256": "6e84c574a7b88a54675089a3fad9d3bbd329e78bcdfae80d6b515ac5c834d3be"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-publication-package-check-18.json",
+      "bytes": 10374,
+      "sha256": "2e8ca7ed1549f3acd9b4c5feaa2c4a90578949182e52f2de70dcf676d16160b6"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-publication-policy-18.py",
+      "bytes": 13712,
+      "sha256": "565fc684c03501786d0e1634e9ff8ca9ffbd7f0401c8e5b2113aceb357f26b3b"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-publication-protocol-18.md",
+      "bytes": 17108,
+      "sha256": "8fb46e319ef6e83942b8d20f8431b33f039d6291073b6ec46d4b832380e20f49"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-publication-review-18.md",
+      "bytes": 9942,
+      "sha256": "8df7b862e94792beef440e0aa2c8e3195218475d565bd4e70fcfef558ca6af3d"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-publication-runtime-18.py",
+      "bytes": 27746,
+      "sha256": "5d8b055ac301284bcc61a65efdf4ede7f0b47ac4c17e749a3898e1ef0b40ef6e"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-publication-session-18.py",
+      "bytes": 20388,
+      "sha256": "a7ad2a6415d7ebe9f2c704555a6f93bf01549f6afa03df04a5d6b0ab07865c03"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-publication-source-contract-18.json",
+      "bytes": 17517,
+      "sha256": "32e09fa3738ddfb3ddfe65dc87e235940cbb240c8336650dea4ca74c0f29efa1"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-publication-static-check-18.py",
+      "bytes": 5421,
+      "sha256": "580fe381246db6183d7bfaf2f5ddb794561b029b03eebefd77959899c162dfd5"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-publication-static-results-18.json",
+      "bytes": 3189,
+      "sha256": "30d6ce2b54e17c47c65ae441527ca6184676ae4775fcd242693824e2a927378c"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-publication-successor-18.patch",
+      "bytes": 74555,
+      "sha256": "8db3531b8c1f9c90ff01a7b1eeed87d5d0dbd3f4a2aaee1dd33adb50cf955259"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-publication-validation-18.md",
+      "bytes": 3337,
+      "sha256": "f3161db1233b43dbd66adf5b03a13f9ea22700ed3dc48a46130865560784a022"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-publication-wrapper-18.py",
+      "bytes": 24137,
+      "sha256": "c0694f64472c31a23f823b8f544622d8ae55ff0ee93fb176587dc9d2afa9d1ba"
+    },
+    {
+      "path": ".orchestration/handoffs/BACKEND-OCR-001-publication-03-18.md",
+      "bytes": 2892,
+      "sha256": "bc4c029441b6f1693c2084ae2cfa4095e6501a64e69e735815dbc067ade62368"
+    }
+  ],
+  "immutable17_manifest_sha256": "e172d7a8b17d56fbef3f0fe6ca318d5e8a19c4266ce602510c9995893ccdd92a",
+  "review": "PASS_STATIC_DESIGN_PROPOSAL / PASS_STATIC_FAKE_IMPORT_BOUNDARY",
+  "package_checks": "5_PASS",
+  "fake_tests": "39_AUTHORED_NOT_RUN",
+  "runtime": "NOT_RUN",
+  "source_application": "NOT_APPLIED",
+  "branch": null,
+  "commit": null
+}

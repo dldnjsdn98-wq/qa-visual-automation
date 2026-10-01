@@ -1,0 +1,140 @@
+{
+  "source": {
+    "nodes": 121,
+    "edges": 243,
+    "files": 14099,
+    "bytes": 417985270,
+    "controls": 15,
+    "cycleComponents": 0,
+    "failures": 0,
+    "elapsedMs": 65899
+  },
+  "links": 172,
+  "absent": 83,
+  "hardlinked": 14099,
+  "maxFileBytes": 106190336,
+  "nativeFiles": [
+    {
+      "node": "n043",
+      "path": "frontend/node_modules/.pnpm/@next+swc-win32-x64-msvc@16.3.6/node_modules/@next/swc-win32-x64-msvc/next-swc.win32-x64-msvc.node",
+      "size": 106190336,
+      "sha256": "7a9c553cb7efe1fd2529aa8c18e17d02cd80dfdb49a6b99ddfc75ef1e888d8dc",
+      "nlink": "2"
+    },
+    {
+      "node": "n088",
+      "path": "frontend/node_modules/.pnpm/@img+sharp-win32-x64@0.35.4/node_modules/@img/sharp-win32-x64/lib/libvips-42.dll",
+      "size": 18614784,
+      "sha256": "e6cc51bbc763e7deda536c6f56ce96b4c51ea769690ce4f4ed07607527b81dae",
+      "nlink": "2"
+    },
+    {
+      "node": "n088",
+      "path": "frontend/node_modules/.pnpm/@img+sharp-win32-x64@0.35.4/node_modules/@img/sharp-win32-x64/lib/libvips-cpp-8.18.6.dll",
+      "size": 333312,
+      "sha256": "4f458afdb7b8a4290dbda3f287d7db037b239b8a9d21f0b87333f92192cdee76",
+      "nlink": "2"
+    },
+    {
+      "node": "n088",
+      "path": "frontend/node_modules/.pnpm/@img+sharp-win32-x64@0.35.4/node_modules/@img/sharp-win32-x64/lib/sharp-win32-x64-0.35.4.node",
+      "size": 442368,
+      "sha256": "d5347c1c88194ea56164e5e420de4628da5f07ce0f220795c875147630e0657c",
+      "nlink": "2"
+    },
+    {
+      "node": "n117",
+      "path": "frontend/node_modules/.pnpm/lightningcss-win32-x64-msvc@1.33.0/node_modules/lightningcss-win32-x64-msvc/lightningcss.win32-x64-msvc.node",
+      "size": 9484800,
+      "sha256": "d043df0f0675e7fffed4cf8b8c33e28639ec9f21d445c21e7fe4985e4a9b5a91",
+      "nlink": "2"
+    },
+    {
+      "node": "n119",
+      "path": "frontend/node_modules/.pnpm/@rolldown+binding-win32-x64-msvc@1.2.10/node_modules/@rolldown/binding-win32-x64-msvc/rolldown-binding.win32-x64-msvc.node",
+      "size": 20789760,
+      "sha256": "c72663f97f8885b133a9df2dac434f81b4bedc243463b59e637cba309fb669eb",
+      "nlink": "2"
+    }
+  ],
+  "versions": [
+    {
+      "name": "aria-query",
+      "nodes": [
+        {
+          "id": "n014",
+          "version": "5.3.2",
+          "virtualInstance": "aria-query@5.3.2"
+        },
+        {
+          "id": "n067",
+          "version": "5.3.0",
+          "virtualInstance": "aria-query@5.3.0"
+        }
+      ]
+    },
+    {
+      "name": "dom-accessibility-api",
+      "nodes": [
+        {
+          "id": "n016",
+          "version": "0.6.3",
+          "virtualInstance": "dom-accessibility-api@0.6.3"
+        },
+        {
+          "id": "n068",
+          "version": "0.5.16",
+          "virtualInstance": "dom-accessibility-api@0.5.16"
+        }
+      ]
+    },
+    {
+      "name": "whatwg-url",
+      "nodes": [
+        {
+          "id": "n040",
+          "version": "17.1.2",
+          "virtualInstance": "whatwg-url@17.1.2"
+        },
+        {
+          "id": "n080",
+          "version": "16.0.1",
+          "virtualInstance": "whatwg-url@16.0.1"
+        }
+      ]
+    },
+    {
+      "name": "postcss",
+      "nodes": [
+        {
+          "id": "n047",
+          "version": "8.5.23",
+          "virtualInstance": "postcss@8.5.23"
+        },
+        {
+          "id": "n100",
+          "version": "8.5.28",
+          "virtualInstance": "postcss@8.5.28"
+        }
+      ]
+    }
+  ],
+  "projection": {
+    "occurrences": 160,
+    "proposedFiles": 15468,
+    "proposedBytes": 425858880,
+    "duplicateInstances": 21,
+    "conflicts": 25
+  },
+  "projectionResult": "NO_GO_FOR_THIS_PROJECTION",
+  "primaryBlocker": {
+    "node": "n013",
+    "name": "@testing-library/dom",
+    "source": "frontend/node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom",
+    "occurrences": [
+      "node_modules/@testing-library/jest-dom/node_modules/@testing-library/dom",
+      "node_modules/@testing-library/react/node_modules/@testing-library/dom",
+      "node_modules/@testing-library/user-event/node_modules/@testing-library/dom"
+    ]
+  }
+}

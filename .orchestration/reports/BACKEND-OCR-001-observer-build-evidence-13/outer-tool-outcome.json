@@ -1,0 +1,32 @@
+{
+  "ordinary_approval": "require_escalated request executed",
+  "approval_requests": 1,
+  "outer_exit_code": 0,
+  "initial_tool_chunk": "dcf732",
+  "session_id": 47453,
+  "completion_chunk": "c8ce29",
+  "python_argv": [
+    "-I",
+    "-S",
+    "-B",
+    ".orchestration/reports/BACKEND-OCR-001-observer-build-13.py",
+    "--pins-sha256",
+    "3600a69758a30cd2829c74d5e785538562ddf10d6e06ff5fe23fb923da0e5f40",
+    "--context-sha256",
+    "b564f4f43a0a176515d734bb852f33217cab304759baf2c7bfcd096b2a5ae91f",
+    "--review-sha256",
+    "c71892ec72ad8d1ca28f528e0b7ec2cc9895498c6c60c5b1e53850b467928595",
+    "--parent-sha256",
+    "fef6e0cf03b183b97e30b52465edb4af21983ff0e8d91961bea1d33ca732bb06"
+  ],
+  "reviewed_wrapper_hash_prechecked": "d1e8a36351d17759e9bcef0b2aed5673b57eba853454ae7b416252159ec7d04b",
+  "wrapper_stdout": {
+    "status": "BUILD_AND_RESTRICTED_METADATA_PASS",
+    "build_attempts": 1,
+    "build_exit_code": 0,
+    "image_id": "sha256:932ae646c7e8873083724512859bfa89ce0e3c3c7ee1093c6260788d76d66d51",
+    "source_unchanged": true
+  },
+  "no_retry": true,
+  "no_acl_change": true
+}

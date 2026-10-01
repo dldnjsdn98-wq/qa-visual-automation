@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "status": "FROZEN_STATIC_PREPARATION_ONLY_NOT_EXECUTABLE",
+  "files_count": 12,
+  "review_sha256": "4baf117538d1a94386b9dab74b53d42869ec90faae41ca1cd434cb25b26e7a0e",
+  "review_verdict": "PASS_STATIC_PREPARATION_ONLY / NOT_EXECUTABLE",
+  "scope": "Own16 direct artifacts only. Review certifies its named frozen inputs; final manifest membership/readback is parent-verified, not an independent runtime gate. No historical14 manifest is bound.",
+  "files": [
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-wrapper-16.py",
+      "bytes": 10394,
+      "sha256": "3206c18ca8bf0a6657552518f5fb257d7178b742294be2ba5d73c4ef81fe72ad"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-input-schema-16.json",
+      "bytes": 1728,
+      "sha256": "70e514a1e9a9c1ad8f5c0e6eb32c16a59d1747dcc7329223777a9cc5e61df699"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-inputs-16.json",
+      "bytes": 406,
+      "sha256": "e811e28a4904fb52730fb01767762bcafec8c38660110348b212009664cc6198"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-lifecycle-16.md",
+      "bytes": 11540,
+      "sha256": "fb1abe66fea3ac0f0715409f522ec82d84ace6dd313c18c2e9cdd0957656f13a"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-inventory-16.json",
+      "bytes": 94169,
+      "sha256": "13410499bea87b77f6a21afdbe4377519641a49dd7e2a143f9f103eac840dc6d"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-inventory-16.md",
+      "bytes": 10196,
+      "sha256": "bad9a4ecb4ab4690287fb340d99b88792017c0bf3c8cf896b79bc2cd41f144a4"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-static-cases-16.json",
+      "bytes": 20615,
+      "sha256": "1e600ebc856237abe663e42f34656700d4584294cc7f1fc9d24158241efe3b45"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-packet-16.md",
+      "bytes": 7745,
+      "sha256": "8b5c113066cd620c1f19c20b968ad0f418bf932417f01ae66c1375d7b57f2091"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-parent-static-checks-16.json",
+      "bytes": 1345,
+      "sha256": "3799f357adbaa140e6b67dc870324d2656735da7adb7879b047eb4d7d8ebb53f"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-prereview-16.md",
+      "bytes": 1930,
+      "sha256": "835b6ff8be472ff90fb72bc2931183efbf1db6997eecd0667338e2a2e1089e67"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-review-16.md",
+      "bytes": 11253,
+      "sha256": "4baf117538d1a94386b9dab74b53d42869ec90faae41ca1cd434cb25b26e7a0e"
+    },
+    {
+      "path": ".orchestration/handoffs/BACKEND-OCR-001-realrunner-packet-16.md",
+      "bytes": 3158,
+      "sha256": "f9261fb7de3c1974df1a9a95611a467a140c002dcb6509566e56d45411604086"
+    }
+  ],
+  "runtime_executed": false,
+  "test_cases_executed": 0,
+  "proposed_static_cases": 29,
+  "blockers": [
+    "unchanged fullconftest ownership gap",
+    "fixture instrumentation scope approval",
+    "lifecycle executor and watchdog absent",
+    "inner runtime/source attestation absent",
+    "model/DB/network/evidence prerequisites unknown",
+    "Architect and separate PM execution gates pending"
+  ]
+}

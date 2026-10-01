@@ -1,0 +1,82 @@
+{
+  "schema_version": 19,
+  "status": "PASS_SCOPED_PURE_FAKE_SAVED_RESULT",
+  "files_count": 11,
+  "files": [
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-publication-fake-attempt-19.json",
+      "bytes": 1803,
+      "sha256": "9841faea5c23f281315185f5d6c2237df96f4506fe76fd6061be71336ffc8e1a"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-publication-fake-execution-19.json",
+      "bytes": 4104,
+      "sha256": "f4d11871048b36aabf2ab5a0aa2f61e346bd50e925f1dcce1183dee2e3e9041c"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-publication-fake-stderr-19.txt",
+      "bytes": 5775,
+      "sha256": "73561b157b3b5b28de2dc156c6ae2c176e503d9ae17c6a1673d848b9a7eabc04"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-publication-fake-review-19.md",
+      "bytes": 4740,
+      "sha256": "e70320324f2532532a1f4a534044f0d7b3de6f44381f722946812771ca28a3fa"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-publication-fake-package-check-19.json",
+      "bytes": 4115,
+      "sha256": "d3da3cfb8e38e5d406706b056fb3abc8885b253439e33a8ec36419d2f974bbe9"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-publication-fake-final-19.md",
+      "bytes": 4206,
+      "sha256": "13373f843cf7e6e3f5474cbdacbcf0c3701aaf85732821b3c2923573d4617dc6"
+    },
+    {
+      "path": ".orchestration/handoffs/BACKEND-OCR-001-publication-fake-03-19.md",
+      "bytes": 2294,
+      "sha256": "90f348cba18edc376257e9a49c6cdf376861a78927ff71dcf3ffa1f8bf8895f1"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-publication-fake-tests-18.py",
+      "bytes": 23822,
+      "sha256": "3ab7c2270b8c441710011aff017a226223c052839bc785985d0f3cbdc149a6e7"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-publication-policy-18.py",
+      "bytes": 13712,
+      "sha256": "565fc684c03501786d0e1634e9ff8ca9ffbd7f0401c8e5b2113aceb357f26b3b"
+    },
+    {
+      "path": ".orchestration/handoffs/PHASE-3-publication-fake-validation-01.md",
+      "bytes": 3268,
+      "sha256": "8f2e793f81eecf347aa05e24a33a92f2a11a4034881b39c852b860886af027ee"
+    },
+    {
+      "path": ".pytest_cache/agent-clean-win/Scripts/python.exe",
+      "bytes": 274424,
+      "sha256": "0b471133e110cfb53a061cad528ce8e517d7b9ac41a0a396c39ad795a487fc14"
+    }
+  ],
+  "result": {
+    "attempts_authorized": 1,
+    "attempts_completed": 1,
+    "exit_code": 0,
+    "tests_run": 39,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "unittest_seconds": 0.006,
+    "review": "PASS_SCOPED_PURE_FAKE_SAVED_RESULT"
+  },
+  "frozen_references": {
+    "publication_design18_manifest_sha256": "43f8a86ba1b306f0c4acd656fe04729352a7e8217e3f8e614ffc0ceba7e5dc0d",
+    "realrunner17_manifest_sha256": "e172d7a8b17d56fbef3f0fe6ca318d5e8a19c4266ce602510c9995893ccdd92a"
+  },
+  "runtime": "HOLD",
+  "source_application": "NOT_APPLIED",
+  "acceptance": "AC-P3-01..04_NOT_RUN",
+  "branch": null,
+  "commit": null
+}

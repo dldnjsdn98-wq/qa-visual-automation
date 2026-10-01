@@ -1,0 +1,14 @@
+{
+  "result": "PASS",
+  "checkedOriginalMetadata": 14114,
+  "sourceContentHashReadCount": 14099,
+  "finalSourceCheck": "metadata/path identity only; no second full content hash or ACL/race qualification",
+  "priorProofPins": "3 hashes and 11 evidence entries checked",
+  "graphAndProjectionConsistency": "static JSON invariants",
+  "failures": [],
+  "dependencyImport": "NOT_RUN",
+  "copy": "NOT_RUN",
+  "destinationIdentity": "NOT_RUN",
+  "typecheck": "NOT_RUN",
+  "build": "NOT_RUN"
+}

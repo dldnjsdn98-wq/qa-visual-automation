@@ -1,0 +1,16 @@
+{
+  "exit": 0,
+  "finished": "2026-09-26T02:46:44.731385191Z",
+  "id": "7cbe41314e49be38931280b09e6c05c4c9495486bd28f7d313c7325bde684769",
+  "image": "sha256:932ae646c7e8873083724512859bfa89ce0e3c3c7ee1093c6260788d76d66d51",
+  "memory": 536870912,
+  "name": "/qa-l1-4f9f97b1aff343c5be9bc3fed4589b60",
+  "network": "none",
+  "nonce": "4f9f97b1aff343c5be9bc3fed4589b60",
+  "oom": true,
+  "owner": "BACKEND-OCR-001-L1-capture-03",
+  "running": false,
+  "started": "2026-09-26T02:46:43.69585238Z",
+  "status": "exited",
+  "swap": 536870912
+}

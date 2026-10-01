@@ -1,0 +1,16 @@
+--- .orchestration/reports/BACKEND-OCR-001-observer-test-prospective-09.py
++++ .orchestration/reports/BACKEND-OCR-001-observer-test-prospective-10.py
+@@ -409,7 +409,12 @@
+         assert anon_bytes >= _L1_BASELINE, "baseline must be touched anonymous resident memory"
+         facts["baseline_ready_snapshot"] = _l1_snapshot("baseline_ready", os.getpid(), handle.pid)
+         _l1_persist_snapshot(tmp_path / "l1-baseline.json", facts["baseline_ready_snapshot"])
+-        current = int(Path("/sys/fs/cgroup/memory.current").read_text())
++        facts.update(memory_current_before_gate=None, headroom_before_gate=None)
++        try:
++            current = int(Path("/sys/fs/cgroup/memory.current").read_text())
++        except Exception as error:
++            facts["memory_current_before_gate_error"] = type(error).__name__
++            raise
+         headroom = _L1_CAP - current
+         facts.update(memory_current_before_gate=current, headroom_before_gate=headroom)
+         assert 64 * 1024 * 1024 <= headroom <= 160 * 1024 * 1024, "fixed headroom precondition"

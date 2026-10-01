@@ -1,0 +1,249 @@
+{
+  "schema_version": 18,
+  "scope": "STATIC_PACKAGE_ONLY",
+  "requested_model": "gpt-5.6-terra/high",
+  "actual_model": null,
+  "artifacts": [
+    {
+      "path": ".orchestration/handoffs/BACKEND-OCR-001-realrunner-lifecycle-17.md",
+      "bytes": 5218,
+      "sha256": "105067484f22393983884cf826957032c6eacfc0c7d216730778f5318b2ae3b3"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-publication-application-map-18.json",
+      "bytes": 2955,
+      "sha256": "d9e5dac0d3a4c984194d07c07d634adb7e5eae13463f8527c39d58cd08982065"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-publication-callsites-18.md",
+      "bytes": 6734,
+      "sha256": "43a44cb86086c3ff537926e9978d76459186361b9ebca64abe97d5ce5b3b3562"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-publication-claims-18.md",
+      "bytes": 4150,
+      "sha256": "afb9cc8fc814d60405d4da0c4a454be9416ec03641b364c5572c77864dab0564"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-publication-compose-18.py",
+      "bytes": 13947,
+      "sha256": "773011c585fa4d70c6860a46694411accaa31af4f2af31778d51d25795128c25"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-publication-fake-matrix-18.md",
+      "bytes": 10131,
+      "sha256": "5e806d2e88c4f3687c4d184b099f9ad0f3e53c08b090c5a9abfe1ac77dbcff06"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-publication-fake-tests-18.py",
+      "bytes": 23822,
+      "sha256": "3ab7c2270b8c441710011aff017a226223c052839bc785985d0f3cbdc149a6e7"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-publication-inputs-18.json",
+      "bytes": 647,
+      "sha256": "acb5c96ca4c1aae9be8bbb9de24141bdcb8cd0448c3018bd8250ac58cbcc7de9"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-publication-integration-18.md",
+      "bytes": 7268,
+      "sha256": "1564bcaa9cd32d89d41ef22e7032a11fc5259ec18d1c1e93bf1b157781ecb880"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-publication-io-18.py",
+      "bytes": 12393,
+      "sha256": "6e84c574a7b88a54675089a3fad9d3bbd329e78bcdfae80d6b515ac5c834d3be"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-publication-policy-18.py",
+      "bytes": 13712,
+      "sha256": "565fc684c03501786d0e1634e9ff8ca9ffbd7f0401c8e5b2113aceb357f26b3b"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-publication-protocol-18.md",
+      "bytes": 17108,
+      "sha256": "8fb46e319ef6e83942b8d20f8431b33f039d6291073b6ec46d4b832380e20f49"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-publication-runtime-18.py",
+      "bytes": 27746,
+      "sha256": "5d8b055ac301284bcc61a65efdf4ede7f0b47ac4c17e749a3898e1ef0b40ef6e"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-publication-session-18.py",
+      "bytes": 20388,
+      "sha256": "a7ad2a6415d7ebe9f2c704555a6f93bf01549f6afa03df04a5d6b0ab07865c03"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-publication-source-contract-18.json",
+      "bytes": 17517,
+      "sha256": "32e09fa3738ddfb3ddfe65dc87e235940cbb240c8336650dea4ca74c0f29efa1"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-publication-static-check-18.py",
+      "bytes": 5421,
+      "sha256": "580fe381246db6183d7bfaf2f5ddb794561b029b03eebefd77959899c162dfd5"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-publication-static-results-18.json",
+      "bytes": 3189,
+      "sha256": "30d6ce2b54e17c47c65ae441527ca6184676ae4775fcd242693824e2a927378c"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-publication-successor-18.patch",
+      "bytes": 74555,
+      "sha256": "8db3531b8c1f9c90ff01a7b1eeed87d5d0dbd3f4a2aaee1dd33adb50cf955259"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-publication-validation-18.md",
+      "bytes": 3337,
+      "sha256": "f3161db1233b43dbd66adf5b03a13f9ea22700ed3dc48a46130865560784a022"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-publication-wrapper-18.py",
+      "bytes": 24137,
+      "sha256": "c0694f64472c31a23f823b8f544622d8ae55ff0ee93fb176587dc9d2afa9d1ba"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-application-17.patch",
+      "bytes": 60820,
+      "sha256": "aeca3f2096571c613c98fa2f55cf41c974ba93ee840262362db1496b3f784b0e"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-application-map-17.json",
+      "bytes": 1719,
+      "sha256": "70b888e25f2ab991398a3813362c5c0bd60407c6f268334f6c4ae0b9733f07a1"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-conftest-proposed-17.py",
+      "bytes": 4095,
+      "sha256": "d703687d35b974f95579da9dbc4999f6d161a55a832a4830b880ea0cc1de7347"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-core-17.py",
+      "bytes": 8750,
+      "sha256": "c9afdbc33e26dac3df6284a39b2c867511817e78a96162e1883ed0c7ce598dd6"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-fake-boundary-review-17.md",
+      "bytes": 5479,
+      "sha256": "d64160258fba2b8e194281b0b801b20001f4749a3b270a5b781c2d61267ff5e4"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-fake-evidence-17/attempt.json",
+      "bytes": 602,
+      "sha256": "0efd4c50f76caa2ed782423a529503532480257a271ae0b41996059387f0ef6b"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-fake-evidence-17/result.json",
+      "bytes": 281,
+      "sha256": "bf9b325374f7b34125b34c99fbd0bbe6ef86f389dee0f6651bd8f140de7745d6"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-fake-evidence-17/stderr.log",
+      "bytes": 146,
+      "sha256": "bd6185d92603cc6eb21a3f831bec910c261f0e371b9c8804e5893eaee5dbac9b"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-fake-evidence-17/stdout.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-fake-tests-17.py",
+      "bytes": 26687,
+      "sha256": "4f11dcd4991bf3bd704d5b9afedd91d3fcee27342ede905e488b01717bd43184"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-fake-tests-design-17.md",
+      "bytes": 10049,
+      "sha256": "a077543180ee0627c3166162fe1e2ba78659b6b678a2f8b95b81ea14193f9f5e"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-final-17.md",
+      "bytes": 3809,
+      "sha256": "ca03d76ccd7c852bdcb159a6b5697b098c16f77c9770015286a8ea8f19dcadc0"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-fixture-17.patch",
+      "bytes": 1797,
+      "sha256": "945922866330b1e48ecc87ce89406a464c071b0b36017683342f4748a922a622"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-implementation-17.md",
+      "bytes": 14681,
+      "sha256": "cab08bdd22857d4b47f30d7eb8079feb031402f9d67c357ddbcf6bcd1441ea7e"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-input-schema-17.json",
+      "bytes": 3067,
+      "sha256": "c68ea6f384aab75c7b25f31c832731b3833661990442483aa9a3b737427c5f23"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-inputs-17.json",
+      "bytes": 397,
+      "sha256": "8cfa9305682efb15cad31f4131f509ce242b3d6f6437dda4097eaf2a6a87da0d"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-manifest-17.json",
+      "bytes": 6232,
+      "sha256": "e172d7a8b17d56fbef3f0fe6ca318d5e8a19c4266ce602510c9995893ccdd92a"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-package-check-17.json",
+      "bytes": 12492,
+      "sha256": "c6360c52667ae0e0fb739b2b8e3f4b8dda2e6f0bc3652996ccb1665a877e6a19"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-packaging-17.md",
+      "bytes": 6543,
+      "sha256": "6e77893a7d02053d9770ff1a8317bd162bbc7062aabed30e91b3aab71cd6e2a2"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-parent-fake-boundary-17.json",
+      "bytes": 914,
+      "sha256": "ab715f64e2ef24df2fa06355d04f7684d889f8ca61cd6b8118c0c1db09eb04f3"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-review-17.md",
+      "bytes": 22916,
+      "sha256": "8beb17996b963b8aaa7e7cd64ccc2a4237bbc1343c365220c35e3d05c8f0c1bd"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-runtime-17.py",
+      "bytes": 25876,
+      "sha256": "a651143082e5bdb8b8c17a01c4decf713cf28e5aa0f9d8eb4f4ef85d257f8fe6"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-source-contract-17.json",
+      "bytes": 17085,
+      "sha256": "a19c92a0dc9631468f99bb52311124f5a2aa8d943461524469876f6fe61893dd"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-validation-17.md",
+      "bytes": 3204,
+      "sha256": "2342547088fdb2ded16a59c327a7ed094649bac8b2b7c6a62a994718d840f1bf"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-wrapper-17.py",
+      "bytes": 23065,
+      "sha256": "069abc4bf6b91ac7f6a5a92c72fa4ba456a4f9a7825f36694ec507f98aae4bca"
+    }
+  ],
+  "checks": {
+    "application_map_hashes": "PASS",
+    "source_closure_123": "PASS",
+    "static_result_hashes": "PASS",
+    "unknown_inputs_null": "PASS",
+    "frozen17_25_artifacts": "PASS"
+  },
+  "tests": "NOT_RUN",
+  "runtime": "NOT_RUN",
+  "source_application": "NOT_APPLIED",
+  "blockers": [
+    "Independent Mill18 review, parent final report/handoff and final manifest are not included; parent owns final packet. This snapshot is only the named static artifacts and frozen17 references.",
+    "Unknown transport, volume, rights, backend qualification, live executor/bootstrap and external inputs remain unresolved; prospective adapter digest is not actual qualification.",
+    "Packaging PASS values certify saved hash/JSON relationships only, not code safety, test results, source application or runtime readiness.",
+    "Initial packaging scope filter omitted the exact frozen17 handoff reference; corrected to include that manifest-listed path. Latest parent-refreshed18 saved bytes are used; no compose/static-check/test execution by this sidecar."
+  ]
+}

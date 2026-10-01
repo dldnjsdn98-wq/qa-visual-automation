@@ -1,0 +1,10 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.14, pytest-9.1.1, pluggy-1.6.0
+rootdir: C:\Dev\qa-visual-automation
+configfile: pyproject.toml
+collected 25 items / 1 deselected / 24 selected
+
+tests\backend\test_ocr_child_environment.py ........................     [100%]
+
+- generated xml file: C:\Dev\qa-visual-automation\.orchestration\reports\BACKEND-OCR-001-observer-validation-evidence-12\primary\result.xml -
+====================== 24 passed, 1 deselected in 0.13s =======================

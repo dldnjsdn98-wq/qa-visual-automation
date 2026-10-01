@@ -1,0 +1,35 @@
+{
+  "executable": "C:\\Dev\\qa-visual-automation\\.pytest_cache\\agent-clean-win\\Scripts\\python.exe",
+  "argv": [
+    "-B",
+    "-m",
+    "pytest",
+    "--noconftest",
+    "-p",
+    "no:cacheprovider",
+    "-o",
+    "addopts=",
+    "tests/backend/test_ocr_child_environment.py",
+    "-k",
+    "not runner_reexport",
+    "--basetemp",
+    "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-observer-validation-evidence-12\\primary/basetemp",
+    "--junitxml",
+    "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-observer-validation-evidence-12\\primary/result.xml"
+  ],
+  "cwd": "C:\\Dev\\qa-visual-automation",
+  "started_utc": "2026-09-26T02:16:14.0605348Z",
+  "attempt": 1,
+  "env_set": {
+    "PYTEST_DISABLE_PLUGIN_AUTOLOAD": "1",
+    "PYTHONDONTWRITEBYTECODE": "1"
+  },
+  "env_removed": [
+    "QA_OCR_NATIVE_CONTAINMENT_TEST",
+    "QA_OCR_NATIVE_PRESSURE_TEST",
+    "PYTEST_ADDOPTS",
+    "PYTEST_PLUGINS"
+  ],
+  "ambient_values_logged": false,
+  "basetemp_previously_absent": true
+}

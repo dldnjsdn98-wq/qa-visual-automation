@@ -1,0 +1,735 @@
+{
+  "importer": ".",
+  "lockfileVersion": "9.0",
+  "parserScope": "pinned scalar importer/snapshot maps only",
+  "contexts": [
+    {
+      "node": "n000",
+      "snapshotKey": "@testing-library/jest-dom@7.0.1(@testing-library/dom@10.4.2)(vitest@5.0.1(@types/node@24.13.6)(jsdom@30.1.1)(vite@8.3.0(@types/node@24.13.6)))",
+      "virtualInstance": "@testing-library+jest-dom@7_72395e5c9ec57558039495a64194c413"
+    },
+    {
+      "node": "n001",
+      "snapshotKey": "@testing-library/react@16.3.3(@testing-library/dom@10.4.2)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)",
+      "virtualInstance": "@testing-library+react@16.3_7c75ab20cc4ac7e43eae238a37408170"
+    },
+    {
+      "node": "n002",
+      "snapshotKey": "@testing-library/user-event@14.6.7(@testing-library/dom@10.4.2)",
+      "virtualInstance": "@testing-library+user-event_267787e53719c1168c3aa98effc69a20"
+    },
+    {
+      "node": "n003",
+      "snapshotKey": "@types/node@24.13.6",
+      "virtualInstance": "@types+node@24.13.6"
+    },
+    {
+      "node": "n004",
+      "snapshotKey": "@types/react@19.3.0",
+      "virtualInstance": "@types+react@19.3.0"
+    },
+    {
+      "node": "n005",
+      "snapshotKey": "@types/react-dom@19.3.0(@types/react@19.3.0)",
+      "virtualInstance": "@types+react-dom@19.3.0_@types+react@19.3.0"
+    },
+    {
+      "node": "n006",
+      "snapshotKey": "jsdom@30.1.1",
+      "virtualInstance": "jsdom@30.1.1"
+    },
+    {
+      "node": "n007",
+      "snapshotKey": "next@16.3.6(@types/node@24.13.6)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)",
+      "virtualInstance": "next@16.3.6_@types+node@24._da50992b59334c77a30e2c76b5f2fc01"
+    },
+    {
+      "node": "n008",
+      "snapshotKey": "react@19.3.0",
+      "virtualInstance": "react@19.3.0"
+    },
+    {
+      "node": "n009",
+      "snapshotKey": "react-dom@19.3.0(react@19.3.0)",
+      "virtualInstance": "react-dom@19.3.0_react@19.3.0"
+    },
+    {
+      "node": "n010",
+      "snapshotKey": "typescript@5.9.3",
+      "virtualInstance": "typescript@5.9.3"
+    },
+    {
+      "node": "n011",
+      "snapshotKey": "vitest@5.0.1(@types/node@24.13.6)(jsdom@30.1.1)(vite@8.3.0(@types/node@24.13.6))",
+      "virtualInstance": "vitest@5.0.1_@types+node@24_71598b4cda438733dd5a407c61ed089c"
+    }
+  ],
+  "checks": [],
+  "skipped": [],
+  "unbound": [
+    {
+      "node": "n012",
+      "name": "@adobe/css-tools",
+      "version": "4.5.0",
+      "source": "frontend/node_modules/.pnpm/@adobe+css-tools@4.5.0/node_modules/@adobe/css-tools"
+    },
+    {
+      "node": "n013",
+      "name": "@testing-library/dom",
+      "version": "10.4.2",
+      "source": "frontend/node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom"
+    },
+    {
+      "node": "n014",
+      "name": "aria-query",
+      "version": "5.3.2",
+      "source": "frontend/node_modules/.pnpm/aria-query@5.3.2/node_modules/aria-query"
+    },
+    {
+      "node": "n015",
+      "name": "css.escape",
+      "version": "1.5.1",
+      "source": "frontend/node_modules/.pnpm/css.escape@1.5.1/node_modules/css.escape"
+    },
+    {
+      "node": "n016",
+      "name": "dom-accessibility-api",
+      "version": "0.6.3",
+      "source": "frontend/node_modules/.pnpm/dom-accessibility-api@0.6.3/node_modules/dom-accessibility-api"
+    },
+    {
+      "node": "n017",
+      "name": "picocolors",
+      "version": "1.1.1",
+      "source": "frontend/node_modules/.pnpm/picocolors@1.1.1/node_modules/picocolors"
+    },
+    {
+      "node": "n018",
+      "name": "redent",
+      "version": "3.0.0",
+      "source": "frontend/node_modules/.pnpm/redent@3.0.0/node_modules/redent"
+    },
+    {
+      "node": "n019",
+      "name": "@babel/runtime",
+      "version": "7.29.7",
+      "source": "frontend/node_modules/.pnpm/@babel+runtime@7.29.7/node_modules/@babel/runtime"
+    },
+    {
+      "node": "n020",
+      "name": "undici-types",
+      "version": "7.18.2",
+      "source": "frontend/node_modules/.pnpm/undici-types@7.18.2/node_modules/undici-types"
+    },
+    {
+      "node": "n021",
+      "name": "csstype",
+      "version": "3.2.3",
+      "source": "frontend/node_modules/.pnpm/csstype@3.2.3/node_modules/csstype"
+    },
+    {
+      "node": "n022",
+      "name": "@asamuzakjp/css-color",
+      "version": "7.0.1",
+      "source": "frontend/node_modules/.pnpm/@asamuzakjp+css-color@7.0.1/node_modules/@asamuzakjp/css-color"
+    },
+    {
+      "node": "n023",
+      "name": "@asamuzakjp/dom-selector",
+      "version": "9.2.1",
+      "source": "frontend/node_modules/.pnpm/@asamuzakjp+dom-selector@9.2.1/node_modules/@asamuzakjp/dom-selector"
+    },
+    {
+      "node": "n024",
+      "name": "@bramus/specificity",
+      "version": "2.4.2",
+      "source": "frontend/node_modules/.pnpm/@bramus+specificity@2.4.2/node_modules/@bramus/specificity"
+    },
+    {
+      "node": "n025",
+      "name": "@csstools/css-syntax-patches-for-csstree",
+      "version": "1.1.14",
+      "source": "frontend/node_modules/.pnpm/@csstools+css-syntax-patche_5621919104dbb96b20047855183bf66d/node_modules/@csstools/css-syntax-patches-for-csstree"
+    },
+    {
+      "node": "n026",
+      "name": "@exodus/bytes",
+      "version": "1.16.0",
+      "source": "frontend/node_modules/.pnpm/@exodus+bytes@1.16.0/node_modules/@exodus/bytes"
+    },
+    {
+      "node": "n027",
+      "name": "css-tree",
+      "version": "3.2.1",
+      "source": "frontend/node_modules/.pnpm/css-tree@3.2.1/node_modules/css-tree"
+    },
+    {
+      "node": "n028",
+      "name": "data-urls",
+      "version": "7.0.0",
+      "source": "frontend/node_modules/.pnpm/data-urls@7.0.0/node_modules/data-urls"
+    },
+    {
+      "node": "n029",
+      "name": "decimal.js",
+      "version": "10.6.0",
+      "source": "frontend/node_modules/.pnpm/decimal.js@10.6.0/node_modules/decimal.js"
+    },
+    {
+      "node": "n030",
+      "name": "html-encoding-sniffer",
+      "version": "7.0.0",
+      "source": "frontend/node_modules/.pnpm/html-encoding-sniffer@7.0.0/node_modules/html-encoding-sniffer"
+    },
+    {
+      "node": "n031",
+      "name": "is-potential-custom-element-name",
+      "version": "1.0.1",
+      "source": "frontend/node_modules/.pnpm/is-potential-custom-element-name@1.0.1/node_modules/is-potential-custom-element-name"
+    },
+    {
+      "node": "n032",
+      "name": "lru-cache",
+      "version": "11.5.3",
+      "source": "frontend/node_modules/.pnpm/lru-cache@11.5.3/node_modules/lru-cache"
+    },
+    {
+      "node": "n033",
+      "name": "parse5",
+      "version": "8.0.1",
+      "source": "frontend/node_modules/.pnpm/parse5@8.0.1/node_modules/parse5"
+    },
+    {
+      "node": "n034",
+      "name": "saxes",
+      "version": "6.0.0",
+      "source": "frontend/node_modules/.pnpm/saxes@6.0.0/node_modules/saxes"
+    },
+    {
+      "node": "n035",
+      "name": "tough-cookie",
+      "version": "6.0.2",
+      "source": "frontend/node_modules/.pnpm/tough-cookie@6.0.2/node_modules/tough-cookie"
+    },
+    {
+      "node": "n036",
+      "name": "undici",
+      "version": "8.11.0",
+      "source": "frontend/node_modules/.pnpm/undici@8.11.0/node_modules/undici"
+    },
+    {
+      "node": "n037",
+      "name": "w3c-xmlserializer",
+      "version": "6.0.0",
+      "source": "frontend/node_modules/.pnpm/w3c-xmlserializer@6.0.0/node_modules/w3c-xmlserializer"
+    },
+    {
+      "node": "n038",
+      "name": "webidl-conversions",
+      "version": "8.0.1",
+      "source": "frontend/node_modules/.pnpm/webidl-conversions@8.0.1/node_modules/webidl-conversions"
+    },
+    {
+      "node": "n039",
+      "name": "whatwg-mimetype",
+      "version": "5.0.0",
+      "source": "frontend/node_modules/.pnpm/whatwg-mimetype@5.0.0/node_modules/whatwg-mimetype"
+    },
+    {
+      "node": "n040",
+      "name": "whatwg-url",
+      "version": "17.1.2",
+      "source": "frontend/node_modules/.pnpm/whatwg-url@17.1.2/node_modules/whatwg-url"
+    },
+    {
+      "node": "n041",
+      "name": "xml-name-validator",
+      "version": "5.0.0",
+      "source": "frontend/node_modules/.pnpm/xml-name-validator@5.0.0/node_modules/xml-name-validator"
+    },
+    {
+      "node": "n042",
+      "name": "@next/env",
+      "version": "16.3.6",
+      "source": "frontend/node_modules/.pnpm/@next+env@16.3.6/node_modules/@next/env"
+    },
+    {
+      "node": "n043",
+      "name": "@next/swc-win32-x64-msvc",
+      "version": "16.3.6",
+      "source": "frontend/node_modules/.pnpm/@next+swc-win32-x64-msvc@16.3.6/node_modules/@next/swc-win32-x64-msvc"
+    },
+    {
+      "node": "n044",
+      "name": "@swc/helpers",
+      "version": "0.5.23",
+      "source": "frontend/node_modules/.pnpm/@swc+helpers@0.5.23/node_modules/@swc/helpers"
+    },
+    {
+      "node": "n045",
+      "name": "baseline-browser-mapping",
+      "version": "2.11.25",
+      "source": "frontend/node_modules/.pnpm/baseline-browser-mapping@2.11.25/node_modules/baseline-browser-mapping"
+    },
+    {
+      "node": "n046",
+      "name": "caniuse-lite",
+      "version": "1.0.30001810",
+      "source": "frontend/node_modules/.pnpm/caniuse-lite@1.0.30001810/node_modules/caniuse-lite"
+    },
+    {
+      "node": "n047",
+      "name": "postcss",
+      "version": "8.5.23",
+      "source": "frontend/node_modules/.pnpm/postcss@8.5.23/node_modules/postcss"
+    },
+    {
+      "node": "n048",
+      "name": "sharp",
+      "version": "0.35.4",
+      "source": "frontend/node_modules/.pnpm/sharp@0.35.4_@types+node@24.13.6/node_modules/sharp"
+    },
+    {
+      "node": "n049",
+      "name": "styled-jsx",
+      "version": "5.1.6",
+      "source": "frontend/node_modules/.pnpm/styled-jsx@5.1.6_react@19.3.0/node_modules/styled-jsx"
+    },
+    {
+      "node": "n050",
+      "name": "scheduler",
+      "version": "0.28.0",
+      "source": "frontend/node_modules/.pnpm/scheduler@0.28.0/node_modules/scheduler"
+    },
+    {
+      "node": "n051",
+      "name": "@types/chai",
+      "version": "5.2.3",
+      "source": "frontend/node_modules/.pnpm/@types+chai@5.2.3/node_modules/@types/chai"
+    },
+    {
+      "node": "n052",
+      "name": "@vitest/mocker",
+      "version": "5.0.1",
+      "source": "frontend/node_modules/.pnpm/@vitest+mocker@5.0.1_vite@8.3.0_@types+node@24.13.6_/node_modules/@vitest/mocker"
+    },
+    {
+      "node": "n053",
+      "name": "chai",
+      "version": "6.2.2",
+      "source": "frontend/node_modules/.pnpm/chai@6.2.2/node_modules/chai"
+    },
+    {
+      "node": "n054",
+      "name": "es-module-lexer",
+      "version": "2.3.2",
+      "source": "frontend/node_modules/.pnpm/es-module-lexer@2.3.2/node_modules/es-module-lexer"
+    },
+    {
+      "node": "n055",
+      "name": "expect-type",
+      "version": "1.4.0",
+      "source": "frontend/node_modules/.pnpm/expect-type@1.4.0/node_modules/expect-type"
+    },
+    {
+      "node": "n056",
+      "name": "magic-string",
+      "version": "1.4.2",
+      "source": "frontend/node_modules/.pnpm/magic-string@1.4.2/node_modules/magic-string"
+    },
+    {
+      "node": "n057",
+      "name": "obug",
+      "version": "2.2.1",
+      "source": "frontend/node_modules/.pnpm/obug@2.2.1/node_modules/obug"
+    },
+    {
+      "node": "n058",
+      "name": "picomatch",
+      "version": "4.0.7",
+      "source": "frontend/node_modules/.pnpm/picomatch@4.0.7/node_modules/picomatch"
+    },
+    {
+      "node": "n059",
+      "name": "std-env",
+      "version": "4.2.0",
+      "source": "frontend/node_modules/.pnpm/std-env@4.2.0/node_modules/std-env"
+    },
+    {
+      "node": "n060",
+      "name": "tinybench",
+      "version": "6.1.4",
+      "source": "frontend/node_modules/.pnpm/tinybench@6.1.4/node_modules/tinybench"
+    },
+    {
+      "node": "n061",
+      "name": "tinyexec",
+      "version": "1.3.0",
+      "source": "frontend/node_modules/.pnpm/tinyexec@1.3.0/node_modules/tinyexec"
+    },
+    {
+      "node": "n062",
+      "name": "tinyglobby",
+      "version": "0.2.17",
+      "source": "frontend/node_modules/.pnpm/tinyglobby@0.2.17/node_modules/tinyglobby"
+    },
+    {
+      "node": "n063",
+      "name": "vite",
+      "version": "8.3.0",
+      "source": "frontend/node_modules/.pnpm/vite@8.3.0_@types+node@24.13.6/node_modules/vite"
+    },
+    {
+      "node": "n064",
+      "name": "why-is-node-running",
+      "version": "2.3.0",
+      "source": "frontend/node_modules/.pnpm/why-is-node-running@2.3.0/node_modules/why-is-node-running"
+    },
+    {
+      "node": "n065",
+      "name": "@babel/code-frame",
+      "version": "7.29.7",
+      "source": "frontend/node_modules/.pnpm/@babel+code-frame@7.29.7/node_modules/@babel/code-frame"
+    },
+    {
+      "node": "n066",
+      "name": "@types/aria-query",
+      "version": "5.0.4",
+      "source": "frontend/node_modules/.pnpm/@types+aria-query@5.0.4/node_modules/@types/aria-query"
+    },
+    {
+      "node": "n067",
+      "name": "aria-query",
+      "version": "5.3.0",
+      "source": "frontend/node_modules/.pnpm/aria-query@5.3.0/node_modules/aria-query"
+    },
+    {
+      "node": "n068",
+      "name": "dom-accessibility-api",
+      "version": "0.5.16",
+      "source": "frontend/node_modules/.pnpm/dom-accessibility-api@0.5.16/node_modules/dom-accessibility-api"
+    },
+    {
+      "node": "n069",
+      "name": "lz-string",
+      "version": "1.5.0",
+      "source": "frontend/node_modules/.pnpm/lz-string@1.5.0/node_modules/lz-string"
+    },
+    {
+      "node": "n070",
+      "name": "pretty-format",
+      "version": "27.5.1",
+      "source": "frontend/node_modules/.pnpm/pretty-format@27.5.1/node_modules/pretty-format"
+    },
+    {
+      "node": "n071",
+      "name": "indent-string",
+      "version": "4.0.0",
+      "source": "frontend/node_modules/.pnpm/indent-string@4.0.0/node_modules/indent-string"
+    },
+    {
+      "node": "n072",
+      "name": "strip-indent",
+      "version": "3.0.0",
+      "source": "frontend/node_modules/.pnpm/strip-indent@3.0.0/node_modules/strip-indent"
+    },
+    {
+      "node": "n073",
+      "name": "@csstools/css-calc",
+      "version": "3.4.0",
+      "source": "frontend/node_modules/.pnpm/@csstools+css-calc@3.4.0_@c_2890c6a65aa9b6b5d7856150ce77fa7e/node_modules/@csstools/css-calc"
+    },
+    {
+      "node": "n074",
+      "name": "@csstools/css-color-parser",
+      "version": "4.2.3",
+      "source": "frontend/node_modules/.pnpm/@csstools+css-color-parser@_0211899857d0b31ddb20171e5feaa18a/node_modules/@csstools/css-color-parser"
+    },
+    {
+      "node": "n075",
+      "name": "@csstools/css-parser-algorithms",
+      "version": "4.0.0",
+      "source": "frontend/node_modules/.pnpm/@csstools+css-parser-algori_b498bbb7c2a01fba2f8617425262c13a/node_modules/@csstools/css-parser-algorithms"
+    },
+    {
+      "node": "n076",
+      "name": "@csstools/css-tokenizer",
+      "version": "4.0.1",
+      "source": "frontend/node_modules/.pnpm/@csstools+css-tokenizer@4.0.1/node_modules/@csstools/css-tokenizer"
+    },
+    {
+      "node": "n077",
+      "name": "bidi-js",
+      "version": "1.1.0",
+      "source": "frontend/node_modules/.pnpm/bidi-js@1.1.0/node_modules/bidi-js"
+    },
+    {
+      "node": "n078",
+      "name": "mdn-data",
+      "version": "2.27.1",
+      "source": "frontend/node_modules/.pnpm/mdn-data@2.27.1/node_modules/mdn-data"
+    },
+    {
+      "node": "n079",
+      "name": "source-map-js",
+      "version": "1.2.1",
+      "source": "frontend/node_modules/.pnpm/source-map-js@1.2.1/node_modules/source-map-js"
+    },
+    {
+      "node": "n080",
+      "name": "whatwg-url",
+      "version": "16.0.1",
+      "source": "frontend/node_modules/.pnpm/whatwg-url@16.0.1/node_modules/whatwg-url"
+    },
+    {
+      "node": "n081",
+      "name": "entities",
+      "version": "8.1.0",
+      "source": "frontend/node_modules/.pnpm/entities@8.1.0/node_modules/entities"
+    },
+    {
+      "node": "n082",
+      "name": "xmlchars",
+      "version": "2.2.0",
+      "source": "frontend/node_modules/.pnpm/xmlchars@2.2.0/node_modules/xmlchars"
+    },
+    {
+      "node": "n083",
+      "name": "tldts",
+      "version": "7.4.15",
+      "source": "frontend/node_modules/.pnpm/tldts@7.4.15/node_modules/tldts"
+    },
+    {
+      "node": "n084",
+      "name": "tr46",
+      "version": "6.0.0",
+      "source": "frontend/node_modules/.pnpm/tr46@6.0.0/node_modules/tr46"
+    },
+    {
+      "node": "n085",
+      "name": "tslib",
+      "version": "2.8.1",
+      "source": "frontend/node_modules/.pnpm/tslib@2.8.1/node_modules/tslib"
+    },
+    {
+      "node": "n086",
+      "name": "nanoid",
+      "version": "3.3.19",
+      "source": "frontend/node_modules/.pnpm/nanoid@3.3.19/node_modules/nanoid"
+    },
+    {
+      "node": "n087",
+      "name": "@img/colour",
+      "version": "1.1.0",
+      "source": "frontend/node_modules/.pnpm/@img+colour@1.1.0/node_modules/@img/colour"
+    },
+    {
+      "node": "n088",
+      "name": "@img/sharp-win32-x64",
+      "version": "0.35.4",
+      "source": "frontend/node_modules/.pnpm/@img+sharp-win32-x64@0.35.4/node_modules/@img/sharp-win32-x64"
+    },
+    {
+      "node": "n089",
+      "name": "detect-libc",
+      "version": "2.1.2",
+      "source": "frontend/node_modules/.pnpm/detect-libc@2.1.2/node_modules/detect-libc"
+    },
+    {
+      "node": "n090",
+      "name": "semver",
+      "version": "7.8.5",
+      "source": "frontend/node_modules/.pnpm/semver@7.8.5/node_modules/semver"
+    },
+    {
+      "node": "n091",
+      "name": "client-only",
+      "version": "0.0.1",
+      "source": "frontend/node_modules/.pnpm/client-only@0.0.1/node_modules/client-only"
+    },
+    {
+      "node": "n092",
+      "name": "@types/deep-eql",
+      "version": "4.0.2",
+      "source": "frontend/node_modules/.pnpm/@types+deep-eql@4.0.2/node_modules/@types/deep-eql"
+    },
+    {
+      "node": "n093",
+      "name": "assertion-error",
+      "version": "2.0.1",
+      "source": "frontend/node_modules/.pnpm/assertion-error@2.0.1/node_modules/assertion-error"
+    },
+    {
+      "node": "n094",
+      "name": "@jridgewell/trace-mapping",
+      "version": "0.3.31",
+      "source": "frontend/node_modules/.pnpm/@jridgewell+trace-mapping@0.3.31/node_modules/@jridgewell/trace-mapping"
+    },
+    {
+      "node": "n095",
+      "name": "@vitest/spy",
+      "version": "5.0.1",
+      "source": "frontend/node_modules/.pnpm/@vitest+spy@5.0.1/node_modules/@vitest/spy"
+    },
+    {
+      "node": "n096",
+      "name": "estree-walker",
+      "version": "3.0.3",
+      "source": "frontend/node_modules/.pnpm/estree-walker@3.0.3/node_modules/estree-walker"
+    },
+    {
+      "node": "n097",
+      "name": "@jridgewell/sourcemap-codec",
+      "version": "1.6.0",
+      "source": "frontend/node_modules/.pnpm/@jridgewell+sourcemap-codec@1.6.0/node_modules/@jridgewell/sourcemap-codec"
+    },
+    {
+      "node": "n098",
+      "name": "fdir",
+      "version": "6.5.0",
+      "source": "frontend/node_modules/.pnpm/fdir@6.5.0_picomatch@4.0.7/node_modules/fdir"
+    },
+    {
+      "node": "n099",
+      "name": "lightningcss",
+      "version": "1.33.0",
+      "source": "frontend/node_modules/.pnpm/lightningcss@1.33.0/node_modules/lightningcss"
+    },
+    {
+      "node": "n100",
+      "name": "postcss",
+      "version": "8.5.28",
+      "source": "frontend/node_modules/.pnpm/postcss@8.5.28/node_modules/postcss"
+    },
+    {
+      "node": "n101",
+      "name": "rolldown",
+      "version": "1.2.10",
+      "source": "frontend/node_modules/.pnpm/rolldown@1.2.10/node_modules/rolldown"
+    },
+    {
+      "node": "n102",
+      "name": "siginfo",
+      "version": "2.0.0",
+      "source": "frontend/node_modules/.pnpm/siginfo@2.0.0/node_modules/siginfo"
+    },
+    {
+      "node": "n103",
+      "name": "stackback",
+      "version": "0.0.2",
+      "source": "frontend/node_modules/.pnpm/stackback@0.0.2/node_modules/stackback"
+    },
+    {
+      "node": "n104",
+      "name": "@babel/helper-validator-identifier",
+      "version": "7.29.7",
+      "source": "frontend/node_modules/.pnpm/@babel+helper-validator-identifier@7.29.7/node_modules/@babel/helper-validator-identifier"
+    },
+    {
+      "node": "n105",
+      "name": "js-tokens",
+      "version": "4.0.0",
+      "source": "frontend/node_modules/.pnpm/js-tokens@4.0.0/node_modules/js-tokens"
+    },
+    {
+      "node": "n106",
+      "name": "dequal",
+      "version": "2.0.3",
+      "source": "frontend/node_modules/.pnpm/dequal@2.0.3/node_modules/dequal"
+    },
+    {
+      "node": "n107",
+      "name": "ansi-regex",
+      "version": "5.0.1",
+      "source": "frontend/node_modules/.pnpm/ansi-regex@5.0.1/node_modules/ansi-regex"
+    },
+    {
+      "node": "n108",
+      "name": "ansi-styles",
+      "version": "5.2.0",
+      "source": "frontend/node_modules/.pnpm/ansi-styles@5.2.0/node_modules/ansi-styles"
+    },
+    {
+      "node": "n109",
+      "name": "react-is",
+      "version": "17.0.2",
+      "source": "frontend/node_modules/.pnpm/react-is@17.0.2/node_modules/react-is"
+    },
+    {
+      "node": "n110",
+      "name": "min-indent",
+      "version": "1.0.1",
+      "source": "frontend/node_modules/.pnpm/min-indent@1.0.1/node_modules/min-indent"
+    },
+    {
+      "node": "n111",
+      "name": "@csstools/color-helpers",
+      "version": "6.1.1",
+      "source": "frontend/node_modules/.pnpm/@csstools+color-helpers@6.1.1/node_modules/@csstools/color-helpers"
+    },
+    {
+      "node": "n112",
+      "name": "require-from-string",
+      "version": "2.0.2",
+      "source": "frontend/node_modules/.pnpm/require-from-string@2.0.2/node_modules/require-from-string"
+    },
+    {
+      "node": "n113",
+      "name": "tldts-core",
+      "version": "7.4.15",
+      "source": "frontend/node_modules/.pnpm/tldts-core@7.4.15/node_modules/tldts-core"
+    },
+    {
+      "node": "n114",
+      "name": "punycode",
+      "version": "2.3.1",
+      "source": "frontend/node_modules/.pnpm/punycode@2.3.1/node_modules/punycode"
+    },
+    {
+      "node": "n115",
+      "name": "@jridgewell/resolve-uri",
+      "version": "3.1.2",
+      "source": "frontend/node_modules/.pnpm/@jridgewell+resolve-uri@3.1.2/node_modules/@jridgewell/resolve-uri"
+    },
+    {
+      "node": "n116",
+      "name": "@types/estree",
+      "version": "1.0.9",
+      "source": "frontend/node_modules/.pnpm/@types+estree@1.0.9/node_modules/@types/estree"
+    },
+    {
+      "node": "n117",
+      "name": "lightningcss-win32-x64-msvc",
+      "version": "1.33.0",
+      "source": "frontend/node_modules/.pnpm/lightningcss-win32-x64-msvc@1.33.0/node_modules/lightningcss-win32-x64-msvc"
+    },
+    {
+      "node": "n118",
+      "name": "@oxc-project/types",
+      "version": "0.151.0",
+      "source": "frontend/node_modules/.pnpm/@oxc-project+types@0.151.0/node_modules/@oxc-project/types"
+    },
+    {
+      "node": "n119",
+      "name": "@rolldown/binding-win32-x64-msvc",
+      "version": "1.2.10",
+      "source": "frontend/node_modules/.pnpm/@rolldown+binding-win32-x64-msvc@1.2.10/node_modules/@rolldown/binding-win32-x64-msvc"
+    },
+    {
+      "node": "n120",
+      "name": "@rolldown/pluginutils",
+      "version": "1.0.1",
+      "source": "frontend/node_modules/.pnpm/@rolldown+pluginutils@1.0.1/node_modules/@rolldown/pluginutils"
+    }
+  ],
+  "conflicts": [],
+  "summary": {
+    "assigned": 12,
+    "observedNodes": 121,
+    "checks": 0,
+    "skipped": 0,
+    "unbound": 109,
+    "conflicts": 0
+  },
+  "result": "INCOMPLETE"
+}

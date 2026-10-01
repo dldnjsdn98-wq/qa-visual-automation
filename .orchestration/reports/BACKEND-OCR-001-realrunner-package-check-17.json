@@ -1,0 +1,283 @@
+{
+  "schema_version": 1,
+  "status": "CORRECTED_CANDIDATE_PACKAGING_BINDINGS_MATCH_ONLY",
+  "generated_utc": "2026-09-27T13:58:23.747388+00:00",
+  "refresh_reason": "Parent reports atomic complete publication and CREATE ID validation fixes; packaging comparisons only, not correctness certification.",
+  "superseded_snapshot": {
+    "label": "Prior snapshot only, superseded for corrected final candidate",
+    "audit_sha256": "9e88d83a05809ec3ef8a36e35e4b72ebfded149445d01b75d24de99844d715dc",
+    "generated_utc": "2026-09-27T13:54:38.729354+00:00",
+    "prior_artifacts": [
+      {
+        "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-application-17.patch",
+        "bytes": 59512,
+        "sha256": "f0c3902b1e1a46b466a59d85f6e533133f01511d207bc7bf68aecd80a37ba3cc"
+      },
+      {
+        "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-application-map-17.json",
+        "bytes": 1719,
+        "sha256": "8eea23901a1562b32f0dd6d8d4e326749764937f71a6f4f8bd1b14810278011f"
+      },
+      {
+        "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-conftest-proposed-17.py",
+        "bytes": 4095,
+        "sha256": "d703687d35b974f95579da9dbc4999f6d161a55a832a4830b880ea0cc1de7347"
+      },
+      {
+        "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-core-17.py",
+        "bytes": 8750,
+        "sha256": "c9afdbc33e26dac3df6284a39b2c867511817e78a96162e1883ed0c7ce598dd6"
+      },
+      {
+        "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-fake-boundary-review-17.md",
+        "bytes": 5479,
+        "sha256": "d64160258fba2b8e194281b0b801b20001f4749a3b270a5b781c2d61267ff5e4"
+      },
+      {
+        "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-fake-evidence-17/attempt.json",
+        "bytes": 602,
+        "sha256": "0efd4c50f76caa2ed782423a529503532480257a271ae0b41996059387f0ef6b"
+      },
+      {
+        "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-fake-evidence-17/result.json",
+        "bytes": 281,
+        "sha256": "bf9b325374f7b34125b34c99fbd0bbe6ef86f389dee0f6651bd8f140de7745d6"
+      },
+      {
+        "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-fake-evidence-17/stderr.log",
+        "bytes": 146,
+        "sha256": "bd6185d92603cc6eb21a3f831bec910c261f0e371b9c8804e5893eaee5dbac9b"
+      },
+      {
+        "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-fake-evidence-17/stdout.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-fake-tests-17.py",
+        "bytes": 26687,
+        "sha256": "4f11dcd4991bf3bd704d5b9afedd91d3fcee27342ede905e488b01717bd43184"
+      },
+      {
+        "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-inventory-16.json",
+        "bytes": 94169,
+        "sha256": "13410499bea87b77f6a21afdbe4377519641a49dd7e2a143f9f103eac840dc6d"
+      },
+      {
+        "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-manifest-16.json",
+        "bytes": 3311,
+        "sha256": "eb4251a8210844fd798e6034aad3cfe7cbc2dad15fa79ec4e2782fd072382fe2"
+      },
+      {
+        "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-runtime-17.py",
+        "bytes": 25451,
+        "sha256": "3c6f7ad9f334f06809f855f0f11fbf38182b0ebd87186602b7dcbe69ce3827c3"
+      },
+      {
+        "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-source-contract-17.json",
+        "bytes": 17085,
+        "sha256": "7178248a163a47a6f230bf40b541d15c051bac65c7a17f9ac2d9d98d3507dc8d"
+      },
+      {
+        "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-wrapper-17.py",
+        "bytes": 22214,
+        "sha256": "e54d631af095d3219d445ba81e7d4ad9d744bc949d55f33c9185bb45c6b017f4"
+      }
+    ],
+    "prior_checks": {
+      "given_hashes_matched": true,
+      "old_source_raw_size_lf_unchanged": 117,
+      "prospective_closure": {
+        "count": 120,
+        "baseline": 117,
+        "new_absent": [
+          "backend/tools/ocr_qualification_core.py",
+          "backend/tools/ocr_qualification_runtime.py",
+          "backend/tools/ocr_qualification_wrapper.py"
+        ],
+        "replacement": "tests/backend/conftest.py",
+        "exact_contract_match": true
+      },
+      "full_patch": {
+        "targets": [
+          "tests/backend/conftest.py",
+          "backend/tools/ocr_qualification_core.py",
+          "backend/tools/ocr_qualification_runtime.py",
+          "backend/tools/ocr_qualification_wrapper.py"
+        ],
+        "matches_all_four": true,
+        "comparison": "UTF-8 text with CRLF->LF in memory only; exact raw bytes/sizes bound separately; not a raw line-ending reproduction or applied patch."
+      },
+      "saved_fake_evidence": {
+        "invocations_recorded": 1,
+        "tests_recorded": 42,
+        "exit_code_recorded": 0,
+        "before_after_bindings_match": true,
+        "rerun": false,
+        "scope": "Saved pure/fake42 only; proposal16 cases and native/product tests not executed by this audit."
+      },
+      "readback_stable": true
+    }
+  },
+  "checks": {
+    "corrected_parent_bindings_matched": 7,
+    "old_source_raw_size_lf_unchanged": 117,
+    "prospective_closure": {
+      "count": 120,
+      "baseline": 117,
+      "new_absent": [
+        "backend/tools/ocr_qualification_core.py",
+        "backend/tools/ocr_qualification_runtime.py",
+        "backend/tools/ocr_qualification_wrapper.py"
+      ],
+      "replacement": "tests/backend/conftest.py",
+      "exact_contract_match": true,
+      "claims": [
+        {
+          "target": "tests/backend/conftest.py",
+          "expected_before_sha256": "5561e5cd0d490b9385075b9d8a34b725752223ffda695c8bf51c6c610e2da79b",
+          "expected_before_state": "FILE",
+          "prospective_path": ".orchestration/reports/BACKEND-OCR-001-realrunner-conftest-proposed-17.py",
+          "bytes": 4095,
+          "sha256": "d703687d35b974f95579da9dbc4999f6d161a55a832a4830b880ea0cc1de7347",
+          "applied": false
+        },
+        {
+          "target": "backend/tools/ocr_qualification_core.py",
+          "expected_before_sha256": null,
+          "expected_before_state": "ABSENT",
+          "prospective_path": ".orchestration/reports/BACKEND-OCR-001-realrunner-core-17.py",
+          "bytes": 8750,
+          "sha256": "c9afdbc33e26dac3df6284a39b2c867511817e78a96162e1883ed0c7ce598dd6",
+          "applied": false
+        },
+        {
+          "target": "backend/tools/ocr_qualification_runtime.py",
+          "expected_before_sha256": null,
+          "expected_before_state": "ABSENT",
+          "prospective_path": ".orchestration/reports/BACKEND-OCR-001-realrunner-runtime-17.py",
+          "bytes": 25876,
+          "sha256": "a651143082e5bdb8b8c17a01c4decf713cf28e5aa0f9d8eb4f4ef85d257f8fe6",
+          "applied": false
+        },
+        {
+          "target": "backend/tools/ocr_qualification_wrapper.py",
+          "expected_before_sha256": null,
+          "expected_before_state": "ABSENT",
+          "prospective_path": ".orchestration/reports/BACKEND-OCR-001-realrunner-wrapper-17.py",
+          "bytes": 23065,
+          "sha256": "069abc4bf6b91ac7f6a5a92c72fa4ba456a4f9a7825f36694ec507f98aae4bca",
+          "applied": false
+        }
+      ]
+    },
+    "full_patch": {
+      "targets": [
+        "tests/backend/conftest.py",
+        "backend/tools/ocr_qualification_core.py",
+        "backend/tools/ocr_qualification_runtime.py",
+        "backend/tools/ocr_qualification_wrapper.py"
+      ],
+      "matches_all_four": true,
+      "comparison": "Raw patch hash bound; CRLF->LF normalized UTF-8 diff reconstruction only. Mixed original-fixture/new-module line endings not a raw reproduction/application proof; authoritative raw identities separately matched."
+    },
+    "saved_fake_evidence": {
+      "tests_recorded": 42,
+      "invocations_recorded": 1,
+      "exit_code_recorded": 0,
+      "core_and_saved_evidence_unchanged": true,
+      "rerun": false,
+      "scope": "Retained pure-core/fake evidence only; corrected runtime/wrapper not executed."
+    },
+    "artifact_readback_stable": true,
+    "source_readback_limit": "117 raw/size/LF identities matched during this refresh; final readback covers packaging artifacts and new-target absence, not a repeated117-source read."
+  },
+  "issues": [],
+  "artifacts": [
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-application-17.patch",
+      "bytes": 60820,
+      "sha256": "aeca3f2096571c613c98fa2f55cf41c974ba93ee840262362db1496b3f784b0e"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-application-map-17.json",
+      "bytes": 1719,
+      "sha256": "70b888e25f2ab991398a3813362c5c0bd60407c6f268334f6c4ae0b9733f07a1"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-conftest-proposed-17.py",
+      "bytes": 4095,
+      "sha256": "d703687d35b974f95579da9dbc4999f6d161a55a832a4830b880ea0cc1de7347"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-core-17.py",
+      "bytes": 8750,
+      "sha256": "c9afdbc33e26dac3df6284a39b2c867511817e78a96162e1883ed0c7ce598dd6"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-fake-boundary-review-17.md",
+      "bytes": 5479,
+      "sha256": "d64160258fba2b8e194281b0b801b20001f4749a3b270a5b781c2d61267ff5e4"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-fake-evidence-17/attempt.json",
+      "bytes": 602,
+      "sha256": "0efd4c50f76caa2ed782423a529503532480257a271ae0b41996059387f0ef6b"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-fake-evidence-17/result.json",
+      "bytes": 281,
+      "sha256": "bf9b325374f7b34125b34c99fbd0bbe6ef86f389dee0f6651bd8f140de7745d6"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-fake-evidence-17/stderr.log",
+      "bytes": 146,
+      "sha256": "bd6185d92603cc6eb21a3f831bec910c261f0e371b9c8804e5893eaee5dbac9b"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-fake-evidence-17/stdout.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-fake-tests-17.py",
+      "bytes": 26687,
+      "sha256": "4f11dcd4991bf3bd704d5b9afedd91d3fcee27342ede905e488b01717bd43184"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-inventory-16.json",
+      "bytes": 94169,
+      "sha256": "13410499bea87b77f6a21afdbe4377519641a49dd7e2a143f9f103eac840dc6d"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-manifest-16.json",
+      "bytes": 3311,
+      "sha256": "eb4251a8210844fd798e6034aad3cfe7cbc2dad15fa79ec4e2782fd072382fe2"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-runtime-17.py",
+      "bytes": 25876,
+      "sha256": "a651143082e5bdb8b8c17a01c4decf713cf28e5aa0f9d8eb4f4ef85d257f8fe6"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-source-contract-17.json",
+      "bytes": 17085,
+      "sha256": "a19c92a0dc9631468f99bb52311124f5a2aa8d943461524469876f6fe61893dd"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-wrapper-17.py",
+      "bytes": 23065,
+      "sha256": "069abc4bf6b91ac7f6a5a92c72fa4ba456a4f9a7825f36694ec507f98aae4bca"
+    }
+  ],
+  "source_reads_count": 117,
+  "limits": [
+    "No code correctness, runtime/static-code PASS or approval verdict. Mill final disposition not assessed.",
+    "No wrapper/core/fixture/test imports or execution, test rerun, Docker/native/DB/model/ACL/probe/source edits. Standard-library hashing/JSON/text comparisons only.",
+    "Only exact117 inventory paths read; ORM source files are not model weights. No recursive scan.",
+    "New source targets remain unapplied/absent; new image and runtime prerequisites unresolved. Parent owns final manifest/handoff.",
+    "Patch comparison normalizes CRLF in memory only; raw prospective identities are authoritative.",
+    "Only own package-check17 refreshed; no prior input/doc/core changes. No final Mill verdict claimed."
+  ],
+  "audit_tooling_note": "Initial audit stopped on a local fake-evidence path-filter omission (missing dictionary key), not detected source/artifact drift. Corrected only this audit logic and compared the six exact saved fake artifacts; no fake/core/test rerun."
+}

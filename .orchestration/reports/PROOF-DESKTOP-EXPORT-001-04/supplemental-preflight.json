@@ -1,0 +1,40 @@
+{
+  "payload": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\.pnpm\\@next+swc-win32-x64-msvc@16.3.6\\node_modules\\@next\\swc-win32-x64-msvc\\next-swc.win32-x64-msvc.node",
+  "present": true,
+  "version": "16.3.6",
+  "size": "106190336",
+  "nlink": "2",
+  "mtimeNs": "1790300635583478700",
+  "ctimeNs": "1790300638251102100",
+  "sha256": "7a9c553cb7efe1fd2529aa8c18e17d02cd80dfdb49a6b99ddfc75ef1e888d8dc",
+  "execution": "NOT_RUN",
+  "latestHandoffSha256": "96b6d115ae4b13391c635aff0ad9840782d2e7f74485624d61d630a53a6c4801",
+  "lockMismatch": {
+    "next": {
+      "lock": "16.3.4",
+      "installed": "16.3.6"
+    },
+    "react": {
+      "lock": "19.2.8",
+      "installed": "19.3.0"
+    },
+    "reactDom": {
+      "lock": "19.2.8",
+      "installed": "19.3.0"
+    },
+    "jsdom": {
+      "lock": "30.0.1",
+      "installed": "30.1.1"
+    },
+    "vitest": {
+      "lock": "5.0.0",
+      "installed": "5.0.1"
+    }
+  },
+  "typescript": {
+    "lock": "5.9.3",
+    "installed": "5.9.3"
+  },
+  "compilerAndSwcAuthorized": true,
+  "automaticDownloadAuthorized": false
+}

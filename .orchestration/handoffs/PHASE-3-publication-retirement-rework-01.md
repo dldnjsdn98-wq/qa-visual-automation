@@ -1,0 +1,21 @@
+# PM01 / narrow normal-retirement correction
+
+Date2026-09-28. Existing Architect02, ARCH-OCR-HARNESS-001. Root C:/Dev/qa-visual-automation; confirm safe cwd and read AGENTS/02 prompt. Highest gpt-6-astra/medium requested; actual model unverified.
+
+Exact independent r2 review report .orchestration/reports/REVIEW-ARCH-OCR-HARNESS-001-08-r2.md SHA256 d332c2e4224147936eeb1e2e814e961668fdd68ff1ddc27fa877840d364aed16; handoff5daf70de96f41f3796d021f3dfa39583b810e6c80fbdf2ea959ac4fddc9ba1dd. PM checked both saved hashes and full findings. Overall CHANGES_REQUESTED. R08-HARNESS-001 ACCEPTED for migration design correction only: preserve that work, do not repeat it unless this delta changes its premises. R08-HARNESS-002 remains open ONLY for normal R retirement and bounded host terminal authority. Prior schema/preauth corrections are accepted within static scope.
+
+## Required minimal delta
+
+Existing r2 quarantines all R TLS loss, allows only R to request EVIDENCE, allows W stop only in TEARDOWN and remove only in EVIDENCE. Normal R exit or stop thus destroys the authority needed to finish safely. Correct this closed state/authority gap without a general cleanup exception.
+
+Define a bounded authenticated normal-retirement handshake and exact host-local terminal authority, evidence/DB/writer/helper/child/container predicates and identities. Specify EVIDENCE/stop/remove/CLOSED transitions, actors, applicable deadlines, one-use authorization and failure paths. Retired R/P lose all new work rights. H retains only explicitly bounded terminal operations under its own retained owner/liveness/deadlines; no second Controller, remote cached grant, reconnect/replay or restoration after revoke. Specify which publication producer/consumer endpoints serve remaining host actions after Linux exits and what must be complete beforehand. Clean EOF/exit0 alone grants nothing.
+
+Provide static traces for natural successful exit; explicitly admitted stop if supported; EOF before acknowledgment; lost acknowledgment; nonzero/identity mismatch; pending child/helper/DB operation at retirement; late frames; guardian/host loss; expired evidence budget; failed remove or uncertain absence. Unexpected/late/ambiguous outcomes quarantine with no ordinary cleanup. Exact one-time expected closure must not broaden unexpected TLS-loss treatment. No extension/reset of existing resource/time budgets or DB ownership/writer requirements.
+
+## Ownership and completion
+
+Write only new own .orchestration/reports/ARCH-OCR-publication-execution-02-r3.md and paired same-named handoff. Prefer a compact, exact normative amendment to pinned r2 report2ec99d009bbf43dba04a086aaaa960d232eaf615a8574ef81bccb906c34b0d12, naming replaced clauses/tables and complete new retirement schema/transition rules; avoid copying unchanged58KB. State explicitly that unmodified r2 requirements remain, and supply consistency matrix for all affected references so precedence is unambiguous. If a self-contained revision is needed, identify exact delta and preserve accepted001 semantics. Include finding closure map/falsifiers, command/result ledger and exact hashes. No author self-acceptance; existing08 exact independent review required.
+
+Reuse available appropriate existing Architect support with disjoint analysis: highest Astra/medium for terminal authority/concurrency; high Sol/high for adversarial lifecycle trace; low Terra/high for bounded document consistency. If no existing support, parent performs bounded correction; no new app task or Backend agent duplication. Parent owns final two files; requested/actual models separate. Native responsiveness remains a substantive unresolved risk, not proof of model failure.
+
+Full17/18/19 preservation UNCONFIRMED; no blocked checker/reconstruction/runtime switch or bypass. Native lock-held Popen/pq send responsiveness unqualified;100ms not effective-revoke SLA. Topology PROPOSED_NOT_ADOPTED. No product/canonical/old evidence/PM-state edits, tests/imports/native/process-loss/TLS/DB/model/Docker/build/security/ACL/provisioning/denied retry; no39/42/14 rerun, commit or push. BothOS/Windows3/cleanup2/Korean/04/final08/admission/source/runtime holds and AC-P3-01..04 NOT_RUN preserved. Branch/commit null/null.

@@ -1,0 +1,30 @@
+# CR-DESKTOP-001 / PM common change and role assignments
+
+2026-09-29. Root C:/Dev/qa-visual-automation. New user direction supersedes web-delivery scope: installable program, no browser access required; check for updates at application startup from released Git changes. Planning only. Existing phases/evidence remain historical and are not desktop acceptance. Preserve all current work. No commit/push/deploy/install/security/provisioning authorized.
+
+Local Git commit alone cannot deliver updates to another PC. Recommended proposed flow: push selected remote release branch -> CI tests/build -> immutable version/commit/artifact mapping -> verified signed artifact and authenticated release metadata -> startup bounded check/download/verify -> safe staged replacement/restart at a quiescent boundary. Not every development commit is a release. Never git pull and execute arbitrary repo code. Branch/channel/hosting/signing keys/authentication/rollout policy remain undecided. Windows-first is a proposal, not a platform decision; preserve current Windows+Linux OCR contract until separately reviewed change.
+
+## Owner02 / ARCH-DESKTOP-001 READY
+
+Read AGENTS/02 prompt and current docs/code read-only. Own new docs/architecture/desktop-transition-proposal.md and .orchestration/handoffs/ARCH-DESKTOP-001-02.md only. Highest Astra/medium: runtime/topology/update trust and recovery impact. Compare Electron/Tauri/native, existing04 UI reuse, packaging/build dependencies/size/OS, local bundled vs remote vs hybrid Backend/DB/OCR/device-agent topology, local-only and multi-user implications. Recommend minimum viable cut with explicit rationale and user decisions; do not settle technology by assumption. Include source/file ownership, accepted old evidence compatibility matrix, phase/AC impact and exact staged role tasks. Distinguish desktop embedded web UI from external-browser product delivery.
+
+Design immutable release metadata, version/commit and artifact digests/signatures, trusted updater/bootstrap and signing/auth/key rotation policy, protected release selection, CI qualification, startup check deadlines, offline fallback, resumable partial downloads, verify-before-install, tamper/unsigned/wrong-platform/downgrade rejection, staged/atomic replace/restart, old-version health/rollback. Explain DB migration compatibility/backup restore under explicit ownership and interruption, no automatic DB reset, settings/screenshots/queue preservation and running capture/upload/OCR job quiescence. Avoid silent rollback against incompatible schema or arbitrary code execution from Git. No actual certificates/keys/hosting/listener/install changes.
+
+Coordinate saved impact notes from03/04/05/06. Existing safe subagents may analyze UI options and update threats in parallel with disjoint claims (Sol/high); parent owns final proposal, actual models separately unverified. No new app threads. Architecture -> existing08 independent review -> explicit PM adoption before implementation.
+
+## Impact-only tasks READY; no product changes
+
+- IMPACT-DESKTOP-BACKEND-001 /03, high Sol/high: own .orchestration/reports/IMPACT-DESKTOP-BACKEND-001-03.md. Assess API/storage/DB deployment/credentials/migration/update compatibility and current core20 reuse. Current core20 was active: preserve checkpoint and existing agents' outputs, stop expansion/new dependent slices; classify each artifact reusable, topology-bound, obsolete-with-evidence or unknown. Pure topology-independent work may finish only within its existing scope after owner documented impact; uncertain topology-bound work waits. No duplicate core20 assignment, application/test/runtime activation.
+- IMPACT-DESKTOP-UI-001 /04, medium Sol/medium: own .orchestration/reports/IMPACT-DESKTOP-UI-001-04.md. Compare existing UI reuse in Electron/Tauri/native, browser assumptions, local filesystem/IPC boundaries, lifecycle/update UX/accessibility; smallest reusable cut. No new web-only features or desktop implementation.
+- IMPACT-DESKTOP-OCR-001 /05, high Sol/high: own .orchestration/reports/IMPACT-DESKTOP-OCR-001-05.md. Model/native runtime packaging, resource limits/platform evidence, offline model assets, job/update concurrency and version compatibility. Preserve bothOS and historical failures; no runtime probes.
+- IMPACT-DESKTOP-UPLOAD-001 /06, high Sol/high: own .orchestration/reports/IMPACT-DESKTOP-UPLOAD-001-06.md. Queue/original durability across application upgrades/rollback, paths/config/metadata/API compatibility and in-flight response-loss/idempotency. No queue migration or agent implementation.
+
+Each note: actual current evidence/path, delta, reuse decision, blockers, recommended tasks/ownership/dependencies and falsifiable validation proposal, NOT_RUN where unexecuted, requested/actual models separated. Relevant role prompt remains authoritative except this new product delivery requirement. Completion means a saved report, not accepted plan. Inform existing02 of saved note or PM collects it. No broad reruns or new product edits.
+
+## Other roles
+
+08 existing chat 리뷰: notification only; REVIEW-ARCH-DESKTOP-001 BLOCKED until exact Architect submission plus impact notes, then PM activation. Plan future independent checks; no duplicate review now.07/09 retain original WAITING phases, receive change for device/integration compatibility awareness only; no implementation activation.10 not activated, no Git actions.
+
+## Shared gates
+
+Frontend live Web expansion HOLD pending approved transition plan. Backend/OCR/uploader work retained according to explicit impact assessment; no wholesale cancellation/deletion. Phase1/2 ACCEPTED remain historical, Phase3 IN_PROGRESS/allAC NOT_RUN. Existing native/security/runtime holds, Windows3/cleanup2 and tests39/42/14 not repeated. Preservation check17/18/19 passed as recorded, not desktop validation. No account/ACL/security/DB-reset/user-data removal, commit/push or deployment. Missing product/platform/distribution choices go into decision table; do useful read-only analysis meanwhile.

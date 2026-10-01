@@ -1,0 +1,136 @@
+--- .orchestration/reports/BACKEND-OCR-001-observer-focused-tests-candidate-09.py
++++ .orchestration/reports/BACKEND-OCR-001-observer-focused-tests-candidate-10.py
+@@ -200,6 +200,50 @@
+     assert stream.closed
+ 
+ 
++def test_diagnostic_snapshot_mixed_scalar_values(diagnostics, monkeypatch):
++    import json
++
++    fields = ["S", "1", "11"] + ["0"] * 16 + ["42"]
++    texts = {
++        "/sys/fs/cgroup/memory.current": "4096",
++        "/sys/fs/cgroup/memory.max": "536870912",
++        "/sys/fs/cgroup/memory.swap.max": "0",
++        "/sys/fs/cgroup/memory.stat": "anon 2048\nfile 1024\nkernel -1\nshmem 0\npagetables 1\nslab 2\nsock 3\nignored 999\n",
++        "/sys/fs/cgroup/memory.events": "low 1\nhigh 2\nmax 3\noom 4\noom_kill 5\noom_group_kill 6\n",
++        "/proc/11/stat": "11 (synthetic) " + " ".join(fields),
++        "/proc/11/status": "VmRSS: 8 kB\nRssAnon: 4 kB\nRssFile: -1 kB\nUnrequested: synthetic-private\n",
++    }
++    reads = []
++
++    def read(path, limit=65536):
++        reads.append(path)
++        assert len(texts[path]) < limit
++        return texts[path]
++
++    ticks = iter([100, 200])
++    monkeypatch.setattr(diagnostics, "_l1_read_text", read)
++    monkeypatch.setattr(diagnostics, "time", SimpleNamespace(monotonic_ns=lambda: next(ticks)))
++    result = diagnostics._l1_snapshot("observer_only", 11)
++    assert result["started_ns"] == 100 and result["finished_ns"] == 200
++    assert result["atomic"] is False
++    assert result["cgroup"]["memory.current"] == 4096
++    assert result["cgroup"]["memory.max"] == 536870912
++    assert result["cgroup"]["memory.swap.max"] == 0
++    assert result["cgroup"]["memory.stat"] == dict(
++        anon=2048, file=1024, kernel=None, shmem=0, pagetables=1, slab=2, sock=3, file_mapped=None)
++    assert result["cgroup"]["memory.events"] == dict(low=1, high=2, max=3, oom=4, oom_kill=5, oom_group_kill=6)
++    assert result["processes"] == {"child": None, "observer": dict(
++        pid=11, ppid=1, pgrp=11, start_ticks=42,
++        VmRSS_bytes=8192, RssAnon_bytes=4096, RssFile_bytes=None, RssShmem_bytes=None)}
++    assert result["errors"] == {
++        "memory.stat.kernel": "ValueError", "memory.stat.file_mapped": "KeyError",
++        "observer.RssFile": "ValueError", "observer.RssShmem": "KeyError",
++    }
++    assert set(reads) == set(texts) and len(reads) == len(texts)
++    assert "synthetic-private" not in json.dumps(result)
++    assert "Unrequested" not in json.dumps(result)
++
++
+ @pytest.mark.parametrize("kind", ["nonserializable", "oversized"])
+ def test_diagnostic_invalid_output_precedes_file_access(diagnostics, monkeypatch, kind):
+     def no_path(*args):
+@@ -212,7 +256,8 @@
+ 
+ 
+ @pytest.mark.parametrize("failure", ["observer_persist", "snapshot", "serialize", "flush",
+-                                         "fsync", "replace", "headroom"])
++                                         "fsync", "replace", "headroom", "final_read",
++                                         "final_parse", "junit_serialize"])
+ def test_diagnostic_failure_uses_existing_cleanup_once(diagnostics, monkeypatch, tmp_path, failure):
+     """Exercise adopted _l1_shortpeak/_finish with fake I/O; never launch native work."""
+     import json
+@@ -223,6 +268,8 @@
+     properties = {}
+     ready = []
+     persisted = []
++    serialization_facts = []
++    gate_writes = []
+     cap = module._L1_CAP
+     current = cap - 20 * 1024 * 1024
+ 
+@@ -284,6 +331,10 @@
+         def read_text(self):
+             if self.text == "/sys/fs/cgroup/memory.current":
+                 assert len(persisted) == 2
++                if failure == "final_read":
++                    raise OSError("synthetic-private-read-detail")
++                if failure == "final_parse":
++                    return "synthetic-private-invalid-integer"
+                 return str(current)
+             return {
+                 "/sys/fs/cgroup/memory.max": str(cap),
+@@ -303,6 +354,7 @@
+             raise OSError("synthetic-replace")
+ 
+     def gate_write(*args):
++        gate_writes.append(True)
+         pytest.fail("diagnostic failure released pressure gate")
+ 
+     monkeypatch.setattr(module, "os", SimpleNamespace(
+@@ -335,6 +387,9 @@
+     def dumps(value, **kwargs):
+         if failure == "serialize" and value.get("phase") == "baseline_ready":
+             raise TypeError("synthetic-serialization")
++        if failure == "junit_serialize" and "messages" in value:
++            serialization_facts.append(dict(value))
++            raise TypeError("synthetic-junit-serialization")
+         return json.dumps(value, **kwargs)
+ 
+     monkeypatch.setattr(module, "json", SimpleNamespace(dumps=dumps, loads=json.loads))
+@@ -347,19 +402,31 @@
+         return original_finish(owned_handle, recorder)
+ 
+     monkeypatch.setattr(module, "_finish", finish)
+-    error = {"headroom": AssertionError, "snapshot": RuntimeError, "serialize": TypeError}.get(failure, OSError)
++    error = {"headroom": AssertionError, "snapshot": RuntimeError, "serialize": TypeError,
++             "final_parse": ValueError, "junit_serialize": TypeError}.get(failure, OSError)
+     with pytest.raises(error):
+         module._l1_shortpeak(tmp_path, lambda key, value: properties.__setitem__(key, value))
++    assert gate_writes == []
+     if failure == "observer_persist":
+         assert calls == []
+         return
+     assert calls == ["launch", "finish", "stop", "close"]
+-    facts = json.loads(properties["l1_evidence"])
++    if failure == "junit_serialize":
++        assert "l1_evidence" not in properties
++        assert len(serialization_facts) == 1
++        facts = serialization_facts[0]
++    else:
++        facts = json.loads(properties["l1_evidence"])
+     assert facts["observer_snapshot"]["phase"] == "observer_only"
+     assert facts["baseline_rss_anon_bytes"] == module._L1_BASELINE
+     if failure != "snapshot":
+         assert facts["baseline_ready_snapshot"]["phase"] == "baseline_ready"
+-    if failure == "headroom":
++    if failure in {"headroom", "junit_serialize"}:
+         assert facts["memory_current_before_gate"] == current
+         assert facts["headroom_before_gate"] == cap - current
++    if failure in {"final_read", "final_parse"}:
++        assert facts["memory_current_before_gate"] is None
++        assert facts["headroom_before_gate"] is None
++        assert facts["memory_current_before_gate_error"] == ("OSError" if failure == "final_read" else "ValueError")
++        assert "synthetic-private" not in json.dumps(facts)
+     assert properties["owned_tree_stop_confirmed"] is True

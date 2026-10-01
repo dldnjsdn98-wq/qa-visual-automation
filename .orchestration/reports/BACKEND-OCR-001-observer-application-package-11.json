@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "status": "PACKAGED_AFTER_PASS_APPLIED_EXACT_STATIC",
+  "actual_model": "UNVERIFIED",
+  "artifact_count": 12,
+  "top_level_count": 2,
+  "direct_evidence_count": 10,
+  "artifacts": [
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-observer-apply-11.py",
+      "bytes": 5677,
+      "sha256": "742a5f28549c57c0a2245b55b9385870ce770a280a778ce003d4236ed51f0775"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-observer-application-review-11.md",
+      "bytes": 6875,
+      "sha256": "5a494d1a915d51538bc98060e14e9b54a45199af38ea3c688115267126eedd72"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-observer-application-evidence-11/application-record.json",
+      "bytes": 4674,
+      "sha256": "86c9e9939557e2e62b25a7b394d7a731f9eaa7dc0861df801378d97d74524458"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-observer-application-evidence-11/applied-0.patch",
+      "bytes": 835,
+      "sha256": "629b73db083e7ab402e05a79a628b5df00ee1db35f904a3061b7433c6d6b894a"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-observer-application-evidence-11/applied-1.patch",
+      "bytes": 1467,
+      "sha256": "71445bbecbe1dbecf4255fc681d6b011f3e7f1c644ef42b7743d5d3a133a571d"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-observer-application-evidence-11/applied-2.patch",
+      "bytes": 6366,
+      "sha256": "53c0d4d897802890050797a227b5bc58709402f4264a0e3a8c5b079b37275700"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-observer-application-evidence-11/applied-3.patch",
+      "bytes": 15281,
+      "sha256": "9e0d78d3e8e0f7c3d68bec46f97284df06a1832bd39780a9c373a3f3cd6368d6"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-observer-application-evidence-11/before-1.bin",
+      "bytes": 18199,
+      "sha256": "115cbbf2d685f4d637b2f4a352cb0ba67e064058583b460b48218bf580622a82"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-observer-application-evidence-11/before-2.bin",
+      "bytes": 29181,
+      "sha256": "e72c2fb79a9bc3b0c0e08f155b5c78f16173d8e02ecc9f8349f2ecab3674af45"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-observer-application-evidence-11/before-3.bin",
+      "bytes": 3907,
+      "sha256": "66ee202f0843064138f87456d54002062ad6fa752d4e9e755c1d603a00dcc85b"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-observer-application-evidence-11/parent-applied-static-01.json",
+      "bytes": 1533,
+      "sha256": "a5f90c4ce904d528f08404f4326d6bff3811d3d65a436a00f3e28af958a0b0a3"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-observer-application-evidence-11/tool-outcome-01.json",
+      "bytes": 496,
+      "sha256": "ec3fab3a2a8f323f90bc61ea28fe68989d5e9192adb58ae35f4cdd5c57a2309a"
+    }
+  ],
+  "review": {
+    "path": ".orchestration/reports/BACKEND-OCR-001-observer-application-review-11.md",
+    "sha256": "5a494d1a915d51538bc98060e14e9b54a45199af38ea3c688115267126eedd72",
+    "expected_hash_matches": true,
+    "other_11_artifact_hashes_present_in_review": true,
+    "disposition": "PASS_APPLIED_EXACT_STATIC"
+  },
+  "preserved_draft": {
+    "path": ".orchestration/reports/BACKEND-OCR-001-observer-application-evidence-11/before-3.bin",
+    "sha256": "66ee202f0843064138f87456d54002062ad6fa752d4e9e755c1d603a00dcc85b"
+  },
+  "limits": {
+    "scope": "Exact observer-apply-11.py, application-review-11.md and direct application-evidence-11 files only",
+    "excluded": [
+      "own package outputs",
+      "parent final report",
+      "parent handoff",
+      "parent final manifest"
+    ],
+    "recursion": false,
+    "source_rehash": false,
+    "source_writes": false,
+    "imports": "NOT_RUN",
+    "tests": "NOT_RUN",
+    "ACL": "NOT_RUN",
+    "runtime_validation": "NOT_RUN",
+    "runtime_gates": "HOLD",
+    "qualification_inferred": false,
+    "source_application": "Applied exact static identity per independent review; no new application by packaging",
+    "generalized_acl_repair": "NOT_ESTABLISHED",
+    "parent_final_integration": "PENDING"
+  }
+}

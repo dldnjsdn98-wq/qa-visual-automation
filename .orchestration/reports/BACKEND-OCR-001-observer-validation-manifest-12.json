@@ -1,0 +1,247 @@
+{
+  "status": "PASS_SCOPED_HOST_FOCUSED_VALIDATION",
+  "runtime_passed": 37,
+  "failed": 0,
+  "errors": 0,
+  "skipped": 0,
+  "primary_deselected": 1,
+  "collection_items": 1,
+  "collection_executed": 0,
+  "native_build": "NOT_RUN_HOLD",
+  "artifact_count": 41,
+  "self_excluded": true,
+  "scratch_directories": "preserved excluded",
+  "actual_sources": {
+    "backend/app/workers/ocr_child_environment.py": {
+      "exists": true,
+      "bytes": 741,
+      "sha256": "4329d761e0885c40635abe4eba7c1f99114b7dd5ccfc6bb2a52492cad4d757eb",
+      "lf_sha256": "06f2ca8428fca1740d77b3b9dd7515eeecbf28d9760cc87b3688f6501fd23c0d"
+    },
+    "backend/app/workers/ocr.py": {
+      "exists": true,
+      "bytes": 17542,
+      "sha256": "b2fed1ebec25069821e3ddcd3f7c7368375dbf810575c232dad005b55a4fd314",
+      "lf_sha256": "3eecadf757f4ad945f67ff02c7f4347efda342e491ed85250780010d7d55d9f1"
+    },
+    "tests/backend/test_ocr_containment.py": {
+      "exists": true,
+      "bytes": 33330,
+      "sha256": "06a18c444f3013e3f0779c7281a0479f9648a158d562dc14c30bdbb021777a09",
+      "lf_sha256": "0df9a14848f66024eaa2aef8aa301ba35871f8c29c230df32d172030c18c689d"
+    },
+    "tests/backend/test_ocr_child_environment.py": {
+      "exists": true,
+      "bytes": 18409,
+      "sha256": "9af76bb156d689ce2b10361f7d689ce08bfcd50a63028e15b9a62f3b55a87068",
+      "lf_sha256": "9af76bb156d689ce2b10361f7d689ce08bfcd50a63028e15b9a62f3b55a87068"
+    }
+  },
+  "artifacts": [
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-observer-primary-report-12.md",
+      "bytes": 5051,
+      "sha256": "4c37bb6eb145c41cfd2216a7e43e8ddf4a250adc2a4c53adde6d05d066ab3160"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-observer-secondary-validation-12.md",
+      "bytes": 4657,
+      "sha256": "ca9cd38146cd010c7b851024646940418dd2fe70801b89e95482ea73214042be"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-observer-collection-validation-12.md",
+      "bytes": 2082,
+      "sha256": "e895633b9e2abbfad94424f79a9be35c818b1d4a1c5c0fab2750fab5554a2dc1"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-observer-collection-plugin-review-12.md",
+      "bytes": 4910,
+      "sha256": "67d99402d9f9bbfc69a50589b670231f51c560eb8ca01b481f1f8e2927a5ef4e"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-observer-validation-review-12.md",
+      "bytes": 7808,
+      "sha256": "163ecb753cbceeec6c741073c91e405d0810039616b8db5cba15a71d0ddabd12"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-collection-observer-12/observer_inventory12.py",
+      "bytes": 1720,
+      "sha256": "3a2745f747f6bfdd42b8cb5ba465357a96931a3bf1b66d7fc42e1dd1b859dabe"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-observer-validation-evidence-12/parent-final-results.json",
+      "bytes": 822,
+      "sha256": "ea0b4678e119866e87a807c6ba317fff8fb3db8d5a1b6e6783cc37d427ccdc7a"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-observer-validation-evidence-12/parent-preflight.json",
+      "bytes": 2135,
+      "sha256": "e6024f9b1f55c015be8c38fb1e6f0819630cb58ec3c5a15dd57703bb7dfe1066"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-observer-validation-evidence-12/secondary-summary.json",
+      "bytes": 3374,
+      "sha256": "f598f2add1c54f4af3ed1f80a16a06e50b6876ca67fa2ee85994628b75d4a146"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-observer-validation-evidence-12/primary/after-hashes.json",
+      "bytes": 1117,
+      "sha256": "d2b5fd4877f01bd8657c0e66dd40f847a40f0edc2c5ac26273017ef564d5afa6"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-observer-validation-evidence-12/primary/artifact-hashes.json",
+      "bytes": 1447,
+      "sha256": "773ed3be8de5b8f0200370fa613040b933437baa3ce211851e07124777a53a11"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-observer-validation-evidence-12/primary/before-hashes.json",
+      "bytes": 1021,
+      "sha256": "9f9c71e630c7c1188951b388b629e5f08937e5a6ac04a2df1c20af32736622ee"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-observer-validation-evidence-12/primary/command.json",
+      "bytes": 1071,
+      "sha256": "7dc0dc9a61230f70128d4fd53813fb928dfd5c96ec376e0e1fcff25cbb5338d6"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-observer-validation-evidence-12/primary/interpreter-metadata.json",
+      "bytes": 259,
+      "sha256": "f7c233ed57301a94c94262efcec31590589617d2ed4ce71062532e0eb7d0d78a"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-observer-validation-evidence-12/primary/interpreter-sha256.txt",
+      "bytes": 66,
+      "sha256": "59ba2561945cce128f005007c3721cc4a11600e273353f6fb4a8389c5ceb485f"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-observer-validation-evidence-12/primary/lock-versions.txt",
+      "bytes": 57,
+      "sha256": "3ec67a2161678b4da6eb0eee44dc5b8a3e5be14d5d7bf9fb19b492fff5e25b65"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-observer-validation-evidence-12/primary/result.json",
+      "bytes": 143,
+      "sha256": "20f74def2645897e698ace43c4c56bdc7ee6f158cd86b0ba275c115d21d94765"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-observer-validation-evidence-12/primary/result.xml",
+      "bytes": 3785,
+      "sha256": "6f01640464cc58640d62dd7b9cdc423dd15837b54b8904d82684c180930dcb64"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-observer-validation-evidence-12/primary/stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-observer-validation-evidence-12/primary/stdout.txt",
+      "bytes": 567,
+      "sha256": "3a782713a1026b19b6ad43ae03e7c3fff36ba0e8b6e6a32eed6268b61afea6fd"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-observer-validation-evidence-12/reexport/command.json",
+      "bytes": 3961,
+      "sha256": "a4437c36f678b2e456a0500264986f0f222c33b00c93f55de51723427ac4444c"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-observer-validation-evidence-12/reexport/junit.xml",
+      "bytes": 445,
+      "sha256": "935c3f45b6244791480d1f0af5bbed06c36b39946154945c7226352cf92ea5e6"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-observer-validation-evidence-12/reexport/result.json",
+      "bytes": 1617,
+      "sha256": "91aad6c2fc4a113a97597ddfeecd1b3536f57faa17f5a52baf1e034da8512524"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-observer-validation-evidence-12/reexport/stderr.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-observer-validation-evidence-12/reexport/stdout.log",
+      "bytes": 1006,
+      "sha256": "bddcf784bec39a7db8148a1cef55b8f600ddb1ba7ee3aa8cdb2515ffd46b0f98"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-observer-validation-evidence-12/oracle/command.json",
+      "bytes": 3938,
+      "sha256": "72fe27191802b3ae2c1014016d6158eab3eeaa90e4d5711caf13dba0e72ea720"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-observer-validation-evidence-12/oracle/junit.xml",
+      "bytes": 1829,
+      "sha256": "16c7aefe7a248c2ba92ef82da36496f99e49d42faf6a5d65daf03edde180d03c"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-observer-validation-evidence-12/oracle/result.json",
+      "bytes": 1546,
+      "sha256": "aed14d21c503ca0c949c8de4e83124278673b8743e076122c69be89ff6d39782"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-observer-validation-evidence-12/oracle/stderr.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-observer-validation-evidence-12/oracle/stdout.log",
+      "bytes": 536,
+      "sha256": "d1cbb3ba22be39d584dc623667a3615dfe9fe8e20bffaff64ed24928e8aadeac"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-observer-validation-evidence-12/collection/command.json",
+      "bytes": 1810,
+      "sha256": "c0de4a69261f8c611bfd1c1b13b41423e0e195b605385c827158683d726d4c8f"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-observer-validation-evidence-12/collection/inventory-assessment.json",
+      "bytes": 582,
+      "sha256": "1fd00db5f80c647187da45e9f48ca3a2836846ea164d4518ff14e6828d7ab7c3"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-observer-validation-evidence-12/collection/modules.json",
+      "bytes": 7414,
+      "sha256": "5b345eda757d79ffff8dc1af8d2985e40dbfc380076a16061b9a7259c734770d"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-observer-validation-evidence-12/collection/result.json",
+      "bytes": 2335,
+      "sha256": "95e5fdd3b063b6e4aa58351efa479fbf0fb3b1e9b5539e9b6cb61842e18fca9a"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-observer-validation-evidence-12/collection/result.xml",
+      "bytes": 232,
+      "sha256": "1a09af0961e3b48c966e1c4066b0dd17c8e878dd4dd044dca727677dbcad1660"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-observer-validation-evidence-12/collection/stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-observer-validation-evidence-12/collection/stdout.txt",
+      "bytes": 635,
+      "sha256": "2257c4a13a9b5ef1738632e54a4949e7bf3ad1425d014fd2956c7acef06c5007"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-observer-validation-package-12.json",
+      "bytes": 11172,
+      "sha256": "8750297276c140de10d6ab84fd2cb2a6f59c6e2605935095cf6471cd416418b7"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-observer-validation-package-12.md",
+      "bytes": 2304,
+      "sha256": "2cb20c73a0b240a0caf21a13f16b1f53b4dcba920be64c5f5689d65d8b39a65d"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-observer-validation-final-12.md",
+      "bytes": 7559,
+      "sha256": "d0f5a2ef0ad540c10db66c2965b4153c2ce5b45f814f25d590b8b91c2f0ced2f"
+    },
+    {
+      "path": ".orchestration/handoffs/BACKEND-OCR-001-observer-validation-12.md",
+      "bytes": 2274,
+      "sha256": "3d8c331967a49ae751393d7fcc4938015301248be3f1040a58a7912dca95d9c7"
+    }
+  ]
+}

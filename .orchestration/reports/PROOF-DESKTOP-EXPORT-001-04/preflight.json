@@ -1,0 +1,369 @@
+{
+  "task": "PROOF-DESKTOP-EXPORT-001",
+  "owner": "04",
+  "dateKst": "2026-09-30",
+  "requestedModel": "gpt-6.1-sol",
+  "requestedReasoning": "medium",
+  "actualModel": "unverified",
+  "command": "node .orchestration/reports/PROOF-DESKTOP-EXPORT-001-04/preflight.mjs",
+  "cwd": "C:\\Dev\\qa-visual-automation",
+  "disposableRoot": "C:\\Dev\\qa-visual-automation\\.pytest_cache\\desktop-export-04\\dfecb1c4-5b87-478e-a1c9-a73961079292",
+  "plannedUi": "C:\\Dev\\qa-visual-automation\\.pytest_cache\\desktop-export-04\\dfecb1c4-5b87-478e-a1c9-a73961079292\\ui",
+  "node": {
+    "executable": "C:\\Program Files\\nodejs\\node.exe",
+    "version": "v24.19.0",
+    "versions": {
+      "node": "24.19.0",
+      "acorn": "8.17.0",
+      "ada": "3.4.4",
+      "amaro": "1.1.10",
+      "ares": "1.34.6",
+      "brotli": "1.2.0",
+      "cldr": "48.0",
+      "icu": "78.3",
+      "llhttp": "9.4.3",
+      "merve": "1.2.2",
+      "modules": "137",
+      "napi": "10",
+      "nbytes": "0.1.4",
+      "ncrypto": "0.0.1",
+      "nghttp2": "1.69.0",
+      "nghttp3": "",
+      "ngtcp2": "",
+      "openssl": "3.5.7",
+      "simdjson": "4.6.4",
+      "simdutf": "6.4.0",
+      "sqlite": "3.53.3",
+      "tz": "2026b",
+      "undici": "7.29.0",
+      "unicode": "17.0",
+      "uv": "1.52.1",
+      "uvwasi": "0.0.23",
+      "v8": "13.6.233.17-node.51",
+      "zlib": "1.3.2.1-motley-3246f1b",
+      "zstd": "1.5.7"
+    },
+    "platform": "win32",
+    "arch": "x64",
+    "metadata": {
+      "path": "../../Program Files/nodejs/node.exe",
+      "size": "92825416",
+      "mtimeNs": "1785723488000000000",
+      "ctimeNs": "1788569671482423400",
+      "birthtimeNs": "1785723488000000000",
+      "dev": "1923695939",
+      "ino": "844424930737745",
+      "nlink": "1",
+      "mode": "33206",
+      "sha256": "3602f2bb1a10f2cbab4c36886218a33c1ab3db87290e73b033c46c77147d0237"
+    }
+  },
+  "dependencies": [
+    {
+      "name": "next",
+      "entry": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\next",
+      "isLink": true,
+      "target": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\.pnpm\\next@16.3.6_@types+node@24._da50992b59334c77a30e2c76b5f2fc01\\node_modules\\next",
+      "version": "16.3.6",
+      "engines": {
+        "node": ">=20.9.0"
+      },
+      "packageMetadata": {
+        "path": "frontend/node_modules/.pnpm/next@16.3.6_@types+node@24._da50992b59334c77a30e2c76b5f2fc01/node_modules/next/package.json",
+        "size": "3173",
+        "mtimeNs": "1790300638858569000",
+        "ctimeNs": "1790300644513725300",
+        "birthtimeNs": "1790300638858569000",
+        "dev": "1923695939",
+        "ino": "1970324837702413",
+        "nlink": "2",
+        "mode": "33206",
+        "sha256": "906602ce9cbbc4d57b1d5bc8b99b6e74b23ff8eecba57e3c47b680b61823ec0c"
+      }
+    },
+    {
+      "name": "typescript",
+      "entry": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\typescript",
+      "isLink": true,
+      "target": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\.pnpm\\typescript@5.9.3\\node_modules\\typescript",
+      "version": "5.9.3",
+      "engines": {
+        "node": ">=14.17"
+      },
+      "packageMetadata": {
+        "path": "frontend/node_modules/.pnpm/typescript@5.9.3/node_modules/typescript/package.json",
+        "size": "3620",
+        "mtimeNs": "1790300631459250900",
+        "ctimeNs": "1790300638002990000",
+        "birthtimeNs": "1790300631458250700",
+        "dev": "1923695939",
+        "ino": "1688849860982771",
+        "nlink": "2",
+        "mode": "33206",
+        "sha256": "822ef7ca6452205657b6288b066481ecf508bfbf43455d715cf7d3ec457561e6"
+      }
+    },
+    {
+      "name": "react",
+      "entry": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\react",
+      "isLink": true,
+      "target": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\.pnpm\\react@19.3.0\\node_modules\\react",
+      "version": "19.3.0",
+      "engines": {
+        "node": ">=0.10.0"
+      },
+      "packageMetadata": {
+        "path": "frontend/node_modules/.pnpm/react@19.3.0/node_modules/react/package.json",
+        "size": "1242",
+        "mtimeNs": "1790300630594401300",
+        "ctimeNs": "1790300638276147900",
+        "birthtimeNs": "1790300630593400800",
+        "dev": "1923695939",
+        "ino": "1688849860982011",
+        "nlink": "2",
+        "mode": "33206",
+        "sha256": "6e003e4e9ed25afa7fdd55613f8aa877cefa9b359d9c13f81ee704030248e24e"
+      }
+    },
+    {
+      "name": "react-dom",
+      "entry": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\react-dom",
+      "isLink": true,
+      "target": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\.pnpm\\react-dom@19.3.0_react@19.3.0\\node_modules\\react-dom",
+      "version": "19.3.0",
+      "engines": null,
+      "packageMetadata": {
+        "path": "frontend/node_modules/.pnpm/react-dom@19.3.0_react@19.3.0/node_modules/react-dom/package.json",
+        "size": "3054",
+        "mtimeNs": "1790300630827543000",
+        "ctimeNs": "1790300638285166700",
+        "birthtimeNs": "1790300630827543000",
+        "dev": "1923695939",
+        "ino": "1688849860982298",
+        "nlink": "2",
+        "mode": "33206",
+        "sha256": "136d4af63de473392ea79d6a21932b0ed9eb37fe518ce70f4621250f3d79e9bb"
+      }
+    },
+    {
+      "name": "jsdom",
+      "entry": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\jsdom",
+      "isLink": true,
+      "target": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\.pnpm\\jsdom@30.1.1\\node_modules\\jsdom",
+      "version": "30.1.1",
+      "engines": {
+        "node": "^22.22.2 || ^24.15.0 || >=26.0.0"
+      },
+      "packageMetadata": {
+        "path": "frontend/node_modules/.pnpm/jsdom@30.1.1/node_modules/jsdom/package.json",
+        "size": "4095",
+        "mtimeNs": "1790300631113727900",
+        "ctimeNs": "1790300637976453200",
+        "birthtimeNs": "1790300631113727900",
+        "dev": "1923695939",
+        "ino": "1688849860982743",
+        "nlink": "2",
+        "mode": "33206",
+        "sha256": "72dff7780a7791071ebd9cb219262522fc28d0ce5570c41dc7bb69b2700db067"
+      }
+    },
+    {
+      "name": "vitest",
+      "entry": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\vitest",
+      "isLink": true,
+      "target": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\.pnpm\\vitest@5.0.1_@types+node@24_71598b4cda438733dd5a407c61ed089c\\node_modules\\vitest",
+      "version": "5.0.1",
+      "engines": {
+        "node": "^22.12.0 || ^24.0.0 || >=26.0.0"
+      },
+      "packageMetadata": {
+        "path": "frontend/node_modules/.pnpm/vitest@5.0.1_@types+node@24_71598b4cda438733dd5a407c61ed089c/node_modules/vitest/package.json",
+        "size": "5445",
+        "mtimeNs": "1790300630432521800",
+        "ctimeNs": "1790300637892791700",
+        "birthtimeNs": "1790300630432521800",
+        "dev": "1923695939",
+        "ino": "1688849860981796",
+        "nlink": "2",
+        "mode": "33206",
+        "sha256": "bb27a3b3f172321701a7b1f1d90a59e5c9596673176f553a91c1e93b9667abfa"
+      }
+    }
+  ],
+  "lockVersions": {
+    "next": "16.3.4",
+    "typescript": "5.9.3",
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "jsdom": "30.0.1",
+    "vitest": "5.0.0"
+  },
+  "nestedLinks": [
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\.pnpm\\next@16.3.6_@types+node@24._da50992b59334c77a30e2c76b5f2fc01\\node_modules\\baseline-browser-mapping",
+      "target": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\.pnpm\\baseline-browser-mapping@2.11.25\\node_modules\\baseline-browser-mapping"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\.pnpm\\next@16.3.6_@types+node@24._da50992b59334c77a30e2c76b5f2fc01\\node_modules\\caniuse-lite",
+      "target": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\.pnpm\\caniuse-lite@1.0.30001810\\node_modules\\caniuse-lite"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\.pnpm\\next@16.3.6_@types+node@24._da50992b59334c77a30e2c76b5f2fc01\\node_modules\\postcss",
+      "target": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\.pnpm\\postcss@8.5.23\\node_modules\\postcss"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\.pnpm\\next@16.3.6_@types+node@24._da50992b59334c77a30e2c76b5f2fc01\\node_modules\\react",
+      "target": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\.pnpm\\react@19.3.0\\node_modules\\react"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\.pnpm\\next@16.3.6_@types+node@24._da50992b59334c77a30e2c76b5f2fc01\\node_modules\\react-dom",
+      "target": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\.pnpm\\react-dom@19.3.0_react@19.3.0\\node_modules\\react-dom"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\.pnpm\\next@16.3.6_@types+node@24._da50992b59334c77a30e2c76b5f2fc01\\node_modules\\sharp",
+      "target": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\.pnpm\\sharp@0.35.4_@types+node@24.13.6\\node_modules\\sharp"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\.pnpm\\next@16.3.6_@types+node@24._da50992b59334c77a30e2c76b5f2fc01\\node_modules\\styled-jsx",
+      "target": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\.pnpm\\styled-jsx@5.1.6_react@19.3.0\\node_modules\\styled-jsx"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\.pnpm\\react-dom@19.3.0_react@19.3.0\\node_modules\\react",
+      "target": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\.pnpm\\react@19.3.0\\node_modules\\react"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\.pnpm\\react-dom@19.3.0_react@19.3.0\\node_modules\\scheduler",
+      "target": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\.pnpm\\scheduler@0.28.0\\node_modules\\scheduler"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\.pnpm\\jsdom@30.1.1\\node_modules\\css-tree",
+      "target": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\.pnpm\\css-tree@3.2.1\\node_modules\\css-tree"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\.pnpm\\jsdom@30.1.1\\node_modules\\data-urls",
+      "target": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\.pnpm\\data-urls@7.0.0\\node_modules\\data-urls"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\.pnpm\\jsdom@30.1.1\\node_modules\\decimal.js",
+      "target": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\.pnpm\\decimal.js@10.6.0\\node_modules\\decimal.js"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\.pnpm\\jsdom@30.1.1\\node_modules\\html-encoding-sniffer",
+      "target": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\.pnpm\\html-encoding-sniffer@7.0.0\\node_modules\\html-encoding-sniffer"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\.pnpm\\jsdom@30.1.1\\node_modules\\is-potential-custom-element-name",
+      "target": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\.pnpm\\is-potential-custom-element-name@1.0.1\\node_modules\\is-potential-custom-element-name"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\.pnpm\\jsdom@30.1.1\\node_modules\\lru-cache",
+      "target": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\.pnpm\\lru-cache@11.5.3\\node_modules\\lru-cache"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\.pnpm\\jsdom@30.1.1\\node_modules\\parse5",
+      "target": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\.pnpm\\parse5@8.0.1\\node_modules\\parse5"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\.pnpm\\jsdom@30.1.1\\node_modules\\saxes",
+      "target": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\.pnpm\\saxes@6.0.0\\node_modules\\saxes"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\.pnpm\\jsdom@30.1.1\\node_modules\\tough-cookie",
+      "target": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\.pnpm\\tough-cookie@6.0.2\\node_modules\\tough-cookie"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\.pnpm\\jsdom@30.1.1\\node_modules\\undici",
+      "target": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\.pnpm\\undici@8.11.0\\node_modules\\undici"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\.pnpm\\jsdom@30.1.1\\node_modules\\w3c-xmlserializer",
+      "target": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\.pnpm\\w3c-xmlserializer@6.0.0\\node_modules\\w3c-xmlserializer"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\.pnpm\\jsdom@30.1.1\\node_modules\\webidl-conversions",
+      "target": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\.pnpm\\webidl-conversions@8.0.1\\node_modules\\webidl-conversions"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\.pnpm\\jsdom@30.1.1\\node_modules\\whatwg-mimetype",
+      "target": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\.pnpm\\whatwg-mimetype@5.0.0\\node_modules\\whatwg-mimetype"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\.pnpm\\jsdom@30.1.1\\node_modules\\whatwg-url",
+      "target": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\.pnpm\\whatwg-url@17.1.2\\node_modules\\whatwg-url"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\.pnpm\\jsdom@30.1.1\\node_modules\\xml-name-validator",
+      "target": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\.pnpm\\xml-name-validator@5.0.0\\node_modules\\xml-name-validator"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\.pnpm\\vitest@5.0.1_@types+node@24_71598b4cda438733dd5a407c61ed089c\\node_modules\\chai",
+      "target": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\.pnpm\\chai@6.2.2\\node_modules\\chai"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\.pnpm\\vitest@5.0.1_@types+node@24_71598b4cda438733dd5a407c61ed089c\\node_modules\\es-module-lexer",
+      "target": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\.pnpm\\es-module-lexer@2.3.2\\node_modules\\es-module-lexer"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\.pnpm\\vitest@5.0.1_@types+node@24_71598b4cda438733dd5a407c61ed089c\\node_modules\\expect-type",
+      "target": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\.pnpm\\expect-type@1.4.0\\node_modules\\expect-type"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\.pnpm\\vitest@5.0.1_@types+node@24_71598b4cda438733dd5a407c61ed089c\\node_modules\\jsdom",
+      "target": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\.pnpm\\jsdom@30.1.1\\node_modules\\jsdom"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\.pnpm\\vitest@5.0.1_@types+node@24_71598b4cda438733dd5a407c61ed089c\\node_modules\\magic-string",
+      "target": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\.pnpm\\magic-string@1.4.2\\node_modules\\magic-string"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\.pnpm\\vitest@5.0.1_@types+node@24_71598b4cda438733dd5a407c61ed089c\\node_modules\\obug",
+      "target": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\.pnpm\\obug@2.2.1\\node_modules\\obug"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\.pnpm\\vitest@5.0.1_@types+node@24_71598b4cda438733dd5a407c61ed089c\\node_modules\\picomatch",
+      "target": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\.pnpm\\picomatch@4.0.7\\node_modules\\picomatch"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\.pnpm\\vitest@5.0.1_@types+node@24_71598b4cda438733dd5a407c61ed089c\\node_modules\\std-env",
+      "target": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\.pnpm\\std-env@4.2.0\\node_modules\\std-env"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\.pnpm\\vitest@5.0.1_@types+node@24_71598b4cda438733dd5a407c61ed089c\\node_modules\\tinybench",
+      "target": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\.pnpm\\tinybench@6.1.4\\node_modules\\tinybench"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\.pnpm\\vitest@5.0.1_@types+node@24_71598b4cda438733dd5a407c61ed089c\\node_modules\\tinyexec",
+      "target": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\.pnpm\\tinyexec@1.3.0\\node_modules\\tinyexec"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\.pnpm\\vitest@5.0.1_@types+node@24_71598b4cda438733dd5a407c61ed089c\\node_modules\\tinyglobby",
+      "target": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\.pnpm\\tinyglobby@0.2.17\\node_modules\\tinyglobby"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\.pnpm\\vitest@5.0.1_@types+node@24_71598b4cda438733dd5a407c61ed089c\\node_modules\\vite",
+      "target": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\.pnpm\\vite@8.3.0_@types+node@24.13.6\\node_modules\\vite"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\.pnpm\\vitest@5.0.1_@types+node@24_71598b4cda438733dd5a407c61ed089c\\node_modules\\why-is-node-running",
+      "target": "C:\\Dev\\qa-visual-automation\\frontend\\node_modules\\.pnpm\\why-is-node-running@2.3.0\\node_modules\\why-is-node-running"
+    }
+  ],
+  "sourceLinks": [],
+  "sourceMetadataPreserved": true,
+  "originalManifestFiles": 33,
+  "isolation": "NOT_ESTABLISHED",
+  "copy": "NOT_RUN",
+  "typecheck": "NOT_RUN",
+  "export": "NOT_RUN",
+  "reason": "Installed dependency entry points and dependency edges are junctions; no approved link-free physical dependency closure has been established. Stop before copying or compiler execution. No linked target, source or shared dependency was written.",
+  "excludedCopyInputs": [
+    ".env*",
+    "credentials",
+    ".git",
+    "user data",
+    ".next",
+    "out",
+    "cache",
+    "tsconfig.tsbuildinfo"
+  ]
+}

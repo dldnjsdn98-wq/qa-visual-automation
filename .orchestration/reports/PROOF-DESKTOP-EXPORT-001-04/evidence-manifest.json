@@ -1,0 +1,60 @@
+{
+  "task": "PROOF-DESKTOP-EXPORT-001",
+  "entries": [
+    {
+      "file": "commands.md",
+      "size": 4247,
+      "sha256": "c6696c84d5e11bfada64f9cfe1ddf43f74f15d1ada7fb00c4e6a6bee6621689c"
+    },
+    {
+      "file": "empty.txt",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "environment.json",
+      "size": 341,
+      "sha256": "26d3e35287611cf8bc90175ebe679e3ec6bec22354d288355930c7708b36c81c"
+    },
+    {
+      "file": "git-check.txt",
+      "size": 235,
+      "sha256": "6959c7a2e593db509fb969d7b124d5bc635abf76a64b324b1de672e16bc809f1"
+    },
+    {
+      "file": "preflight.json",
+      "size": 18403,
+      "sha256": "17ce13ae5a75385a40f74a9d68fa51df37f07aac6c17efddfd6e59eb0bbff424"
+    },
+    {
+      "file": "preflight.mjs",
+      "size": 6240,
+      "sha256": "b3ee43f3630d45ca344d2147cc4f0d779aeea88bfaeb1cc2287565d24e4c8e8c"
+    },
+    {
+      "file": "source-after.json",
+      "size": 12583,
+      "sha256": "1a19b520e2f0e4e657772851a7fa906ea35bb47a6a2168588125ed7fddcbdbf0"
+    },
+    {
+      "file": "source-before.json",
+      "size": 12583,
+      "sha256": "1a19b520e2f0e4e657772851a7fa906ea35bb47a6a2168588125ed7fddcbdbf0"
+    },
+    {
+      "file": "supplemental-preflight.json",
+      "size": 1076,
+      "sha256": "e3186c9937cb59c1609e0de2d444010c8bcd9a117a8d67448f6c91954f314026"
+    },
+    {
+      "file": "validation.json",
+      "size": 2788,
+      "sha256": "c937bd8f73a4ea3106b0ada7734119f1484551cfd47b3fd389233928195ff218"
+    },
+    {
+      "file": "verify.mjs",
+      "size": 2810,
+      "sha256": "95b97c611a9ef7b7f3bb529bb70eea56f583d4bbdddd2aefc50675702cf9fa97"
+    }
+  ]
+}

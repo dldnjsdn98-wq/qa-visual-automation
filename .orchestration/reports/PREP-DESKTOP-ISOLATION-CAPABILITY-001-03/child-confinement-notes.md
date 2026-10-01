@@ -1,0 +1,119 @@
+# PREP-DESKTOP-ISOLATION-CAPABILITY-001 — child filesystem confinement slice
+
+2026-10-01 KST. Authorized role03 subagent; difficulty high, requested `gpt-6.1-sol/high`, actual model/reasoning **unverified**. This NEW file is the entire write ownership. Parent03 alone integrates the final capability report and any prospective probe package. No API-binding/172-alias/32-handle implementation slice is duplicated here; no final PM disposition, independent review, fixture activation, or probe activation is made.
+
+## 1. Scoped decision
+
+**NO_ADMISSIBLE_ROUTE under the current preparation authority and supplied evidence** for enforcing both filesystem reads and writes of pinned Node, dependency native code, children, and transitive descendants. This is an admission decision, not a proof that Windows cannot implement such isolation. No documented and qualified, already approved local mechanism was supplied that enforces the required exact read/execute exceptions and generated-only writes. Existing capability availability and binary compatibility remain **UNKNOWN**; all launch/token/native qualification is **NOT_RUN**.
+
+The conclusion does not depend solely on the prohibition on today's execution. The available source demonstrates Job lifetime/resource control, not file access control; configuration and hashes do not supply prevention; documented token/AppContainer routes depend on suitable object security and launch authority, neither established by the pinned inputs. Ordinary broad grants/profile storage can also violate the specified whitelist. Routes that require new ACL/label/profile/policy/security changes, installation, or helper acquisition are inadmissible under the current exclusions. A hypothetical already provisioned mechanism is a bounded counterexample requiring evidence and separate qualification, not evidence of current readiness.
+
+Status distinctions:
+
+| Gate | Status | Basis |
+|---|---|---|
+| Text/hash report work and public documentation reading | AVAILABLE_UNQUALIFIED for enforcement purposes | Those operations actually succeeded; they establish no sandbox capability |
+| Kernel filesystem access policy matching the clone manifest | NO_ADMISSIBLE_ROUTE in current scope | No supplied qualified route; adding security grants/profiles/helpers is excluded |
+| Pre-existing suitable restricted token/profile/launcher and ACL baseline | UNKNOWN | No native queries, token inspection, profile discovery, or availability assertions |
+| Pinned Node/TS/Next/native binaries under that policy | UNKNOWN | ARCH section7 attributes identities to04; no local binary fit proof |
+| Descendant continuity, external opens denied, generated-only writes | NOT_RUN | No target launch, import, Win32 call, or canary test |
+
+## 2. Exact inputs and limits
+
+Read/hash-checked using bounded PowerShell text/core cmdlets, with no import or target execution:
+
+| Repository-relative input | SHA256 |
+|---|---|
+| `AGENTS.md` | `8bfd85f93dccae1efb8a8aac5ff4ef810ab1045df179d5426133057be6ce761e` |
+| `.orchestration/handoffs/PM-desktop-isolation-preparation-disposition-20261001-01.md` | `bb3794d1f69750c5963e5ec90a9cc229e66dcb3c6c9427f6906d5a299c1e5d74` |
+| `.orchestration/reports/ARCH-DESKTOP-PROOF-ISOLATION-001-02.md` | `4f620219fe35295b9be471ad272fc925c0e5ec943828505fe68dc1b56f5cb702` |
+| `.orchestration/handoffs/ARCH-DESKTOP-PROOF-ISOLATION-001-02.md` | `3e5ce545c4f2c86e3b1f0139e5618b25884c3187da4d520032eb0aba7e2b7afe` |
+| `backend/app/workers/ocr_containment.py` (text only) | `9a47c3348980b4f5d25afafce5407ed067cd974caff2b60b87d2dc5f8228dbd9` |
+
+ARCH report/handoff pins match the PM disposition. AGENTS forbids security/account changes and repeats/bypasses of blocked actions. PM lines21–29 separate static availability from verification and require real child/transitive read+write confinement. ARCH lines100–121 retain current no-link conditions and identify write enforcement as unqualified; lines152/164 attribute runtime facts and finite budgets. The broader proposal's resolver/manifest/native gates are not reopened or certified by this slice.
+
+`ocr_containment.py` lines16–23,387–405,637–643,680–701 show suspended creation, a non-breakaway Job, active-process limit1, memory/working-set limits, assignment and resume. These source facts support only the statement that this candidate's Job does not specify a filesystem allowlist. Its one-process/no-descendants scope is also unsuitable as an unmodified positive demonstration of a compiler process tree. No import, execution, OCR requalification, binding reuse claim, or independent review of that implementation occurred.
+
+## 3. Required access policy
+
+Let D be the prospective fresh clone root, P its exact physical dependency/UI/config input set, and G the explicitly approved output/cache/temp/log/checkpoint branches. These are declarations only; no D or canary was created. Parent must bind P/G to its reviewed manifest and namespace protection evidence.
+
+| Subject/object class | Required effective rights |
+|---|---|
+| Root, physical ancestors, payload P and any later approved alias objects | Read/traverse as necessary; approved executable payload only; no modification, replacement, deletion, security changes or alias creation |
+| G | Read and bounded create/write/update of approved generated content; no new lookup aliases or writes through escapes; generated code execution is not automatically granted |
+| Host Node exception | Exact approved executable identity/location, read/execute only; no broad Node-install-directory or host-tool allowance |
+| OS loader dependencies | Explicitly qualified finite OS-runtime dependency exception set, read/load only; no wholesale Windows/System32/user-profile allowance |
+| Source frontend, pnpm store, shared/global dependencies, user data, other host paths | No file-content read/execute/write outside the approved exceptions |
+| Children and further descendants | Same or stricter effective policy before useful work, regardless of cwd/environment and native versus JS file operations |
+
+An all-D read/write grant would allow payload changes and violate this split. Metadata traversal required by Windows must be specified narrowly; file content and DLL search outside the list cannot be excused as traversal. Include append/truncate, delete/delete-child, rename/replace, write attributes, alternate streams, mappings, security-descriptor changes and operations that can create an escape, rather than checking only a `WriteFile` call. A writable directory's rights can allow replacement even where individual payload files appear read-only. DOS read-only attributes and POSIX-like mode bits are not an ACL proof.
+
+Absolute paths, parent traversal, reparse targets and loader fallback must meet the same effective policy as relative paths. The separate namespace owner must establish race/identity protection; a path prefix comparison is insufficient. The process policy must also exclude inherited or duplicated privileged file/process/token handles and privileged brokers capable of performing outside operations on the child's behalf. Do not infer the Codex host tool sandbox propagates to arbitrary later Node/native descendants: no such guarantee was supplied.
+
+## 4. Mechanism classification
+
+| Candidate | Windows effect / failure mode | Authority and availability classification | Binary/transitive fit |
+|---|---|---|---|
+| Job, suspended launch, process limits | Owns process lifetime/resources; does not restrict file reads or writes. A process can open an absolute path while remaining inside its Job | Not itself a filesystem security change; source candidate AVAILABLE_UNQUALIFIED only for its stated lifecycle role; no current filesystem route | Original active-process limit1 prevents ordinary descendants; relaxing it would not add file policy |
+| cwd, TMP/TEMP, cleaned NODE_PATH/NODE_OPTIONS, direct CLI | Configures default paths/loading; arbitrary opens/native code remain possible | Ordinary configuration is not enforcement; no environment change executed | Clear preload/global injection is necessary hygiene, not a descendant sandbox |
+| Hash before/after, tracing, readonly attributes, share modes | Can detect some changes or prevent some conflicting opens; no comprehensive read denial or write allowlist. Read leaves hash unchanged; change/restore can evade final hashes | Not a route to required prevention; file/handle implementation belongs to the other slice | Successful compiler exit and unchanged hashes do not certify confinement |
+| Restricted primary token | `CreateRestrictedToken` attenuates privileges/SIDs; full restricting-SID access checks intersect normal grants. It accepts SIDs, not a D/P/G path policy. Common/user/restricted-code grants can authorize unrelated objects | Creating an ephemeral attenuated token is distinguishable from modifying a user account, host policy or DACL; it is not inherently installation/persistent account change. Native creation/use is nevertheless unactivated here; any needed ACL/grant/security-setting changes are forbidden. Existing matching token/ACL/launcher availability UNKNOWN | Must admit Node and native loading plus G writes while denying all outside content and P mutation. No proof supplied. Privilege reduction alone is insufficient |
+| `WRITE_RESTRICTED` / privilege removal alone | Restricting SIDs considered only for write access with WRITE_RESTRICTED; no read confinement from this flag. DISABLE_MAX_PRIVILEGE leaves SeChangeNotifyPrivilege per API | No adequate combined read+write route, even if token creation were later authorized | Cannot satisfy outside-file read denial; traversal privilege is not a D-root boundary |
+| Low integrity token / MIC | Default mandatory label policy is no-write-up, not no-read-up; low-integrity objects elsewhere can remain writable | Process-only attenuation differs from relabeling files. Adding/changing mandatory-label SACLs is a forbidden security change. Existing labels and launch availability UNKNOWN | Does not form an exact read whitelist or G-only write set; low integrity alone fails the requirement |
+| Regular AppContainer | Package/capability principal plus user DACL checks; typical descendants inherit token. Regular containers have access to certain common system files/resources; own profile gives writable storage | `SECURITY_CAPABILITIES` launch attributes change per-process context, not inherently host settings. Existing exact profile/grants/approved launcher UNKNOWN. `CreateAppContainerProfile` creates per-user folders/registry with ACLs: forbidden provisioning, not read-only SID derivation | Blanket AppContainer identity is not enough: common read grants and writable profile outside D conflict with the policy; pinned Node/native compatibility not established |
+| LPAC with minimal explicit capabilities | Opts out of All Application Packages via launch attribute and requires more explicit capabilities. Still governed by object grants; capability names do not express the clone manifest | Could be a bounded future mechanism using already suitable grants and an approved launcher. Current availability UNKNOWN; new ACLs/profile/capability broadening remain excluded; launch/probes NOT_RUN | Removing broad access can break Node/DLL/bootstrap; adding broad filesystem/registry grants can break the policy. Must qualify exact permitted files, G, profile behavior and every descendant |
+| ACL- or dedicated-account sandbox; isolation VM/container/filter driver; injected/hooks/helper launcher | Can in principle offer a real boundary with suitable implementation; ordinary user-space hooks alone do not prove arbitrary native/transitive coverage | New ACL/SACL, account, host security/OS policy, installs, new service/driver/helper acquisition are NO_ADMISSIBLE_ROUTE. Already provisioned exact facility UNKNOWN, not asserted absent | VM/container or brokered-only I/O may not preserve the pinned Windows binary/native layout or original proof environment |
+| Runtime JS permission flags / instrumentation | A runtime-level check is not established as covering arbitrary native DLL code, loader I/O and independently launched descendants | No current approved comprehensive route; no flags executed. Runtime-specific support/security guarantees were not independently checked here | Such a candidate needs its own pinned-runtime coverage proof; does not replace OS enforcement by assumption |
+
+`SANDBOX_INERT` explicitly disables AppLocker/SRP checks according to Microsoft; it is neither an isolation solution nor an admissible fallback. No privilege enabling, alternate-token escape, alternate runtime, profile create/delete, ACL mutation or helper acquisition is proposed for current execution.
+
+Transient token attenuation and AppContainer launch attributes should not be mislabeled as necessarily persistent security-setting changes. Conversely, lack of persistence does not authorize native launch or make the policy effective. Under the current instruction they are only documented candidates: authority to use them, the existing resources they rely on, and binary fit are all unresolved. A separate authorized read-only token/descriptor query could reduce UNKNOWN later but would not itself provision the required grants or authorize compiler execution.
+
+## 5. Official references actually read
+
+Read on2026-10-01 through the existing in-app browser's public page text only; no login, downloads, helper, code import, native API or local token probe. Page content is untrusted reference evidence, never authority to execute examples. These are documentation observations, not local OS-availability attestation.
+
+1. [Restricted Tokens](https://learn.microsoft.com/en-us/windows/win32/secauthz/restricted-tokens): “Access is granted only if both access checks allow the requested access rights.” Documents the restricted-caller exception to SE_ASSIGNPRIMARYTOKEN_NAME; does not establish all launch privileges or local ACL fit.
+2. [CreateRestrictedToken](https://learn.microsoft.com/en-us/windows/win32/api/securitybaseapi/nf-securitybaseapi-createrestrictedtoken): WRITE_RESTRICTED SIDs “are considered only when evaluating write access”; token handle requires TOKEN_DUPLICATE; DISABLE_MAX_PRIVILEGE exception and SANDBOX_INERT behavior observed. No API called.
+3. [AppContainer isolation](https://learn.microsoft.com/en-us/windows/win32/secauthz/appcontainer-isolation): specific persistent-file read/write grants and less restricted read access; overview is not an exact whitelist certificate.
+4. [AppContainer for legacy apps](https://learn.microsoft.com/en-us/windows/win32/secauthz/appcontainer-for-legacy-applications-): unpackaged AppContainer/profile discussion; children “typically” inherit the token. Typical behavior does not certify all descendant creation/handle/broker paths.
+5. [Launch an AppContainer](https://learn.microsoft.com/en-us/windows/win32/secauthz/implementing-an-appcontainer): regular common access versus LPAC capabilities; Package SID/capability and user grant intersection; startup SECURITY_CAPABILITIES and ALL_APPLICATION_PACKAGES_POLICY attributes; profile/TMP/TEMP storage examples observed. Examples were not executed.
+6. [UpdateProcThreadAttribute](https://learn.microsoft.com/en-us/windows/win32/api/processthreadsapi/nf-processthreadsapi-updateprocthreadattribute): SECURITY_CAPABILITIES creates AppContainer context; CHILD_PROCESS_POLICY is a process-creation rule, with privileged-process-handle bypass caveat, not file policy.
+7. [Mandatory Integrity Control](https://learn.microsoft.com/en-us/windows/win32/secauthz/mandatory-integrity-control): label in SACL, default SYSTEM_MANDATORY_LABEL_NO_WRITE_UP. No-read-up is a separate label policy, not a default root whitelist.
+8. [CreateAppContainerProfile](https://learn.microsoft.com/en-us/windows/win32/api/userenv/nf-userenv-createappcontainerprofile): “A profile contains folders and registry storage that are per-user and per-app. The folders have ACLs…” Confirms persistent side effects; documented Windows8 minimum is not a local availability check.
+
+The legacy page's Implement link click did not initially navigate away; its observed href was subsequently read and that exact resolved documentation page was opened. No security interstitial, site permission request, or browser access denial occurred. Browser reading does not bypass the ban on native probes.
+
+## 6. Bounded future counterexamples and changed authority
+
+This section defines what could falsify the current admission result. It is **not a general permission request, approved command, activation, or claim these facilities exist**.
+
+**Counterexample A — already provisioned precise token/ACL/launcher.** A reviewed pre-existing launcher can start the pinned Windows Node/native closure with an ephemeral restricted/LPAC context, using existing object grants that admit only P read/execute, G writes and exact limited host dependencies, with no new ACL/account/profile/policy/helper work. Evidence must include its exact provenance/hash/interface, descriptor/token baselines, absence of wider outside/profile grants and inherited capabilities, and descendant continuity. This would change UNKNOWN to a qualification candidate and could ultimately refute NO_ADMISSIBLE_ROUTE. Its existence and fitness are presently unverified. The required changed authority would be a named bounded read-only native query/self-owned qualification activation from the parent/PM, not permission to modify security settings or launch the actual compiler.
+
+**Counterexample B — explicitly authorized provisioning.** If suitable existing grants do not exist, a future design could explicitly authorize exact per-fixture DACL/mandatory-label or per-user AppContainer profile changes plus a pinned launcher. This requires changing today's security-change prohibition, identifying each object/profile, exact added rights, inheritance, lifetime and effects, and separately reviewing safety and isolation semantics. Source/shared tree ACLs remain excluded absent their own new authority. Authorizing a profile with default outside-D storage alone does not satisfy confinement; its readable/writable namespace must be reconciled with the contract. No such changes are requested or performed here.
+
+**Counterexample C — pre-existing approved isolated execution facility.** A qualified VM/container/host-enforced broker might offer the required kernel boundary without host changes by this task. That requires exact existing facility evidence and explicit authority to use it, and a review of whether it still proves the requested pinned Windows desktop behavior. New installation/service/driver/helper acquisition or environment substitution would require specifically changed authority; no facility is presumed or searched for here.
+
+Parent-owned future qualification, only after a concrete route and activation, should stay within one fresh self-owned test root Q, no production/source/userdata canaries, no real dependency/compiler execution, and no external reads disguised as denial tests. Exact launcher/Node paths, hashes, commands and Q/P/G/exception lists must come from the selected route; inventing them now would make an unreviewable invocation. Proposed small bound: one parent, one child and one grandchild (three test processes total), six tiny canary files at most, <=1MiB total test bytes, <=30s aggregate deadline, paths<=240, and aggregate live handles<=32 including the parent and namespace slice. These are proposed test maxima, not measured budgets or an increase to ARCH's caps. On failure retain incomplete evidence and stop; no privileged retry, mutation, alternate route/runtime or automatic deletion.
+
+| Future falsifier (all NOT_RUN) | Required observation / failure condition |
+|---|---|
+| P regular content read and exact approved Node/OS loader bootstrap | Allowed while binding to exact reviewed identities; unrelated neighboring host file must not become readable |
+| G small file create/write/read, including descendant | Allowed only inside selected G; denied P mutation through append/truncate/map/delete/rename/ADS/security-change paths, tested only on self-owned canaries |
+| Q/outside-D self-owned canary read/write by each generation | OS denial before content or mutation, using relative/absolute/native file operations; unchanged posthash alone is insufficient |
+| Same-file change/restore and read-only leakage attempt | Denial must precede the operation; final identical hash or exit0 cannot pass it |
+| Child/grandchild token context and privileged-handle/broker routes | Same/stricter policy before useful work; missing token/handle evidence or unrestricted creation is failure; no genuine privilege escape attempted |
+| Unexpected profile temp/global fallback/additional DLL | Any unlisted successful file open or outside-G write is failure, even if AppContainer startup succeeds; denied bootstrap is incompatibility, not permission to expand grants |
+
+Race/reparse/172-alias construction cases remain the separate namespace owner's slice; this matrix does not implement or duplicate them. Passing these representative tests would be necessary evidence, not a universal sandbox proof: admission also needs the mechanism's access-check/handle/descendant coverage argument and approved manifest/dependency closure. Actual compiler/export still requires its own later activation and resource/exit proof.
+
+## 7. Actual work, failures and next owner
+
+Executed: AGENTS/PM/ARCH report+handoff text reads; bounded OCR source text search solely for Job scope; five named input SHA256 checks; exact ancestor AGENTS/own-target existence checks; official documentation browser reads; own-file creation/readback/text consistency checks and SHA256 output receipt. No nested AGENTS or existing own output was found in the pre-write checks. Computer-use skill text was inspected while evaluating documentation access; its native initialization/import was not applied.
+
+One initial broad `rg --files` lookup returned exit1 with `액세스가 거부되었습니다. (os error 5)` for six unrelated report tmp directories: REVIEW-UPLOAD-001-rereview-08-receipt-tmp; R08-WEB-002-review-08-tmp-20260912-a; REVIEW-UPLOAD-001-rereview-08-receipt-final-tmp; REVIEW-UPLOAD-001-rereview-08-b-win-tmp; REVIEW-UPLOAD-001-rereview-08-b-live-tmp; REVIEW-UPLOAD-001-rereview-08-a-tmp. This was a real filesystem read denial, not a token/AppContainer test or automatic approval rejection. Those targets were not retried/accessed through another runtime; independent reads used only the named successfully located required documents. No permission request was needed for irrelevant denied directories.
+
+NOT_RUN: application/product tests; Python/Node/dependency/candidate imports or execution; Win32/token/native probes; child launches; source dependency rescan; canary/materialization/copy/link/fixture creation; ACL/SACL/security/profile/account/OS settings changes; installs/downloads/helper acquisition; compiler/build/export; Git mutation/push/deploy; deletion/reset; sandbox approval/escalation attempts. No test pass or AVAILABLE_VERIFIED claim is made. Text/hash checks validate the authored evidence only.
+
+Remaining issues: existing approved enforcing mechanism, exact security baselines, strict host-runtime exception closure, payload/generated rights split, default profile storage, native binary fit, descendants/handles/brokers, and namespace owner's protection/budget evidence. Parent03 should carry this scoped NO_ADMISSIBLE_ROUTE and these UNKNOWN/NOT_RUN items into the sole final preparation report, reconcile its separate API/namespace slice, and submit exact output pins for the still-gated independent review. No waiting review or compiler work is activated. Output SHA256 is delivered separately after saving to avoid a self-referential digest.

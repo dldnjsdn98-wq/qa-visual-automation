@@ -1,0 +1,28 @@
+{
+  "status": "PARENT_STATIC_FAKE_BOUNDARY_PASS_PENDING_MILL",
+  "execution": "NOT_RUN",
+  "records": [
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-core-17.py",
+      "sha256": "c9afdbc33e26dac3df6284a39b2c867511817e78a96162e1883ed0c7ce598dd6",
+      "imports": [
+        "json",
+        "re"
+      ],
+      "test_methods": 0
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-fake-tests-17.py",
+      "sha256": "4f11dcd4991bf3bd704d5b9afedd91d3fcee27342ede905e488b01717bd43184",
+      "imports": [
+        "importlib.util",
+        "json",
+        "pathlib",
+        "sys",
+        "unittest"
+      ],
+      "test_methods": 42
+    }
+  ],
+  "inspection": "Read full pure core and independent fake suite. Fixed sibling-only import, in-memory fakes, no fixture/runtime/wrapper/product imports; -I -S -B required. Exact once execution awaits independent gate."
+}

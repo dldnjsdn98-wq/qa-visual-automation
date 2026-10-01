@@ -1,0 +1,52 @@
+[
+  {
+    "file": "after-hashes.json",
+    "bytes": 1117,
+    "sha256": "d2b5fd4877f01bd8657c0e66dd40f847a40f0edc2c5ac26273017ef564d5afa6"
+  },
+  {
+    "file": "before-hashes.json",
+    "bytes": 1021,
+    "sha256": "9f9c71e630c7c1188951b388b629e5f08937e5a6ac04a2df1c20af32736622ee"
+  },
+  {
+    "file": "command.json",
+    "bytes": 1071,
+    "sha256": "7dc0dc9a61230f70128d4fd53813fb928dfd5c96ec376e0e1fcff25cbb5338d6"
+  },
+  {
+    "file": "interpreter-metadata.json",
+    "bytes": 259,
+    "sha256": "f7c233ed57301a94c94262efcec31590589617d2ed4ce71062532e0eb7d0d78a"
+  },
+  {
+    "file": "interpreter-sha256.txt",
+    "bytes": 66,
+    "sha256": "59ba2561945cce128f005007c3721cc4a11600e273353f6fb4a8389c5ceb485f"
+  },
+  {
+    "file": "lock-versions.txt",
+    "bytes": 57,
+    "sha256": "3ec67a2161678b4da6eb0eee44dc5b8a3e5be14d5d7bf9fb19b492fff5e25b65"
+  },
+  {
+    "file": "result.json",
+    "bytes": 143,
+    "sha256": "20f74def2645897e698ace43c4c56bdc7ee6f158cd86b0ba275c115d21d94765"
+  },
+  {
+    "file": "result.xml",
+    "bytes": 3785,
+    "sha256": "6f01640464cc58640d62dd7b9cdc423dd15837b54b8904d82684c180930dcb64"
+  },
+  {
+    "file": "stderr.txt",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "file": "stdout.txt",
+    "bytes": 567,
+    "sha256": "3a782713a1026b19b6ad43ae03e7c3fff36ba0e8b6e6a32eed6268b61afea6fd"
+  }
+]

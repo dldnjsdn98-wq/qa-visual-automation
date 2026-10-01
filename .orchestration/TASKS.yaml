@@ -1,4 +1,22 @@
 schema_version: 1
+permission_policy_20261001:
+  source: Direct human coordinator message01a0f761-45cb-78d1-8200-06fc2dd72f44 confirmed by PM
+  evidence: .orchestration/handoffs/PM-permission-policy-20261001-01.md
+  effect: In-scope edits/site reads authorized;real permission blocks need exact alert and specific approval
+  task_effect: No new tasks or automatic activation;active02/08 continue existing assignments;other roles retain gates
+  difficulty: low
+  requested_model: gpt-6.1-sol
+  requested_reasoning_effort: low
+  actual_model: unverified
+  model_note: Policy-only notices preserve destination model settings;PM administrative classification,not an execution-model attestation
+model_assignment_policy_20260930:
+  source: User instruction in coordinator thread01a0d49d, confirmed by PM read_thread
+  effective: Future new or resumed assignments only; preserve historical requested/actual fields
+  highest: {model: gpt-6.1-sol, reasoning_effort: xhigh}
+  high: {model: gpt-6.1-sol, reasoning_effort: high}
+  medium: {model: gpt-6.1-sol, reasoning_effort: medium}
+  low: {model: gpt-6.1-sol, reasoning_effort: low}
+  actual_model_rule: unverified absent attestation
 dependency_rules:
   task: Satisfied only when referenced task is ACCEPTED, MERGED or DONE with acceptance evidence.
   review: 'Review tasks are an exception: activate when every referenced implementation task is READY_FOR_REVIEW with owner evidence; prior acceptance
@@ -1673,9 +1691,33 @@ tasks:
   actual_model: null
   model_application_status: Requested only; actual unverified
   activation_handoff: .orchestration/handoffs/PHASE-3-implementation-01.md
+  publication_fake19:
+    status: COMPLETE_SCOPED_PURE_FAKE_PASS
+    depends_on: [publication_adapter_design18]
+    activation_handoff: .orchestration/handoffs/PHASE-3-publication-fake-validation-01.md
+    scope: One pinned pure-fake invocation and independent saved-result review
+    requested_model: gpt-5.6-sol/medium
+    actual_model: null
+    delivery_status: DELIVERED
+  publication_adapter_design18:
+    status: COMPLETE_STATIC_PROPOSAL_ONLY
+    depends_on: [REVIEW-OCR-HARNESS-POLICY-001, PM_EXPLICIT_POLICY_ADOPTION]
+    activation_handoff: .orchestration/handoffs/PHASE-3-publication-adapter-design-01.md
+    scope: Own UNAPPLIED18 proposal and independent static review only
+    delivery_status: DELIVERED
+    source_build_runtime: HOLD
+  publication_core20:
+    status: PARTIAL_CHECKPOINT_TOPOLOGY_HOLD
+    depends_on: [ARCH-OCR-HARNESS-001, REVIEW-ARCH-OCR-HARNESS-001, PM_PRESERVATION_20260929_PASS]
+    handoff: .orchestration/handoffs/PHASE-3-publication-core-implementation-01.md
+    scope: Own UNAPPLIED pure source/test implementation and independent static review
+    requested_model: gpt-6-astra/medium
+    actual_model: null
+    delivery_status: DELIVERED
+    runtime_application: HOLD
   tests: []
   blockers:
-  - Observer refactor09 helper CreateNew access denied; implementation and dependent checks held
+  - Single realrunner execution blocked on model/DB/owned lifecycle and final Architect disposition; packet preparation active
   - Windowsadditionalhook unapplied; Windows qualification paused history3
   - Image-internal113 equality matched; L1 enforcement and timing remain unproved
   review_result: null
@@ -2222,7 +2264,7 @@ tasks:
     authorization: User explicit go-ahead after concrete2patch ordinary approval blocker report
     scope: Owner03 one ordinary require_escalated approval request for exact git apply W1+L1; successful byte verification then12pure oracle only
     precheck: PM gitapply--check exit0 and2baseline/2patch hashes matched
-    status: BLOCKED_SOURCE_WRITE_STATIC_PREPARATION_CONTINUES_APPROVAL_RESULT_PENDING
+    status: PROPOSAL17_COMPLETE_HOST_PUBLICATION_PREREQUISITE_BLOCKED_APPROVAL_RESULT_PENDING
     native_hook_build_model: HOLD
     no_permission_settings_change: true
     execution_turn_id: 01a0d952-9f32-70d1-949c-52d9b1009481
@@ -2402,6 +2444,825 @@ tasks:
     pm_check: Report/handoff+evidence/diagnostic/log+executed harness matched;95Backend/42Worker source matched; cleanup complete
     status: MATCHED_OWNER_EVIDENCE_FOR_PRE_FIX_SNAPSHOT
     owner_result: Actual Korean itemPASS/aggregateUNVERIFIED,mutationFAIL,inputhashfailure/history/browser/OpenAPI2PASS; not independent acceptance
+- id: REVIEW-OCR-HARNESS-POLICY-001
+  phase: 3
+  title: Independently review temporary supervisor process-interruption policy
+  owner: 08
+  status: DONE
+  required: true
+  priority: P1
+  depends_on:
+  - ARCH-OCR-001
+  goal: Accept or request changes for explicit harness-only fault-domain adjustment
+  scope: Own review/handoff; read-only requirements and API evidence
+  completion_condition: Exact policy independent ACCEPTED or concrete CHANGES_REQUESTED; no runtime approval
+  verification: Static contract/policy/ownership/API traceability; actual tests NOT_RUN
+  difficulty: highest
+  difficulty_reason: Failure-domain uncertainty and mutation/deletion authority across Windows/Linux publication
+  requested_model: gpt-6-astra
+  requested_reasoning_effort: medium
+  actual_model: null
+  activation_handoff: .orchestration/handoffs/REVIEW-OCR-HARNESS-POLICY-001-01.md
+  tests: []
+  review_result: ACCEPTED
+  branch: null
+  commit: null
+  completion_evidence: .orchestration/reports/REVIEW-OCR-HARNESS-POLICY-001-08.md
+  pm_disposition: Exact policy adopted for design/review only; no runtime or Phase3 acceptance
+
+- id: ARCH-OCR-HARNESS-001
+  phase: 3
+  title: Concrete temporary publication IPC and execution architecture
+  owner: '02'
+  status: DONE
+  required: true
+  priority: P1
+  depends_on: [REVIEW-OCR-HARNESS-POLICY-001]
+  entry_evidence: PM matched design18 and scoped fake19 completion
+  goal: Resolve missing concrete authenticated port/helper/executor/proxy architecture
+  scope: Own new ARCH-OCR-publication-execution-02-r3 report and handoff only; preserve prior revisions
+  completion_condition: Implementable bounded Backend split with file claims, bootstrap and admission ordering, validation gates and explicit unknowns
+  verification: Static interface/call-site/authority trace; no runtime tests
+  difficulty: highest
+  difficulty_reason: Cross-OS authority, revocation serialization and recovery uncertainty
+  requested_model: gpt-6-astra
+  requested_reasoning_effort: medium
+  actual_model: null
+  activation_handoff: .orchestration/handoffs/PHASE-3-publication-execution-architecture-01.md
+  delivery_status: DELIVERED
+  tests: []
+  review_result: ACCEPTED
+  branch: null
+  commit: null
+  correction_handoff: .orchestration/handoffs/PHASE-3-publication-execution-rework-01.md
+  correction_delivery: DELIVERED
+  correction_findings: [R08-HARNESS-001, R08-HARNESS-002]
+  corrected_submission: .orchestration/reports/ARCH-OCR-publication-execution-02-r2.md
+  corrected_submission_sha256: 2ec99d009bbf43dba04a086aaaa960d232eaf615a8574ef81bccb906c34b0d12
+  r2_disposition:
+    R08-HARNESS-001: ACCEPTED_DESIGN_ONLY
+    R08-HARNESS-002: CHANGES_REQUESTED_NORMAL_RETIREMENT
+  retirement_correction_handoff: .orchestration/handoffs/PHASE-3-publication-retirement-rework-01.md
+  retirement_delivery: DELIVERED
+  r3_submission: .orchestration/reports/ARCH-OCR-publication-execution-02-r3.md
+  r3_submission_sha256: 49c8ebfe0b2c2a7879c46047c18387d7232d364f700d30c8008e54716c8b032f
+  final_design_disposition: ACCEPTED_EXACT_R2_PLUS_R3_DESIGN_ONLY
+  final_review_evidence: .orchestration/reports/REVIEW-ARCH-OCR-HARNESS-001-08-r3.md
+  pm_disposition_handoff: .orchestration/handoffs/PHASE-3-harness-design-disposition-01.md
+
+- id: REVIEW-ARCH-OCR-HARNESS-001
+  phase: 3
+  title: Independent review of concrete publication execution topology
+  owner: '08'
+  status: DONE
+  required: true
+  priority: P1
+  depends_on: [ARCH-OCR-HARNESS-001]
+  entry_condition: Exact owner design READY_FOR_REVIEW; no prior acceptance required
+  goal: Independent disposition of host-admin topology and concrete IPC/confinement design
+  scope: Own review and handoff only; no implementation or environment changes
+  completion_condition: Exact scoped ACCEPTED or concrete CHANGES_REQUESTED with unresolved prerequisites
+  verification: Static design/API/authority traces and exact submission hashes; tests NOT_RUN
+  difficulty: highest
+  difficulty_reason: Topology amendment with concurrency, credentials and containment uncertainty
+  requested_model: gpt-6-astra
+  requested_reasoning_effort: medium
+  actual_model: null
+  activation_handoff: .orchestration/handoffs/REVIEW-ARCH-OCR-HARNESS-001-01.md
+  delivery_status: DELIVERED
+  tests: []
+  review_result: ACCEPTED
+  branch: null
+  commit: null
+  result_evidence: .orchestration/reports/REVIEW-ARCH-OCR-HARNESS-001-08.md
+  rereview_handoff: .orchestration/handoffs/REVIEW-ARCH-OCR-HARNESS-001-r2-01.md
+  rereview_delivery: DELIVERED
+  r2_disposition:
+    R08-HARNESS-001: ACCEPTED_DESIGN_ONLY
+    R08-HARNESS-002: CHANGES_REQUESTED_NORMAL_RETIREMENT
+  r2_result_evidence: .orchestration/reports/REVIEW-ARCH-OCR-HARNESS-001-08-r2.md
+  r3_review_handoff: .orchestration/handoffs/REVIEW-ARCH-OCR-HARNESS-001-r3-01.md
+  r3_delivery: DELIVERED
+  final_design_disposition: ACCEPTED_EXACT_R2_PLUS_R3_DESIGN_ONLY
+  final_review_evidence: .orchestration/reports/REVIEW-ARCH-OCR-HARNESS-001-08-r3.md
+  pm_disposition_handoff: .orchestration/handoffs/PHASE-3-harness-design-disposition-01.md
+
+- id: ARCH-DESKTOP-001
+  phase: 3
+  owner: '02'
+  status: DONE
+  goal: Desktop/update architecture and impact plan
+  scope: New architecture proposal and own handoff
+  depends_on:
+  - CR-DESKTOP-001
+  completion_condition: Impact notes plus concrete recommended design and explicit
+    decisions
+  verification: Read-only evidence and static impact analysis; implementation/tests
+    NOT_RUN
+  difficulty: highest
+  difficulty_reason: Cross-component change uncertainty and failure impact; bounded
+    UI comparison medium
+  requested_model: gpt-6-astra
+  requested_reasoning_effort: medium
+  actual_model: null
+  activation_handoff: .orchestration/handoffs/CR-DESKTOP-001-01.md
+  delivery_status: DELIVERED
+  review_result: ACCEPTED_PLANNING_ONLY
+  tests: []
+  supplemental_handoffs:
+  - .orchestration/handoffs/CR-DESKTOP-001-github-02.md
+  - .orchestration/handoffs/CR-DESKTOP-001-oss-03.md
+  submission: docs/architecture/desktop-transition-proposal.md
+  submission_sha256: 426d540c0c4cb460fe45acad7a1df38ed94f4a36e06540cb056e9412f91cdbc6
+  completion_evidence: .orchestration/reports/REVIEW-ARCH-DESKTOP-001-08.md
+  disposition: Exact incorporated planning scope only; product choices and implementation not adopted
+  subsequent_user_choice: Version-file update plus corresponding version-tag push; exact names/platform/topology unresolved
+  user_choice_handoff: .orchestration/handoffs/CR-DESKTOP-001-release-choice-04.md
+
+- id: IMPACT-DESKTOP-BACKEND-001
+  phase: 3
+  owner: '03'
+  status: DONE
+  goal: Backend/core20 reuse and DB/update impact
+  scope: Own impact report only
+  depends_on:
+  - CR-DESKTOP-001
+  completion_condition: Evidence-based artifact reuse and compatibility map
+  verification: Read-only evidence and static impact analysis; implementation/tests
+    NOT_RUN
+  difficulty: high
+  difficulty_reason: Cross-component change uncertainty and failure impact; bounded
+    UI comparison medium
+  requested_model: gpt-5.6-sol
+  requested_reasoning_effort: high
+  actual_model: null
+  activation_handoff: .orchestration/handoffs/CR-DESKTOP-001-01.md
+  delivery_status: DELIVERED
+  review_result: ACCEPTED_PLANNING_ONLY
+  tests: []
+  submission: .orchestration/reports/IMPACT-DESKTOP-BACKEND-001-03.md
+  submission_sha256: 64bed9e0ad8c0fc7f2c5bcae844f92219e97ca2939c81bfbe244649f6928b105
+  pm_check: Exact saved hash matched; impact submission only
+  previous_submission_sha256: 9e8c334168403effc9b78b1fa5e375b78b5149101767223b176d23e5fabed425
+  additive_update_note: Owner-added OSS evidence; hash matched, not dependency adoption
+  completion_evidence: .orchestration/reports/REVIEW-ARCH-DESKTOP-001-08.md
+  disposition: Exact incorporated planning scope only; product choices and implementation not adopted
+
+- id: IMPACT-DESKTOP-UI-001
+  phase: 3
+  owner: '04'
+  status: DONE
+  goal: Existing UI desktop reuse comparison
+  scope: Own impact report only
+  depends_on:
+  - CR-DESKTOP-001
+  completion_condition: UI choices and browser assumptions with minimum cut
+  verification: Read-only evidence and static impact analysis; implementation/tests
+    NOT_RUN
+  difficulty: medium
+  difficulty_reason: Cross-component change uncertainty and failure impact; bounded
+    UI comparison medium
+  requested_model: gpt-5.6-sol
+  requested_reasoning_effort: medium
+  actual_model: null
+  activation_handoff: .orchestration/handoffs/CR-DESKTOP-001-01.md
+  delivery_status: DELIVERED
+  review_result: ACCEPTED_PLANNING_ONLY
+  tests: []
+  submission: .orchestration/reports/IMPACT-DESKTOP-UI-001-04.md
+  submission_sha256: a6e3921134254e6533ad8815a5ee51aec4d5dd926e9210399e998f5ba72ec439
+  completion_evidence: .orchestration/reports/REVIEW-ARCH-DESKTOP-001-08.md
+  disposition: Exact incorporated planning scope only; product choices and implementation not adopted
+
+- id: IMPACT-DESKTOP-OCR-001
+  phase: 3
+  owner: '05'
+  status: DONE
+  goal: OCR desktop packaging and upgrade impact
+  scope: Own impact report only
+  depends_on:
+  - CR-DESKTOP-001
+  completion_condition: Platform/model/job compatibility and retained qualification
+    gates
+  verification: Read-only evidence and static impact analysis; implementation/tests
+    NOT_RUN
+  difficulty: high
+  difficulty_reason: Cross-component change uncertainty and failure impact; bounded
+    UI comparison medium
+  requested_model: gpt-5.6-sol
+  requested_reasoning_effort: high
+  actual_model: null
+  activation_handoff: .orchestration/handoffs/CR-DESKTOP-001-01.md
+  delivery_status: DELIVERED
+  review_result: ACCEPTED_PLANNING_ONLY
+  tests: []
+  submission: .orchestration/reports/IMPACT-DESKTOP-OCR-001-05.md
+  submission_sha256: b6446b5e61cb1c273fb1c9428ab9f60177fd56b5b38600f5103252478feb7977
+  pm_check: Saved hash matched; planning input only, no desktop acceptance
+  previous_submission_sha256: e28c7d646ee00f0cf1a612f3a44867f06547e4bedd8184368434f09b05fae951
+  additive_update_note: Owner-added OSS evidence; hash matched, not dependency adoption
+  completion_evidence: .orchestration/reports/REVIEW-ARCH-DESKTOP-001-08.md
+  disposition: Exact incorporated planning scope only; product choices and implementation not adopted
+
+- id: IMPACT-DESKTOP-UPLOAD-001
+  phase: 3
+  owner: '06'
+  status: DONE
+  goal: Uploader durability across desktop upgrades
+  scope: Own impact report only
+  depends_on:
+  - CR-DESKTOP-001
+  completion_condition: Queue/original and in-flight compatibility plan
+  verification: Read-only evidence and static impact analysis; implementation/tests
+    NOT_RUN
+  difficulty: high
+  difficulty_reason: Cross-component change uncertainty and failure impact; bounded
+    UI comparison medium
+  requested_model: gpt-5.6-sol
+  requested_reasoning_effort: high
+  actual_model: null
+  activation_handoff: .orchestration/handoffs/CR-DESKTOP-001-01.md
+  delivery_status: DELIVERED
+  review_result: ACCEPTED_PLANNING_ONLY
+  tests: []
+  submission: .orchestration/reports/IMPACT-DESKTOP-UPLOAD-001-06.md
+  submission_sha256: 9ced35465e9fb5f7d345879b15132c1c1fdc25fd8b71ebc8dfdc5e0c90c0f60b
+  pm_check: Saved hash matched; planning input only, no desktop acceptance
+  additive_submission: .orchestration/reports/IMPACT-DESKTOP-UPLOAD-001-06-github-oss-addendum.md
+  additive_sha256: e2f932fc95fc67bc62faa476a073fab61d33dd33a3d677f55ce7594ac702ba5c
+  additive_pm_check: Named addendum and unchanged base hashes matched; planning only
+  completion_evidence: .orchestration/reports/REVIEW-ARCH-DESKTOP-001-08.md
+  disposition: Exact incorporated planning scope only; product choices and implementation not adopted
+
+- id: REVIEW-ARCH-DESKTOP-001
+  phase: 3
+  owner: 08
+  status: DONE
+  depends_on:
+  - ARCH-DESKTOP-001
+  - IMPACT-DESKTOP-BACKEND-001
+  - IMPACT-DESKTOP-UI-001
+  - IMPACT-DESKTOP-OCR-001
+  - IMPACT-DESKTOP-UPLOAD-001
+  entry_condition: Exact architecture READY_FOR_REVIEW plus impact notes and PM activation;
+    no prior acceptance needed
+  goal: Independent desktop/update architecture review
+  scope: Own review and handoff
+  completion_condition: Exact design ACCEPTED or concrete CHANGES_REQUESTED
+  verification: Independent update trust/recovery/schema/job/preservation review
+  difficulty: highest
+  difficulty_reason: Signed update trust and schema/data recovery impact
+  requested_model: gpt-6-astra
+  requested_reasoning_effort: medium
+  actual_model: null
+  review_result: ACCEPTED_PLANNING_ONLY
+  tests: []
+  activation_handoff: .orchestration/handoffs/REVIEW-ARCH-DESKTOP-001-01.md
+  delivery_status: DELIVERED
+  completion_evidence: .orchestration/reports/REVIEW-ARCH-DESKTOP-001-08.md
+  disposition: Exact incorporated planning scope only; product choices and implementation not adopted
+
+- id: CONTRACT-DESKTOP-LOCAL-001
+  phase: 3
+  owner: '03'
+  status: DONE
+  acceptance_evidence: .orchestration/reports/REVIEW-DESKTOP-CONTRACT-001-08-r3.md
+  submission_stage: READY_FOR_ARCHITECT_INTEGRATION
+  completion_evidence: .orchestration/reports/CONTRACT-DESKTOP-LOCAL-001-03.md
+  submission_sha256: 9a81fe32cc6592eabd16618620f9ac9f0a73c5aabc6712f7f176bdedcaa91972
+  goal: Local process/DB lifecycle, IPC auth and durable recovery contract
+  depends_on:
+  - REVIEW-ARCH-DESKTOP-001
+  - PM_LOCAL_DESKTOP_SCOPE_ADOPTED
+  scope: Only exact new contract/feasibility documents claimed in activation
+  completion_condition: Pinned concrete owner evidence with exact unknowns;02 final
+    integration requires all four notes
+  verification: Static source/API/contract checks; proposed executable proof NOT_RUN
+  difficulty: highest
+  difficulty_reason: Cross-process trust/data/native compatibility impact per activation
+  requested_model: gpt-6-astra
+  requested_reasoning_effort: medium
+  actual_model: null
+  activation_handoff: .orchestration/handoffs/CR-DESKTOP-001-local-adoption-05.md
+  delivery_status: DELIVERED
+  tests: []
+  review_result: ACCEPTED_DESIGN_INPUT_ONLY
+
+- id: FEAS-DESKTOP-SHELL-001
+  phase: 3
+  owner: '04'
+  status: DONE
+  acceptance_evidence: .orchestration/reports/REVIEW-DESKTOP-CONTRACT-001-08-r3.md
+  submission_stage: READY_FOR_ARCHITECT_INTEGRATION
+  completion_evidence: .orchestration/reports/FEAS-DESKTOP-SHELL-001-04.md
+  submission_sha256: 8489f1f5ef182bb160e735c135448397f9482a16854064a1e1f9edad4018b312
+  goal: Static export and updater integration read-only feasibility
+  depends_on:
+  - REVIEW-ARCH-DESKTOP-001
+  - PM_LOCAL_DESKTOP_SCOPE_ADOPTED
+  scope: Only exact new contract/feasibility documents claimed in activation
+  completion_condition: Pinned concrete owner evidence with exact unknowns;02 final
+    integration requires all four notes
+  verification: Static source/API/contract checks; proposed executable proof NOT_RUN
+  difficulty: high
+  difficulty_reason: Cross-process trust/data/native compatibility impact per activation
+  requested_model: gpt-5.6-sol
+  requested_reasoning_effort: high
+  actual_model: null
+  activation_handoff: .orchestration/handoffs/CR-DESKTOP-001-local-adoption-05.md
+  delivery_status: DELIVERED
+  tests: []
+  review_result: ACCEPTED_DESIGN_INPUT_ONLY
+
+- id: FEAS-DESKTOP-OCR-PACKAGE-001
+  phase: 3
+  owner: '05'
+  status: DONE
+  acceptance_evidence: .orchestration/reports/REVIEW-DESKTOP-CONTRACT-001-08-r3.md
+  submission_stage: READY_FOR_ARCHITECT_INTEGRATION
+  completion_evidence: .orchestration/reports/FEAS-DESKTOP-OCR-PACKAGE-001-05.md
+  submission_sha256: 15efba036c120858df66ab0b402126e6ce8c835ca7a46d74bc369c9137a30d80
+  goal: Windows OCR package/native/profile feasibility and rights
+  depends_on:
+  - REVIEW-ARCH-DESKTOP-001
+  - PM_LOCAL_DESKTOP_SCOPE_ADOPTED
+  scope: Only exact new contract/feasibility documents claimed in activation
+  completion_condition: Pinned concrete owner evidence with exact unknowns;02 final
+    integration requires all four notes
+  verification: Static source/API/contract checks; proposed executable proof NOT_RUN
+  difficulty: high
+  difficulty_reason: Cross-process trust/data/native compatibility impact per activation
+  requested_model: gpt-5.6-sol
+  requested_reasoning_effort: high
+  actual_model: null
+  activation_handoff: .orchestration/handoffs/CR-DESKTOP-001-local-adoption-05.md
+  delivery_status: DELIVERED
+  tests: []
+  review_result: ACCEPTED_DESIGN_INPUT_ONLY
+
+- id: CONTRACT-DESKTOP-QUEUE-001
+  phase: 3
+  owner: '06'
+  status: DONE
+  acceptance_evidence: .orchestration/reports/REVIEW-DESKTOP-CONTRACT-001-08-r3.md
+  submission_stage: READY_FOR_ARCHITECT_INTEGRATION
+  completion_evidence: .orchestration/reports/CONTRACT-DESKTOP-QUEUE-001-06.md
+  submission_sha256: 166a5c9c4e3c152136c910da8652e07f98f628f5415a14f988616192eb927025
+  goal: Queue quiescence/auth/update compatibility contract
+  depends_on:
+  - REVIEW-ARCH-DESKTOP-001
+  - PM_LOCAL_DESKTOP_SCOPE_ADOPTED
+  scope: Only exact new contract/feasibility documents claimed in activation
+  completion_condition: Pinned concrete owner evidence with exact unknowns;02 final
+    integration requires all four notes
+  verification: Static source/API/contract checks; proposed executable proof NOT_RUN
+  difficulty: high
+  difficulty_reason: Cross-process trust/data/native compatibility impact per activation
+  requested_model: gpt-5.6-sol
+  requested_reasoning_effort: high
+  actual_model: null
+  activation_handoff: .orchestration/handoffs/CR-DESKTOP-001-local-adoption-05.md
+  delivery_status: DELIVERED
+  tests: []
+  review_result: ACCEPTED_DESIGN_INPUT_ONLY
+
+- id: ARCH-DESKTOP-CONTRACT-001
+  phase: 3
+  owner: '02'
+  status: DONE
+  acceptance_evidence: .orchestration/reports/REVIEW-DESKTOP-CONTRACT-001-08-r3.md
+  disposition_handoff: .orchestration/handoffs/CR-DESKTOP-001-contract-disposition-09.md
+  r3_submission:
+    contract: docs/architecture/desktop-local-contract-r3.md
+    contract_sha256: 2b4ee1f81fc877d074903ccbfea05afef164ea6e2e007031ef2023a78be2e0e3
+    handoff_sha256: 488afb25261e56bb128cb8d923eab38f8967a0d7c4ad10c827bc0d6b5da30503
+    pm_check: 18 named pins matched;12 complete/10 unchanged sections;001 delta only002 table exceptions
+    disposition: ACCEPTED_EXACT_R3_DESIGN_ONLY
+  accepted_design_findings:
+  - R08-DESKTOP-CONTRACT-001
+  - R08-DESKTOP-CONTRACT-002
+  current_rework:
+    handoff: .orchestration/handoffs/CR-DESKTOP-001-verification-page-rework-08.md
+    finding: R08-DESKTOP-CONTRACT-002
+    scope: Complete r3 documents; action-specific verification-items page/cap arithmetic
+    difficulty: medium
+    difficulty_reason: Deterministic four-field bound and existing pagination; preserve global ledger/design
+    requested_model: gpt-6.1-sol
+    requested_reasoning_effort: medium
+    actual_model: unverified
+    delivery_status: DELIVERED
+    observed_turn: 01a0f279-7b3d-7331-86e9-1a6b5124d66c
+  revised_submission:
+    contract: docs/architecture/desktop-local-contract-r2.md
+    contract_sha256: 81255ea38e5ec639bbe4b66299be01d5881393056fb5203d305cb6fef001e494
+    handoff: .orchestration/handoffs/ARCH-DESKTOP-CONTRACT-001-02-r2.md
+    handoff_sha256: 4310f65cc313df7ace6490764563081549aaac49ee33897e914246f2d5f984b6
+    pm_check: 13 exact hashes and complete12/unchanged8 sections matched
+    disposition: AUTHOR_CORRECTION_SUBMITTED_NOT_ACCEPTED
+  review_result: ACCEPTED_EXACT_R3_DESIGN_ONLY
+  open_finding: null
+  next_assignment:
+    handoff: .orchestration/handoffs/CR-DESKTOP-001-response-budget-rework-07.md
+    goal: Close non-paginated JSON response/aggregate budgets while preserving maximum valid expected collections
+    difficulty: high
+    difficulty_reason: Unicode size and allocation/cancellation accounting with existing API compatibility
+    requested_model: gpt-6.1-sol
+    requested_reasoning_effort: high
+    actual_model: unverified
+    delivery_status: DELIVERED
+    observed_turn: 01a0f24b-ae8e-7fc2-a350-186428c06723
+  completion_evidence: docs/architecture/desktop-local-contract.md
+  submission_sha256: d5118ef730d98663db8d72e804dcee5f4e62cc9577410ea6e25536c55cbf853b
+  goal: Integrated concrete local desktop lifecycle/update contract
+  depends_on:
+  - REVIEW-ARCH-DESKTOP-001
+  - PM_LOCAL_DESKTOP_SCOPE_ADOPTED
+  scope: Only exact new contract/feasibility documents claimed in activation
+  completion_condition: Pinned concrete owner evidence with exact unknowns;02 final
+    integration requires all four notes
+  verification: Static source/API/contract checks; proposed executable proof NOT_RUN
+  difficulty: highest
+  difficulty_reason: Cross-process trust/data/native compatibility impact per activation
+  requested_model: gpt-6-astra
+  requested_reasoning_effort: medium
+  actual_model: null
+  activation_handoff: .orchestration/handoffs/CR-DESKTOP-001-local-adoption-05.md
+  delivery_status: DELIVERED
+  tests: []
+
+- id: REVIEW-DESKTOP-CONTRACT-001
+  phase: 3
+  owner: 08
+  status: DONE
+  final_review:
+    report: .orchestration/reports/REVIEW-DESKTOP-CONTRACT-001-08-r3.md
+    report_sha256: ebd4b96fe9c6b2a1d2791042a6e94493779dfeafc1685f26f2d3efd9265b6649
+    handoff_sha256: cbccf033efea2fe6ecd0c891fa70af3630800f877bc2fcafe8ff8f64aa14266e
+    result: ACCEPTED_EXACT_COMPLETE_R3_DESIGN_ONLY
+    observed_execution: COMPLETED_NO_ERROR
+  r3_reconsideration:
+    activation_handoff: .orchestration/handoffs/REVIEW-DESKTOP-CONTRACT-001-r3-01.md
+    difficulty: medium
+    difficulty_reason: One action pagination/arithmetic seam; unchanged authority/ledger
+    requested_model: gpt-6.1-sol
+    requested_reasoning_effort: medium
+    actual_model: unverified
+    delivery_status: DELIVERED
+    execution_status: COMPLETED_ACCEPTED_DESIGN_ONLY
+    observed_turn: 01a0f28b-7288-7571-be9c-55d680e0c903
+    review_result: ACCEPTED_EXACT_R3_DESIGN_ONLY
+  execution_status: COMPLETED_R3_ACCEPTED_DESIGN_ONLY
+  historical_initial_execution_status: FAILED_USAGE_LIMIT_SAVED_REVIEW_PRESENT
+  latest_review:
+    report: .orchestration/reports/REVIEW-DESKTOP-CONTRACT-001-08-r2.md
+    report_sha256: 384a2547c9c40e83d131e97bb3e5e3bda1d3495a251f015f80ed087776b583c9
+    handoff_sha256: af278782e006b157df5abf7c9e4b0afdfc76775bacd1a0593f08193b1dedb167
+    result: CHANGES_REQUESTED
+    accepted_design_finding: R08-DESKTOP-CONTRACT-001
+    open_finding: R08-DESKTOP-CONTRACT-002
+    observed_turn: 01a0f26b-f72c-7d42-9ebc-02bcc2fa7e8d
+    observed_execution: COMPLETED_NO_ERROR
+  saved_review_result: CHANGES_REQUESTED
+  completion_evidence: .orchestration/reports/REVIEW-DESKTOP-CONTRACT-001-08.md
+  saved_report_sha256: d64642a7b9009fa8d018226a9894414953b54cd9d5bc51b5ee4d2a73cf7cc78f
+  saved_handoff_sha256: c44776e5a96e453c207d6b3c9d5b0ab262a2ec9b5dbeeee4890a5f437ff99cf2
+  open_finding: null
+  next_entry: Exact revised author package plus PM activation; no same-limit repeated invocation
+  prospective_reconsideration:
+    difficulty: high
+    difficulty_reason: Single JSON resource/compatibility closure; broader lifecycle design unchanged
+    requested_model: gpt-6.1-sol
+    requested_reasoning_effort: high
+    actual_model: unverified
+    delivery_status: DELIVERED
+    activation_handoff: .orchestration/handoffs/REVIEW-DESKTOP-CONTRACT-001-r2-01.md
+    execution_status: COMPLETED_CHANGES_REQUESTED
+    observed_turn: 01a0f26b-f72c-7d42-9ebc-02bcc2fa7e8d
+  activation_handoff: .orchestration/handoffs/REVIEW-DESKTOP-CONTRACT-001-01.md
+  delivery_status: DELIVERED
+  observed_turn: 01a0ed6b-74e4-7771-b64c-2c8d334b6c82
+  depends_on:
+  - CONTRACT-DESKTOP-LOCAL-001
+  - FEAS-DESKTOP-SHELL-001
+  - FEAS-DESKTOP-OCR-PACKAGE-001
+  - CONTRACT-DESKTOP-QUEUE-001
+  - ARCH-DESKTOP-CONTRACT-001
+  entry_condition: Exact integrated READY_FOR_REVIEW contract plus four pinned inputs;
+    PM activation
+  goal: Independent concrete desktop contract/feasibility gate
+  scope: Own review and handoff
+  requested_model: gpt-6-astra
+  requested_reasoning_effort: medium
+  difficulty: highest
+  actual_model: null
+  tests: []
+  review_result: ACCEPTED_EXACT_R3_DESIGN_ONLY
+
+- id: PROOF-DESKTOP-EXPORT-001
+  phase: 3
+  owner: '04'
+  status: BLOCKED
+  preflight_submission:
+    report: .orchestration/reports/PROOF-DESKTOP-EXPORT-001-04.md
+    report_sha256: fcb16ef81fad2c8a2271b1b570573cf7e24d6acc81e904e13b07761953672cf7
+    handoff_sha256: 8c57a0a3d8dbe5f332d9fedb94ab16d63d8212ca2bb168f2a62e213d27f5b881
+    manifest_sha256: 05acfa50337bd1e2ecb2f126104b438cb310704fe2edd7c0609e7cc83be8acb2
+    pm_check: 11 exact evidence entries size/hash/path verified;blocked submission only
+    result: PREFLIGHT_EXIT0_COPY_TYPECHECK_EXPORT_NOT_RUN
+  proof_pin_disposition: .orchestration/handoffs/CR-DESKTOP-001-export-pin-copy-disposition-10.md
+  next_entry: Valid executable projection and explicitly reviewed materializer/verifier package plus PM execution activation;blocked-plan evidence acceptance alone insufficient
+  observed_turn: 01a0f298-f182-7d83-9fd7-ff99d9351337
+  execution_status: COMPLETED_BLOCKED_PREFLIGHT_NO_BUILD_RESULT
+  goal: Isolated existing-tool TypeScript/static export feasibility with physical dependency-copy isolation
+  depends_on: [ARCH-DESKTOP-CONTRACT-001, REVIEW-DESKTOP-CONTRACT-001, FEAS-DESKTOP-SHELL-001]
+  scope: Unique disposable copy and own report/evidence/handoff only; no original product edits
+  entry_condition: Existing locked toolchain and safe physical copy preflight; no shared dependency links or installs
+  completion_condition: Exact environment/source/isolation/command/output pins and GO/NO-GO/UNKNOWN submitted
+  verification: Isolated typecheck/export plus generated asset manifest; independent limited proof review required
+  difficulty: medium
+  difficulty_reason: Config-only known source seam with strict copy isolation; no native/update lifecycle
+  requested_model: gpt-6.1-sol
+  requested_reasoning_effort: medium
+  actual_model: unverified
+  activation_handoff: .orchestration/handoffs/CR-DESKTOP-001-contract-disposition-09.md
+  delivery_status: DELIVERED
+  tests: []
+  review_result: null
+
+- id: REVIEW-DESKTOP-EXPORT-001
+  phase: 3
+  owner: 08
+  status: BLOCKED
+  depends_on: [PROOF-DESKTOP-EXPORT-001]
+  entry_condition: Exact READY_FOR_REVIEW proof/environment/isolation/output artifacts plus PM activation
+  goal: Independently assess scoped static-export evidence and its installed-runtime limits
+  difficulty: medium
+  requested_model: gpt-6.1-sol
+  requested_reasoning_effort: medium
+  actual_model: unverified
+  tests: []
+  review_result: null
+
+- id: PLAN-DESKTOP-DEPENDENCY-COPY-001
+  phase: 3
+  owner: '04'
+  status: DONE
+  accepted_document_disposition_20261001:
+    result: ACCEPTED_CORRECTED_BLOCKED_PLAN_ONLY
+    review_report_sha256: a4afafd84278f2b8f9729f96f7601e4a485ae7d6e186873c7e7380b54609d2b1
+    review_handoff_sha256: b4a934f11e6221770b2cc44abdbb50d268e5e923c9848b7f4d8ca617834c9cc3
+    findings: Both001/002 CLOSED_DOCUMENT_CORRECTION_ONLY
+    execution: Candidate NO-GO;full closure/placement/ACL proof unresolved,no copy approval
+  r2_submission_20261001:
+    report: .orchestration/reports/PLAN-DESKTOP-DEPENDENCY-COPY-001-04-r2.md
+    report_sha256: 4919bb885fc0f661433fe7c3c19c68e053593b19e4ad3230b29d77c66a2aa5c9
+    ledger: .orchestration/reports/PLAN-DESKTOP-DEPENDENCY-COPY-001-command-ledger-correction-04-r2.md
+    ledger_sha256: 6f246fe1e0fde827823386d85d3a905fa35c902516bfd6b4f871a1debebb8c69
+    handoff: .orchestration/handoffs/PLAN-DESKTOP-DEPENDENCY-COPY-001-04-r2.md
+    handoff_sha256: 325f90f7bb45f2012c98bdd193d941bcf31bedd900ecb69bd351288fed5ee24c
+    pm_check: Ten exact output/input/activation/design pins and16 saved evidence size/hash/path matches;no independent finding closure
+    verification_history: Owner publication literal-count probe FAIL then corrected check PASS;not product failure or permission retry
+    disposition: Owner document correction complete;independent reconsideration pending;candidate NO-GO and execution BLOCKED
+  rework_assignment_20261001:
+    status: AUTHOR_SUBMITTED_READY_FOR_REVIEW
+    activation_handoff: .orchestration/handoffs/PLAN-DESKTOP-DEPENDENCY-COPY-001-rework-r2-01.md
+    independent_result: CHANGES_REQUESTED
+    review_report_sha256: d21af1107c0ffc7e1ec6911e9eaf73fd93cfe50639c1b4ea516638002008db77
+    review_handoff_sha256: 7c7eef4e4b1c7d5397c73bb63663c71d42958846fc6f775c579cb2d4dfc26328
+    findings: [R08-DESKTOP-DEPENDENCY-COPY-001, R08-DESKTOP-DEPENDENCY-COPY-002]
+    scope: Versioned report/ledger correction/handoff only;preserve original16 evidence files and exact accepted design
+    entry: Saved exact independent review and PM scope confirmation;no runtime or materialization activation
+    completion: Correct per-file nlink baseline and56 observed/1 unknown snapshot skip;retain NO-GO and exact old/new pins
+    verification: Bounded saved-evidence consistency and preservation hashes;independent reconsideration pending
+    difficulty: medium
+    difficulty_reason: Deterministic evidence correction with closure-semantics preservation;no new concurrency/filesystem implementation
+    requested_model: gpt-6.1-sol
+    requested_reasoning_effort: medium
+    actual_model: unverified
+    delivery: DELIVERED existing04;send_message_to_thread returned target threadId,no error
+    execution: Author exact r2 outputs saved and matched;document rework complete,not accepted plan
+  submission:
+    report: .orchestration/reports/PLAN-DESKTOP-DEPENDENCY-COPY-001-04.md
+    report_sha256: 17107a2cf82402cc1bb662aa9482cf2281dd3b084f8893432e8266db1f4505af
+    handoff_sha256: c084f0abe08a5c4973f9f252080f9ad739c37e4a15b97b6db0d4474bdf6160b1
+    manifest_sha256: 62af2ef98e8dc800250891fdd1662e30f5aca994a4c51bcc88c1b953c1dca976
+    pm_check: 16 exact evidence size/hash/path entries matched
+    result: NESTED_PROJECTION_NO_GO_SHARED_IDENTITY_AND_PATH;ALTERNATIVE_UNKNOWN
+  observed_turn: 01a0f2a9-cbfb-7742-9f90-b2971b5fdb15
+  goal: Exact existing-pnpm-lock dependency graph and deterministic link-free physical materialization/verifier plan
+  depends_on: [ARCH-DESKTOP-CONTRACT-001, REVIEW-DESKTOP-CONTRACT-001]
+  entry_condition: Verified blocked preflight and PM proof-only existing-pin disposition10;no copy execution
+  scope: Bounded source graph/metadata reads and own NEW plan/evidence/handoff only
+  completion_condition: Concrete closure/mapping/cycle/identity/resource algorithm with exact pins and falsifiable verifier;GO/NO-GO/UNKNOWN
+  verification: Static graph/lock/content checks;all copying/compiler commands NOT_RUN
+  difficulty: high
+  difficulty_reason: Uncertain peer-context/cycle resolution preservation and write isolation;not model failure
+  requested_model: gpt-6.1-sol
+  requested_reasoning_effort: high
+  actual_model: unverified
+  activation_handoff: .orchestration/handoffs/CR-DESKTOP-001-export-pin-copy-disposition-10.md
+  delivery_status: DELIVERED
+  tests: []
+  review_result: null
+
+- id: REVIEW-DESKTOP-DEPENDENCY-COPY-001
+  phase: 3
+  owner: 08
+  status: DONE
+  update_recovery_20261001:
+    source: Human coordinator update-resume request01a0f77e-ee2b-7101-ba6e-80171e3b7550;coordinator already resumed existing08
+    observed_turn: 01a0f77f-be7e-7272-904a-fc63b34e6996
+    execution: IN_PROGRESS;partial r2 review preserved,no PM duplicate dispatch
+    requested_model: gpt-6.1-sol/medium
+    actual_model: unverified
+  r2_reconsideration_20261001:
+    activation_handoff: .orchestration/handoffs/REVIEW-DESKTOP-DEPENDENCY-COPY-001-r2-01.md
+    entry: Exact owner r2 READY_FOR_REVIEW and preserved raw evidence/old verdict plus PM activation
+    goal: Independently reconsider only findings001/002 and pinned correction coverage;not executable projection approval
+    scope: Own NEW r2 review report/handoff;bounded saved artifacts;no original collector or alternative design review
+    completion: Exact composition pins and CLOSED/OPEN finding dispositions,ACCEPTED or CHANGES_REQUESTED within blocked-plan scope
+    verification: Replacement anchors/individual baseline and explicit unknown gate;old/new input integrity and attribution
+    difficulty: medium
+    difficulty_reason: Two deterministic document corrections against unchanged saved evidence;no full resolver or new isolation proof
+    requested_model: gpt-6.1-sol
+    requested_reasoning_effort: medium
+    actual_model: unverified
+    delivery: DELIVERED existing08;tool receipt returned target threadId,no error
+    execution: Resumed turn01a0f77f-be7e-7272-904a-fc63b34e6996 COMPLETED_NO_ERROR;exact saved final review matched
+    verdict: ACCEPTED_CORRECTED_BLOCKED_PLAN_ONLY
+    report: .orchestration/reports/REVIEW-DESKTOP-DEPENDENCY-COPY-001-08-r2.md
+    report_sha256: a4afafd84278f2b8f9729f96f7601e4a485ae7d6e186873c7e7380b54609d2b1
+    handoff: .orchestration/handoffs/REVIEW-DESKTOP-DEPENDENCY-COPY-001-08-r2.md
+    handoff_sha256: b4a934f11e6221770b2cc44abdbb50d268e5e923c9848b7f4d8ca617834c9cc3
+    findings: Both001/002 CLOSED_DOCUMENT_CORRECTION_ONLY;unknown source slot still unresolved
+  final_submission_20261001:
+    report: .orchestration/reports/REVIEW-DESKTOP-DEPENDENCY-COPY-001-08.md
+    report_sha256: d21af1107c0ffc7e1ec6911e9eaf73fd93cfe50639c1b4ea516638002008db77
+    handoff: .orchestration/handoffs/REVIEW-DESKTOP-DEPENDENCY-COPY-001-08.md
+    handoff_sha256: 7c7eef4e4b1c7d5397c73bb63663c71d42958846fc6f775c579cb2d4dfc26328
+    verdict: CHANGES_REQUESTED
+    pm_check: Both saved exact hashes and primary owner pins matched;complete independent report/handoff read
+    findings: [R08-DESKTOP-DEPENDENCY-COPY-001, R08-DESKTOP-DEPENDENCY-COPY-002]
+    limitation: Completed blocked-plan correctness review only;copy/export NOT_RUN;alternative not reviewed
+  observed_turn: 01a0f75f-768a-7ab2-8561-a947376bf8ea
+  initial_dispatch_observed_turn: 01a0f2c6-36c4-7b11-98bd-52ef8ca6a290
+  resume_checkpoint_20261001:
+    source: Existing coordinator already dispatched authorized continuation;PM did not redispatch
+    execution: Fresh current turn IN_PROGRESS;report and handoff absent at initial PM check
+    requested_model: gpt-6.1-sol/high per coordinator
+    actual_model: unverified
+  activation_handoff: .orchestration/handoffs/REVIEW-DESKTOP-DEPENDENCY-COPY-001-01.md
+  delivery_status: DELIVERED
+  depends_on: [PLAN-DESKTOP-DEPENDENCY-COPY-001]
+  entry_condition: Exact READY_FOR_REVIEW closure/materialization plan plus PM activation
+  goal: Independently assess proof-only pin,Node resolution/graph preservation and no shared-write path
+  difficulty: high
+  requested_model: gpt-6.1-sol
+  requested_reasoning_effort: high
+  actual_model: unverified
+  tests: []
+  review_result: ACCEPTED
+
+- id: ARCH-DESKTOP-PROOF-ISOLATION-001
+  phase: 3
+  owner: '02'
+  status: DONE
+  design_acceptance_20261001:
+    result: ACCEPTED_EXACT_ALTERNATIVE_PROPOSAL_ONLY
+    review_report_sha256: 442cbbf79f3f2d9548f22e3bad36a9225b14f9c3025b0b40e680c3cfe1187105
+    review_handoff_sha256: 04be7676e05380bcf27135568bf241fe52a8067bdb7bd9840048ee12c6f76611
+    required_findings: []
+    condition: Junction delta UNADOPTED;current no-link unchanged;no execution qualification
+  exact_submission_20261001:
+    report: .orchestration/reports/ARCH-DESKTOP-PROOF-ISOLATION-001-02.md
+    report_sha256: 4f620219fe35295b9be471ad272fc925c0e5ec943828505fe68dc1b56f5cb702
+    handoff: .orchestration/handoffs/ARCH-DESKTOP-PROOF-ISOLATION-001-02.md
+    handoff_sha256: 3e5ce545c4f2c86e3b1f0139e5618b25884c3187da4d520032eb0aba7e2b7afe
+    pm_check: Both saved complete outputs plus14 named input pins match;16 total,not independent acceptance
+    scope: UNADOPTED one physical clone per instance plus same-clone manifest-bound directory junction proposal
+    limitations: No current no-link amendment;237 physical-path arithmetic author-only;resolver/handles/ACL/native/write confinement UNKNOWN
+    transmission: Final exact author submission received from existing02;proposal complete,not independent acceptance
+    update_recovery_turn: 01a0f77f-bdcf-7582-aa6a-c8278bd5b472 IN_PROGRESS observed
+  observed_turn: 01a0f75f-7a1f-7913-90a2-c45f0ab8c3fd
+  initial_dispatch_observed_turn: 01a0f2c6-37c1-7990-9893-69f39bfdc884
+  resume_checkpoint_20261001:
+    source: Existing coordinator already dispatched authorized continuation;PM did not redispatch
+    execution: Fresh current turn IN_PROGRESS;report and handoff absent at initial PM check
+    operation_hold: Blocked PowerShell custom-object creation must not be retried/reconstructed in another runtime
+    remaining_scope: Existing saved data and prior path arithmetic/document submission only
+    requested_model: gpt-6.1-sol/high per coordinator
+    actual_model: unverified
+  goal: Concrete alternative fixture layout preserving source graph identity and zero original/shared-tree writes
+  depends_on: [ARCH-DESKTOP-CONTRACT-001, REVIEW-DESKTOP-CONTRACT-001]
+  entry_condition: Exact saved04 NO-GO projection and existing proof pin;proposal only,no constraint adoption
+  scope: Own NEW alternative report/handoff and saved graph reads;no collector/copy/alias/runtime execution
+  completion_condition: Exact recommendation or NO-GO with mapping/path/confinement/constraint delta and verifier gates
+  verification: Static saved-graph/layout/identity reasoning;future filesystem/resolver proof NOT_RUN
+  difficulty: high
+  difficulty_reason: Shared module identity and filesystem-confinement capability uncertainty
+  requested_model: gpt-6.1-sol
+  requested_reasoning_effort: high
+  actual_model: unverified
+  activation_handoff: .orchestration/handoffs/ARCH-DESKTOP-PROOF-ISOLATION-001-01.md
+  delivery_status: DELIVERED
+  tests: []
+  review_result: ACCEPTED
+
+- id: REVIEW-DESKTOP-PROOF-ISOLATION-001
+  phase: 3
+  owner: 08
+  status: DONE
+  final_submission_20261001:
+    report: .orchestration/reports/REVIEW-DESKTOP-PROOF-ISOLATION-001-08.md
+    report_sha256: 442cbbf79f3f2d9548f22e3bad36a9225b14f9c3025b0b40e680c3cfe1187105
+    handoff: .orchestration/handoffs/REVIEW-DESKTOP-PROOF-ISOLATION-001-08.md
+    handoff_sha256: 04be7676e05380bcf27135568bf241fe52a8067bdb7bd9840048ee12c6f76611
+    result: ACCEPTED_EXACT_DESIGN_AND_CAPABILITY_GATES_ONLY
+    required_findings: []
+    pm_check: Complete final documents and6 output/author/current-r2 hashes matched;completed/no-error/idle08 observed
+  depends_on: [ARCH-DESKTOP-PROOF-ISOLATION-001, REVIEW-DESKTOP-DEPENDENCY-COPY-001]
+  entry_condition: Exact alternative submission,completed current r2 disposition and existing08 availability plus explicit PM activation
+  goal: Independently assess alternative mapping and proposed fixture-only junction condition delta;no execution or policy adoption
+  scope: Exact saved proposal/evidence and own NEW review/handoff only;no duplicated collector/current r2 review
+  completion_condition: Exact pins and falsifiable findings with scope-limited ACCEPTED or CHANGES_REQUESTED;unqualified capabilities explicit
+  verification: Sharing/distinct identity,unknown negative closure,path accounting and race/reparse/write-confinement conditions from saved artifacts
+  difficulty: high
+  difficulty_reason: Junction identity/canonicalization and concurrency/child-write boundaries could permit shared writes if incorrectly adopted
+  requested_model: gpt-6.1-sol
+  requested_reasoning_effort: high
+  actual_model: unverified
+  activation_handoff: .orchestration/handoffs/REVIEW-DESKTOP-PROOF-ISOLATION-001-01.md
+  delivery_status: DELIVERED existing08;tool receipt no error
+  observed_turn: 01a0f786-a109-73e0-bd69-ba075b085c72
+  execution_status: COMPLETED_NO_ERROR observed;exact final design-only verdict received
+  tests: []
+  review_result: ACCEPTED
+
+- id: PREP-DESKTOP-ISOLATION-CAPABILITY-001
+  phase: 3
+  owner: '03'
+  status: IN_PROGRESS
+  depends_on: [ARCH-DESKTOP-PROOF-ISOLATION-001, REVIEW-DESKTOP-PROOF-ISOLATION-001]
+  entry_condition: Exact independently accepted design and scoped PM preparation disposition;no fixture execution
+  goal: Concrete admissibility/capability matrix and bounded reviewable qualification package for Windows handles/reparse/ACL/child confinement
+  scope: Own NEW evidence/candidate package/handoff only;existing Windows runner bindings read as text,no held OCR work resumed
+  completion_condition: API/enforcement evidence and GO-NO_GO-UNKNOWN for each gate plus exact proposed safe probes/failure cases or evidence-based no admissible route
+  verification: Saved-code/metadata and official API references where available;candidate syntax/data checks only,all native probes NOT_RUN before review
+  difficulty: high
+  difficulty_reason: Windows namespace race/native ACL and child filesystem enforcement under no-security-change constraints;qualification scope uncertain
+  requested_model: gpt-6.1-sol
+  requested_reasoning_effort: high
+  actual_model: unverified
+  activation_handoff: .orchestration/handoffs/PM-desktop-isolation-preparation-disposition-20261001-01.md
+  delivery_status: DELIVERED existing03;tool no error
+  observed_turn: 01a0f79c-121d-7c80-b230-aa9155b0f6a6
+  execution_status: IN_PROGRESS observed;03 reports nonessential broad discovery Access denied os5 on protected historical temp dirs,no retry/bypass;exact required inputs accessible
+  discovery_classification: OWNER_REPORTED nonessential filesystem permission failure;raw exact targets pending own report,not current preparation blocker or model failure
+  support: Owner reports two new bounded high6.1-sol support agents;old resume routing lacks model override,no actual-model attestation
+  tests: []
+  review_result: null
+
+- id: PREP-DESKTOP-ISOLATION-MANIFEST-001
+  phase: 3
+  owner: '04'
+  status: IN_PROGRESS
+  depends_on: [ARCH-DESKTOP-PROOF-ISOLATION-001, REVIEW-DESKTOP-PROOF-ISOLATION-001, PLAN-DESKTOP-DEPENDENCY-COPY-001]
+  entry_condition: Exact reviewed candidate mapping and preserved corrected raw evidence plus scoped PM preparation disposition
+  goal: Deterministic prospective manifest and exact bounded verifier-input package,without creating or copying a fixture
+  scope: Own NEW mapper/evidence/report/handoff only;bounded saved graph/file/lock inputs,no original dependency rescan
+  completion_condition: Traceable physical/alias/context map,explicit unknown/negative obligations,path categories and UI-config input boundary with exact pins
+  verification: Execute own static manifest generator only on saved data;schema/count/injectivity/path/budget/rejection checks,no dependency imports or runtime resolution
+  difficulty: high
+  difficulty_reason: Case/path/provenance and shared-context identity errors can invalidate later materialization;unknown closure must not become inferred absence
+  requested_model: gpt-6.1-sol
+  requested_reasoning_effort: high
+  actual_model: unverified
+  activation_handoff: .orchestration/handoffs/PM-desktop-isolation-preparation-disposition-20261001-01.md
+  delivery_status: DELIVERED existing04;tool no error
+  observed_turn: 01a0f79c-1446-7423-ae72-c86d881d1494
+  execution_status: IN_PROGRESS observed;initial broad discovery exit1 then direct exact-input read exit0,no product failure inferred
+  tests: []
+  review_result: null
+
+- id: REVIEW-DESKTOP-ISOLATION-PREPARATION-001
+  phase: 3
+  owner: 08
+  status: BLOCKED
+  depends_on: [PREP-DESKTOP-ISOLATION-CAPABILITY-001, PREP-DESKTOP-ISOLATION-MANIFEST-001]
+  entry_condition: Both exact preparation submissions READY_FOR_REVIEW and explicit PM activation;current no-link unchanged
+  goal: Independent preparation/admissibility and proposed probe scope review before any capability or fixture execution
+  scope: Exact candidate packages and own NEW review/handoff;no execute/import/materialize/build by this assignment
+  completion_condition: Qualified static package/admissibility disposition with exact pins and remaining real-proof gates
+  verification: Source/manifest/API/failure-policy and ownership consistency review;no runtime PASS from static acceptance
+  difficulty: high
+  difficulty_reason: Confinement/capability and manifest boundaries jointly determine safety of later probe/materializer execution
+  requested_model: gpt-6.1-sol
+  requested_reasoning_effort: high
+  actual_model: unverified
+  delivery_status: NOT_DISPATCHED_WAIT_EXACT_PREPARATION_OUTPUTS
+  tests: []
+  review_result: null
+
 pm_resume_20260922:
   date: '2026-09-22'
   handoff: .orchestration/handoffs/PHASE-2-role-resume-20260922-01.md

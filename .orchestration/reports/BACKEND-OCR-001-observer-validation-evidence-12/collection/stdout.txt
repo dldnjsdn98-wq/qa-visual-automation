@@ -1,0 +1,14 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.14, pytest-9.1.1, pluggy-1.6.0
+rootdir: C:\Dev\qa-visual-automation
+configfile: pyproject.toml
+collected 1 item
+
+<Dir qa-visual-automation>
+  <Dir tests>
+    <Dir backend>
+      <Module test_ocr_containment.py>
+        <Function test_native_pressure_and_owned_tree_cleanup[shortpeak]>
+
+- generated xml file: C:\Dev\qa-visual-automation\.orchestration\reports\BACKEND-OCR-001-observer-validation-evidence-12\collection\result.xml -
+========================== 1 test collected in 0.08s ==========================

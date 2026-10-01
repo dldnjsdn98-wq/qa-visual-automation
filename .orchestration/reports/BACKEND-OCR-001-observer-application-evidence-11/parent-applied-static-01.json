@@ -1,0 +1,36 @@
+{
+  "checks": [
+    {
+      "path": "backend/app/workers/ocr_child_environment.py",
+      "raw_equal_proposal": true,
+      "ast_parse": "PASS",
+      "sha256": "4329d761e0885c40635abe4eba7c1f99114b7dd5ccfc6bb2a52492cad4d757eb",
+      "lf_sha256": "06f2ca8428fca1740d77b3b9dd7515eeecbf28d9760cc87b3688f6501fd23c0d"
+    },
+    {
+      "path": "backend/app/workers/ocr.py",
+      "raw_equal_proposal": true,
+      "ast_parse": "PASS",
+      "sha256": "b2fed1ebec25069821e3ddcd3f7c7368375dbf810575c232dad005b55a4fd314",
+      "lf_sha256": "3eecadf757f4ad945f67ff02c7f4347efda342e491ed85250780010d7d55d9f1"
+    },
+    {
+      "path": "tests/backend/test_ocr_containment.py",
+      "raw_equal_proposal": true,
+      "ast_parse": "PASS",
+      "sha256": "06a18c444f3013e3f0779c7281a0479f9648a158d562dc14c30bdbb021777a09",
+      "lf_sha256": "0df9a14848f66024eaa2aef8aa301ba35871f8c29c230df32d172030c18c689d"
+    },
+    {
+      "path": "tests/backend/test_ocr_child_environment.py",
+      "raw_equal_proposal": true,
+      "ast_parse": "PASS",
+      "sha256": "9af76bb156d689ce2b10361f7d689ce08bfcd50a63028e15b9a62f3b55a87068",
+      "lf_sha256": "9af76bb156d689ce2b10361f7d689ce08bfcd50a63028e15b9a62f3b55a87068"
+    }
+  ],
+  "unchanged_baseline_entries": 114,
+  "frozen10_artifacts_verified": 26,
+  "static_equivalence_basis": "All applied bytes exactly equal reviewed proposal bytes; proposal09/10 invariant evidence remains applicable. No product imports.",
+  "tests_imports_collection": "NOT_RUN"
+}

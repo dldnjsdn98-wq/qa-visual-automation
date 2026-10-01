@@ -1,0 +1,28 @@
+{
+  "status": "STATIC_SYNTAX_AND_BINDINGS_PASS_ONLY",
+  "wrapper_executed": false,
+  "wrapper_imported": false,
+  "tests_run": 0,
+  "case_proposals_status": "PROPOSED_NOT_RUN",
+  "checks": [
+    "AST parse; only stdlib imports declared",
+    "immutable932/exact node constants",
+    "117 inventory identity bound in renderer",
+    "schema required/property/input key agreement and additionalProperties false",
+    "unknown inputs remain null",
+    "proposed phase caps sum600"
+  ],
+  "limits": [
+    "No renderer execution or schema-validator execution",
+    "No Docker/model/DB/network/credential/runtime probe",
+    "No phase/ownership/recovery enforcement demonstrated",
+    "No test case passed by these checks"
+  ],
+  "input_hashes": {
+    "BACKEND-OCR-001-realrunner-wrapper-16.py": "3206c18ca8bf0a6657552518f5fb257d7178b742294be2ba5d73c4ef81fe72ad",
+    "BACKEND-OCR-001-realrunner-input-schema-16.json": "70e514a1e9a9c1ad8f5c0e6eb32c16a59d1747dcc7329223777a9cc5e61df699",
+    "BACKEND-OCR-001-realrunner-inputs-16.json": "e811e28a4904fb52730fb01767762bcafec8c38660110348b212009664cc6198",
+    "BACKEND-OCR-001-realrunner-inventory-16.json": "13410499bea87b77f6a21afdbe4377519641a49dd7e2a143f9f103eac840dc6d",
+    "BACKEND-OCR-001-realrunner-static-cases-16.json": "1e600ebc856237abe663e42f34656700d4584294cc7f1fc9d24158241efe3b45"
+  }
+}

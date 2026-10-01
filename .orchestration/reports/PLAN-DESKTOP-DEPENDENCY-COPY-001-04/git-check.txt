@@ -1,0 +1,2 @@
+.orchestration/reports/PLAN-DESKTOP-DEPENDENCY-COPY-001-04.md : NO_DIAGNOSTICS exit=1 (expected no-index difference status)
+.orchestration/handoffs/PLAN-DESKTOP-DEPENDENCY-COPY-001-04.md : NO_DIAGNOSTICS exit=1 (expected no-index difference status)

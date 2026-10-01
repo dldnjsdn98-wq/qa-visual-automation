@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "status": "FINAL_STATIC_PROPOSAL_PASS_UNAPPLIED_RUNTIME_HOLD",
+  "files_count": 25,
+  "files": [
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-core-17.py",
+      "bytes": 8750,
+      "sha256": "c9afdbc33e26dac3df6284a39b2c867511817e78a96162e1883ed0c7ce598dd6"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-runtime-17.py",
+      "bytes": 25876,
+      "sha256": "a651143082e5bdb8b8c17a01c4decf713cf28e5aa0f9d8eb4f4ef85d257f8fe6"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-wrapper-17.py",
+      "bytes": 23065,
+      "sha256": "069abc4bf6b91ac7f6a5a92c72fa4ba456a4f9a7825f36694ec507f98aae4bca"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-conftest-proposed-17.py",
+      "bytes": 4095,
+      "sha256": "d703687d35b974f95579da9dbc4999f6d161a55a832a4830b880ea0cc1de7347"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-fixture-17.patch",
+      "bytes": 1797,
+      "sha256": "945922866330b1e48ecc87ce89406a464c071b0b36017683342f4748a922a622"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-application-17.patch",
+      "bytes": 60820,
+      "sha256": "aeca3f2096571c613c98fa2f55cf41c974ba93ee840262362db1496b3f784b0e"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-application-map-17.json",
+      "bytes": 1719,
+      "sha256": "70b888e25f2ab991398a3813362c5c0bd60407c6f268334f6c4ae0b9733f07a1"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-source-contract-17.json",
+      "bytes": 17085,
+      "sha256": "a19c92a0dc9631468f99bb52311124f5a2aa8d943461524469876f6fe61893dd"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-implementation-17.md",
+      "bytes": 14681,
+      "sha256": "cab08bdd22857d4b47f30d7eb8079feb031402f9d67c357ddbcf6bcd1441ea7e"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-final-17.md",
+      "bytes": 3809,
+      "sha256": "ca03d76ccd7c852bdcb159a6b5697b098c16f77c9770015286a8ea8f19dcadc0"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-input-schema-17.json",
+      "bytes": 3067,
+      "sha256": "c68ea6f384aab75c7b25f31c832731b3833661990442483aa9a3b737427c5f23"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-inputs-17.json",
+      "bytes": 397,
+      "sha256": "8cfa9305682efb15cad31f4131f509ce242b3d6f6437dda4097eaf2a6a87da0d"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-packaging-17.md",
+      "bytes": 6543,
+      "sha256": "6e77893a7d02053d9770ff1a8317bd162bbc7062aabed30e91b3aab71cd6e2a2"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-package-check-17.json",
+      "bytes": 12492,
+      "sha256": "c6360c52667ae0e0fb739b2b8e3f4b8dda2e6f0bc3652996ccb1665a877e6a19"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-parent-fake-boundary-17.json",
+      "bytes": 914,
+      "sha256": "ab715f64e2ef24df2fa06355d04f7684d889f8ca61cd6b8118c0c1db09eb04f3"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-fake-boundary-review-17.md",
+      "bytes": 5479,
+      "sha256": "d64160258fba2b8e194281b0b801b20001f4749a3b270a5b781c2d61267ff5e4"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-fake-tests-17.py",
+      "bytes": 26687,
+      "sha256": "4f11dcd4991bf3bd704d5b9afedd91d3fcee27342ede905e488b01717bd43184"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-fake-tests-design-17.md",
+      "bytes": 10049,
+      "sha256": "a077543180ee0627c3166162fe1e2ba78659b6b678a2f8b95b81ea14193f9f5e"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-validation-17.md",
+      "bytes": 3204,
+      "sha256": "2342547088fdb2ded16a59c327a7ed094649bac8b2b7c6a62a994718d840f1bf"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-review-17.md",
+      "bytes": 22916,
+      "sha256": "8beb17996b963b8aaa7e7cd64ccc2a4237bbc1343c365220c35e3d05c8f0c1bd"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-fake-evidence-17/attempt.json",
+      "bytes": 602,
+      "sha256": "0efd4c50f76caa2ed782423a529503532480257a271ae0b41996059387f0ef6b"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-fake-evidence-17/stdout.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-fake-evidence-17/stderr.log",
+      "bytes": 146,
+      "sha256": "bd6185d92603cc6eb21a3f831bec910c261f0e371b9c8804e5893eaee5dbac9b"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-realrunner-fake-evidence-17/result.json",
+      "bytes": 281,
+      "sha256": "bf9b325374f7b34125b34c99fbd0bbe6ef86f389dee0f6651bd8f140de7745d6"
+    },
+    {
+      "path": ".orchestration/handoffs/BACKEND-OCR-001-realrunner-lifecycle-17.md",
+      "bytes": 5218,
+      "sha256": "105067484f22393983884cf826957032c6eacfc0c7d216730778f5318b2ae3b3"
+    }
+  ],
+  "review_sha256": "8beb17996b963b8aaa7e7cd64ccc2a4237bbc1343c365220c35e3d05c8f0c1bd",
+  "packaging_sha256": "c6360c52667ae0e0fb739b2b8e3f4b8dda2e6f0bc3652996ccb1665a877e6a19",
+  "applied_targets": 0,
+  "prospective_targets": 4,
+  "prospective_source_closure": 120,
+  "actual_fake_tests": {
+    "invocations": 1,
+    "passed": 42,
+    "exit_code": 0,
+    "unittest_seconds": 0.005
+  },
+  "actual_runtime_tests": 0,
+  "current_host_gate": "DIRECTORY_DURABILITY_UNSUPPORTED after complete input/docs; null template fails earlier",
+  "remaining": [
+    "separate source application decision",
+    "host publication adapter and scoped validation",
+    "new image and applied source attestation",
+    "model/DB/network/evidence/credential/runtime authority inputs"
+  ],
+  "scope": "Manifest covers own17 direct artifacts plus four saved fake evidence files only. Final manifest membership/readback parent-verified; code review and packaging audits retain their stated scope. Self excluded."
+}

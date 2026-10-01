@@ -1,0 +1,41 @@
+{
+  "purpose": "Unmodified09 references retained; not copied or reauthored",
+  "references": [
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-observer-runner-proposed-09.py",
+      "bytes": 17542,
+      "sha256": "b2fed1ebec25069821e3ddcd3f7c7368375dbf810575c232dad005b55a4fd314",
+      "lf_sha256": "3eecadf757f4ad945f67ff02c7f4347efda342e491ed85250780010d7d55d9f1"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-observer-environment-proposed-09.py",
+      "bytes": 741,
+      "sha256": "4329d761e0885c40635abe4eba7c1f99114b7dd5ccfc6bb2a52492cad4d757eb",
+      "lf_sha256": "06f2ca8428fca1740d77b3b9dd7515eeecbf28d9760cc87b3688f6501fd23c0d"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-observer-environment-09.patch",
+      "bytes": 2494,
+      "sha256": "db3e8a330827c8ca8661677d74ccfe33c1febd39f70d0600c156e74fe49f3b31",
+      "lf_sha256": "55fd905c3feba1919f11574724e035445249d897f812ed661f7c6fd789425a97"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-observer-environment-prospective-09.json",
+      "bytes": 989,
+      "sha256": "dd14034c07e468c8f9ac37857177831de1bd0e623a95f14d36e578a1d7afd959",
+      "lf_sha256": "c3306ab1742b0245ebed03cce9d1b3497001135a3e52dc86bdb32a454b11f810"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-observer-refactor-manifest-09.json",
+      "bytes": 7348,
+      "sha256": "3661f1ab6540cf26fe65cdff5eafa6953ee647353c57a1121b8641c33b6c3bb0",
+      "lf_sha256": "36da7e45fbcf6fa50a509f94daf30e3e00ebf2fe125c59170612b47e130cf4c4"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-observer-refactor-review-09.md",
+      "bytes": 11289,
+      "sha256": "f0eba2df807a9084d0e60e228e361b92bb8b9f8aa7dd83fcb0e927827e7fddfa",
+      "lf_sha256": "f0eba2df807a9084d0e60e228e361b92bb8b9f8aa7dd83fcb0e927827e7fddfa"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "scope": "read/hash/AST/text reconstruction only; no product or proposal imports/execution",
+  "baseline_files_checked": 116,
+  "baseline_drift": [],
+  "focused_candidate_sha256": "4734956ec3e96339c4dc4e0d80d346891e61b738029a99ed5af0e3ca77fc056a",
+  "focused_diff_sha256": "2ac1ab5de8ea4ebd89645fd09103552a13938d4bb8792fc728068c9c7614a72b",
+  "actual_draft_sha256": "66ee202f0843064138f87456d54002062ad6fa752d4e9e755c1d603a00dcc85b",
+  "ast_parse": "PASS",
+  "diff_text_reconstruction": "PASS normalized text, not patch application",
+  "helper_exists": false,
+  "pytest_collection_imports": "NOT_RUN",
+  "acl_correction": "PM-attributed root-only grant verified; recursive grant completion unknown, AccessDenied log, no child ACE observed; backup 30fail; product-write HOLD"
+}

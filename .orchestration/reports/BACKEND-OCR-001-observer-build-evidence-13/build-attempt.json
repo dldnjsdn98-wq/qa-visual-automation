@@ -1,0 +1,17 @@
+{
+  "argv": [
+    "C:\\Program Files\\Docker\\Docker\\resources\\bin\\docker.EXE",
+    "build",
+    "--platform",
+    "linux/amd64",
+    "--pull=false",
+    "--progress=plain",
+    "-f",
+    "backend/Dockerfile.test",
+    "-t",
+    "qa-backend-ocr-l1:20260926-observer13-3600a69758a3",
+    "-"
+  ],
+  "attempt": 1,
+  "started_utc": "2026-09-26T02:35:43.339043+00:00"
+}

@@ -1,0 +1,121 @@
+{
+  "originalFrontendMetadata": [
+    {
+      "path": "frontend/next-env.d.ts",
+      "match": true
+    },
+    {
+      "path": "frontend/next.config.ts",
+      "match": true
+    },
+    {
+      "path": "frontend/package-lock.json",
+      "match": true
+    },
+    {
+      "path": "frontend/package.json",
+      "match": true
+    },
+    {
+      "path": "frontend/tsconfig.json",
+      "match": true
+    },
+    {
+      "path": "frontend/vitest.config.mts",
+      "match": true
+    },
+    {
+      "path": "frontend/app/globals.css",
+      "match": true
+    },
+    {
+      "path": "frontend/app/layout.tsx",
+      "match": true
+    },
+    {
+      "path": "frontend/app/page.tsx",
+      "match": true
+    },
+    {
+      "path": "frontend/components/catalog.tsx",
+      "match": true
+    },
+    {
+      "path": "frontend/components/common.tsx",
+      "match": true
+    },
+    {
+      "path": "frontend/components/screenshots.tsx",
+      "match": true
+    },
+    {
+      "path": "frontend/components/strings.tsx",
+      "match": true
+    },
+    {
+      "path": "frontend/components/workspace.tsx",
+      "match": true
+    },
+    {
+      "path": "frontend/lib/api.ts",
+      "match": true
+    },
+    {
+      "path": "frontend/lib/navigation.ts",
+      "match": true
+    },
+    {
+      "path": "frontend/lib/types.ts",
+      "match": true
+    },
+    {
+      "path": "frontend/node_modules/.pnpm/jsdom@30.1.1/node_modules/jsdom/package.json",
+      "match": true
+    },
+    {
+      "path": "frontend/node_modules/.pnpm/next@16.3.6_@types+node@24._da50992b59334c77a30e2c76b5f2fc01/node_modules/next/package.json",
+      "match": true
+    },
+    {
+      "path": "frontend/node_modules/.pnpm/react-dom@19.3.0_react@19.3.0/node_modules/react-dom/package.json",
+      "match": true
+    },
+    {
+      "path": "frontend/node_modules/.pnpm/react@19.3.0/node_modules/react/package.json",
+      "match": true
+    },
+    {
+      "path": "frontend/node_modules/.pnpm/typescript@5.9.3/node_modules/typescript/package.json",
+      "match": true
+    },
+    {
+      "path": "frontend/node_modules/.pnpm/vitest@5.0.1_@types+node@24_71598b4cda438733dd5a407c61ed089c/node_modules/vitest/package.json",
+      "match": true
+    },
+    {
+      "path": "frontend/tests/api.test.ts",
+      "match": true
+    },
+    {
+      "path": "frontend/tests/components.test.tsx",
+      "match": true
+    },
+    {
+      "path": "frontend/tests/integration/contract.test.ts",
+      "match": true
+    },
+    {
+      "path": "frontend/tests/setup.ts",
+      "match": true
+    }
+  ],
+  "originalFrontendFiles": 27,
+  "originalFrontendPreserved": true,
+  "markdownChecks": "whitespace and code fences",
+  "noUiCopy": true,
+  "failures": [],
+  "result": "PASS",
+  "productTests": "NOT_RUN",
+  "typecheck": "NOT_RUN",
+  "export": "NOT_RUN"
+}

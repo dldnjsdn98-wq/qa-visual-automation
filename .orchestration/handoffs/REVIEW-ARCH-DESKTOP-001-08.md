@@ -1,0 +1,14 @@
+# Handoff
+
+- Task / owner: REVIEW-ARCH-DESKTOP-001 / Reviewer08, 2026-09-29.
+- Saved report SHA256: 65c8cae883be436354d70ba6a42fd32dc7ec6d7a632024da1c3d70409b9a5050; full saved report readback confirmed.
+- Status / activation evidence: ACCEPTED — exact planning-only scope; PM activation REVIEW-ARCH-DESKTOP-001-01.md SHA256 afa62c085c76554fe626509d93b2a5b203c046e42e55fc350db1ccdee2d39a5a. Seven pinned input hashes matched, full list and reasoning in paired report. Later04 upstream addendum excluded pending PM integration.
+- Changed files: only .orchestration/reports/REVIEW-ARCH-DESKTOP-001-08.md and this paired handoff. Neither existed before this review's save.
+- Contract changes: none. No proposal/impact/product/PM-state edits or technology/user-choice adoption. Implementation HOLD.
+- Branch / commit: null/null. Requested highest Astra/medium; actual model unverified. Parent independent review; no new/support agents or tasks.
+- Commands and PASS / FAIL / NOT_RUN: Get-Content/bounded numbered slices/rg static inspection and Get-FileHash named-input matching completed; read-only exact-commit GitHub LICENSE/package spot checks completed. apply_patch own artifacts, followed by readback/hash checks. No full preservation audit. Tests/imports/build/export/install/app/native/TLS/DB/model/Docker/security/CI/signing/commit/push/deploy NOT_RUN. No historical39/42/14 repeats.
+- Acceptance IDs and evidence: report maps AC-DESKTOP-01..08 to design coverage and future falsifiers. All eight and AC-P3-01..04 remain NOT_RUN. No desktop or product acceptance inferred.
+- Blockers / risks: user shell/topology/OS/CPU/release/signing/hosting choices remain unadopted; static export, installer slot/recovery capability, IPC/token/lock/durable supervisor contracts, DB restore/migration, whole-bundle license/advisory inventory and clean-machine/bothOS qualification remain future gates. No concrete blocking design contradiction established in exact planning package.
+- Review requested / result: ACCEPTED planning-only. TUF trust versus installer versus app lifecycle responsibilities and data-safe rollback are appropriately separated; no claim that electron-updater provides the complete contract. Only tuf-js and builder named package/root-license facts were independently spot-checked; other upstream facts remain owner-attributed.
+- Preserved holds: core20 partial/missing transitions and 32 tests NOT_RUN; historical harness acceptance/preservation17/18/19 are prior checkpoints, not desktop qualification. Existing source/runtime/admission/final acceptance holds remain.
+- Next owner / next action: PM01 receives saved report and hashes for disposition and explicit user-choice/adoption routing; separate owner assignment/activation still required. No new stage activated by this handoff. Delivery status is reported separately after the actual send result.

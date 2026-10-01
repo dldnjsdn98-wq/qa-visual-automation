@@ -1,0 +1,121 @@
+{
+  "scope": "AST_TEXT_JSON_HASH_ONLY",
+  "checks": [
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-publication-policy-18.py",
+      "sha256": "565fc684c03501786d0e1634e9ff8ca9ffbd7f0401c8e5b2113aceb357f26b3b",
+      "ast": "PASS",
+      "imports": [
+        "base64",
+        "dataclasses",
+        "enum",
+        "hashlib",
+        "json",
+        "math",
+        "re"
+      ],
+      "test_methods_authored": 0,
+      "execution": "NOT_RUN"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-publication-io-18.py",
+      "sha256": "6e84c574a7b88a54675089a3fad9d3bbd329e78bcdfae80d6b515ac5c834d3be",
+      "ast": "PASS",
+      "imports": [
+        "ctypes",
+        "dataclasses",
+        "hashlib",
+        "os",
+        "pathlib",
+        "re",
+        "stat"
+      ],
+      "test_methods_authored": 0,
+      "execution": "NOT_RUN"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-publication-session-18.py",
+      "sha256": "a7ad2a6415d7ebe9f2c704555a6f93bf01549f6afa03df04a5d6b0ab07865c03",
+      "ast": "PASS",
+      "imports": [
+        "base64",
+        "hashlib",
+        "json",
+        "math",
+        "re"
+      ],
+      "test_methods_authored": 0,
+      "execution": "NOT_RUN"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-publication-wrapper-18.py",
+      "sha256": "c0694f64472c31a23f823b8f544622d8ae55ff0ee93fb176587dc9d2afa9d1ba",
+      "ast": "PASS",
+      "imports": [
+        "argparse",
+        "backend.tools.ocr_publication_session",
+        "backend.tools.ocr_qualification_core",
+        "hashlib",
+        "json",
+        "os",
+        "pathlib",
+        "re",
+        "subprocess",
+        "sys",
+        "threading",
+        "time"
+      ],
+      "test_methods_authored": 0,
+      "execution": "NOT_RUN"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-publication-runtime-18.py",
+      "sha256": "5d8b055ac301284bcc61a65efdf4ede7f0b47ac4c17e749a3898e1ef0b40ef6e",
+      "ast": "PASS",
+      "imports": [
+        "backend.tools.ocr_publication_session",
+        "backend.tools.ocr_qualification_core",
+        "backend.tools.ocr_qualification_wrapper",
+        "hashlib",
+        "json",
+        "math",
+        "os",
+        "pathlib",
+        "psycopg",
+        "re",
+        "subprocess",
+        "sys",
+        "threading",
+        "time",
+        "xml.etree.ElementTree"
+      ],
+      "test_methods_authored": 0,
+      "execution": "NOT_RUN"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-publication-fake-tests-18.py",
+      "sha256": "3ab7c2270b8c441710011aff017a226223c052839bc785985d0f3cbdc149a6e7",
+      "ast": "PASS",
+      "imports": [
+        "base64",
+        "dataclasses",
+        "hashlib",
+        "importlib.util",
+        "json",
+        "pathlib",
+        "sys",
+        "unittest"
+      ],
+      "test_methods_authored": 39,
+      "execution": "NOT_RUN"
+    }
+  ],
+  "frozen17_manifest_and_25_artifacts": "PASS_UNCHANGED",
+  "current_claim_baselines": "PASS",
+  "prospective_source_count": 123,
+  "fake_tests": "NOT_RUN",
+  "native_runtime": "NOT_RUN",
+  "source_application": "NOT_APPLIED",
+  "branch": null,
+  "commit": null
+}

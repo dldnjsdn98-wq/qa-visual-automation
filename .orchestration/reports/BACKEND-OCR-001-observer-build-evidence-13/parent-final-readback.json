@@ -1,0 +1,10 @@
+{
+  "build_result_sha256": "705b9632d2bd95dbcef46584cce3914cf2fe0f6c53774be4f11068aa5e62a333",
+  "current141_raw_lf_unchanged": true,
+  "build_log_sha256": "d83fe445c453b10f19e194b150b1d5c6fbc16116349e46edabfe0d3a6da536c7",
+  "frozen_tar_sha256": "acbf7b143efcd515be96d2f262202d1d247449af34e55e6f4f44d3e8bf0c882a",
+  "image_id": "sha256:932ae646c7e8873083724512859bfa89ce0e3c3c7ee1093c6260788d76d66d51",
+  "inspect_only": "Id/RepoDigests/Os/Architecture",
+  "no_image_internal_read": "NOT_RUN",
+  "capture10_sha256": "7f77286aa437b977bb1d8d6b99157b28b841b51ec4853071aa7cadf1889b073c"
+}

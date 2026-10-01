@@ -1,0 +1,33 @@
+# Core20 implementation and effect-boundary traceability
+
+CR-DESKTOP-001 steering: the following table is PRE-STEERING PLANNED COVERAGE, not implemented coverage. Current packet is PARTIAL PURE_SUBSET_CHECKPOINT. Policy `_step` and lifecycle transitions are missing and INCOMPLETE_TOPOLOGY_HOLD; only generic wire primitives and wire-only test authorship may finish. No full core20 or desktop acceptance is claimed.
+
+Authority: PHASE-3-publication-core-implementation-01 (d8f125d06e61f8cee43add3fda3ff2ce9a21b39401ab98e438d995dcd3203db5). Normative composition is Architect r2 (2ec99d009bbf43dba04a086aaaa960d232eaf615a8574ef81bccb906c34b0d12) with r3 (49c8ebfe0b2c2a7879c46047c18387d7232d364f700d30c8008e54716c8b032f) overriding only its listed clauses. Final Reviewer08 acceptance and explicit PM adoption are pinned in claims20. The prior full preservation restriction is resolved by the named PM-authorized one-time PASS; this task reuses that evidence and does not repeat the inventory.
+
+This packet implements pure prospective source at the three declared eventual paths. No broker, authenticated transport, launcher, sandbox or native executor exists in this slice. An inert modeled effect is never a transferable grant or an executable callback. A future real adapter must satisfy the adopted native admission boundary independently; successful pure transitions cannot attest that it has done so.
+
+| Requirement | Concrete source obligation | Adversarial review target |
+| --- | --- | --- |
+| r2 section6 primitive grammar | Wire validator checks exact keys/types, excludes bool-as-int, bounds ASCII/token/name/hash/base64 and canonical bytes | Extra/duplicate keys, floats outside frozen receipt deadline, noncanonical base64/JSON, oversized/deep/node-heavy values |
+| r2 section6 digest and framing | Hash whole frame except digest; cap declared length before retaining body; fixed first-byte deadline | Header trickle cannot refresh2s; replay/body/direction/reference tampering rejected |
+| r2 sections6-7 bootstrap/private messages | Closed CHALLENGE/HELLO/WELCOME, pytest, gateway/child and established message unions | Chosen client/channel, role spoof, wrong challenge/ref, duplicate registration/token, credentials in public payload |
+| r2 section7 roles and phases with r3 replacements | Closed operation/role/state table; no generic SQL/callback path | R/M/G resource EXECUTE, P Docker operation, PHASE evidence from remote, docker_stop in any state denied |
+| r2 section8 resources | Pure counters/deadlines for principals, pending sockets, buffers, work/control/event slots, per-turn parsing and pacing | Ninth principal/fifth pending peer, duplicate busy work, unbounded partial buffer/rate map, flood starving timer checks |
+| r2 section2 admission | Exact retained one-use intent and typed operation, explicit synthetic host time, independently latched revoke_requested/effectively_revoked | Revoke-before-admit produces no effect; admit-before-revoke permits only already admitted outcome; no later COMMENT/cleanup |
+| r2 sections4-5 migration | B0/intent/B binding, one attempt, exact child/gateway/CLI observations and fixed whole deadline | Result/EOF/CLI exit without direct M reap, filter qualification, fresh all-session/prepared checks cannot produce proof |
+| r2 section5 teardown | Separate fresh identity, fence, zero sessions/prepared, DROP, absence and healthy release | Migration zero-session snapshot alone cannot grant DROP; poison/lost reply cannot establish absence or lease release |
+| r3 sections2-4 retirement prerequisites | Completed DB/children/helpers/test evidence, retained Linux bundle and qualified Windows terminal store | Smaller caller-chosen evidence set, pending child/helper/operation, missing endpoint qualification prevents Offer |
+| r3 sections3/5 handshake | One PREPARE/barrier/Offer/Accept/provisional Plan/final ACK sequence; exact refs and original connection | Missing/partial/replayed ACK or EOF before ACK cannot arm plan; ACK alone cannot authorize rm |
+| r3 sections5-6 closure | Ordered final ACK/close_notify/shutdown/EOF plus independent exact natural-stop facts | Coalesced ordered ACK-close may succeed; ragged EOF/nonzero/OOM/restart/wrong generation/early absence quarantines |
+| r3 section5 terminal ledger | Windows terminal and remove-intent publications, one exact nonforce rm, positive CLI reap/absence, complete publication and guarded CLOSED | rm uncertainty permanently spends slot; late absence cannot repair missing ack; failed complete publication/local close cannot reach CLOSED |
+| r2/r3 liveness budgets | Host-supplied monotonic time,120/300/60/30 and600s outer caps,15s control, clipped retirement/stage timers | No Linux/host clock comparison; no reset from progress, new phase or90s recovery borrowing |
+
+Native observations enter the pure model only as explicit typed data from the modeled trusted owner. They are not inferred from filenames, a successful JSON parse, a nonempty certificate string, a peer PID or a client-supplied success dict. A test fixture marks its synthetic provenance explicitly. In a real run, missing qualification, owner retention, transport authentication, helper reaps or server/daemon identities must remain unavailable. The model does not create or provision them.
+
+Effect boundaries remain unqualified: host Popen/pq-send lock residence, requested-to-effective revocation latency, actual process wait/reap and no-spawn enforcement, authenticated TLS/socket enrollment, secure credential locality, file flush/no-overwrite, Windows terminal-store survival, Docker absence behavior, migrations, DB quiescence and cleanup. A100ms pump target is not a hard completed-revoke bound. These physical claims are outside this packet's static disposition.
+
+Source application map is limited to wire, policy successor and standalone check_state.py. All three actual target paths were absent before drafting. Core20 cannot reuse design18's123-file full image closure or image932 as its provenance: future runtime integration introduces separately claimed modules/native dependencies and must regenerate its complete closure/image. No unseen extra source is presumed implemented.
+
+Validation authorized here is source authorship and static AST/import/text/hash review only. Tests and candidates remain NOT_RUN/NOT_IMPORTED; historical39/42/14 results are unchanged and not repeated. The final independent reviewer must bind exact three source bytes and the standalone import closure; execution needs a separate pinned command activation.
+
+Parent runtime BLOCKED; source/build/native/TLS/DB/model/Docker/security HOLD; AC-P3-01..04 NOT_RUN. BothOS/Korean/Windows3/cleanup2/04/final08/admission gates remain. Branch/commit null/null.

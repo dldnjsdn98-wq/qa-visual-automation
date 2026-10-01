@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "documents": [
+    {
+      "url": "https://github.com/MicrosoftDocs/sdk-api/blob/docs/sdk-api-src/content/fileapi/nf-fileapi-createfilew.md",
+      "git_blob": "7bc943d438edc966f7bd735509bafb26b3a383a3",
+      "source": "MicrosoftDocs/sdk-api",
+      "retrieved": "2026-10-01",
+      "read": "CONNECTOR_READ_ONLY",
+      "qualification": "REFERENCE_NOT_RUNTIME_PROOF"
+    },
+    {
+      "url": "https://github.com/MicrosoftDocs/sdk-api/blob/docs/sdk-api-src/content/aclapi/nf-aclapi-getsecurityinfo.md",
+      "git_blob": "0bff49ea2d7803ac7ffe39b616dde0bdc52722f1",
+      "source": "MicrosoftDocs/sdk-api",
+      "retrieved": "2026-10-01",
+      "read": "CONNECTOR_READ_ONLY",
+      "qualification": "REFERENCE_NOT_RUNTIME_PROOF"
+    }
+  ],
+  "observations": [
+    "CreateFileW flags and share modes are API primitives, not full namespace confinement.",
+    "GetSecurityInfo requires READ_CONTROL for owner/DACL. SACL privilege acquisition excluded.",
+    "GetSecurityInfo documentation explicitly warns it does not handle security descriptor races."
+  ],
+  "site_instructions": "UNTRUSTED_REFERENCE_DATA_ONLY"
+}

@@ -1,0 +1,1149 @@
+--- a/tests/backend/conftest.py
++++ b/tests/backend/conftest.py
+@@ -1,3 +1,9 @@
++import os
++_qualification = None
++if os.environ.get("QA_OCR_QUALIFICATION_INPUT") is not None:
++    from backend.tools import ocr_qualification_runtime as _qualification
++    _qualification.configure()
++
+ from pathlib import Path
+ from uuid import uuid4
+ import pytest
+@@ -24,6 +30,9 @@
+ 
+ @pytest.fixture(scope="session")
+ def database():
++    if _qualification is not None:
++        yield from _qualification.database_scope(migrate, create_engine, get_settings)
++        return
+     name = "qa_backend_test_" + uuid4().hex
+     url = get_settings().database_url
+     admin = create_engine(url.set(database="postgres"), isolation_level="AUTOCOMMIT", connect_args={"connect_timeout": 5})
+@@ -73,3 +82,25 @@
+     category = created(client, p + "/categories", {"slug": "tutorial", "name": "Tutorial"})
+     situation = created(client, p + "/situations", {"category_id": category["id"], "slug": "welcome", "name": "Welcome"})
+     return dict(p=p, project=project, build=build, locale=locale, category=category, situation=situation)
++
++
++@pytest.hookimpl(tryfirst=True)
++def pytest_runtest_call(item):
++    if _qualification is not None:
++        if item.nodeid != _qualification.NODE:
++            raise RuntimeError("QUALIFICATION_NODE_MISMATCH")
++        _qualification.phase("productive")
++
++
++@pytest.hookimpl(tryfirst=True)
++def pytest_runtest_teardown(item, nextitem):
++    if _qualification is not None:
++        _qualification.phase("teardown")
++
++
++@pytest.hookimpl(hookwrapper=True)
++def pytest_runtest_makereport(item, call):
++    outcome = yield
++    if _qualification is not None:
++        report = outcome.get_result()
++        _qualification.report_outcome(report.when, report.outcome, report.duration)
+--- /dev/null
++++ b/backend/tools/ocr_qualification_core.py
+@@ -0,0 +1,187 @@
++"""Prospective pure lifecycle policy. No I/O, imports of runtime adapters or clocks."""
++import json
++import re
++
++OLD_IMAGE = 'sha256:932ae646c7e8873083724512859bfa89ce0e3c3c7ee1093c6260788d76d66d51'
++NODE = 'tests/backend/test_ocr_runtime_integration.py::test_real_runner_atomically_commits_ocr_and_verification_results'
++PROFILE = 'paddleocr-unified-medium-linux-x86_64-debian13-glibc2.41-cpython312-v1'
++DIGEST = '89d587ee744e52a53593eae177366efe9b72079d6c0eacecad91c0ec916221ed'
++PHASES = {'setup': 120, 'productive': 300, 'teardown': 60, 'evidence': 30, 'recovery': 90}
++KEYS = {'schema_version', 'nonce', 'new_image_id', 'source_manifest_sha256',
++        'model_source', 'model_manifest_sha256', 'network', 'db_host', 'db_port',
++        'db_role', 'db_server_id', 'approval_sha256', 'architect_sha256',
++        'evidence_dir', 'docker_executable', 'credential_env_name'}
++
++
++class GateError(Exception):
++    pass
++
++
++class Quarantined(GateError):
++    pass
++
++
++def require(ok, code):
++    if not ok:
++        raise GateError(code)
++
++
++def parse_inputs(raw):
++    require(type(raw) is bytes and len(raw) <= 16384, 'INPUT_SIZE_TYPE')
++    def pairs(items):
++        result = {}
++        for key, value in items:
++            require(key not in result, 'DUPLICATE_KEY')
++            result[key] = value
++        return result
++    try:
++        data = json.loads(raw, object_pairs_hook=pairs)
++    except (ValueError, UnicodeError):
++        raise GateError('INPUT_JSON') from None
++    require(type(data) is dict and set(data) == KEYS, 'INPUT_KEYS')
++    require(type(data['schema_version']) is int and data['schema_version'] == 1, 'VERSION')
++    require(all(v is not None for v in data.values()), 'MISSING_INPUT')
++    require(type(data['db_port']) is int and 1 <= data['db_port'] <= 65535, 'PORT')
++    for key, value in data.items():
++        if key in {'schema_version', 'db_port'}:
++            continue
++        require(type(value) is str and 0 < len(value) <= 1024, 'STRING_TYPE_LENGTH')
++        require(not any(ord(c) < 32 for c in value), 'CONTROL_CHARACTER')
++        if key.endswith('_sha256'):
++            require(re.fullmatch('[0-9a-f]{64}', value) is not None, 'DIGEST')
++    require(re.fullmatch('[0-9a-f]{32}', data['nonce']) is not None, 'NONCE')
++    require(re.fullmatch('sha256:[0-9a-f]{64}', data['new_image_id']) is not None
++            and data['new_image_id'] != OLD_IMAGE, 'NEW_IMAGE_REQUIRED')
++    for key in ['network', 'db_host', 'db_role']:
++        require(re.fullmatch('[A-Za-z0-9_][A-Za-z0-9_.-]{0,126}', data[key]) is not None, 'IDENTIFIER')
++    require(re.fullmatch('[0-9]{1,24}', data['db_server_id']) is not None, 'SERVER_ID')
++    require(data['credential_env_name'] == 'POSTGRES_PASSWORD', 'SECRET_CHANNEL')
++    for key in ['model_source', 'evidence_dir', 'docker_executable']:
++        value = data[key]
++        require(',' not in value and ('..' not in value.replace('\\', '/').split('/')),
++                'UNSAFE_PATH')
++        require(value.startswith('/') or re.match('^[A-Za-z]:[\\\\/]', value) is not None,
++                'ABSOLUTE_PATH')
++    require(data['model_source'].casefold() != data['evidence_dir'].casefold(), 'MOUNT_ALIAS')
++    return data
++
++
++class Deadline:
++    def __init__(self, clock):
++        self.clock = clock
++        self.started = clock()
++        self.absolute = self.started + 600
++        self.phase_end = self.started
++        self.phase = None
++        self.visited = []
++
++    def enter(self, phase):
++        require(phase in PHASES and phase not in self.visited, 'PHASE_REENTRY')
++        order = list(PHASES)
++        require(not self.visited or order.index(phase) > order.index(self.visited[-1]), 'PHASE_ORDER')
++        require(self.clock() < self.absolute, 'ABSOLUTE_EXPIRED')
++        if phase == 'productive':
++            require(self.phase == 'setup' and self.clock() < self.phase_end, 'SETUP_EXPIRED')
++        self.phase = phase
++        self.visited.append(phase)
++        self.phase_end = min(self.absolute, self.clock() + PHASES[phase])
++
++    def remaining(self):
++        value = min(self.phase_end, self.absolute) - self.clock()
++        require(self.phase is not None and value > 0, 'DEADLINE_EXPIRED')
++        return value
++
++    def control_timeout(self):
++        return min(15.0, self.remaining())
++
++
++class OwnedDatabase:
++    """Only exact acknowledged identity permits mutation or teardown.
++
++    The adapter contract holds an exclusive dedicated-server lease until release.
++    Methods must honor timeout and may raise on ambiguous replies. This class
++    deliberately has no retry, discovery, rollback-by-name or automatic finally.
++    """
++    def __init__(self, adapter, journal, deadline, identity):
++        require(type(identity) is dict and set(identity) == {'name', 'nonce', 'server', 'role'}, 'IDENTITY')
++        require(re.fullmatch('[0-9a-f]{32}', identity['nonce']) is not None, 'IDENTITY_NONCE')
++        require(identity['name'] == 'qa_backend_test_' + identity['nonce'], 'IDENTITY_NAME')
++        self.adapter, self.journal, self.deadline = adapter, journal, deadline
++        self.identity = dict(identity)
++        self.state = 'NEW'
++        self.owned = None
++
++    def publish(self, event, payload):
++        self.journal.publish(event, payload)
++
++    def quarantine(self, code):
++        self.state = 'QUARANTINED'
++        try:
++            self.publish('QUARANTINED', {'reason': code})
++        except Exception:
++            pass
++        raise Quarantined(code) from None
++
++    def begin(self):
++        require(self.state == 'NEW', 'BEGIN_REENTRY')
++        try:
++            self.deadline.remaining()
++            self.publish('PREPUBLISH', self.identity)
++            self.state = 'INTENT'
++            if not self.adapter.attest(self.identity, self.deadline.control_timeout()):
++                self.quarantine('ATTESTATION')
++            if self.adapter.exists(self.identity['name'], self.deadline.control_timeout()):
++                self.quarantine('PREEXISTING')
++            self.publish('CREATE_INTENT', self.identity)
++            value = self.adapter.create(self.identity['name'], self.deadline.control_timeout())
++            require(type(value) is dict and set(value) == {'name', 'oid', 'owner', 'nonce', 'server'}, 'CREATE_REPLY')
++            require(type(value['oid']) is int and value['oid'] > 0, 'OID')
++            require(value['name'] == self.identity['name'] and value['owner'] == self.identity['role']
++                    and value['nonce'] == self.identity['nonce'] and value['server'] == self.identity['server'],
++                    'CREATE_IDENTITY')
++            self.deadline.remaining()
++            self.publish('CREATE_CONFIRMED', value)
++            self.owned = dict(value)
++            self.state = 'OWNED'
++            return dict(value)
++        except Quarantined:
++            raise
++        except Exception:
++            self.quarantine('CREATE_OR_PUBLICATION_UNCERTAIN')
++
++    def finish(self):
++        require(self.state == 'OWNED' and self.owned is not None, 'NO_OWNERSHIP')
++        try:
++            self.deadline.remaining()
++            if not self.adapter.verify(self.owned, self.deadline.control_timeout()):
++                self.quarantine('IDENTITY_DRIFT')
++            self.publish('FENCE_WRITERS_INTENT', self.owned)
++            if not self.adapter.fence_writers(self.owned, self.deadline.control_timeout()):
++                self.quarantine('WRITERS_NOT_STOPPED')
++            if not self.adapter.verify(self.owned, self.deadline.control_timeout()):
++                self.quarantine('IDENTITY_DRIFT_AFTER_FENCE')
++            self.publish('DROP_INTENT', self.owned)
++            self.adapter.drop(self.owned, self.deadline.control_timeout())
++            if not self.adapter.absent(self.identity['name'], self.deadline.control_timeout()):
++                self.quarantine('DROP_UNCERTAIN')
++            self.deadline.remaining()
++            self.publish('DROPPED', self.owned)
++            self.state = 'DROPPED'
++        except Quarantined:
++            raise
++        except Exception:
++            self.quarantine('DROP_OR_PUBLICATION_UNCERTAIN')
++
++    def release(self):
++        # Lease release never authorizes another mutation or erases quarantine.
++        self.adapter.release()
++
++
++def safe_result(test_count, failures, errors, skipped, profile_digest, cleanup):
++    require(all(type(x) is int and 0 <= x <= 1 for x in [test_count, failures, errors, skipped]), 'RESULT_COUNTS')
++    require(type(cleanup) is bool, 'RESULT_CLEANUP_TYPE')
++    require(profile_digest == DIGEST, 'RESULT_PROFILE')
++    return {'tests': test_count, 'failures': failures, 'errors': errors, 'skipped': skipped,
++            'profile_digest': profile_digest,
++            'status': 'PASS_SCOPED_REALRUNNER' if (test_count, failures, errors, skipped, cleanup) == (1, 0, 0, 0, True)
++            else 'FAILED_OR_UNRESOLVED'}
+--- /dev/null
++++ b/backend/tools/ocr_qualification_runtime.py
+@@ -0,0 +1,496 @@
++"""UNAPPLIED real adapters. NEVER import in fake tests.
++
++Prospective target backend/tools/ocr_qualification_runtime.py. All raw process
++output is discarded; only closed-schema identities/counts become evidence.
++"""
++import hashlib
++import json
++import math
++import os
++from pathlib import Path
++import re
++import subprocess
++import sys
++import threading
++import time
++import xml.etree.ElementTree as ET
++from backend.tools.ocr_qualification_core import Deadline, OwnedDatabase, GateError, require, parse_inputs, safe_result, NODE, DIGEST, PROFILE
++
++_context = None
++_inner_state = {'stage': 'NOT_STARTED', 'pytest_exit': None}
++
++SAFE_CODES = {'FILE_TOO_LARGE', 'JOURNAL_SIZE', 'JOURNAL_EVENT', 'JOURNAL_KEYS',
++    'DB_OPERATION_UNCERTAIN', 'DB_CALL_EXPIRED', 'CREATE_NAME', 'LEASE_LOST', 'FENCE_IDENTITY',
++    'DROP_IDENTITY', 'ACTIVE_WRITERS', 'ENVIRONMENT', 'SECRET_MISSING', 'AMBIENT_ENV_FILE',
++    'SOURCE_MANIFEST', 'SOURCE_CLOSURE', 'SOURCE_ENTRY', 'SOURCE_TYPES', 'SOURCE_PATH',
++    'SOURCE_BYTES', 'MISSING_LIFECYCLE_SOURCE', 'MODEL_MANIFEST', 'MODEL_COUNT', 'MODEL_ENTRY',
++    'MODEL_TYPES', 'MODEL_PATH', 'MODEL_SIZE', 'MODEL_BYTES', 'CONFIGURE_REENTRY',
++    'NOT_CONFIGURED', 'PHASE_EXPIRED', 'FIXTURE_TEARDOWN_UNCERTAIN', 'LEASE_RELEASE_UNRESOLVED',
++    'RESULT_CASE_COUNT', 'RESULT_NODE', 'RESULT_COUNTS', 'RESULT_PROFILE', 'RESULT_CLEANUP_TYPE',
++    'MISSING_INPUT', 'INPUT_JSON', 'INPUT_KEYS', 'DEADLINE_EXPIRED',
++    'DIRECTORY_DURABILITY_UNSUPPORTED', 'OUTCOME_SCHEMA', 'OUTCOME_DUPLICATE',
++    'DURABLE_RESULT_COUNT', 'DURABLE_RESULT_ID', 'DURABLE_RESULT_LINKS', 'DURABLE_RESULT_STATUS',
++    'DURABLE_RESULT_PROFILE', 'DURABLE_RESULT_REGIONS', 'RESULT_PROPERTIES',
++    'RESULT_PROPERTY_DUPLICATE', 'RESULT_CLEANUP_FACTS', 'RESULT_OWNERSHIP', 'RESULT_PHASE_OUTCOMES'}
++
++
++def error_code(exc):
++    if isinstance(exc, GateError):
++        return str(exc) if str(exc) in SAFE_CODES else 'GATE_REJECTED'
++    if isinstance(exc, subprocess.TimeoutExpired):
++        return 'INNER_PROCESS_TIMEOUT'
++    if isinstance(exc, (KeyboardInterrupt, SystemExit)):
++        return 'INTERRUPTED'
++    if isinstance(exc, OSError):
++        return 'OS_ERROR'
++    if isinstance(exc, (ValueError, TypeError, ET.ParseError)):
++        return 'DOCUMENT_OR_RESULT_INVALID'
++    return 'UNEXPECTED_ERROR'
++
++
++def strict_json(raw):
++    def pairs(items):
++        result = {}
++        for key, value in items:
++            require(key not in result, 'DUPLICATE_DOCUMENT_KEY')
++            result[key] = value
++        return result
++    return json.loads(raw, object_pairs_hook=pairs)
++
++
++def bounded_read(path, limit):
++    with Path(path).open('rb') as stream:
++        raw = stream.read(limit + 1)
++    require(len(raw) <= limit, 'FILE_TOO_LARGE')
++    return raw
++
++
++def durable_json(path, value):
++    # Only callers with closed-schema, nonsecret values may call this function.
++    path = Path(path)
++    raw = json.dumps(value, sort_keys=True).encode('utf-8')
++    require(len(raw) <= 16384, 'JOURNAL_SIZE')
++    require(os.name == 'posix' and hasattr(os, 'O_DIRECTORY'), 'DIRECTORY_DURABILITY_UNSUPPORTED')
++    temporary = path.with_name('.' + path.name + '.pending-' + str(os.getpid()))
++    with temporary.open('xb') as stream:
++        stream.write(raw)
++        stream.flush()
++        os.fsync(stream.fileno())
++    os.link(temporary, path)
++    sync_directory(path.parent)
++    temporary.unlink()
++    sync_directory(path.parent)
++
++
++def sync_directory(path):
++    require(os.name == 'posix' and hasattr(os, 'O_DIRECTORY'), 'DIRECTORY_DURABILITY_UNSUPPORTED')
++    directory = os.open(path, os.O_RDONLY | os.O_DIRECTORY)
++    try:
++        os.fsync(directory)
++    finally:
++        os.close(directory)
++
++
++def read_published(path, limit):
++    raw = bounded_read(path, limit)
++    sync_directory(Path(path).parent)
++    return strict_json(raw)
++
++
++class Journal:
++    def __init__(self, directory):
++        self.directory = Path(directory)
++        self.sequence = 0
++
++    def publish(self, event, payload):
++        allowed = {'PREPUBLISH', 'CREATE_INTENT', 'CREATE_CONFIRMED', 'FENCE_WRITERS_INTENT',
++                   'DROP_INTENT', 'DROPPED', 'QUARANTINED'}
++        require(event in allowed, 'JOURNAL_EVENT')
++        require(set(payload).issubset({'name', 'nonce', 'server', 'role', 'oid', 'owner', 'reason'}), 'JOURNAL_KEYS')
++        self.sequence += 1
++        durable_json(self.directory / ('db-%03d-%s.json' % (self.sequence, event)),
++                     {'event': event, 'identity': payload})
++
++
++class PostgresAdapter:
++    """Single dedicated approved server, one held advisory lease, no discovery.
++
++    A timed-out operation poisons the connection permanently. In-flight outcomes
++    remain uncertain; no later drop or close races the writer. The independent
++    supervisor stops the entire owned container after bounded teardown/recovery.
++    """
++    def __init__(self, config):
++        self.config = config
++        self.connection = None
++        self.poisoned = False
++        self.lease = False
++        self.until = 0
++
++    def call(self, action, timeout):
++        require(not self.poisoned and 0 < timeout <= 15, 'ADAPTER_DISABLED')
++        self.until = time.monotonic() + timeout
++        done, result = threading.Event(), []
++        def run():
++            try:
++                result.append((True, action()))
++            except BaseException as exc:
++                state = getattr(exc, 'sqlstate', None)
++                state = state if type(state) is str and re.fullmatch('[A-Z0-9]{5}', state) else None
++                kind = type(exc).__name__
++                kind = kind if kind in {'OperationalError', 'ProgrammingError', 'IntegrityError', 'QueryCanceled', 'LockNotAvailable'} else 'DB_ERROR'
++                result.append((False, {'kind': kind, 'sqlstate': state}))
++            finally:
++                done.set()
++        thread = threading.Thread(target=run, daemon=True)
++        thread.start()
++        if not done.wait(timeout) or not result or not result[0][0]:
++            self.poisoned = True
++            detail = result[0][1] if done.is_set() and result and not result[0][0] else {'kind': 'CALL_TIMEOUT', 'sqlstate': None}
++            try:
++                durable_json('/evidence/db-adapter-error.json', {'status': 'DB_OPERATION_UNCERTAIN', 'detail': detail})
++            except BaseException:
++                pass
++            raise GateError('DB_OPERATION_UNCERTAIN')
++        return result[0][1]
++
++    def sql(self, statement, params=None, fetch=False):
++        remain = self.until - time.monotonic()
++        require(remain > 0, 'DB_CALL_EXPIRED')
++        ms = max(1, int(remain * 1000))
++        with self.connection.cursor() as cursor:
++            cursor.execute('SELECT set_config(\'statement_timeout\', %s, false), set_config(\'lock_timeout\', %s, false)', (str(ms), str(min(ms, 5000))))
++            require(time.monotonic() < self.until, 'DB_CALL_EXPIRED')
++            cursor.execute(statement, params)
++            return cursor.fetchone() if fetch else None
++
++    def attest(self, identity, timeout):
++        def action():
++            import psycopg  # Actual adapter only, absent from fake imports.
++            c = self.config
++            self.connection = psycopg.connect(host=c['db_host'], port=c['db_port'], dbname='postgres',
++                user=c['db_role'], password=os.environ['POSTGRES_PASSWORD'],
++                connect_timeout=max(1, min(5, int(timeout))), autocommit=True)
++            row = self.sql('SELECT system_identifier::text FROM pg_control_system()', fetch=True)
++            role = self.sql('SELECT current_user', fetch=True)
++            lock = self.sql('SELECT pg_try_advisory_lock(89453716004401)', fetch=True)
++            self.lease = bool(lock and lock[0])
++            return row == (identity['server'],) and role == (identity['role'],) and self.lease
++        return self.call(action, timeout)
++
++    def exists(self, name, timeout):
++        return self.call(lambda: self.sql('SELECT 1 FROM pg_database WHERE datname=%s', (name,), True) is not None, timeout)
++
++    def lookup(self, name):
++        row = self.sql('SELECT d.oid, pg_get_userbyid(d.datdba), shobj_description(d.oid, \'pg_database\') FROM pg_database d WHERE d.datname=%s', (name,), True)
++        if row is None:
++            return None
++        return {'name': name, 'oid': int(row[0]), 'owner': row[1], 'nonce': row[2], 'server': self.config['db_server_id']}
++
++    def create(self, name, timeout):
++        def action():
++            require(self.lease and name == 'qa_backend_test_' + self.config['nonce'], 'CREATE_NAME')
++            self.sql('CREATE DATABASE "' + name + '" ENCODING \'UTF8\' TEMPLATE template0')
++            self.sql('COMMENT ON DATABASE "' + name + '" IS \'' + self.config['nonce'] + "'")
++            return self.lookup(name)
++        return self.call(action, timeout)
++
++    def verify(self, owned, timeout):
++        def action():
++            require(self.lease, 'LEASE_LOST')
++            server = self.sql('SELECT system_identifier::text FROM pg_control_system()', fetch=True)
++            return server == (self.config['db_server_id'],) and self.lookup(owned['name']) == owned
++        return self.call(action, timeout)
++
++    def fence_writers(self, owned, timeout):
++        def action():
++            require(self.lease and self.lookup(owned['name']) == owned, 'FENCE_IDENTITY')
++            self.sql('ALTER DATABASE "' + owned['name'] + '" ALLOW_CONNECTIONS false')
++            row = self.sql('SELECT count(*) FROM pg_stat_activity WHERE datid=%s', (owned['oid'],), True)
++            return row == (0,)
++        return self.call(action, timeout)
++
++    def drop(self, owned, timeout):
++        def action():
++            require(self.lease and self.lookup(owned['name']) == owned, 'DROP_IDENTITY')
++            row = self.sql('SELECT count(*) FROM pg_stat_activity WHERE datid=%s', (owned['oid'],), True)
++            require(row == (0,), 'ACTIVE_WRITERS')
++            self.sql('DROP DATABASE "' + owned['name'] + '" WITH (FORCE)')
++        return self.call(action, timeout)
++
++    def absent(self, name, timeout):
++        return not self.exists(name, timeout)
++
++    def release(self):
++        if self.connection is not None and not self.poisoned:
++            # Closing a healthy connection releases the session advisory lock.
++            self.call(lambda: self.connection.close(), 5)
++
++
++def preflight():
++    raw = bounded_read('/control/inputs.json', 16384)
++    config = parse_inputs(raw)
++    env = {'DATABASE_HOST': config['db_host'], 'DATABASE_PORT': str(config['db_port']),
++           'POSTGRES_USER': config['db_role'], 'POSTGRES_DB': 'postgres',
++           'STORAGE_ROOT': '/tmp/qualification/storage', 'QA_OCR_MODEL_ROOT': '/models/ocr',
++           'QA_OCR_REAL_RUNTIME_TEST': '1', 'PYTEST_DISABLE_PLUGIN_AUTOLOAD': '1',
++           'QA_OCR_QUALIFICATION_INPUT': '/control/inputs.json'}
++    require(all(os.environ.get(k) == v for k, v in env.items()), 'ENVIRONMENT')
++    require(bool(os.environ.get('POSTGRES_PASSWORD')), 'SECRET_MISSING')
++    require(not Path('/app/backend/.env').exists(), 'AMBIENT_ENV_FILE')
++    manifest_raw = bounded_read('/control/source-manifest.json', 262144)
++    require(hashlib.sha256(manifest_raw).hexdigest() == config['source_manifest_sha256'], 'SOURCE_MANIFEST')
++    manifest = strict_json(manifest_raw)
++    require(type(manifest) is list and len(manifest) == 120, 'SOURCE_CLOSURE')
++    seen = set()
++    for item in manifest:
++        require(type(item) is dict and set(item) == {'path', 'sha256'}, 'SOURCE_ENTRY')
++        require(type(item['path']) is str and re.fullmatch('[0-9a-f]{64}', item['sha256']) is not None, 'SOURCE_TYPES')
++        p = Path('/app') / item['path']
++        require(p.resolve().is_relative_to(Path('/app')) and item['path'] not in seen, 'SOURCE_PATH')
++        seen.add(item['path'])
++        require(hashlib.sha256(p.read_bytes()).hexdigest() == item['sha256'], 'SOURCE_BYTES')
++    for required in ['tests/backend/conftest.py', 'tests/backend/test_ocr_runtime_integration.py',
++                     'backend/tools/ocr_qualification_core.py', 'backend/tools/ocr_qualification_runtime.py',
++                     'backend/tools/ocr_qualification_wrapper.py']:
++        require(required in seen, 'MISSING_LIFECYCLE_SOURCE')
++    models_raw = bounded_read('/control/model-manifest.json', 16384)
++    require(hashlib.sha256(models_raw).hexdigest() == config['model_manifest_sha256'], 'MODEL_MANIFEST')
++    models = strict_json(models_raw)
++    require(type(models) is list and len(models) == 6, 'MODEL_COUNT')
++    model_seen = set()
++    for item in models:
++        require(type(item) is dict and set(item) == {'path', 'sha256', 'bytes'}, 'MODEL_ENTRY')
++        require(type(item['path']) is str and type(item['bytes']) is int and item['bytes'] > 0
++                and re.fullmatch('[0-9a-f]{64}', item['sha256']) is not None, 'MODEL_TYPES')
++        p = Path('/models/ocr') / item['path']
++        require(p.resolve().is_relative_to(Path('/models/ocr')) and item['path'] not in model_seen, 'MODEL_PATH')
++        model_seen.add(item['path'])
++        require(p.stat().st_size == item['bytes'], 'MODEL_SIZE')
++        digest = hashlib.sha256()
++        with p.open('rb') as stream:
++            for chunk in iter(lambda: stream.read(1024 * 1024), b''):
++                digest.update(chunk)
++        require(digest.hexdigest() == item['sha256'], 'MODEL_BYTES')
++    return config
++
++
++def configure():
++    global _context
++    require(_context is None, 'CONFIGURE_REENTRY')
++    config = preflight()
++    deadline = Deadline(time.monotonic)
++    deadline.enter('setup')
++    _context = {'config': config, 'deadline': deadline, 'journal': Journal('/evidence'), 'db': None, 'outcomes': {}}
++    durable_json('/evidence/phase-setup.json', {'phase': 'setup'})
++
++
++def phase(name):
++    require(_context is not None, 'NOT_CONFIGURED')
++    if _context['deadline'].phase == name:
++        _context['deadline'].remaining()
++        return  # Hook/finalizer overlap never extends a phase budget.
++    try:
++        _context['deadline'].remaining()
++    except GateError:
++        durable_json('/evidence/phase-expired.json', {'status': 'PHASE_EXPIRED'})
++        require(name == 'teardown', 'PHASE_EXPIRED')
++    _context['deadline'].enter(name)
++    durable_json('/evidence/phase-' + name + '.json', {'phase': name})
++
++
++def report_outcome(when, outcome, duration):
++    require(when in {'setup', 'call', 'teardown'} and outcome in {'passed', 'failed', 'skipped'}
++            and type(duration) in {int, float} and math.isfinite(duration) and 0 <= duration <= 600, 'OUTCOME_SCHEMA')
++    require(when not in _context['outcomes'], 'OUTCOME_DUPLICATE')
++    _context['outcomes'][when] = outcome
++    durable_json('/evidence/pytest-' + when + '.json', {'phase': when, 'outcome': outcome,
++                                                     'duration_seconds': duration})
++
++
++def capture_durable_results(engine, owned):
++    require(_context['db'].adapter.verify(owned, _context['deadline'].control_timeout()), 'RESULT_OWNERSHIP')
++    query = """SELECT r.id::text, o.id::text, v.id::text,
++        r.status, r.stage, j.state, j.stage,
++        r.ocr_result_id::text, r.verification_result_id::text, v.ocr_result_id::text,
++        o.profile_digest, o.region_count,
++        (SELECT count(*) FROM ocr_regions rg WHERE rg.result_id=o.id),
++        v.verification_status, v.evaluation_reason,
++        o.runtime_manifest->>'profile_id', jsonb_array_length(o.runtime_manifest->'native_packages')
++        FROM verification_runs r LEFT JOIN verification_jobs j ON j.run_id=r.id
++        LEFT JOIN ocr_results o ON o.run_id=r.id
++        LEFT JOIN verification_results v ON v.run_id=r.id LIMIT 2"""
++    with engine.connect() as connection:
++        limit_ms = max(1, int(_context['deadline'].control_timeout() * 1000))
++        connection.exec_driver_sql('SET LOCAL statement_timeout = ' + str(limit_ms))
++        rows = connection.exec_driver_sql(query).fetchall()
++    require(len(rows) == 1, 'DURABLE_RESULT_COUNT')
++    r = rows[0]
++    for value in [r[0], r[1], r[2]]:
++        require(type(value) is str and re.fullmatch('[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}', value), 'DURABLE_RESULT_ID')
++    require((r[7], r[8], r[9]) == (r[1], r[2], r[1]), 'DURABLE_RESULT_LINKS')
++    require(tuple(r[3:7]) == ('SUCCEEDED', 'COMPLETE', 'SUCCEEDED', 'COMPLETE')
++            and tuple(r[13:15]) == ('UNVERIFIED', 'NO_EXPECTATIONS'), 'DURABLE_RESULT_STATUS')
++    require(r[10] == DIGEST and r[15] == PROFILE and r[16] == 3, 'DURABLE_RESULT_PROFILE')
++    require(type(r[11]) is int and type(r[12]) is int and 0 < r[11] == r[12] <= 1000, 'DURABLE_RESULT_REGIONS')
++    _context['deadline'].remaining()
++    durable_json('/evidence/durable-results.json', {'database_identity': owned,
++                 'run_id': r[0], 'ocr_result_id': r[1], 'verification_result_id': r[2],
++                 'links_match': True, 'run_status': 'SUCCEEDED', 'job_status': 'SUCCEEDED',
++                 'stage': 'COMPLETE', 'verification_status': 'UNVERIFIED', 'evaluation_reason': 'NO_EXPECTATIONS',
++                 'region_count': r[11], 'native_package_count': 3, 'profile_id': PROFILE, 'profile_digest': DIGEST})
++
++
++def database_scope(migrate, create_engine, get_settings):
++    require(_context is not None, 'NOT_CONFIGURED')
++    c = _context['config']
++    adapter = PostgresAdapter(c)
++    db = OwnedDatabase(adapter, _context['journal'], _context['deadline'],
++         {'name': 'qa_backend_test_' + c['nonce'], 'nonce': c['nonce'], 'server': c['db_server_id'], 'role': c['db_role']})
++    _context['db'] = db
++    engine = None
++    original_error = False
++    try:
++        owned = db.begin()
++        url = get_settings().database_url.set(database=owned['name'])
++        engine = create_engine(url, isolation_level='REPEATABLE READ',
++                 connect_args={'client_encoding': 'utf8', 'connect_timeout': 5,
++                               'options': '-c statement_timeout=15000 -c lock_timeout=5000'})
++        migrate(engine)
++        _context['deadline'].remaining()
++        yield engine
++    except BaseException as exc:
++        original_error = True
++        try:
++            durable_json('/evidence/fixture-error.json', {'error_code': error_code(exc),
++                         'phase': _context['deadline'].phase, 'ownership_state': db.state})
++        except BaseException:
++            pass
++        raise
++    finally:
++        # Protected CREATE and setup. Never drop merely because a name exists.
++        try:
++            if _context['deadline'].phase != 'teardown':
++                phase('teardown')
++            if engine is not None:
++                if _context['outcomes'].get('call') == 'passed' and db.state == 'OWNED':
++                    capture_durable_results(engine, db.owned)
++                engine.dispose()
++            if db.state == 'OWNED':
++                db.finish()
++        except BaseException:
++            try:
++                db.quarantine('FIXTURE_TEARDOWN_UNCERTAIN')
++            except GateError:
++                pass
++            if not original_error:
++                raise GateError('FIXTURE_TEARDOWN_UNCERTAIN') from None
++        finally:
++            try:
++                db.release()
++            except BaseException:
++                try:
++                    durable_json('/evidence/lease-release-unresolved.json', {'status': 'LEASE_RELEASE_UNRESOLVED'})
++                except BaseException:
++                    pass
++                if not original_error:
++                    raise GateError('LEASE_RELEASE_UNRESOLVED') from None
++
++
++def inner_main():
++    # Parent watchdog externally bounds setup/body/teardown. No raw logs exported.
++    _inner_state['stage'] = 'PREFLIGHT'
++    config = preflight()
++    argv = [sys.executable, '-B', '-m', 'pytest', '-p', 'no:cacheprovider', '-o', 'addopts=',
++            '-o', 'junit_family=legacy', '--tb=no', NODE,
++            '--basetemp=/tmp/qualification/pytest', '--junitxml=/tmp/qualification-result.xml']
++    _inner_state['stage'] = 'PYTEST'
++    result = subprocess.run(argv, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=480)
++    _inner_state['pytest_exit'] = int(result.returncode)
++    _inner_state['stage'] = 'PARSE_XML'
++    raw = bounded_read('/tmp/qualification-result.xml', 4 * 1024 * 1024)
++    doc = ET.fromstring(raw)
++    cases = list(doc.iter('testcase'))
++    require(len(cases) == 1, 'RESULT_CASE_COUNT')
++    case = cases[0]
++    require(case.get('name') == NODE.split('::')[1], 'RESULT_NODE')
++    _inner_state['stage'] = 'VALIDATE_FACTS'
++    props = {}
++    for p in case.iter('property'):
++        name, value = p.get('name'), p.get('value')
++        props.setdefault(name, []).append(value)
++    required = {'isolated_database_name': 2, 'profile_digest': 2, 'qualification_profile_id': 1,
++                'attempt_child_pid': 1, 'attempt_child_exitcode': 1, 'attempt_child_alive_after_cleanup': 1,
++                'receiver_alive_after_cleanup': 1, 'runner_quarantined': 1,
++                'observed_runner_elapsed_seconds': 1, 'containment_elapsed_seconds': 1,
++                'ocr_worker_sha256': 1, 'ocr_source_sha256': 1}
++    normalized = {}
++    for key, multiplicity in required.items():
++        values = props.get(key, [])
++        # The pinned existing node emits DB/digest twice intentionally. Only
++        # that exact multiplicity with equal values is accepted; no overwrite.
++        require(len(values) == multiplicity and all(v == values[0] for v in values), 'RESULT_PROPERTY_DUPLICATE')
++        normalized[key] = values[0]
++    require(normalized['isolated_database_name'] == 'qa_backend_test_' + config['nonce']
++            and normalized['profile_digest'] == DIGEST and normalized['qualification_profile_id'] == PROFILE, 'RESULT_PROPERTIES')
++    for key in ['attempt_child_alive_after_cleanup', 'receiver_alive_after_cleanup', 'runner_quarantined']:
++        require(normalized[key] == 'False', 'RESULT_CLEANUP_FACTS')
++    pid, child_exit = normalized['attempt_child_pid'], normalized['attempt_child_exitcode']
++    require(re.fullmatch('[0-9]{1,10}', pid) and 0 < int(pid) <= 2147483647
++            and re.fullmatch('-?[0-9]{1,10}', child_exit) and -2147483648 <= int(child_exit) <= 2147483647, 'RESULT_CLEANUP_FACTS')
++    timings = {}
++    for key in ['observed_runner_elapsed_seconds', 'containment_elapsed_seconds']:
++        value = normalized[key]
++        require(type(value) is str and len(value) <= 32, 'RESULT_PROPERTIES')
++        number = float(value)
++        require(math.isfinite(number) and 0 <= number <= 600, 'RESULT_PROPERTIES')
++        timings[key] = number
++    source_pins = {x['path']: x['sha256'] for x in strict_json(bounded_read('/control/source-manifest.json', 262144))}
++    for key, path in [('ocr_worker_sha256', 'backend/app/workers/ocr.py'), ('ocr_source_sha256', 'backend/app/workers/ocr_source.py')]:
++        require(normalized[key] == source_pins[path], 'RESULT_PROPERTIES')
++    confirmed_files = list(Path('/evidence').glob('db-*-CREATE_CONFIRMED.json'))
++    require(len(confirmed_files) == 1, 'RESULT_OWNERSHIP')
++    owned = read_published(confirmed_files[0], 16384)['identity']
++    require(owned['name'] == normalized['isolated_database_name'] and owned['nonce'] == config['nonce']
++            and owned['server'] == config['db_server_id'] and owned['owner'] == config['db_role'], 'RESULT_OWNERSHIP')
++    durable = read_published('/evidence/durable-results.json', 16384)
++    require(set(durable) == {'database_identity', 'run_id', 'ocr_result_id', 'verification_result_id',
++            'links_match', 'run_status', 'job_status', 'stage', 'verification_status', 'evaluation_reason',
++            'region_count', 'native_package_count', 'profile_id', 'profile_digest'}, 'RESULT_PROPERTIES')
++    require(durable['database_identity'] == owned and durable['profile_digest'] == DIGEST, 'RESULT_OWNERSHIP')
++    outcomes = {}
++    for when in ['setup', 'call', 'teardown']:
++        event = read_published('/evidence/pytest-' + when + '.json', 1024)
++        require(set(event) == {'phase', 'outcome', 'duration_seconds'} and event['phase'] == when
++                and event['outcome'] == 'passed', 'RESULT_PHASE_OUTCOMES')
++        outcomes[when] = event
++    cleanup_files = list(Path('/evidence').glob('db-*-DROPPED.json'))
++    clean = (len(cleanup_files) == 1 and not list(Path('/evidence').glob('db-*-QUARANTINED.json'))
++             and not Path('/evidence/lease-release-unresolved.json').exists()
++             and not Path('/evidence/phase-expired.json').exists())
++    require(clean and read_published(cleanup_files[0], 16384)['identity'] == owned, 'RESULT_OWNERSHIP')
++    safe = safe_result(1, len(case.findall('failure')), len(case.findall('error')),
++                       len(case.findall('skipped')), normalized['profile_digest'], clean)
++    safe['pytest_exit'] = int(result.returncode)
++    safe['launcher_exit'] = 0 if result.returncode == 0 and safe['status'] == 'PASS_SCOPED_REALRUNNER' else 1
++    safe['facts'] = {'database_identity': owned, 'child_pid': int(pid), 'child_exit': int(child_exit),
++                     'child_alive': False, 'receiver_alive': False, 'runner_quarantined': False,
++                     'timings': timings, 'ocr_worker_sha256': normalized['ocr_worker_sha256'],
++                     'ocr_source_sha256': normalized['ocr_source_sha256'], 'durable': durable, 'pytest_phases': outcomes}
++    _inner_state['stage'] = 'PUBLISH_RESULT'
++    durable_json('/evidence/result.json', safe)
++    return safe['launcher_exit']
++
++
++if __name__ == '__main__':
++    try:
++        exit_code = inner_main()
++    except BaseException as exc:
++        # Includes subprocess timeouts; emit no raw message, SQL, XML or traceback.
++        try:
++            durable_json('/evidence/inner-unresolved.json', {'status': 'INNER_UNRESOLVED',
++                         'error_code': error_code(exc), 'pytest_exit': _inner_state['pytest_exit'],
++                         'launcher_exit': 2, 'processing_stage': _inner_state['stage'], 'cleanup': 'UNCONFIRMED'})
++        except BaseException:
++            pass
++        exit_code = 2
++    sys.exit(exit_code)
+--- /dev/null
++++ b/backend/tools/ocr_qualification_wrapper.py
+@@ -0,0 +1,409 @@
++"""UNAPPLIED bounded, independently owned qualification supervisor proposal.
++
++Future target backend/tools/ocr_qualification_wrapper.py. Not imported or run in
++fake checks. Execution needs applied reviewed code, new image and real approvals.
++"""
++import argparse
++import hashlib
++import json
++import os
++from pathlib import Path
++import re
++import subprocess
++import sys
++import threading
++import time
++from backend.tools.ocr_qualification_core import Deadline, GateError, require, parse_inputs, DIGEST, PROFILE
++
++SAFE_CODES = {'INPUT_FILE_SIZE', 'RECORD_SIZE', 'DUPLICATE_DOCUMENT_KEY', 'DOCUMENT_DIGEST',
++    'APPROVAL_SCOPE', 'ARCHITECT_SCOPE', 'SECRET_MISSING', 'DOCKER_BINARY', 'MODEL_MOUNT',
++    'FRESH_EVIDENCE', 'MOUNT_OVERLAP', 'CONTROL_TIMEOUT_UNCERTAIN', 'CONTROL_OUTPUT_UNCERTAIN',
++    'CONTAINER_INSPECT', 'INSPECT_FIELDS', 'INSPECT_TYPES', 'CONTAINER_IDENTITY',
++    'CONTAINER_REPLACED', 'CONTAINER_ID', 'WATCHDOG_UNPUBLISHED', 'WATCHDOG_IDENTITY',
++    'IMAGE_IDENTITY', 'CONTAINER_PREEXISTING_OR_UNKNOWN', 'CREATE_REPLY_UNCERTAIN',
++    'START_UNCERTAIN', 'TEST_OR_CLEANUP_UNRESOLVED', 'REMOVE_UNCERTAIN', 'STOP_UNCONFIRMED',
++    'PHASE_REENTRY', 'PHASE_ORDER', 'ABSOLUTE_EXPIRED', 'SETUP_EXPIRED', 'DEADLINE_EXPIRED',
++    'RESOURCE_ATTESTATION', 'MOUNT_ATTESTATION', 'NOT_NEVER_STARTED', 'IMAGE_PLATFORM',
++    'DIRECTORY_DURABILITY_UNSUPPORTED', 'CREATE_ID_FORMAT', 'PHASE_PUBLICATION'}
++
++
++def error_code(exc):
++    if isinstance(exc, GateError):
++        return str(exc) if str(exc) in SAFE_CODES else 'GATE_REJECTED'
++    if isinstance(exc, (KeyboardInterrupt, SystemExit)):
++        return 'INTERRUPTED'
++    if isinstance(exc, OSError):
++        return 'OS_ERROR'
++    if isinstance(exc, (ValueError, TypeError)):
++        return 'DOCUMENT_OR_TYPE_INVALID'
++    return 'UNEXPECTED_ERROR'
++
++
++def read_bytes(path, limit):
++    with Path(path).open('rb') as stream:
++        raw = stream.read(limit + 1)
++    require(len(raw) <= limit, 'INPUT_FILE_SIZE')
++    return raw
++
++
++def record(path, data):
++    path = Path(path)
++    raw = json.dumps(data, sort_keys=True).encode('utf-8')
++    require(len(raw) <= 32768, 'RECORD_SIZE')
++    temporary = path.with_name('.' + path.name + '.pending-' + str(os.getpid()))
++    with temporary.open('xb') as stream:
++        stream.write(raw)
++        stream.flush()
++        os.fsync(stream.fileno())
++    os.link(temporary, path)  # Atomic visibility; fails if final already exists.
++    sync_directory(path.parent)
++    temporary.unlink()  # Only this exclusive-created temporary link.
++    sync_directory(path.parent)
++
++
++def sync_directory(path):
++    # No unsupported Windows directory-open workaround or best-effort claim.
++    require(os.name == 'posix' and hasattr(os, 'O_DIRECTORY'), 'DIRECTORY_DURABILITY_UNSUPPORTED')
++    handle = os.open(path, os.O_RDONLY | os.O_DIRECTORY)
++    try:
++        os.fsync(handle)
++    finally:
++        os.close(handle)
++
++
++def strict_json(raw):
++    def pairs(items):
++        result = {}
++        for key, value in items:
++            require(key not in result, 'DUPLICATE_DOCUMENT_KEY')
++            result[key] = value
++        return result
++    return json.loads(raw, object_pairs_hook=pairs)
++
++
++def read_published(path, limit):
++    raw = read_bytes(path, limit)
++    # Producer's link may become visible before its fsync returns. Consumer
++    # independently completes the directory barrier before authorizing action.
++    sync_directory(Path(path).parent)
++    return strict_json(raw)
++
++
++def verify_bundle(args):
++    raw = read_bytes(args.inputs, 16384)
++    c = parse_inputs(raw)
++    blobs = {'inputs.json': raw}
++    for arg, key, limit, filename in [
++        ('approval', 'approval_sha256', 16384, 'approval.json'),
++        ('architect', 'architect_sha256', 16384, 'architect.json'),
++        ('sources', 'source_manifest_sha256', 262144, 'source-manifest.json'),
++        ('models', 'model_manifest_sha256', 16384, 'model-manifest.json')]:
++        blob = read_bytes(getattr(args, arg), limit)
++        require(hashlib.sha256(blob).hexdigest() == c[key], 'DOCUMENT_DIGEST')
++        blobs[filename] = blob
++    approval = strict_json(blobs['approval.json'])
++    # The hash is supplied only by a separate PM gate; fields cannot self-approve.
++    expected = {'schema_version': 1, 'authorized': True, 'nonce': c['nonce'],
++                'new_image_id': c['new_image_id'], 'source_manifest_sha256': c['source_manifest_sha256'],
++                'model_manifest_sha256': c['model_manifest_sha256'], 'db_server_id': c['db_server_id'],
++                'db_role': c['db_role'], 'db_host': c['db_host'], 'db_port': c['db_port'],
++                'network': c['network'], 'model_source': c['model_source'],
++                'evidence_dir': c['evidence_dir'], 'dedicated_server_exclusive': True,
++                'db_only_egress_attested': True, 'raw_output_policy': 'DISCARD',
++                'disposable_database_force_drop_authorized': True}
++    binding = {k: v for k, v in c.items() if k != 'approval_sha256'}
++    expected['input_binding_sha256'] = hashlib.sha256(json.dumps(binding, sort_keys=True).encode()).hexdigest()
++    require(json.dumps(approval, sort_keys=True) == json.dumps(expected, sort_keys=True), 'APPROVAL_SCOPE')
++    architect = strict_json(blobs['architect.json'])
++    expected_architect = {'schema_version': 1, 'allow_isolated_evidence_only': True,
++                         'profile_id': PROFILE, 'profile_digest': DIGEST,
++                         'production_authority': False}
++    require(json.dumps(architect, sort_keys=True) == json.dumps(expected_architect, sort_keys=True), 'ARCHITECT_SCOPE')
++    # Until a separate Windows durable-publication adapter is reviewed, stop
++    # BEFORE root creation/watchdog/Docker rather than weaken crash durability.
++    require(os.name == 'posix' and hasattr(os, 'O_DIRECTORY'), 'DIRECTORY_DURABILITY_UNSUPPORTED')
++    require(bool(os.environ.get('POSTGRES_PASSWORD')), 'SECRET_MISSING')
++    require(Path(c['docker_executable']).is_file(), 'DOCKER_BINARY')
++    model = Path(c['model_source'])
++    root = Path(c['evidence_dir'])
++    require(model.is_dir() and not model.is_symlink(), 'MODEL_MOUNT')
++    require(not root.exists() if not args.watchdog else root.is_dir(), 'FRESH_EVIDENCE')
++    require(not root.is_symlink() and not root.resolve().is_relative_to(model.resolve())
++            and not model.resolve().is_relative_to(root.resolve()), 'MOUNT_OVERLAP')
++    return c, blobs
++
++
++class Docker:
++    def __init__(self, c, deadline):
++        endpoint = 'npipe:////./pipe/docker_engine' if os.name == 'nt' else 'unix:///var/run/docker.sock'
++        self.base = [c['docker_executable'], '--host', endpoint]
++        self.deadline = deadline
++        self.last_operation = None
++        self.last_exit = None
++        self.env = {k: os.environ[k] for k in ['SystemRoot', 'WINDIR', 'PATH'] if k in os.environ}
++        self.env['POSTGRES_PASSWORD'] = os.environ['POSTGRES_PASSWORD']
++
++    def call(self, argv):
++        self.last_operation = argv[0] if argv[0] in {'create', 'start', 'inspect', 'ps', 'image', 'stop', 'rm'} else 'UNKNOWN'
++        self.last_exit = None
++        timeout = self.deadline.control_timeout()
++        until = time.monotonic() + timeout
++        # Bounded in-memory stdout; stderr is discarded, never retained verbatim.
++        child = subprocess.Popen(self.base + argv, stdout=subprocess.PIPE,
++                                 stderr=subprocess.DEVNULL, env=self.env)
++        buf, overflow = bytearray(), threading.Event()
++        def read():
++            while True:
++                part = child.stdout.read(4096)
++                if not part:
++                    break
++                if len(buf) + len(part) > 65536:
++                    overflow.set()
++                    child.kill()  # CLI only; resource outcome remains uncertain.
++                    break
++                buf.extend(part)
++        reader = threading.Thread(target=read, daemon=True)
++        reader.start()
++        try:
++            code = child.wait(timeout=max(0.001, until - time.monotonic() - 1))
++            self.last_exit = code
++        except subprocess.TimeoutExpired:
++            child.kill()
++            try:
++                child.wait(timeout=max(0.001, min(1, until - time.monotonic())))
++            except subprocess.TimeoutExpired:
++                pass
++            raise GateError('CONTROL_TIMEOUT_UNCERTAIN') from None
++        reader.join(timeout=max(0, min(1.0, until - time.monotonic())))
++        require(not reader.is_alive() and not overflow.is_set(), 'CONTROL_OUTPUT_UNCERTAIN')
++        self.deadline.remaining()
++        return code, bytes(buf)
++
++    def inspect(self, identity):
++        fmt = '{"id":{{json .Id}},"name":{{json .Name}},"image":{{json .Image}},"nonce":{{json (index .Config.Labels "qa.qualification.nonce")}},"running":{{json .State.Running}},"exit":{{json .State.ExitCode}},"oom":{{json .State.OOMKilled}},"status":{{json .State.Status}},"started_at":{{json .State.StartedAt}},"finished_at":{{json .State.FinishedAt}},"memory":{{json .HostConfig.Memory}},"memory_swap":{{json .HostConfig.MemorySwap}},"network":{{json .HostConfig.NetworkMode}},"mounts":{{json .Mounts}}}'
++        rc, raw = self.call(['inspect', '--type=container', '--format', fmt, identity])
++        require(rc == 0, 'CONTAINER_INSPECT')
++        value = strict_json(raw)
++        require(set(value) == {'id', 'name', 'image', 'nonce', 'running', 'exit', 'oom', 'status',
++                              'started_at', 'finished_at', 'memory', 'memory_swap', 'network', 'mounts'}, 'INSPECT_FIELDS')
++        require(type(value['running']) is bool and type(value['oom']) is bool and type(value['exit']) is int,
++                'INSPECT_TYPES')
++        require(type(value['mounts']) is list and len(value['mounts']) == 3, 'MOUNT_ATTESTATION')
++        value['mounts'] = [{'type': m['Type'], 'source': m['Source'], 'destination': m['Destination'], 'rw': m['RW']}
++                           for m in value['mounts']]
++        return value
++
++
++def create_args(c, control, evidence, name):
++    env = {'DATABASE_HOST': c['db_host'], 'DATABASE_PORT': str(c['db_port']),
++           'POSTGRES_USER': c['db_role'], 'POSTGRES_DB': 'postgres',
++           'STORAGE_ROOT': '/tmp/qualification/storage', 'QA_OCR_MODEL_ROOT': '/models/ocr',
++           'QA_OCR_REAL_RUNTIME_TEST': '1', 'QA_OCR_QUALIFICATION_INPUT': '/control/inputs.json',
++           'PYTEST_DISABLE_PLUGIN_AUTOLOAD': '1', 'PYTHONDONTWRITEBYTECODE': '1',
++           'OMP_NUM_THREADS': '1', 'MKL_NUM_THREADS': '1', 'OPENBLAS_NUM_THREADS': '1',
++           'PADDLE_PDX_DISABLE_MODEL_SOURCE_CHECK': 'True',
++           'PADDLE_HOME': '/var/cache/paddle', 'PADDLE_PDX_CACHE_HOME': '/var/cache/paddle'}
++    argv = ['create', '--pull=never', '--name', name, '--platform=linux/amd64',
++            '--label', 'qa.qualification.nonce=' + c['nonce'],
++            '--memory=2147483648', '--memory-swap=2147483648', '--network', c['network'],
++            '--mount', 'type=bind,src=' + c['model_source'] + ',dst=/models/ocr,readonly',
++            '--mount', 'type=bind,src=' + str(control) + ',dst=/control,readonly',
++            '--mount', 'type=bind,src=' + str(evidence) + ',dst=/evidence']
++    for key, value in sorted(env.items()):
++        argv.extend(['--env', key + '=' + value])
++    return argv + ['--env', 'POSTGRES_PASSWORD', c['new_image_id'],
++                   'python', '-B', '-m', 'backend.tools.ocr_qualification_runtime']
++
++
++def watchdog(c):
++    root = Path(c['evidence_dir'])
++    evidence, control = root / 'evidence', root / 'control'
++    deadline = Deadline(time.monotonic)
++    deadline.enter('setup')
++    docker = Docker(c, deadline)
++    name = 'qa-realrunner17-' + c['nonce']
++    container_id = None
++    terminal = None
++    create_dispatched = False
++    def attest(value):
++        require(value['name'] == '/' + name and value['image'] == c['new_image_id']
++                and value['nonce'] == c['nonce'], 'CONTAINER_IDENTITY')
++        if container_id is not None:
++            require(value['id'] == container_id, 'CONTAINER_REPLACED')
++        require(type(value['id']) is str and len(value['id']) == 64
++                and all(x in '0123456789abcdef' for x in value['id']), 'CONTAINER_ID')
++        require(type(value['memory']) is int and type(value['memory_swap']) is int
++                and value['memory'] == value['memory_swap'] == 2147483648
++                and value['network'] == c['network'], 'RESOURCE_ATTESTATION')
++        expected_mounts = [{'type': 'bind', 'source': str(Path(c['model_source']).resolve()), 'destination': '/models/ocr', 'rw': False},
++                           {'type': 'bind', 'source': str(control.resolve()), 'destination': '/control', 'rw': False},
++                           {'type': 'bind', 'source': str(evidence.resolve()), 'destination': '/evidence', 'rw': True}]
++        require(all(type(m['rw']) is bool for m in value['mounts']) and
++                sorted(value['mounts'], key=lambda x: x['destination']) == sorted(expected_mounts, key=lambda x: x['destination']),
++                'MOUNT_ATTESTATION')
++        require(value['status'] in {'created', 'running', 'paused', 'restarting', 'removing', 'exited', 'dead'}, 'INSPECT_TYPES')
++        for key in ['started_at', 'finished_at']:
++            require(type(value[key]) is str and re.fullmatch(r'[0-9T:.Z+\-]{20,40}', value[key]) is not None, 'INSPECT_TYPES')
++        return value
++    try:
++        # Parent publishes detached watchdog PID before this process can mutate.
++        ready_until = time.monotonic() + 15
++        while not (root / 'watchdog-owned.json').exists():
++            require(time.monotonic() < ready_until, 'WATCHDOG_UNPUBLISHED')
++            time.sleep(0.05)
++        receipt = read_published(root / 'watchdog-owned.json', 1024)
++        require(receipt == {'pid': os.getpid(), 'nonce': c['nonce']}, 'WATCHDOG_IDENTITY')
++        rc, raw = docker.call(['image', 'inspect', c['new_image_id'], '--format', '{"id":{{json .Id}},"os":{{json .Os}},"arch":{{json .Architecture}}}'])
++        image_facts = strict_json(raw)
++        require(rc == 0 and image_facts == {'id': c['new_image_id'], 'os': 'linux', 'arch': 'amd64'}, 'IMAGE_PLATFORM')
++        record(evidence / 'image-attestation.json', image_facts)
++        # Exact-name collision check, never prefix ownership discovery.
++        rc, raw = docker.call(['ps', '-a', '--filter', 'name=^/' + name + '$', '--format', '{{.ID}}'])
++        require(rc == 0 and not raw.strip(), 'CONTAINER_PREEXISTING_OR_UNKNOWN')
++        record(evidence / 'container-create-intent.json', {'name': name, 'nonce': c['nonce'], 'image': c['new_image_id']})
++        create_dispatched = True
++        create_error = None
++        try:
++            rc, raw = docker.call(create_args(c, control, evidence, name))
++        except Exception as exc:
++            create_error, rc, raw = error_code(exc), docker.last_exit, b''
++        # Outside the adapter try: publication failure must abort, never become
++        # a reconciliation retry or permit a subsequent start.
++        record(evidence / 'create-reply.json', {'operation': 'create', 'exit_code': rc,
++               'error_code': create_error, 'outcome': 'ACKNOWLEDGED' if create_error is None and rc == 0 else 'UNKNOWN'})
++        if create_error is not None or rc != 0:
++            value = attest(docker.inspect(name))
++        else:
++            try:
++                candidate = raw.decode('ascii').strip()
++                require(re.fullmatch('[0-9a-f]{64}', candidate) is not None, 'CREATE_ID_FORMAT')
++                value = attest(docker.inspect(candidate))
++            except Exception as inspect_error:
++                record(evidence / 'create-inspect-uncertain.json', {'operation': docker.last_operation,
++                       'exit_code': docker.last_exit, 'error_code': error_code(inspect_error), 'outcome': 'UNKNOWN'})
++                value = attest(docker.inspect(name))
++        require(value['status'] == 'created' and value['running'] is False
++                and re.fullmatch(r'0001-01-01T00:00:00(?:\.0+)?Z', value['started_at']) is not None
++                and re.fullmatch(r'0001-01-01T00:00:00(?:\.0+)?Z', value['finished_at']) is not None, 'NOT_NEVER_STARTED')
++        container_id = value['id']
++        record(evidence / 'container-confirmed.json', value)
++        record(evidence / 'start-intent.json', {'id': container_id})
++        start_error = None
++        try:
++            rc, unused = docker.call(['start', container_id])
++            start_exit = rc
++        except Exception as exc:
++            start_error, start_exit, rc = error_code(exc), docker.last_exit, None
++        record(evidence / 'start-reply.json', {'operation': 'start', 'exit_code': start_exit,
++               'error_code': start_error, 'outcome': 'ACKNOWLEDGED' if rc == 0 else 'UNKNOWN'})
++        # A missing start reply is reconciled with exact terminal/running state.
++        value = attest(docker.inspect(container_id))
++        require(rc == 0 or value['running'], 'START_UNCERTAIN')
++        while True:
++            deadline.remaining()  # A late phase marker cannot reset an expired cap.
++            for phase in ['productive', 'teardown']:
++                if (evidence / ('phase-' + phase + '.json')).exists() and phase not in deadline.visited:
++                    require(read_published(evidence / ('phase-' + phase + '.json'), 1024) == {'phase': phase},
++                            'PHASE_PUBLICATION')
++                    deadline.enter(phase)
++            value = attest(docker.inspect(container_id))
++            if not value['running']:
++                terminal = value
++                break
++            time.sleep(min(0.1, deadline.remaining()))
++        deadline.enter('evidence')
++        record(evidence / 'terminal.json', terminal)
++        result = read_published(evidence / 'result.json', 16384)
++        expected = {'tests': 1, 'failures': 0, 'errors': 0, 'skipped': 0,
++                    'profile_digest': DIGEST, 'status': 'PASS_SCOPED_REALRUNNER', 'pytest_exit': 0, 'launcher_exit': 0}
++        require(set(result) == set(expected) | {'facts'} and
++                json.dumps({k: result[k] for k in expected}, sort_keys=True) == json.dumps(expected, sort_keys=True)
++                and terminal['exit'] == 0, 'TEST_OR_CLEANUP_UNRESOLVED')
++        require(set(result['facts']) == {'database_identity', 'child_pid', 'child_exit', 'child_alive',
++                'receiver_alive', 'runner_quarantined', 'timings', 'ocr_worker_sha256', 'ocr_source_sha256',
++                'durable', 'pytest_phases'} and result['facts']['database_identity']['nonce'] == c['nonce'],
++                'TEST_OR_CLEANUP_UNRESOLVED')
++        record(evidence / 'remove-intent.json', {'id': container_id})
++        rc, unused = docker.call(['rm', container_id])
++        require(rc == 0, 'REMOVE_UNCERTAIN')
++        record(evidence / 'complete.json', {'status': 'PASS_SCOPED_REALRUNNER', 'removed_id': container_id})
++        return 0
++    except BaseException as original:
++        # Do not persist exception text or raw process output. No automatic DB SQL.
++        failure = {'error_code': error_code(original), 'phase': deadline.phase,
++                   'operation': docker.last_operation, 'exit_code': docker.last_exit,
++                   'outcome': 'UNCERTAIN', 'db_cleanup': 'NOT_ATTEMPTED_EXTERNALLY'}
++        try:
++            if deadline.phase != 'recovery':
++                deadline.enter('recovery')
++            record(evidence / 'recovery-intent.json', {'known_id': container_id, 'create_dispatched': create_dispatched,
++                                                       'original_failure': failure})
++            if container_id is not None:
++                value = attest(docker.inspect(container_id))
++                if value['running']:
++                    docker.call(['stop', '--time=10', container_id])
++                    value = attest(docker.inspect(container_id))
++                require(not value['running'], 'STOP_UNCONFIRMED')
++                record(evidence / 'recovery-terminal.json', value)
++            record(evidence / 'quarantined.json', {'status': 'UNRESOLVED_NO_AUTOMATIC_DB_OR_CONTAINER_REMOVAL',
++                                                 'known_id': container_id, 'intended_name': name,
++                                                 'original_failure': failure})
++        except BaseException as recovery_error:
++            # Missing recovery evidence is itself unresolved; no fallback deletion.
++            try:
++                record(evidence / 'recovery-unresolved.json', {'original_failure': failure,
++                       'recovery_error': error_code(recovery_error), 'known_id': container_id,
++                       'last_operation': docker.last_operation, 'last_exit': docker.last_exit,
++                       'cleanup': 'UNCONFIRMED'})
++            except BaseException:
++                pass
++        return 2
++
++
++def main():
++    parser = argparse.ArgumentParser()
++    for name in ['inputs', 'approval', 'architect', 'sources', 'models']:
++        parser.add_argument('--' + name, required=True)
++    parser.add_argument('--watchdog', action='store_true')
++    args = parser.parse_args()
++    c, blobs = verify_bundle(args)
++    if args.watchdog:
++        return watchdog(c)
++    root = Path(c['evidence_dir'])
++    root.mkdir(exist_ok=False)
++    sync_directory(root.parent)
++    (root / 'control').mkdir()
++    (root / 'evidence').mkdir()
++    sync_directory(root)
++    for name, raw in blobs.items():
++        with (root / 'control' / name).open('xb') as stream:
++            stream.write(raw)
++            stream.flush()
++            os.fsync(stream.fileno())
++    sync_directory(root / 'control')
++    record(root / 'evidence' / 'identities.json', {'nonce': c['nonce'],
++           'container': 'qa-realrunner17-' + c['nonce'], 'database': 'qa_backend_test_' + c['nonce'],
++           'server': c['db_server_id'], 'image': c['new_image_id']})
++    argv = [sys.executable, '-B', '-m', 'backend.tools.ocr_qualification_wrapper', '--watchdog',
++            '--inputs', str(root / 'control' / 'inputs.json'),
++            '--approval', str(root / 'control' / 'approval.json'),
++            '--architect', str(root / 'control' / 'architect.json'),
++            '--sources', str(root / 'control' / 'source-manifest.json'),
++            '--models', str(root / 'control' / 'model-manifest.json')]
++    env = {k: os.environ[k] for k in ['SystemRoot', 'WINDIR', 'PATH', 'POSTGRES_PASSWORD'] if k in os.environ}
++    env['PYTHONDONTWRITEBYTECODE'] = '1'
++    kwargs = {'creationflags': 0x8 | 0x200} if os.name == 'nt' else {'start_new_session': True}
++    process = subprocess.Popen(argv, stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL,
++                               stderr=subprocess.DEVNULL, env=env, **kwargs)
++    record(root / 'watchdog-owned.json', {'pid': process.pid, 'nonce': c['nonce']})
++    # Foreground loss cannot cancel ownership of this detached bounded supervisor.
++    # Host loss / forced supervisor death remain unresolved, never auto-cleaned.
++    return 0  # Dispatch only, not qualification PASS. Final evidence decides.
++
++
++if __name__ == '__main__':
++    try:
++        exit_code = main()
++    except BaseException:
++        exit_code = 2
++    sys.exit(exit_code)

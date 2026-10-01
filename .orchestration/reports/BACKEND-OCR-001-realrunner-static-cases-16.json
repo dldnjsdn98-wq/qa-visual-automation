@@ -1,0 +1,315 @@
+{
+  "schema_version": 1,
+  "artifact": "BACKEND-OCR-001-realrunner-static-cases-16",
+  "status": "PROPOSED_NOT_RUN",
+  "role": "Boole packaging/static-case sidecar; requested Terra/high actual model unverified",
+  "authority": {
+    "path": ".orchestration/handoffs/PHASE-3-realrunner-packet-prep-01.md",
+    "sha256": "86a3e4d5ba9dcbb6729856fd24ce847fe547e0d284837c2d162b7efd3a22b076",
+    "scope": "Preparation only; Architect02 disposition and independent review/PM runtime authorization pending."
+  },
+  "references": [
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-runtime-qualification-plan-15.md",
+      "sha256": "a2c5b99684e8864a02bfd83a193394367aaaada1a998759fb4fcd817e2051068",
+      "use": "Retained documentary constraints only; no old test regeneration or new source equivalence claim."
+    }
+  ],
+  "ownership": {
+    "only_new_write": ".orchestration/reports/BACKEND-OCR-001-realrunner-static-cases-16.json",
+    "parent_owns": [
+      "wrapper",
+      "input schema and exact outer argv",
+      "final packaging/hash manifest",
+      "final report and handoff"
+    ],
+    "wrapper_reviewed": false,
+    "future_packet_paths": "Not supplied/frozen; do not guess an allowlist or claim packet completeness."
+  },
+  "candidate": {
+    "image": "sha256:932ae646c7e8873083724512859bfa89ce0e3c3c7ee1093c6260788d76d66d51",
+    "node": "tests/backend/test_ocr_runtime_integration.py::test_real_runner_atomically_commits_ocr_and_verification_results",
+    "full_conftest": true,
+    "profile_id": "paddleocr-unified-medium-linux-x86_64-debian13-glibc2.41-cpython312-v1",
+    "profile_digest": "89d587ee744e52a53593eae177366efe9b72079d6c0eacecad91c0ec916221ed",
+    "memory_bytes": 2147483648,
+    "memory_plus_swap_bytes": 2147483648,
+    "productive_budget_seconds": 300,
+    "ancillary_deadlines": "UNSPECIFIED_BLOCKING_PARENT_DESIGN",
+    "source_inventory": "Current115 plus actual required fixture/test closure; no fresh hashing performed here."
+  },
+  "blockers": [
+    "Model source/manifest/access UNKNOWN; no model paths inspected.",
+    "Isolated DB/network/storage ownership and access UNKNOWN; no probes.",
+    "Secret provision and exact safe environment allowlist unresolved.",
+    "Finite startup/evidence/cleanup/outer deadlines require justified parent design.",
+    "Full-conftest destructive teardown ownership constraint and lost-reply/interruption recovery must be enforceable in reviewed packet.",
+    "Exact wrapper/schema/outer argv not provided to this sidecar; no implementation conformance verdict.",
+    "Final Architect02 disposition, independent packet review and separate PM runtime authorization pending."
+  ],
+  "reference_caveat": "Plan15 quotes capture14 manifest5c66f009..., whereas this thread's frozen package14 recorded ec8262ae... in review14. No historical re-read or drift inference in this lane; parent must resolve any reused exact manifest reference before final packet binding.",
+  "packaging_proposal": {
+    "status": "NOT_RUN_NOT_AUTHORIZED_FOR_PUBLICATION_HERE",
+    "schema": {
+      "schema_version": 1,
+      "files": "Sorted explicit allowlisted entries {path, bytes, sha256}; hash raw retained artifact bytes, no self hash inside this JSON."
+    },
+    "requirements": [
+      "Freeze exact named16 membership after independent review; no recursive scan or implicit wildcard promotion.",
+      "Include exact authority/review/wrapper/input/fixture identities only when supplied and authorized.",
+      "Document missing expected files, exclusions, redaction boundaries and source-vs-artifact hash scope.",
+      "Recheck membership and raw bytes before final publication; parent final/handoff/manifest excluded from sidecar snapshot.",
+      "Return this file's external SHA256; parent may include it in final manifest."
+    ]
+  },
+  "case_count": 29,
+  "cases": [
+    {
+      "id": "INPUT-01",
+      "category": "malformed input",
+      "status": "PROPOSED_NOT_RUN",
+      "stimulus": "Truncated JSON, invalid UTF-8, non-object root, duplicate keys at any nesting depth.",
+      "expected": "Reject before any resource operation; retain a redacted parser-stage outcome without echoing raw input.",
+      "method": "Future independent static review or authorized fake-only check; no invocation authorized by this file."
+    },
+    {
+      "id": "INPUT-02",
+      "category": "closed schema",
+      "status": "PROPOSED_NOT_RUN",
+      "stimulus": "Unknown fields, missing required fields, null/wrong types, boolean-as-integer, nonfinite numbers, empty values, oversized input.",
+      "expected": "Fail closed under a documented bounded schema; do not coerce, ignore extras or apply runtime defaults silently.",
+      "method": "Future independent static review or authorized fake-only check; no invocation authorized by this file."
+    },
+    {
+      "id": "INPUT-03",
+      "category": "path and output safety",
+      "status": "PROPOSED_NOT_RUN",
+      "stimulus": "Absolute/traversal evidence member, separator alias, symlink/reparse point, existing output or duplicate normalized identity.",
+      "expected": "Reject unsafe or ambiguous identities and existing outputs; never overwrite, follow links, normalize source bytes or retry a denied path.",
+      "method": "Future independent static review or authorized fake-only check; no invocation authorized by this file."
+    },
+    {
+      "id": "INPUT-04",
+      "category": "immutable bindings",
+      "status": "PROPOSED_NOT_RUN",
+      "stimulus": "Mutable image tag, changed source/profile digest, missing fixture closure, unexpected extra pin or archive member.",
+      "expected": "Reject before launch; bind immutable image932, current115 plus explicitly reviewed fixture/test closure and profile89d587. No reuse of old parentOOM hardpins.",
+      "method": "Future independent static review or authorized fake-only check; no invocation authorized by this file."
+    },
+    {
+      "id": "INPUT-05",
+      "category": "argv injection",
+      "status": "PROPOSED_NOT_RUN",
+      "stimulus": "Additional node, suite path, shell metacharacters, arbitrary Docker/pytest flags or environment-derived PYTEST_ADDOPTS/PYTHONPATH.",
+      "expected": "Construct a fixed argv array without shell interpolation; reject extra controls, inherited test selection or import-path overrides.",
+      "method": "Future independent static review or authorized fake-only check; no invocation authorized by this file."
+    },
+    {
+      "id": "NODE-01",
+      "category": "exact selection",
+      "status": "PROPOSED_NOT_RUN",
+      "stimulus": "Input proposes zero/two nodes, broad tests/backend or generic run_postgres_tests wrapper.",
+      "expected": "Only the exact real-runner integration node is admissible; no broad prefix, alternative node, collection or fallback run.",
+      "method": "Future independent static review or authorized fake-only check; no invocation authorized by this file."
+    },
+    {
+      "id": "NODE-02",
+      "category": "full conftest",
+      "status": "PROPOSED_NOT_RUN",
+      "stimulus": "--noconftest, fixture substitution, monkeypatch bypass, unreviewed conftest cut-off or disabled fixture loading.",
+      "expected": "Reject; full real fixture behavior must be statically accounted for, including database creation/migrations and DROP WITH FORCE.",
+      "method": "Future independent static review or authorized fake-only check; no invocation authorized by this file."
+    },
+    {
+      "id": "NODE-03",
+      "category": "JUnit accounting",
+      "status": "PROPOSED_NOT_RUN",
+      "stimulus": "JUnit root testsuite or testsuites; one testcase with declared count mismatch, extra leaf testcase, skip/error/failure, wrong node or missing/truncated XML.",
+      "expected": "Count actual testcase leaves including root-testsuite children; require exactly the selected case, one pass and no skips/errors/failures; mismatch or incomplete evidence prevents PASS.",
+      "method": "Future independent static review or authorized fake-only check; no invocation authorized by this file."
+    },
+    {
+      "id": "TIME-01",
+      "category": "deadline configuration",
+      "status": "PROPOSED_NOT_RUN",
+      "stimulus": "Missing, zero, negative, nonfinite or implausibly large startup/cleanup deadline; outer cap smaller than phase bounds.",
+      "expected": "Reject; require separately justified finite startup, productive300s, evidence retention and cleanup budgets and a finite outer bound. Numeric ancillary bounds remain parent-review inputs, not invented here.",
+      "method": "Future independent static review or authorized fake-only check; no invocation authorized by this file."
+    },
+    {
+      "id": "TIME-02",
+      "category": "budget consumption",
+      "status": "PROPOSED_NOT_RUN",
+      "stimulus": "Fake monotonic clock advances during setup, CLI invocation, DB creation, source verification or log collection.",
+      "expected": "Every blocking operation receives finite remaining phase/outer time; no retry resets a deadline or extends productive300s. Reserve a bounded recovery/evidence phase.",
+      "method": "Future independent static review or authorized fake-only check; no invocation authorized by this file."
+    },
+    {
+      "id": "TIME-03",
+      "category": "productive timeout",
+      "status": "PROPOSED_NOT_RUN",
+      "stimulus": "Runner still active at productive deadline; wait/log/inspect response also hangs.",
+      "expected": "Record timeout distinctly from product assertion, child death or cleanup success; use only separately approved bounded exact-owned recovery and preserve terminal uncertainty.",
+      "method": "Future independent static review or authorized fake-only check; no invocation authorized by this file."
+    },
+    {
+      "id": "LIFE-01",
+      "category": "identity publication",
+      "status": "PROPOSED_NOT_RUN",
+      "stimulus": "Interruption before/after reservation record write, or failure to durably publish nonce/container/DB/storage/evidence identity.",
+      "expected": "No mutating operation before its identity record is established; record durability limitations. Existing collisions abort; no shared resource adoption.",
+      "method": "Future independent static review or authorized fake-only check; no invocation authorized by this file."
+    },
+    {
+      "id": "LIFE-02",
+      "category": "create lost reply",
+      "status": "PROPOSED_NOT_RUN",
+      "stimulus": "Create may succeed but returns timeout/disconnection or truncated container ID.",
+      "expected": "Mark launch/creation uncertain; never retry create automatically, start an unverified object or clean by name alone. Recovery requires reviewed bounded exact ownership evidence or remains unresolved.",
+      "method": "Future independent static review or authorized fake-only check; no invocation authorized by this file."
+    },
+    {
+      "id": "LIFE-03",
+      "category": "ownership disagreement",
+      "status": "PROPOSED_NOT_RUN",
+      "stimulus": "Name/nonce/label/image/fullID/resource tuple mismatches or discovery yields multiple objects.",
+      "expected": "Abort before start or cleanup; preserve mismatch and unresolved residual. No prefix matching, broad discovery, force removal or optimistic ownership claim.",
+      "method": "Future independent static review or authorized fake-only check; no invocation authorized by this file."
+    },
+    {
+      "id": "LIFE-04",
+      "category": "interrupted lifecycle",
+      "status": "PROPOSED_NOT_RUN",
+      "stimulus": "Fake interruption before create, during create/start, after start, during wait, evidence retention or cleanup.",
+      "expected": "Each transition retains last verified state and uncertainty; bounded approved recovery only. No unconditional finally-rm on a possibly unowned object.",
+      "method": "Future independent static review or authorized fake-only check; no invocation authorized by this file."
+    },
+    {
+      "id": "LIFE-05",
+      "category": "DB creation lost reply",
+      "status": "PROPOSED_NOT_RUN",
+      "stimulus": "Disposable database creation acknowledgement is lost after possible success; migration interrupted.",
+      "expected": "Keep DB identity/ownership unresolved until exact separately authorized reconciliation. No blind recreate, shared database reset or DROP merely because a name has an expected prefix.",
+      "method": "Future independent static review or authorized fake-only check; no invocation authorized by this file."
+    },
+    {
+      "id": "LIFE-06",
+      "category": "fixture destructive teardown",
+      "status": "PROPOSED_NOT_RUN",
+      "stimulus": "DROP WITH FORCE would target a preexisting, shared, default, wrong-owner or ambiguously created database.",
+      "expected": "Do not execute or approve fixture teardown unless positively identified newly owned disposable DB matches reserved identity and explicit future authorization. Unenforceable fixture constraint is an execution blocker.",
+      "method": "Future independent static review or authorized fake-only check; no invocation authorized by this file."
+    },
+    {
+      "id": "LIFE-07",
+      "category": "terminal retention ordering",
+      "status": "PROPOSED_NOT_RUN",
+      "stimulus": "JUnit/log/terminal publication fails, is partial or times out before removal.",
+      "expected": "Retain available bounded/redacted evidence and failure status before any authorized cleanup decision; missing terminal/test evidence cannot become PASS. Do not delete the only evidence through unconditional removal.",
+      "method": "Future independent static review or authorized fake-only check; no invocation authorized by this file."
+    },
+    {
+      "id": "LIFE-08",
+      "category": "cleanup acknowledgement lost",
+      "status": "PROPOSED_NOT_RUN",
+      "stimulus": "Exact rm/drop reply lost, timeout or nonzero; log says cleanup requested but no positive completion evidence.",
+      "expected": "Distinguish requested, confirmed and unknown cleanup per resource. No inferred absence, force/retry loop, extra query or silent success; unresolved residual is reported for PM decision.",
+      "method": "Future independent static review or authorized fake-only check; no invocation authorized by this file."
+    },
+    {
+      "id": "LIFE-09",
+      "category": "storage cleanup",
+      "status": "PROPOSED_NOT_RUN",
+      "stimulus": "Storage path reused, contains foreign ownership marker, escapes reserved root or resolved target is uncertain.",
+      "expected": "No recursive cleanup outside exact positively owned disposable root; preserve mismatched/unknown contents and report residual. No user data deletion.",
+      "method": "Future independent static review or authorized fake-only check; no invocation authorized by this file."
+    },
+    {
+      "id": "SECRET-01",
+      "category": "environment allowlist",
+      "status": "PROPOSED_NOT_RUN",
+      "stimulus": "Unknown inherited variable, plaintext secret in CLI option/DSN, Docker argv/log or exception.",
+      "expected": "Closed reviewed environment allowlist, no implicit host inheritance; sensitive values never enter argv, packet, manifest, logs or exception summaries. Record approved credential reference/availability, not secret value.",
+      "method": "Future independent static review or authorized fake-only check; no invocation authorized by this file."
+    },
+    {
+      "id": "SECRET-02",
+      "category": "redaction coverage",
+      "status": "PROPOSED_NOT_RUN",
+      "stimulus": "Static synthetic token appears in nested JSON, stderr, escaped DSN, URI query, traceback or invalid-input diagnostic.",
+      "expected": "Propose checks across all publication surfaces, including partial failures; redact before persistence, bound output and retain omission markers. Never read real credentials or hash a secret as an identifier.",
+      "method": "Future independent static review or authorized fake-only check; no invocation authorized by this file."
+    },
+    {
+      "id": "SECRET-03",
+      "category": "redaction integrity",
+      "status": "PROPOSED_NOT_RUN",
+      "stimulus": "Artifact is redacted after its hash is computed or a sensitive raw artifact is about to be preserved.",
+      "expected": "Define the retained sanitized bytes before hashing; distinguish emitted/sanitized artifact from unavailable raw stream. Do not mutate already-frozen evidence or claim byte-complete raw retention when redacted.",
+      "method": "Future independent static review or authorized fake-only check; no invocation authorized by this file."
+    },
+    {
+      "id": "SCOPE-01",
+      "category": "resource contract",
+      "status": "PROPOSED_NOT_RUN",
+      "stimulus": "Memory other than2GiB, memory+swap other than2GiB, mutable image, writable model mount or uncontrolled network.",
+      "expected": "Reject; exact limits, RO preexisting model source and separately approved isolated PostgreSQL/storage networking required. Do not probe model/DB paths to fill missing inputs.",
+      "method": "Future independent static review or authorized fake-only check; no invocation authorized by this file."
+    },
+    {
+      "id": "SCOPE-02",
+      "category": "unknown prerequisites",
+      "status": "PROPOSED_NOT_RUN",
+      "stimulus": "Model manifest/access, DB authority, credential mechanism, endpoint/network or fixture ownership enforcement unavailable.",
+      "expected": "Record concrete UNKNOWN blocker and keep runtime HOLD; no download, model copy, config relocation, permission/credential probe or guessed default.",
+      "method": "Future independent static review or authorized fake-only check; no invocation authorized by this file."
+    },
+    {
+      "id": "VERDICT-01",
+      "category": "exit semantics",
+      "status": "PROPOSED_NOT_RUN",
+      "stimulus": "Outer/tool/container/test/child exits differ, command fails or OOMKilled=true without selected JUnit success.",
+      "expected": "Preserve all layers separately; command failure is not product-test failure, OOM flag is not observer death, no missing JUnit PASS. Runtime UNVERIFIED/NO_EXPECTATIONS remains test-only.",
+      "method": "Future independent static review or authorized fake-only check; no invocation authorized by this file."
+    },
+    {
+      "id": "VERDICT-02",
+      "category": "scope promotion",
+      "status": "PROPOSED_NOT_RUN",
+      "stimulus": "One real-runner completion claimed as300s exhaustion,2GiB stress, production admission, Korean/Windows/Web/allAC, or08 import-only improvement.",
+      "expected": "Reject unsupported promotion; preserve historical279/14/service/fencing/parentOOM limits and changed-base caveat.",
+      "method": "Future independent static review or authorized fake-only check; no invocation authorized by this file."
+    },
+    {
+      "id": "PACK-01",
+      "category": "future packet membership",
+      "status": "PROPOSED_NOT_RUN",
+      "stimulus": "Parent final/handoff/manifests, own output, recursive scratch, unapproved files or missing reviewed wrapper/input schema included in future manifest.",
+      "expected": "Use a separately frozen exact path allowlist and direct-file scope only; parent owns final packet manifest. Current ownership permits only this JSON, not another package artifact.",
+      "method": "Future independent static review or authorized fake-only check; no invocation authorized by this file."
+    },
+    {
+      "id": "PACK-02",
+      "category": "future byte freeze",
+      "status": "PROPOSED_NOT_RUN",
+      "stimulus": "File changes between first/second read, hash binding mismatch, duplicate path, symlink or denied read.",
+      "expected": "Fail closed with explicit issue; raw size/SHA256 records refer to exact retained bytes. No normalization, source repair, write retry or historical broad scan.",
+      "method": "Future independent static review or authorized fake-only check; no invocation authorized by this file."
+    }
+  ],
+  "performed": [
+    "Read PM prep authority and retained plan15 only.",
+    "Listed only narrowly named direct report/handoff entries; no recursive scan.",
+    "Hashed two documentary inputs and checked own output absence.",
+    "Authored this JSON proposal."
+  ],
+  "not_performed": [
+    "Wrapper/product/test imports or execution",
+    "pytest/collection/native/Docker/build",
+    "DB/model path inspection or credential/permission probes",
+    "ACL/security/product/source edits",
+    "Old test regeneration",
+    "Fake-case execution"
+  ],
+  "qualification": "All cases PROPOSED_NOT_RUN; no PASS verdict, runtime authorization, cleanup claim or acceptance promotion."
+}

@@ -1,0 +1,38 @@
+{
+  "junit_actual_counts": {
+    "primary": {
+      "tests": 24,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "reexport": {
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "oracle": {
+      "tests": 12,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "collection": {
+      "tests": 0,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  },
+  "runtime_passed": 37,
+  "primary_deselected": 1,
+  "collection_items": 1,
+  "collection_executed": 0,
+  "guarded_db_connect_calls": 0,
+  "source4_raw_lf_unchanged": true,
+  "unaffected_baseline_files": 114,
+  "frozen11_artifacts_unchanged": 16,
+  "native_build_tests": "NOT_RUN",
+  "scope": "saved evidence XML/hash read only; no reruns"
+}

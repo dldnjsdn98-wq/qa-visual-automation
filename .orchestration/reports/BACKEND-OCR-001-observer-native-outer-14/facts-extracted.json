@@ -1,0 +1,168 @@
+{
+  "attempted": true,
+  "baseline_bytes": 335544320,
+  "baseline_ready_snapshot": {
+    "atomic": false,
+    "cgroup": {
+      "memory.current": 401285120,
+      "memory.events": {
+        "high": 0,
+        "low": 0,
+        "max": 0,
+        "oom": 0,
+        "oom_group_kill": 0,
+        "oom_kill": 0
+      },
+      "memory.max": 536870912,
+      "memory.stat": {
+        "anon": 366628864,
+        "file": 29974528,
+        "file_mapped": 8957952,
+        "kernel": 3678208,
+        "pagetables": 864256,
+        "shmem": 4096,
+        "slab": 2736984,
+        "sock": 0
+      },
+      "memory.swap.max": 0
+    },
+    "errors": {},
+    "finished_ns": 5257036024,
+    "phase": "baseline_ready",
+    "processes": {
+      "child": {
+        "RssAnon_bytes": 339841024,
+        "RssFile_bytes": 6303744,
+        "RssShmem_bytes": 0,
+        "VmRSS_bytes": 346144768,
+        "pgrp": 7,
+        "pid": 7,
+        "ppid": 1,
+        "start_ticks": 499
+      },
+      "observer": {
+        "RssAnon_bytes": 26787840,
+        "RssFile_bytes": 8929280,
+        "RssShmem_bytes": 0,
+        "VmRSS_bytes": 35717120,
+        "pgrp": 1,
+        "pid": 1,
+        "ppid": 0,
+        "start_ticks": 450
+      }
+    },
+    "started_ns": 5256802310
+  },
+  "baseline_rss_anon_bytes": 339841024,
+  "cgroup_inode": 454,
+  "cgroup_membership": "0::/\n",
+  "child_pid": 7,
+  "elapsed_upper_ns": 191809373,
+  "events_after": {
+    "high": 0,
+    "low": 0,
+    "max": 288,
+    "oom": 2,
+    "oom_group_kill": 0,
+    "oom_kill": 1
+  },
+  "events_before_gate": {
+    "high": 0,
+    "low": 0,
+    "max": 0,
+    "oom": 0,
+    "oom_group_kill": 0,
+    "oom_kill": 0
+  },
+  "events_before_setup": {
+    "high": 0,
+    "low": 0,
+    "max": 0,
+    "oom": 0,
+    "oom_group_kill": 0,
+    "oom_kill": 0
+  },
+  "events_delta": {
+    "high": 0,
+    "low": 0,
+    "max": 288,
+    "oom": 2,
+    "oom_group_kill": 0,
+    "oom_kill": 1
+  },
+  "exit_code": -9,
+  "headroom_before_gate": 135585792,
+  "identity": {
+    "pgrp": 7,
+    "pid": 7,
+    "ppid": 1,
+    "start_ticks": 499
+  },
+  "identity_valid": true,
+  "increment_bytes": 234881024,
+  "memory_current_before_gate": 401285120,
+  "memory_limit_bytes": 536870912,
+  "messages": [
+    {
+      "increment": 234881024,
+      "kind": "ready",
+      "nonce": "4b846e180c984d94a9bcb34fe4a60927",
+      "pid": 7,
+      "touched": 335544320
+    },
+    {
+      "kind": "attempt",
+      "nonce": "4b846e180c984d94a9bcb34fe4a60927",
+      "pid": 7,
+      "requested": 234881024
+    }
+  ],
+  "observer_pid": 1,
+  "observer_snapshot": {
+    "atomic": false,
+    "cgroup": {
+      "memory.current": 60526592,
+      "memory.events": {
+        "high": 0,
+        "low": 0,
+        "max": 0,
+        "oom": 0,
+        "oom_group_kill": 0,
+        "oom_kill": 0
+      },
+      "memory.max": 536870912,
+      "memory.stat": {
+        "anon": 26787840,
+        "file": 29966336,
+        "file_mapped": 8921088,
+        "kernel": 2822144,
+        "pagetables": 131072,
+        "shmem": 0,
+        "slab": 2639824,
+        "sock": 0
+      },
+      "memory.swap.max": 0
+    },
+    "errors": {},
+    "finished_ns": 4994072377,
+    "phase": "observer_only",
+    "processes": {
+      "child": null,
+      "observer": {
+        "RssAnon_bytes": 26787840,
+        "RssFile_bytes": 8929280,
+        "RssShmem_bytes": 0,
+        "VmRSS_bytes": 35717120,
+        "pgrp": 1,
+        "pid": 1,
+        "ppid": 0,
+        "start_ticks": 450
+      }
+    },
+    "started_ns": 4993783103
+  },
+  "outcome": "exit",
+  "receiver": "synchronous nonblocking pipe; no receiver thread",
+  "t0_ns": 5257215837,
+  "t1_ns": 5449025210
+}

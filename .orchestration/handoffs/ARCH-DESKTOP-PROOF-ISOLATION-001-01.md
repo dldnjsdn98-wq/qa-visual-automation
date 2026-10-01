@@ -1,0 +1,26 @@
+# PM01 bounded alternative proof-isolation design
+
+2026-09-30 KST. New scoped ARCH-DESKTOP-PROOF-ISOLATION-001 /02 existing Architect chat. Root C:/Dev/qa-visual-automation. Accepted desktop-local-contract-r3 and desktop product requirements remain unchanged. This is read-only proposal work for the isolated StageB fixture,not reopening accepted design or permitting copy/build.
+
+## Exact input and independent parallel work
+
+Read saved04 PLAN-DESKTOP-DEPENDENCY-COPY-001-04.md17107a2cf82402cc1bb662aa9482cf2281dd3b084f8893432e8266db1f4505af and handoffc084f0abe08a5c4973f9f252080f9ad739c37e4a15b97b6db0d4474bdf6160b1;manifest62af2ef98e8dc800250891fdd1662e30f5aca994a4c51bcc88c1b953c1dca976 pins16 saved evidence artifacts. PM matched all. Reuse saved graph/files/lock-binding/projection/summary JSON;do not rerun collector/hash full dependency tree or execute package code.08 separately reviews the rejected nested candidate/evidence;02 handles a different question and does not issue an independent verdict for04.
+
+Candidate nesting split21 shared instances and has at least4 overlong paths;React n008 is not the split blocker. Shared n013 illustrates the problem. General valid link-free placement remains UNKNOWN. Current compiler/copy gate is still blocked and10's no-link/no-shared-write constraint remains in force pending future reviewed PM disposition.
+
+## Reviewable alternative proposal, not adoption
+
+Determine the smallest feasible fixture design that preserves exact source resolution/module sharing and keeps all executable dependencies/writes physically isolated from original/global/user-data roots. Consider a truly link-free single-placement alternative if its complete invariant can be established from the graph. Also evaluate,as an explicitly UNADOPTED change to the PM fixture constraint,a one-to-one physical clone of the virtual-store instances with only bounded aliases whose canonical targets are INSIDE THE NEW CLONE. This is not permission to create junctions/symlinks/hardlinks or use original shared dependencies now. Byte-copy payloads remain nlink1 and unique file IDs;no source-target alias/global NODE_PATH/loader shim/version substitution or install is proposed as an automatic fallback.
+
+Produce one concrete recommendation or NO-GO/UNKNOWN,with:
+1. Exact source-node -> clone-node mapping,shared/distinct identity and peer/optional/negative-edge preservation. Use saved graph as data;avoid implicit hoisting or changed package semantics. Explain how relative/subpath/conditional/native asset lookups and existing wrappers are treated and what remains unproved.
+2. If clone-internal aliases are recommended,state exact previously imposed constraint change and why it preserves zero original-tree/shared writes. Specify allowed path/reparse types,target confinement,root and graph/case identity,cycle/escape rejection,handle/race/path-revalidation checks,clone file identity/nlink rules and no outside targets. Unsupported host capability remains a gate;no ACL/security/long-path setting change or permission bypass.
+3. One prospective workspace-contained short unique layout with concrete worst-path arithmetic using actual suffix length,not optimistic symbolic<uuid>. Preserve finite budgets/partial journals;no actual directory/copy/link/temporary lock/config operation. Path length policy adjustment,if proposed,must be explicit and justified without changing OS settings.
+4. Exact pre-execution materializer/verifier obligations,tools already available versus NOT_IMPLEMENTED,phase boundaries and source/cache/temp/child-write confinement. No native helper/install/runtime acquisition assumption. No candidate code import/Node execution to claim full resolver qualification.
+5. Difference between proof-only pnpm snapshot3ead58a3/content graph and mismatched product npm-lock;future proof claims must disclose actual pin/limits. Accepted r3/Phase1/2/desktop/P3 criteria remain unchanged and NOT_RUN where applicable.
+
+Own NEW .orchestration/reports/ARCH-DESKTOP-PROOF-ISOLATION-001-02.md and paired .orchestration/handoffs/ARCH-DESKTOP-PROOF-ISOLATION-001-02.md only. Saved evidence reads/static JSON arithmetic allowed;no new graph collector,broad store/cache/profile traversal,source/config/runtime/tool installs/copy/link creation/build/test/native/security/Git/data operations. Record exact input/output hashes,actual static commands/results vs NOT_RUN and unresolved qualification. Send final PM;do not activate04/08 yourself.
+
+Difficulty high,gpt-6.1-sol/high,actual unverified:package identity/confinement and uncertain filesystem capability;this is an engineering isolation decision,not a model/permission failure. Own agents may handle disjoint saved-graph/layout bound and adversarial alias-confinement slices without duplicate collection or new user-owned chats. No re-audit of accepted001/002 or old core20/native holds.
+
+Next:02 exact recommendation ->PM compare with current08 blocked-plan disposition ->independent review of the alternative/current constraint delta ->PM decide whether to amend fixture-only conditions and name any materializer scope. Current plan and safe gates are not silently relaxed;no copy/compiler approved until those steps are concrete and satisfied.

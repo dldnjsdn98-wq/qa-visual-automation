@@ -1,0 +1,1503 @@
+--- frozen17/wrapper.py
++++ proposal18/wrapper.py
+@@ -15,6 +15,55 @@
+ import time
+ from backend.tools.ocr_qualification_core import Deadline, GateError, require, parse_inputs, DIGEST, PROFILE
+ 
++from backend.tools.ocr_publication_session import require_live_session, canonical
++
++_publication = None
++
++
++def publication():
++    return require_live_session(_publication)
++
++
++def logical(path):
++    # Only a logical leaf is passed to the qualified catalog; never a disk scan.
++    return Path(path).name
++
++
++def verify_publication(c, blobs, session):
++    raw = blobs['publication.json']
++    p = strict_json(raw)
++    keys = {'schema_version', 'capability', 'run', 'controller', 'adapter_sha256',
++            'bridge_identity', 'ipc_identity', 'qualification_sha256',
++            'bootstrap_sha256', 'executor_sha256', 'endpoints', 'anchor'}
++    require(type(p) is dict and set(p) == keys and type(p['schema_version']) is int
++            and p['schema_version'] == 18 and p['capability'] == 'PROCESS_INTERRUPTION', 'PUBLICATION_CONFIG')
++    require(p['run'] == c['nonce'] and type(p['controller']) is str
++            and re.fullmatch('[a-zA-Z0-9_-]{1,96}', p['controller']), 'PUBLICATION_IDENTITY')
++    for key in ['adapter_sha256', 'qualification_sha256', 'bootstrap_sha256', 'executor_sha256']:
++        require(type(p[key]) is str and re.fullmatch('[0-9a-f]{64}', p[key]), 'PUBLICATION_UNKNOWN')
++    require(all(type(p[k]) is str and 0 < len(p[k]) <= 512 for k in ['bridge_identity', 'ipc_identity']), 'PUBLICATION_UNKNOWN')
++    require(type(p['endpoints']) is list and len(p['endpoints']) == 2, 'PUBLICATION_ENDPOINTS')
++    for e in p['endpoints']:
++        require(type(e) is dict and set(e) == {'name', 'backend', 'store_identity', 'volume_identity', 'rights_identity'}
++                and all(type(v) is str and 0 < len(v) <= 512 for v in e.values()), 'PUBLICATION_ENDPOINTS')
++    require({e['backend'] for e in p['endpoints']} == {'windows', 'linux'}
++            and len({e['name'] for e in p['endpoints']}) == 2, 'PUBLICATION_ENDPOINTS')
++    require(type(p['anchor']) is dict and set(p['anchor']) == {'name', 'sha256'}
++            and type(p['anchor']['name']) is str and re.fullmatch('[a-zA-Z0-9_-]{1,96}', p['anchor']['name'])
++            and type(p['anchor']['sha256']) is str and re.fullmatch('[0-9a-f]{64}', p['anchor']['sha256']), 'PUBLICATION_ANCHOR')
++    paths = {'backend/tools/ocr_publication_' + name + '.py' for name in ['policy', 'io', 'session']}
++    entries = [e for e in strict_json(blobs['source-manifest.json']) if e['path'] in paths]
++    require(len(entries) == 3 and {e['path'] for e in entries} == paths, 'PUBLICATION_SOURCES')
++    require(hashlib.sha256(canonical(sorted(entries, key=lambda e: e['path']))).hexdigest() == p['adapter_sha256'], 'PUBLICATION_ADAPTER')
++    binding = {k: p[k] for k in ['run', 'controller', 'adapter_sha256', 'bridge_identity',
++                               'ipc_identity', 'qualification_sha256', 'capability']}
++    binding['approval_sha256'] = c['approval_sha256']
++    require(session.binding == binding, 'PUBLICATION_BINDING')
++    require(session.config == p, 'PUBLICATION_CONFIG_BINDING')
++    require_live_session(session)  # Launcher bound/qualified config exactly once.
++    return p
++
++
+ SAFE_CODES = {'INPUT_FILE_SIZE', 'RECORD_SIZE', 'DUPLICATE_DOCUMENT_KEY', 'DOCUMENT_DIGEST',
+     'APPROVAL_SCOPE', 'ARCHITECT_SCOPE', 'SECRET_MISSING', 'DOCKER_BINARY', 'MODEL_MOUNT',
+     'FRESH_EVIDENCE', 'MOUNT_OVERLAP', 'CONTROL_TIMEOUT_UNCERTAIN', 'CONTROL_OUTPUT_UNCERTAIN',
+@@ -47,28 +96,7 @@
+ 
+ 
+ def record(path, data):
+-    path = Path(path)
+-    raw = json.dumps(data, sort_keys=True).encode('utf-8')
+-    require(len(raw) <= 32768, 'RECORD_SIZE')
+-    temporary = path.with_name('.' + path.name + '.pending-' + str(os.getpid()))
+-    with temporary.open('xb') as stream:
+-        stream.write(raw)
+-        stream.flush()
+-        os.fsync(stream.fileno())
+-    os.link(temporary, path)  # Atomic visibility; fails if final already exists.
+-    sync_directory(path.parent)
+-    temporary.unlink()  # Only this exclusive-created temporary link.
+-    sync_directory(path.parent)
+-
+-
+-def sync_directory(path):
+-    # No unsupported Windows directory-open workaround or best-effort claim.
+-    require(os.name == 'posix' and hasattr(os, 'O_DIRECTORY'), 'DIRECTORY_DURABILITY_UNSUPPORTED')
+-    handle = os.open(path, os.O_RDONLY | os.O_DIRECTORY)
+-    try:
+-        os.fsync(handle)
+-    finally:
+-        os.close(handle)
++    return publication().publish(logical(path), data)
+ 
+ 
+ def strict_json(raw):
+@@ -82,11 +110,7 @@
+ 
+ 
+ def read_published(path, limit):
+-    raw = read_bytes(path, limit)
+-    # Producer's link may become visible before its fsync returns. Consumer
+-    # independently completes the directory barrier before authorizing action.
+-    sync_directory(Path(path).parent)
+-    return strict_json(raw)
++    return publication().consume(logical(path), limit)
+ 
+ 
+ def verify_bundle(args):
+@@ -101,6 +125,7 @@
+         blob = read_bytes(getattr(args, arg), limit)
+         require(hashlib.sha256(blob).hexdigest() == c[key], 'DOCUMENT_DIGEST')
+         blobs[filename] = blob
++    blobs['publication.json'] = read_bytes(args.publication, 16384)
+     approval = strict_json(blobs['approval.json'])
+     # The hash is supplied only by a separate PM gate; fields cannot self-approve.
+     expected = {'schema_version': 1, 'authorized': True, 'nonce': c['nonce'],
+@@ -111,6 +136,7 @@
+                 'evidence_dir': c['evidence_dir'], 'dedicated_server_exclusive': True,
+                 'db_only_egress_attested': True, 'raw_output_policy': 'DISCARD',
+                 'disposable_database_force_drop_authorized': True}
++    expected['publication_config_sha256'] = hashlib.sha256(blobs['publication.json']).hexdigest()
+     binding = {k: v for k, v in c.items() if k != 'approval_sha256'}
+     expected['input_binding_sha256'] = hashlib.sha256(json.dumps(binding, sort_keys=True).encode()).hexdigest()
+     require(json.dumps(approval, sort_keys=True) == json.dumps(expected, sort_keys=True), 'APPROVAL_SCOPE')
+@@ -119,15 +145,14 @@
+                          'profile_id': PROFILE, 'profile_digest': DIGEST,
+                          'production_authority': False}
+     require(json.dumps(architect, sort_keys=True) == json.dumps(expected_architect, sort_keys=True), 'ARCHITECT_SCOPE')
+-    # Until a separate Windows durable-publication adapter is reviewed, stop
+-    # BEFORE root creation/watchdog/Docker rather than weaken crash durability.
+-    require(os.name == 'posix' and hasattr(os, 'O_DIRECTORY'), 'DIRECTORY_DURABILITY_UNSUPPORTED')
++    verify_publication(c, blobs, publication())
++    publication().prepare_store(blobs)
+     require(bool(os.environ.get('POSTGRES_PASSWORD')), 'SECRET_MISSING')
+     require(Path(c['docker_executable']).is_file(), 'DOCKER_BINARY')
+     model = Path(c['model_source'])
+     root = Path(c['evidence_dir'])
+     require(model.is_dir() and not model.is_symlink(), 'MODEL_MOUNT')
+-    require(not root.exists() if not args.watchdog else root.is_dir(), 'FRESH_EVIDENCE')
++    require(root.is_dir(), 'PREPARED_EVIDENCE')  # Positive preparation proof was checked above.
+     require(not root.is_symlink() and not root.resolve().is_relative_to(model.resolve())
+             and not model.resolve().is_relative_to(root.resolve()), 'MOUNT_OVERLAP')
+     return c, blobs
+@@ -144,13 +169,32 @@
+         self.env['POSTGRES_PASSWORD'] = os.environ['POSTGRES_PASSWORD']
+ 
+     def call(self, argv):
++        session = publication()
++        try:
++            result = self._call(argv)
++            if argv[0] in {'create', 'start', 'stop', 'rm'}:
++                require(result[0] == 0, 'CONTROL_OUTCOME_UNCERTAIN')
++            return result
++        except BaseException:
++            session.revoke('DOCKER_OUTCOME_UNCERTAIN')
++            raise
++
++    def _call(self, argv):
+         self.last_operation = argv[0] if argv[0] in {'create', 'start', 'inspect', 'ps', 'image', 'stop', 'rm'} else 'UNKNOWN'
+         self.last_exit = None
+         timeout = self.deadline.control_timeout()
+         until = time.monotonic() + timeout
+         # Bounded in-memory stdout; stderr is discarded, never retained verbatim.
+-        child = subprocess.Popen(self.base + argv, stdout=subprocess.PIPE,
+-                                 stderr=subprocess.DEVNULL, env=self.env)
++        command = self.base + argv
++        def spawn():
++            return subprocess.Popen(command, stdout=subprocess.PIPE,
++                                    stderr=subprocess.DEVNULL, env=self.env)
++        if argv[0] in {'create', 'start', 'stop', 'rm'}:
++            # Executor admission is at Popen, after argv/deadline preparation.
++            # Exact argv contains the secret VARIABLE name only, never its value.
++            child = publication().dispatch('docker_' + argv[0], {'argv': argv}, spawn)
++        else:
++            child = spawn()
+         buf, overflow = bytearray(), threading.Event()
+         def read():
+             while True:
+@@ -221,7 +265,7 @@
+     deadline = Deadline(time.monotonic)
+     deadline.enter('setup')
+     docker = Docker(c, deadline)
+-    name = 'qa-realrunner17-' + c['nonce']
++    name = 'qa-realrunner18-' + c['nonce']
+     container_id = None
+     terminal = None
+     create_dispatched = False
+@@ -246,13 +290,7 @@
+             require(type(value[key]) is str and re.fullmatch(r'[0-9T:.Z+\-]{20,40}', value[key]) is not None, 'INSPECT_TYPES')
+         return value
+     try:
+-        # Parent publishes detached watchdog PID before this process can mutate.
+-        ready_until = time.monotonic() + 15
+-        while not (root / 'watchdog-owned.json').exists():
+-            require(time.monotonic() < ready_until, 'WATCHDOG_UNPUBLISHED')
+-            time.sleep(0.05)
+-        receipt = read_published(root / 'watchdog-owned.json', 1024)
+-        require(receipt == {'pid': os.getpid(), 'nonce': c['nonce']}, 'WATCHDOG_IDENTITY')
++        require(publication().owner == (os.getpid(), c['nonce']), 'WATCHDOG_IDENTITY')
+         rc, raw = docker.call(['image', 'inspect', c['new_image_id'], '--format', '{"id":{{json .Id}},"os":{{json .Os}},"arch":{{json .Architecture}}}'])
+         image_facts = strict_json(raw)
+         require(rc == 0 and image_facts == {'id': c['new_image_id'], 'os': 'linux', 'arch': 'amd64'}, 'IMAGE_PLATFORM')
+@@ -302,7 +340,7 @@
+         while True:
+             deadline.remaining()  # A late phase marker cannot reset an expired cap.
+             for phase in ['productive', 'teardown']:
+-                if (evidence / ('phase-' + phase + '.json')).exists() and phase not in deadline.visited:
++                if ('phase-' + phase + '.json') in publication().names(prefix='phase-', suffix='.json') and phase not in deadline.visited:
+                     require(read_published(evidence / ('phase-' + phase + '.json'), 1024) == {'phase': phase},
+                             'PHASE_PUBLICATION')
+                     deadline.enter(phase)
+@@ -329,6 +367,8 @@
+         record(evidence / 'complete.json', {'status': 'PASS_SCOPED_REALRUNNER', 'removed_id': container_id})
+         return 0
+     except BaseException as original:
++        publication_session = _publication
++        publication_session.revoke('WATCHDOG_QUARANTINED')
+         # Do not persist exception text or raw process output. No automatic DB SQL.
+         failure = {'error_code': error_code(original), 'phase': deadline.phase,
+                    'operation': docker.last_operation, 'exit_code': docker.last_exit,
+@@ -360,45 +400,19 @@
+         return 2
+ 
+ 
+-def main():
++def main(live_session=None):
++    global _publication
++    # Only the separately qualified detached supervisor launcher may inject this
++    # owner session. CLI/JSON cannot create it. No disk-resume or fallback launch.
++    _publication = require_live_session(live_session)
+     parser = argparse.ArgumentParser()
+-    for name in ['inputs', 'approval', 'architect', 'sources', 'models']:
++    for name in ['inputs', 'approval', 'architect', 'sources', 'models', 'publication']:
+         parser.add_argument('--' + name, required=True)
+-    parser.add_argument('--watchdog', action='store_true')
+     args = parser.parse_args()
+     c, blobs = verify_bundle(args)
+-    if args.watchdog:
+-        return watchdog(c)
+-    root = Path(c['evidence_dir'])
+-    root.mkdir(exist_ok=False)
+-    sync_directory(root.parent)
+-    (root / 'control').mkdir()
+-    (root / 'evidence').mkdir()
+-    sync_directory(root)
+-    for name, raw in blobs.items():
+-        with (root / 'control' / name).open('xb') as stream:
+-            stream.write(raw)
+-            stream.flush()
+-            os.fsync(stream.fileno())
+-    sync_directory(root / 'control')
+-    record(root / 'evidence' / 'identities.json', {'nonce': c['nonce'],
+-           'container': 'qa-realrunner17-' + c['nonce'], 'database': 'qa_backend_test_' + c['nonce'],
+-           'server': c['db_server_id'], 'image': c['new_image_id']})
+-    argv = [sys.executable, '-B', '-m', 'backend.tools.ocr_qualification_wrapper', '--watchdog',
+-            '--inputs', str(root / 'control' / 'inputs.json'),
+-            '--approval', str(root / 'control' / 'approval.json'),
+-            '--architect', str(root / 'control' / 'architect.json'),
+-            '--sources', str(root / 'control' / 'source-manifest.json'),
+-            '--models', str(root / 'control' / 'model-manifest.json')]
+-    env = {k: os.environ[k] for k in ['SystemRoot', 'WINDIR', 'PATH', 'POSTGRES_PASSWORD'] if k in os.environ}
+-    env['PYTHONDONTWRITEBYTECODE'] = '1'
+-    kwargs = {'creationflags': 0x8 | 0x200} if os.name == 'nt' else {'start_new_session': True}
+-    process = subprocess.Popen(argv, stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL,
+-                               stderr=subprocess.DEVNULL, env=env, **kwargs)
+-    record(root / 'watchdog-owned.json', {'pid': process.pid, 'nonce': c['nonce']})
+-    # Foreground loss cannot cancel ownership of this detached bounded supervisor.
+-    # Host loss / forced supervisor death remain unresolved, never auto-cleaned.
+-    return 0  # Dispatch only, not qualification PASS. Final evidence decides.
++    # Prior store/immutable-control preparation and detached owner attestation
++    # replace17's mkdir/write/PID-receipt bootstrap; they remain explicit gates.
++    return watchdog(c)
+ 
+ 
+ if __name__ == '__main__':
+--- frozen17/runtime.py
++++ proposal18/runtime.py
+@@ -16,6 +16,23 @@
+ import xml.etree.ElementTree as ET
+ from backend.tools.ocr_qualification_core import Deadline, OwnedDatabase, GateError, require, parse_inputs, safe_result, NODE, DIGEST, PROFILE
+ 
++from backend.tools.ocr_publication_session import require_live_session
++
++_publication = None
++
++
++def install_publication(session):
++    global _publication
++    require(_publication is None, 'PUBLICATION_REENTRY')
++    _publication = require_live_session(session)
++
++
++def publication():
++    # The launcher AND pytest process need their own authenticated proxy to the
++    # same host controller; no independently minted Linux mutation authority.
++    return require_live_session(_publication)
++
++
+ _context = None
+ _inner_state = {'stage': 'NOT_STARTED', 'pytest_exit': None}
+ 
+@@ -66,35 +83,12 @@
+ 
+ 
+ def durable_json(path, value):
+-    # Only callers with closed-schema, nonsecret values may call this function.
+-    path = Path(path)
+-    raw = json.dumps(value, sort_keys=True).encode('utf-8')
+-    require(len(raw) <= 16384, 'JOURNAL_SIZE')
+-    require(os.name == 'posix' and hasattr(os, 'O_DIRECTORY'), 'DIRECTORY_DURABILITY_UNSUPPORTED')
+-    temporary = path.with_name('.' + path.name + '.pending-' + str(os.getpid()))
+-    with temporary.open('xb') as stream:
+-        stream.write(raw)
+-        stream.flush()
+-        os.fsync(stream.fileno())
+-    os.link(temporary, path)
+-    sync_directory(path.parent)
+-    temporary.unlink()
+-    sync_directory(path.parent)
+-
+-
+-def sync_directory(path):
+-    require(os.name == 'posix' and hasattr(os, 'O_DIRECTORY'), 'DIRECTORY_DURABILITY_UNSUPPORTED')
+-    directory = os.open(path, os.O_RDONLY | os.O_DIRECTORY)
+-    try:
+-        os.fsync(directory)
+-    finally:
+-        os.close(directory)
++    # Closed-schema nonsecret values; no filesystem visibility as authority.
++    return publication().publish(Path(path).name, value)
+ 
+ 
+ def read_published(path, limit):
+-    raw = bounded_read(path, limit)
+-    sync_directory(Path(path).parent)
+-    return strict_json(raw)
++    return publication().consume(Path(path).name, limit)
+ 
+ 
+ class Journal:
+@@ -106,6 +100,8 @@
+         allowed = {'PREPUBLISH', 'CREATE_INTENT', 'CREATE_CONFIRMED', 'FENCE_WRITERS_INTENT',
+                    'DROP_INTENT', 'DROPPED', 'QUARANTINED'}
+         require(event in allowed, 'JOURNAL_EVENT')
++        if event == 'QUARANTINED':
++            publication().revoke('DATABASE_QUARANTINED')  # Latch before best-effort record.
+         require(set(payload).issubset({'name', 'nonce', 'server', 'role', 'oid', 'owner', 'reason'}), 'JOURNAL_KEYS')
+         self.sequence += 1
+         durable_json(self.directory / ('db-%03d-%s.json' % (self.sequence, event)),
+@@ -117,7 +113,8 @@
+ 
+     A timed-out operation poisons the connection permanently. In-flight outcomes
+     remain uncertain; no later drop or close races the writer. The independent
+-    supervisor stops the entire owned container after bounded teardown/recovery.
++    supervisor observes the owned container; after revocation a fresh stop is
++    forbidden and cleanup remains UNCONFIRMED without separate exact authority.
+     """
+     def __init__(self, config):
+         self.config = config
+@@ -145,6 +142,7 @@
+         thread.start()
+         if not done.wait(timeout) or not result or not result[0][0]:
+             self.poisoned = True
++            publication().revoke('DB_OPERATION_UNCERTAIN')
+             detail = result[0][1] if done.is_set() and result and not result[0][0] else {'kind': 'CALL_TIMEOUT', 'sqlstate': None}
+             try:
+                 durable_json('/evidence/db-adapter-error.json', {'status': 'DB_OPERATION_UNCERTAIN', 'detail': detail})
+@@ -153,14 +151,22 @@
+             raise GateError('DB_OPERATION_UNCERTAIN')
+         return result[0][1]
+ 
+-    def sql(self, statement, params=None, fetch=False):
++    def sql(self, statement, params=None, fetch=False, mutation=None):
+         remain = self.until - time.monotonic()
+-        require(remain > 0, 'DB_CALL_EXPIRED')
++        require(not self.poisoned and remain > 0, 'DB_CALL_EXPIRED')
++        publication()
+         ms = max(1, int(remain * 1000))
+         with self.connection.cursor() as cursor:
+             cursor.execute('SELECT set_config(\'statement_timeout\', %s, false), set_config(\'lock_timeout\', %s, false)', (str(ms), str(min(ms, 5000))))
+             require(time.monotonic() < self.until, 'DB_CALL_EXPIRED')
+-            cursor.execute(statement, params)
++            def execute():
++                require(not self.poisoned and time.monotonic() < self.until, 'DB_CALL_EXPIRED')
++                cursor.execute(statement, params)
++            if mutation is None:
++                execute()  # Only fixed read/control SELECTs reach this branch.
++            else:
++                operation, identity = mutation
++                publication().dispatch(operation, identity, execute)
+             return cursor.fetchone() if fetch else None
+ 
+     def attest(self, identity, timeout):
+@@ -189,8 +195,9 @@
+     def create(self, name, timeout):
+         def action():
+             require(self.lease and name == 'qa_backend_test_' + self.config['nonce'], 'CREATE_NAME')
+-            self.sql('CREATE DATABASE "' + name + '" ENCODING \'UTF8\' TEMPLATE template0')
+-            self.sql('COMMENT ON DATABASE "' + name + '" IS \'' + self.config['nonce'] + "'")
++            identity = {'name': name, 'nonce': self.config['nonce'], 'server': self.config['db_server_id'], 'role': self.config['db_role']}
++            self.sql('CREATE DATABASE "' + name + '" ENCODING \'UTF8\' TEMPLATE template0', mutation=('db_create', identity))
++            self.sql('COMMENT ON DATABASE "' + name + '" IS \'' + self.config['nonce'] + "'", mutation=('db_comment', identity))
+             return self.lookup(name)
+         return self.call(action, timeout)
+ 
+@@ -204,7 +211,7 @@
+     def fence_writers(self, owned, timeout):
+         def action():
+             require(self.lease and self.lookup(owned['name']) == owned, 'FENCE_IDENTITY')
+-            self.sql('ALTER DATABASE "' + owned['name'] + '" ALLOW_CONNECTIONS false')
++            self.sql('ALTER DATABASE "' + owned['name'] + '" ALLOW_CONNECTIONS false', mutation=('db_fence', owned))
+             row = self.sql('SELECT count(*) FROM pg_stat_activity WHERE datid=%s', (owned['oid'],), True)
+             return row == (0,)
+         return self.call(action, timeout)
+@@ -214,7 +221,7 @@
+             require(self.lease and self.lookup(owned['name']) == owned, 'DROP_IDENTITY')
+             row = self.sql('SELECT count(*) FROM pg_stat_activity WHERE datid=%s', (owned['oid'],), True)
+             require(row == (0,), 'ACTIVE_WRITERS')
+-            self.sql('DROP DATABASE "' + owned['name'] + '" WITH (FORCE)')
++            self.sql('DROP DATABASE "' + owned['name'] + '" WITH (FORCE)', mutation=('db_drop', owned))
+         return self.call(action, timeout)
+ 
+     def absent(self, name, timeout):
+@@ -227,8 +234,23 @@
+ 
+ 
+ def preflight():
++    session = publication()
+     raw = bounded_read('/control/inputs.json', 16384)
+     config = parse_inputs(raw)
++    blobs = {'inputs.json': raw}
++    for name, key, limit in [('approval', 'approval_sha256', 16384),
++                             ('source-manifest', 'source_manifest_sha256', 262144)]:
++        blob = bounded_read('/control/' + name + '.json', limit)
++        require(hashlib.sha256(blob).hexdigest() == config[key], 'PUBLICATION_DOCUMENT')
++        blobs[name + '.json'] = blob
++    blobs['publication.json'] = bounded_read('/control/publication.json', 16384)
++    approval = strict_json(blobs['approval.json'])
++    require(approval.get('publication_config_sha256') == hashlib.sha256(blobs['publication.json']).hexdigest(), 'PUBLICATION_APPROVAL')
++    from backend.tools.ocr_qualification_wrapper import verify_publication
++    verify_publication(config, blobs, session)
++    # Binding also verifies Linux endpoint enrollment through the existing host
++    # controller after container start. This never bootstraps a second owner.
++
+     env = {'DATABASE_HOST': config['db_host'], 'DATABASE_PORT': str(config['db_port']),
+            'POSTGRES_USER': config['db_role'], 'POSTGRES_DB': 'postgres',
+            'STORAGE_ROOT': '/tmp/qualification/storage', 'QA_OCR_MODEL_ROOT': '/models/ocr',
+@@ -240,7 +262,7 @@
+     manifest_raw = bounded_read('/control/source-manifest.json', 262144)
+     require(hashlib.sha256(manifest_raw).hexdigest() == config['source_manifest_sha256'], 'SOURCE_MANIFEST')
+     manifest = strict_json(manifest_raw)
+-    require(type(manifest) is list and len(manifest) == 120, 'SOURCE_CLOSURE')
++    require(type(manifest) is list and len(manifest) == 123, 'SOURCE_CLOSURE')
+     seen = set()
+     for item in manifest:
+         require(type(item) is dict and set(item) == {'path', 'sha256'}, 'SOURCE_ENTRY')
+@@ -251,7 +273,8 @@
+         require(hashlib.sha256(p.read_bytes()).hexdigest() == item['sha256'], 'SOURCE_BYTES')
+     for required in ['tests/backend/conftest.py', 'tests/backend/test_ocr_runtime_integration.py',
+                      'backend/tools/ocr_qualification_core.py', 'backend/tools/ocr_qualification_runtime.py',
+-                     'backend/tools/ocr_qualification_wrapper.py']:
++                     'backend/tools/ocr_qualification_wrapper.py', 'backend/tools/ocr_publication_policy.py',
++                     'backend/tools/ocr_publication_io.py', 'backend/tools/ocr_publication_session.py']:
+         require(required in seen, 'MISSING_LIFECYCLE_SOURCE')
+     models_raw = bounded_read('/control/model-manifest.json', 16384)
+     require(hashlib.sha256(models_raw).hexdigest() == config['model_manifest_sha256'], 'MODEL_MANIFEST')
+@@ -292,6 +315,7 @@
+     try:
+         _context['deadline'].remaining()
+     except GateError:
++        publication().revoke('PHASE_EXPIRED')
+         durable_json('/evidence/phase-expired.json', {'status': 'PHASE_EXPIRED'})
+         require(name == 'teardown', 'PHASE_EXPIRED')
+     _context['deadline'].enter(name)
+@@ -355,7 +379,7 @@
+         engine = create_engine(url, isolation_level='REPEATABLE READ',
+                  connect_args={'client_encoding': 'utf8', 'connect_timeout': 5,
+                                'options': '-c statement_timeout=15000 -c lock_timeout=5000'})
+-        migrate(engine)
++        publication().dispatch('db_migrate', owned, lambda: migrate(engine))
+         _context['deadline'].remaining()
+         yield engine
+     except BaseException as exc:
+@@ -447,7 +471,7 @@
+     source_pins = {x['path']: x['sha256'] for x in strict_json(bounded_read('/control/source-manifest.json', 262144))}
+     for key, path in [('ocr_worker_sha256', 'backend/app/workers/ocr.py'), ('ocr_source_sha256', 'backend/app/workers/ocr_source.py')]:
+         require(normalized[key] == source_pins[path], 'RESULT_PROPERTIES')
+-    confirmed_files = list(Path('/evidence').glob('db-*-CREATE_CONFIRMED.json'))
++    confirmed_files = publication().names(prefix='db-', suffix='-CREATE_CONFIRMED.json')
+     require(len(confirmed_files) == 1, 'RESULT_OWNERSHIP')
+     owned = read_published(confirmed_files[0], 16384)['identity']
+     require(owned['name'] == normalized['isolated_database_name'] and owned['nonce'] == config['nonce']
+@@ -463,10 +487,10 @@
+         require(set(event) == {'phase', 'outcome', 'duration_seconds'} and event['phase'] == when
+                 and event['outcome'] == 'passed', 'RESULT_PHASE_OUTCOMES')
+         outcomes[when] = event
+-    cleanup_files = list(Path('/evidence').glob('db-*-DROPPED.json'))
+-    clean = (len(cleanup_files) == 1 and not list(Path('/evidence').glob('db-*-QUARANTINED.json'))
+-             and not Path('/evidence/lease-release-unresolved.json').exists()
+-             and not Path('/evidence/phase-expired.json').exists())
++    cleanup_files = publication().names(prefix='db-', suffix='-DROPPED.json')
++    clean = (len(cleanup_files) == 1 and not publication().names(prefix='db-', suffix='-QUARANTINED.json')
++             and 'lease-release-unresolved.json' not in publication().names()
++             and 'phase-expired.json' not in publication().names())
+     require(clean and read_published(cleanup_files[0], 16384)['identity'] == owned, 'RESULT_OWNERSHIP')
+     safe = safe_result(1, len(case.findall('failure')), len(case.findall('error')),
+                        len(case.findall('skipped')), normalized['profile_digest'], clean)
+--- /dev/null
++++ proposal18/policy.py
+@@ -0,0 +1,350 @@
++"""UNAPPLIED process-interruption publication protocol. Pure; no I/O imports.
++
++Requests are values, not calls. Parent supplies separately qualified, nonblocking
++ports and authenticates completions by retained helper/channel ownership.
++No value returned here substitutes for DB/container identity, lease or fencing.
++"""
++from dataclasses import dataclass
++from enum import Enum
++import base64
++import hashlib
++import json
++import math
++import re
++
++MAX_RECORD = 32768
++HELPER_CAPABILITIES = frozenset({"evidence_io"})
++
++
++class Capability(str, Enum):
++    PROCESS_INTERRUPTION = "PROCESS_INTERRUPTION"
++    HOST_CRASH = "HOST_CRASH"
++
++
++class Status(str, Enum):
++    PUBLISHED = "PUBLISHED_PROCESS_SCOPE"
++    VALIDATED = "VALIDATED_PROCESS_SCOPE"
++    COLLISION = "COLLISION"
++    UNSUPPORTED = "UNSUPPORTED"
++    UNCERTAIN = "UNCERTAIN"
++
++
++class Unavailable(ValueError):
++    pass
++
++
++class ProtocolError(RuntimeError):
++    pass
++
++
++def digest(raw):
++    return hashlib.sha256(raw).hexdigest()
++
++
++def token(value):
++    return isinstance(value, str) and re.fullmatch(r"[a-zA-Z0-9_-]{1,96}", value) is not None
++
++
++def sha(value):
++    return isinstance(value, str) and re.fullmatch(r"[0-9a-f]{64}", value) is not None
++
++
++def instant(value):
++    return type(value) in (int, float) and math.isfinite(value) and value >= 0
++
++
++@dataclass(frozen=True)
++class Endpoint:
++    name: str
++    backend: str                 # windows or linux; not inferred from path
++    store_identity: str          # exact qualified root identity, not a drive letter
++    volume_identity: str
++    rights_identity: str
++
++
++@dataclass(frozen=True)
++class Qualification:
++    capability: Capability
++    approval_sha256: str
++    adapter_sha256: str
++    bridge_identity: str
++    ipc_identity: str
++    qualification_sha256: str
++    endpoints: tuple
++    anchor_name: str
++    anchor_bytes: bytes
++    anchor_sha256: str
++
++    def validate(self):
++        if self.capability != Capability.PROCESS_INTERRUPTION:
++            raise Unavailable("stronger durability unsupported")
++        if not all(sha(x) for x in (self.approval_sha256, self.adapter_sha256,
++                                   self.qualification_sha256, self.anchor_sha256)):
++            raise Unavailable("missing exact qualification identities")
++        if not all(isinstance(x, str) and 0 < len(x) <= 512
++                   for x in (self.bridge_identity, self.ipc_identity)):
++            raise Unavailable("unknown bridge or live IPC")
++        if type(self.endpoints) is not tuple or len(self.endpoints) != 2:
++            raise Unavailable("both endpoints required")
++        if not all(isinstance(e, Endpoint) for e in self.endpoints):
++            raise Unavailable("invalid endpoint")
++        if {e.backend for e in self.endpoints} != {"windows", "linux"}:
++            raise Unavailable("both backend qualifications required")
++        if len({e.name for e in self.endpoints}) != 2:
++            raise Unavailable("endpoint identities overlap")
++        for e in self.endpoints:
++            if not token(e.name) or not all(isinstance(x, str) and 0 < len(x) <= 512
++                    for x in (e.store_identity, e.volume_identity, e.rights_identity)):
++                raise Unavailable("unknown store/volume/rights")
++        if not token(self.anchor_name) or type(self.anchor_bytes) is not bytes:
++            raise Unavailable("missing preprovisioned anchor")
++        if not 0 < len(self.anchor_bytes) <= MAX_RECORD or digest(self.anchor_bytes) != self.anchor_sha256:
++            raise Unavailable("anchor identity mismatch")
++
++
++@dataclass(frozen=True)
++class Record:
++    run: str
++    operation: str
++    sequence: int
++    kind: str
++    approval_sha256: str
++    payload: bytes
++
++    def encode(self):
++        if not all(token(x) for x in (self.run, self.operation, self.kind)):
++            raise ProtocolError("invalid record identity")
++        if type(self.sequence) is not int or not 1 <= self.sequence <= 1000000:
++            raise ProtocolError("invalid sequence")
++        if not sha(self.approval_sha256) or type(self.payload) is not bytes or len(self.payload) > 16000:
++            raise ProtocolError("invalid payload/approval")
++        raw = json.dumps(dict(version=18, capability=Capability.PROCESS_INTERRUPTION.value,
++            run=self.run, operation=self.operation, sequence=self.sequence, kind=self.kind,
++            approval_sha256=self.approval_sha256, payload_length=len(self.payload),
++            payload_sha256=digest(self.payload),
++            payload_base64=base64.b64encode(self.payload).decode("ascii")),
++            sort_keys=True, separators=(",", ":"), ensure_ascii=True).encode("ascii")
++        if len(raw) > MAX_RECORD:
++            raise ProtocolError("oversized record")
++        return raw
++
++
++@dataclass(frozen=True)
++class Request:
++    controller: str
++    run: str
++    ticket: int
++    action: str                  # PREPARE, PUBLISH, CONSUME only
++    endpoint: str
++    name: str
++    raw: bytes
++    sha256: str
++    deadline: float              # controller clock only; helper cannot renew it
++    capabilities: frozenset = HELPER_CAPABILITIES
++
++
++@dataclass(frozen=True)
++class Completion:
++    request: Request
++    status: Status
++    raw: bytes = b""
++    file_identity: str | None = None
++    error_type: str | None = None
++
++
++@dataclass(frozen=True)
++class Grant:
++    controller: str
++    run: str
++    operation: str
++    sequence: int
++    record_sha256: str
++    deadline: float
++
++
++class DispatchGate:
++    """Not transferable authority. Executor invokes at its actual call boundary.
++
++    Qualified parent port must serialize consume_once plus call admission with
++    revocation. A queued callback/receipt alone never permits an external call.
++    """
++    def __init__(self, owner, record):
++        self.owner, self.record = owner, record
++        self.used = False
++
++    def consume_once(self, now):
++        owner = self.owner
++        owner._check(now)
++        if self.used or owner.state != "ARMED" or owner.record is not self.record:
++            owner.revoke("REUSED_OR_STALE_DISPATCH")
++            raise ProtocolError("dispatch unavailable")
++        self.used = True
++        owner.state = "ISSUED"
++        r = self.record
++        return Grant(owner.controller, owner.run, r.operation, r.sequence,
++                     digest(r.encode()), owner.deadline)
++
++    def uncertain(self):
++        self.owner.revoke("MUTATION_OUTCOME_UNKNOWN")
++
++
++class Controller:
++    """Single owner/event loop. Never waits, polls, imports I/O or dispatches work.
++
++    Parent must feed controller-clock times and call revoke on channel/helper loss.
++    Bootstrap anchor is provisioned under prior approval, not by this controller.
++    """
++    def __init__(self, qualification, run, controller, phase_deadline, absolute_deadline):
++        qualification.validate()
++        if not token(run) or not token(controller) or not all(
++                instant(x) for x in (phase_deadline, absolute_deadline)):
++            raise Unavailable("invalid run/controller/deadline")
++        self.qualification = qualification
++        self.run, self.controller = run, controller
++        self.limit = min(phase_deadline, absolute_deadline)
++        self.state = "NEW"
++        self.reason = None
++        self.deadline = self.limit
++        self.last_now = 0
++        self.sequence = 0
++        self.ticket = 0
++        self.pending = {}
++        self.issued_tickets = set()
++        self.exited_tickets = set()
++        self.record = None
++        self.consumer = None
++        self.prepared = set()
++
++    @property
++    def cleanup_status(self):
++        return "CONFIRMED" if self.issued_tickets <= self.exited_tickets else "UNCONFIRMED"
++
++    def note_helper_exit(self, ticket):
++        # Parent supplies positive retained-process exit/reap proof, not an IPC claim.
++        if ticket not in self.issued_tickets:
++            raise ProtocolError("unknown helper ownership")
++        self.exited_tickets.add(ticket)
++
++    def revoke(self, reason):
++        self.state = "REVOKED"
++        self.reason = reason if token(reason) else "UNSPECIFIED"
++        self.pending.clear()
++
++    def _check(self, now):
++        if self.state == "REVOKED":
++            raise ProtocolError("controller revoked")
++        if not instant(now) or now < self.last_now:
++            self.revoke("INVALID_CLOCK")
++            raise ProtocolError("invalid controller clock")
++        self.last_now = now
++        if now >= min(self.deadline, self.limit):
++            self.revoke("TIMEOUT")
++            raise ProtocolError("deadline expired")
++
++    def tick(self, now):
++        self._check(now)
++
++    def _request(self, action, endpoint, name, raw):
++        self.ticket += 1
++        request = Request(self.controller, self.run, self.ticket, action, endpoint,
++                          name, raw, digest(raw), self.deadline)
++        self.pending[request.ticket] = request
++        self.issued_tickets.add(request.ticket)
++        return request
++
++    def bootstrap(self, now, endpoints=None):
++        self._check(now)
++        if self.state not in {"NEW", "IDLE"}:
++            self.revoke("REPEATED_BOOTSTRAP")
++            raise ProtocolError("bootstrap cannot replay")
++        q = self.qualification
++        if endpoints is None:
++            endpoints = tuple(e.name for e in q.endpoints if e.backend == "windows")
++        if (type(endpoints) is not tuple or not endpoints or not all(token(x) for x in endpoints)
++                or len(set(endpoints)) != len(endpoints)
++                or not set(endpoints) <= {e.name for e in q.endpoints}
++                or set(endpoints) & self.prepared):
++            self.revoke("INVALID_ENROLLMENT")
++            raise ProtocolError("endpoint must enroll exactly once")
++        self.deadline = min(now + 15, self.limit)
++        self.state = "PREPARING"
++        return tuple(self._request("PREPARE", name, q.anchor_name, q.anchor_bytes)
++                     for name in endpoints)
++
++    def begin(self, record, producer, consumer, now):
++        self._check(now)
++        try:
++            if self.state != "IDLE" or producer not in self.prepared or consumer not in self.prepared:
++                raise ProtocolError("invalid state/direction")
++            if record.run != self.run or record.approval_sha256 != self.qualification.approval_sha256:
++                raise ProtocolError("foreign run/approval")
++            if record.sequence != self.sequence + 1:
++                raise ProtocolError("replayed or skipped sequence")
++            raw = record.encode()
++        except Exception:
++            self.revoke("INVALID_RECORD")
++            raise
++        self.sequence = record.sequence
++        self.record, self.consumer = record, consumer
++        self.deadline = min(now + 15, self.limit)
++        self.state = "PUBLISHING"
++        name = "r-" + digest(raw)  # full envelope binds run/op/seq; no caller path
++        return self._request("PUBLISH", producer, name, raw)
++
++    def accept(self, completion, now):
++        if self.state == "REVOKED":
++            return None          # late publication cannot resurrect authority
++        self._check(now)
++        if (type(completion) is not Completion or type(completion.request) is not Request
++                or not isinstance(completion.status, Status)):
++            self.revoke("INVALID_COMPLETION")
++            raise ProtocolError("invalid completion")
++        received = completion.request
++        if (type(received.ticket) is not int or received.ticket < 1
++                or not all(token(x) for x in (received.controller, received.run,
++                    received.action, received.endpoint, received.name))
++                or type(received.raw) is not bytes or not 0 < len(received.raw) <= MAX_RECORD
++                or not sha(received.sha256) or not instant(received.deadline)
++                or received.capabilities != HELPER_CAPABILITIES
++                or type(completion.raw) is not bytes or len(completion.raw) > MAX_RECORD):
++            self.revoke("INVALID_COMPLETION")
++            raise ProtocolError("invalid completion fields")
++        request = self.pending.get(completion.request.ticket)
++        expected = Status.PUBLISHED if self.state == "PUBLISHING" else Status.VALIDATED
++        if request != completion.request or completion.status != expected or completion.error_type is not None or (
++                completion.raw != request.raw if request is not None else True) or (
++                not isinstance(completion.file_identity, str) or not 0 < len(completion.file_identity) <= 512):
++            self.revoke("UNCONFIRMED_PUBLICATION")
++            return None
++        del self.pending[request.ticket]
++        if self.state == "PREPARING":
++            self.prepared.add(request.endpoint)
++            if not self.pending:
++                self.state, self.deadline = "IDLE", self.limit
++        elif self.state == "PUBLISHING":
++            self.state = "CONSUMING"
++            return self._request("CONSUME", self.consumer, request.name, request.raw)
++        elif self.state == "CONSUMING":
++            self.state = "READY"
++        else:
++            self.revoke("UNEXPECTED_COMPLETION")
++        return None
++
++    def dispatch(self, now):
++        self._check(now)
++        if self.state != "READY":
++            self.revoke("AUTHORITY_NOT_READY")
++            raise ProtocolError("publication authority unavailable")
++        self.state = "ARMED"
++        return DispatchGate(self, self.record)
++
++    def take_authority(self, now):
++        # Only for same-boundary synchronous dispatch, never queue this result.
++        return self.dispatch(now).consume_once(now)
++
++    def settle(self, acknowledged, now):
++        self._check(now)
++        if self.state != "ISSUED" or acknowledged is not True:
++            self.revoke("MUTATION_OUTCOME_UNKNOWN")
++            return
++        self.state, self.deadline = "IDLE", self.limit
+--- /dev/null
++++ proposal18/io.py
+@@ -0,0 +1,278 @@
++"""UNAPPLIED blocking file backend; import ONLY in separately owned I/O helper.
++
++No CLI/process launcher, DB/Docker API, directory durability shim or retry.
++Parent must bind exact qualified roots/rights/bridge and isolate helper authority.
++Functions may block indefinitely; never invoke on the controller event loop.
++"""
++from dataclasses import dataclass
++import ctypes
++from ctypes import wintypes
++import hashlib
++import os
++from pathlib import Path
++import re
++import stat
++
++MAX_RECORD = 32768
++CAPABILITIES = frozenset({"evidence_io"})
++
++
++@dataclass(frozen=True)
++class Result:
++    status: str
++    raw: bytes = b""
++    file_identity: str | None = None
++    error_type: str | None = None
++
++
++def _name(name):
++    if not isinstance(name, str) or re.fullmatch(r"[a-zA-Z0-9_-]{1,96}", name) is None:
++        raise ValueError("invalid scoped name")
++    return name
++
++
++def _root(root):
++    # Qualification must also exclude concurrent namespace/rights changes.
++    path = Path(root)
++    if not path.is_absolute():
++        raise ValueError("absolute qualified root required")
++    for part in (path, *path.parents):
++        info = part.lstat()
++        if not stat.S_ISDIR(info.st_mode) or stat.S_ISLNK(info.st_mode) or (
++                getattr(info, "st_file_attributes", 0) & 0x400):
++            raise ValueError("redirected/non-directory root unsupported")
++    return path
++
++
++def _identity(info):
++    return f"{info.st_dev}:{info.st_ino}"
++
++
++class LinuxBackend:
++    def __init__(self, root, expected_root_identity):
++        if os.name != "posix":
++            raise ValueError("backend mismatch")
++        self.root = _root(root)
++        if _identity(self.root.stat()) != expected_root_identity:
++            raise ValueError("qualified root identity mismatch")
++        self.expected_root_identity = expected_root_identity
++
++    def _directory(self):
++        fd = os.open(self.root, os.O_RDONLY | os.O_DIRECTORY | os.O_NOFOLLOW)
++        try:
++            if _identity(os.fstat(fd)) != self.expected_root_identity:
++                raise ValueError("root changed")
++            return fd
++        except BaseException:
++            os.close(fd)
++            raise
++
++    def publish_new(self, name, pending, raw):
++        directory = self._directory()
++        try:
++            fd = os.open(_name(pending), os.O_WRONLY | os.O_CREAT | os.O_EXCL | os.O_NOFOLLOW,
++                         0o600, dir_fd=directory)
++            try:
++                view = memoryview(raw)
++                while view:
++                    count = os.write(fd, view)
++                    if count <= 0:
++                        raise OSError("write made no progress")
++                    view = view[count:]
++                os.fsync(fd)
++                identity = _identity(os.fstat(fd))
++            finally:
++                os.close(fd)
++            # Same-directory hard-link publication is no-overwrite. Preserve
++            # pending alias; no unlink/retry or directory-durability claim.
++            os.link(_name(pending), _name(name), src_dir_fd=directory,
++                    dst_dir_fd=directory, follow_symlinks=False)
++            return identity
++        finally:
++            os.close(directory)
++
++    def consume(self, name, expected):
++        directory = self._directory()
++        try:
++            fd = os.open(_name(name), os.O_RDWR | os.O_NOFOLLOW | os.O_NONBLOCK,
++                         dir_fd=directory)
++            try:
++                before = os.fstat(fd)
++                if not stat.S_ISREG(before.st_mode) or before.st_size != len(expected):
++                    raise ValueError("non-regular/partial/oversized record")
++                raw = bytearray()
++                while len(raw) <= MAX_RECORD:
++                    part = os.read(fd, MAX_RECORD + 1 - len(raw))
++                    if not part:
++                        break
++                    raw.extend(part)
++                if bytes(raw) != expected:
++                    raise ValueError("record bytes mismatch")
++                os.fsync(fd)  # record-specific process-scope barrier
++                after = os.fstat(fd)
++                named = os.stat(_name(name), dir_fd=directory, follow_symlinks=False)
++                if (before.st_dev, before.st_ino, before.st_size, before.st_mtime_ns) != (
++                        after.st_dev, after.st_ino, after.st_size, after.st_mtime_ns) or (
++                        _identity(named) != _identity(before)):
++                    raise ValueError("record identity changed")
++                return _identity(after)
++            finally:
++                os.close(fd)
++        finally:
++            os.close(directory)
++
++
++class _FileInfo(ctypes.Structure):
++    _fields_ = [("attributes", wintypes.DWORD), ("creation", wintypes.FILETIME),
++                ("access", wintypes.FILETIME), ("write", wintypes.FILETIME),
++                ("volume", wintypes.DWORD), ("size_high", wintypes.DWORD),
++                ("size_low", wintypes.DWORD), ("links", wintypes.DWORD),
++                ("index_high", wintypes.DWORD), ("index_low", wintypes.DWORD)]
++
++
++class WindowsBackend:
++    """API candidate, not a qualification claim; no inherited handles."""
++    def __init__(self, root, expected_root_identity):
++        if os.name != "nt":
++            raise ValueError("backend mismatch")
++        self.root = _root(root)
++        self.expected_root_identity = expected_root_identity
++        self.api = ctypes.WinDLL("kernel32", use_last_error=True)
++        signatures = {
++            "CreateFileW": ([wintypes.LPCWSTR, wintypes.DWORD, wintypes.DWORD,
++                ctypes.c_void_p, wintypes.DWORD, wintypes.DWORD, wintypes.HANDLE], wintypes.HANDLE),
++            "WriteFile": ([wintypes.HANDLE, ctypes.c_void_p, wintypes.DWORD,
++                ctypes.POINTER(wintypes.DWORD), ctypes.c_void_p], wintypes.BOOL),
++            "ReadFile": ([wintypes.HANDLE, ctypes.c_void_p, wintypes.DWORD,
++                ctypes.POINTER(wintypes.DWORD), ctypes.c_void_p], wintypes.BOOL),
++            "FlushFileBuffers": ([wintypes.HANDLE], wintypes.BOOL),
++            "CloseHandle": ([wintypes.HANDLE], wintypes.BOOL),
++            "MoveFileExW": ([wintypes.LPCWSTR, wintypes.LPCWSTR, wintypes.DWORD], wintypes.BOOL),
++            "GetFileInformationByHandle": ([wintypes.HANDLE, ctypes.POINTER(_FileInfo)], wintypes.BOOL),
++        }
++        for name, (args, result) in signatures.items():
++            function = getattr(self.api, name)
++            function.argtypes, function.restype = args, result
++
++    def _ok(self, result):
++        if not result:
++            code = ctypes.get_last_error()
++            raise ctypes.WinError(code)
++
++    def _open(self, path, access, creation, flags, sharing=0):
++        handle = self.api.CreateFileW(str(path), access, sharing, None, creation, flags, None)
++        if handle == ctypes.c_void_p(-1).value:
++            raise ctypes.WinError(ctypes.get_last_error())
++        return handle
++
++    def _info(self, handle):
++        info = _FileInfo()
++        self._ok(self.api.GetFileInformationByHandle(handle, ctypes.byref(info)))
++        return info
++
++    def _id(self, info):
++        return f"{info.volume}:{(info.index_high << 32) | info.index_low}"
++
++    def _directory(self):
++        _root(self.root)
++        # Hold exact directory open without FILE_SHARE_DELETE during operation.
++        handle = self._open(self.root, 0x80, 3, 0x02000000 | 0x00200000, 1 | 2)
++        try:
++            info = self._info(handle)
++            if info.attributes & 0x400 or not info.attributes & 0x10 or self._id(info) != self.expected_root_identity:
++                raise ValueError("qualified directory changed")
++            return handle
++        except BaseException:
++            self._ok(self.api.CloseHandle(handle))
++            raise
++
++    def publish_new(self, name, pending, raw):
++        directory = self._directory()
++        try:
++            temporary = self.root / _name(pending)
++            handle = self._open(temporary, 0x40000000, 1, 0x80000000 | 0x00200000)
++            try:
++                info = self._info(handle)
++                if info.attributes & (0x400 | 0x10):
++                    raise ValueError("not ordinary record")
++                offset = 0
++                while offset < len(raw):
++                    buffer = ctypes.create_string_buffer(raw[offset:])
++                    written = wintypes.DWORD()
++                    self._ok(self.api.WriteFile(handle, buffer, len(raw) - offset,
++                                               ctypes.byref(written), None))
++                    if not 0 < written.value <= len(raw) - offset:
++                        raise OSError("write made invalid progress")
++                    offset += written.value
++                self._ok(self.api.FlushFileBuffers(handle))
++                identity = self._id(self._info(handle))
++            finally:
++                self._ok(self.api.CloseHandle(handle))
++            # WRITE_THROUGH only: no REPLACE_EXISTING, COPY_ALLOWED or retry.
++            self._ok(self.api.MoveFileExW(str(temporary), str(self.root / _name(name)), 0x8))
++            return identity
++        finally:
++            self._ok(self.api.CloseHandle(directory))
++
++    def consume(self, name, expected):
++        directory = self._directory()
++        try:
++            handle = self._open(self.root / _name(name), 0x80000000 | 0x40000000,
++                                3, 0x80000000 | 0x00200000)
++            try:
++                before = self._info(handle)
++                size = (before.size_high << 32) | before.size_low
++                if before.attributes & (0x400 | 0x10) or size != len(expected):
++                    raise ValueError("not exact ordinary record")
++                raw = bytearray()
++                while len(raw) <= MAX_RECORD:
++                    size = MAX_RECORD + 1 - len(raw)
++                    buffer = ctypes.create_string_buffer(size)
++                    count = wintypes.DWORD()
++                    self._ok(self.api.ReadFile(handle, buffer, size, ctypes.byref(count), None))
++                    if not count.value:
++                        break
++                    raw.extend(buffer.raw[:count.value])
++                if bytes(raw) != expected:
++                    raise ValueError("record bytes mismatch")
++                self._ok(self.api.FlushFileBuffers(handle))
++                after = self._info(handle)
++                if (self._id(before), before.size_high, before.size_low,
++                    before.write.dwHighDateTime, before.write.dwLowDateTime) != (
++                        self._id(after), after.size_high, after.size_low,
++                        after.write.dwHighDateTime, after.write.dwLowDateTime):
++                    raise ValueError("record changed")
++                return self._id(after)
++            finally:
++                self._ok(self.api.CloseHandle(handle))
++        finally:
++            self._ok(self.api.CloseHandle(directory))
++
++
++def execute(request, backend):
++    """One blocking request, reply only AFTER native calls/close succeed.
++
++    Parent binds returned Result to original Request via retained private IPC.
++    Mere visible final bytes never generate producer completion.
++    """
++    try:
++        if request.capabilities != CAPABILITIES or request.action not in {"PREPARE", "PUBLISH", "CONSUME"}:
++            return Result("UNSUPPORTED", error_type="CapabilityUnavailable")
++        if type(request.raw) is not bytes or not 0 < len(request.raw) <= MAX_RECORD:
++            return Result("UNSUPPORTED", error_type="InvalidRecord")
++        if hashlib.sha256(request.raw).hexdigest() != request.sha256:
++            return Result("UNSUPPORTED", error_type="DigestMismatch")
++        _name(request.name)
++        if request.action == "PUBLISH":
++            pending = "p-" + hashlib.sha256(
++                (request.controller + ":" + str(request.ticket)).encode("ascii")).hexdigest()
++            identity = backend.publish_new(request.name, pending, request.raw)
++            return Result("PUBLISHED_PROCESS_SCOPE", request.raw, identity)
++        identity = backend.consume(request.name, request.raw)
++        return Result("VALIDATED_PROCESS_SCOPE", request.raw, identity)
++    except FileExistsError as error:
++        return Result("COLLISION", error_type=type(error).__name__)
++    except Exception as error:
++        # Permission, partial write, failed close/flush, lost name, API error:
++        # no inference of absence or rollback; leave all artifacts in place.
++        return Result("UNCERTAIN", error_type=type(error).__name__)
+--- /dev/null
++++ proposal18/session.py
+@@ -0,0 +1,366 @@
++"""UNAPPLIED pure facade; no transport factory or I/O-helper imports.
++
++ONE host-watchdog Controller. All ports are qualified, injected, bounded calls.
++Runtime/pytest proxies must be installed explicitly; standalone entry fails closed.
++"""
++import base64
++import hashlib
++import json
++import math
++import re
++
++
++class PublicationUnavailable(RuntimeError):
++    pass
++
++
++def require(ok, code):
++    if not ok:
++        raise PublicationUnavailable(code)
++
++
++def digest(raw):
++    return hashlib.sha256(raw).hexdigest()
++
++
++def sha(value):
++    return type(value) is str and re.fullmatch(r'[0-9a-f]{64}', value) is not None
++
++
++def token(value):
++    return type(value) is str and re.fullmatch(r'[a-zA-Z0-9_-]{1,96}', value) is not None
++
++
++def finite(value):
++    return type(value) in (int, float) and math.isfinite(value) and value >= 0
++
++
++def canonical(value, limit=16000):
++    raw = json.dumps(value, sort_keys=True, separators=(',', ':'), ensure_ascii=True,
++                     allow_nan=False).encode('ascii')
++    require(len(raw) <= limit, 'PUBLICATION_PAYLOAD_LIMIT')
++    return raw
++
++
++def decode(raw, limit=32768):
++    require(type(raw) is bytes and len(raw) <= limit, 'INVALID_BYTES')
++    def pairs(items):
++        result = {}
++        for key, value in items:
++            require(key not in result, 'DUPLICATE_KEY')
++            result[key] = value
++        return result
++    value = json.loads(raw, object_pairs_hook=pairs)
++    require(canonical(value, limit) == raw, 'NONCANONICAL_BYTES')
++    return value
++
++
++def validate_binding(config, core_config=None):
++    """Shape only: parent verifies approval config hash/adapter hash/run.
++
++    core_config is not interpreted; core17 KEYS remain unchanged.
++    """
++    keys = {'schema_version', 'capability', 'run', 'controller', 'adapter_sha256',
++            'bridge_identity', 'ipc_identity', 'qualification_sha256',
++            'bootstrap_sha256', 'executor_sha256', 'endpoints', 'anchor'}
++    require(type(config) is dict and set(config) == keys, 'CONFIG_KEYS')
++    require(type(config['schema_version']) is int and config['schema_version'] == 18, 'CONFIG_VERSION')
++    require(config['capability'] == 'PROCESS_INTERRUPTION', 'STRONGER_CAPABILITY_UNSUPPORTED')
++    require(token(config['run']) and token(config['controller']), 'CONFIG_RUN_UNKNOWN')
++    require(all(sha(config[k]) for k in ('adapter_sha256', 'qualification_sha256',
++                                        'bootstrap_sha256', 'executor_sha256')), 'CONFIG_QUALIFICATION_UNKNOWN')
++    require(all(type(config[k]) is str and 0 < len(config[k]) <= 512
++                for k in ('bridge_identity', 'ipc_identity')), 'CONFIG_TRANSPORT_UNKNOWN')
++    endpoints = config['endpoints']
++    require(type(endpoints) is list and len(endpoints) == 2, 'CONFIG_ENDPOINTS')
++    for e in endpoints:
++        require(type(e) is dict and set(e) == {'name', 'backend', 'store_identity',
++                'volume_identity', 'rights_identity'}, 'CONFIG_ENDPOINT_KEYS')
++        require(token(e['name']) and e['backend'] in ('windows', 'linux'), 'CONFIG_ENDPOINT_UNKNOWN')
++        require(all(type(e[k]) is str and 0 < len(e[k]) <= 512
++                    for k in ('store_identity', 'volume_identity', 'rights_identity')), 'CONFIG_STORE_UNKNOWN')
++    require(len({e['name'] for e in endpoints}) == 2 and
++            {e['backend'] for e in endpoints} == {'windows', 'linux'}, 'CONFIG_BOTH_ENDPOINTS')
++    anchor = config['anchor']
++    require(type(anchor) is dict and set(anchor) == {'name', 'sha256'}
++            and token(anchor['name']) and sha(anchor['sha256']), 'CONFIG_ANCHOR_UNKNOWN')
++    return config
++
++
++class PublicationSession:
++    """Qualified injected port API, NOT an implementation:
++
++    identity()->eight-key binding; open_client(request)->client unique at host;
++    bind_configuration(request, config_bytes)->config_sha256,accepted=True;
++    attest_owner(request,pid,nonce)->pid,nonce,retained_owner_verified=True;
++    publish(request,payload)->receipt; consume(request)->payload,receipt;
++    authorize(request,identity_bytes)->receipt,reservation (NOT a consumed Grant);
++    admit_and_execute(request,reservation,action)->grant,admitted,acknowledged,result;
++    prepared_store(request,expected)->control_blobs,prepared=True;
++    confirmed_names(request,prefix,suffix)->names tuple (live catalog, no scan);
++    tick(controller_now,deadline)->True; revoke(code) nonblocking/best effort.
++
++    Every reply except identity/tick/revoke is a closed dict containing request:
++    EXACT immutable request bytes, plus the listed outputs. Full receipt schema
++    is validated below. No flag/string alone constructs a qualified live port.
++    identity/open_client themselves require prequalified bounded retained IPC.
++
++    ONLY the authority-owner LOCAL executor receives action, NEVER the I/O
++    helper. admit_and_execute retains the actual DispatchGate and serializes
++    consume_once(host_now), Grant/reservation comparison and actual syscall
++    admission with revocation. It invokes once and settles known outcome; an
++    uncertain/expired call revokes before any later dispatch. No commit-return-
++    caller-action gap exists in this facade. Remote callback shipping is NOT
++    implemented. Absent qualified local proxy/executor means unavailable.
++
++    Evidence-only publish runs Controller.begin, PUBLISH/CONSUME, then consumes
++    a gate ONLY to admit immutable host-catalog insertion, then settle(True).
++    This acknowledges catalog insertion, never a DB/container outcome. Repeated
++    journal records therefore return Controller to IDLE. authorize instead
++    retains READY/ARMED gate for admit_and_execute. consume/names recheck host
++    liveness/catalog, not historical files. Exact enrollment and fresh ownership
++    checks remain mandatory in the port and mutation owner respectively.
++
++    clock/remaining have qualified host-controller time semantics; never compare
++    bare Linux and Windows monotonic origins. No timers, I/O or clock sampling
++    implementation is provided here. Parent deadline/port binding is prerequisite.
++    """
++    def __init__(self, port, binding, clock, remaining):
++        self.port, self.clock, self.remaining = port, clock, remaining
++        self.revoked, self.reason = False, None
++        self.binding, self.client, self.config, self.owner = {}, None, None, None
++        self.sequence, self.last_now, self.used = 0, 0, set()
++        try:
++            require(port is not None, 'QUALIFIED_LIVE_PORT_MISSING')
++            keys = {'run', 'controller', 'approval_sha256', 'adapter_sha256',
++                    'bridge_identity', 'ipc_identity', 'qualification_sha256', 'capability'}
++            require(type(binding) is dict and set(binding) == keys, 'BINDING_KEYS')
++            require(binding['capability'] == 'PROCESS_INTERRUPTION', 'STRONGER_CAPABILITY_UNSUPPORTED')
++            require(token(binding['run']) and token(binding['controller']), 'BINDING_RUN_UNKNOWN')
++            require(all(sha(binding[k]) for k in ('approval_sha256', 'adapter_sha256',
++                                                  'qualification_sha256')), 'BINDING_DIGEST_UNKNOWN')
++            require(all(type(binding[k]) is str and 0 < len(binding[k]) <= 512
++                        for k in ('bridge_identity', 'ipc_identity')), 'BINDING_TRANSPORT_UNKNOWN')
++            self.binding = dict(binding)
++            require(port.identity() == self.binding, 'LIVE_PORT_BINDING_MISMATCH')
++            request, until = self._request('open_client', '', b'', gates=False)
++            reply = self._response(port.open_client(request), request, {'client'}, until)
++            require(token(reply['client']), 'CLIENT_UNKNOWN')
++            self.client = reply['client']
++        except BaseException:
++            self._fail('SESSION_UNAVAILABLE')
++
++    def revoke(self, code):
++        self.revoked, self.reason = True, code if token(code) else 'UNSPECIFIED'
++        try:
++            self.port.revoke(self.reason)
++        except BaseException:
++            pass
++
++    def _fail(self, code):
++        self.revoke(code)
++        raise PublicationUnavailable(code) from None
++
++    def _now(self):
++        now = self.clock()
++        require(finite(now) and now >= self.last_now, 'INVALID_CONTROLLER_CLOCK')
++        self.last_now = now
++        return now
++
++    def deadline(self):
++        try:
++            require(not self.revoked, 'PUBLICATION_REVOKED')
++            seconds = self.remaining()
++            require(finite(seconds) and seconds > 0, 'PUBLICATION_EXPIRED')
++            until = self._now() + min(15.0, seconds)
++            require(finite(until), 'INVALID_DEADLINE')
++            return until
++        except BaseException:
++            self._fail('DEADLINE_UNAVAILABLE')
++
++    def _live(self, until):
++        require(not self.revoked and self._now() < until, 'LATE_OR_REVOKED')
++        require(self.port.tick(self.last_now, until) is True, 'HOST_CONTROLLER_NOT_LIVE')
++        require(not self.revoked and self._now() < until, 'LATE_OR_REVOKED')
++
++    def _request(self, method, target, payload, gates=True):
++        if gates:
++            require(self.config is not None and self.owner is not None, 'CONFIG_OR_OWNER_UNATTESTED')
++        require(type(target) is str and len(target) <= 512, 'REQUEST_TARGET')
++        require(type(payload) is bytes and len(payload) <= 32768, 'REQUEST_PAYLOAD')
++        until = self.deadline()
++        self.sequence += 1
++        raw = canonical(dict(binding=self.binding, client=self.client, sequence=self.sequence,
++            method=method, target=target, payload_sha256=digest(payload), deadline=until), 32768)
++        return raw, until
++
++    def _response(self, response, request, outputs, until):
++        require(type(response) is dict and set(response) == outputs | {'request'}, 'RESPONSE_SCHEMA')
++        require(type(response['request']) is bytes and response['request'] == request, 'RESPONSE_REQUEST')
++        self._live(until)
++        return response
++
++    def bind_configuration(self, publication_config):
++        try:
++            require(self.config is None, 'CONFIG_REBIND_FORBIDDEN')
++            validate_binding(publication_config)
++            require(all(publication_config[k] == self.binding[k] for k in
++                ('run', 'controller', 'capability', 'adapter_sha256', 'bridge_identity',
++                 'ipc_identity', 'qualification_sha256')), 'CONFIG_BINDING_MISMATCH')
++            raw = canonical(publication_config, 32768)
++            request, until = self._request('bind_configuration', '', raw, gates=False)
++            reply = self._response(self.port.bind_configuration(request, raw), request,
++                                   {'config_sha256', 'accepted'}, until)
++            require(reply['config_sha256'] == digest(raw) and reply['accepted'] is True,
++                    'CONFIG_NOT_QUALIFIED')
++            self.config = decode(raw)
++        except BaseException:
++            self._fail('CONFIGURATION_UNAVAILABLE')
++
++    def attest_owner(self, pid, nonce):
++        try:
++            require(self.config is not None and self.owner is None, 'OWNER_ATTESTATION_ORDER')
++            require(type(pid) is int and pid > 0 and token(nonce), 'OWNER_IDENTITY_INVALID')
++            raw = canonical(dict(pid=pid, nonce=nonce))
++            request, until = self._request('attest_owner', '', raw, gates=False)
++            reply = self._response(self.port.attest_owner(request, pid, nonce), request,
++                                   {'pid', 'nonce', 'retained_owner_verified'}, until)
++            require(type(reply['pid']) is int and reply['pid'] == pid and reply['nonce'] == nonce
++                    and reply['retained_owner_verified'] is True, 'OWNER_NOT_RETAINED')
++            self.owner = (pid, nonce)
++        except BaseException:
++            self._fail('OWNER_UNAVAILABLE')
++
++    def _receipt(self, receipt, raw, request, until, consuming=False, intent=False):
++        keys = {'origin_request', 'envelope', 'record_sha256', 'producer', 'consumer', 'catalogued'}
++        require(type(receipt) is dict and set(receipt) == keys, 'RECEIPT_SCHEMA')
++        require(type(raw) is bytes and len(raw) <= 16000, 'RECEIPT_PAYLOAD')
++        current, origin_raw = decode(request), receipt['origin_request']
++        origin = decode(origin_raw)
++        require(type(origin) is dict and set(origin) == set(current)
++                and origin['binding'] == self.binding and token(origin['client'])
++                and type(origin['sequence']) is int and origin['sequence'] > 0
++                and origin['target'] == current['target'] and origin['payload_sha256'] == digest(raw),
++                'RECEIPT_ORIGIN')
++        require(origin['method'] == 'publish' if consuming else origin_raw == request, 'RECEIPT_WRONG_REQUEST')
++        require(receipt['catalogued'] is (not intent), 'RECEIPT_CATALOG_STATE')
++        envelope_raw = receipt['envelope']
++        envelope = decode(envelope_raw)
++        keys = {'version', 'capability', 'run', 'operation', 'sequence', 'kind',
++                'approval_sha256', 'payload_length', 'payload_sha256', 'payload_base64'}
++        require(type(envelope) is dict and set(envelope) == keys, 'ENVELOPE_SCHEMA')
++        require(type(envelope['version']) is int and envelope['version'] == 18
++                and envelope['capability'] == 'PROCESS_INTERRUPTION' and envelope['run'] == self.binding['run']
++                and envelope['approval_sha256'] == self.binding['approval_sha256']
++                and envelope['operation'] == 's-' + digest(origin_raw)
++                and envelope['kind'] == ('DISPATCH_INTENT' if intent else 'PUBLICATION')
++                and type(envelope['sequence']) is int and 1 <= envelope['sequence'] <= 1000000,
++                'ENVELOPE_IDENTITY')
++        require(type(envelope['payload_length']) is int and envelope['payload_length'] == len(raw)
++                and envelope['payload_sha256'] == digest(raw)
++                and envelope['payload_base64'] == base64.b64encode(raw).decode('ascii')
++                and receipt['record_sha256'] == digest(envelope_raw), 'ENVELOPE_BYTES')
++        endpoints = {e['name'] for e in self.config['endpoints']}
++        tickets = []
++        for key, action, status in (('producer', 'PUBLISH', 'PUBLISHED_PROCESS_SCOPE'),
++                                    ('consumer', 'CONSUME', 'VALIDATED_PROCESS_SCOPE')):
++            item = receipt[key]
++            fields = {'controller', 'run', 'ticket', 'endpoint', 'action', 'name',
++                      'sha256', 'deadline', 'file_identity', 'status'}
++            require(type(item) is dict and set(item) == fields, 'COMPLETION_SCHEMA')
++            require(item['controller'] == self.binding['controller'] and item['run'] == self.binding['run']
++                    and type(item['ticket']) is int and item['ticket'] > 0
++                    and item['endpoint'] in endpoints and item['action'] == action and item['status'] == status
++                    and item['name'] == 'r-' + digest(envelope_raw) and item['sha256'] == digest(envelope_raw)
++                    and finite(item['deadline']) and finite(origin['deadline']) and item['deadline'] <= origin['deadline']
++                    and type(item['file_identity']) is str and 0 < len(item['file_identity']) <= 512,
++                    'COMPLETION_BINDING')
++            tickets.append(item['ticket'])
++        require(tickets[0] < tickets[1] and receipt['producer']['deadline'] == receipt['consumer']['deadline'],
++                'COMPLETION_ORDER')
++        if not consuming:
++            require(self._now() < receipt['consumer']['deadline'], 'ENVELOPE_EXPIRED')
++        self._live(until)
++        return envelope
++
++    def publish(self, logical_name, value):
++        try:
++            raw = canonical(value)
++            request, until = self._request('publish', str(logical_name), raw)
++            response = self._response(self.port.publish(request, raw), request, {'receipt'}, until)
++            self._receipt(response['receipt'], raw, request, until)
++            return response['receipt']
++        except BaseException:
++            self._fail('PUBLICATION_UNCERTAIN')
++
++    def consume(self, logical_name, limit):
++        try:
++            require(type(limit) is int and limit >= 0, 'CONSUMER_LIMIT')
++            request, until = self._request('consume', str(logical_name), b'')
++            response = self._response(self.port.consume(request), request, {'payload', 'receipt'}, until)
++            raw = response['payload']
++            require(type(raw) is bytes and len(raw) <= min(limit, 16000), 'CONSUMER_SIZE')
++            self._receipt(response['receipt'], raw, request, until, consuming=True)
++            return decode(raw, 16000)
++        except BaseException:
++            self._fail('CONSUMER_UNCERTAIN')
++
++    def dispatch(self, operation, identity, action):
++        try:
++            require(callable(action), 'ACTION_REQUIRED')
++            raw = canonical(identity)
++            request, until = self._request('dispatch', operation, raw)
++            response = self._response(self.port.authorize(request, raw), request, {'receipt', 'reservation'}, until)
++            envelope = self._receipt(response['receipt'], raw, request, until, intent=True)
++            expected = dict(controller=self.binding['controller'], run=self.binding['run'],
++                operation=envelope['operation'], sequence=envelope['sequence'],
++                record_sha256=digest(response['receipt']['envelope']), deadline=response['receipt']['consumer']['deadline'])
++            require(type(response['reservation']) is dict and canonical(response['reservation']) == canonical(expected),
++                    'RESERVATION_ENVELOPE_MISMATCH')
++            key = (expected['operation'], expected['sequence'], expected['record_sha256'])
++            require(key not in self.used, 'RESERVATION_REPLAY')
++            self.used.add(key)
++            self._live(min(until, expected['deadline']))
++            # Callback is admitted/executed ONLY inside the qualified owner-local
++            # port. Session never invokes action after a separate commit reply.
++            result = self._response(self.port.admit_and_execute(request, dict(expected), action), request,
++                {'grant', 'admitted', 'acknowledged', 'result'}, until)
++            require(type(result['grant']) is dict and canonical(result['grant']) == canonical(expected) and result['admitted'] is True
++                    and result['acknowledged'] is True, 'DISPATCH_UNCONFIRMED')
++            return result['result']
++        except BaseException:
++            self._fail('DISPATCH_OUTCOME_UNCERTAIN')
++
++    def prepare_store(self, blobs):
++        try:
++            require(type(blobs) is dict and len(blobs) <= 128, 'CONTROL_BLOBS_SCHEMA')
++            require(all(type(n) is str and len(n) <= 512 and type(v) is bytes for n, v in blobs.items()), 'CONTROL_BLOBS_TYPES')
++            expected = {n: {'bytes': len(v), 'sha256': digest(v)} for n, v in blobs.items()}
++            request, until = self._request('prepared_store', '', canonical(expected))
++            proof = self._response(self.port.prepared_store(request, expected), request, {'control_blobs', 'prepared'}, until)
++            require(proof['control_blobs'] == expected and proof['prepared'] is True, 'STORE_PREPARATION_UNCONFIRMED')
++        except BaseException:
++            self._fail('STORE_PREPARATION_UNCONFIRMED')
++
++    def names(self, prefix='', suffix=''):
++        try:
++            require(type(prefix) is str and type(suffix) is str, 'CATALOG_FILTER')
++            request, until = self._request('names', '', canonical(dict(prefix=prefix, suffix=suffix)))
++            response = self._response(self.port.confirmed_names(request, prefix, suffix), request, {'names'}, until)
++            names = response['names']
++            require(type(names) is tuple and len(names) <= 128, 'CATALOG_SIZE')
++            require(all(type(n) is str and len(n) <= 512 and n.startswith(prefix) and n.endswith(suffix) for n in names), 'CATALOG_SCOPE')
++            require(len(set(names)) == len(names), 'CATALOG_DUPLICATE')
++            return names
++        except BaseException:
++            self._fail('CATALOG_UNCONFIRMED')
++
++
++def require_live_session(session):
++    require(type(session) is PublicationSession, 'QUALIFIED_LIVE_PORT_MISSING')
++    try:
++        require(session.config is not None and session.owner is not None, 'CONFIG_OR_OWNER_UNATTESTED')
++        session._live(session.deadline())
++        return session
++    except BaseException:
++        session._fail('LIVE_SESSION_UNAVAILABLE')

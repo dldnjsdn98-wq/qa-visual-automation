@@ -1,0 +1,46 @@
+{
+  "actual_sources": {
+    "backend/app/workers/ocr_child_environment.py": {
+      "exists": true,
+      "bytes": 741,
+      "sha256": "4329d761e0885c40635abe4eba7c1f99114b7dd5ccfc6bb2a52492cad4d757eb",
+      "lf_sha256": "06f2ca8428fca1740d77b3b9dd7515eeecbf28d9760cc87b3688f6501fd23c0d"
+    },
+    "backend/app/workers/ocr.py": {
+      "exists": true,
+      "bytes": 17542,
+      "sha256": "b2fed1ebec25069821e3ddcd3f7c7368375dbf810575c232dad005b55a4fd314",
+      "lf_sha256": "3eecadf757f4ad945f67ff02c7f4347efda342e491ed85250780010d7d55d9f1"
+    },
+    "tests/backend/test_ocr_containment.py": {
+      "exists": true,
+      "bytes": 33330,
+      "sha256": "06a18c444f3013e3f0779c7281a0479f9648a158d562dc14c30bdbb021777a09",
+      "lf_sha256": "0df9a14848f66024eaa2aef8aa301ba35871f8c29c230df32d172030c18c689d"
+    },
+    "tests/backend/test_ocr_child_environment.py": {
+      "exists": true,
+      "bytes": 18409,
+      "sha256": "9af76bb156d689ce2b10361f7d689ce08bfcd50a63028e15b9a62f3b55a87068",
+      "lf_sha256": "9af76bb156d689ce2b10361f7d689ce08bfcd50a63028e15b9a62f3b55a87068"
+    }
+  },
+  "interpreter": "C:\\Dev\\qa-visual-automation\\.pytest_cache\\agent-clean-win\\Scripts\\python.exe",
+  "interpreter_sha256": "0b471133e110cfb53a061cad528ce8e517d7b9ac41a0a396c39ad795a487fc14",
+  "version": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "optimize": 0,
+  "installed_metadata": {
+    "pytest": "9.1.1",
+    "SQLAlchemy": "2.0.54",
+    "psycopg": "3.3.6"
+  },
+  "locked": {
+    "SQLAlchemy": "2.0.52",
+    "psycopg": "3.3.5"
+  },
+  "lock_parity": false,
+  "plugin_sha256": "3a2745f747f6bfdd42b8cb5ba465357a96931a3bf1b66d7fc42e1dd1b859dabe",
+  "plugin_ast": "PASS",
+  "parent_plugin_static_review": "PASS exact collect-only hook; names only bounded; fixed evidence exclusive output; no native/app import; independent review pending",
+  "collection_preflight": "test and containment module top-level inspected; only stdlib/pytest/shared helper/containment; native calls in function bodies not collection; no conftest required; builtin fixtures only"
+}

@@ -1,0 +1,13 @@
+# Backend03 to PM: pins/context and one image build13 complete
+
+BUILD_AND_RESTRICTED_METADATA_PASS + independent PASS_SCOPED_BUILD_EVIDENCE. One build/outer exit0; restricted result inspect0 linux/amd64. New immutable image sha256:932ae646c7e8873083724512859bfa89ce0e3c3c7ee1093c6260788d76d66d51. Tag qa-backend-ocr-l1:20260926-observer13-3600a69758a3 is not a substitute for immutable identity.
+
+Inputs under reports/BACKEND-OCR-001-observer-build-inputs-13: source-pins.json SHA3600a69758a30cd2829c74d5e785538562ddf10d6e06ff5fe23fb923da0e5f40 (115); context.tar SHAacbf7b143efcd515be96d2f262202d1d247449af34e55e6f4f44d3e8bf0c882a (141members); context-manifest.json SHAb564f4f43a0a176515d734bb852f33217cab304759baf2c7bfcd096b2a5ae91f. Capture10 remains7f77286aa437b977bb1d8d6b99157b28b841b51ec4853071aa7cadf1889b073c. Relevant115rawLF pins and complete141COPY context separately bounded;4applied/package initializers/containment/recipe/lock preserved.
+
+Parent exact gate fef6e0cf03b183b97e30b52465edb4af21983ff0e8d91961bea1d33ca732bb06 and independent prereviewc71892ec72ad8d1ca28f528e0b7ec2cc9895498c6c60c5b1e53850b467928595 PASS before one approval request. Wrapperd1e8a36351d17759e9bcef0b2aed5673b57eba853454ae7b416252159ec7d04b rehashed before approved -I -S -B invocation; no retry/security/source change. Exact argv/attempt/outer outcomes saved. All141before/after/finalhost identities unchanged.
+
+Base preinspect exit1NoSuchImage retained. Actual FROMf77ac9e44ae96ef2c90b8053ea08c31f8be030f824196b0ae4db6d462c84e51f differs prior05 2f17fc...; mutable-base difference explicit, not silent repin. Recipe logs locked SQLAlchemy2.0.52/psycopg3.3.5/pytest9.1.1 install and pipcheck no broken requirements. Host validation12 dependency drift remains separate. Log/build consistency is not independent image runtime inventory. No standalone pull or image execution.
+
+Independent final review reports/BACKEND-OCR-001-observer-build-review-13.md SHA7e48d887d35f8cb38fc3e451069b7fd3a0cb1a5de4ddb27289f09d7a93c83a4c. Finalreport observer-build-final-13.md; manifest observer-build-manifest-13.json (BACKEND-OCR-001- prefix, reports directory); exact final hashes in submission. Boole final packaging after independent review.
+
+Image-internal115rawLF equality, native shortpeak/headroom/OOM/timing/cleanup and runtime package queries NOT_RUN. No37testrepeat/container workload/DB/model/ACL/commit/push. Old05pins/a133 cannot be used. PM separate exact native activation required; no automatic next stage/admission. Windows3/cleanup2/04/08/allAC and historical08FAIL unchanged. Existing BooleTerra/high and MillSol/high reused; parent requested highSol/high actual models distinct/unverified.

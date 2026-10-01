@@ -1,0 +1,15 @@
+{
+  "schema_version":20,
+  "status":"NOT_READY_FOR_APPLICATION",
+  "checkpoint":"PARTIAL_PURE_SUBSET_CHECKPOINT",
+  "claims":"BACKEND-OCR-001-publication-core-claims-20.json",
+  "static_evidence":"BACKEND-OCR-001-publication-core-static-result-20.json",
+  "entries":[
+    {"proposal":"BACKEND-OCR-001-publication-core-wire-20.py","target":"backend/tools/ocr_publication_wire.py","before":"ABSENT","applied":false,"disposition":"GENERIC_PRIMITIVES_ONLY; TOPOLOGY_SCHEMAS_DRAFT_HOLD","sha256":"e4574efb5e72ecd0ea8117c5150616352f7d931f047c81ddbbcf473520223951"},
+    {"proposal":"BACKEND-OCR-001-publication-core-policy-20.py","target":"backend/tools/ocr_publication_policy.py","before":"ABSENT","applied":false,"disposition":"INCOMPLETE_TOPOLOGY_HOLD; MISSING _step","sha256":"bbfd10584d6dc343769de1ce78a60a458b6f01b4db8863ce8f630be103375b63"},
+    {"proposal":"BACKEND-OCR-001-publication-core-tests-20.py","target":"tests/publication_execution/check_state.py","before":"ABSENT","applied":false,"disposition":"WIRE_ONLY_32_AUTHORED_NOT_RUN","sha256":"248b706ea60454a85810c3be1aba815cb928d88d9809e60477f61c821a20cde7"}
+  ],
+  "activation_required":"Separate PM scope adoption after topology disposition and required independent reviews. This map grants no copy/import/test execution authority.",
+  "branch":null,
+  "commit":null
+}

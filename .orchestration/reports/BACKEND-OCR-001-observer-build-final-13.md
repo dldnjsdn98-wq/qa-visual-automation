@@ -1,0 +1,41 @@
+# Backend03 observer source pins and single diagnostic build13
+
+BUILD_AND_RESTRICTED_METADATA_PASS. Exactly one image build, build exit0 and outer exit0; restricted image inspect exit0. Native/container execution and image-internal source equality remain NOT_RUN. Authority PHASE-3-observer-pins-build-01.md; this completes only conditional pins/context/build scope.
+
+New immutable inspected image: sha256:932ae646c7e8873083724512859bfa89ce0e3c3c7ee1093c6260788d76d66d51, linux/amd64. Tag qa-backend-ocr-l1:20260926-observer13-3600a69758a3. Distinct from olda133 and earlier two images. Any separately authorized use must bind the immutable ID, not merely the tag or exported config digest.
+
+## Frozen inputs and exact prebuild gates
+
+New source-pins.json SHA2563600a69758a30cd2829c74d5e785538562ddf10d6e06ff5fe23fb923da0e5f40 contains115 schema1 raw/LF entries within128 cap:77backend+28worker+3selected tests/fixture+6runtime fixture+pyproject. It includes all required initializers and4 applied files; no reuse of05 pins bytes. Capture-proposed10 SHA2567f77286aa437b977bb1d8d6b99157b28b841b51ec4853071aa7cadf1889b073c remains immutable, four LF hardpins match. Its historical UNAPPLIED annotation does not replace later applied11/validated12 gates or authorize native execution.
+
+Complete frozen context141 regular members (not truncated to128) includes full allowed COPY scope plus recipe/lock/pyproject/alembic/.dockerignore. context.tar SHA256acbf7b143efcd515be96d2f262202d1d247449af34e55e6f4f44d3e8bf0c882a; context-manifest.json SHAb564f4f43a0a176515d734bb852f33217cab304759baf2c7bfcd096b2a5ae91f. Old139 membership plus helper/focusedtest additions; every byte freshly read from current sources. Excluded20cache directories and3.gitkeep placeholders recorded by path/class, no credential/env/modelweights/orchestration inputs. Unknown files/link/reparse/error/drift fail closed. ORM model code and worker profile/schema resources remain legitimate source inputs. This is scoped provenance review, not universal content-secret scanning.
+
+Boole prepared exact tar with sorted regular USTAR entries; only archive metadata normalized, source line endings untouched. Parent independently walked all4scopes+3root paths, checked141 current raw/LF and tar bytes/membership,115pins, four capture hardpins/applied sources, and unchanged Dockerfile.test/requirements.lock/pyproject/alembic/.dockerignore versus05. Parent-verification.json SHA256fef6e0cf03b183b97e30b52465edb4af21983ff0e8d91961bea1d33ca732bb06 PASS_PARENT_EXACT_INPUTS. Production containment9a47 unchanged.
+
+Mill independent prereview PASS_EXACT_BUILD_INPUTS SHA256c71892ec72ad8d1ca28f528e0b7ec2cc9895498c6c60c5b1e53850b467928595 matched115pins/141archive members/current bytes and reviewed predicates/closure/wrapper. Build started only after both exact gates. Wrapper observer-build-13.py SHA256d1e8a36351d17759e9bcef0b2aed5673b57eba853454ae7b416252159ec7d04b was hash checked by outer command immediately before execution. No capture predicate/source/lock/recipe modification.
+
+## Actual build and provenance
+
+One ordinary require_escalated approval request executed approved Python -I -S -B wrapper with exact pins/context/review/parent SHA arguments. Interpreter CPython3.12.14 optimize0, executable SHA2560b471133e110cfb53a061cad528ce8e517d7b9ac41a0a396c39ad795a487fc14; Docker executable path/hash recorded in build-before/result. Outer chunkdcf732/session47453 completed chunkc8ce29 exit0. Exact argument vector and tool outcome are preserved; no security/ACL change, retry or alternate writer.
+
+Command: docker build --platform linux/amd64 --pull=false --progress=plain -f backend/Dockerfile.test -t qa-backend-ocr-l1:20260926-observer13-3600a69758a3 - ; stdin is exact frozen context.tar. Wrapper started2026-09-26T02:35:43.202402+00:00 and ended2026-09-26T02:37:24.880323+00:00; build-attempt.json has dispatch timestamp. Combined raw build.log SHA256d83fe445c453b10f19e194b150b1d5c6fbc16116349e46edabfe0d3a6da536c7. Before/after141 raw/LF pairs match; final parent readback reconfirmed all141 and frozen tar/capture.
+
+Base preinspect was NOT successful: daemon returned No such image for python:3.12.14-slim-trixie. Saved raw output/status retained. Authorized unchanged recipe resolved actual FROM docker.io/library/python:3.12.14-slim-trixie@sha256:f77ac9e44ae96ef2c90b8053ea08c31f8be030f824196b0ae4db6d462c84e51f. This differs from prior05 FROM2f17fc044b579bab302c2e8054d3a686e2cb9a83de48e70534b94cd8ebbe06a9. Mutable-tag base drift is an explicit reproducibility limitation despite unchanged recipe. No standalone image pull/retry occurred; --pull=false does not promise offline resolution of a missing tag. Preinspect is separate from actualFROM proof in log.
+
+Only Id/RepoDigests/Os/Architecture were requested by base/result inspect, not Config.Env. Result immutable ID/platform passed and is distinct from historical images; RepoDigests may be empty for locally built images and do not replace .Id. Wrapper/build success does not attest image-internal files. No container was started by this workflow to run tests or inspect files; recipe RUN steps are inherent image build operations.
+
+## Dependency evidence and limits
+
+Unchanged recipe executed pip install --require-hashes from backend/requirements.lock, then --no-deps --no-build-isolation project install and pip check. Saved install output explicitly reports sqlalchemy2.0.52, psycopg/psycopg-binary3.3.5, pytest9.1.1 and qa-visual-automation0.1.0; pip check reports No broken requirements found. These support locked install/build dependency consistency for logged versions, not independent image runtime inventory or complete parity across host/base/system packages. Existing root-pip advisories remain raw logs; no host package changes.
+
+Host validation12 used SQLAlchemy2.0.54 and psycopg3.3.6, so host lock mismatch remains; image build evidence is separate and does not retroactively change host37PASS environment. No image execution to query versions. Model/provider packages installed only as inherent locked recipe dependencies; no model weights/download/inference or DB workload was invoked.
+
+## Scope and next disposition
+
+Requested existing BooleTerra/high preparation/packaging, MillSol/high independent review, parent highSol/high orchestration; actual served models distinct/unverified. No duplicate agent/task/run. Tests/collection37 repetition, native pressure/Windows probes, image-internal source comparison, DB/model runtime, new native capture: NOT_RUN. No product/ACL/security/commit/push/deploy operation. Source input preparation and diagnostic build are complete; PM separately decides any exact native invocation after final packet review.
+
+Linux headroom,224MiB increment, causal OOM/timing, observer survival and production admission are not established. Historical08FAIL/Windows3/cleanup2/04/08/allAC/admission unchanged. Neither olda133 nor old05pins represent this new applied source. A later approved capture must still verify current new115 raw/LF pins inside this exact image before any workload.
+
+Independent final Mill review: PASS_SCOPED_BUILD_EVIDENCE, SHA2567e48d887d35f8cb38fc3e451069b7fd3a0cb1a5de4ddb27289f09d7a93c83a4c. Reviewer independently compared141 current/before/after raw/LF pairs,115pins, tar/log/gate identities and restricted image metadata. Saved tool approval/outer status is attributed evidence, not a second Docker query. Base stage CACHED is compatible with missing local tag preinspect; builder cache absence was not claimed. No blocking saved-evidence discrepancy; no reviewer execution.
+
+Boole final packaging inventories21 artifacts (6input,11build evidence,wrapper/2reviews,capture10 reference); parent independently verified all21 sizes/hashes. Package JSON SHA256aec9d4929702762da1a204a8eef5fad5a86cbf274aa6d20bcdfc704f28fd3c48 and Markdown SHA2565918b53afe8f96cff7abc453db2cc20c3fc2939c59637352a607394cb8aa76a4. Final manifest adds2package outputs/finalreport/handoff for25 artifacts, excludes itself. An initial parent packaging read assumed an artifacts key instead of this package files key; it stopped before any writes, was corrected from observed schema, and did not invoke or retry a build.

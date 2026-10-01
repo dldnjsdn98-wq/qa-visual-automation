@@ -1,0 +1,32 @@
+{
+  "focused_candidate_raw_lf": "9af76bb156d689ce2b10361f7d689ce08bfcd50a63028e15b9a62f3b55a87068",
+  "ast_parse": "PASS",
+  "patch_checks": [
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-observer-diagnostics-10.patch",
+      "sha256": "4b828f9a335dc6bbed3b60fedb65681e57d570609d680b29bee39e920cbd6788",
+      "normalized_text_reconstruction": "PASS"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-observer-diagnostics-delta-10.patch",
+      "sha256": "6a460d8f46f4c4896697336833d23e5d1319039e2b42f4709bd939980609341e",
+      "normalized_text_reconstruction": "PASS"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-observer-capture-delta-10.patch",
+      "sha256": "15a29472490319e8d5ee063a1e7a98af3da3a953f7eab25f84698c7c007ddfcf",
+      "normalized_text_reconstruction": "PASS"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-observer-focused-tests-10.patch",
+      "sha256": "c001e12f9b4ca877b723a45072f4fa680b7892c843decedaa0ac4ef1e43100b8",
+      "normalized_text_reconstruction": "PASS"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-observer-focused-tests-delta-10.patch",
+      "sha256": "371cd2e1c2a461c21683d9498072fa1802fefbed9ef9a58777d426f4fe687c2e",
+      "normalized_text_reconstruction": "PASS"
+    }
+  ],
+  "runtime_imports_pytest_collection": "NOT_RUN"
+}

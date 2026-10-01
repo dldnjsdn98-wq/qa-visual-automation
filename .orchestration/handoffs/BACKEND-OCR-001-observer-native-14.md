@@ -1,0 +1,11 @@
+# Backend03 to PM: exact capture14 completed
+
+PASS_SCOPED_L1 / PASS_KILLED_ATTEMPT, independent review confirmed. One authorized unchanged-candidate10 native invocation under image932ae646c7e8873083724512859bfa89ce0e3c3c7ee1093c6260788d76d66d51 and pins3600a69758a30cd2829c74d5e785538562ddf10d6e06ff5fe23fb923da0e5f40. Fresh evidence03-14. No repeat, tuning, extra lifecycle query or source/security operation.
+
+JUnit1PASS/0FAIL/error/skip. Inner115rawLF matches currentpins and hostbeforeaftercurrent. Headroom135585792bytes=129.3046875MiB within64..160; cap512MiB baseline320MiB attempted increment224MiB unchanged. attempted/identitytrue; child-9; deltaoom2/oomkill1/max288; t0=5257215837,t1=5449025210,elapsed191809373ns=191.809373ms<250ms. Snapshoterrors{}; non-atomic/overlapping fields not summed. This is attempted allocation, not completed overlimitRSS.
+
+Outer0/PID1observernatural0/child-9/Docker10exits0 separately preserved. DaemonOOMKilledtrue is not observer-death attribution: survivingobserver wrotecompleteJUnit/exited0. Solechildcleanuptrue, externalcleanuptrue,launchuncertainfalse,stoprequestedfalse; create1/start1/stop0/rm1. Terminal saved before positively owned exactID removal. No postremoval absence query claimed.
+
+Independent reports/BACKEND-OCR-001-observer-native-review-14.md SHAebd3bd94c658f919aacec837309ac7acc68b4e0ddbb969c085db2842c2eba6ed. Finalreport observer-native-final-14.md and manifest observer-native-manifest-14.json under reports with BACKEND-OCR-001- prefix; exact final hashes submitted. Rawinner manifestec8262ae18246c5e2cca3cc7b058bfe528355aab6f974a87815853d641426191 and XMLbab54baa310a8ddfc5aa780f22ae33b9e10d06bd47ab38ffb410b2d94403a26b remain frozen. Boole packages after review.
+
+Build13basef77 differs08base2f17: no import-only improvement attribution/causal byte-saving/matched comparison. Host dependency drift and build-log parity limitations retained. No2GiB300s production, DB/model/lease recovery, Windows/general native/admission qualification. Historical08FAIL and Windows3/cleanup2/04/08/allAC retained. PM separate downstream decision only; no automatic follow-up, Phase3ACCEPTED, build/commit/push/security changes. Existing MillSol/high and BooleTerra/high reused; actual models unverified.

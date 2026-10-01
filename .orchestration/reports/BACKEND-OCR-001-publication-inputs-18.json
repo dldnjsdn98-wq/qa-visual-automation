@@ -1,0 +1,32 @@
+{
+  "schema_version": 18,
+  "capability": "PROCESS_INTERRUPTION",
+  "run": null,
+  "controller": null,
+  "adapter_sha256": null,
+  "bridge_identity": null,
+  "ipc_identity": null,
+  "qualification_sha256": null,
+  "bootstrap_sha256": null,
+  "executor_sha256": null,
+  "endpoints": [
+    {
+      "name": null,
+      "backend": "windows",
+      "store_identity": null,
+      "volume_identity": null,
+      "rights_identity": null
+    },
+    {
+      "name": null,
+      "backend": "linux",
+      "store_identity": null,
+      "volume_identity": null,
+      "rights_identity": null
+    }
+  ],
+  "anchor": {
+    "name": null,
+    "sha256": null
+  }
+}

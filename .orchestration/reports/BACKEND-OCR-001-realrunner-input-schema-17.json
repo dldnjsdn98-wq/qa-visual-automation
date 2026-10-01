@@ -1,0 +1,101 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Qualification17 runtime input schema (null template intentionally invalid)",
+  "type": "object",
+  "required": [
+    "approval_sha256",
+    "architect_sha256",
+    "credential_env_name",
+    "db_host",
+    "db_port",
+    "db_role",
+    "db_server_id",
+    "docker_executable",
+    "evidence_dir",
+    "model_manifest_sha256",
+    "model_source",
+    "network",
+    "new_image_id",
+    "nonce",
+    "schema_version",
+    "source_manifest_sha256"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "approval_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "architect_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "credential_env_name": {
+      "type": "string",
+      "const": "POSTGRES_PASSWORD"
+    },
+    "db_host": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9_][A-Za-z0-9_.-]{0,126}$"
+    },
+    "db_port": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 65535
+    },
+    "db_role": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9_][A-Za-z0-9_.-]{0,126}$"
+    },
+    "db_server_id": {
+      "type": "string",
+      "pattern": "^[0-9]{1,24}$"
+    },
+    "docker_executable": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 1024,
+      "description": "Additional core policy: absolute host path, no control characters/comma or .. component; model and evidence paths differ. Actual adapter separately validates filesystem/mount separation."
+    },
+    "evidence_dir": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 1024,
+      "description": "Additional core policy: absolute host path, no control characters/comma or .. component; model and evidence paths differ. Actual adapter separately validates filesystem/mount separation."
+    },
+    "model_manifest_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "model_source": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 1024,
+      "description": "Additional core policy: absolute host path, no control characters/comma or .. component; model and evidence paths differ. Actual adapter separately validates filesystem/mount separation."
+    },
+    "network": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9_][A-Za-z0-9_.-]{0,126}$"
+    },
+    "new_image_id": {
+      "type": "string",
+      "pattern": "^sha256:[0-9a-f]{64}$",
+      "not": {
+        "const": "sha256:932ae646c7e8873083724512859bfa89ce0e3c3c7ee1093c6260788d76d66d51"
+      }
+    },
+    "nonce": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{32}$"
+    },
+    "schema_version": {
+      "type": "integer",
+      "const": 1
+    },
+    "source_manifest_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    }
+  },
+  "description": "Authoritative core parser also bounds encoded JSON to16384bytes, rejects duplicate keys and validates types without coercion. This document is prospective; no schema-validator or runtime invocation was performed."
+}

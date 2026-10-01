@@ -1,0 +1,85 @@
+{
+  "task": "PLAN-DESKTOP-DEPENDENCY-COPY-001",
+  "entries": [
+    {
+      "file": "bind-lock.mjs",
+      "size": 4114,
+      "sha256": "f7904bdc7ef89389270f296835c6e9180a1560ac088c79b0bb960a25a58855f5"
+    },
+    {
+      "file": "collect.mjs",
+      "size": 10315,
+      "sha256": "7ea8ed0d73087b1d296123f03c9f0206a0448513fccdb30395dc49e7a71bfad7"
+    },
+    {
+      "file": "commands.md",
+      "size": 4703,
+      "sha256": "f4127b1d88714ea98bb07c148b0f4dcc13c8099cda4702c0b5192de7bceadea5"
+    },
+    {
+      "file": "empty.txt",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "files.json",
+      "size": 6935572,
+      "sha256": "03bccebc8bba5a9ea6742190bb99cf514701a8c65d720fc795802af2b5c80473"
+    },
+    {
+      "file": "git-check.txt",
+      "size": 251,
+      "sha256": "029a51880b19c6993de3ca50876da41743bd12d0ba97914f10a341d631f7c229"
+    },
+    {
+      "file": "graph.json",
+      "size": 447944,
+      "sha256": "12f2941ced2d561c57bf8c8c2c770a71d76c4345b54d3b72268128ea1361d543"
+    },
+    {
+      "file": "lock-binding-initial.json",
+      "size": 23162,
+      "sha256": "2d32a379e44e3a2be5cd5a4985b86d18442b6d9c6d80fcac4b7ab455a5b74545"
+    },
+    {
+      "file": "lock-binding.json",
+      "size": 62020,
+      "sha256": "040205835b919da693858ca758e087bcf34bace47c45ba3de9bf8f099f82a8f4"
+    },
+    {
+      "file": "project.mjs",
+      "size": 5539,
+      "sha256": "f146f36364faa4b7f0ad504602cc1f1062fc52f86018086ba9641bedb09c3ad6"
+    },
+    {
+      "file": "projection.json",
+      "size": 215510,
+      "sha256": "f6431c06efdd77dee9711ba5bd25ff3146917f55bfd2b9eb0aef0d55bf4163a0"
+    },
+    {
+      "file": "proposed-files.json",
+      "size": 5910003,
+      "sha256": "01036801beafb55cf42ff3b65b4cc9efeb445748e799a41801d116bb5e1f5646"
+    },
+    {
+      "file": "sidecar-inputs.md",
+      "size": 3370,
+      "sha256": "7cb80097525721b62d9bffa14610baff0363f93159d658d482065033730fde7d"
+    },
+    {
+      "file": "summary.json",
+      "size": 4097,
+      "sha256": "7cad7ded997df6d30a464b1393c5431b53f5bbc991078ef6601d6f04fb228be5"
+    },
+    {
+      "file": "validation.json",
+      "size": 487,
+      "sha256": "42bc4eaca1bb81d0a616779be41e9608fe71cb845a3acc7e81276b0923b8568d"
+    },
+    {
+      "file": "verify.mjs",
+      "size": 4972,
+      "sha256": "f487aba20994ce7a78f0dc8b6e7a89043510e7349a2d169dc933a9e9bb164039"
+    }
+  ]
+}
