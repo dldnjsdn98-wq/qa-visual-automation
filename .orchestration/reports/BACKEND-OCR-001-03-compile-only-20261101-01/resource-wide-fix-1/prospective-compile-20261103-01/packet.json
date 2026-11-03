@@ -1,0 +1,446 @@
+{
+  "schema_version": 1,
+  "task": "BACKEND-OCR-001",
+  "status": "PREPARATION_ONLY_USER_EXCEPTION_AND_ADDITIONAL_ONE_PENDING_NO_EXECUTION",
+  "requested_model": "gpt-6.1-sol/high",
+  "actual_model": "unverified",
+  "basis": {
+    "path": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/stage2-compile-packet.json",
+    "length": 723066,
+    "sha256": "90289f5a5ecf1450a531df679af9cebd918010c81b6ae06f1b23713917aa0bd0"
+  },
+  "historical_final": {
+    "path": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/stage2-final-binding.json",
+    "length": 10215,
+    "sha256": "b01df755c5c9a77548e216ebf42387c7ff4d1a945045bf6e1b789a9778570f9b"
+  },
+  "inheritance": {
+    "selected_inputs": "Exact basis.selected_inputs 3180 rows/244230731 bytes;no copying,selection expansion or repin",
+    "control_rule": "For basis.current_controls positions1..20 replace ONLY explicit 1-based rows below;retain remaining9 unchanged;append additional_controls. Oldfinal convenience source/generation arrays and inherited command/output paths are not executable current authority.",
+    "unchanged_fields": [
+      "cwd",
+      "smallest_prerequisite_observation",
+      "process_model",
+      "basis.child_environment except explicitTEMP/TMP",
+      "file/tree caps except packetself131072;accounting explicitlyreplaced"
+    ],
+    "history_rule": "Superseded oldsource/gen/proof rows are historical via immutable basis/oldfinal only,never validated at their oldhash as current source or used for execution. Retained native-supply candidate/preflight/next-actions/handoff are historical evidence only;trust-policy/verification-lock stay UNCONFIGURED unchanged."
+  },
+  "control_replacements": [
+    {
+      "basis_control_1based": 1,
+      "current": {
+        "path": "C:/Dev/qa-visual-automation/desktop/bootstrap/b_host_win.cc",
+        "length": 120124,
+        "sha256": "374104cdb616e647d92cc04cbab71a3894b99cd2302695bd09d6d6941311a138"
+      }
+    },
+    {
+      "basis_control_1based": 2,
+      "current": {
+        "path": "C:/Dev/qa-visual-automation/desktop/bootstrap/build_bootstrap.py",
+        "length": 71493,
+        "sha256": "cba41eed85632c1ac7ab4284ed170bd2d630f8beac80e4b85465ca849aef7b01"
+      }
+    },
+    {
+      "basis_control_1based": 3,
+      "current": {
+        "path": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/resource-wide-fix-1/candidate-verification-lock.json",
+        "length": 421353,
+        "sha256": "559ddfa78d6775b2c3be3ffc975799cb39177cd655fa03cd394d64f4df5205aa"
+      }
+    },
+    {
+      "basis_control_1based": 4,
+      "current": {
+        "path": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/resource-wide-fix-1/source-binding.json",
+        "length": 8236,
+        "sha256": "15f10860f990a0722ad6038241509849a4661f9eb75215988efd4a1fd8e38bfd"
+      }
+    },
+    {
+      "basis_control_1based": 5,
+      "current": {
+        "path": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/resource-wide-fix-1/focused-pytest-result.json",
+        "length": 2227,
+        "sha256": "9514dcac8b9ac0dfe06fab3ae303a0e98f38dddc2224381cf23f1e5bd2eeedd3"
+      }
+    },
+    {
+      "basis_control_1based": 12,
+      "current": {
+        "path": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/resource-wide-fix-1/declarations-1/qa_b_compile_contract.hpp",
+        "length": 1536,
+        "sha256": "42936a5df811267fe07c9c0d7bfb84cc926d81e961cac50ab81212c135d586f0"
+      }
+    },
+    {
+      "basis_control_1based": 13,
+      "current": {
+        "path": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/resource-wide-fix-1/declarations-1/diagnostic-receipt.json",
+        "length": 589,
+        "sha256": "4cc754cb1a1d669c63fea4e6d5d328138d3d091df70bda7b322a818775becc3b"
+      }
+    },
+    {
+      "basis_control_1based": 14,
+      "current": {
+        "path": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/resource-wide-fix-1/generation-result.json",
+        "length": 3057,
+        "sha256": "e272751884716c34d2ca287db9c55e6425e051c930b57304f68b06db5f43a13c"
+      }
+    },
+    {
+      "basis_control_1based": 15,
+      "current": {
+        "path": "C:/Dev/qa-visual-automation/tests/backend/test_desktop_builder_binding.py",
+        "length": 59000,
+        "sha256": "8d603e6d79d5bcbc8d536d8425eaca422e49b1471eb97b4502ec9f24d62c78b2"
+      }
+    },
+    {
+      "basis_control_1based": 19,
+      "current": {
+        "path": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/resource-wide-fix-1/generation-execution-1/generation-terminal.json",
+        "length": 517,
+        "sha256": "571e34615dcce79db8ab1937a8cb7539813c20500772b71b70b995566735292a"
+      }
+    },
+    {
+      "basis_control_1based": 20,
+      "current": {
+        "path": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/resource-wide-fix-1/focused-execution-1/pytest-terminal.json",
+        "length": 517,
+        "sha256": "af316f7c5c3e96544526e57776aaeeb7e4e962c80ad742ea7132ee3eb31f7872"
+      }
+    }
+  ],
+  "additional_controls": [
+    {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/stage2-compile-packet.json",
+      "length": 723066,
+      "sha256": "90289f5a5ecf1450a531df679af9cebd918010c81b6ae06f1b23713917aa0bd0"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/stage2-coff-quote-fix.json",
+      "length": 10243,
+      "sha256": "1da43dd31b8c69fde50141c9334af918d7145c826a2c81a6cd6b378d79c172c0"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/coff-pure-fixture-packet.json",
+      "length": 29192,
+      "sha256": "54001ec332e55f698c9c9162997038c9f1240c1c8d708ed90a3ccab0cb85bbae"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/coff-pure-result.json",
+      "length": 5365,
+      "sha256": "6089593ea964818ca0d1f92f19be10bd386e448af395270ee3b9b4e4f7939def"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/coff-pure-execution-1/cases-result.json",
+      "length": 18881,
+      "sha256": "45fbe76ac307d16aa1aa3fe4e0ed0891b252d96a991a7d2ced3ec84255f2cec8"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/stage2-final-binding.json",
+      "length": 10215,
+      "sha256": "b01df755c5c9a77548e216ebf42387c7ff4d1a945045bf6e1b789a9778570f9b"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/object-compile-result.json",
+      "length": 9006,
+      "sha256": "ebc836084d799d5eb39e4be9ce45f2728ec5dd0b09d08cbc8fe299bf448af363"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/resource-wide-fix-1/stage2-final-binding.json",
+      "length": 14361,
+      "sha256": "8275ce683674d9a5b342e2da5c7c63c2304f52593a9dd9cb84bb1e875439e5fa"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/resource-wide-fix-1/future-containment-candidate-20261102-01.txt",
+      "length": 30132,
+      "sha256": "11bf80bfc40eedd9c36e396e5e30ed9e6edfc4a0b1266e25c53a2691aaecbe0e"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/resource-wide-fix-1/object-compile-recovery-20261102-01.json",
+      "length": 6167,
+      "sha256": "595f8642d8e7b07a7363a6a2f9595533d941815be727459c7bdd3a4731bc0479"
+    }
+  ],
+  "current_control_count": 30,
+  "checker_selection": {
+    "packet": {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/stage2-coff-quote-fix.json",
+      "length": 10243,
+      "sha256": "1da43dd31b8c69fde50141c9334af918d7145c826a2c81a6cd6b378d79c172c0"
+    },
+    "property": "observer.implementation",
+    "utf8_length": 4888,
+    "utf8_sha256": "72411cdff3e3a4067a785eed28af0aa4a76d79d9c4ded02df55bd5137058defb",
+    "excluded_sha256": "6cbc779661fd4b4f2fb076eea20b04394a0074914444e9c76318f81c0a5da5f8",
+    "rule": "Corrected observer only, no fallback; exact oldfinal.checker_selection scope inherited"
+  },
+  "actual_pure_proof": "Exact historical_final.actual_pure_proof refs/disposition/35cases reuseonly; its pinned outer/cases/fixture are additionalcontrols,not rerun",
+  "execution_delta": {
+    "argv": [
+      "/nologo",
+      "/c",
+      "/O2",
+      "/MT",
+      "/EHsc",
+      "/std:c++17",
+      "/W4",
+      "/Z7",
+      "/GL-",
+      "/Brepro",
+      "/showIncludes",
+      "/DQA_B_COMPILE_ONLY=1",
+      "/FoC:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/resource-wide-fix-1/prospective-compile-20261103-01/run-1/b-host-compile-only.obj",
+      "/IC:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/resource-wide-fix-1/declarations-1",
+      "/IC:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/compile-link-14-51-extra-one-exception-1/build/include",
+      "/IC:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/include",
+      "/IC:/Program Files (x86)/Windows Kits/10/Include/10.0.26100.0/ucrt",
+      "/IC:/Program Files (x86)/Windows Kits/10/Include/10.0.26100.0/shared",
+      "/IC:/Program Files (x86)/Windows Kits/10/Include/10.0.26100.0/um",
+      "C:/Dev/qa-visual-automation/desktop/bootstrap/b_host_win.cc"
+    ],
+    "command": "& 'C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/cl.exe' '/nologo' '/c' '/O2' '/MT' '/EHsc' '/std:c++17' '/W4' '/Z7' '/GL-' '/Brepro' '/showIncludes' '/DQA_B_COMPILE_ONLY=1' '/FoC:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/resource-wide-fix-1/prospective-compile-20261103-01/run-1/b-host-compile-only.obj' '/IC:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/resource-wide-fix-1/declarations-1' '/IC:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/compile-link-14-51-extra-one-exception-1/build/include' '/IC:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/include' '/IC:/Program Files (x86)/Windows Kits/10/Include/10.0.26100.0/ucrt' '/IC:/Program Files (x86)/Windows Kits/10/Include/10.0.26100.0/shared' '/IC:/Program Files (x86)/Windows Kits/10/Include/10.0.26100.0/um' 'C:/Dev/qa-visual-automation/desktop/bootstrap/b_host_win.cc'",
+    "cwd": "C:/Dev/qa-visual-automation",
+    "only_changed_argv_positions_0based": [
+      12
+    ],
+    "child_environment": "Exact basis.child_environment replace_entire_environment/only/absence_by_allowlist, changing TEMP and TMP only as below",
+    "TEMP": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-compile-only-20261101-01\\resource-wide-fix-1\\prospective-compile-20261103-01\\run-1\\temp",
+    "TMP": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-compile-only-20261101-01\\resource-wide-fix-1\\prospective-compile-20261103-01\\run-1\\temp",
+    "output_directory": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/resource-wide-fix-1/prospective-compile-20261103-01/run-1",
+    "output_other_fields": "Exact basis.output except directory;fresh directory absence includes partial/dangling/nonreparse;no overwrite or cleanup",
+    "one_cl": "NOT_AUTHORIZED until exact08packet review,human AGENTS160 exception+explicitadditionalone,thenPM activation. Oldcounts unchanged.",
+    "no_added_defines_flags_or_environment": true,
+    "relative_to": "prospective_basis.execution_delta (not original basis)",
+    "result": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/resource-wide-fix-1/prospective-compile-20261103-01/result.json"
+  },
+  "read_accounting": {
+    "source": "Historical prospective_basis.read_accounting preserved by pinned reference,not current budget. Use prospective_read_accounting below."
+  },
+  "known_owned_closure": {
+    "failed_compile": {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/object-compile-result.json",
+      "length": 9006,
+      "sha256": "ebc836084d799d5eb39e4be9ce45f2728ec5dd0b09d08cbc8fe299bf448af363"
+    },
+    "failed_compile_actual": "exec-6c0906e3 outer1/cl2;3207closed;noUNKNOWN,normalEOF/capture (historical closed failure,not success)",
+    "focused_terminal": {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/resource-wide-fix-1/focused-execution-1/pytest-terminal.json",
+      "length": 517,
+      "sha256": "af316f7c5c3e96544526e57776aaeeb7e4e962c80ad742ea7132ee3eb31f7872"
+    },
+    "focused_actual": "26PASS/161deselected child33836 exit0 closed,noUNKNOWN",
+    "generation_terminal": {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/resource-wide-fix-1/generation-execution-1/generation-terminal.json",
+      "length": 517,
+      "sha256": "571e34615dcce79db8ab1937a8cb7539813c20500772b71b70b995566735292a"
+    },
+    "generation_actual": "exec-3ba269a6 outer0/1146ms child61608 exit0 COPY FLUSH DISPOSE closed;attempt1preflightfail CLI0+attempt2success CLI1;cycle2/2closed",
+    "limits": "Knownowned evidence only;globalquiescenceUNKNOWN. Futureknownowned conflict ->STOP;no hostwide census,overlap/kill/cancel/fallback."
+  },
+  "future_execution_gates": [
+    "08 exactbody/packet/launcher review,then actual human AGENTS160 exception+explicitadditionalone,then PM activation. Nothing executes from thisfile alone.",
+    "Fresh all3180+30controls+self regular/nonreparse/held+named/FileShare.Read admission and clonlyFileVersionInfo mandatory at actualrun;now NOT_RUN.",
+    "Newrun/result/OBJ/temp pathabsence inclpartial/dangling;CreateNew;drift/writer/sharing/accessdenied/reparse/conflict STOP,not autorepin/retry/cleanup/fallback.",
+    "Accepted ownership/COPY-FLUSH-DISPOSE/closure/UNKNOWNsamecaller retention;60/10/300soft;outerhost loss can destroy all refs and cannot be contained by this source.",
+    "Onlycorrected72411 observer;no source26/pure35 rerun or actual declaration generation;clsuccess not F1F2failurebehaviorPASS/native/fullCOFF/link/P3."
+  ],
+  "preserved": {
+    "C4018": "Bline1412 signedunsigned warning deferred nonblocking",
+    "installation": "USER_REPORTED_INSTALL_COMPLETE_AND_MULTIPLE_PC_POWER_CYCLES;CIMdatedbootnotnewboundaryPASS;no causalFastStartup assertion",
+    "production": "UNCONFIGURED;qualification NOT_ESTABLISHED",
+    "old_grants": "minimalTU2/2+extra1 and priorcompile/pure/generation cycles consumed,unchanged",
+    "history": "All oldfiles remain byteexact;no source/genproof promoted tocurrent without explicit replacements",
+    "original_unknown": "exec926f/session42528 reach/child/capture/inputclosure UNKNOWN;prereviewgap historical;no rawrollout retry"
+  },
+  "actual_operations": {
+    "packet_preparation_only": true,
+    "compiler": 0,
+    "SDK_selected_reads": 0,
+    "OS_process_census": 0,
+    "tests": 0,
+    "generation": 0,
+    "IPC_VM": 0,
+    "source_or_existing_evidence_edits": 0,
+    "prepared_new_packet_files": 1
+  },
+  "prospective_basis": {
+    "path": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/resource-wide-fix-1/stage2-final-binding.json",
+    "length": 14361,
+    "sha256": "8275ce683674d9a5b342e2da5c7c63c2304f52593a9dd9cb84bb1e875439e5fa"
+  },
+  "accepted_source": {
+    "path": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/resource-wide-fix-1/future-containment-candidate-20261102-01.txt",
+    "length": 30132,
+    "sha256": "11bf80bfc40eedd9c36e396e5e30ed9e6edfc4a0b1266e25c53a2691aaecbe0e"
+  },
+  "historical_unknown_proof": {
+    "path": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/resource-wide-fix-1/object-compile-recovery-20261102-01.json",
+    "length": 6167,
+    "sha256": "595f8642d8e7b07a7363a6a2f9595533d941815be727459c7bdd3a4731bc0479"
+  },
+  "prospective_read_accounting": {
+    "selected_count": 3180,
+    "selected_bytes": 244230731,
+    "unique_controls": 30,
+    "unique_control_bytes": 3087953,
+    "input_count_excluding_self": 3210,
+    "input_bytes_excluding_self": 247318684,
+    "input_handles_with_self": 3211,
+    "additional_OBJ_handle_count": 1,
+    "hash_passes": 7,
+    "hash_rule": "initial1+preclheld/name2+postclheld/name2+postCOFFheld/name2",
+    "fixed_input_hash_bytes": 1731230788,
+    "packet_self_cap": 131072,
+    "self_hash_passes_in_body": 7,
+    "self_startup_hash_passes": 1,
+    "self_hash_upper": 1048576,
+    "OBJ_hash_passes": 3,
+    "OBJ_hash_upper": 100663296,
+    "COFF_static_read_upper": 1212436,
+    "observer_memory_hash_bytes": 4888,
+    "independent_proof_text_bytes": 753564,
+    "capture_source_text_bytes": 37133,
+    "self_text_passes": 2,
+    "self_text_upper": 262144,
+    "listed_pinned_hash_static_parse_upper": 1835212825,
+    "formula": "7*247318684+8*131072+100663296+1212436+4888+753564+37133+2*131072=1835212825",
+    "limits": "Only fixed pinned/hash/static/explicit parse upper. Capture rawstdout/stderr hash+inspection and newterminal reads recorded as actual extra delta;no totalIO/RSS/implicit OS/compiler/FileVersionInfo/diskwrite/native elapsed hardPASS. Preparation control/source reads separate;fresh3180 not read now.",
+    "startup_body_memory_hash_bytes": "Set equal to prospective_execution.body_UTF8_bytes, separate from disk hash/static sum"
+  },
+  "selected_endpoint": {
+    "thread_id": "01a06f50-21ad-7d41-9c55-676bf7d3d4fd",
+    "app_host_id": "local",
+    "cwd": "C:/Dev/qa-visual-automation",
+    "meaning": "Currently selected local app endpoint only;stable originalOS mapping UNKNOWN. PM postCIM9a0c8c is readonly evidence only,not newboot acceptance.",
+    "user_report": "USER_REPORTED_MULTIPLE_PC_POWER_CYCLES_AFTER_INSTALLATION;no repeat restart question"
+  },
+  "authorization": {
+    "current": "PREPARATION_ONLY",
+    "review_order": [
+      "08 exact packet/body/launcher delta",
+      "Coordinator single human AGENTS160 overlap exception AND explicit additional diagnosticcl1",
+      "PM exact activation",
+      "03 exactlyonce,then08 result"
+    ],
+    "AGENTS160": "Do not overlap an execution whose safe termination is unconfirmed;not waived by preparation/PMtechnical review/newoutput.",
+    "human_exception": "PENDING_NOT_ASKED_BY03",
+    "additional_invocation": "PENDING;oldgrant not reused/reset",
+    "runtime_evidence_parameters": "External fixed human andPM evidence IDs are required and recorded,not self-authorizing. Pending fields are historical preparation state,never rewritten as approval."
+  },
+  "prospective_write_boundary": {
+    "old_actual_body_reference": "Recovered24141/b5d5a424 code pins and existingaccepted30132 derivative;no rawrollout reopen",
+    "old_fixed_targets": {
+      "run": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/resource-wide-fix-1/object-compile-1",
+      "result": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/resource-wide-fix-1/object-compile-result.json"
+    },
+    "new_targets": {
+      "run": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/resource-wide-fix-1/prospective-compile-20261103-01/run-1",
+      "result": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/resource-wide-fix-1/prospective-compile-20261103-01/result.json"
+    },
+    "requested_files": [
+      "run-1/b-host-compile-only.obj",
+      "run-1/preflight.json",
+      "run-1/compile-intent.json",
+      "run-1/compile-process.json",
+      "run-1/compile-stdout.bin",
+      "run-1/compile-stderr.bin",
+      "run-1/compile-terminal.json",
+      "run-1/coff-static.json",
+      "run-1/stop.json",
+      "run-1/unknown-resolved-stop.json",
+      "result.json"
+    ],
+    "temp": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/resource-wide-fix-1/prospective-compile-20261103-01/run-1/temp",
+    "flags": {
+      "c": "/c only",
+      "debug": "/Z7 embeds debug inOBJ;no /Zi or /ZI or /Fd, no requestedPDB",
+      "PCH": "No /Yc /Yu /Fp;no requestedPCH",
+      "incremental": "/GL-;no /link /LTCG /MP /FS",
+      "dependency": "No /sourceDependencies /scanDependencies /ifcOutput;fixed /showIncludes->capturedstdout"
+    },
+    "forbidden_requested_outputs": [
+      "EXE",
+      "DLL",
+      "PDB",
+      "PCH",
+      "RES",
+      "RC",
+      "LIB",
+      "IFC",
+      "productionheader/ZIP/signing/promotion"
+    ],
+    "requested_shared_input_and_cache_writes": 0,
+    "limitations": "Requestedwrites+observednewoutput allowlist only. No filesystem security isolation from sameOS sameuser/oldprocess. Read-share locks protect existing inputfiles,not atomic directoryseals. No intended sharedcache write/USERPROFILE APPDATA inherited, but implicit MSVC/OS/profile/cache effects not provenabsent;userexception covers bounded residual risk. Unexpectedobservedoutput preserved STOP,no delete."
+  },
+  "compiler_and_dependency_selection": {
+    "compiler": {
+      "cl_path": "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/cl.exe",
+      "historical_length": 893288,
+      "historical_sha256": "b0a1818ebae6da7f18230a84e76ce839212584ac4c2ab55b97a0d5268085da57",
+      "historical_file_version": "19.51.36260.0",
+      "historical_product_version": "14.51.36260.0",
+      "method": "ExactlocalPath nonreparse/regular bounded readonlyopen+length/hash and FileVersionInfo(cl only),then same transaction selected fixed compilerDLL/header snapshot comparisons;no execute-for-version,no installedinstance/registry/host/installer census",
+      "admission": "Samebytes orSTOP. A changed installationneeds exactnewinputdisposition,not autorepin/samecommandretry. This is limited inputadmission,not installation completeness/ABI/vendor qualification."
+    },
+    "dependencies": "Exact basis.selected_inputs3180 rows unchanged:cl+selectedcompilerDLL52/85807296bytes,MSVC/UCRT/shared/UM headers2914/157135879bytes,CPythonheaders214/1287556bytes;no selectedrowcopy/currentqualificationnow.",
+    "include_paths": [
+      "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/resource-wide-fix-1/declarations-1",
+      "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/compile-link-14-51-extra-one-exception-1/build/include",
+      "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/include",
+      "C:/Program Files (x86)/Windows Kits/10/Include/10.0.26100.0/ucrt",
+      "C:/Program Files (x86)/Windows Kits/10/Include/10.0.26100.0/shared",
+      "C:/Program Files (x86)/Windows Kits/10/Include/10.0.26100.0/um"
+    ],
+    "all_control_paths": "Exact basis.current_controls20 with explicit11replacements and10additionalcontrols here,canonical case-insensitive union;not oldfinal sourcearray blindinheritance"
+  },
+  "source_delta": {
+    "F1_F2": "Reuse exact accepted30132 and exactInvoke4761/9b7ea7 without changing cleanup/capture/Wait behavior",
+    "changed_only": [
+      "Mandatory external packetsha/length andhuman/PM evidence parameters+guard",
+      "prospective qaOwn/run/result paths;packetselfbootstrap131072cap andactual selfpin fromactivation",
+      "30controls/3211handles andfixed sums",
+      "record additionalone/historicalUNKNOWN+F1F2behaviorNOT_RUN;updated accounting"
+    ],
+    "compile_source_B": "374104 unchanged;purpose diagnosticB /c,not wrapper failure-path test"
+  },
+  "prospective_execution": {
+    "body_source": "# PROSPECTIVE SOURCE ONLY. Human AGENTS160 exception+explicitadditionalone andPM activation required.\nparam([Parameter(Mandatory=$true)][string]$qaPacketExpectedSha,[Parameter(Mandatory=$true)][long]$qaPacketExpectedLength,[Parameter(Mandatory=$true)][string]$qaUserExceptionEvidence,[Parameter(Mandatory=$true)][string]$qaPMActivationEvidence)\n# F1: finally-based lifetime/evidence containment. F2: pre-Start capture-resource ownership.\nSet-StrictMode -Version Latest\n$ErrorActionPreference='Stop'\nif($qaPacketExpectedSha -cnotmatch '^[a-f0-9]{64}$' -or $qaPacketExpectedLength -le 0 -or $qaPacketExpectedLength -gt 131072 -or $qaUserExceptionEvidence -cnotmatch '^[0-9a-f-]{36}$' -or $qaPMActivationEvidence -cnotmatch '^[0-9a-f-]{36}$'){throw 'ACTIVATION_PARAMETERS_NOT_FIXED'}\n# Evidence IDs recordPM-verified decisions;they do not authorize themselves.\n$qaRoot='C:/Dev/qa-visual-automation'\n$qaParent=Join-Path $qaRoot '.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01'\n$qaResourceOwn=Join-Path $qaParent 'resource-wide-fix-1'\n$qaOwn=Join-Path $qaResourceOwn 'prospective-compile-20261103-01'\n$qaResultPath=Join-Path $qaOwn 'result.json'\n$qaClock=[Diagnostics.Stopwatch]::StartNew()\n$qaStats=[ordered]@{hash_attempts=0;hash_completed=0;hash_completed_bytes=0;bootstrap_text_reads=0;bootstrap_text_bytes=0;path_metadata_gets=0;namespace_directory_enumerations=0;by_group=@{core=@{calls=0;bytes=0};admission_delta=@{calls=0;bytes=0};OBJ=@{calls=0;bytes=0}}}\n$qaLocks=[Collections.Generic.Dictionary[string,object]]::new([StringComparer]::OrdinalIgnoreCase)\nfunction Budget {if($qaClock.Elapsed.TotalMilliseconds -gt 300000){throw 'TOTAL_OBSERVATION_BUDGET_EXPIRED'}}\nfunction Safe-Path([string]$Path){\n $full=[IO.Path]::GetFullPath($Path);$parts=[Collections.Generic.List[string]]::new()\n for($cur=$full;$cur;$cur=[IO.Path]::GetDirectoryName($cur)){$parts.Add($cur)}\n for($i=$parts.Count-1;$i -ge 0;$i--){Budget;$item=Get-Item -LiteralPath $parts[$i] -Force;$qaStats.path_metadata_gets++;if(($item.Attributes -band [IO.FileAttributes]::ReparsePoint)-ne 0){throw 'REPARSE_STOP'}}\n return $full\n}\nfunction Digest([IO.Stream]$Stream){\n $Stream.Position=0;$sha=[Security.Cryptography.SHA256]::Create();$qaStats.hash_attempts++\n try{$v=[Convert]::ToHexString($sha.ComputeHash($Stream)).ToLowerInvariant();$qaStats.hash_completed++;$qaStats.hash_completed_bytes+=$Stream.Length;$g=$qaLocks[$Stream.Name].kind;$qaStats.by_group[$g].calls++;$qaStats.by_group[$g].bytes+=$Stream.Length;return $v}finally{$sha.Dispose();$Stream.Position=0}\n}\nfunction Confirm-Stability{\n foreach($row in $qaLocks.Values){\n  Budget;[void](Safe-Path $row.path)\n  if($row.stream.Length -ne $row.length -or (Digest $row.stream) -cne $row.sha256){throw 'HELD_FILE_DRIFT'}\n  $s=[IO.File]::Open($row.path,[IO.FileMode]::Open,[IO.FileAccess]::Read,[IO.FileShare]::Read)\n  try{if($s.Length -ne $row.length -or (Digest $s) -cne $row.sha256){throw 'NAMED_FILE_DRIFT'}}finally{$s.Dispose()}\n }\n}\n$qaStatus='FAILED_PREFLIGHT_STOP_NO_RETRY';$qaFailure=$null;$qaUnknown=$false\n$qaChildren=[Collections.Generic.List[object]]::new();$qaNamespace=[Collections.Generic.List[object]]::new();$qaClosureErrors=[Collections.Generic.List[string]]::new()\n$qaObserver=$null;$qaObserverHash=$null;$qaFinal=$null;$qaBasis=$null;$qaFix=$null;$qaOld=$null;$qaCaptureText=$null;$qaVersion=$null;$qaRun=$null;$qaCoff=$null;$qaObj=$null\n$qaInvoked=$false;$qaCompilerFailure=$null;$qaCoffFailure=$null;$qaInitial=$false;$qaPre=$false;$qaPostCl=$false;$qaPostCoff=$false\n$qaEncoding=[Text.UTF8Encoding]::new($false);$qaOutputs=@();$qaRunCreated=$false\n$qaBootstrap=@(\n @((Join-Path $qaOwn 'packet.json'),$qaPacketExpectedLength,$qaPacketExpectedSha,131072,'final','core'),\n @((Join-Path $qaParent 'stage2-compile-packet.json'),723066,'90289f5a5ecf1450a531df679af9cebd918010c81b6ae06f1b23713917aa0bd0',33554432,'basis','core'),\n @((Join-Path $qaParent 'stage2-coff-quote-fix.json'),10243,'1da43dd31b8c69fde50141c9334af918d7145c826a2c81a6cd6b378d79c172c0',65536,'fix','core'),\n @((Join-Path $qaRoot '.orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/minimal-abi-extra-one-candidate.ps1'),37133,'83aca8f181741470cc393a32e5a9a56b49ab2d889d699b99ef7b437606cd2d57',33554432,'capture','core'),\n @((Join-Path $qaParent 'stage2-final-binding.json'),10215,'b01df755c5c9a77548e216ebf42387c7ff4d1a945045bf6e1b789a9778570f9b',16384,'old','core'))\n$qaFutureInvokeOwnedSource=@'\nfunction Invoke-Owned([string]$Label,[string]$Exe,[string[]]$Argv,$Environment) {\n    Budget\n    $info=[Diagnostics.ProcessStartInfo]::new()\n    $info.FileName=$Exe;$info.WorkingDirectory=$qaRun;$info.UseShellExecute=$false;$info.CreateNoWindow=$true\n    $info.RedirectStandardOutput=$true;$info.RedirectStandardError=$true;$info.RedirectStandardInput=$true\n    $info.Environment.Clear()\n    foreach($key in $Environment.Keys){$info.Environment.Add($key,$Environment[$key])}\n    foreach($arg in $Argv){$info.ArgumentList.Add($arg)}\n    New-Json (Join-Path $qaRun ($Label+'-intent.json')) ([ordered]@{exe=$Exe;argv=$Argv;environment=$Environment;wait_ms=60000;drain_ms=10000;kill_permitted=$false})\n    $p=[Diagnostics.Process]::new()\n    $out=$null;$err=$null\n    $owned=[ordered]@{label=$Label;process=$p;out=$null;err=$null;start_attempted=$false;started=$false;exit_confirmed=$false;exit_code_confirmed=$false;drained=$false;copy_out=$null;copy_err=$null;phase_tasks=@{};phase_attempted=@{};phase_parts=@{};phase_completed=@{};capture_fault=$null;handle=$null;prestart_dispose_attempted=@{};prestart_disposed=@{}}\n    $qaChildren.Add($owned)\n    try{\n        $p.StartInfo=$info\n        $out=[IO.FileStream]::new((Join-Path $qaRun ($Label+'-stdout.bin')),[IO.FileMode]::CreateNew,[IO.FileAccess]::Write,[IO.FileShare]::Read,65536,[IO.FileOptions]::Asynchronous);$owned.out=$out\n        $err=[IO.FileStream]::new((Join-Path $qaRun ($Label+'-stderr.bin')),[IO.FileMode]::CreateNew,[IO.FileAccess]::Write,[IO.FileShare]::Read,65536,[IO.FileOptions]::Asynchronous);$owned.err=$err\n        # A throwing/false Start is not evidence that no child was created.\n        $owned.start_attempted=$true\n        if(-not $p.Start()){throw 'START_UNCONFIRMED'};$owned.started=$true\n        $clock=[Diagnostics.Stopwatch]::StartNew();$owned.handle=$p.SafeHandle\n        $owned.copy_out=$p.StandardOutput.BaseStream.CopyToAsync($out)\n        $owned.copy_err=$p.StandardError.BaseStream.CopyToAsync($err)\n        $identity=[ordered]@{pid=$p.Id;start_utc=$p.StartTime.ToUniversalTime().ToString('o');handle=$owned.handle.DangerousGetHandle().ToInt64().ToString('x')}\n        $p.StandardInput.Close()\n        New-Json (Join-Path $qaRun ($Label+'-process.json')) $identity\n        $left=[int][Math]::Max(0,[Math]::Floor(60000-$clock.Elapsed.TotalMilliseconds))\n        $owned.exit_confirmed=$p.WaitForExit($left)\n        if(-not $owned.exit_confirmed -or $clock.Elapsed.TotalMilliseconds -gt 60000){throw 'CHILD_DEADLINE_UNKNOWN_NO_OVERLAP'}\n        $drain=[Diagnostics.Stopwatch]::StartNew()\n        foreach($phase in @('COPY','FLUSH','DISPOSE')){\n            $all=Capture-Phase $owned $phase\n            $left=[int][Math]::Max(0,[Math]::Floor(10000-$drain.Elapsed.TotalMilliseconds))\n            if($left -eq 0 -or (-not $all.IsCompleted -and -not $all.Wait($left))){throw ('DRAIN_UNKNOWN_'+$phase)}\n            [void]$all.GetAwaiter().GetResult()\n            $owned.phase_completed[$phase]=$true\n            if($drain.Elapsed.TotalMilliseconds -gt 10000){throw ('DRAIN_UNKNOWN_'+$phase)}\n        }\n        $owned.drained=$true\n        $code=$p.ExitCode\n        $owned.exit_code_confirmed=$true\n        if((Get-Item -LiteralPath (Join-Path $qaRun ($Label+'-stdout.bin'))).Length -gt 33554432 -or (Get-Item -LiteralPath (Join-Path $qaRun ($Label+'-stderr.bin'))).Length -gt 33554432){throw 'CAPTURE_TOO_LARGE_NO_ACCEPTANCE'}\n        New-Json (Join-Path $qaRun ($Label+'-terminal.json')) ([ordered]@{identity=$identity;exit_code=$code;owned_exit=$true;copy_flush_dispose_completed=$true;termination_requests=0;stdout_sha256=(Get-FileHash -LiteralPath (Join-Path $qaRun ($Label+'-stdout.bin'))).Hash.ToLowerInvariant();stderr_sha256=(Get-FileHash -LiteralPath (Join-Path $qaRun ($Label+'-stderr.bin'))).Hash.ToLowerInvariant();descendant_quiescence='NOT_GLOBALLY_OBSERVED';completed_utc=[DateTimeOffset]::UtcNow.ToString('o')})\n        if($code -ne 0){throw ('CHILD_NONZERO_'+$Label)}\n    }catch{\n        if(-not $owned.start_attempted){\n            # No Start attempt: dispose only this registered attempt's created resources, once.\n            foreach($part in @('out','err','process')){\n                if($null -eq $owned[$part] -or $owned.prestart_dispose_attempted.ContainsKey($part)){continue}\n                $owned.prestart_dispose_attempted[$part]=$true\n                try{$owned[$part].Dispose();$owned.prestart_disposed[$part]=$true}catch{\n                    $script:qaUnknown=$true\n                    $owned.capture_fault='PRESTART_CLEANUP_UNKNOWN'\n                }\n            }\n        }\n        if($owned.start_attempted -and (-not $owned.exit_confirmed -or -not $owned.exit_code_confirmed -or -not $owned.drained)){$script:qaUnknown=$true}\n        throw\n    }\n}\n'@\n\n$qaClosed=0;$qaInputCloseAttempted=$false;$qaEvidenceFailure=$null\ntry{\n\ntry{\n [void](Safe-Path $qaOwn)\n try{[void][IO.File]::GetAttributes($qaResultPath);throw 'RESULT_EXISTS_NO_OVERWRITE'}catch [IO.FileNotFoundException]{}catch [IO.DirectoryNotFoundException]{}\n foreach($spec in $qaBootstrap){\n  $full=Safe-Path $spec[0];if((Get-Item -LiteralPath $full).PSIsContainer){throw 'REGULAR_FILE_REQUIRED'}\n  $s=[IO.File]::Open($full,[IO.FileMode]::Open,[IO.FileAccess]::Read,[IO.FileShare]::Read)\n  $row=[ordered]@{path=$full;length=$s.Length;sha256=$spec[2];stream=$s;handle=$s.SafeFileHandle;kind=$spec[5]};$qaLocks.Add($full,$row)\n  if($s.Length -ne $spec[1] -or $s.Length -gt $spec[3]){throw 'BOOTSTRAP_LENGTH_DRIFT'}\n  if((Digest $s) -cne $spec[2]){throw 'BOOTSTRAP_SHA_DRIFT'}\n  $reader=[IO.StreamReader]::new($s,[Text.UTF8Encoding]::new($false,$true),$false,4096,$true)\n  try{$text=$reader.ReadToEnd();$qaStats.bootstrap_text_reads++;$qaStats.bootstrap_text_bytes+=$s.Length}finally{$reader.Dispose();$s.Position=0}\n  switch($spec[4]){'final'{$qaFinal=$text|ConvertFrom-Json};'basis'{$qaBasis=$text|ConvertFrom-Json};'fix'{$qaFix=$text|ConvertFrom-Json};'capture'{$qaCaptureText=$text};'old'{$qaOld=$text|ConvertFrom-Json}}\n }\n\n if($qaBasis.cwd -cne $qaRoot -or $qaBasis.child_environment.replace_entire_environment -ne $true){throw 'EXACT_CWD_ENV_AMBIGUITY'}\n $qaObserverBytes=$qaEncoding.GetBytes($qaFix.observer.implementation);$h=[Security.Cryptography.SHA256]::Create()\n try{$qaObserverHash=[Convert]::ToHexString($h.ComputeHash($qaObserverBytes)).ToLowerInvariant()}finally{$h.Dispose()}\n if($qaObserverBytes.Length -ne 4888 -or $qaObserverHash -cne '72411cdff3e3a4067a785eed28af0aa4a76d79d9c4ded02df55bd5137058defb'){throw 'CORRECTED_OBSERVER_PIN'}\n $qaObserver=[scriptblock]::Create($qaFix.observer.implementation)\n $tokens=$null;$errors=$null;$ast=[Management.Automation.Language.Parser]::ParseInput($qaCaptureText,[ref]$tokens,[ref]$errors)\n $functions=@($ast.EndBlock.Statements|Where-Object {$_ -is [Management.Automation.Language.FunctionDefinitionAst] -and $_.Name -in @('Budget','New-Json','Capture-Phase','Invoke-Owned','Wait-UncertainOwned')})\n if($errors.Count -or $functions.Count -ne 5){throw 'CAPTURE_FUNCTION_SELECTION'}\n foreach($fun in $functions){$src=$fun.Extent.Text;if($fun.Name -eq 'Invoke-Owned'){$src=$qaFutureInvokeOwnedSource;$src=$src.Replace('$info.WorkingDirectory=$qaRun','$info.WorkingDirectory=$qaRoot').Replace('environment=$Environment;wait_ms','environment=$qaEnvironmentEvidence;wait_ms')};. ([scriptblock]::Create($src))}\n $qaControls=@(for($i=1;$i -le 20;$i++){$replace=@($qaFinal.control_replacements|Where-Object basis_control_1based -eq $i);if($replace.Count -gt 1){throw 'REPLACEMENT_DUPLICATE'};if($replace.Count){$replace[0].current}else{$qaBasis.current_controls[$i-1]}})+@($qaFinal.additional_controls)\n if($qaControls.Count -ne 30 -or ($qaControls|Measure-Object length -Sum).Sum -ne 3087953 -or $qaBasis.selected_inputs.Count -ne 3180){throw 'FIXED_INPUT_SET'}\n $qaAll=@($qaControls)+@($qaBasis.selected_inputs)+@([pscustomobject]@{path=$qaBootstrap[0][0];length=$qaPacketExpectedLength;sha256=$qaBootstrap[0][2]})\n $qaExpected=[Collections.Generic.Dictionary[string,object]]::new([StringComparer]::OrdinalIgnoreCase)\n foreach($pin in $qaAll){$full=[IO.Path]::GetFullPath($pin.path);if($qaExpected.ContainsKey($full)){throw 'INPUT_DUPLICATE_OR_ALIAS'};$qaExpected.Add($full,$pin)}\n if($qaExpected.Count -ne 3211 -or ($qaAll|Measure-Object length -Sum).Sum -ne (247318684L+$qaPacketExpectedLength)){throw 'INPUT_COUNT_OR_BYTES'}\n $qaRun=$qaFinal.execution_delta.output_directory\n foreach($path in @($qaRun,(Join-Path $qaRun 'b-host-compile-only.obj'))){\n  $parts=[Collections.Generic.List[string]]::new();for($cur=[IO.Path]::GetFullPath($path);$cur;$cur=[IO.Path]::GetDirectoryName($cur)){$parts.Add($cur)}\n  for($j=$parts.Count-1;$j -ge 0;$j--){Budget;try{$attr=[IO.File]::GetAttributes($parts[$j]);if(($attr -band [IO.FileAttributes]::ReparsePoint)-ne 0){throw 'OUTPUT_PARENT_REPARSE'};if($parts[$j] -eq [IO.Path]::GetFullPath($path)){throw 'OUTPUT_OR_PARTIAL_EXISTS'}}catch [IO.FileNotFoundException]{}catch [IO.DirectoryNotFoundException]{}}\n }\n $qaRoots=@($qaBasis.historical_input_snapshot.selection.compiler_root)+@($qaBasis.historical_input_snapshot.selection.header_roots)+@($qaBasis.historical_input_snapshot.selection.cpython_header_root)\n foreach($phase in @('INITIAL','PRECL','POST_COFF')){\n  if($phase -eq 'PRECL'){Confirm-Stability;$qaPre=$true}\n  if($phase -eq 'POST_COFF'){Confirm-Stability;$qaPostCoff=$true}\n  foreach($rootName in $qaRoots){\n   $root=Safe-Path $rootName;$qaIsCompiler=$root -eq [IO.Path]::GetFullPath($qaRoots[0])\n   $expectedNames=[Collections.Generic.HashSet[string]]::new([StringComparer]::OrdinalIgnoreCase)\n   $expectedDirs=[Collections.Generic.HashSet[string]]::new([StringComparer]::OrdinalIgnoreCase);[void]$expectedDirs.Add($root)\n   foreach($pin in $qaBasis.selected_inputs){$p=[IO.Path]::GetFullPath($pin.path);if($p.StartsWith($root+'\\',[StringComparison]::OrdinalIgnoreCase)){[void]$expectedNames.Add($p);for($d=[IO.Path]::GetDirectoryName($p);$d -and ($d -eq $root -or $d.StartsWith($root+'\\',[StringComparison]::OrdinalIgnoreCase));$d=[IO.Path]::GetDirectoryName($d)){[void]$expectedDirs.Add($d)}}}\n   $queue=[Collections.Generic.Queue[string]]::new();$queue.Enqueue($root);$seen=[Collections.Generic.HashSet[string]]::new([StringComparer]::OrdinalIgnoreCase);$dirCount=0;$bytes=0L\n   while($queue.Count){\n    Budget;$dir=$queue.Dequeue();$dirCount++;if($dirCount -gt 1024){throw 'TREE_DIRECTORY_BOUND'};$items=0;$qaStats.namespace_directory_enumerations++\n    foreach($entry in [IO.Directory]::EnumerateFileSystemEntries($dir)){\n     Budget;$items++;if($items -gt 4096){throw 'DIRECTORY_ENTRY_BOUND'}\n     $p=Safe-Path $entry;$item=Get-Item -LiteralPath $p -Force\n     if($item.PSIsContainer){if(-not $expectedDirs.Contains($p)){throw ('NAMESPACE_UNEXPECTED_DIRECTORY '+$p)};$queue.Enqueue($p);continue}\n     $selected=(-not $qaIsCompiler) -or ([IO.Path]::GetExtension($p) -ieq '.dll') -or $p -ieq (Join-Path $root 'cl.exe')\n     if(-not $selected){continue}\n     if(-not $expectedNames.Contains($p) -or -not $seen.Add($p)){throw ('NAMESPACE_SELECTED_ADDITION_OR_ALIAS '+$p)}\n     $bytes+=$item.Length;if($seen.Count -gt 10000 -or $bytes -gt 1073741824){throw 'TREE_FILE_OR_BYTE_BOUND'}\n     if($item.Length -ne $qaExpected[$p].length){throw ('NAMESPACE_LENGTH_DRIFT '+$p)}\n    }\n   }\n   if(-not $seen.SetEquals($expectedNames) -or $dirCount -ne $expectedDirs.Count){throw ('NAMESPACE_SELECTED_MISSING '+$root)}\n   $qaNamespace.Add([ordered]@{phase=$phase;root=$root;files=$seen.Count;directories=$dirCount;bytes=$bytes})\n  }\n\n  if($phase -eq 'INITIAL'){\n   foreach($pin in $qaAll){\n    Budget;$full=[IO.Path]::GetFullPath($pin.path);if($qaLocks.ContainsKey($full)){continue}\n    $full=Safe-Path $full;if((Get-Item -LiteralPath $full -Force).PSIsContainer){throw 'REGULAR_FILE_REQUIRED'}\n    $cap=33554432L\n    if($full -eq [IO.Path]::GetFullPath(($qaFinal.control_replacements|Where-Object basis_control_1based -eq 12).current.path)){$cap=65536}\n    if($full -eq [IO.Path]::GetFullPath(($qaFinal.control_replacements|Where-Object basis_control_1based -eq 13).current.path) -or $full -eq [IO.Path]::GetFullPath(($qaFinal.control_replacements|Where-Object basis_control_1based -eq 14).current.path)){$cap=32768}\n    if($full -eq [IO.Path]::GetFullPath($qaFinal.checker_selection.packet.path)){$cap=65536}\n    if($full -eq [IO.Path]::GetFullPath($qaOld.actual_pure_proof.fixture.path)){$cap=131072}\n    if($full -eq [IO.Path]::GetFullPath($qaOld.actual_pure_proof.outer.path) -or $full -eq [IO.Path]::GetFullPath($qaOld.actual_pure_proof.cases.path)){$cap=65536}\n    $s=[IO.File]::Open($full,[IO.FileMode]::Open,[IO.FileAccess]::Read,[IO.FileShare]::Read)\n    $row=[ordered]@{path=$full;length=$s.Length;sha256=$pin.sha256;stream=$s;handle=$s.SafeFileHandle;kind='core'};$qaLocks.Add($full,$row)\n    if($s.Length -le 0 -or $s.Length -gt $cap -or $s.Length -ne $pin.length){throw ('INPUT_LENGTH_CAP '+$full)}\n    if((Digest $s) -cne $pin.sha256){throw ('INITIAL_PIN_DRIFT '+$full)}\n   }\n   # Read known closure proofs only from the already held and freshly hashed controls.\n   $qaClosureProofs=@()\n   foreach($path in @($qaFinal.known_owned_closure.failed_compile.path,$qaFinal.known_owned_closure.focused_terminal.path,$qaFinal.known_owned_closure.generation_terminal.path)){\n    $stream=$qaLocks[[IO.Path]::GetFullPath($path)].stream\n    $reader=[IO.StreamReader]::new($stream,[Text.UTF8Encoding]::new($false,$true),$false,4096,$true)\n    try{$text=$reader.ReadToEnd();$qaStats.bootstrap_text_reads++;$qaStats.bootstrap_text_bytes+=$stream.Length;$qaClosureProofs+=($text|ConvertFrom-Json)}finally{$reader.Dispose();$stream.Position=0}\n   }\n   if($qaClosureProofs[0].unknown -or $qaClosureProofs[0].normal_closed_handles -ne 3207 -or $qaClosureProofs[0].closure_errors.Count -or @($qaClosureProofs[0].compiler_children|Where-Object{-not $_.exit_confirmed -or -not $_.drained}).Count){throw 'KNOWN_COMPILE_CONFLICT'}\n   foreach($terminal in @($qaClosureProofs[1],$qaClosureProofs[2])){if($terminal.exit_code -ne 0 -or -not $terminal.owned_exit -or -not $terminal.copy_flush_dispose_completed){throw 'KNOWN_CAPTURE_CONFLICT'}}\n   $qaChangedArgv=@(for($i=0;$i -lt $qaBasis.argv.Count;$i++){if($qaFinal.execution_delta.argv[$i] -cne $qaBasis.argv[$i]){$i}})\n   if(($qaChangedArgv -join ',') -cne '12,13' -or $qaFinal.execution_delta.argv.Count -ne $qaBasis.argv.Count){throw 'ARGV_DELTA'}\n   $qaExpectedCommand=\"& '\"+$qaBasis.smallest_prerequisite_observation.cl_path+\"' \"+(($qaFinal.execution_delta.argv|ForEach-Object{\"'\"+$_+\"'\"}) -join ' ')\n   if($qaFinal.execution_delta.command -cne $qaExpectedCommand -or $qaFinal.execution_delta.cwd -cne $qaRoot){throw 'EXACT_COMMAND_CWD'}\n   $qaInitial=$true;$cl=[IO.Path]::GetFullPath($qaBasis.smallest_prerequisite_observation.cl_path)\n   if($qaExpected[$cl].length -ne 893288 -or $qaExpected[$cl].sha256 -cne 'b0a1818ebae6da7f18230a84e76ce839212584ac4c2ab55b97a0d5268085da57'){throw 'CL_PIN'}\n   $v=[Diagnostics.FileVersionInfo]::GetVersionInfo($cl);$qaVersion=[ordered]@{file_version=$v.FileVersion;product_version=$v.ProductVersion;api_calls=1;implicit_read_bytes='NOT_INSTRUMENTED'}\n   if($v.FileVersion -cne '19.51.36260.0' -or $v.ProductVersion -cne '14.51.36260.0'){throw 'CL_VERSION_DRIFT'}\n  }\n  if($phase -eq 'PRECL'){\n   Budget\n   try{[void][IO.File]::GetAttributes($qaRun);throw 'OUTPUT_EXISTS_AT_LAUNCH'}catch [IO.FileNotFoundException]{}catch [IO.DirectoryNotFoundException]{}\n   [void](New-Item -Path $qaRun -ItemType Directory -ErrorAction Stop);$qaRunCreated=$true\n   [void](New-Item -Path (Join-Path $qaRun 'temp') -ItemType Directory -ErrorAction Stop)\n   $qaEnvironment=[ordered]@{};foreach($prop in $qaBasis.child_environment.only.PSObject.Properties){$qaEnvironment[$prop.Name]=[string]$prop.Value}\n   $qaEnvironment['TEMP']=$qaFinal.execution_delta.TEMP;$qaEnvironment['TMP']=$qaFinal.execution_delta.TMP\n   $qaEnvironmentEvidence=[ordered]@{replace_environment=$true;only=$qaEnvironment;parent_mutations=0;inherited_secrets_logged=$false}\n   New-Json (Join-Path $qaRun 'preflight.json') ([ordered]@{scope='DIAGNOSTIC_B_OBJECT_ONLY_CURRENT_HELD_INPUTS';final_sha256=$qaBootstrap[0][2];basis_sha256=$qaBootstrap[1][2];historical_final_sha256=$qaBootstrap[4][2];corrected_observer_sha256=$qaObserverHash;initial=$qaInitial;precl_stability=$qaPre;held_input_count=$qaLocks.Count;namespace=$qaNamespace.ToArray();cl_version=$qaVersion;exact_command=$qaFinal.execution_delta.command;exact_argv=$qaFinal.execution_delta.argv;cwd=$qaBasis.cwd;environment=$qaEnvironmentEvidence;known_owned_conflict=$false;globalquiet='NOT_ESTABLISHED';single_invocation_no_retry=$true;historical_native_cycle='2of2 plus extra1 exhausted unchanged'})\n   $qaInvoked=$true\n   try{Invoke-Owned 'compile' $qaBasis.smallest_prerequisite_observation.cl_path ([string[]]$qaFinal.execution_delta.argv) $qaEnvironment}catch{$qaCompilerFailure=$_.Exception.Message;if($qaUnknown){throw}}\n   Confirm-Stability;$qaPostCl=$true\n   if($null -ne $qaCompilerFailure){throw $qaCompilerFailure}\n   $objPath=Safe-Path (Join-Path $qaRun 'b-host-compile-only.obj')\n   if((Get-Item -LiteralPath $objPath).PSIsContainer){throw 'OBJ_NOT_REGULAR'}\n   $s=[IO.File]::Open($objPath,[IO.FileMode]::Open,[IO.FileAccess]::Read,[IO.FileShare]::Read)\n   $qaObj=[ordered]@{path=$objPath;length=$s.Length;sha256=$null;stream=$s;handle=$s.SafeFileHandle;kind='OBJ'};$qaLocks.Add($objPath,$qaObj)\n   if($s.Length -le 0 -or $s.Length -gt 33554432){throw 'OBJ_SIZE_CAP'}\n   $qaObj.sha256=Digest $s\n   try{$qaCoff=& $qaObserver -Stream $s;if($qaCoff.scope -cne 'ORDINARY_COFF_AMD64_AND_DIAGNOSTIC_DIRECTIVE_ONLY'){throw 'COFF_SCOPE'}}catch{$qaCoffFailure=$_.Exception.Message}\n  }\n }\n if($null -ne $qaCoffFailure){throw ('COFF_REJECT_'+$qaCoffFailure)}\n foreach($item in Get-ChildItem -LiteralPath $qaRun -File){\n  if($item.Name -notin @('preflight.json','compile-intent.json','compile-process.json','compile-stdout.bin','compile-stderr.bin','compile-terminal.json','b-host-compile-only.obj')){throw ('UNEXPECTED_OWN_OUTPUT '+$item.Name)}\n }\n foreach($entry in [IO.Directory]::EnumerateFileSystemEntries((Join-Path $qaRun 'temp'))){$attr=[IO.File]::GetAttributes($entry);if(($attr -band [IO.FileAttributes]::ReparsePoint)-ne 0 -or [IO.Path]::GetExtension($entry) -iin @('.exe','.dll','.pdb','.rc','.res','.lib','.obj','.node')){throw 'UNEXPECTED_TEMP_OUTPUT'}}\n New-Json (Join-Path $qaRun 'coff-static.json') ([ordered]@{observer_sha256=$qaObserverHash;object_path=$qaObj.path;length=$qaObj.length;sha256=$qaObj.sha256;result=$qaCoff;scope='DIAGNOSTIC_ORDINARY_COFF_NOT_LINK_OR_NATIVE_ACCEPTANCE'})\n Budget;$qaStatus='DIAGNOSTIC_B_OBJECT_AND_SCOPED_COFF_RECORDED'\n}catch{\n $qaFailure=$_.Exception.Message\n # Budget failure alone does not undo known exit/capture state or imply a pending child.\n if($qaUnknown){$qaStatus='UNKNOWN_STOP_NO_OVERLAP_RETAIN_SAME_CALLER'}elseif($qaInvoked){$qaStatus='FAILED_DIAGNOSTIC_COMPILE_OR_COFF_STOP_NO_RETRY'}else{$qaStatus='FAILED_PREFLIGHT_SINGLE_GRANT_CONSUMED_NO_RETRY'}\n\n}\n}finally{\n    # F1: lifetime handling precedes all optional metadata and logging.\n    try{\n        if(-not $qaUnknown -and -not $qaInputCloseAttempted){\n            $qaInputCloseAttempted=$true\n            foreach($row in $qaLocks.Values){\n                try{\n                    $row.stream.Dispose()\n                    if(-not $row.handle.IsClosed){throw 'INPUT_HANDLE_CLOSE_UNCONFIRMED'}\n                    $qaClosed++\n                }catch{\n                    $qaUnknown=$true;$qaStatus='UNKNOWN_INPUT_HANDLE_CLOSURE'\n                    try{$qaClosureErrors.Add($row.path)}catch{}\n                    break\n                }\n            }\n        }\n    }catch{$qaUnknown=$true;$qaStatus='UNKNOWN_INPUT_HANDLE_CLOSURE'}\n    if($qaUnknown){$global:qaResourceWideCompileUnknown=@($qaLocks,$qaChildren,$qaObserver,$qaObj)}\n    try{\n if($qaRunCreated -and ($null -ne $qaFailure -or $qaUnknown)){try{New-Json (Join-Path $qaRun 'stop.json') ([ordered]@{status=$qaStatus;reason=$qaFailure;unknown=$qaUnknown;no_retry=$true;no_kill=$true;preserve_outputs=$true}) -Recovery $true}catch{try{[Console]::Error.WriteLine('STOP_EVIDENCE_WRITE_FAILED')}catch{}}}\n$qaChild=@($qaChildren|ForEach-Object {[ordered]@{start_attempted=$_.start_attempted;started=$_.started;exit_confirmed=$_.exit_confirmed;exit_code_confirmed=$_.exit_code_confirmed;drained=$_.drained;phases=@($_.phase_completed.Keys);pid=$(if($_.started){$_.process.Id}else{$null});exit_code=$(if($_.exit_code_confirmed){$_.process.ExitCode}else{$null})}})\n$qaObjectEvidence=if($null -ne $qaObj){[ordered]@{path=$qaObj.path;length=$qaObj.length;sha256=$qaObj.sha256}}else{$null}\n$qaRawEvidence=$null;$qaRawContentReadBytes=0L;$qaNewTerminalReadBytes=0L;$qaWarnings=@()\nif($qaRunCreated -and -not $qaUnknown){\n $tp=Join-Path $qaRun 'compile-terminal.json'\n if([IO.File]::Exists($tp)){\n  $qaNewTerminalReadBytes=(Get-Item -LiteralPath $tp).Length\n  $qaTerminalEvidence=Get-Content -LiteralPath $tp -Raw|ConvertFrom-Json\n  $op=Join-Path $qaRun 'compile-stdout.bin';$ep=Join-Path $qaRun 'compile-stderr.bin'\n  $ol=(Get-Item -LiteralPath $op).Length;$el=(Get-Item -LiteralPath $ep).Length\n  $qaRawEvidence=[ordered]@{stdout=[ordered]@{path=$op;length=$ol;sha256=$qaTerminalEvidence.stdout_sha256};stderr=[ordered]@{path=$ep;length=$el;sha256=$qaTerminalEvidence.stderr_sha256};hashes_from='Acceptedcapture terminal,not recomputed';capture_hash_bytes=($ol+$el);terminal=$qaTerminalEvidence}\n  if($ol -le 33554432 -and $el -le 33554432){\n   $ot=[IO.File]::ReadAllText($op);$et=[IO.File]::ReadAllText($ep);$qaRawContentReadBytes=$ol+$el\n   $qaWarnings=@(($ot+$et) -split '\\r?\\n'|Where-Object{$_ -match '(?i)(warning|error|fatal) C[0-9]+'})\n  }\n }\n}\n$qaRecord=[ordered]@{\n status=$qaStatus;failure=$qaFailure;requested_model='gpt-6.1-sol/high';actual_model='unverified';requires_actual_outer_caller_exit=$true;wrapper_pid=$PID;wrapper_start_utc=([Diagnostics.Process]::GetCurrentProcess()).StartTime.ToUniversalTime().ToString('o');observed_utc=[DateTimeOffset]::UtcNow.ToString('o');elapsed_ms=$qaClock.Elapsed.TotalMilliseconds\n final_binding_sha256=$qaBootstrap[0][2];basis_sha256=$qaBootstrap[1][2];correction_sha256=$qaBootstrap[2][2];historical_final_sha256=$qaBootstrap[4][2]\n exact_command=$(if($null -ne $qaFinal){$qaFinal.execution_delta.command}else{$null});exact_argv=$(if($null -ne $qaFinal){$qaFinal.execution_delta.argv}else{$null});cwd=$qaRoot;child_environment=$(if($qaInvoked){$qaEnvironmentEvidence}else{$null})\n historical_exec926f_lifetime='UNKNOWN_UNCHANGED';user_exception_evidence=$qaUserExceptionEvidence;PM_activation_evidence=$qaPMActivationEvidence;F1_F2_behavior_tests='NOT_RUN';invocation_attempts=[int]$qaInvoked;authorized_invocations=1;compiler_children=$qaChild;initial=$qaInitial;precl=$qaPre;postcl=$qaPostCl;postCOFF=$qaPostCoff;hash=$qaStats\n expected_input_handles=3211;held_input_handles=($qaLocks.Count-[int]($null -ne $qaObj));OBJ_handle_count=[int]($null -ne $qaObj);held_total_handles=$qaLocks.Count;normal_closed_handles=$qaClosed;closure_errors=@($qaClosureErrors);namespace=$qaNamespace.ToArray();cl_version=$qaVersion\n object=$qaObjectEvidence;coff=$qaCoff;raw_capture=$qaRawEvidence;diagnostics=$qaWarnings;observer_used_sha256=$(if($null -ne $qaFix){$qaObserverHash}else{$null});observer_utf8_hash_bytes=4888;unknown=$qaUnknown\n additional_read_delta=[ordered]@{preparation_JSON_read_bytes=9006;preparation_wrapper_static_parse_errors=$qaFinal.preparation_static_validation.body_parse_errors;preparation_body_sha256=$qaFinal.prospective_execution.body_sha256;preparation_validation_scope='STATIC_PARSE_ONLY_NOT_BEHAVIOR';preparation_wrapper_invocations=0;post_capture_terminal_read_bytes=$qaNewTerminalReadBytes;post_capture_raw_content_read_bytes=$qaRawContentReadBytes;runtime_bootstrap_and_closure_read_count=$qaStats.bootstrap_text_reads;runtime_bootstrap_and_closure_read_bytes=$qaStats.bootstrap_text_bytes;capture_source_independent_text_bytes=37133;capture_source_read='Extra beyond listedproofplan; hashed once inside core,then this separate37133byte text read';self_text_bytes=$qaPacketExpectedLength;closure_text_bytes=10040;observer_utf8_memory_hash_bytes=4888;raw_stdout_stderr_hash='Acceptedcapture hashes closedstdout/stderr once;rawhash byte total is sum actualstdoutstderr lengths in compileterminal/process files;postdisplay/read delta separately reported';cl_FileVersionInfo_calls=$(if($null -ne $qaVersion){1}else{0});implicit_FileVersionInfo_bytes='NOT_INSTRUMENTED'}\n listed_hash_static_proof_plan_bytes=$qaFinal.prospective_read_accounting.listed_pinned_hash_static_parse_upper;limits='Explicit hash/static/proof plan only;not totalIO/RSS/disk/native timehardPASS. OrdinaryAMD64COFF/limiteddirectivegrammar only,notfullCOFF/linkenforcement/nativequalification. Held/named snapshots are not atomicparentseal or protection from all transient additions;acceptedbasis limitation retained.'\n remaining_C4018='Signedunsigned warning atBline1412 deferred nonblocking;actualraw diagnosis must be checked';changes=[ordered]@{existing_sources_files=0;new_output_directory=$qaRunCreated;link_RC_EXE_DLL_PDB_image=0;produced_image_execution=0;install_DB_security_delete_push_deploy=0}\n grant='PROSPECTIVE_DIAGNOSTIC_B_C_ADDITIONAL_ONE_CONSUMED_NO_RETRY;original grants remain consumed unchanged';qualification='NOT_NATIVE_PRODUCT_ACCEPTANCE';globalquiet_installerexit_vendor='NOT_ESTABLISHED';installation='USER_REPORTED_COMPLETE_ONLY'\n}\n$qaBytes=$qaEncoding.GetBytes(($qaRecord|ConvertTo-Json -Depth 20))\n$out=[IO.File]::Open($qaResultPath,[IO.FileMode]::CreateNew,[IO.FileAccess]::Write,[IO.FileShare]::Read)\ntry{$out.Write($qaBytes,0,$qaBytes.Length);$out.Flush($true)}finally{$out.Dispose()}\ntry{[Console]::WriteLine(($qaRecord|ConvertTo-Json -Depth 20 -Compress))}catch{}\n    }catch{\n        $qaEvidenceFailure=$_.Exception.Message\n        try{[Console]::Error.WriteLine('FINAL_EVIDENCE_FAILED_PRESERVE_OUTPUTS '+$qaEvidenceFailure)}catch{}\n    }finally{\n        if($qaUnknown){\n            $global:qaResourceWideCompileUnknown=@($qaLocks,$qaChildren,$qaObserver,$qaObj)\n            try{[Console]::Error.WriteLine('UNKNOWN_KEEP_SAME_CALLER_REFERENCES_NO_OVERLAP_NO_RETRY')}catch{}\n            try{\n                $qaPrestartCleanupPending=@($qaChildren|Where-Object{-not $_.start_attempted -and $_.capture_fault -eq 'PRESTART_CLEANUP_UNKNOWN'}).Count -gt 0\n                if(-not $qaPrestartCleanupPending -and (Get-Command Wait-UncertainOwned -ErrorAction SilentlyContinue)){[void](Wait-UncertainOwned)}\n            }catch{\n                try{[Console]::Error.WriteLine('UNCERTAIN_WAIT_FAILED_RETAIN_SAME_CALLER')}catch{}\n            }\n            while($true){try{[Threading.Thread]::Sleep(30000)}catch{}}\n        }\n    }\n}\nif($null -ne $qaFailure -or $null -ne $qaEvidenceFailure){exit 1}\nexit 0\n\n",
+    "body_sha256": "1f93ed6574a007f6f84a9c30e7f449dd26f4d0267d697e6414c1951b72571820",
+    "body_UTF8_bytes": 31250,
+    "selection": "Onlythis exact sourcefield fromexternallypinnedpacket;not generic runner or arbitraryplan evaluation",
+    "Invoke_owned_UTF8_bytes": 4761,
+    "Invoke_owned_sha256": "9b7ea7aa4608c16413c67d5150714d14aeeb22afe4a9cb99a3927400d1afb6e3"
+  },
+  "activation": {
+    "status": "NOT_AUTHORIZED",
+    "startup_source_template": "$ErrorActionPreference='Stop'\n$qaActivationPacketPath='C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/resource-wide-fix-1/prospective-compile-20261103-01/packet.json'\n$qaActivationPacketSha='__REVIEWED_PACKET_SHA256__'\n$qaActivationPacketLength=__REVIEWED_PACKET_LENGTH__\n$qaActivationHumanEvidence='__HUMAN_EXCEPTION_MESSAGE_UUID__'\n$qaActivationPMEvidence='__PM_ACTIVATION_TURN_UUID__'\n# One fixed artifact only. No fallback, alternate reader, installation or authorization lookup.\nfor($c=[IO.Path]::GetFullPath($qaActivationPacketPath);$c;$c=[IO.Path]::GetDirectoryName($c)){if(([IO.File]::GetAttributes($c) -band [IO.FileAttributes]::ReparsePoint)-ne 0){throw 'ACTIVATION_REPARSE'}}\n$stream=[IO.File]::Open($qaActivationPacketPath,[IO.FileMode]::Open,[IO.FileAccess]::Read,[IO.FileShare]::Read)\ntry{\n if($stream.Length -ne $qaActivationPacketLength -or $stream.Length -gt 131072){throw 'ACTIVATION_PACKET_LENGTH'}\n $h=[Security.Cryptography.SHA256]::Create()\n try{$digest=[Convert]::ToHexString($h.ComputeHash($stream)).ToLowerInvariant()}finally{$h.Dispose()}\n if($digest -cne $qaActivationPacketSha){throw 'ACTIVATION_PACKET_HASH'}\n $stream.Position=0;$reader=[IO.StreamReader]::new($stream,[Text.UTF8Encoding]::new($false,$true),$false,4096,$true)\n try{$text=$reader.ReadToEnd()}finally{$reader.Dispose()}\n}finally{$stream.Dispose()}\n$packet=$text|ConvertFrom-Json\n$bytes=[Text.UTF8Encoding]::new($false).GetBytes($packet.prospective_execution.body_source)\n$h=[Security.Cryptography.SHA256]::Create()\ntry{$bodySha=[Convert]::ToHexString($h.ComputeHash($bytes)).ToLowerInvariant()}finally{$h.Dispose()}\nif($bytes.Length -ne $packet.prospective_execution.body_UTF8_bytes -or $bodySha -cne $packet.prospective_execution.body_sha256){throw 'ACTIVATION_BODY_HASH'}\n. ([scriptblock]::Create($packet.prospective_execution.body_source)) -qaPacketExpectedSha $qaActivationPacketSha -qaPacketExpectedLength $qaActivationPacketLength -qaUserExceptionEvidence $qaActivationHumanEvidence -qaPMActivationEvidence $qaActivationPMEvidence\n",
+    "substitutions": "Only four data tokens: externally reviewedpacket SHA/actual length;actualhuman exception messageUUID;PMactivation turnUUID. Sourcebody and fixedpaths remain exact. Before any futureexec PM freezes final startupbytes/pin and verifies actualhuman authorization;GUID-shaped string is not approval.",
+    "tool": "Current selected local exec_command PowerShell host,not install/alternate runtime;startup runs in the same caller that owns futurechild/streams. Actualtool invocation still requires newexactPM decision.",
+    "self_pin_rule": "No circular selfhash prediction. Packet actualsha/length computed afterCreateNew and externallypinned in reviewedactivation. Startup hashes/reads then closes its ownpacket stream beforebody;body reopens/pins/holds samepacket asone of3211 inputs.",
+    "extra_memory_hash_bytes": "Body UTF8 memory hash atstartup is in addition to listeddiskreads;actual body_UTF8_bytes below.",
+    "current_operations": "Startup is stored text only. No invocation/eval/import/dotsource executed duringpreparation.",
+    "invocation_scope": "Dot-source exact verifiedbody in startup caller scope,not & childscope;body qaUnknown andcapture script:qaUnknown refer to that caller script/global scope. Source reasoning only,behavior test NOT_RUN.",
+    "startup_template_UTF8_bytes": 2078,
+    "startup_template_sha256": "adbfe9a909e35c7c8d35cfdfc785c1373f32c523ce6f11a1085447c87996aa2a",
+    "required_startup_context": "Execute the fixed startup_source_template as TOP-LEVEL -Command text in the current selected PowerShell exec caller (script/global scope). Do NOT invoke startup/body inside a function,job,runspace,call-operator childscope or genericloader. Dot-source body there so qaUnknown and script:qaUnknown align. This context is a mandatory reviewedactivation binding,not behaviorPASS."
+  },
+  "preparation_static_validation": {
+    "scope": "Exact prospective_execution.body_sha256;PARSE_ONLY",
+    "body_parse_errors": 0,
+    "Invoke_parse_errors": 0,
+    "startup_parse_errors": 0,
+    "body_function_startup_invocations": 0,
+    "behavior_tests": 0,
+    "actual_SDK_admission": "NOT_RUN",
+    "project_control_pin_observation": "30matched inpreparation394d5a;notruntimeheldadmission",
+    "selected3180": "Onlystoredrows count/sum/uniquenesschecked,actualfilesNOT_READ",
+    "source_delta_note": "Startup & changedtodot-source toavoidchildlocalqaUnknown vs scriptqaUnknown mismatch;acceptedInvoke source unchanged."
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "scope": "DIAGNOSTIC_B_OBJECT_ONLY_CURRENT_HELD_INPUTS",
+  "final_sha256": "912a6660953d79f62c9befbf352c2e1aec5e88b9718255c677a180384ab7c649",
+  "basis_sha256": "90289f5a5ecf1450a531df679af9cebd918010c81b6ae06f1b23713917aa0bd0",
+  "historical_final_sha256": "b01df755c5c9a77548e216ebf42387c7ff4d1a945045bf6e1b789a9778570f9b",
+  "corrected_observer_sha256": "72411cdff3e3a4067a785eed28af0aa4a76d79d9c4ded02df55bd5137058defb",
+  "initial": true,
+  "precl_stability": true,
+  "held_input_count": 3211,
+  "namespace": [
+    {
+      "phase": "INITIAL",
+      "root": "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\bin\\Hostx64\\x64",
+      "files": 52,
+      "directories": 3,
+      "bytes": 85807296
+    },
+    {
+      "phase": "INITIAL",
+      "root": "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\include",
+      "files": 353,
+      "directories": 10,
+      "bytes": 15467192
+    },
+    {
+      "phase": "INITIAL",
+      "root": "C:\\Program Files (x86)\\Windows Kits\\10\\Include\\10.0.26100.0\\ucrt",
+      "files": 66,
+      "directories": 2,
+      "bytes": 1068707
+    },
+    {
+      "phase": "INITIAL",
+      "root": "C:\\Program Files (x86)\\Windows Kits\\10\\Include\\10.0.26100.0\\shared",
+      "files": 304,
+      "directories": 7,
+      "bytes": 12254622
+    },
+    {
+      "phase": "INITIAL",
+      "root": "C:\\Program Files (x86)\\Windows Kits\\10\\Include\\10.0.26100.0\\um",
+      "files": 2191,
+      "directories": 3,
+      "bytes": 128345358
+    },
+    {
+      "phase": "INITIAL",
+      "root": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-native-build-supply-20261031-01\\compile-link-14-51-extra-one-exception-1\\build\\include",
+      "files": 214,
+      "directories": 3,
+      "bytes": 1287556
+    },
+    {
+      "phase": "PRECL",
+      "root": "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\bin\\Hostx64\\x64",
+      "files": 52,
+      "directories": 3,
+      "bytes": 85807296
+    },
+    {
+      "phase": "PRECL",
+      "root": "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\include",
+      "files": 353,
+      "directories": 10,
+      "bytes": 15467192
+    },
+    {
+      "phase": "PRECL",
+      "root": "C:\\Program Files (x86)\\Windows Kits\\10\\Include\\10.0.26100.0\\ucrt",
+      "files": 66,
+      "directories": 2,
+      "bytes": 1068707
+    },
+    {
+      "phase": "PRECL",
+      "root": "C:\\Program Files (x86)\\Windows Kits\\10\\Include\\10.0.26100.0\\shared",
+      "files": 304,
+      "directories": 7,
+      "bytes": 12254622
+    },
+    {
+      "phase": "PRECL",
+      "root": "C:\\Program Files (x86)\\Windows Kits\\10\\Include\\10.0.26100.0\\um",
+      "files": 2191,
+      "directories": 3,
+      "bytes": 128345358
+    },
+    {
+      "phase": "PRECL",
+      "root": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-native-build-supply-20261031-01\\compile-link-14-51-extra-one-exception-1\\build\\include",
+      "files": 214,
+      "directories": 3,
+      "bytes": 1287556
+    }
+  ],
+  "cl_version": {
+    "file_version": "19.51.36260.0",
+    "product_version": "14.51.36260.0",
+    "api_calls": 1,
+    "implicit_read_bytes": "NOT_INSTRUMENTED"
+  },
+  "exact_command": "& 'C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/cl.exe' '/nologo' '/c' '/O2' '/MT' '/EHsc' '/std:c++17' '/W4' '/Z7' '/GL-' '/Brepro' '/showIncludes' '/DQA_B_COMPILE_ONLY=1' '/FoC:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/resource-wide-fix-1/prospective-compile-20261103-01/run-1/b-host-compile-only.obj' '/IC:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/resource-wide-fix-1/declarations-1' '/IC:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/compile-link-14-51-extra-one-exception-1/build/include' '/IC:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/include' '/IC:/Program Files (x86)/Windows Kits/10/Include/10.0.26100.0/ucrt' '/IC:/Program Files (x86)/Windows Kits/10/Include/10.0.26100.0/shared' '/IC:/Program Files (x86)/Windows Kits/10/Include/10.0.26100.0/um' 'C:/Dev/qa-visual-automation/desktop/bootstrap/b_host_win.cc'",
+  "exact_argv": [
+    "/nologo",
+    "/c",
+    "/O2",
+    "/MT",
+    "/EHsc",
+    "/std:c++17",
+    "/W4",
+    "/Z7",
+    "/GL-",
+    "/Brepro",
+    "/showIncludes",
+    "/DQA_B_COMPILE_ONLY=1",
+    "/FoC:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/resource-wide-fix-1/prospective-compile-20261103-01/run-1/b-host-compile-only.obj",
+    "/IC:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/resource-wide-fix-1/declarations-1",
+    "/IC:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/compile-link-14-51-extra-one-exception-1/build/include",
+    "/IC:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/include",
+    "/IC:/Program Files (x86)/Windows Kits/10/Include/10.0.26100.0/ucrt",
+    "/IC:/Program Files (x86)/Windows Kits/10/Include/10.0.26100.0/shared",
+    "/IC:/Program Files (x86)/Windows Kits/10/Include/10.0.26100.0/um",
+    "C:/Dev/qa-visual-automation/desktop/bootstrap/b_host_win.cc"
+  ],
+  "cwd": "C:/Dev/qa-visual-automation",
+  "environment": {
+    "replace_environment": true,
+    "only": {
+      "SystemRoot": "C:\\WINDOWS",
+      "WINDIR": "C:\\WINDOWS",
+      "PATH": "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\bin\\Hostx64\\x64;C:\\WINDOWS\\System32",
+      "TEMP": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-compile-only-20261101-01\\resource-wide-fix-1\\prospective-compile-20261103-01\\run-1\\temp",
+      "TMP": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-compile-only-20261101-01\\resource-wide-fix-1\\prospective-compile-20261103-01\\run-1\\temp",
+      "VSLANG": "1033",
+      "INCLUDE": "",
+      "LIB": "",
+      "LIBPATH": ""
+    },
+    "parent_mutations": 0,
+    "inherited_secrets_logged": false
+  },
+  "known_owned_conflict": false,
+  "globalquiet": "NOT_ESTABLISHED",
+  "single_invocation_no_retry": true,
+  "historical_native_cycle": "2of2 plus extra1 exhausted unchanged"
+}

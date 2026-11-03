@@ -1,0 +1,8 @@
+{
+  "status": "FAILED_DIAGNOSTIC_COMPILE_OR_COFF_STOP_NO_RETRY",
+  "reason": "COFF_REJECT_COFF_SECTION_COUNT",
+  "unknown": false,
+  "no_retry": true,
+  "no_kill": true,
+  "preserve_outputs": true
+}

@@ -1,0 +1,196 @@
+{
+  "schema_version": 1,
+  "task": "BACKEND-OCR-001",
+  "owner": "03",
+  "requested_model": "gpt-6.1-sol/high",
+  "actual_model": "unverified",
+  "status": "OBSERVER_SOURCE_DELTA_AND_FIXED_READ_PLAN_ONLY_NO_EXECUTION_AUTHORITY",
+  "basis": {
+    "path": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/stage2-coff-quote-fix.json",
+    "length": 10243,
+    "sha256": "1da43dd31b8c69fde50141c9334af918d7145c826a2c81a6cd6b378d79c172c0",
+    "property": "observer.implementation",
+    "UTF8_bytes": 4888,
+    "sha256_of_property": "72411cdff3e3a4067a785eed28af0aa4a76d79d9c4ded02df55bd5137058defb",
+    "immutable": true
+  },
+  "actual_result": {
+    "path": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/resource-wide-fix-1/prospective-compile-20261103-01/result.json",
+    "length": 14120,
+    "sha256": "0cd3fd761e9b98ed89359f31942240ae45d1548435a0e8c7917a9da23634787e",
+    "adopted": "08 ACCEPTED_EXACT_ACTIVATION_OWNED_CLOSURE_AND_DIAGNOSTIC_COMPILE_ONLY plusCOFF_FAILURE_EVIDENCE_ONLY finding0",
+    "compile_exit": 0,
+    "whole_observation": "FAILED COFF_REJECT_COFF_SECTION_COUNT",
+    "current_closure": "3212closed/closureerrors0/currentUNKNOWNfalse;historicalexec926fUNKNOWNunchanged",
+    "actual_8398_count": "From prior authorizedfirst20-byte diagnosis1fa2af only;not reread now"
+  },
+  "compile_packet": {
+    "path": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/resource-wide-fix-1/prospective-compile-20261103-01/packet.json",
+    "length": 61660,
+    "sha256": "912a6660953d79f62c9befbf352c2e1aec5e88b9718255c677a180384ab7c649"
+  },
+  "object": {
+    "path": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/resource-wide-fix-1/prospective-compile-20261103-01/run-1/b-host-compile-only.obj",
+    "length": 6120413,
+    "sha256": "185aa02f8690a60ddcfedc8237792095c30b1b5a39e99896545c08f242e63553",
+    "current_preparation_read_bytes": 0,
+    "current_preparation_hashes": 0
+  },
+  "observer": {
+    "implementation": "# PREPARATION TEXT ONLY. Future input is the same held read-only OBJ stream.\n# No file open, command, native load, linker or output mutation in this block.\nparam([IO.Stream]$Stream)\nif($null -eq $Stream -or -not $Stream.CanRead -or -not $Stream.CanSeek){throw 'COFF_STREAM'}\n$length=$Stream.Length\nif($length -lt 20 -or $length -gt 33554432){throw 'COFF_FILE_BOUND'}\n$head=[byte[]]::new(20);$Stream.Position=0;$done=0\nwhile($done -lt 20){$n=$Stream.Read($head,$done,20-$done);if($n -le 0){throw 'COFF_TRUNCATED_HEADER'};$done+=$n}\nif($head[0] -eq 0x4d -and $head[1] -eq 0x5a){throw 'COFF_NOT_PE'}\nif([BitConverter]::ToUInt16($head,0) -ne 0x8664){throw 'COFF_AMD64_ORDINARY_ONLY'}\n$sections=[BitConverter]::ToUInt16($head,2)\n# Section-table byte budget 512KiB: floor(524288/40)=13107; not an actual-file-derived cap.\nif($sections -lt 1 -or $sections -gt 13107){throw 'COFF_SECTION_COUNT'}\nif([BitConverter]::ToUInt16($head,16) -ne 0){throw 'COFF_OPTIONAL_HEADER'}\nif(([BitConverter]::ToUInt16($head,18) -band 0x2002) -ne 0){throw 'COFF_EXECUTABLE_OR_DLL'}\n$tableBytes=40L*$sections\n$tableEnd=20L+$tableBytes\nif($tableEnd -gt $length){throw 'COFF_SECTION_TABLE_BOUND'}\n$table=[byte[]]::new([int]$tableBytes);$done=0\nwhile($done -lt $table.Length){$n=$Stream.Read($table,$done,$table.Length-$done);if($n -le 0){throw 'COFF_TRUNCATED_TABLE'};$done+=$n}\n$matches=0;$rawLength=0L;$rawOffset=0L\nfor($i=0;$i -lt $sections;$i++){\n    $offset=40*$i\n    $name=[Text.Encoding]::ASCII.GetString($table,$offset,8).TrimEnd([char]0)\n    if($name -ceq '.drectve'){\n        $matches++\n        $rawLength=[long][BitConverter]::ToUInt32($table,$offset+16)\n        $rawOffset=[long][BitConverter]::ToUInt32($table,$offset+20)\n    }\n}\nif($matches -ne 1){throw 'COFF_DIRECTIVE_SECTION_COUNT'}\nif($rawLength -le 0 -or $rawLength -gt 1048576 -or $rawOffset -lt $tableEnd -or $rawOffset -gt $length-$rawLength){throw 'COFF_DIRECTIVE_RANGE'}\n$directive=[byte[]]::new([int]$rawLength);$Stream.Position=$rawOffset;$done=0\nwhile($done -lt $directive.Length){$n=$Stream.Read($directive,$done,$directive.Length-$done);if($n -le 0){throw 'COFF_TRUNCATED_DIRECTIVE'};$done+=$n}\nforeach($byte in $directive){if($byte -gt 127){throw 'COFF_DIRECTIVE_ASCII'}}\n$text=[Text.Encoding]::ASCII.GetString($directive)\n# Limited diagnostic token grammar, not the MSVC/link.exe command-line parser.\n# Bare tokens, whole quoted tokens, and opaque /option:\"value\" are supported.\n# Mixed/suffixed quotes, include:\"value\", backslash-adjacent quotes and\n# unbalanced quotes fail closed. Opaque quoted values never count as /include.\n$sentinels=0;$cursor=0\nwhile($cursor -lt $text.Length){\n    while($cursor -lt $text.Length -and [char]::IsWhiteSpace($text[$cursor])){$cursor++}\n    if($cursor -ge $text.Length){break}\n    $start=$cursor;$wholeQuoted=$text[$cursor] -eq '\"';$opaque=$false\n    if($wholeQuoted){$cursor++}\n    $valueStart=$cursor;$quoted=$wholeQuoted\n    if(-not $wholeQuoted){\n        while($cursor -lt $text.Length -and -not [char]::IsWhiteSpace($text[$cursor]) -and $text[$cursor] -ne '\"'){$cursor++}\n        if($cursor -lt $text.Length -and $text[$cursor] -eq '\"'){\n            $prefix=$text.Substring($start,$cursor-$start)\n            if($prefix.Length -lt 3 -or $prefix[0] -ne '/' -or $prefix[$prefix.Length-1] -ne ':'){throw 'COFF_DIAGNOSTIC_SENTINEL_DIRECTIVE'}\n            for($j=1;$j -lt $prefix.Length-1;$j++){\n                $c=[int]$prefix[$j]\n                if(-not (($c -ge 65 -and $c -le 90) -or ($c -ge 97 -and $c -le 122) -or\n                    ($j -gt 1 -and (($c -ge 48 -and $c -le 57) -or $c -eq 95 -or $c -eq 45)))){throw 'COFF_DIAGNOSTIC_SENTINEL_DIRECTIVE'}\n            }\n            if($prefix.Substring(1,$prefix.Length-2).Equals('include',[StringComparison]::OrdinalIgnoreCase)){throw 'COFF_DIAGNOSTIC_SENTINEL_DIRECTIVE'}\n            $opaque=$true;$quoted=$true;$cursor++;$valueStart=$cursor\n        }\n    }\n    if($quoted){\n        while($cursor -lt $text.Length -and $text[$cursor] -ne '\"'){$cursor++}\n        if($cursor -ge $text.Length -or ($cursor -gt $valueStart -and $text[$cursor-1] -eq '\\')){throw 'COFF_DIAGNOSTIC_SENTINEL_DIRECTIVE'}\n        $token=$text.Substring($valueStart,$cursor-$valueStart)\n        $cursor++\n        if($cursor -lt $text.Length -and -not [char]::IsWhiteSpace($text[$cursor])){throw 'COFF_DIAGNOSTIC_SENTINEL_DIRECTIVE'}\n    }else{$token=$text.Substring($start,$cursor-$start)}\n    if(-not $opaque -and $token.Equals('/include:qa_b_compile_only_unresolved_link_sentinel',[StringComparison]::OrdinalIgnoreCase)){$sentinels++}\n}\nif($sentinels -ne 1){throw 'COFF_DIAGNOSTIC_SENTINEL_DIRECTIVE'}\n[ordered]@{scope='ORDINARY_COFF_AMD64_AND_DIAGNOSTIC_DIRECTIVE_ONLY';machine='AMD64';length=$length;sections=$sections;optional_header_size=0;directive_section_count=1;sentinel_directives=1;bounded_static_bytes_read=(20+$tableBytes+$rawLength);linker_enforcement='NOT_RUN';complete_COFF_validation='NOT_ESTABLISHED';native_product_acceptance='NOT_ESTABLISHED'}\n",
+    "UTF8_bytes": 4981,
+    "sha256": "92b1857b194f93a9dc0fa39f406b2eaaede9da6eceeab345fa415849367a47f9",
+    "changed_region": "Exactly numeric sectionguard4096->13107 plus one budgetcomment. Reverse by replacing delta.new with delta.old yields exact72411 property;allfollowing table/ASCII/token code byteidentical.",
+    "delta": {
+      "old": "if($sections -lt 1 -or $sections -gt 4096){throw 'COFF_SECTION_COUNT'}",
+      "new": "# Section-table byte budget 512KiB: floor(524288/40)=13107; not an actual-file-derived cap.\nif($sections -lt 1 -or $sections -gt 13107){throw 'COFF_SECTION_COUNT'}"
+    },
+    "scope": "OrdinaryAMD64 COFF table/directive diagnostic only;notbigobj/fullCOFF/linker enforcement/nativeproduct",
+    "excluded_fallbacks": [
+      "old72411 is history here,not fallback if newsource rejects",
+      "original6cbc token observer mustnot be selected"
+    ]
+  },
+  "budget": {
+    "policy_section_table_bytes": 524288,
+    "derivation": "Fixed512KiB section-table bytearray budget /40-byte ordinaryCOFF sectionheaders;floor(524288/40)=13107,8bytebudgetremainder. Budget chosen independently ofactual8398,not learned/autoexpanded to fitOBJ.",
+    "max_sections": 13107,
+    "table_header_width": 40,
+    "max_table_allocation": 524280,
+    "header_allocation": 20,
+    "directive_allocation": 1048576,
+    "max_explicit_byte_array_payload": 1572876,
+    "max_observer_file_bytes_read": 1572876,
+    "formula": "20+40*13107+1048576=1572876",
+    "old_upper": 1212436,
+    "upper_delta": 360440,
+    "section_for_iterations": 13107,
+    "ASCII_byte_checks_max": 1048576,
+    "lexical_scan": "Existingcursor-based1MiB ASCII/token/sentinel algorithm unchanged;wholetext/Substring/managedobject costs are not totalallocation/RSS bounds.",
+    "Read_loops": "Each guardedRead mustmakepositiveprogress orreject. Worstcase single-byteRead calls <=20+524280+1048576;no retry afterEOF.",
+    "allocations_scope": "Bytearraypayload bound only;unchangedASCIIstring up to2*1MiB charpayload and managed temporaries/headers/GC/nativeRSS excluded. No totalIO/time/RSS hardPASS."
+  },
+  "preserved_guards": [
+    "Stream nonnull/readable/seekable;20..33554432filebound;MZreject;AMD64ordinary0x8664;optionalheader0;0x2002exec/DLLflagreject",
+    "sectiontable end<=stream length and exactRead/truncation checks;long arithmetic and boundedint arraycast",
+    "exactlyone .drectve;rawlen1..1048576;rawoffset>=tableend and rangeinsideactualfile;exactRead/truncation",
+    "ASCIIonly;correctedwhole-tokenquotedgrammar+opaqueoptionvalue rules;exactlyone diagnostic include sentinel;allmalformed/duplicate/fakeinterior tokens failclosed"
+  ],
+  "fixtures": {
+    "status": "NOT_RUN;descriptors only,no fixtureallocation/observerinvocations now",
+    "count": 5,
+    "format": "ReadonlyMemoryStream with ordinaryAMD64 20byteheader optionalheader0/flags0/symbolfields0;N 40bytesectionheaders. Completecases set onlylastentry .drectve(8ASCIIbytes),rawsize=sentinel_length,rawoffset=20+40*N;otherentrynames .x andunusedfields0. Append exactASCII sentinel once. Synthetic diagnosticfixtures,notfullvalidMSVCobjects.",
+    "sentinel": "/include:qa_b_compile_only_unresolved_link_sentinel",
+    "sentinel_ASCII_bytes": 51,
+    "cases": [
+      {
+        "id": "old-4096-boundary",
+        "sections": 4096,
+        "kind": "complete",
+        "stream_length": 163911,
+        "expected": "ORDINARY_COFF_AMD64_AND_DIAGNOSTIC_DIRECTIVE_ONLY",
+        "expected_observer_bytes_read": 163911
+      },
+      {
+        "id": "actual-count-8398-synthetic",
+        "sections": 8398,
+        "kind": "complete",
+        "stream_length": 335991,
+        "expected": "ORDINARY_COFF_AMD64_AND_DIAGNOSTIC_DIRECTIVE_ONLY",
+        "expected_observer_bytes_read": 335991
+      },
+      {
+        "id": "budget-derived-exact-cap",
+        "sections": 13107,
+        "kind": "complete",
+        "stream_length": 524351,
+        "expected": "ORDINARY_COFF_AMD64_AND_DIAGNOSTIC_DIRECTIVE_ONLY",
+        "expected_observer_bytes_read": 524351
+      },
+      {
+        "id": "budget-cap-plus-one",
+        "sections": 13108,
+        "kind": "overcap",
+        "stream_length": 20,
+        "expected": "COFF_SECTION_COUNT",
+        "expected_observer_bytes_read": 20
+      },
+      {
+        "id": "actual-count-table-truncated",
+        "sections": 8398,
+        "kind": "truncated",
+        "stream_length": 335939,
+        "expected": "COFF_SECTION_TABLE_BOUND",
+        "expected_observer_bytes_read": 20
+      }
+    ],
+    "expected_aggregate_stream_bytes": 1360212,
+    "max_single_stream_bytes": 524351,
+    "expected_aggregate_observer_read_bytes": 1024293,
+    "allocation_policy": "Create/use/dispose one readonlyMemoryStream fixture atatime;no files/native/compiler/mockStream;old35 acceptedcycle isnotrerun. Truncatedtable case expects TABLE_BOUND fromknownLength,not claiming genericshortRead TRUNCATED_TABLE branch exercised."
+  },
+  "future_observation": {
+    "authorization": "NOT_AUTHORIZED. 08 narrownewsource/fixture/readbudget review then PM separate exactreadonly decision specifying fixedfivefixture invocations and atmostone actualOBJ observerinvocation;or explicitscope selection,nothing inherited fromcompilegrant.",
+    "new_capture_directory": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/resource-wide-fix-1/prospective-compile-20261103-01/observer-read-1",
+    "new_result": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/resource-wide-fix-1/prospective-compile-20261103-01/observer-read-result-1.json",
+    "fresh_output": "Exactnewpaths absent includingpartial/dangling;parentsnonreparse/CreateNew;existingoutput STOP,noretry/overwrite/delete.",
+    "control_union": "Pinned oldcorrection10243 +actualresult14120 +compilepacket61660 +thiscandidateexternallyfixedactualsha/length;4readonlycontrols (not3180SDK reread). ExactsourcefieldUTF8sha beforeconstructingobserver;oldcode neverevaled/fallback.",
+    "input_admission": "Allcontrol+OBJ absolute paths/ancestors nonreparse/regular length/hash,FileShare.Read held. OBJinitialheldhash then immediatelypreobserver namedhash,sameexpected6120413/185aa02;postobserver held+namedhash. Anymissing/drift/accessdenied/alias/associationorwriterconflict STOP,noalternate reader/repin/retry.",
+    "fixture_order": "Only the five fixednewcases once each if explicitlyadmitted. Firstmismatch stopactualOBJinvocation;expectedrejections are scopedPASS only,not failures to suppress.",
+    "actual_observer": "Atmostonce on sameheldOBJ stream resetPosition0 afterknownhashes;no compile/link/RC/SDKquery/nativeimage orDB. Report anyfirstnewreject unchanged,not sourceedit/reinvoke.",
+    "handles": "Controls4+OBJ1 maximum5primaryheldstreams,one temporarynamedvalidationstream atatime;fixtureMemoryStream one atatime disposedbeforeOBJobserver. Record allownedhandles/normalclose/disposeerrors/currentUNKNOWN;no globalprocessclaims.",
+    "closure": "Single synchronous observation caller,no spawnedchildplanned. try/finally closes ownedstreams once afterexecution knownreturned. If operation/close state unclear retain samecaller refs,markUNKNOWN/nooverlap,do notkill/cancel/reopen. Outerhostloss can lose refs;notguaranteedcontainment.",
+    "soft_deadline_ms": 30000,
+    "deadline_limits": "Soft phasechecks before/afterboundedoperations;cannotinterrupt blockingFileStream/hash or guaranteeOSelapsed/RSS. No deadline-as-exit-proof.",
+    "result_contract": "Recordactualtool/session/outerexit,sourcepin,fixtures expected/actual,OBJpre/postheld+namedpins,scope resultorfirstreject,exactread/hashcounts,allhandleclosure,extraevidencereads,NOT_RUN. No edits tooldresult/OBJ.",
+    "read_accounting": {
+      "control_fixed_bytes": 86023,
+      "candidate_self_cap": 32768,
+      "control_hash_passes": 3,
+      "control_hash_rule": "initialheld1+postheld/name2,all4controls heldthroughwork",
+      "control_hash_upper": 356373,
+      "OBJ_hash_passes": 4,
+      "OBJ_hash_bytes": 24481652,
+      "actual_observer_read_upper": 1572876,
+      "five_fixture_observer_read_upper": 1024293,
+      "independent_control_text_reads_upper": 118791,
+      "source_memory_hash_bytes": 4981,
+      "limitations": "Listedcomponent sum includes synthetic MemoryStreamfixture reads;not exclusivelydiskfileIO,not totalprogramIO/RSS/timehardPASS. ObserverUTF8memoryhash4981 separate;fixtureconstruction bytearrays1360212 total/oneatatime separatelyreported;newresult/capture/inspection exactdeltaactual.",
+      "listed_component_read_hash_parse_upper": 27553985,
+      "arithmetic_source_only_review": "SidecarTuring sol/high actualunverified checked fixed512KiB cap,fixture expectations/bytecounts and27553985 component sum;not exactsource08review or execution."
+    }
+  },
+  "remaining_output_audit": {
+    "status": "NOT_RUN;compilecode COFFrejection occurredbeforefinaloutputallowlist/temp audit. No statementactualPDB/PCHabsence orwholeoutputacceptance.",
+    "optional_separate_scope": "Ifneeded,PM separatelyauthorize metadataonly onexactrun-1 root<=32entries andrun-1/temp belowdepth4/<=256entries/64dirs;no followreparse/nooutsideknownroot/no filecontent. Cap/unexpected/reparse STOP,preserve. NotincludedinthisfutureOBJread authority andnotrunnow."
+  },
+  "history": {
+    "oldobserver_packet_result_OBJ": "UNCHANGED",
+    "old_exec926f": "UNKNOWN",
+    "compile_and_native_grants": "Consumed,no reset/newcompile request",
+    "old35": "Closed,reusehistoricalscope only,no rerun",
+    "F1_F2_behavior": "NOT_RUN;clsuccessnotproof",
+    "acceptance": "No fullCOFF/link/native/P3 acceptance"
+  },
+  "actual_operations": {
+    "source_candidate_file_write": 1,
+    "related_saved_result_and_observer_read": true,
+    "OBJ_read_bytes": 0,
+    "OBJ_hashes": 0,
+    "observer_invocations": 0,
+    "fixture_construction_or_runs": 0,
+    "compile": 0,
+    "SDK_OS_query": 0,
+    "existing_artifact_edits": 0,
+    "helper_framework_or_report_chain": 0
+  },
+  "static_preparation_check": {
+    "parser_errors": 0,
+    "reverse_exact_to_old72411": true,
+    "source_parse_only": true,
+    "observer_invocations": 0,
+    "fixture_runs": 0,
+    "actual_OBJ_read_bytes": 0,
+    "existing_artifact_edits": 0
+  }
+}

@@ -1,0 +1,320 @@
+{
+  "status": "FAILED_DIAGNOSTIC_COMPILE_OR_COFF_STOP_NO_RETRY",
+  "failure": "COFF_REJECT_COFF_SECTION_COUNT",
+  "requested_model": "gpt-6.1-sol/high",
+  "actual_model": "unverified",
+  "requires_actual_outer_caller_exit": true,
+  "wrapper_pid": 13304,
+  "wrapper_start_utc": "2026-11-03T14:15:03.9272169Z",
+  "observed_utc": "2026-11-03T14:16:56.2950075+00:00",
+  "elapsed_ms": 111981.0279,
+  "final_binding_sha256": "912a6660953d79f62c9befbf352c2e1aec5e88b9718255c677a180384ab7c649",
+  "basis_sha256": "90289f5a5ecf1450a531df679af9cebd918010c81b6ae06f1b23713917aa0bd0",
+  "correction_sha256": "1da43dd31b8c69fde50141c9334af918d7145c826a2c81a6cd6b378d79c172c0",
+  "historical_final_sha256": "b01df755c5c9a77548e216ebf42387c7ff4d1a945045bf6e1b789a9778570f9b",
+  "exact_command": "& 'C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/cl.exe' '/nologo' '/c' '/O2' '/MT' '/EHsc' '/std:c++17' '/W4' '/Z7' '/GL-' '/Brepro' '/showIncludes' '/DQA_B_COMPILE_ONLY=1' '/FoC:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/resource-wide-fix-1/prospective-compile-20261103-01/run-1/b-host-compile-only.obj' '/IC:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/resource-wide-fix-1/declarations-1' '/IC:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/compile-link-14-51-extra-one-exception-1/build/include' '/IC:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/include' '/IC:/Program Files (x86)/Windows Kits/10/Include/10.0.26100.0/ucrt' '/IC:/Program Files (x86)/Windows Kits/10/Include/10.0.26100.0/shared' '/IC:/Program Files (x86)/Windows Kits/10/Include/10.0.26100.0/um' 'C:/Dev/qa-visual-automation/desktop/bootstrap/b_host_win.cc'",
+  "exact_argv": [
+    "/nologo",
+    "/c",
+    "/O2",
+    "/MT",
+    "/EHsc",
+    "/std:c++17",
+    "/W4",
+    "/Z7",
+    "/GL-",
+    "/Brepro",
+    "/showIncludes",
+    "/DQA_B_COMPILE_ONLY=1",
+    "/FoC:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/resource-wide-fix-1/prospective-compile-20261103-01/run-1/b-host-compile-only.obj",
+    "/IC:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/resource-wide-fix-1/declarations-1",
+    "/IC:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/compile-link-14-51-extra-one-exception-1/build/include",
+    "/IC:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/include",
+    "/IC:/Program Files (x86)/Windows Kits/10/Include/10.0.26100.0/ucrt",
+    "/IC:/Program Files (x86)/Windows Kits/10/Include/10.0.26100.0/shared",
+    "/IC:/Program Files (x86)/Windows Kits/10/Include/10.0.26100.0/um",
+    "C:/Dev/qa-visual-automation/desktop/bootstrap/b_host_win.cc"
+  ],
+  "cwd": "C:/Dev/qa-visual-automation",
+  "child_environment": {
+    "replace_environment": true,
+    "only": {
+      "SystemRoot": "C:\\WINDOWS",
+      "WINDIR": "C:\\WINDOWS",
+      "PATH": "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\bin\\Hostx64\\x64;C:\\WINDOWS\\System32",
+      "TEMP": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-compile-only-20261101-01\\resource-wide-fix-1\\prospective-compile-20261103-01\\run-1\\temp",
+      "TMP": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-compile-only-20261101-01\\resource-wide-fix-1\\prospective-compile-20261103-01\\run-1\\temp",
+      "VSLANG": "1033",
+      "INCLUDE": "",
+      "LIB": "",
+      "LIBPATH": ""
+    },
+    "parent_mutations": 0,
+    "inherited_secrets_logged": false
+  },
+  "historical_exec926f_lifetime": "UNKNOWN_UNCHANGED",
+  "user_exception_evidence": "01a1a1c1-7517-7c63-84ae-2ad3f1020661",
+  "PM_activation_evidence": "01a1a1c1-4c1a-75d2-a1d3-0bb765c702d4",
+  "F1_F2_behavior_tests": "NOT_RUN",
+  "invocation_attempts": 1,
+  "authorized_invocations": 1,
+  "compiler_children": [
+    {
+      "start_attempted": true,
+      "started": true,
+      "exit_confirmed": true,
+      "exit_code_confirmed": true,
+      "drained": true,
+      "phases": [
+        "DISPOSE",
+        "FLUSH",
+        "COPY"
+      ],
+      "pid": 55656,
+      "exit_code": 0
+    }
+  ],
+  "initial": true,
+  "precl": true,
+  "postcl": true,
+  "postCOFF": true,
+  "hash": {
+    "hash_attempts": 22480,
+    "hash_completed": 22480,
+    "hash_completed_bytes": 1750023647,
+    "bootstrap_text_reads": 8,
+    "bootstrap_text_bytes": 852357,
+    "path_metadata_gets": 195937,
+    "namespace_directory_enumerations": 84,
+    "by_group": {
+      "core": {
+        "bytes": 1731662408,
+        "calls": 22477
+      },
+      "admission_delta": {
+        "calls": 0,
+        "bytes": 0
+      },
+      "OBJ": {
+        "bytes": 18361239,
+        "calls": 3
+      }
+    }
+  },
+  "expected_input_handles": 3211,
+  "held_input_handles": 3211,
+  "OBJ_handle_count": 1,
+  "held_total_handles": 3212,
+  "normal_closed_handles": 3212,
+  "closure_errors": [],
+  "namespace": [
+    {
+      "phase": "INITIAL",
+      "root": "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\bin\\Hostx64\\x64",
+      "files": 52,
+      "directories": 3,
+      "bytes": 85807296
+    },
+    {
+      "phase": "INITIAL",
+      "root": "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\include",
+      "files": 353,
+      "directories": 10,
+      "bytes": 15467192
+    },
+    {
+      "phase": "INITIAL",
+      "root": "C:\\Program Files (x86)\\Windows Kits\\10\\Include\\10.0.26100.0\\ucrt",
+      "files": 66,
+      "directories": 2,
+      "bytes": 1068707
+    },
+    {
+      "phase": "INITIAL",
+      "root": "C:\\Program Files (x86)\\Windows Kits\\10\\Include\\10.0.26100.0\\shared",
+      "files": 304,
+      "directories": 7,
+      "bytes": 12254622
+    },
+    {
+      "phase": "INITIAL",
+      "root": "C:\\Program Files (x86)\\Windows Kits\\10\\Include\\10.0.26100.0\\um",
+      "files": 2191,
+      "directories": 3,
+      "bytes": 128345358
+    },
+    {
+      "phase": "INITIAL",
+      "root": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-native-build-supply-20261031-01\\compile-link-14-51-extra-one-exception-1\\build\\include",
+      "files": 214,
+      "directories": 3,
+      "bytes": 1287556
+    },
+    {
+      "phase": "PRECL",
+      "root": "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\bin\\Hostx64\\x64",
+      "files": 52,
+      "directories": 3,
+      "bytes": 85807296
+    },
+    {
+      "phase": "PRECL",
+      "root": "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\include",
+      "files": 353,
+      "directories": 10,
+      "bytes": 15467192
+    },
+    {
+      "phase": "PRECL",
+      "root": "C:\\Program Files (x86)\\Windows Kits\\10\\Include\\10.0.26100.0\\ucrt",
+      "files": 66,
+      "directories": 2,
+      "bytes": 1068707
+    },
+    {
+      "phase": "PRECL",
+      "root": "C:\\Program Files (x86)\\Windows Kits\\10\\Include\\10.0.26100.0\\shared",
+      "files": 304,
+      "directories": 7,
+      "bytes": 12254622
+    },
+    {
+      "phase": "PRECL",
+      "root": "C:\\Program Files (x86)\\Windows Kits\\10\\Include\\10.0.26100.0\\um",
+      "files": 2191,
+      "directories": 3,
+      "bytes": 128345358
+    },
+    {
+      "phase": "PRECL",
+      "root": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-native-build-supply-20261031-01\\compile-link-14-51-extra-one-exception-1\\build\\include",
+      "files": 214,
+      "directories": 3,
+      "bytes": 1287556
+    },
+    {
+      "phase": "POST_COFF",
+      "root": "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\bin\\Hostx64\\x64",
+      "files": 52,
+      "directories": 3,
+      "bytes": 85807296
+    },
+    {
+      "phase": "POST_COFF",
+      "root": "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\include",
+      "files": 353,
+      "directories": 10,
+      "bytes": 15467192
+    },
+    {
+      "phase": "POST_COFF",
+      "root": "C:\\Program Files (x86)\\Windows Kits\\10\\Include\\10.0.26100.0\\ucrt",
+      "files": 66,
+      "directories": 2,
+      "bytes": 1068707
+    },
+    {
+      "phase": "POST_COFF",
+      "root": "C:\\Program Files (x86)\\Windows Kits\\10\\Include\\10.0.26100.0\\shared",
+      "files": 304,
+      "directories": 7,
+      "bytes": 12254622
+    },
+    {
+      "phase": "POST_COFF",
+      "root": "C:\\Program Files (x86)\\Windows Kits\\10\\Include\\10.0.26100.0\\um",
+      "files": 2191,
+      "directories": 3,
+      "bytes": 128345358
+    },
+    {
+      "phase": "POST_COFF",
+      "root": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-native-build-supply-20261031-01\\compile-link-14-51-extra-one-exception-1\\build\\include",
+      "files": 214,
+      "directories": 3,
+      "bytes": 1287556
+    }
+  ],
+  "cl_version": {
+    "file_version": "19.51.36260.0",
+    "product_version": "14.51.36260.0",
+    "api_calls": 1,
+    "implicit_read_bytes": "NOT_INSTRUMENTED"
+  },
+  "object": {
+    "path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-compile-only-20261101-01\\resource-wide-fix-1\\prospective-compile-20261103-01\\run-1\\b-host-compile-only.obj",
+    "length": 6120413,
+    "sha256": "185aa02f8690a60ddcfedc8237792095c30b1b5a39e99896545c08f242e63553"
+  },
+  "coff": null,
+  "raw_capture": {
+    "stdout": {
+      "path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-compile-only-20261101-01\\resource-wide-fix-1\\prospective-compile-20261103-01\\run-1\\compile-stdout.bin",
+      "length": 62017,
+      "sha256": "1ac4da0d4c08022887a15c682455f3b6b65c52f8faf1f024934bd8b95940d57c"
+    },
+    "stderr": {
+      "path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-compile-only-20261101-01\\resource-wide-fix-1\\prospective-compile-20261103-01\\run-1\\compile-stderr.bin",
+      "length": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "hashes_from": "Acceptedcapture terminal,not recomputed",
+    "capture_hash_bytes": 62017,
+    "terminal": {
+      "identity": {
+        "pid": 55656,
+        "start_utc": "2026-11-03T14:16:11.3272603Z",
+        "handle": "3edc"
+      },
+      "exit_code": 0,
+      "owned_exit": true,
+      "copy_flush_dispose_completed": true,
+      "termination_requests": 0,
+      "stdout_sha256": "1ac4da0d4c08022887a15c682455f3b6b65c52f8faf1f024934bd8b95940d57c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "descendant_quiescence": "NOT_GLOBALLY_OBSERVED",
+      "completed_utc": "2026-11-03T23:16:16.5123313+09:00"
+    }
+  },
+  "diagnostics": [
+    "C:/Dev/qa-visual-automation/desktop/bootstrap/b_host_win.cc(1412): warning C4018: '>': signed �Ǵ� unsigned�� ��ġ���� �ʽ��ϴ�.",
+    "C:\\Dev\\qa-visual-automation\\desktop\\bootstrap\\b_host_win.cc(999) : warning C4702: ������ �� ���� �ڵ��Դϴ�.",
+    "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-native-build-supply-20261031-01\\compile-link-14-51-extra-one-exception-1\\build\\include\\object.h(646) : warning C4702: ������ �� ���� �ڵ��Դϴ�."
+  ],
+  "observer_used_sha256": "72411cdff3e3a4067a785eed28af0aa4a76d79d9c4ded02df55bd5137058defb",
+  "observer_utf8_hash_bytes": 4888,
+  "unknown": false,
+  "additional_read_delta": {
+    "preparation_JSON_read_bytes": 9006,
+    "preparation_wrapper_static_parse_errors": 0,
+    "preparation_body_sha256": "1f93ed6574a007f6f84a9c30e7f449dd26f4d0267d697e6414c1951b72571820",
+    "preparation_validation_scope": "STATIC_PARSE_ONLY_NOT_BEHAVIOR",
+    "preparation_wrapper_invocations": 0,
+    "post_capture_terminal_read_bytes": 518,
+    "post_capture_raw_content_read_bytes": 62017,
+    "runtime_bootstrap_and_closure_read_count": 8,
+    "runtime_bootstrap_and_closure_read_bytes": 852357,
+    "capture_source_independent_text_bytes": 37133,
+    "capture_source_read": "Extra beyond listedproofplan; hashed once inside core,then this separate37133byte text read",
+    "self_text_bytes": 61660,
+    "closure_text_bytes": 10040,
+    "observer_utf8_memory_hash_bytes": 4888,
+    "raw_stdout_stderr_hash": "Acceptedcapture hashes closedstdout/stderr once;rawhash byte total is sum actualstdoutstderr lengths in compileterminal/process files;postdisplay/read delta separately reported",
+    "cl_FileVersionInfo_calls": 1,
+    "implicit_FileVersionInfo_bytes": "NOT_INSTRUMENTED"
+  },
+  "listed_hash_static_proof_plan_bytes": 1835212825,
+  "limits": "Explicit hash/static/proof plan only;not totalIO/RSS/disk/native timehardPASS. OrdinaryAMD64COFF/limiteddirectivegrammar only,notfullCOFF/linkenforcement/nativequalification. Held/named snapshots are not atomicparentseal or protection from all transient additions;acceptedbasis limitation retained.",
+  "remaining_C4018": "Signedunsigned warning atBline1412 deferred nonblocking;actualraw diagnosis must be checked",
+  "changes": {
+    "existing_sources_files": 0,
+    "new_output_directory": true,
+    "link_RC_EXE_DLL_PDB_image": 0,
+    "produced_image_execution": 0,
+    "install_DB_security_delete_push_deploy": 0
+  },
+  "grant": "PROSPECTIVE_DIAGNOSTIC_B_C_ADDITIONAL_ONE_CONSUMED_NO_RETRY;original grants remain consumed unchanged",
+  "qualification": "NOT_NATIVE_PRODUCT_ACCEPTANCE",
+  "globalquiet_installerexit_vendor": "NOT_ESTABLISHED",
+  "installation": "USER_REPORTED_COMPLETE_ONLY"
+}

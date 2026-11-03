@@ -1,0 +1,86 @@
+{
+  "cutoffAt": "2026-11-03T14:14:09.584Z",
+  "before": [
+    {
+      "path": "docs/progress-tracker-11/tracker-input.json",
+      "bytes": 52221,
+      "sha256": "7c81e4864d0d47a6e036998a260fd45e5584f5a42fc06a7ed33c9ab22ce34f8f",
+      "stored": "docs/progress-tracker-11/history/approval-response-20261103-231121/tracker-input.json"
+    },
+    {
+      "path": "docs/progress-tracker-11/tracker-template.html",
+      "bytes": 77886,
+      "sha256": "828e3529fcb6bbaab1dc336bfc76136627a4733f7a065117d6cf4dce4eaede96",
+      "stored": "docs/progress-tracker-11/history/approval-response-20261103-231121/tracker-template.html"
+    },
+    {
+      "path": "docs/progress-tracker-11/tracker-state.json",
+      "bytes": 51309,
+      "sha256": "c73e59a85217098ed911f09daac41193f1a16176964d8c05e2a07fd1a4919d1c",
+      "stored": "docs/progress-tracker-11/history/approval-response-20261103-231121/tracker-state.json"
+    },
+    {
+      "path": "docs/progress-tracker-11/index.html",
+      "bytes": 120881,
+      "sha256": "c9026cf2847ace833929fadc29340efd1973ee3531df7ba4382935f357ae3262",
+      "stored": "docs/progress-tracker-11/history/approval-response-20261103-231121/index.html"
+    },
+    {
+      "path": "docs/progress-tracker-11/approval-refresh-20261103-231121-evidence.json",
+      "bytes": 3491,
+      "sha256": "95cd9342b33391d776bf201fdfc2f3f254b27b01424f80b593e3af5d13958711",
+      "stored": "docs/progress-tracker-11/history/approval-response-20261103-231121/approval-refresh-20261103-231121-evidence.json"
+    }
+  ],
+  "sources": [
+    {
+      "path": ".orchestration/EXECUTION_BOARD.json",
+      "bytes": 207769,
+      "sha256": "6e06e8ad67de170dd0a0edc34995d6b9d6d18f51c8ffab2a951714e135f26bb8",
+      "stored": "docs/progress-tracker-11/history/approval-response-20261103-231121/EXECUTION_BOARD.json"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 43462,
+      "sha256": "5afc4b237e5b57b0736bf7559db8dab0397e97db38099935cf8cfd78f13bd749",
+      "stored": "docs/progress-tracker-11/history/approval-response-20261103-231121/AGENTS.md"
+    }
+  ],
+  "baselinePublication": 31,
+  "question": {
+    "thread": "01a0d49d-f040-7e93-954c-25fcebdae0a8",
+    "turn": "01a1a1c0-0297-7c82-b457-dc37d86a25e7",
+    "message": "msg_0472d93e02a541da016ae9ebb0dcc08191a39ea97a11b463c2",
+    "verification": "PM direct2turn read confirmed exact overlapexception+additionaldiagnosticone question"
+  },
+  "response": {
+    "message": "01a1a1c1-7517-7c63-84ae-2ad3f1020661",
+    "turn": "01a1a1c1-74bf-7960-a2b4-5b67dfe31f6f",
+    "text": "ㄱㄱ",
+    "verification": "Role11 directly read user request,ambientUI excluded;coordinator interpreted exactprecedingquestion;PM confirmed"
+  },
+  "history": "Earlier pending draft/evidence bytes preserved;new cutoff and rev2;no retroactive replacement of revision1",
+  "draft": [
+    {
+      "path": "docs/progress-tracker-11/tracker-input.json",
+      "bytes": 53402,
+      "sha256": "20219a4c85b7695e1d81241d33f3a4aa528a0b67d561c650fb4dd1c0f600f46d"
+    },
+    {
+      "path": "docs/progress-tracker-11/tracker-template.html",
+      "bytes": 77918,
+      "sha256": "244fadda00aec85147fe6729c212738d77e05df98ec56f9934c58922ed5a4b12"
+    }
+  ],
+  "validation": "validateInput/baselineBinding PASS;pending0;tests/browser/publication NOT_RUN",
+  "referenceCorrection": {
+    "finding": "F1",
+    "reason": "Missing underscore in exact question message ID;reference correction only,approval unchanged",
+    "before": {
+      "stored": "docs/progress-tracker-11/history/approval-response-20261103-231121/evidence-before-question-id-F1.json",
+      "bytes": 3287,
+      "sha256": "9f234519006909d538c0c2331a027ea645923684b827ae870de620f6db158975"
+    },
+    "at": "2026-11-03T14:17:33.541Z"
+  }
+}

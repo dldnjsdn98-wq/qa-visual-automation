@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "contentRevision": 33,
-  "projectSnapshotAt": "2026-11-03T12:36:51.764Z",
-  "approvalEvidenceCutoffAt": "2026-11-03T12:36:51.764Z",
+  "contentRevision": 36,
+  "projectSnapshotAt": "2026-11-03T14:14:09.584Z",
+  "approvalEvidenceCutoffAt": "2026-11-03T14:14:09.584Z",
   "policy": {
     "dueAfterMinutes": 60,
     "heartbeatMinutes": 5,
@@ -573,6 +573,38 @@
       "responsePath": "회신수신완료;담당실행결과독립검토·PM판단.같은질문반복없음",
       "sourceVerified": true,
       "evidence": "docs/progress-tracker-11/approval-response-20261101-183803-evidence.json"
+    },
+    {
+      "id": "overlap-extra-diagnostic-compile-20261103",
+      "revision": 1,
+      "kind": "user_approval",
+      "status": "awaiting",
+      "observedAt": "2026-11-03T14:12:42.004Z",
+      "action": "이번 한정 중첩 예외와 추가 진단 컴파일 1회 승인 결정",
+      "target": "desktop/bootstrap/b_host_win.cc → prospective-compile-20261103-01/run-1/b-host-compile-only.obj",
+      "command": "고정 packet.json execution_delta.command의 MSVC14.51.36231 cl.exe /c 및 고정 flags/includes;OBJ만 생성",
+      "reason": "AGENTS.md:160 안전한 종료 미확인 실행 중첩 금지의 명시 예외 필요;도구 권한 거부 아님",
+      "risk": "같은 OS 잔존 프로세스·자원 경합과 도구 종료시 자식 종료 보장 불가. 실패·종료 미확인시 재시도 없음;과거UNKNOWN·소진 보존",
+      "sourceThread": "01a06f36-8c18-7e01-8783-34f726415b9b",
+      "responsePath": "조율 채팅 지시에서 이번 한정 중첩 예외와 추가 진단 컴파일 1회 승인 또는 거절 명시;PM 정확 활성화 전 실행 없음",
+      "sourceVerified": true,
+      "evidence": "docs/progress-tracker-11/approval-refresh-20261103-231121-evidence.json"
+    },
+    {
+      "id": "overlap-extra-diagnostic-compile-20261103",
+      "revision": 2,
+      "kind": "user_approval",
+      "status": "resolved",
+      "observedAt": "2026-11-03T14:14:09.584Z",
+      "action": "한정 중첩 예외와 추가 진단 컴파일 1회 승인 회신 수신",
+      "target": "desktop/bootstrap/b_host_win.cc → prospective-compile-20261103-01/run-1/b-host-compile-only.obj",
+      "command": "고정 packet.json execution_delta.command의 MSVC14.51.36231 cl.exe /c 및 고정 flags/includes;OBJ만 생성",
+      "reason": "정확 질문 직후 직접 사용자01a1a1c1-7517-7c63-84ae-2ad3f1020661 원문 ㄱㄱ;PM 원문 확인·조율의 범위 해석 일치",
+      "risk": "같은 OS 잔존 프로세스·자원 경합과 도구 종료시 자식 종료 보장 불가. 실패·종료 미확인시 재시도 없음;과거UNKNOWN·소진 보존",
+      "sourceThread": "01a06f36-8c18-7e01-8783-34f726415b9b",
+      "responsePath": "회신 수신 완료;최종 실행 명령 고정·PM 정확 활성화·담당 실행·종료/결과 검토 별도",
+      "sourceVerified": true,
+      "evidence": "docs/progress-tracker-11/approval-response-20261103-231121-evidence.json"
     }
   ],
   "refresh": {
@@ -587,21 +619,21 @@
       "denominatorKnown": false,
       "items": [],
       "workflow": "dependency_wait",
-      "activity": "idle",
-      "currentTask": "전일 저장 보드의 설치 완료 보고 대기 유지; 현재 완료를 입증하는 새 근거 없음",
-      "blocker": "설치 완료 미보고·기존 실행 소유/종료 UNKNOWN 외부 차단 유지; 현재 설치 실행 여부 직접 관측 없음",
-      "nextStep": "설치 완료 보고 후 작업 저장·DB 영향 확인 → 부팅 기준 기록 → 구체 정상 재시작 결정 → 새 실행 경계 확인; 아직 실행 없음",
-      "nextOwner": "설치 완료 보고 / 조율 채팅 / PM",
-      "verifiedAt": "2026-11-03T12:36:51.764Z",
+      "activity": "unknown",
+      "currentTask": "정확 질문 직후 승인 회신 수신;최종 실행 명령 고정 준비 단계",
+      "blocker": "승인 회신은 컴파일 성공·실행·종료 증거 아님;실제 활성화·실행 결과 별도",
+      "nextStep": "실제 humanUUID·PMactivationUUID와 최종명령 고정 → PM 정확 활성화 → 담당 추가1회 → 결과 독립 검토",
+      "nextOwner": "03 / PM / 08",
+      "verifiedAt": "2026-11-03T14:14:09.584Z",
       "dimensions": {
-        "code": "F1·F2 향후 후보 소스 수락 유지; 복구 확인 명령의 제한시간·출력 검증 보완",
-        "execution": "조회·재부팅·컴파일 이번 복구 절차에서 미실행; 과거 실행 도달점·종료 UNKNOWN 보존",
-        "acceptance": "복구 준비는 재시작 승인·실행 완료·과거 UNKNOWN 해소가 아님; 새 사용자 승인 요청 없음"
+        "code": "기존 수락 소스·보완 이력 보존; 새 완료를 추정하지 않음",
+        "execution": "post CIM 조회 1회 완료·소진, 새 부팅 경계 미확립; 이후 추가 조회·시험·컴파일 없음",
+        "acceptance": "과거 UNKNOWN·소진·검토 공백 유지; 내부 판단을 사용자 승인·답변 대기로 바꾸지 않음"
       },
       "sources": [
         {
-          "path": "docs/progress-tracker-11/hourly-refresh-20261103-213620-evidence.json",
-          "label": "이번 점검과 전일 저장 보드 시각 구분",
+          "path": "docs/progress-tracker-11/approval-response-20261103-231121-evidence.json",
+          "label": "정확 질문·직접 승인 회신과 시점 구분",
           "kind": "saved_file"
         }
       ],
@@ -646,21 +678,21 @@
       "denominatorKnown": false,
       "items": [],
       "workflow": "dependency_wait",
-      "activity": "idle",
-      "currentTask": "전일 저장 보드의 설치 완료 보고 대기 유지; 현재 완료를 입증하는 새 근거 없음",
-      "blocker": "설치 완료 미보고·기존 실행 소유/종료 UNKNOWN 외부 차단 유지; 현재 설치 실행 여부 직접 관측 없음",
-      "nextStep": "설치 완료 보고 후 작업 저장·DB 영향 확인 → 부팅 기준 기록 → 구체 정상 재시작 결정 → 새 실행 경계 확인; 아직 실행 없음",
-      "nextOwner": "설치 완료 보고 / 조율 채팅 / PM",
-      "verifiedAt": "2026-11-03T12:36:51.764Z",
+      "activity": "unknown",
+      "currentTask": "정확 질문 직후 승인 회신 수신;최종 실행 명령 고정 준비 단계",
+      "blocker": "승인 회신은 컴파일 성공·실행·종료 증거 아님;실제 활성화·실행 결과 별도",
+      "nextStep": "실제 humanUUID·PMactivationUUID와 최종명령 고정 → PM 정확 활성화 → 담당 추가1회 → 결과 독립 검토",
+      "nextOwner": "03 / PM / 08",
+      "verifiedAt": "2026-11-03T14:14:09.584Z",
       "dimensions": {
-        "code": "F1·F2 향후 후보 소스 수락 유지; 복구 확인 명령의 제한시간·출력 검증 보완",
-        "execution": "조회·재부팅·컴파일 이번 복구 절차에서 미실행; 과거 실행 도달점·종료 UNKNOWN 보존",
-        "acceptance": "복구 준비는 재시작 승인·실행 완료·과거 UNKNOWN 해소가 아님; 새 사용자 승인 요청 없음"
+        "code": "기존 수락 소스·보완 이력 보존; 새 완료를 추정하지 않음",
+        "execution": "post CIM 조회 1회 완료·소진, 새 부팅 경계 미확립; 이후 추가 조회·시험·컴파일 없음",
+        "acceptance": "과거 UNKNOWN·소진·검토 공백 유지; 내부 판단을 사용자 승인·답변 대기로 바꾸지 않음"
       },
       "sources": [
         {
-          "path": "docs/progress-tracker-11/hourly-refresh-20261103-213620-evidence.json",
-          "label": "이번 점검과 전일 저장 보드 시각 구분",
+          "path": "docs/progress-tracker-11/approval-response-20261103-231121-evidence.json",
+          "label": "정확 질문·직접 승인 회신과 시점 구분",
           "kind": "saved_file"
         }
       ],
@@ -845,21 +877,21 @@
       "denominatorKnown": false,
       "items": [],
       "workflow": "dependency_wait",
-      "activity": "idle",
-      "currentTask": "전일 저장 보드의 설치 완료 보고 대기 유지; 현재 완료를 입증하는 새 근거 없음",
-      "blocker": "설치 완료 미보고·기존 실행 소유/종료 UNKNOWN 외부 차단 유지; 현재 설치 실행 여부 직접 관측 없음",
-      "nextStep": "설치 완료 보고 후 작업 저장·DB 영향 확인 → 부팅 기준 기록 → 구체 정상 재시작 결정 → 새 실행 경계 확인; 아직 실행 없음",
-      "nextOwner": "설치 완료 보고 / 조율 채팅 / PM",
-      "verifiedAt": "2026-11-03T12:36:51.764Z",
+      "activity": "unknown",
+      "currentTask": "정확 질문 직후 승인 회신 수신;최종 실행 명령 고정 준비 단계",
+      "blocker": "승인 회신은 컴파일 성공·실행·종료 증거 아님;실제 활성화·실행 결과 별도",
+      "nextStep": "실제 humanUUID·PMactivationUUID와 최종명령 고정 → PM 정확 활성화 → 담당 추가1회 → 결과 독립 검토",
+      "nextOwner": "03 / PM / 08",
+      "verifiedAt": "2026-11-03T14:14:09.584Z",
       "dimensions": {
-        "code": "F1·F2 향후 후보 소스 수락 유지; 복구 확인 명령의 제한시간·출력 검증 보완",
-        "execution": "조회·재부팅·컴파일 이번 복구 절차에서 미실행; 과거 실행 도달점·종료 UNKNOWN 보존",
-        "acceptance": "복구 준비는 재시작 승인·실행 완료·과거 UNKNOWN 해소가 아님; 새 사용자 승인 요청 없음"
+        "code": "기존 수락 소스·보완 이력 보존; 새 완료를 추정하지 않음",
+        "execution": "post CIM 조회 1회 완료·소진, 새 부팅 경계 미확립; 이후 추가 조회·시험·컴파일 없음",
+        "acceptance": "과거 UNKNOWN·소진·검토 공백 유지; 내부 판단을 사용자 승인·답변 대기로 바꾸지 않음"
       },
       "sources": [
         {
-          "path": "docs/progress-tracker-11/hourly-refresh-20261103-213620-evidence.json",
-          "label": "이번 점검과 전일 저장 보드 시각 구분",
+          "path": "docs/progress-tracker-11/approval-response-20261103-231121-evidence.json",
+          "label": "정확 질문·직접 승인 회신과 시점 구분",
           "kind": "saved_file"
         }
       ],
@@ -932,20 +964,20 @@
       "items": [],
       "workflow": "dependency_wait",
       "activity": "active",
-      "currentTask": "재개 후 누적 갱신 없이 고정 현황 1건 준비",
-      "blocker": "이번 초안 최소 검토·정확 발행 활성화 전",
-      "nextStep": "고정 pins 제출 → 08 최소 검토 → PM 정확 발행 판단",
-      "nextOwner": "설치 완료 보고 / 조율 채팅 / PM",
-      "verifiedAt": "2026-11-03T12:36:51.764Z",
+      "currentTask": "정확 질문 직후 승인 회신 수신;최종 실행 명령 고정 준비 단계",
+      "blocker": "승인 회신은 컴파일 성공·실행·종료 증거 아님;실제 활성화·실행 결과 별도",
+      "nextStep": "실제 humanUUID·PMactivationUUID와 최종명령 고정 → PM 정확 활성화 → 담당 추가1회 → 결과 독립 검토",
+      "nextOwner": "03 / PM / 08",
+      "verifiedAt": "2026-11-03T14:14:09.584Z",
       "dimensions": {
-        "code": "F1·F2 향후 후보 소스 수락 유지; 복구 확인 명령의 제한시간·출력 검증 보완",
-        "execution": "조회·재부팅·컴파일 이번 복구 절차에서 미실행; 과거 실행 도달점·종료 UNKNOWN 보존",
-        "acceptance": "복구 준비는 재시작 승인·실행 완료·과거 UNKNOWN 해소가 아님; 새 사용자 승인 요청 없음"
+        "code": "기존 수락 소스·보완 이력 보존; 새 완료를 추정하지 않음",
+        "execution": "post CIM 조회 1회 완료·소진, 새 부팅 경계 미확립; 이후 추가 조회·시험·컴파일 없음",
+        "acceptance": "과거 UNKNOWN·소진·검토 공백 유지; 내부 판단을 사용자 승인·답변 대기로 바꾸지 않음"
       },
       "sources": [
         {
-          "path": "docs/progress-tracker-11/hourly-refresh-20261103-213620-evidence.json",
-          "label": "이번 점검과 전일 저장 보드 시각 구분",
+          "path": "docs/progress-tracker-11/approval-response-20261103-231121-evidence.json",
+          "label": "정확 질문·직접 승인 회신과 시점 구분",
           "kind": "saved_file"
         }
       ],
@@ -953,9 +985,9 @@
     }
   ],
   "publication": {
-    "revision": 30,
-    "lastSuccessfulContentUpdateAt": "2026-11-03T12:38:40.621Z",
-    "artifactSha256": "bb646fcf4a4c7d1f02e0710ccb53193d79397fdbc39a696f79420b5ef51200db",
-    "sourceDigest": "7041f30f2ba50ecc10f2c60b6b74c111b65abf637bde06022a6484b069621875"
+    "revision": 32,
+    "lastSuccessfulContentUpdateAt": "2026-11-03T14:19:03.722Z",
+    "artifactSha256": "535706ee279acfc190c2c5fdff3594e31862e604c5edcd61a77073fa80b7f7d4",
+    "sourceDigest": "95c169b1237f36845fdd730d77c6e7230773b9d8a3f0975f9a392f94b05738b8"
   }
 }

@@ -1,0 +1,44 @@
+{
+  "exe": "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/cl.exe",
+  "argv": [
+    "/nologo",
+    "/c",
+    "/O2",
+    "/MT",
+    "/EHsc",
+    "/std:c++17",
+    "/W4",
+    "/Z7",
+    "/GL-",
+    "/Brepro",
+    "/showIncludes",
+    "/DQA_B_COMPILE_ONLY=1",
+    "/FoC:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/resource-wide-fix-1/prospective-compile-20261103-01/run-1/b-host-compile-only.obj",
+    "/IC:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/resource-wide-fix-1/declarations-1",
+    "/IC:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/compile-link-14-51-extra-one-exception-1/build/include",
+    "/IC:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/include",
+    "/IC:/Program Files (x86)/Windows Kits/10/Include/10.0.26100.0/ucrt",
+    "/IC:/Program Files (x86)/Windows Kits/10/Include/10.0.26100.0/shared",
+    "/IC:/Program Files (x86)/Windows Kits/10/Include/10.0.26100.0/um",
+    "C:/Dev/qa-visual-automation/desktop/bootstrap/b_host_win.cc"
+  ],
+  "environment": {
+    "replace_environment": true,
+    "only": {
+      "SystemRoot": "C:\\WINDOWS",
+      "WINDIR": "C:\\WINDOWS",
+      "PATH": "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\bin\\Hostx64\\x64;C:\\WINDOWS\\System32",
+      "TEMP": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-compile-only-20261101-01\\resource-wide-fix-1\\prospective-compile-20261103-01\\run-1\\temp",
+      "TMP": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-compile-only-20261101-01\\resource-wide-fix-1\\prospective-compile-20261103-01\\run-1\\temp",
+      "VSLANG": "1033",
+      "INCLUDE": "",
+      "LIB": "",
+      "LIBPATH": ""
+    },
+    "parent_mutations": 0,
+    "inherited_secrets_logged": false
+  },
+  "wait_ms": 60000,
+  "drain_ms": 10000,
+  "kill_permitted": false
+}

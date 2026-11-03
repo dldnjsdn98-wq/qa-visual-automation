@@ -1,0 +1,44 @@
+{
+  "status": "SUCCESS",
+  "operationAt": "2026-11-03T14:19:03.722Z",
+  "cutoffAt": "2026-11-03T14:14:09.584Z",
+  "command": "node docs/progress-tracker-11/publish-tracker.cjs",
+  "attempts": 1,
+  "exitCode": 0,
+  "sessionId": null,
+  "rawToolChunk": "54a8fa",
+  "closure": "exec_command completed exit0;no ongoing session",
+  "publicationRevision": 32,
+  "contentRevision": 36,
+  "pendingApprovals": 0,
+  "eventCount": 37,
+  "files": [
+    {
+      "path": "docs/progress-tracker-11/index.html",
+      "bytes": 122927,
+      "sha256": "535706ee279acfc190c2c5fdff3594e31862e604c5edcd61a77073fa80b7f7d4"
+    },
+    {
+      "path": "docs/progress-tracker-11/tracker-state.json",
+      "bytes": 53688,
+      "sha256": "285b743213adead856fac76e48fe9bd5228d33ef770c3034d002bd044c4902fd"
+    },
+    {
+      "path": "docs/progress-tracker-11/tracker-input.json",
+      "bytes": 53402,
+      "sha256": "20219a4c85b7695e1d81241d33f3a4aa528a0b67d561c650fb4dd1c0f600f46d"
+    },
+    {
+      "path": "docs/progress-tracker-11/tracker-template.html",
+      "bytes": 77918,
+      "sha256": "244fadda00aec85147fe6729c212738d77e05df98ec56f9934c58922ed5a4b12"
+    },
+    {
+      "path": "docs/progress-tracker-11/tracker-publication-20261103141903722.json",
+      "bytes": 771,
+      "sha256": "cefcda0d572bb90f8be648d6cc0b6877d8313c8fe2406143f24182e51125b4a5"
+    }
+  ],
+  "verification": "corrected pins/history/baseline/publicationBinding/canonical input/receipt hashes/revision/events37/06/10 PASS",
+  "limits": "pending0 approval response only;no postcutoff execution results inserted;historical UNKNOWN/grants preserved;test/browser/compile/query/remote/commit NOT_RUN;no catchup/retry"
+}
