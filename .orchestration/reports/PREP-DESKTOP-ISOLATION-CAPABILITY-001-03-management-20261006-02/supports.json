@@ -1,0 +1,96 @@
+{
+  "schema": "management-correction-supports/1",
+  "revision": "management-implementation-20261006-02",
+  "scope": "STATIC_CORRECTION_ONLY",
+  "parent": {
+    "owner": "03",
+    "difficulty": "high",
+    "requestedModel": "gpt-6.1-sol",
+    "requestedReasoning": "high",
+    "actualModel": "unverified"
+  },
+  "supports": [
+    {
+      "slice": "A",
+      "agent_id": "01a11148-743d-7302-9cfa-03e8cfdfc336",
+      "nickname": "Galileo",
+      "difficulty": "high",
+      "requestedModel": "gpt-6.1-sol",
+      "requestedReasoning": "high",
+      "actualModel": "unverified",
+      "status": "COMPLETED_AND_CLOSED",
+      "closureToolConfirmed": true,
+      "writeScope": [
+        "observation.py",
+        "test_observation.py"
+      ],
+      "findings": [
+        "001"
+      ],
+      "behavior": {
+        "actual": null,
+        "status": "NOT_RUN",
+        "tests": 0
+      },
+      "checks": "Support-reported named text/hash/size/finite ancestor nonreparse/whitespace reads only; final parent publication checks independent of support pins."
+    },
+    {
+      "slice": "B",
+      "agent_id": "01a11148-7555-7cd2-b76d-c09cb40673dd",
+      "nickname": "Helmholtz",
+      "difficulty": "high",
+      "requestedModel": "gpt-6.1-sol",
+      "requestedReasoning": "high",
+      "actualModel": "unverified",
+      "status": "COMPLETED_AND_CLOSED",
+      "closureToolConfirmed": true,
+      "writeScope": [
+        "control.py",
+        "test_control.py"
+      ],
+      "findings": [
+        "007",
+        "accepted-return interface for parent008"
+      ],
+      "behavior": {
+        "actual": null,
+        "status": "NOT_RUN",
+        "tests": 0
+      },
+      "checks": "Support-reported named text/hash/size/finite ancestor nonreparse/whitespace reads only; final parent publication checks independent of support pins."
+    },
+    {
+      "slice": "C",
+      "agent_id": "01a11148-76bd-7111-9e7f-37042554f617",
+      "nickname": "Ohm",
+      "difficulty": "high",
+      "requestedModel": "gpt-6.1-sol",
+      "requestedReasoning": "high",
+      "actualModel": "unverified",
+      "status": "COMPLETED_AND_CLOSED",
+      "closureToolConfirmed": true,
+      "writeScope": [
+        "run_fake.py",
+        "fixtures.py",
+        "contract-fixtures.json"
+      ],
+      "findings": [
+        "009",
+        "010",
+        "guest fixture003"
+      ],
+      "behavior": {
+        "actual": null,
+        "status": "NOT_RUN",
+        "tests": 0
+      },
+      "checks": "Support-reported named text/hash/size/finite ancestor nonreparse/whitespace reads only; final parent publication checks independent of support pins."
+    }
+  ],
+  "parentIntegration": [
+    "shared/validation/core corrections002–006/008 and R007 integrated owned deadline oracles",
+    "C completed/closed before parent restored honest management peak null; supplied full golden preserves UNKNOWN",
+    "All supports finished/closed before final publication metadata; no write overlap"
+  ],
+  "limits": "Coding supports are not independent08 reviewers. Model application evidence absent, actual unverified. No runtime or helper parser evaluation. Sequential metadata does not certify atomic ownership/hardlink exclusion."
+}

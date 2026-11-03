@@ -1,0 +1,77 @@
+{
+  "operations": [
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "user_action_wait",
+        "status"
+      ],
+      "expected": "WAIT_NEW_ISOLATED_DB_CREATION_SCOPE_DECISION",
+      "value": "RESUMED_APPROVED_ISOLATED_DB_PREPARATION"
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "user_action_wait",
+        "logical_pause"
+      ],
+      "expected": true,
+      "value": false
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "user_action_wait",
+        "next"
+      ],
+      "expected": "Approved integration/73puretests/new5read cycle independently accepted and PMadopted. One NEW isolatedDB creation/start scope decision sent to coordinator; target5434/newDB/persistentvolume+network, existing5433 untouched/no pull. Logicalpause pending response; no repeat read cycle or owner restart.",
+      "value": "User approved new isolated DB creation/start and autonomous development/tests.03 preparation dispatched;08 independent packet review then PM exact activation then03 execution then08 result review. No repeat user question; scheduler unchanged/unverified."
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "autonomous_development_20261018"
+      ],
+      "expected": null,
+      "value": {
+        "status": "ACTIVE_USER_APPROVED",
+        "source_thread": "01a0d49d-f040-7e93-954c-25fcebdae0a8",
+        "source_message": "01a14d5a-4b8d-7e10-b7ce-f9694ca444c3",
+        "text": "지금 당분간 못볼거같아서 개발/테스트 관련은 자동으로 승인해서 진행해줘",
+        "directly_verified": true,
+        "policy": "AGENTS.md",
+        "historical_snapshot": ".orchestration/reports/PM-autonomous-development-20261018-01/AGENTS-before.md",
+        "snapshot_sha256": "99145b016db5b87c3f37bddd9bda2d8118d57ec0a626b433773bc4b4c38e89be",
+        "scope": "Existing development/test choices and prerequisite-satisfied role progression; review/ownership/exact execution/privacy/evidence retained. No destructive/security/push/deploy/denial workaround or out-of-scope install."
+      }
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "isolated_db_config",
+        "creation_start"
+      ],
+      "expected": null,
+      "value": {
+        "task": "BACKEND-OCR-001",
+        "status": "PREPARATION_DISPATCHED",
+        "user_scope_approved": true,
+        "source_message": "01a14d59-fa9f-7d32-b924-e6f9f3e7329e",
+        "directly_verified": true,
+        "handoff": ".orchestration/handoffs/PM-isolated-db-start-preparation-20261018-01.md",
+        "owner": "03",
+        "difficulty": "high",
+        "difficulty_reason": "Persistent resource creation, secret lifetime, conflict/race and partial-state risks",
+        "requested_model": "gpt-6.1-sol",
+        "requested_reasoning": "high",
+        "actual_model": "unverified",
+        "delivery": "SEND_SUCCEEDED",
+        "execution_activated": false,
+        "actual_creation_runs": 0,
+        "review": "WAIT_OWNER_SUBMISSION",
+        "next": "03 source/pure preparation ->08 independent review ->PM exact activation ->03 execute ->08 result review ->PM adoption"
+      }
+    }
+  ]
+}

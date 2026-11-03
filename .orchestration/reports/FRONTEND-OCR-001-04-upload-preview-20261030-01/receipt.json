@@ -1,0 +1,27 @@
+{
+  "purpose": "new local upload preview feature typecheck",
+  "cwd": "C:/Dev/qa-visual-automation/frontend",
+  "exact_shell_command": "$env:QA_API_BASE_URL = ''\n$previewStartUtc = [DateTime]::UtcNow.ToString('o')\nWrite-Output \"START_UTC=$previewStartUtc\"\nnpm.cmd run typecheck -- --incremental false\n$previewExitCode = $LASTEXITCODE\n$previewEndUtc = [DateTime]::UtcNow.ToString('o')\nWrite-Output \"END_UTC=$previewEndUtc\"\nWrite-Output \"EXIT_CODE=$previewExitCode\"\nexit $previewExitCode",
+  "start_utc": "2026-10-30T04:21:03.8635806Z",
+  "end_utc": "2026-10-30T04:21:07.4930138Z",
+  "exit_code": 2,
+  "ongoing_session": null,
+  "tool_chunk": "8f76b3",
+  "invocations": 1,
+  "max": 1,
+  "result": "FAIL_TS2417_NEW_TEST_MOCK_TYPE",
+  "static_correction": "Replaced broad ReturnType<typeof vi.fn> globals with explicit Mock URL/fetch signatures; not rerun",
+  "behavior": "NOT_RUN_EXISTING_SPAWN_EPERM_NOT_RETRIED",
+  "final_sources": [
+    {
+      "path": "frontend/components/screenshots.tsx",
+      "bytes": 31601,
+      "sha256": "852687d077235444b61d00d7596eee2026b83fc701484907a43e700c71462684"
+    },
+    {
+      "path": "frontend/tests/upload-preview.test.tsx",
+      "bytes": 6951,
+      "sha256": "3b695d89ac478f7047bd0eb2605627704cf136c9c87b6fe142f94eebd8d15be4"
+    }
+  ]
+}

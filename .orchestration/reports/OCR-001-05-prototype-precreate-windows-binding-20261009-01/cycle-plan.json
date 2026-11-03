@@ -1,0 +1,81 @@
+{
+  "revision": "prototype-precreate-windows-binding-20261009-01",
+  "purpose": "Concrete Windows observation binding source through fake-only metadata/process seams",
+  "created_at": "2026-10-09T23:47:40.9411710+09:00",
+  "cwd": "C:\\Dev\\qa-visual-automation",
+  "maximum_attempts": 2,
+  "used_attempts": 0,
+  "owner": "OCR-001/05",
+  "requested_model": "gpt-6.1-sol",
+  "reasoning": "high",
+  "actual_model": "unverified",
+  "support": {
+    "requested_model": "gpt-6.1-sol",
+    "reasoning": "high",
+    "id": "01a12117-531f-76e3-866e-524c4bcfd195",
+    "actual_model": "unverified",
+    "scope": "new test/fixture only; no execution"
+  },
+  "selected_test": "tests/ocr/test_preparation_windows_binding.py",
+  "runner": ".venv/Scripts/python.exe",
+  "live_authority": 0,
+  "live_factory": "UNBOUND_RAISES_BEFORE_IMPORT",
+  "old_cycles_reopened": false,
+  "conftest": "root/tests/ocr exact paths ABSENT",
+  "inputs": [
+    {
+      "path": "worker/ocr/preparation_windows_binding.py",
+      "bytes": 25994,
+      "sha256": "a6d9e6f1355c5157cc7ce91dcffb05daf6a12c151a6d0a894d45e2effcee2c1b",
+      "snapshot": "preparation_windows_binding-before-test.py"
+    },
+    {
+      "path": "worker/ocr/preparation_guard.py",
+      "bytes": 20910,
+      "sha256": "18bd7a2496a9122dd04e516cdb30dbbe7c2c981262804253949a2931e781a294",
+      "snapshot": "preparation_guard.py"
+    },
+    {
+      "path": "worker/ocr/preparation_collector.py",
+      "bytes": 10828,
+      "sha256": "2d5827037738657c9699491b09d61e2bead910e4e3cbd793aa2cd6b9687195e2",
+      "snapshot": "preparation_collector.py"
+    },
+    {
+      "path": "docs/architecture/ocr31210-candidate-preparation-20261009-01.md",
+      "bytes": 30357,
+      "sha256": "3dd2f191eed9288decfee9cf5975afc69bbb9287e998a7d677053ec7f37f1d0f",
+      "snapshot": "contract.md"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 15721,
+      "sha256": "99145b016db5b87c3f37bddd9bda2d8118d57ec0a626b433773bc4b4c38e89be",
+      "snapshot": "AGENTS.md"
+    },
+    {
+      "path": ".orchestration/handoffs/PM-precreate-windows-binding-activation-20261009-01.md",
+      "bytes": 6368,
+      "sha256": "ce9f44560e4bddf1c9904c15ed53522b2d1f6dbd83ef5198395382e816725c3a",
+      "snapshot": "activation.md"
+    },
+    {
+      "path": "docs/prompts/05_ocr_verification.md",
+      "bytes": 2682,
+      "sha256": "564238023e5c7ae3de5c4f1fe76ee107394516d4a58b36540ee3e493ebfe8e17",
+      "snapshot": "role05.md"
+    },
+    {
+      "path": "pyproject.toml",
+      "bytes": 1064,
+      "sha256": "55aff766409ac914d161f7c42ddfda7e8a8f8d80213791af6b23fe595423ce57",
+      "snapshot": "pyproject.toml"
+    },
+    {
+      "path": "worker/ocr/__init__.py",
+      "bytes": 697,
+      "sha256": "4c407a0ab19db1821c7327aed0b206c3d6e36adca896d4fa3af2b844f008ce91",
+      "snapshot": "ocr-init.py"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+Static explanatory excerpt against failed outer0e0280 line29; not an executable patch.
+No assertion/product/runtime/old evidence file is changed.
+
+- if($hash -cne $pin.sha256 -or ($pin.Contains('bytes') -and $item.Length -ne $pin.bytes)){throw 'BOUND_INPUT_CHANGED_STOP'}
++ # Get-RecordField:
++ if($Record -is [Collections.IDictionary]) { $present=$Record.Contains($Name); ... }
++ elseif($Record -is [System.Management.Automation.PSCustomObject]) {
++     $properties=@($Record.PSObject.Properties|Where-Object Name -CEQ $Name)
++     # Reject duplicate/non-NoteProperty; absence represented explicitly.
++     ...
++ } else { throw 'RECORD_TYPE' }
++ # Convert-PinRecord: require path/hash strings, lowercase64hex hash;
++ # require nonnegative int/int64 size for all seven/manifest/seal input pins.
++ # Normalize to one ordered dictionary with explicit has_bytes and bytes.
++ if($item.PSIsContainer -or ($Pin.has_bytes -and $item.Length -ne $Pin.bytes)){throw 'PIN_SIZE_CHANGED'}
++ if($hash -cne $Pin.sha256){throw 'PIN_HASH_CHANGED'}
+
+Boundary adaptations to make a future saved wrapper reviewable:
+- old0e0280 was a one-off tool command using the earlier ONE exception.
++ new saved file requires a future, separately pinned PM exact activation;
++ binds its own sourcehash, fixed destination and priorSTOP hash to activation.
++ oldSTOP must exist/match; old two failures and zero-callSTOP remain unchanged.
++ fixed result directory/CreateNew claim guards prevent rename/reset/replay.
++ whole input-record precheck is inside try/catch; before-call errors => NOT_RUN.
++ pre-reservation STOP goes to stdout only; post-reservation STOP uses CreateNew receipt.
++ exactly one unchanged test-pure.ps1 call; test failure/unknown => STOP/no retry.
+
+This is textual reasoning only. Neither helper nor wrapper/parser/synthetic test
+was invoked. New paths are preparation/future-output bindings, not a new grant.
+The final outer catch reports NOT_RUN only while invocation count is0; an
+unexpected post-call error preserves count1 and UNKNOWN. test_exit is a logical
+in-process outcome, distinct from wrapper exit; there is no native test exit.
+
+WRP-01 revision — exact three-line source delta against wrp01-before/outer-wrapper.ps1:
+- $a.max_test_invocations -isnot [int] -or $a.max_test_invocations -ne 1 -or
++ ($a.max_test_invocations -isnot [int] -and $a.max_test_invocations -isnot [long]) -or $a.max_test_invocations -ne 1 -or
+- if($result.scope -cne 'PS_PURE_AND_STATIC_ONLY' -or $result.failed -isnot [int] -or $result.failed -ne 0 -or
++ if($result.scope -cne 'PS_PURE_AND_STATIC_ONLY' -or ($result.failed -isnot [int] -and $result.failed -isnot [long]) -or $result.failed -ne 0 -or
+- $result.passed -isnot [int] -or $result.passed -lt 1){throw 'PURE_RESULT_INVALID'}
++ ($result.passed -isnot [int] -and $result.passed -isnot [long]) -or $result.passed -lt 1){throw 'PURE_RESULT_INVALID'}
+
+No casts/coercion or type/value checks removed. Supported integer widths are
+Int32/Int64 only; max remains1, failed remains0, passed remains>=1. Boolean,
+string, floating/exponent, null and unsupported numeric representations fail
+the type guard; disallowed integer values fail the existing range checks.
+This is static source reasoning, not a synthetic or JSON behavior test.

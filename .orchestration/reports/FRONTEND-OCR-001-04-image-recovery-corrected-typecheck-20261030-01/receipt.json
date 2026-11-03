@@ -1,0 +1,30 @@
+{
+  "task": "FRONTEND-OCR-001",
+  "owner": "04",
+  "purpose": "corrected selector typecheck only",
+  "requested_model": "gpt-6.1-sol",
+  "requested_reasoning": "medium",
+  "actual_model": "unverified",
+  "cwd": "C:/Dev/qa-visual-automation/frontend",
+  "exact_shell_command": "$env:QA_API_BASE_URL = ''\n$correctedStartUtc = [DateTime]::UtcNow.ToString('o')\nWrite-Output \"START_UTC=$correctedStartUtc\"\nnpm.cmd run typecheck -- --incremental false\n$correctedExitCode = $LASTEXITCODE\n$correctedEndUtc = [DateTime]::UtcNow.ToString('o')\nWrite-Output \"END_UTC=$correctedEndUtc\"\nWrite-Output \"EXIT_CODE=$correctedExitCode\"\nexit $correctedExitCode",
+  "underlying_command": "npm.cmd run typecheck -- --incremental false",
+  "environment_override": {
+    "name": "QA_API_BASE_URL",
+    "value": "",
+    "scope": "tool command PowerShell process and descendants only",
+    "persistent": false
+  },
+  "invocations": 1,
+  "max_invocations": 1,
+  "start_utc": "2026-10-30T02:50:24.2273049Z",
+  "end_utc": "2026-10-30T02:50:27.1221161Z",
+  "exit_code": 0,
+  "ongoing_session_id": null,
+  "tool_chunk": "c02fb2",
+  "all_pre_post_pins_match": true,
+  "result": "TYPECHECK_PASS",
+  "behavior_status": "NOT_RUN_VALIDATION_BLOCKED",
+  "vitest_invocations": 0,
+  "source_edits": 0,
+  "limits": "Terminal tool return establishes owned command exit, not a global host process-tree audit."
+}

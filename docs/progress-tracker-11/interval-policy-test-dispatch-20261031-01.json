@@ -1,0 +1,49 @@
+{
+  "command": "node docs/progress-tracker-11/verify-refresh.cjs --interval-policy-only",
+  "cwd": "C:/Dev/qa-visual-automation",
+  "attempt": 1,
+  "maximum": 2,
+  "firstSufficientPassStop": true,
+  "actualModel": "unverified",
+  "resultPath": "docs/progress-tracker-11/interval-policy-test-result-20261031-01.json",
+  "sourcePins": [
+    {
+      "path": "docs/progress-tracker-11/tracker-model.cjs",
+      "bytes": 11648,
+      "sha256": "ca23630d9329413d97f271a89a1c19b0041ab1e73421e743116637ba8a29bc13"
+    },
+    {
+      "path": "docs/progress-tracker-11/tracker-input.schema.json",
+      "bytes": 12485,
+      "sha256": "cda90b277cf2de887254a23e48c708088efbd653b1ecbc4c9913bff4c61cbd45"
+    },
+    {
+      "path": "docs/progress-tracker-11/tracker-state.schema.json",
+      "bytes": 13629,
+      "sha256": "06663abe808260a845a4a154ef7216fb6affa42de4cb0e2bb3bf9601170d9023"
+    },
+    {
+      "path": "docs/progress-tracker-11/tracker-input.json",
+      "bytes": 35983,
+      "sha256": "a7f551b4ca7a58f9a26e546b1a1855d83ef198b0359e4dedfd58aff2fc9353a0"
+    },
+    {
+      "path": "docs/progress-tracker-11/tracker-template.html",
+      "bytes": 78018,
+      "sha256": "b4ed530377e22c9425665c5a238dd5f58ae9f6bac9b12057e8fe5ba2317b7cbb"
+    },
+    {
+      "path": "docs/progress-tracker-11/COORDINATOR_CONTRACT.md",
+      "bytes": 12671,
+      "sha256": "4678bee4203ebcd8caa237f48613fab7877af1e21f79d20366165ee42676585b"
+    },
+    {
+      "path": "docs/progress-tracker-11/verify-refresh.cjs",
+      "bytes": 17857,
+      "sha256": "02d0b93811e589f9daa8e0933fabc0b51aba23df049595dd98a320f35a12954f"
+    }
+  ],
+  "at": "2026-10-31T10:01:22.741Z",
+  "legacySuite": "NOT_AUTHORIZED_NOT_RUN",
+  "browserSchedulerPublication": "NOT_RUN"
+}

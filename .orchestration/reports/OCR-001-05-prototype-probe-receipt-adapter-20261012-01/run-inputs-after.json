@@ -1,0 +1,12 @@
+[
+  {
+    "path": "worker/ocr/preparation_probe_adapter.py",
+    "bytes": 26202,
+    "sha256": "1edf51b8c3904d345bb8de3b70cbaaed3a72e2a92f1d1f2a703682264f8fa0a2"
+  },
+  {
+    "path": "tests/ocr/test_preparation_probe_adapter.py",
+    "bytes": 64158,
+    "sha256": "415d9f886c73928e0f53b0e480eba678db2405bc1e6c674cff50922842276211"
+  }
+]

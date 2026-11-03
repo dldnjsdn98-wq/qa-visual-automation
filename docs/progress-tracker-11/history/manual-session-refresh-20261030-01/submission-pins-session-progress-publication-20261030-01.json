@@ -1,0 +1,48 @@
+{
+  "owner": "11",
+  "status": "SUCCESS_LOCAL_SESSION_PROGRESS_PUBLICATION",
+  "outputs": [
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/index.html",
+      "bytes": 94112,
+      "sha256": "ae963fa44f5ef7cda58a51cf158e9f2b1abf954b42accff0c32366d929fbc757"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/tracker-state.json",
+      "bytes": 27056,
+      "sha256": "84839a675984c3b0c965e07cd1784af758afbc3174b31386189b827720d6f435"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/tracker-input.json",
+      "bytes": 26771,
+      "sha256": "a9cfbc3dc0a0acbac88a3b56380f7f3eeff0b5fed1edd87e9f14d1b4441ed1a4"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/tracker-template.html",
+      "bytes": 74128,
+      "sha256": "1cacc79017fa23a656ce738bbdd664f1e2eedac38d2a6b42e7908b25aa6fa03d"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/tracker-publication-20261030113701252.json",
+      "bytes": 770,
+      "sha256": "9c51c8f0d236bde144257f2781fddf0dfd4aca07a8fbd15193decf9af3abc3aa"
+    }
+  ],
+  "evidence": [
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/session-progress-publication-preflight-20261030-01.json",
+      "bytes": 3300,
+      "sha256": "98ca0099e7d1c9ede3feb81ce3d24a705c8dcc21dd877810248fc3e30b797394"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/session-progress-publication-result-20261030-01.json",
+      "bytes": 3327,
+      "sha256": "9c4cb2c7e66b8ae1967647ec63995d044f64ec03b471dca3f5421cdd589482fa"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/SESSION_PROGRESS_PUBLICATION_RESULT-20261030-01.md",
+      "bytes": 2550,
+      "sha256": "833fb0033d6b16d3f0b7ebca2106c2709f2b4cc0c039add5cc94c9cd8b400caf"
+    }
+  ]
+}

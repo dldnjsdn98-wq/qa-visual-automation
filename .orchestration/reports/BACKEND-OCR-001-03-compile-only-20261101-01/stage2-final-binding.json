@@ -1,0 +1,187 @@
+{
+  "schema_version": 1,
+  "task": "BACKEND-OCR-001",
+  "status": "FINAL_FIXED_BINDING_FOR08_REVIEW_ONLY_COMPILER_NOT_AUTHORIZED",
+  "requested_model": "gpt-6.1-sol/medium",
+  "actual_model": "unverified",
+  "basis": {
+    "path": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/stage2-compile-packet.json",
+    "length": 723066,
+    "sha256": "90289f5a5ecf1450a531df679af9cebd918010c81b6ae06f1b23713917aa0bd0"
+  },
+  "inherit_exactly": {
+    "selected_inputs_field": "basis.selected_inputs",
+    "historical_selected_files": 3180,
+    "historical_selected_bytes": 244230731,
+    "current_controls_field": "basis.current_controls",
+    "original_controls": 20,
+    "original_control_bytes": 2237511,
+    "other_fields": [
+      "command",
+      "argv",
+      "cwd",
+      "child_environment",
+      "output",
+      "process_model",
+      "smallest_prerequisite_observation"
+    ],
+    "semantics": "Fixed references to the named SHA90289 basis,not a generalpatch/merge/selector. Original compilercommand/3180historicalrows/environment/output/process/perfile-tree-IOlimits unchanged;no copiedrows/newhelper. Current installedinputsame-byteadmission remainsUNKNOWN."
+  },
+  "source_selection": [
+    {
+      "path": "C:/Dev/qa-visual-automation/desktop/bootstrap/b_host_win.cc",
+      "length": 120056,
+      "sha256": "0035562eeb8b1525109f87cce348603eb12ad1c092d838775304aa088447e86b"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/desktop/bootstrap/build_bootstrap.py",
+      "length": 71453,
+      "sha256": "5c41dc4ab84929e94ac6e72370959df7ac2277bdb30cf703e8c828fad950a870"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/candidate-verification-lock.json",
+      "length": 421353,
+      "sha256": "c432f191dd4455cab8f9c120e4c57824e683274dd511f3ffc5ded4edd4bdc98a"
+    }
+  ],
+  "actual_generation_selection": [
+    {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/declarations-1/qa_b_compile_contract.hpp",
+      "length": 1536,
+      "sha256": "42936a5df811267fe07c9c0d7bfb84cc926d81e961cac50ab81212c135d586f0"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/declarations-1/diagnostic-receipt.json",
+      "length": 589,
+      "sha256": "9dea29dcf8866c625862a3e25c625b54c1a6c158522643bcffb049041a8bfcd7"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/generation-result.json",
+      "length": 6387,
+      "sha256": "41e0f1b98e49b8fdd7026c7808ba9544874b906a253a81c205a3233dd0517fae"
+    }
+  ],
+  "checker_selection": {
+    "packet": {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/stage2-coff-quote-fix.json",
+      "length": 10243,
+      "sha256": "1da43dd31b8c69fde50141c9334af918d7145c826a2c81a6cd6b378d79c172c0"
+    },
+    "property": "observer.implementation",
+    "utf8_length": 4888,
+    "utf8_sha256": "72411cdff3e3a4067a785eed28af0aa4a76d79d9c4ded02df55bd5137058defb",
+    "selection_rule": "Select ONLY this exact property from this pinned correction;verify UTF8hash before constructing/invoking the observer. Basis coff_check.inline_observer_preparation_text is HISTORY ONLY and MUST NOT be selected/executed or used as fallback.",
+    "excluded_observer_sha256": "6cbc779661fd4b4f2fb076eea20b04394a0074914444e9c76318f81c0a5da5f8",
+    "scope": "Same ordinaryCOFF AMD64/range/ASCII limits and limitedwhole-tokenquotedgrammar;not fullMSVClinkerparser/sentinel-link-enforcement/nativequalification"
+  },
+  "actual_pure_proof": {
+    "outer": {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/coff-pure-result.json",
+      "length": 5365,
+      "sha256": "6089593ea964818ca0d1f92f19be10bd386e448af395270ee3b9b4e4f7939def"
+    },
+    "cases": {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/coff-pure-execution-1/cases-result.json",
+      "length": 18881,
+      "sha256": "45fbe76ac307d16aa1aa3fe4e0ed0891b252d96a991a7d2ced3ec84255f2cec8"
+    },
+    "fixture": {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/coff-pure-fixture-packet.json",
+      "length": 29192,
+      "sha256": "54001ec332e55f698c9c9162997038c9f1240c1c8d708ed90a3ccab0cb85bbae"
+    },
+    "accepted_disposition": "PM adopts08 ACCEPTED_PURE_COFF_MEMORYSTREAM_35_ONLY finding0",
+    "observed": {
+      "case_count": 35,
+      "scoped_results": 4,
+      "exact_expected_rejections": 31,
+      "readonly_streams_disposed": 35,
+      "outer_exit": 0,
+      "child_exit": 0,
+      "capture_closed": true,
+      "post_pin_mismatches": 0
+    },
+    "reuse_only": "Cycleclosed,norerun;expectedgenericStream/null/actualoversize andrealOBJbranches remainunexercised. Existingrawterminal/intent referenced throughouterresult,notnewcopiedevidence."
+  },
+  "additional_fixed_controls": [
+    {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/stage2-compile-packet.json",
+      "length": 723066,
+      "sha256": "90289f5a5ecf1450a531df679af9cebd918010c81b6ae06f1b23713917aa0bd0"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/stage2-coff-quote-fix.json",
+      "length": 10243,
+      "sha256": "1da43dd31b8c69fde50141c9334af918d7145c826a2c81a6cd6b378d79c172c0"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/coff-pure-fixture-packet.json",
+      "length": 29192,
+      "sha256": "54001ec332e55f698c9c9162997038c9f1240c1c8d708ed90a3ccab0cb85bbae"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/coff-pure-result.json",
+      "length": 5365,
+      "sha256": "6089593ea964818ca0d1f92f19be10bd386e448af395270ee3b9b4e4f7939def"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/coff-pure-execution-1/cases-result.json",
+      "length": 18881,
+      "sha256": "45fbe76ac307d16aa1aa3fe4e0ed0891b252d96a991a7d2ced3ec84255f2cec8"
+    }
+  ],
+  "read_accounting": {
+    "historical_selected_bytes": 244230731,
+    "inherited20control_bytes": 2237511,
+    "additional5control_bytes": 786747,
+    "final_control_count": 25,
+    "final_control_bytes": 3024258,
+    "unique_selected_and_control_bytes": 247254989,
+    "hash_passes": 7,
+    "hash_passes_rule": "initial1+preclheld/name2+postclheld/name2+postCOFFheld/name2",
+    "fixed_input_hash_bytes": 1730784923,
+    "final_binding_self_cap": 16384,
+    "final_binding_self_hash_passes": 7,
+    "final_binding_self_hash_upper": 114688,
+    "OBJ_hash_passes": 3,
+    "OBJ_hash_upper": 100663296,
+    "COFF_static_read_upper": 1212436,
+    "total_listed_hash_and_static_upper": 1832780231,
+    "accounting_rule": "Inherited20includesbothsources/candidate andall3actualgenerationpins;thoseconveniencearrays areNOTcountedagain. Added5includesbasisasactualcontrol723066,replacingoldbasis1MiBselfcap;newfinalbinding hasseparate16KiBselfcap. Actualcorrection/fixture/outerpure/cases lengths replacepriorplaceholdercaps withoutchangingselectedinputlist.",
+    "not_runtime_budget_PASS": true,
+    "limitations": "Proposed boundedexplicitread/hash/static accounting only. Not totalprogramIO/RSS/nativeelapsed/diskwritecap;no currentSDKobservation orqualification inferred.",
+    "observer_utf8_memory_hash_bytes": 4888
+  },
+  "remaining_exact_prerequisites": [
+    "Existingdirectuserinstallationcompletion isUSER_REPORTED_COMPLETE perexactevidence below;PM stillneeds precise knownowned-conflict/current-inputadmission disposition. No repeatedcompletionquestion/hostcensus;userreport isnot installerexit/globalquiet/vendorcertification",
+    "Separateauthorized exactcurrentcl/fileversion plus3180selectedsame-byte/namespace/held-nameadmission;historicalsnapshotnotcurrentqualification,drift/denied/missing/conflict ->STOP,no auto-repin/fallback",
+    "08 independent finalbinding review,thenPM separateexactone-cl activation;no compilegrant fromsource/purePASS/userinstallationreport or thisfile"
+  ],
+  "preserved": "All historicalpackets andoldobserver remain byteexact;productsource/26PASS/generationone/pure35cycleunchanged. Native2of2+extra1 exhausted,providerUNKNOWN/productionUNCONFIGURED/namespaceHOLD/historicalUNKNOWN retained.",
+  "actual_operations": {
+    "binding_data_write": 1,
+    "emitter": 0,
+    "observer_tests": 0,
+    "compiler": 0,
+    "SDK_host_queries": 0,
+    "install_DB_key_ACL_delete_push_deploy": 0
+  },
+  "installation_evidence_delta": {
+    "status": "USER_REPORTED_COMPLETE",
+    "source_level": "Coordinator confirmedactualhumanrecord andPM relayed exactevidence inthisdelegation;03 hasnotindependentlyqueriedhostorclaimedfullnativequalification",
+    "coordinator_thread": "01a0d49d-f040-7e93-954c-25fcebdae0a8",
+    "turn_id": "01a19275-3ac0-7a10-bf47-57f7f9c40ec1",
+    "user_message_id": "01a19275-3b57-70c0-8d69-dcf8078fe65c",
+    "user_text": "설치완료",
+    "utc": "2026-10-31T14:55:18Z",
+    "preceding_user_message_id": "01a1926d-7658-7741-abe0-ddd5d137deaa",
+    "preceding_user_text": "깃 연동했고, 파이썬 azure와 ai개발, c++를 사용한 데스크톱 개발 이렇게 설치 완료",
+    "historical_basis_installation_unknown": "Preservedasoriginalhistory,notcurrentabsenceclaim;thisexplicitdelta replacesthe finalbinding completionfactonly",
+    "current_3180_file_admission": "UNKNOWN_NOT_RUN",
+    "installer_owned_exit": "UNKNOWN",
+    "reboot_and_global_quiet": "UNKNOWN",
+    "vendor_certification": "UNKNOWN",
+    "compiler_grant": "NOT_AUTHORIZED",
+    "do_not_repeat_installation_question": true
+  }
+}

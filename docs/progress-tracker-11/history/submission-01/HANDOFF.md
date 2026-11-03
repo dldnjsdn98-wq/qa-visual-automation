@@ -1,0 +1,90 @@
+# QA Visual · 11 진행상황 기록 페이지 인계
+
+갱신: 2026-10-30 08:30 Asia/Seoul. 이 파일은 담당자가 실제 프로젝트에 작성한 인계다. 브라우저에서 다운로드한 인계 초안과 구분한다.
+
+## 역할·사용자 요구·소유권
+
+- 역할: 11.진행상황 기록 페이지. 원본 채팅 `01a189f4-f527-7280-b1c6-ced6e8798be1`.
+- 요청 출처: 조율 채팅 `01a0d49d-f040-7e93-954c-25fcebdae0a8`의 직접 사용자 요청을 이 채팅에 위임. 기존 PM `01a06f36-8c18-7e01-8783-34f726415b9b`이 폴더 소유권을 접수했다.
+- 요구: 한국어 단일 로컬 HTML에 현재 단계·역할·상태·시간순 기록, 기록 추가/수정·검색·필터, localStorage와 JSON 내보내기/가져오기, 근거와 기준시각, 안전한 텍스트 렌더링·JSON 검증·저장 실패 처리를 제공한다. 삭제 기능·외부 CDN/계정/서버/DB 의존성은 없다.
+- 추가 요구: 긴 대화 시 먼저 MD 인계를 실제 갱신·읽기 확인한 뒤 필요한 후속 채팅으로 이관. HTML에 인계 MD 다운로드·재개 프롬프트 복사를 제공한다. 앱 전역 자동 이관이나 토큰 측정 설정을 바꿨다고 주장하지 않는다.
+- 소유/수정 범위: `C:/Dev/qa-visual-automation/docs/progress-tracker-11/`만. PM 공유 상태·다른 역할 제품 소스는 변경하지 않았다. 하위 AGENTS 없음 확인. live AGENTS의 2026-10-30 긴 대화 인계 절차도 읽었다.
+- 난이도 상: requested gpt-6.1-sol/high, actual unverified. PM은 별도 Astra/medium 정책. branch/commit null/null; 이 작업은 커밋하지 않았다.
+
+## 파일
+
+- HTML: `C:/Dev/qa-visual-automation/docs/progress-tracker-11/index.html`
+- 실제 인계: `C:/Dev/qa-visual-automation/docs/progress-tracker-11/HANDOFF.md`
+- 검증 설명: `C:/Dev/qa-visual-automation/docs/progress-tracker-11/verification.md`
+- 초기 근거 측정: `C:/Dev/qa-visual-automation/docs/progress-tracker-11/snapshot-evidence.json`
+- 격리 검사와 최종 결과: `verify.cjs`, `verification-results.json`; 초기 결과는 `verification-cycle-01.json` 보존.
+- 실제 브라우저 화면: `preview-desktop.jpg`, `preview-mobile.jpg`.
+- 실제 다운로드 사본: `browser-backup-fixture.json`, `browser-handoff-fixture.md`. 사용자 자료가 아닌 이번 검증 기록 1개만 포함. 브라우저 저장소와 Downloads 원본도 삭제하지 않았다.
+- QA 정적 서버: `preview.cjs` (필수 사용 환경 아님). 포트 8761, 127.0.0.1 전용, 오직 `/`와 `/index.html` 제공.
+- HTML SHA256: `42e49f4e99e03fa85885f5c8abb7ae6f8a22cb33da3fea8af86f30a1c73e35d1`. 그 밖의 고정 제출 pins는 `submission-pins.json`에서 확인한다.
+
+## 완료·진행·남은 일
+
+완료:
+
+- HTML의 요구 기능 구현. 초기 근거 14개, 역할 11개, 7단계 현황. 고정 근거와 사용자가 편집할 수 있는 메모를 분리했다.
+- JSON 가져오기는 병합하며 기존 기록을 지우지 않는다. 같은 ID/같은 내용은 제외, 같은 ID/다른 내용은 새 복사본으로 추가한다. 500개·사용자 저장1 MiB·가져오기2 MiB 상한. 입력은 textContent로 렌더링한다.
+- quota/손상/다중 탭 변경 시 원본을 덮어쓰지 않으며 메모리 변경·JSON 백업 필요를 안내한다. 저장되지 않은 변경이 있으면 종료 경고를 요청한다.
+- MD 다운로드와 실제 프로젝트 인계 파일 갱신을 구분. 재개 프롬프트 자동 복사 및 수동 복사 화면 제공.
+- owner 격리 시험·실제 HTTP 브라우저 확인. 실제 결과와 NOT_RUN은 아래 및 verification.md.
+
+진행/남은 일:
+
+- PM에 정확 pins와 결과 제출 → PM 소유권 조율 아래 최소 필수 독립 리뷰. 현재 owner READY_FOR_REVIEW이며 독립 ACCEPTED로 표시하지 않는다.
+- 독립 리뷰에서 새 구체적 finding이 오면 이 폴더만 수정하고 관련 시험만 수행한다. 통과한 기존 시험이나 다른 역할 시험을 이유 없이 반복하지 않는다.
+- 최종 Codex 파일 패널 열기와 소유 정적 preview 프로세스 종료 확인 결과는 아래 최종화 기록을 확인한다. 다른 프로세스 조회·종료 없음.
+- 새 구현 요청이 없다면 기록 페이지 제작은 완료 제출로 마무리한다. 자동 프로젝트 상태 갱신/자동 후속 배정 기능을 확장하지 않는다.
+
+## 프로젝트 상태 스냅샷 — 근거 경계
+
+내용 기준시각 2026-10-30 08:24 KST. 원본 입력의 이후 변경은 자동 반영되지 않는다. source pins는 `snapshot-evidence.json`의 실제 측정시각과 대조한다.
+
+- Phase 1·2 ACCEPTED, Phase 3 IN_PROGRESS, Phase 4~7 NOT_STARTED. AC-P3-01~04 / AC-DESKTOP-01~08 NOT_RUN. fullQ0 NO_GO/NOT_RUN, 최종 Phase3 BLOCKED를 유지한다.
+- r2 DIAG-TRANSPORT-01 / DIAG-WIRE-01 CLOSED는 inert 소스·기록된 fake 한정 독립 수락이다. SNAP inert / EXIT fixed fixture 범위 보존. actual runtime, API readiness, native OCR, 전체 제품 수락과 다르다.
+- actual01 readiness FAIL / lifecycle false / DB closure UNKNOWN / grant CONSUMED. physical0은 DB 접촉·작업 없음이나 과거 종료 증명이 아니다. actual02 NOT_AUTHORIZED. 기존 check49 종료 조건을 완화하지 않는다.
+- 2026-10-30 기존02 binding/closure 문서가 실제 제출됐고, PM이 whole-read/hash 접수 후 기존08에 독립 설계 검토 전달을 확인했다. **전달은 검토 완료가 아니다.** 새03 구현·actual02 활성화를 추정하지 않는다.
+- 02 pair는 `.orchestration/{reports,handoffs}/ARCH-OCR-001-02-api-ready-binding-closure-delta-20261025-01.md`. 파일명10/25는 유지된 revision, 완료일10/30이다. 과거10/10 PAUSED는 현재 상태가 아니다.
+- 현재 runtime·DB·host 상태는 UNKNOWN/미조회. 실제 서비스나 다른 역할에 명령을 보내지 않았다. PM에는 이 페이지 소유권과 독립 리뷰만 조율했다.
+
+## 실제 검증 / NOT_RUN
+
+- `node docs/progress-tracker-11/verify.cjs`: 최종 수정본14 PASS/0 FAIL/exit0, 2026-10-30 08:29:38 KST. 실제 script + 격리 DOM/storage 대역이다. 첫14PASS도 보존했으며 updatedAt 날짜 검증 보강 후 최종 재검증했다. 최종 수정본에 무변경 반복 실행 없음.
+- 실제 CUA 브라우저, HTTP127.0.0.1:8761: 추가/저장/reload복원/수정/검색/역할·상태필터/HTML입력문자열표시, JSON다운로드·같은백업가져오기중복유지, MD다운로드, 재개프롬프트복사 PASS.
+- 1280×900 및390×844에서 가로 넘침 없음. 스크린샷 저장, viewport 원복, 해당 구간 페이지 error/warn0.
+- file: 직접 열기 검증은 내장 브라우저 URL 정책에 차단돼 NOT_RUN. `http:`/`https:`만 허용. 동일 요청/대체 브라우저/명령 우회 없음. 독립 HTML 소스는 외부 의존성이 없지만 file-origin 저장 동작을 실제로 확인했다고 주장하지 않는다.
+- 실제 브라우저 quota/손상/다중 탭 경합/클립보드 거부는 NOT_RUN; 격리 대역에서만 검사. 다중 OS/브라우저·장기 지속성·전체 접근성 감사 NOT_RUN.
+- 제품 runtime/API/DB/OCR/native/host/Docker/Hyper-V/프로브/소진 시험·빌드·회귀 suite NOT_RUN. 설치/권한·보안/ACL/삭제/DB초기화/push/배포0.
+- 초기 넓은 파일 목록 탐색의 과거7개 임시 시험 폴더 접근거부는 재접근·권한변경·우회 없이 보존. 자세한 원문/구분은 verification.md.
+
+## 사용법·보관
+
+HTML을 열어 ‘기록 추가’로 메모를 작성한다. 내 기록의 ‘수정’, 검색/상태/역할 필터와 역할 카드를 사용한다. ‘JSON 백업’은 기록의 이동/복원 수단이다. 브라우저 데이터·프로필·파일 위치가 달라지면 기존 localStorage가 보이지 않을 수 있다. source seed는 편집하지 않는다. ‘완료’ 메모가 원본 PM 수락을 변경하지 않는다.
+
+‘인계 MD 내보내기’는 다운로드 파일만 생성한다. 이 실제 HANDOFF.md를 덮어쓰지 않으며, 다운로드만 하고 갱신 완료로 표시하지 않는다. 비밀·credential·사용자 개인정보는 입력하지 않는다.
+
+## 재개 첫 단계와 긴 대화 이관
+
+1. 이 파일 전체와 live `C:/Dev/qa-visual-automation/AGENTS.md`를 먼저 읽는다. `submission-pins.json`의 현재 파일 해시를 대조하고 PM의 **새 독립 리뷰 결과/구체적 변경 요청** 유무를 확인한다. PM 공유 상태는 직접 수정하지 않는다.
+2. 이미 전달된 동일 작업을 재배정하지 않는다. 02/03/08의 진행·결과는 별도 실제 근거로 확인하며 페이지 제작을 계기로 runtime을 활성화하지 않는다.
+3. 맥락 유지가 어렵거나 실제 컨텍스트 한도 경고가 있으면, 소유 프로세스·미확인 종료·승인 대기를 먼저 정리하고 안전한 작업 경계에서 멈춘다. 임의 토큰량 측정·자동 앱 설정 변경을 주장하지 않는다.
+4. 사용자의 브라우저 메모가 있으면 JSON 백업을 별도로 보관한다. 담당자가 이 프로젝트 HANDOFF.md에 목적·요구·경로/해시·완료/진행/잔여·실제 검증/NOT_RUN·제약·근거·갱신시각·원본ID·다음 단계를 **실제 갱신한 뒤 전체를 읽어 확인**한다.
+5. 정말 필요할 때만 동일 프로젝트에 `11.진행상황 기록 페이지 · 이어서 N` 채팅을 만든다. 사용자가 이 목적의 후속 채팅 생성을 요청했으므로 별도 일반 전달 승인을 반복하지 않는다. 최신 이 MD의 절대경로와 정확한 잔여 범위를 전달한다. 현재는 새 채팅을 만들지 않았다.
+6. 원본은 체크포인트에서 수정을 멈추고 후속만 작업한다. 동시 writer·중복 실행·자동 삭제/아카이브 없음. PM에 새 ID를 인계해 registry/감시 대상은 PM 단일 writer가 변경한다. 전달 성공·실제 착수·완료는 따로 기록한다.
+7. 승인 대기/권한차단/종료 UNKNOWN을 새 채팅·다른 런타임으로 우회하지 않는다. 원본·후속의 model request와 actual 증거를 구분한다. 완료된 지원·소진 권한과 과거 실패를 재사용/리셋하지 않는다.
+
+## 계속 유지할 제약
+
+이 폴더 전용 writer, PM 공유 상태 단일 writer, 다른 역할 수정 보존, 최소 필수 독립 리뷰, 정확 수정본·시험 목적의 필요한1/max2회 사이클, 실제 차단 무반복·무우회. 이번 범위에 삭제 필요 없음. 필요한 내부 삭제도 정확 대상/프로젝트 경계 확인과 휴지통 정책을 따르며 영구 삭제하지 않는다. 폴더 밖 삭제는 정확한 사전 사용자 허락 없이는 금지. push/배포/사용자 데이터 삭제/기존 DB 초기화/보안 설정 변경 금지.
+
+## 최종화 체크포인트 — 2026-10-30 08:32 KST
+
+- 최종 수정본 실제 브라우저 reload: 전체15개/내 기록1개 유지, 브라우저 로컬 저장, 페이지 error/warn0 확인. 최종 변경은 ISO 갱신시각 검증뿐이며 화면 내용·배치는 같다.
+- 정적 HTTP 확인: 200 / UTF8 한국어 제목 / 최종 validUpdatedAt script 포함 모두 확인.
+- 소유 정적 preview 세션44759에 Ctrl+C 한 번 전달 후 terminal exit1 확인. 종료 요청 후 추가 실행·재시작 없음. 종료에 따른 세션 결과이며 시험 실패로 표시하지 않는다. 다른 프로세스·포트·host 상태는 조회하지 않았다. 서버는 이 HTML의 사용 의존성이 아니다.
+- Codex `open_in_codex` 정확 HTML 파일 요청 결과 `queued`, 이 역할11 채팅을 선택할 때 파일 패널이 표시된다. 요청 전달 성공과 실제 패널 노출은 구분하며 현재 노출 완료라고 주장하지 않는다. 기존 HTTP 탭은 출력으로 표시해 두었으나 서버 재시작 기능은 없다.
+- 독립 리뷰는 아래 고정 제출물로 PM에 조율 요청한다. 제출 이후 index와 시험 근거는 고정하며 새 finding이 오기 전 재실행/수정하지 않는다. PM 채택·독립 verdict는 아직 확인되지 않았다.

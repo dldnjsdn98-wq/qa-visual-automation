@@ -1,0 +1,51 @@
+{
+  "operations": [
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_ready_preparation_20261023",
+        "actual_01",
+        "independent_review",
+        "status"
+      ],
+      "expected": "DISPATCH_DELIVERED_START_NOT_YET_OBSERVED",
+      "value": "IN_PROGRESS"
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_ready_preparation_20261023",
+        "actual_01",
+        "independent_review",
+        "start_observation"
+      ],
+      "expected": null,
+      "value": {
+        "turn_status": "inProgress",
+        "message": "msg_0c2dda9c2f00cc75016adb7db466a88191b3fff1d48b3cef02",
+        "cursor": "7193ab99-1ceb-4cf5-9f82-2c7feb6bad83:19",
+        "thread_status": "active",
+        "turn": "01a16962-f5db-71b1-b083-0d52e0c17294"
+      }
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_ready_preparation_20261023",
+        "pm_model_reconfirmation"
+      ],
+      "expected": null,
+      "value": {
+        "requested_reasoning": "medium",
+        "authority": "Direct user: pm쪽은 앞으로도 아스트라 미디엄으로 지휘 부탁할게",
+        "actual_model": "unverified",
+        "record_is_model_application_proof": false,
+        "requested_model": "gpt-6-astra",
+        "scope": "PM direction and coordination; no restart or duplicate assignment"
+      }
+    }
+  ]
+}

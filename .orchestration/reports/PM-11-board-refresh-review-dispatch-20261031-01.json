@@ -1,0 +1,18 @@
+{
+  "scope": "11 manual data/text refresh only",
+  "status": "REVIEW",
+  "owner": "08",
+  "turn": "01a19023-7d64-77b2-91bc-2affb937ce5f",
+  "delivery": "SUCCESS",
+  "start_observed": true,
+  "start_evidence": "wait_threads active/inProgress",
+  "requested_model": "gpt-6.1-sol/medium",
+  "actual": "unverified",
+  "handoff": "docs/progress-tracker-11/BOARD_SESSION_REFRESH_HANDOFF-20261031-01.md",
+  "handoff_sha256": "39f4d1f80f2df30205661634cd71d9852fee3a7ed7a47805ed113169becb60be",
+  "pins_sha256": "1e2f0a1a05fe1a347f9b5b1ae595c11768edacddab313e55d440158dcfafc92a",
+  "publication": "NOT_RUN",
+  "publication_authorized": false,
+  "next_action": "Intake independent08 delta review then PM exact one local publication activation if accepted",
+  "pm_tests": "NOT_RUN; document read and hash comparison only"
+}

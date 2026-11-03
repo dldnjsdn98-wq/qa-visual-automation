@@ -1,0 +1,13 @@
+# Precreate composition — PM scoped adoption
+
+PM whole-read and pin-checked the final independent pair on 2026-10-13 Asia/Seoul. Adopted ACCEPTED_SOURCE_SYNTHETIC_ONLY, blocking findings []. Existing OCR-001 composition source/synthetic work and independent review complete; Phase3 remains IN_PROGRESS, fullQ0 NO_GO, product12AC NOT_RUN, live0 and DB ownership/current physical facts UNKNOWN.
+
+Review report .orchestration/reports/REVIEW-OCR-001-08-prototype-precreate-composition-20261013-01.md: 18703 bytes, a9f1bf1e7f63b5eb982db5b381fb9367afd45d463571729d7449d3e1ba5afc39. Matching handoff: 7986 bytes, 831c9a193242e9194f3167a0f0cdf487bb2edd41adda773389e3d0d34ee5a1ab. Source worker/ocr/preparation_composition.py: 13345/9c123a7c37bc36a48c99794508cb82f790a6590904db5e4b5e94ad9813d32dbd. Tests tests/ocr/test_preparation_composition.py: 35594/0df2e8e29cd6cfa6e9cf68d8b23be16f97913f7aab1fc2f3f12650e683eeac54. Exact owner/dependency/manifest pins remain in accepted pair and prior PM intake.
+
+Owner executed 59 passing cases in15 groups, failures/errors/skips0, exit0, one/max2 invocation; second NOT_NEEDED. PM/reviewer/support behavioral runs0. Saved evidence was independently inspected; no historical suite or completed support was restarted. Current guard remains BLOCKED with UNKNOWN-only facts even when nested synthetic diagnostics contain PLAN_CREATE. This is intended diagnostic composition, not installation/readiness permission.
+
+Retain NB-C01 disabled oracle lacks access counters (source return-before-inspection evidence); NB-C02 guard counts cover composition seam, not collector-bound original guard; NB-C03 nonempty structured errors/corrupt reply descriptor variants NOT_RUN; NB-C04 alternate positive cycle/source and cap>1 NOT_RUN. All nonblocking, no required correction or extra test grant. Inherited adapter/startup limits and NB01 remain.
+
+Reviewer draft finalpair sealing was prospective; matching handoff now actually exists and its hash was checked. Historical fixed-input JSON comparison helper failure and correction remain recorded, not product or permission failures. PM prior startup exit -1073741502/duration0 remains causeUNKNOWN; independent later reads and state writes succeeded without replaying that failed command.
+
+No actual Windows/native/API/Job/probe/install/model/DB/Docker/VM/security/push/deploy/deletion action or subsequent role activation. Future development selection remains PM coordination work under user resume; completed source acceptance does not itself authorize physical execution. Preserve shared single writer and independent gates. PM requested Astra/medium, roles sol/high, actual unverified.

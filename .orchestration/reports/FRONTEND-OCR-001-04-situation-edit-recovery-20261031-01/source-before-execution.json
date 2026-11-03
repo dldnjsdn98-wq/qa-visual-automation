@@ -1,0 +1,7 @@
+{
+  "chunk_id": "b0a5ef",
+  "wall_time_seconds": 0.227341,
+  "exit_code": 0,
+  "original_token_count": 126,
+  "output": "[\r\n  {\r\n    \"path\": \"frontend/components/strings.tsx\",\r\n    \"bytes\": 8684,\r\n    \"sha256\": \"BA03DF0A5F8B2772C9138B06E3C82343B88AF239AB399FED6D5C78587FE47B09\"\r\n  },\r\n  {\r\n    \"path\": \"frontend/components/catalog.tsx\",\r\n    \"bytes\": 9531,\r\n    \"sha256\": \"68171BA591441C47503026429F7EA1F22AFEF21642B0345AF589460AA5F22EB5\"\r\n  },\r\n  {\r\n    \"path\": \"frontend/tests/situation-edit-recovery.test.tsx\",\r\n    \"bytes\": 7996,\r\n    \"sha256\": \"179715B0FAA945F434153EEC9D32533ED2DBBBE6489BB17D4DF30CF2E79C8EB4\"\r\n  }\r\n]\r\n"
+}

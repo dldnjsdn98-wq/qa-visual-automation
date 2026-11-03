@@ -1,0 +1,14 @@
+{
+  "task": "BACKEND-OCR-001",
+  "method": "GET",
+  "url": "https://api.nuget.org/v3-flatcontainer/python/3.12.10/python.3.12.10.nupkg",
+  "output": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-native-build-supply-20261031-01\\python.3.12.10.nupkg",
+  "expected_and_max_length": 14515433,
+  "expected_sha512": "bbda4dcf688a94211b62d50968a91b38f305d0b8d1ecd90269f74a86f8a0a4fcebb7ca162a0753a47691eb3df0c964009bd3d8194c6fd19afae8d5fd01e1cc0f",
+  "timeout_seconds": 90,
+  "redirects": false,
+  "automatic_retry": false,
+  "maximum_attempts": 1,
+  "pid": 9880,
+  "started_utc": "2026-10-31T09:58:16.1363639+00:00"
+}

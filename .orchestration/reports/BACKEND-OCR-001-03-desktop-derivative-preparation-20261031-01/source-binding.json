@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "purpose": "New derivative preparation only; no source review rerun or execution authority",
+  "requested_model": "gpt-6.1-sol/high",
+  "actual_model": "unverified",
+  "root": "C:/Dev/qa-visual-automation",
+  "accepted_source_review_sha256": "1c4f7d08eacb219a84e6e23d9b351465c22ddcf2ea418aabff0f2bcdc1db6956",
+  "source_pins": [
+    {
+      "path": "backend/desktop/__init__.py",
+      "sha256": "659f34dfdd3c788a14056f1183fa93bf2de1b49f34c3eadd64eae3a62d9ef2c2",
+      "length": 77
+    },
+    {
+      "path": "backend/desktop/api_supervisor.py",
+      "sha256": "0af82f51a3cabe64dc10f2a2e5b0983ab5fe269c4dcf641f2a3d9b6b2cd6756b",
+      "length": 3033
+    },
+    {
+      "path": "backend/desktop/bootstrap.py",
+      "sha256": "849fb24feb3eeaf2d49fe1cfcc49324aac4708bcd47d49ad5af9cc1ae770f8a0",
+      "length": 2379
+    },
+    {
+      "path": "backend/desktop/coordinator.py",
+      "sha256": "bdd02461a07cf5f1453d333c02487a0746486d2f6f34eae5933611ac22d92d69",
+      "length": 6898
+    },
+    {
+      "path": "backend/desktop/installed_verifier.py",
+      "sha256": "669a5cc3ac1983ead5d0609d0bdde0503c9e630cfac1c1e77696c39558a026a3",
+      "length": 64530
+    },
+    {
+      "path": "backend/desktop/launch_plan.py",
+      "sha256": "4f41f319ce44a5af0a79a27faf4f5ceb0a49e71ca6cbfbebc26f346a578094fa",
+      "length": 2058
+    },
+    {
+      "path": "backend/desktop/provision_control.py",
+      "sha256": "4825d25b78c570c049c65ef610eeeeea03c1bd2c0e228baf9fdf1368fbe16dde",
+      "length": 9115
+    },
+    {
+      "path": "backend/desktop/startup_channel.py",
+      "sha256": "8a12c82780727cae48a834c567159a869766b25d7d07a35c315750bebcfc48dd",
+      "length": 19438
+    },
+    {
+      "path": "backend/desktop/windows_owner.py",
+      "sha256": "f89843c794f075736898477aa2855c5baaa0a34252f7787a734f11a4598aa076",
+      "length": 92797
+    },
+    {
+      "path": "desktop/bootstrap/b_host_win.cc",
+      "sha256": "23a5b843799bb42bf3241c68f28b27f3adffab3dea8fcad55ee5251014080fc7",
+      "length": 119472
+    },
+    {
+      "path": "desktop/bootstrap/build_bootstrap.py",
+      "sha256": "e89e825b2b49e314d1144521480da8afcf655b3430d72d32fe3c85a0d34a333c",
+      "length": 34298
+    },
+    {
+      "path": "desktop/bootstrap/verification-lock.json",
+      "sha256": "73021aaa1dbed8a68ea1c4836965bb7abcdfd3236e666e72bf77fff8e42f4e4d",
+      "length": 10152
+    },
+    {
+      "path": "desktop/native/b_startup_peer_win.cc",
+      "sha256": "25e48eb42db2fb7985168a21e01febe850f13238f845fc0ee889b75493a8d5fc",
+      "length": 49094
+    },
+    {
+      "path": "desktop/native/binding.gyp",
+      "sha256": "4919cd7d2c67cb68e7c36d6cdb9e8079ceb835f36867c39854bf97e1236067f4",
+      "length": 884
+    },
+    {
+      "path": "tests/backend/test_desktop_bootstrap_entry.py",
+      "sha256": "179a13daae1d6836f54c9289ea77024d96a5781670467b6a0300b371a08b339d",
+      "length": 44875
+    }
+  ],
+  "extra_pins": [
+    {
+      "path": "backend/__init__.py",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "length": 1
+    },
+    {
+      "path": "desktop/bootstrap/trust-policy.json",
+      "sha256": "511f76c8b7b3dbe605791589e0c1662f6724c3b4df421479778d0fb1fd2b1bdf",
+      "length": 457
+    },
+    {
+      "path": ".venv/pyvenv.cfg",
+      "sha256": "105b80924da90a9db4628d1ee6a6e7cf3518243aca2c39d2301db9aa6a93d1ca",
+      "length": 319
+    },
+    {
+      "path": ".venv/Scripts/python.exe",
+      "sha256": "0b471133e110cfb53a061cad528ce8e517d7b9ac41a0a396c39ad795a487fc14",
+      "length": 274424
+    },
+    {
+      "path": ".orchestration/handoffs/REVIEW-03-fresh-commit-source-20261031-01.md",
+      "sha256": "1c4f7d08eacb219a84e6e23d9b351465c22ddcf2ea418aabff0f2bcdc1db6956",
+      "length": 15675
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-fresh-source-inspection-20261031-01.json",
+      "sha256": "03a43e10021685a7b7ed27c61647d269e910a461bbad8607ed8bf3c37b20d43d",
+      "length": 10347
+    }
+  ],
+  "historical_lock_path": "desktop/bootstrap/verification-lock.json",
+  "historical_lock_sha256": "73021aaa1dbed8a68ea1c4836965bb7abcdfd3236e666e72bf77fff8e42f4e4d",
+  "source_pins_currently_match": true,
+  "history_and_sources_must_remain_unchanged": true
+}

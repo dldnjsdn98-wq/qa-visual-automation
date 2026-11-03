@@ -1,0 +1,221 @@
+{
+  "checks": [
+    {
+      "sha256": "5856cb05b9327171d98bd7d85300a1a0f242ec2f8a807de7abe5e84dcb23dec5",
+      "path": ".orchestration/reports/REVIEW-OCR-001-08-poll-response-20261014-01.md",
+      "bytes": 15242
+    },
+    {
+      "sha256": "a92c647c7aa20c956df228cde599da34b674399ca68faed9cbb65c6d83412a13",
+      "path": ".orchestration/handoffs/REVIEW-OCR-001-08-poll-response-20261014-01.md",
+      "bytes": 5878
+    },
+    {
+      "sha256": "523f3d68b9d2dfc3f3fd08c5ab8fcdd3fbca8e51f44222300fd6643bc295d5ca",
+      "path": ".orchestration/reports/FRONTEND-OCR-001-04-poll-response-20261014-01.md",
+      "bytes": 8369
+    },
+    {
+      "sha256": "e2736acc5b24ac721d8de1bd18420a70ffe9f94ffbd329a9bf7df75d64c790f4",
+      "path": ".orchestration/handoffs/FRONTEND-OCR-001-04-poll-response-20261014-01.md",
+      "bytes": 2276
+    },
+    {
+      "sha256": "99145b016db5b87c3f37bddd9bda2d8118d57ec0a626b433773bc4b4c38e89be",
+      "path": "AGENTS.md",
+      "bytes": 15721
+    },
+    {
+      "sha256": "ded28c327a9901e3f3d2f4bc27ec8c6fc94ae5c7cc440f6b2469d0c0ab327a08",
+      "path": "docs/prompts/04_frontend.md",
+      "bytes": 2626
+    },
+    {
+      "sha256": "3eb32e9c85f81ef8f9d7815c450bd96e0cb3024f31cfa489101674f590f0ffed",
+      "path": ".orchestration/handoffs/PM-frontend-poll-response-activation-20261014-01.md",
+      "bytes": 3323
+    },
+    {
+      "sha256": "478fafdcf7d3876f9437137e382d41872f100dad40206a280da7551283e8dd44",
+      "path": "docs/architecture/phase-3-ocr-contract.md",
+      "bytes": 56878
+    },
+    {
+      "sha256": "2e60f2acf3fec9278296435f606f1befcf0ab9113c818217f75f0126f9a7d079",
+      "path": "frontend/components/screenshots.tsx",
+      "bytes": 30062
+    },
+    {
+      "sha256": "d6ef85996af23b93736d4fbfd09117ef24a6e3f2011edfbe17a80d65b0d356e5",
+      "path": "frontend/lib/api.ts",
+      "bytes": 11838
+    },
+    {
+      "sha256": "9b2168f035a08edaacb82dd6c47b1127eadac565249b4cbc08735b5bcc052757",
+      "path": "frontend/lib/types.ts",
+      "bytes": 9859
+    },
+    {
+      "sha256": "ca796c429b1879ca996e315cd2f32edf35925283dd807625676b346b32d96258",
+      "path": "frontend/lib/poll-delay.ts",
+      "bytes": 346
+    },
+    {
+      "sha256": "62c51034e2ed95587f771a0fecf07899f56ebb5e65000d2f9bc7bea791d7bc3b",
+      "path": "frontend/tests/poll-delay.test.tsx",
+      "bytes": 9305
+    },
+    {
+      "sha256": "12589295fc1fd19ae6a9473afdbd1f1a0edb71af259cbf4b0c5654e37b9f0975",
+      "path": "frontend/lib/pending-ocr-request.ts",
+      "bytes": 3473
+    },
+    {
+      "sha256": "9d5263e142820a4e575cf6d294b28377b33a56c39b487325fe212b1ba47ce49a",
+      "path": "frontend/tests/pending-ocr-request.test.tsx",
+      "bytes": 17387
+    },
+    {
+      "sha256": "8a77e18bf50ffaf12bade08d37f2708b1d314a3e88fac09a632217a7c65cbca9",
+      "path": "frontend/tests/prototype.test.tsx",
+      "bytes": 13884
+    },
+    {
+      "sha256": "2f66aa0207ab9a3058110d1d1f743bb5bff20954e9251e4949ce831dfa077218",
+      "path": "frontend/tests/poll-response.test.tsx",
+      "bytes": 11062
+    },
+    {
+      "sha256": "bf3d742a3447fdb1cb11d3864801a52bb0bb1bb95f2257e020ec414d10f8e6b9",
+      "path": "frontend/vitest.config.mts",
+      "bytes": 265
+    },
+    {
+      "sha256": "d0fc3711f372c21581a66757133f2171f34c05d5f6331f1b39db0a17956198bd",
+      "path": "frontend/package.json",
+      "bytes": 793
+    },
+    {
+      "sha256": "5adae026232c386f5bd248cefb59036435239fd3ec595607a2465df150aa04e7",
+      "path": ".orchestration/reports/FRONTEND-OCR-001-04-poll-response-20261014-01/screenshots.before.tsx",
+      "bytes": 29984
+    },
+    {
+      "sha256": "caff7f735c345e3d19e7873841c7f7337d385b251a234c0c3e83b8c7ebf47c52",
+      "path": ".orchestration/reports/FRONTEND-OCR-001-04-poll-response-20261014-01/typecheck-attempt1.json",
+      "bytes": 209
+    },
+    {
+      "sha256": "948d412eb77c914b97df6608c1f101cf2e8969e28f2b820f3e801fed486e983f",
+      "path": ".orchestration/reports/FRONTEND-OCR-001-04-poll-response-20261014-01/vitest-baseline-attempt1.json",
+      "bytes": 24748
+    },
+    {
+      "sha256": "c8daeffcf9506f72e50033090e87421614818941f0dc64871aa751adfae39487",
+      "path": ".orchestration/reports/FRONTEND-OCR-001-04-poll-response-20261014-01/vitest-fixed-attempt2.json",
+      "bytes": 432
+    },
+    {
+      "sha256": "2fbf20ea64f43d1244e0627cde5e85c776ad15ff43674fc4d6a9a979172a7040",
+      "path": ".orchestration/reports/PM-first-execution-route-20261009-01/prototype-poll-response-intake-20261014-01-receipt.json",
+      "bytes": 3536
+    },
+    {
+      "sha256": "0e0e6bb2960b0149b4019ee53096ffe7c31dbc7739c261c1dbeec19f6c002399",
+      "path": ".orchestration/reports/FRONTEND-OCR-001-04-poll-response-20261014-01/pins.json",
+      "bytes": 3867
+    },
+    {
+      "sha256": "c210b093aa0cd2492b98dd4aac249d6bc6d244cf59ce547222a9aa554d88a158",
+      "path": ".orchestration/reports/FRONTEND-OCR-001-04-poll-response-20261014-01/source-diff.json",
+      "bytes": 2165
+    },
+    {
+      "sha256": "28384182d4a24d51f09bc4b62809bdfae68889e9efd21c72b520abd72caab951",
+      "path": "docs/prompts/08_reviewer.md",
+      "bytes": 2740
+    },
+    {
+      "sha256": "c96c6986488e95cc0ef5042fdaa6f6568cfa37fafce4bc2de75ad595876d3b8f",
+      "path": ".orchestration/handoffs/TEMPLATE.md",
+      "bytes": 261
+    },
+    {
+      "sha256": "65892f99128accdd5e61197f7a9055ba6d31dc4b8e6fb1195e2eeef28732ea7d",
+      "path": ".orchestration/handoffs/PM-poll-response-closure-20261014-01.md",
+      "bytes": 2262
+    }
+  ],
+  "receipt": {
+    "pm_behavioral_runs": 0,
+    "history_preserved": true,
+    "status": "ACCEPTED_SOURCE_SYNTHETIC_ONLY"
+  },
+  "name": "prototype-poll-response-adoption-20261014-01",
+  "operations": [
+    {
+      "value": "ACCEPTED_SOURCE_SYNTHETIC_ONLY",
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "poll_response_ui",
+        "status"
+      ]
+    },
+    {
+      "value": "COMPLETE_PM_ADOPTED",
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "poll_response_ui",
+        "execution"
+      ]
+    },
+    {
+      "value": "ACCEPTED_SOURCE_SYNTHETIC_ONLY",
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "poll_response_ui",
+        "owner_submission",
+        "acceptance"
+      ]
+    },
+    {
+      "value": "ACCEPTED_SOURCE_SYNTHETIC_ONLY",
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "poll_response_ui",
+        "review",
+        "status"
+      ]
+    },
+    {
+      "value": "COMPLETE_PM_ADOPTED",
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "poll_response_ui",
+        "review",
+        "execution"
+      ]
+    },
+    {
+      "value": {
+        "receipt": "$EVENT_RECEIPT_PIN",
+        "review_complete": true,
+        "limits": "NB-PD01 retained; narrow late-success evidence only; identity-only branch static; live NOT_RUN",
+        "handoff": ".orchestration/handoffs/PM-poll-response-closure-20261014-01.md",
+        "owner_complete": true,
+        "blocking": []
+      },
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "poll_response_ui",
+        "closure"
+      ]
+    }
+  ]
+}

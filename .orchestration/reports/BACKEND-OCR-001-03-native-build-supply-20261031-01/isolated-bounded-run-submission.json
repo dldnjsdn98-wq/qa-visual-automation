@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "task": "BACKEND-OCR-001",
+  "status": "NEW_ISOLATED_NORMAL_RESULT_READY_FOR08_RESULT_REVIEW",
+  "requested_model": "gpt-6.1-sol/high",
+  "actual_model": "unverified",
+  "execution_attempts": 1,
+  "grant": "CONSUMED_NO_RETRY_NO_RESET",
+  "caller_tool_chunk": "9a7ddf",
+  "wrapper_pid": 45172,
+  "child_pid": 59396,
+  "wrapper_exit": 0,
+  "child_exit": 0,
+  "io_drained": true,
+  "timed_out": false,
+  "termination_requests": 0,
+  "cleanup_errors": null,
+  "startup_flags": "ALL5_OBSERVED_TRUE",
+  "artifacts": [
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/isolated-bounded-run-result.json",
+      "length": 5474,
+      "sha256": "1dc4a1d39398271d1cfb7fc4004e60ce4e82223eb2c3ded80ded883a48fabb5b"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/isolated-bounded-run-handoff.md",
+      "length": 3620,
+      "sha256": "b809c5017a14e21231db6d01e497f72580e8515d3982d04476608c0d3d98d721"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/static-member-observations-isolated-bounded.json",
+      "length": 185199,
+      "sha256": "929de180dd8d208d04d61751d79c6d0d66b9a6bf42fcca0bcd7f31cf88aadb0c"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/static-observation-isolated-bounded-execution-1/intent.json",
+      "length": 650,
+      "sha256": "31925139247bf3128fc749e02ea46c8dad9bd2e890e2c2c2cf5b5d8785d20a11"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/static-observation-isolated-bounded-execution-1/process.json",
+      "length": 299,
+      "sha256": "5157e88203ac66459d9ee0e4b48abf9cb47b84b3f9de16f76752724c4c3fd844"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/static-observation-isolated-bounded-execution-1/stdout.bin",
+      "length": 361,
+      "sha256": "75ad6b58467d29bb02b9a365c77fd723b753ab0405b250890553673891fde144"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/static-observation-isolated-bounded-execution-1/stderr.bin",
+      "length": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/static-observation-isolated-bounded-execution-1/terminal.json",
+      "length": 959,
+      "sha256": "4ffe6e5841914f35587cffb973f9aa472e052e0655c3ddcd3e211886c2ac3e38"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/static-observation-isolated-bounded-execution-1/post-check.json",
+      "length": 195,
+      "sha256": "1d2fa524e7f9b11560b55bf3e3f8c4e533adb1e8bae78214cb89d1c2b01f94c3"
+    }
+  ],
+  "fixed_plan": {
+    "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/isolated-bounded-observation-plan.json",
+    "length": 11369,
+    "sha256": "62c5f540bbbb42869a8f4704936701f637c22accaef29a3bdd19dad3ffb003a6"
+  },
+  "review": {
+    "path": ".orchestration/handoffs/REVIEW-03-isolated-bounded-preparation-20261031-01.md",
+    "length": 8061,
+    "sha256": "7bb420399e63d168979e50fee066c311f10a9a898472c632fb095e8652678784"
+  },
+  "fixed_sources": [
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/observe-package-isolated-bounded.py",
+      "length": 8710,
+      "sha256": "161ef93ae7bd7239a88681792363b610e58b0902b426831e1a339308760ea47e"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/run-static-observation-isolated-bounded.ps1",
+      "length": 10190,
+      "sha256": "c3f93023a6123c196eaf736a5ae4e46659dc0178bd118212dc16d761d5cf74a2"
+    }
+  ],
+  "verification": "8af034: normal terminal/raw hashes/post23pins/old32 unchanged/5flags/receipt equality except startupflags verified",
+  "scope": "New normal isolated observation only; failure/timeout/Kill paths NOT_EXERCISED; historical startup UNKNOWN unchanged",
+  "qualification": "UNKNOWN_OPERATIONAL_HOLD",
+  "additional_GET_pytest_native_build_shared_writes": 0,
+  "next": "PM08 result review before adoption/next consumer decision",
+  "completed_utc": "2026-10-31T10:32:45.8116816+00:00"
+}

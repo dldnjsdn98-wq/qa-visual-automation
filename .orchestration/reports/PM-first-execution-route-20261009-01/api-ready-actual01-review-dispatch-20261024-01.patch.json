@@ -1,0 +1,113 @@
+{
+  "operations": [
+    {
+      "value": "ACTUAL_01_FAILED_INDEPENDENT_RESULT_REVIEW_DISPATCHED",
+      "expected": "ACTUAL_01_FAILED_OWNER_PUBLICATION_PENDING_INDEPENDENT_REVIEW",
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_ready_preparation_20261023",
+        "status"
+      ]
+    },
+    {
+      "value": {
+        "handoff": ".orchestration/handoffs/BACKEND-OCR-001-03-api-ready-actual-01-20261024-01.md",
+        "handoff_sha256": "dec29708c71ace57d2f4429b0d2b8d1e4abf2ceebf48c72d1b50f42e56f255ee",
+        "readiness_accepted": false,
+        "PM_whole_read_pair": true,
+        "owner_turn": "01a16959-1ef0-79f1-b244-ce0b7e2b0304",
+        "handoff_bytes": 4803,
+        "owner_execution_completed": true,
+        "pins_match": true,
+        "report_sha256": "68153a8a66c5a21a30b77fd067716088385061bb849ba7133d841b4f0c950a13",
+        "report_bytes": 10424,
+        "owner_result": "STOP_READY_PARTIAL",
+        "PM_target_runtime_runs": 0,
+        "report": ".orchestration/reports/BACKEND-OCR-001-03-api-ready-actual-01-20261024-01.md"
+      },
+      "expected": null,
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_ready_preparation_20261023",
+        "actual_01",
+        "final_owner_intake"
+      ]
+    },
+    {
+      "value": {
+        "verdict": "PENDING",
+        "owner": "08",
+        "delivered": true,
+        "reason": "Single-attempt consumption, tool/receipt exit discrepancy and unknown DB lifecycle require independent evidence interpretation",
+        "requested_reasoning": "high",
+        "requested_model": "gpt-6.1-sol",
+        "scope": "API_READY actual01 failed-result/evidence publication only",
+        "runtime_authorized": false,
+        "status": "DISPATCH_DELIVERED_START_NOT_YET_OBSERVED",
+        "thread": "01a06d9e-1f60-74e0-b8f2-c5af626c0f32",
+        "task": "REVIEW-OCR-001",
+        "difficulty": "high",
+        "actual_model": "unverified"
+      },
+      "expected": null,
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_ready_preparation_20261023",
+        "actual_01",
+        "independent_review"
+      ]
+    },
+    {
+      "value": "08 independent actual failure/publication review -> PM scoped disposition; no retry/probe/02 while DB completion UNKNOWN",
+      "expected": "Receive final03 report/handoff -> PM whole-read/hash intake ->08 actual failure/publication review -> scoped disposition; no retry/probe/02 while DB completion UNKNOWN",
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_ready_preparation_20261023",
+        "actual_01",
+        "PM_next"
+      ]
+    },
+    {
+      "value": [
+        "01",
+        "08"
+      ],
+      "expected": [
+        "01",
+        "03"
+      ],
+      "keys": [
+        "project_state_updates",
+        "active_roles"
+      ]
+    },
+    {
+      "value": [
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "09"
+      ],
+      "expected": [
+        "02",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09"
+      ],
+      "keys": [
+        "project_state_updates",
+        "waiting_roles"
+      ]
+    }
+  ]
+}

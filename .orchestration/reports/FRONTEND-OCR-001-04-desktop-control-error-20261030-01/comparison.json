@@ -1,0 +1,116 @@
+[
+  {
+    "path": "AGENTS.md",
+    "bytes": 35926,
+    "sha256": "01209977BBBAA5BF2AD4E9B0F1890695B9D1E384E593BE996AA46FE5794AE0A4",
+    "identical": true
+  },
+  {
+    "path": "docs/prompts/04_frontend.md",
+    "bytes": 2626,
+    "sha256": "DED28C327A9901E3F3D2F4BC27EC8C6FC94AE5C7CC440F6B2469D0C0AB327A08",
+    "identical": true
+  },
+  {
+    "path": ".codex/config.toml",
+    "bytes": 6133,
+    "sha256": "827232C15BF23D9E5A47E519421AB327EF7F274E82A5F9FD14535B055A2D9BD6",
+    "identical": true
+  },
+  {
+    "path": ".orchestration/handoffs/ARCH-OCR-001-02-desktop-control-error-slice-20261030-01.md",
+    "bytes": 6975,
+    "sha256": "1F261EF60C9B6D1EE5C84A2D7BDDD83AB8E5986CE742B2649FCBB1C6A5DE5B79",
+    "identical": true
+  },
+  {
+    "path": "docs/architecture/desktop-local-contract-r3.md",
+    "bytes": 84523,
+    "sha256": "2B4EE1F81FC877D074903CCBFEA05AFEF164EA6E2E007031EF2023A78BE2E0E3",
+    "identical": true
+  },
+  {
+    "path": "frontend/lib/desktop-ipc-preflight.ts",
+    "bytes": 5506,
+    "sha256": "57193D96C53DDFA4EB2BA8B889604F0242F2C8F8E57593DBDF248E99D9E4E4EC",
+    "identical": true
+  },
+  {
+    "path": "frontend/tests/desktop-ipc-preflight.test.ts",
+    "bytes": 10212,
+    "sha256": "A9E42043E11E3AA74ECC8F5F23D3956D406752D4BF1EAE07F5F2625967CC2B5A",
+    "identical": true
+  },
+  {
+    "path": "frontend/lib/api.ts",
+    "bytes": 11838,
+    "sha256": "D6EF85996AF23B93736D4FBFD09117EF24A6E3F2011EDFBE17A80D65B0D356E5",
+    "identical": true
+  },
+  {
+    "path": "frontend/lib/types.ts",
+    "bytes": 9859,
+    "sha256": "9B2168F035A08EDAACB82DD6C47B1127EADAC565249B4CBC08735B5BCC052757",
+    "identical": true
+  },
+  {
+    "path": "frontend/lib/pending-ocr-request.ts",
+    "bytes": 3473,
+    "sha256": "12589295FC1FD19AE6A9473AFDBD1F1A0EDB71AF259CBF4B0C5654E37B9F0975",
+    "identical": true
+  },
+  {
+    "path": "frontend/components/screenshots.tsx",
+    "bytes": 31601,
+    "sha256": "852687D077235444B61D00D7596EEE2026B83FC701484907A43E700C71462684",
+    "identical": true
+  },
+  {
+    "path": "frontend/package.json",
+    "bytes": 793,
+    "sha256": "D0FC3711F372C21581A66757133F2171F34C05D5F6331F1B39DB0A17956198BD",
+    "identical": true
+  },
+  {
+    "path": "frontend/package-lock.json",
+    "bytes": 98458,
+    "sha256": "052FF56EE2FDF803215CB0B7D347D76535F44C71B9A57AAD509ED6EE70EB6D77",
+    "identical": true
+  },
+  {
+    "path": "frontend/vitest.config.mts",
+    "bytes": 265,
+    "sha256": "BF3D742A3447FDB1CB11D3864801A52BB0BB1BB95F2257E020EC414D10F8E6B9",
+    "identical": true
+  },
+  {
+    "path": "frontend/tsconfig.json",
+    "bytes": 640,
+    "sha256": "3314E0E726CB680F36A137B20587A1CA2AD6F9B194F85126E6B4FA390BE2265A",
+    "identical": true
+  },
+  {
+    "path": "frontend/tests/setup.ts",
+    "bytes": 241,
+    "sha256": "1CF89837AD34176D1B92154F69BE7CDCBDC2B9CB12E5B1480F4FBF9C18FC5513",
+    "identical": true
+  },
+  {
+    "path": "frontend/scripts/trace-vitest-net-use.cjs",
+    "bytes": 2463,
+    "sha256": "01C84964E9D5269E4D61E692B3B692A8E37F0EA98384FB294E86E287B11E79EC",
+    "identical": true
+  },
+  {
+    "path": "frontend/lib/desktop-control-error.ts",
+    "bytes": 5714,
+    "sha256": "2993E3610A834DD343CBE6B44C8011911E91981F27A0DB8782CE45F9D3254B4A",
+    "identical": true
+  },
+  {
+    "path": "frontend/tests/desktop-control-error.test.ts",
+    "bytes": 14249,
+    "sha256": "B9726CAFBC8C4AE585C5FCB1E31BD6B0DF05BF13972F26F44FC6C93F6C3F4193",
+    "identical": true
+  }
+]

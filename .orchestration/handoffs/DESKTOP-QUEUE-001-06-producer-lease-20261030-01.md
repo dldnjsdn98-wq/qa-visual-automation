@@ -1,0 +1,16 @@
+# Handoff / Owner06 producer lease memory slice
+
+- Task/owner: existing DESKTOP-QUEUE-001 / CONTRACT-DESKTOP-QUEUE-001 follow-up,06;2026-10-30 KST. Existing chat reused; PM exclusive two-file activation and02 named handoff read before editing; actual cwd root confirmed and start reported.
+- Status: **READY_FOR_INDEPENDENT_REVIEW**. No08 acceptance or product/phase promotion claimed.
+- Report: `.orchestration/reports/DESKTOP-QUEUE-001-06-producer-lease-20261030-01.md`.
+- NEW source: `agent/screenshot_upload/producer_lease_state.py` SHA256 `de9c263b8e1f1825316b013e1678da08e1b5c1a251c244bd85f4f25a89301c63`; NEW tests `tests/upload/test_producer_lease_state.py` SHA256 `211356cb0572dc0c6772ea9d38eca6d9ae8a60bf1adb3f2ac90fdf04eb3924f4`. Own evidence/report/handoff only in addition. Both source paths were initially absent.
+- Contract effect: implements only caller-serialized local ProducerLeaseState(epoch, initially_open=False), exact-int/u63/exact-bool validation, same-epoch local acquire, irreversible idempotent close retaining handles, exact issued active-object/issuer/epoch release once, detached immutable two-field snapshot. No actual permission/admission/epoch issuer, GIL/concurrency guarantee or global quiescence. No clock/IO/persistence/UUID/reset/reopen/expiry/automatic release.
+- Actual command: `.venv/Scripts/python.exe -B -m pytest -q -rs -p no:cacheprovider --noconftest tests/upload/test_producer_lease_state.py --tb=short`, cwd `C:/Dev/qa-visual-automation`.
+- Environment: plugin autoload disabled; extra pytest options/plugins/debug/current-test controls empty for this invocation and privately restored. Explicit file-spec/register-module loader avoids agent initializer/PIL/spool fixtures. No bytecode/cache or test data cleanup.
+- Result: **61 PASS in0.06s**, one invocation/firstPASSstop, exit0. StartUTC `2026-10-30T12:44:13.4482604Z`; endUTC `2026-10-30T12:44:13.9263028Z`. Tool chunk `3c1f87`, synchronous completion/no session ID. No retry.
+- Evidence root: `.orchestration/reports/DESKTOP-QUEUE-001-06-producer-lease-20261030-01/`; executed source copies,10pre/post/current pins MATCH0mismatches. Both pin JSONs SHA256 `2c76cd2024284f16e128c7a926eb1680155dc25b63f7e860c29d65d4715e03e0`; invocation JSON `ddeef685c8fb5bd17302434a77ab2993f9f9b53790a4ee9e8b0182ccae4cc377`; raw output `c84d3d125659a8deabc0e07da638801a4d9090ddfaae23569d7c52c8f274763c`.
+- Preserved: producer.py,worker.py,runtime.py,checkpoint test,04IPC/07/shared PM files and history. No completed suites repeated; no existing source overwritten; no deletion/ACL/install/commit/push.
+- NOT_RUN/remaining: actual Producer.publish/B/P runtime/private admission/IPC/global participant freeze/process exit/OS lock custody, real spool/DB/HTTP/OCR/model/native/app/build/install/update and desktop ACs. E7,DBclosureUNKNOWN,consumed grants and Phase2 acceptance preserved.
+- Permission status: one recorded-test approval-path call, transient waiting reported accurately, first call completed exit0. No denial/retry/bypass/alternate runtime. Live file-autonomy policy followed within exact claims.
+- Requested model: gpt-6.1-sol/high; actual model/reasoning unverified. No new agents/chats. Branch/commit null/null.
+- Next: PM exact package ->08 independent risk review;06 makes no self-acceptance or additional feature activation.

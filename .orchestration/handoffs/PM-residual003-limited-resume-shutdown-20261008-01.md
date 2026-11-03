@@ -1,0 +1,9 @@
+# Original PM limited resumption / existing08 shutdown conditions
+
+Current root C:/Dev/qa-visual-automation; original PM solewriter, sourceowner03 unchanged. Directhuman proceed01a1170a-4fc5-7e72-9563-f652eed55449 and shutdown01a1170b-0cc1-7953-b833-29f955efb397 confirmed. User-reportedunelevated change/restart and539081exit0 originalPMreads supply NEW limited resume authority, NOT fulfillment of old migration's same-security condition. Candidate ownership not transferred.
+
+Only existing REVIEW-DESKTOP-ISOLATION-PREPARATION-001 R3 remaining STATIC review+originalfinalpair<=32768/CREATE_NEW followed by originalPMexactintake. Reuse Hubble, no new chats/support, no closednine/architecture repeat. Review58 a734cece2840e10f04f5e502b7f5dd78e1ed1ecf6003ce2950ffbaf429232e88/11485, runner59 61a9560d43ae855e086ab33971f015fd347578610ff35cf55c9ad15e14df2899/11806; originalactivation9991d5c655ef696b04ef6a1ec3765289139e1337f8bd0e59c3b85797bed1ed59/7131 unchanged. Reviewer checks all58 directly before fresh judgment; no58/59conflation. Own fresh read failure stops operation/no retry/alternative-runtime/repair.
+
+2026-10-08KST01:15 no newwork/followup;01:25 save safe-boundary checkpoint and stop;01:30 userPCoff. Reviewer reports actualstopped/inProgress and exact remaining step/pins, partialdraft!=verdict. No forcedOS/app shutdown, automatic nextdayrestart or new automation. After stop await next explicit humanresume.
+
+Parent high/requestedgpt-6.1-sol/highactualunverified. No reviewed-source import/AST/compile/parser/eval/pytest/harness/serializer/runtime/Q0/native/VM/build/query/hostprobe/fixture/copy. HistoricalPython395970UNKNOWN/noRetry/behavior0NOT_RUN/fullQ0NO_GO/12ACNOT_RUN/PROOFBLOCKED/grantsCONSUMED preserved. PM bookkeeping only and gates unchanged. Branch/commitnull/null. Authority/detail in matchingPMreport; actualdispatch/verdict/intake/checkpoint recorded separately.

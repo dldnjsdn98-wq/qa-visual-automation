@@ -1,0 +1,239 @@
+"""Bounded, pure source-condition adapter; never executes PowerShell or JS.
+
+Only the three reviewed admission functions are accepted. Their literal `if`
+conditions are translated to a small Python expression AST, then interpreted
+node by node. This is test evidence about saved branch expressions, not a
+PowerShell parser, interpreter, runtime qualification, or native-entry proof.
+"""
+
+import ast
+import re
+
+
+FUNCTIONS = frozenset({"Test-ClockValue", "Test-ScalarAdmission", "Test-ReadAdmission"})
+
+
+class SourceContractError(ValueError):
+    pass
+
+
+def utf16_length(value):
+    return len(value.encode("utf-16-le", "surrogatepass")) // 2
+
+
+def _balanced(text, start, opening, closing):
+    """Scan only a bounded function/condition, respecting quoted literals."""
+    depth, quote, index = 0, None, start
+    while index < len(text):
+        char = text[index]
+        if quote:
+            if char == "`":
+                index += 2
+                continue
+            if char == quote:
+                if index + 1 < len(text) and text[index + 1] == quote:
+                    index += 2
+                    continue
+                quote = None
+        elif char in "\"'":
+            quote = char
+        elif char == opening:
+            depth += 1
+        elif char == closing:
+            depth -= 1
+            if depth == 0:
+                return index
+        index += 1
+    raise SourceContractError("unclosed bounded condition/function")
+
+
+def function_body(source, name):
+    if name not in FUNCTIONS or len(source) > 150_000:
+        raise SourceContractError("function/source outside adapter scope")
+    matches = list(re.finditer(r"(?im)^\s*function\s+" + re.escape(name) + r"\b[^\r\n{]*\{", source))
+    if len(matches) != 1:
+        raise SourceContractError("required single admission function: " + name)
+    start = source.index("{", matches[0].start())
+    end = _balanced(source, start, "{", "}")
+    body = source[start + 1:end]
+    if len(body) > 20_000:
+        raise SourceContractError("function exceeds adapter budget")
+    return body
+
+
+def _condition_branches(body):
+    branches = []
+    for match in re.finditer(r"\bif\s*\(", body, re.IGNORECASE):
+        start = body.index("(", match.start())
+        end = _balanced(body, start, "(", ")")
+        tail = re.match(r"\s*\{", body[end + 1:])
+        if tail is None:
+            raise SourceContractError("non-block admission branch")
+        block_start = end + 1 + tail.end() - 1
+        block_end = _balanced(body, block_start, "{", "}")
+        block = body[block_start + 1:block_end]
+        literal = re.fullmatch(r"\s*return\s+(?:'([^']*)'|\"([^\"]*)\"|(\$(?:true|false)))\s*;?\s*", block, re.IGNORECASE)
+        if literal is None:
+            raise SourceContractError("admission branch must return one literal")
+        result = literal.group(1) if literal.group(1) is not None else literal.group(2)
+        if literal.group(3):
+            result = literal.group(3).lower() == "$true"
+        branches.append((body[start + 1:end], result))
+    if not branches:
+        raise SourceContractError("no independently evaluable branches")
+    return branches
+
+
+_VAR = r"\$((?:script:)?[A-Za-z_][A-Za-z0-9_]*)"
+
+
+def _translate(condition):
+    if len(condition) > 2_000:
+        raise SourceContractError("condition exceeds adapter budget")
+    expression = condition
+    expression = re.sub(_VAR + r"\s+-isnot\s+\[(long|string|int|bool)\]",
+                        lambda m: "(not kind(" + m[1].replace(":", "_") + ", '" + m[2].lower() + "'))", expression, flags=re.I)
+    expression = re.sub(_VAR + r"\s+-is\s+\[(long|string|int|bool)\]",
+                        lambda m: "kind(" + m[1].replace(":", "_") + ", '" + m[2].lower() + "')", expression, flags=re.I)
+    expression = re.sub(_VAR + r"\s+-(notmatch|match)\s+('(?:[^']|'')*')",
+                        lambda m: ("(not " if m[2].lower() == "notmatch" else "(") + "match(" + m[1].replace(":", "_") + ", " + repr(m[3][1:-1].replace("''", "'")) + "))", expression, flags=re.I)
+    expression = re.sub(_VAR + r"\.Length\b", lambda m: "units(" + m[1].replace(":", "_") + ")", expression, flags=re.I)
+    expression = re.sub(r"\[long\]::MaxValue", "9223372036854775807", expression, flags=re.I)
+    expression = re.sub(r"\$(null|true|false)\b", lambda m: {"null": "None", "true": "True", "false": "False"}[m[1].lower()], expression, flags=re.I)
+    expression = re.sub(_VAR, lambda m: m[1].replace(":", "_"), expression)
+    operators = {"-eq": "==", "-ne": "!=", "-ceq": "==", "-cne": "!=", "-lt": "<", "-le": "<=", "-gt": ">", "-ge": ">=", "-and": "and", "-or": "or", "-not": "not"}
+    expression = re.sub(r"-(?:ceq|cne|eq|ne|lt|le|gt|ge|and|or|not)\b", lambda m: operators[m[0].lower()], expression, flags=re.I)
+    expression = expression.replace("||", " or ").replace("&&", " and ")
+    expression = re.sub(r"!(?!=)", " not ", expression)
+    try:
+        tree = ast.parse(expression.strip(), mode="eval")
+    except SyntaxError as exc:
+        raise SourceContractError("unsupported exact source condition: " + condition) from exc
+    if len(list(ast.walk(tree))) > 250:
+        raise SourceContractError("expression exceeds node budget")
+    return tree.body
+
+
+def _kind(value, name):
+    if name in {"long", "int"}:
+        bits = 64 if name == "long" else 32
+        return type(value) is int and -(2**(bits-1)) <= value <= 2**(bits-1) - 1
+    if name == "string":
+        return type(value) is str
+    if name == "bool":
+        return type(value) is bool
+    raise SourceContractError("unsupported type")
+
+
+def _evaluate(node, variables):
+    if isinstance(node, ast.Constant) and type(node.value) in {int, str, bool, type(None)}:
+        return node.value
+    if isinstance(node, ast.Name):
+        if node.id not in variables:
+            raise SourceContractError("missing source variable: " + node.id)
+        return variables[node.id]
+    if isinstance(node, ast.BoolOp):
+        if isinstance(node.op, ast.And):
+            return all(_evaluate(item, variables) for item in node.values)
+        if isinstance(node.op, ast.Or):
+            return any(_evaluate(item, variables) for item in node.values)
+    if isinstance(node, ast.UnaryOp) and isinstance(node.op, ast.Not):
+        return not _evaluate(node.operand, variables)
+    if isinstance(node, ast.UnaryOp) and isinstance(node.op, ast.USub):
+        return -_evaluate(node.operand, variables)
+    if isinstance(node, ast.Subscript):
+        container, key = _evaluate(node.value, variables), _evaluate(node.slice, variables)
+        if type(container) not in {dict, list, tuple}:
+            raise SourceContractError("unsupported source subscript")
+        return container[key]
+    if isinstance(node, ast.Compare):
+        left = _evaluate(node.left, variables)
+        for op, comparator in zip(node.ops, node.comparators):
+            right = _evaluate(comparator, variables)
+            if isinstance(op, ast.Eq):
+                passed = left == right
+            elif isinstance(op, ast.NotEq):
+                passed = left != right
+            elif isinstance(op, ast.Lt):
+                passed = left < right
+            elif isinstance(op, ast.LtE):
+                passed = left <= right
+            elif isinstance(op, ast.Gt):
+                passed = left > right
+            elif isinstance(op, ast.GtE):
+                passed = left >= right
+            else:
+                raise SourceContractError("unsupported comparison")
+            if not passed:
+                return False
+            left = right
+        return True
+    if isinstance(node, ast.Call) and isinstance(node.func, ast.Name) and not node.keywords:
+        functions = {"kind": _kind, "units": utf16_length,
+                     # .NET absolute end \z maps to Python absolute end \Z.
+                     # This is a predicate-only translation, never a PS runtime.
+                     "match": lambda value, pattern: type(value) is str and re.search(pattern.replace(r"\z", r"\Z"), value, re.ASCII) is not None}
+        if node.func.id in functions:
+            return functions[node.func.id](*[_evaluate(arg, variables) for arg in node.args])
+    raise SourceContractError("node outside restricted predicate adapter: " + type(node).__name__)
+
+
+class SavedPredicates:
+    def __init__(self, source):
+        self.source = source
+
+    def decision(self, name, **variables):
+        body = function_body(self.source, name)
+        environment = {key.replace(":", "_"): value for key, value in variables.items()}
+        for condition, literal in _condition_branches(body):
+            if _evaluate(_translate(condition), environment):
+                return literal
+        returns = list(re.finditer(r"\breturn\s+(?:'([^']*)'|\"([^\"]*)\"|(\$(?:true|false)))", body, re.I))
+        if not returns:
+            raise SourceContractError("missing final literal return")
+        last = returns[-1]
+        if last[3]:
+            return last[3].lower() == "$true"
+        return last[1] if last[1] is not None else last[2]
+
+
+class ScriptedClock:
+    """Deterministic ticks; exhaustion holds last value, never reads a clock."""
+    def __init__(self, samples):
+        self.samples = iter(samples)
+        self.last = None
+        self.calls = 0
+
+    def __call__(self):
+        self.calls += 1
+        self.last = next(self.samples, self.last)
+        if isinstance(self.last, Exception):
+            raise self.last
+        return self.last
+
+
+class MutableClock:
+    def __init__(self, now):
+        self.now = now
+        self.samples = []
+
+    def __call__(self):
+        self.samples.append(self.now)
+        if isinstance(self.now, Exception):
+            raise self.now
+        return self.now
+
+
+class CapturingWriter:
+    def __init__(self):
+        self.rows = []
+        self.fail = False
+        self.on_write = None
+
+    def __call__(self, label, value):
+        if self.fail:
+            raise RuntimeError("injected serializer/normalizer/output failure")
+        self.rows.append((label, value))
+        if self.on_write:
+            self.on_write(label, value)
+

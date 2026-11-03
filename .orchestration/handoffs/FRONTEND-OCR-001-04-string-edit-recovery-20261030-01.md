@@ -1,0 +1,15 @@
+# FRONTEND-OCR-001 /04 string-edit recovery checkpoint
+
+2026-10-30 KST / READY_FOR_INDEPENDENT_SOURCE_RESULT_REVIEW. Root C:/Dev/qa-visual-automation;04thread01a070d8-d6fd-7773-bb3b-64813e89e1d8,PM01a06f36-8c18-7e01-8783-34f726415b9b. Requestedsol/high,actualunverified;branch/commitnull. No self-acceptance.
+
+One real gap: Editor disables its own fieldset during save, while Catalog New/Edit remains enabled and can replace that editor; an old unconditional onSaved can then close the newer draft. Original runtime directly confirmed the enabled New control; full late-close consequence is source-derived. Fix: optional Editor busy callback -> Catalog disables New/Edit until save settles. Existing Unicode/error/input/manualretry/revision refresh logic retained; no auto-retry/deletion/API change. No strings.tsx/common/workspace modification.
+
+Exact before catalog9304/4244738643e78aa74a119770c8eeffcd31edf661d8cb2b2c929cddf8c14020bc and strings8578/7eb5e71719d4ed101f85c4ae47f458e5b73538e3d8feeb7cc18addccbebad12a copies preserved before edits. Final catalog9531/68171ba591441c47503026429f7ea1f22afef21642b0345af589460aa5f22eb5.17protected pins match.
+
+Behavior test file at execution5775/b5b2eaabd06bf2f7f14256312a515acd4119efb8f0c27f7f4a69b77cdf97ca63 preserved exactly. npm.cmd test -- tests/string-edit-recovery.test.tsx: originalsource1FAIL239728(UTC14:42:16.7213653Z→14:42:21.6803750Z); actualproductfix1PASS6d227c(14:43:12.1721039Z→14:43:15.5060598Z). API doubles only; pending write, forbidden editor switch, typed422, exact Unicode draft/manualretry/current-value refetch and no fetch/create/remove verified. Behavior cycle2/2 CLOSED.
+
+First npm.cmd run typecheck -- --incremental false exit2/d5b1ce(14:43:25.8473583Z→14:43:29.4579542Z): test45/72 unsupported exact option. Only two queries changed to name:/^저장$/; PM exact final typecheck activation ->exit0/PASS33cc95(14:45:30.7930982Z→14:45:33.9866746Z). Final test5753/6a30fb94dfc6174c066d5ed789ee5d468796e6985fa04a0414eb42bd15c82c4f runtime NOT_RUN; typecheck PASS is not its behavior execution.08 must review selector equivalence against preserved runtime-tested version. Product pin unchanged. Typecheck2/2 CLOSED,no further tests/runtime.
+
+Full report .orchestration/reports/FRONTEND-OCR-001-04-string-edit-recovery-20261030-01.md; sibling original copies/baselines/pins/comparison/all4 raw executions preserved. Frontend cwd, sequential terminal/no sessions;QA_API_BASE_URLempty/inheritedNODE_OPTIONSprivate+approvedtrace-r1require only/restored. Actualsessiondanger-full-access/never vsrepoworkspace-write/never,sandbox_permissions0;no permission block/override.
+
+Next PM->08 narrow source/versioned-result review. Existing tests/build/DBHTTP/OCR/native/sender/codec NOT_RUN;mapping/useRequest/workspace/11tracker/shared4/otherrole/API/config/ACL/install/delete/Git/push unchanged. No broad Backend search. E7UNKNOWN/actual02NOT_AUTHORIZED/Phase3BLOCKED/history/consumed rights preserved.04 source work stops pending review findings.

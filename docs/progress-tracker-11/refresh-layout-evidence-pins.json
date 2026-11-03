@@ -1,0 +1,37 @@
+{
+  "purpose": "New readonly layout result",
+  "status": "OWNER_SUBMITTED_MINIMUM_INDEPENDENT_INTAKE_PENDING",
+  "sourceManifestSha256": "e09a0b3809d7492daae3cd76c6ecd9bd400f49aeae1259e3f4115e8145f79d35",
+  "files": [
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\refresh-layout-preflight.json",
+      "bytes": 1118,
+      "sha256": "e5a4200af0fc118b16dc8bb53a9b4141fa99f61e0d5d9565dd6a930195928693"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\refresh-layout-ui.json",
+      "bytes": 2725,
+      "sha256": "1f726f25503779d3d40f868ae77e26c7b0053500ca564e04634c4a96b2f6180c"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\refresh-layout-capture.jpg",
+      "bytes": 585986,
+      "sha256": "952f2bdc04d4455454b0a4469925327bb707b57c2455b1c034c9790830a21e6b"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\refresh-layout-result.json",
+      "bytes": 1175,
+      "sha256": "9cee0c9aa63d450f5039fdae6d35b73fdd9ad67586c8fc6cf5a362243944bbdb"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\refresh-layout-preservation.json",
+      "bytes": 1007,
+      "sha256": "54c04775a60eb1f0f8dc0840cfe7ed3fcc48ee0d465de292bf84a75d751c95a2"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\refresh-layout-report.md",
+      "bytes": 3997,
+      "sha256": "bb274844e971248dcac2d4ee0155142dfa091496db46dbbdce398858904409c5"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "operations": [
+    {
+      "value": "08_INDEPENDENT_BOUNDARY_REVIEW_RUNNING",
+      "keys": [
+        "desktop_B_boundary_preparation_20261031",
+        "status"
+      ],
+      "expected": "02_BOUNDARY_DESIGN_RUNNING"
+    },
+    {
+      "value": {
+        "additional_claims": "PROPOSED_ONLY_03_FIVE_PM_TRUST_POLICY_ONE",
+        "start_observed": true,
+        "actual": "unverified",
+        "path": ".orchestration/handoffs/ARCH-OCR-001-02-desktop-B-boundary-20261031-01.md",
+        "product_activation": false,
+        "turn": "01a18f9e-e25d-7fd2-9d3b-82830d1d1647",
+        "tests": "NOT_RUN",
+        "sha256": "a1664f39d60071ca2065ed8d4ceee1e5e461485b6d8a26a835cd9cb325539f97",
+        "requested_model": "gpt-6.1-sol/xhigh",
+        "profile": "PROPOSED_CLOSED_STARTUP_1"
+      },
+      "keys": [
+        "desktop_B_boundary_preparation_20261031",
+        "design_review"
+      ],
+      "expected": null
+    }
+  ]
+}

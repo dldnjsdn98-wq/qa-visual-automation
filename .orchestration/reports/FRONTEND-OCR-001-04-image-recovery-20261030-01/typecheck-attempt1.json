@@ -1,0 +1,7 @@
+{
+  "chunk_id": "bfdd80",
+  "wall_time_seconds": 7.6881387,
+  "exit_code": 1,
+  "original_token_count": 155,
+  "output": "\n> qa-visual-automation-web@0.1.0 typecheck\n> tsc --noEmit --incremental false\n\ntests/image-recovery.test.tsx(99,74): error TS2769: No overload matches this call.\r\n  Overload 1 of 2, '(role: ByRoleMatcher, options?: ByRoleOptions | undefined): HTMLElement', gave the following error.\r\n    Object literal may only specify known properties, and 'exact' does not exist in type 'ByRoleOptions'.\r\n  Overload 2 of 2, '(role: ByRoleMatcher, options?: ByRoleOptions | undefined): HTMLElement', gave the following error.\r\n    Object literal may only specify known properties, and 'exact' does not exist in type 'ByRoleOptions'.\r\n"
+}

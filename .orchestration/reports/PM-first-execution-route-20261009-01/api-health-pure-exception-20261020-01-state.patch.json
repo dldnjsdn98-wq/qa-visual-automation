@@ -1,0 +1,43 @@
+{
+  "operations": [
+    {
+      "value": "HUMAN_ONE_CORRECTED_PURE_EXCEPTION_DISPATCHED",
+      "expected": "CHANGES_REQUESTED_HLT01_VALIDATION_CAP_EXHAUSTED",
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_health_preparation",
+        "status"
+      ]
+    },
+    {
+      "value": {
+        "stop_on_failure_or_unknown": true,
+        "question_message": "msg_04c5d6fcbf4b409d016ad7642d8b4c81919e54f649a6352ce6",
+        "requested_reasoning": "high",
+        "result": "PENDING",
+        "PM_seven_pins_match": true,
+        "human_text": "수정본 순수시험 1회 승인",
+        "prior_cycle": "TWO_FAIL_EXHAUSTED_PRESERVED",
+        "PM_direct_read_authority": true,
+        "max_invocations": 1,
+        "runtime_activated": false,
+        "next": "03 exact pure ONE then08 independent result review",
+        "test_sha256": "30ba1207ffac846fb244f3db16cbd8b77c60795c2d74a798396a73f409eb5da4",
+        "actual_start": "NOT_CONFIRMED",
+        "actual_model": "unverified",
+        "human_message": "01a15972-a830-7cd3-94f4-62a3028dc313",
+        "handoff": ".orchestration/handoffs/PM-api-health-pure-exception-20261020-01.md",
+        "requested_model": "gpt-6.1-sol",
+        "delivery": "SEND_SUCCEEDED"
+      },
+      "expected": null,
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_health_preparation",
+        "pure_exception_20261020"
+      ]
+    }
+  ]
+}

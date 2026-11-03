@@ -1,0 +1,35 @@
+{
+  "operations": [
+    {
+      "expected": null,
+      "value": {
+        "required_preparation_fixes": 0,
+        "source_subset": "No currently useful genuinely connected sender subset;no isolated matcher/fake-ID/all-deny shell activation",
+        "status": "ACCEPTED_PREPARATION_ONLY",
+        "frontend_input": ".orchestration/handoffs/FRONTEND-OCR-001-04-desktop-sender-preparation-20261030-01.md",
+        "next_scope": "One version-pinned native mechanism evidence chain;no native probe;stop with exact missing link if no new evidence",
+        "review_handoff": ".orchestration/handoffs/REVIEW-DESKTOP-sender-integrated-preparation-20261030-01.md",
+        "requested_model": "gpt-6.1-sol/high",
+        "architect_input": ".orchestration/handoffs/ARCH-OCR-001-02-electron-sender-feasibility-20261030-01.md",
+        "unresolved": [
+          "D1 initial and per-delivery originating-document binding across replacement/queued delivery/rearm",
+          "B authenticated startup/private-context producer",
+          "verified immutable assets/resolver/MIME/CSP/renderer adapter producer",
+          "exact dependency/build lock qualification",
+          "original bounded raw bytes transport"
+        ],
+        "runtime_candidate": "Electron45.1.0 evidence only,not installed/adopted/qualified",
+        "preserved": "E7DBclosureUNKNOWN/consumed grants/actual02NOT_AUTHORIZED/Phase3BLOCKED",
+        "review_sha256": "bab350ef2185ee9df2b9acfb558b7506f8ad56a465ce8eca63e631b94e902223",
+        "implementation_status": "NOT_READY",
+        "pm_requested_model": "gpt-6-astra/medium",
+        "actual_model": "unverified",
+        "tests": "NOT_RUN preparation only;prior83PASS/238NOT_RUN/typePASS preserved",
+        "next_owner": "02 sole D1 evidence producer"
+      },
+      "keys": [
+        "desktop_sender_preparation_20261030"
+      ]
+    }
+  ]
+}

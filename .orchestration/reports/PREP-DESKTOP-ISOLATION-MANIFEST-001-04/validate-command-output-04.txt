@@ -1,0 +1,1 @@
+{"status":"PASS_STATIC_ONLY","counts":{"physical":121,"contexts":121,"aliases":172,"contextAliases":160,"importerAliases":12,"files":14099,"bytes":417985270,"uiFiles":21,"uiBytes":237842,"positiveBindings":160,"graphNegatives":83,"snapshotObservedAbsences":56,"snapshotUnknowns":1,"namespaceObjects":15956,"ingressKnownFilePaths":17185},"rejectionCases":31,"elapsedMs":1921}

@@ -1,0 +1,37 @@
+{
+  "identity": {
+    "tabId": "1",
+    "origin": "http://127.0.0.1:8761",
+    "pathname": "/",
+    "fragment": "#main",
+    "hasQuery": false,
+    "hasCredentials": false
+  },
+  "startedUtc": "2026-10-30T00:40:29.848Z",
+  "observedUtc": "2026-10-30T00:40:30.252Z",
+  "approvalCount": "확인된 대기 0건",
+  "approvalBasis": "관측된 요청 기준 2026. 10. 30. 09:00 KST · 해결·대체는 이력에 보존합니다.",
+  "approvalText": "확인된 대기 승인 없음",
+  "internalSummary": "내부 리뷰 2건 · 사용자 승인 대기에 포함하지 않음",
+  "internalText": "해결\nreview-progress11-r1 / rev 1\n역할11 JSON·저장 직렬화 두 지적의 독립 재검토\n\n대상: docs/progress-tracker-11/index.html r1\n\n사유: 두 지적은 소스·기록 대역 범위에서 CLOSED_SOURCE_AND_RECORDED_DOUBLES로 PM 채택\n\n위험 · 판정 한계: 실제 native Web Locks 저장·다중 탭·file origin 수락이 아님\n\n응답 경로: PM 내부 검토 기록; 사용자 승인 불필요\n\n출처 채팅: 01a06f36-8c18-7e01-8783-34f726415b9b · 관측 2026. 10. 30. 08:55 KST\n\n정확 명령 · 근거 · 확인 범위\n미확인\nreview-progress11-native-stop / rev 1\nnative smoke 사전 확인 중단·소유 종료의 최소 결과 intake\n\n대상: docs/progress-tracker-11/r1-native-smoke-*\n\n사유: PM은 owner 중단 증거를 접수하고 독립 intake를 전달. 이후 verdict는 이 데이터 기준 미확인\n\n위험 · 판정 한계: reload0/save0, native 저장 NOT_RUN; 실행 횟수 재사용·리셋 금지\n\n응답 경로: PM/Reviewer 내부 조율; 사용자 승인 불필요\n\n출처 채팅: 01a06f36-8c18-7e01-8783-34f726415b9b · 관측 2026. 10. 30. 08:58 KST\n\n정확 명령 · 근거 · 확인 범위",
+  "lastSuccessfulUpdate": "2026. 10. 30. 09:04 KST",
+  "projectCutoff": "2026. 10. 30. 08:24 KST",
+  "approvalCutoff": "승인 대장 관측 기준 2026. 10. 30. 09:00 KST",
+  "limitations": "앱 실행 감지 UNVERIFIED / 전역 승인 즉시 구독 UNVERIFIED / 중단 후 누락 구간 재실행 방지 UNVERIFIED. 승인 발생 시 PM이 현재 턴에서 관측·전달하는 운영이며 HTML 타이머·자동 파일 동기화가 아닙니다. 감시 자료: docs/progress-tracker-11/tracker-state.json. 반영 대기 요청 없음.",
+  "noteCount": "15개 표시 / 전체 15개 · 내 기록 1개",
+  "storageLabel": "브라우저 로컬 저장",
+  "geometry": {
+    "approvalWidth": 480,
+    "scrollWidth": 512,
+    "viewportWidth": 527
+  },
+  "pageErrors": [],
+  "reloads": 1,
+  "captures": 1,
+  "saves": 0,
+  "downloads": 0,
+  "nativeLockTests": 0,
+  "newTabs": 0,
+  "captureCompletedUtc": "2026-10-30T00:40:31.578Z",
+  "observationMs": 1730
+}

@@ -1,0 +1,53 @@
+{
+  "purpose": "Same R001 corrected-revision focused cycle",
+  "attempt": 2,
+  "maximum": 2,
+  "command": "node docs/progress-tracker-11/verify-publication-binding.cjs",
+  "environment": "Existing Node v24.19.0 built-ins; injected memory I/O",
+  "sourceInputs": [
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\index.html",
+      "bytes": 57914,
+      "sha256": "1284adf3c0790d0bd5758d42c734cb5e2afb81e175fd18238e0018e07eb7ec48"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\tracker-state.json",
+      "bytes": 2664,
+      "sha256": "f2ef9ad8e5a9d0006b6a47b6eef08b806b6c41687c24be820886310e74cdfa9e"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\tracker-input.json",
+      "bytes": 2379,
+      "sha256": "048d9f8498b43108961275cf64d40b2be6c3bfe30305a961eb6d6bb9c5b09716"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\tracker-template.html",
+      "bytes": 57914,
+      "sha256": "1284adf3c0790d0bd5758d42c734cb5e2afb81e175fd18238e0018e07eb7ec48"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\tracker-model.cjs",
+      "bytes": 11337,
+      "sha256": "375fcf290eed6f2ed32b1ff7d944a4575403f65d89cd2a3b4d49e489f15a0738"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\publish-tracker.cjs",
+      "bytes": 3802,
+      "sha256": "71aa013e6b5f526bfdd3fc086f89740afc58e831f6caf6b51f1054e708a322d4"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\tracker-input.schema.json",
+      "bytes": 7315,
+      "sha256": "3297c05e1686c98c75bdfeba59c373db514e9cd9360a96e0f814e20c3e03bd09"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\verify-publication-binding.cjs",
+      "bytes": 9150,
+      "sha256": "f2adb5586adeb036b0ec6db1b723c67855210dd32276cfb64af99dd83ced41e0"
+    }
+  ],
+  "change": "Draft authoring fix: Node JSON.parse/stringify preserves canonical date strings; initial PowerShell JSON conversion had reformatted times. First2PASS5FAIL exit1 preserved; production HTML/state unchanged.",
+  "ownership": "One tool-owned Node, no subprocess/browser/preview",
+  "termination": "Terminal completion required, no further runs this cycle",
+  "recordedUtc": "2026-10-30T00:26:45.1790445Z"
+}

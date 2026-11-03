@@ -1,0 +1,7 @@
+{
+  "chunk_id": "ad466f",
+  "wall_time_seconds": 10.0152518,
+  "session_id": 90999,
+  "original_token_count": 83,
+  "output": "START_UTC=2026-10-30T09:42:19.9101131Z\r\n\n> qa-visual-automation-web@0.1.0 test\n> vitest run tests/image-recovery.test.tsx\n\nSPAWN_DIAGNOSTIC {\"event\":\"spawn-attempt\",\"pid\":45696,\"call\":1,\"executableClass\":\"WINDOWS_SYSTEM32_CMD\",\"commandSignature\":\"NET_USE_TOKEN_PRESENT\",\"argc\":5}\n\n RUN  v5.0.1 C:/Dev/qa-visual-automation/frontend\n\n"
+}

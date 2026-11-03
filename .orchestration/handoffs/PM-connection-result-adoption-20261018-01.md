@@ -1,0 +1,13 @@
+# PM adoption — new actual connection readiness observations
+
+2026-10-18 Asia/Seoul. ACCEPTED_ACTUAL_READ_OBSERVATIONS_ONLY. Integration73syntheticPASS and new fixed5reads are complete, independent08 accepted/no blockers, PM adopted. This is not DBconnected or Phase3/product acceptance.
+
+PMea6643 whole-read ownerpair/claim/receipt and verified4pins. Direct app exec-f7cd02c2-a891-4d6d-928c-9ca23b1b2743 read: sole invocation, tool0/printed0/wrapper0,2901ms; exact saved receipt3003/058d70fa1811d252148d0809be6fcdc26954d921d98abf7a32a5d244ca3286e4. PM83cae2 whole-read/sealed08result report9039/399e0abcfda0217a952404995f6fddf19c4ebd1f0a2792bf694ca54ee32286a2 and handoff2927/7a2e604f6e54476213ae2aeb12164b4efba184434bdaceca3b2c42cc9cfe7955.
+
+Observation at runner2026-10-18T04:43:27.2546139Z: pinned local Docker29.7.2/linux and local postgres:17-alpine image PRESENT; selected isolated_pgdata volume and isolated_db network ABSENT via exact scoped notfound;5434Listen ABSENT via successful empty filter. Each attempted1/startcomplete/parentdrains true; timeout/overflow/cancel/cleanupfailure0. R3/R4 native1 are accepted absence, not genericfailure. Newclaim38/fdad912500b5ca1c81ed28814bda42367ef90924673e12be7569e5c1a6f41009 consumed/noreset. OldcauseUNKNOWN/oldclaims/history untouched. Observations are sequential/TOCTOU, not reserved names or port.
+
+Models requested:03integration and08commandreview sol/high;03execution and08resultreview sol/medium; PM Astra/medium. All actualunverified. Existing owners reused, delivery/start/submission/review/adoption tracked. No extra test/query/runtime repeated after interruption.
+
+Next actual connection needs explicit new isolated DB creation/start scope. Prepared concrete decision PM-isolated-db-create-scope-choice-20261018-01.md describes existing standalone config/127.0.0.1:5434/DBqa_visual_proto_isolated/new persistent resources/existing localimage/no pull/secret handling and independent execution gates. Generic connect request did not authorize new DB initialization or resource creation. Coordinate one new scope decision, then logical pause pending reply per user's standing preference. Do not keep requesting completed read-only work. Scheduler unchanged by PM; only logical wait recorded.
+
+No DB/start/init/install/pull/download/resourcecreate/reuse/API/migration/security/ACL/delete/commit/push performed. Phase1/2accepted,Phase3IN_PROGRESS/fullQ0NO_GO/product12ACNOT_RUN preserved. Actual DB/auth/schema/API/OCR connection still pending. If user approves next scope, existing03 preparation/08independentreview/PMexactactivation must precede mutation; conflicts/changedpins stop, no automatic resource reuse or deletion.

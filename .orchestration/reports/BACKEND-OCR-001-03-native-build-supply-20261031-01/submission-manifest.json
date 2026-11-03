@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "task": "BACKEND-OCR-001",
+  "scope": "Official CPython3.12.10 native build supply1 candidate; preparation only",
+  "status": "CANDIDATE_SELECTED_BYTE_ACQUISITION_AWAITS_PM_EXACT_ACTIVATION",
+  "requested_model": "gpt-6.1-sol/high",
+  "actual_model": "unverified",
+  "sources_unchanged": [
+    {
+      "path": "desktop/bootstrap/build_bootstrap.py",
+      "length": 63277,
+      "sha256": "2ec95bf63761b907a89fac029abff512b1213322893a94a9182f2eb75d6290f6"
+    },
+    {
+      "path": "tests/backend/test_desktop_builder_binding.py",
+      "length": 38557,
+      "sha256": "459c5af2c1acb1fd8e02308f0a7fb31735c953e8ed6f9c580cfae2e9ae1a0ad9"
+    },
+    {
+      "path": "desktop/bootstrap/trust-policy.json",
+      "length": 457,
+      "sha256": "511f76c8b7b3dbe605791589e0c1662f6724c3b4df421479778d0fb1fd2b1bdf"
+    },
+    {
+      "path": "desktop/bootstrap/b_host_win.cc",
+      "length": 119472,
+      "sha256": "23a5b843799bb42bf3241c68f28b27f3adffab3dea8fcad55ee5251014080fc7"
+    }
+  ],
+  "existing_contract": {
+    "path": ".orchestration/reports/BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01/build-input-map.json",
+    "length": 4962,
+    "sha256": "25d4b922aa846e0775b77aaa0f1728f0c66f1d689473efce9b34b7360c0c66b6"
+  },
+  "artifacts": [
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/handoff.md",
+      "length": 7127,
+      "sha256": "f8a8278849a6659b8a83bc2a844c31a4c6f6d092fd37503ce035cea6b5494908"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/metadata-observation.json",
+      "length": 1751,
+      "sha256": "8df23acd966f19d8cc14125021f71df836cff618d3d4fc8906f90be208be66c3"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/nuget-python-3.12.10-metadata.xml",
+      "length": 2876,
+      "sha256": "32e0cba7c6a88a3384c3e46ee2e7b291993ba0d3fd83fc8d458c7286e56268d2"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/package-head-observation.json",
+      "length": 398,
+      "sha256": "c6f872588a8177bc78f95cfd642900f2cee6c227011089d0aca7f293fc9a27f5"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/supply-candidate-and-next-proposal.json",
+      "length": 4305,
+      "sha256": "ed80a35b0d836a0611326a7ac11a60a9e01ea6c92bb7bb3d69ce69177bf7ec28"
+    }
+  ],
+  "observed": {
+    "supplier_candidates": 1,
+    "package": "python3.12.10",
+    "declared_architecture": "64-bit",
+    "size": 14515433,
+    "published_hash": "SHA512",
+    "published_SHA256": "UNKNOWN",
+    "payload_GET": 0,
+    "metadata_GET": 1,
+    "payload_HEAD": 1,
+    "HEAD_body_read": 0,
+    "metadata_tool_chunk": "47ac90",
+    "head_tool_chunk": "0b4c97",
+    "product_changes": 0,
+    "new_pytest": 0
+  },
+  "sidecar": {
+    "agent": "01a18fbc-15db-7871-b3ce-72a5e7b9b358",
+    "scope": "Only local native_build_inputs/host requirements; no duplicate web",
+    "result": "One archive can feed two roles; complete Windows full API headers+release AMD64 python312.lib and host MT/delay prerequisites required; actual bytes/compatibility UNKNOWN",
+    "closed": true
+  },
+  "limitations": [
+    "Tools/nuget/python.props raw v3.12.10 URL returned404; no retry/alternate access",
+    "Initial rg historical-directory listing WinError5 in7 unrelated prior report subpaths; not retried, no ACL change",
+    "Actual archive bytes/member pins/COFF machine/symbols/compiler/SDK/CRT link compatibility UNKNOWN",
+    "Prior runtime33 final deselected expected-reason source-only delta remains NOT_RUN; no test rerun"
+  ],
+  "native": "NOT_RUN",
+  "install_hostprobe_build_DB_applicationHTTP_ACL_delete_push": 0,
+  "signer_custodian_namespace": "UNKNOWN_UNCHANGED",
+  "operational": "HOLD",
+  "next": "PM exact activation of proposal-only boundedGET1/hash check/nonexecuting memory inspection",
+  "completed_utc": "2026-10-31T09:54:47.5975988+00:00"
+}

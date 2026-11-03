@@ -1,0 +1,12 @@
+# Handoff
+- Task / owner: BACKEND-OCR-001 /03; revision prototype-container-identity-r2-20261009-01; 중/gpt-6.1-sol medium requested, actual unverified.
+- Status / activation evidence: READY_FOR_REVIEW, PREPARATION ONLY/live NOT ACTIVATED/remaining0. PM exact r2activation SHA256342503cbb05d1f69e9403ed2b3c5f488553445ef570b4cceff4b78e4752038d4 read first.
+- Changed files: new own r2 container-identity.ps1/test-reducer.ps1/pure-test-results.json plus own matching report/handoff only. Old5000/e38950df36530258eaec0c7cac07eed160a1d2374eced12fcc4e0b2b905e447c preserved.
+- Contract changes: reducer reason delta only: length/3lines/eachJSON/portnull/nonarray/otherexception. No raw input/exception diagnostics. Normal0/mismatch2/CLI3/reducer4/preflight5 semantics preserved; provider suffix asserted unchanged.
+- Branch / commit: null/null.
+- Pins: packet5463/a2211eb97e8d9dcd8520d81ad425354a0fee0141f28a473316af96de8e725d50; test5632/35c38bae6a04f6068dcb3f9c33ec240a450adf06d49dda747730e6c0c62cab46; evidence2036/5cd9be0c59d156f7613f240200cb78d6b3bb50da41116e87fa2998c5c5e1135a.
+- Commands and PASS / FAIL / NOT_RUN: saved pure test invocation0012e2/exit0 one cycle1/max2, failures0, 21/21PASS; Parser.ParseFile engine7.6.5 errors0. Function-only AST extraction, no main/provider/Process.Start/Get-Command execution. PS5.1runtime/liveCLI/Docker/DB/host/native NOT_RUN; fullpacket0/livequeries0. Full exact reproduction command and evidence in report.
+- Acceptance IDs and evidence: delta source submission only, review pending. Old actualSTOP4/causeUNKNOWN/remaining0/DBownershipUNKNOWN/additionalactivationfalse and Phase1/2/Phase3/fullQ0/product12AC preserved.
+- Blockers / risks: exact08review pending; no live authority. Old timeout/memory/child uncertainty limitations unchanged. Any necessary user action collected byPM; no direct rerun instruction.
+- Review requested / result: PM assigns existing08 after intake; no early dispatch/old review restart.
+- Next owner / next action: PM→08→PM. No shared4/product/config/old artifacts changes; no delete/install/start/admin/ACL/ExecutionPolicy/create/CommitPush.

@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "contentRevision": 1,
+  "projectSnapshotAt": "2026-10-29T23:24:00.000Z",
+  "approvalEvidenceCutoffAt": "2026-10-30T00:00:39.000Z",
+  "policy": {
+    "dueAfterMinutes": 120,
+    "heartbeatMinutes": 5,
+    "mechanism": "coordinator_observed_heartbeat",
+    "schedulerOwner": "coordinator",
+    "appRunningDetection": "UNVERIFIED",
+    "instantApprovalSubscription": "UNVERIFIED",
+    "noCatchupSupport": "UNVERIFIED",
+    "evidence": ".orchestration/handoffs/PM-progress11-refresh-approval-policy-20261030-01.md; PM direct follow-up: existing 5m heartbeat prompt updated only, separate 2h detector/subscription absent."
+  },
+  "events": [
+    {
+      "id": "review-progress11-r1",
+      "revision": 1,
+      "kind": "internal_review",
+      "status": "resolved",
+      "observedAt": "2026-10-29T23:55:01.000Z",
+      "action": "역할11 JSON·저장 직렬화 두 지적의 독립 재검토",
+      "target": "docs/progress-tracker-11/index.html r1",
+      "command": "UNKNOWN",
+      "reason": "두 지적은 소스·기록 대역 범위에서 CLOSED_SOURCE_AND_RECORDED_DOUBLES로 PM 채택",
+      "risk": "실제 native Web Locks 저장·다중 탭·file origin 수락이 아님",
+      "sourceThread": "01a06f36-8c18-7e01-8783-34f726415b9b",
+      "responsePath": "PM 내부 검토 기록; 사용자 승인 불필요",
+      "sourceVerified": true,
+      "evidence": ".orchestration/handoffs/PM-progress11-r1-native-smoke-20261030-01.md"
+    },
+    {
+      "id": "review-progress11-native-stop",
+      "revision": 1,
+      "kind": "internal_review",
+      "status": "unknown",
+      "observedAt": "2026-10-29T23:58:07.000Z",
+      "action": "native smoke 사전 확인 중단·소유 종료의 최소 결과 intake",
+      "target": "docs/progress-tracker-11/r1-native-smoke-*",
+      "command": "UNKNOWN",
+      "reason": "PM은 owner 중단 증거를 접수하고 독립 intake를 전달. 이후 verdict는 이 데이터 기준 미확인",
+      "risk": "reload0/save0, native 저장 NOT_RUN; 실행 횟수 재사용·리셋 금지",
+      "sourceThread": "01a06f36-8c18-7e01-8783-34f726415b9b",
+      "responsePath": "PM/Reviewer 내부 조율; 사용자 승인 불필요",
+      "sourceVerified": true,
+      "evidence": "PM direct checkpoint; r1-native-smoke-result.json"
+    }
+  ],
+  "refresh": {
+    "pending": null,
+    "completed": []
+  },
+  "publication": {
+    "revision": 1,
+    "lastSuccessfulContentUpdateAt": "2026-10-30T00:04:19.632Z",
+    "artifactSha256": "1284adf3c0790d0bd5758d42c734cb5e2afb81e175fd18238e0018e07eb7ec48",
+    "sourceDigest": "6a53cb318690a86741b0da157b9931db6357f94f0d5a64c7d26b85de6100df5a"
+  }
+}

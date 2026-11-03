@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "task": "INITIAL-HOST-FACTS-001",
+  "owner": "03",
+  "date_kst": "2026-10-03",
+  "classification": "INFORMATION_ONLY",
+  "qualification": "NOT_ESTABLISHED",
+  "launch_count": 1,
+  "empty_poll_count": 0,
+  "cancellation_request_count": 0,
+  "followup_host_call_count": 0,
+  "requested_model": "gpt-6.1-sol",
+  "requested_reasoning": "medium",
+  "difficulty": "medium",
+  "actual_model": "unverified",
+  "authority": {
+    "activation": {
+      "path": ".orchestration/handoffs/INITIAL-HOST-FACTS-001-01.md",
+      "bytes": 6233,
+      "sha256": "c320735eb1cec42a7b9bf612a198813b69d7a23e219242aacea61fc56e2e3a12"
+    },
+    "decision_sha256": "f1850213b67c2319d4b4541e5fe412921b0cb2c4b60b3d4b010c17da02ac6902",
+    "review_activation_sha256": "46fa51faabd6e09d2f1d5e9b1f60ccd6610206ad0664eb4d4ad72355541b291b",
+    "review_report": {
+      "path": ".orchestration/reports/REVIEW-INITIAL-HOST-FACTS-001-08.md",
+      "bytes": 16914,
+      "sha256": "8cc05d4994e2075f5b5d5191f1e5e677d7527c5e2c044c786156420e0d5b2f74"
+    },
+    "review_handoff": {
+      "path": ".orchestration/handoffs/REVIEW-INITIAL-HOST-FACTS-001-08.md",
+      "bytes": 6661,
+      "sha256": "02f8d6d2fd74e9b16f14c8a10e4ab857cc319859dc5d67e2796c1aed0566d210"
+    },
+    "command": {
+      "path": ".orchestration/reports/REVIEW-INITIAL-HOST-FACTS-001-08/reviewed-command.txt",
+      "bytes": 2592,
+      "sha256": "3a4b50d5ba2e25a6cebb6c948337432a25f64c25bb4a695d349a61ce71d39506",
+      "loaded_as": "Get-Content -Raw | ConvertTo-Json -Compress, decoded as data",
+      "passed_as": "unchanged exec_command cmd string, no wrapper"
+    },
+    "live_agents_sha256": "622d7b46d2f59b53205c11ce9261657f37e9651fbab2e6e57ce28f147e01eb2e",
+    "role_prompt_sha256": "2f522843b5ebfc04ae80c2dce2198382e445f397548c20b05f0d508bdd2ed079"
+  },
+  "execution": {
+    "tool": "exec_command",
+    "options": {
+      "workdir": "C:\\Dev\\qa-visual-automation",
+      "tty": true,
+      "yield_time_ms": 10000,
+      "max_output_tokens": 2000,
+      "sandbox_permissions": "use_default (omitted)",
+      "shell": "configured PowerShell (omitted)",
+      "login": "default (omitted)"
+    },
+    "t0_utc": "2026-10-03 12:52:14 UTC",
+    "target_deadline_utc": "2026-10-03 12:52:44 UTC",
+    "response_clock_utc": "2026-10-03 12:52:15 UTC",
+    "clock_elapsed_seconds": 1,
+    "clock_precision": "UTC seconds, non-monotonic deadline metadata",
+    "cancel_timestamp": null,
+    "final_clock_utc": "2026-10-03 12:52:15 UTC",
+    "available_tool_response": {
+      "chunk_id": "2b72a8",
+      "wall_time_seconds": 0.4940184,
+      "exit_code": 0,
+      "original_token_count": 126,
+      "output": "\u001b[?9001h\u001b[?1004h\u001b[?25l\u001b[2J\u001b[m\u001b[Hobserved_process_computer_label=\"WONWOO\"\r\n\u001b]0;C:\\Users\\dldnj\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell\\pwsh.exe\u0007\u001b[?25hobserved_process_architecture_label=\"AMD64\"\r\nobserved_os_ProductName=\"Windows 10 Pro\"\r\nobserved_os_EditionID=\"Professional\"\r\nobserved_os_CurrentBuildNumber=\"26200\"\r\nobserved_os_UBR=\"9457\"\r\nvmms_registry_key=\"OBSERVED_PRESENT\"\r\nobserved_vmms_start_configuration=\"2\"\r\nresult=INFORMATION_ONLY_NOT_Q0_PASS\r\n\u001b[?9001l\u001b[?1004l"
+    }
+  },
+  "observed_values": {
+    "observed_process_computer_label": "WONWOO",
+    "observed_process_architecture_label": "AMD64",
+    "observed_os_ProductName": "Windows 10 Pro",
+    "observed_os_EditionID": "Professional",
+    "observed_os_CurrentBuildNumber": "26200",
+    "observed_os_UBR": "9457",
+    "vmms_registry_key": "OBSERVED_PRESENT",
+    "observed_vmms_start_configuration": "2"
+  },
+  "application_result": "INFORMATION_ONLY_NOT_Q0_PASS",
+  "completion": {
+    "tool_observed_command_completion": true,
+    "exit_code": 0,
+    "session_returned": false,
+    "stop_unconfirmed": false,
+    "cancellation_sent": false,
+    "cancellation_caused_exit": "NOT_APPLICABLE",
+    "full_domain_stop": "UNVERIFIED",
+    "resource_handle_peak": "UNKNOWN",
+    "memory_peak": "UNKNOWN",
+    "provider_bootstrap_kernel_coverage": "UNKNOWN",
+    "target_overshoot_observed": false
+  },
+  "evidence_coverage": {
+    "planned_artifact_budget_bytes": 16384,
+    "metadata_included": true,
+    "tool_response_text_preserved": "entire text returned in this response",
+    "raw_excerpt": false,
+    "omitted_received_text_chars": 0,
+    "tool_declared_truncation": false,
+    "all_process_stdout_stderr_preserved": "UNVERIFIED",
+    "pty_non_application_output_present": true,
+    "pty_non_application_output": "ANSI cursor/display/mode escapes and window title; preserved literally in available_tool_response.output; not application fields",
+    "selected_error_fields": "NOT_EMITTED_ON_SUCCESS",
+    "full_error_record": "NOT_CAPTURED_NOT_REQUIRED_ON_SUCCESS",
+    "missing_application_fields": [],
+    "unexpected_application_record_rows": []
+  },
+  "remaining": {
+    "full_q0": "NO_GO / NOT_RUN",
+    "not_materialized": true,
+    "executionGo": false,
+    "proof": "BLOCKED",
+    "desktop_p3_ac": "12 NOT_RUN",
+    "phase3": "IN_PROGRESS",
+    "vmms_registration_is_not_hyperv_availability": true,
+    "observations_are_not_expected_authority": true,
+    "automatic_followup": "NOT_AUTHORIZED"
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "schema_version": 3,
+  "task_id": "PREP-HYPERV-READINESS-001",
+  "revision": "r3",
+  "date": "2026-10-04",
+  "timezone": "Asia/Seoul",
+  "requested_model": "gpt-6.1-sol",
+  "requested_reasoning": "high",
+  "actual_model": "unverified",
+  "overall": "ENVIRONMENT_FAILED_BEFORE_PYTEST",
+  "test_status": "NOT_RUN",
+  "suite_started": false,
+  "collected": null,
+  "passed": null,
+  "failed": null,
+  "runs": [
+    {
+      "attempt": 1,
+      "command": ".venv/Scripts/python.exe -m pytest .orchestration/reports/PREP-HYPERV-READINESS-001-03/test_readiness_policy.py -q",
+      "workdir": "C:\\Dev\\qa-visual-automation",
+      "tool": "tools.exec_command",
+      "exit_code": 1,
+      "tool_wall_time_seconds": 0.2043378,
+      "chunk_id": "d1c637",
+      "output": "Unable to create process using '\"<configured base Python312 executable: user path redacted>\" -m pytest .orchestration/reports/PREP-HYPERV-READINESS-001-03/test_readiness_policy.py -q'\r\n",
+      "output_scope": "Returned launcher diagnostic with only user's system Python absolute path redacted under docs/prompts/03_backend.md. Original tool receipt: chunk d1c637. No alternate runtime command was used.",
+      "result": "FAIL_ENVIRONMENT_TESTS_NOT_STARTED",
+      "attempted_source_pins": [
+        {
+          "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/readiness.ps1",
+          "sha256": "3dea0d9e74810df766f4e089773471d4b15225ba2a8c6f7dcb0bab0f84ff5ca4",
+          "bytes": 12034
+        },
+        {
+          "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/agent-binding.js.txt",
+          "sha256": "23216ce544b2f3b2582818592362dfe2a5bb0affc79859f0836aad4d15aed151",
+          "bytes": 18502
+        },
+        {
+          "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/readiness_policy.py",
+          "sha256": "4483ac775870c0ee2d791b498cb50cdfa7f94d3e1861971859fcb3ac366d9d6f",
+          "bytes": 36054
+        },
+        {
+          "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/test_readiness_policy.py",
+          "sha256": "143c1c0502136a498651acf9a26c37dc2779611934e773fd354a9da3abb00145",
+          "bytes": 41853
+        },
+        {
+          "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/payload_source_fake.py",
+          "sha256": "a10e2e5d4fc48343e86146c54f691d24315e04a55190216a0f887eca9f6095e1",
+          "bytes": 10086
+        }
+      ]
+    }
+  ],
+  "retry_count": 0,
+  "fallback_runtime": false,
+  "installation": false,
+  "parser_attempts": 0,
+  "final_code_pins": [
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/readiness.ps1",
+      "sha256": "3dea0d9e74810df766f4e089773471d4b15225ba2a8c6f7dcb0bab0f84ff5ca4",
+      "bytes": 12034
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/agent-binding.js.txt",
+      "sha256": "4be8eb83f481f127538d429cd9c5873c775b5314719f1258c6067f62207c08de",
+      "bytes": 20347
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/readiness_policy.py",
+      "sha256": "3b849f0add477cb4dcb7156f943dfc38727ea2dcd845f99a8ba7b69759b518a8",
+      "bytes": 36307
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/test_readiness_policy.py",
+      "sha256": "a97afe3489dcf69155ec20f9dba92e739fc61628b5e59bce0377ccf9573b234a",
+      "bytes": 44085
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/payload_source_fake.py",
+      "sha256": "a10e2e5d4fc48343e86146c54f691d24315e04a55190216a0f887eca9f6095e1",
+      "bytes": 10086
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/purepolicy-notes.md",
+      "sha256": "ca1d0383e041fde51f2a2bda7bbe60b4be5d3358a3dc0b6cb14ef4018232b91a",
+      "bytes": 5326
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/test-case-map.json",
+      "sha256": "774c7d9aeb7fe0e357f646beba59463e5932b922c6f38f170cc964d002ad1011",
+      "bytes": 6446
+    }
+  ],
+  "final_code_test_status": "NOT_RUN_AFTER_STATIC_ONLY_CORRECTIONS_NO_ENVIRONMENT_RETRY",
+  "case_status": {
+    "F01": "NOT_RUN_ENVIRONMENT_FAILED",
+    "F02": "NOT_RUN_ENVIRONMENT_FAILED",
+    "F03": "NOT_RUN_ENVIRONMENT_FAILED",
+    "F04": "NOT_RUN_ENVIRONMENT_FAILED",
+    "F05": "NOT_RUN_ENVIRONMENT_FAILED",
+    "F06": "NOT_RUN_ENVIRONMENT_FAILED",
+    "F07": "NOT_RUN_ENVIRONMENT_FAILED",
+    "F08": "NOT_RUN_ENVIRONMENT_FAILED",
+    "F09": "NOT_RUN_ENVIRONMENT_FAILED",
+    "F10": "NOT_RUN_ENVIRONMENT_FAILED",
+    "F11": "NOT_RUN_ENVIRONMENT_FAILED",
+    "F12": "NOT_RUN_ENVIRONMENT_FAILED",
+    "F13": "NOT_RUN_ENVIRONMENT_FAILED",
+    "T1": "NOT_RUN_ENVIRONMENT_FAILED",
+    "T2": "NOT_RUN_ENVIRONMENT_FAILED",
+    "T3": "NOT_RUN_ENVIRONMENT_FAILED",
+    "T4": "NOT_RUN_ENVIRONMENT_FAILED",
+    "T5": "NOT_RUN_ENVIRONMENT_FAILED"
+  },
+  "source_review_corrections": [
+    "Absolute label end anchor replaces trailing-LF-admitting dollar; adapter maps .NET z anchor to Python Z",
+    "Controller recognizes explicit error/isError, including falsy error fields, invalid exits and nonpositive sessions; no later input",
+    "Timer setup failure is caught; disarm settles gate even on timer clear exception",
+    "Event omission cannot restore completeness; full OBSERVED terminal needs all exact selected read records",
+    "Payload accepted tick terminal rows also modeled; Decimal Int64 production timing avoids JS precision loss",
+    "Serializer preserves visible ERROR even when entry evidence conflicts",
+    "Test expectations distinguish permitted clipped selected error from oversized arbitrary metadata, and visible E accounting event from hidden P trace"
+  ],
+  "management_execution": {
+    "launch": 0,
+    "R1": 0,
+    "R2": 0,
+    "R3": 0,
+    "input": 0,
+    "poll": 0,
+    "payload": "NOT_RUN",
+    "agent": "NOT_RUN",
+    "runtime_qualification": "NOT_RUN",
+    "one_attempt_grant": "UNCONSUMED"
+  },
+  "support_receipts": [
+    {
+      "name": "James",
+      "id": "01a10642-d28b-7f20-bbdf-b2fb1becf30a",
+      "files": [
+        "readiness_policy.py",
+        "purepolicy-notes.md"
+      ],
+      "current_tool_status": "not_found",
+      "delivery_or_completion_from_tool": "UNVERIFIED",
+      "file_receipt_reused": true,
+      "requested_model": "gpt-6.1-sol",
+      "requested_reasoning": "high",
+      "actual_model": "unverified"
+    },
+    {
+      "name": "Lagrange",
+      "id": "01a10642-d395-7e40-b8c2-3e1e840c6536",
+      "files": [
+        "test_readiness_policy.py",
+        "payload_source_fake.py",
+        "test-case-map.json"
+      ],
+      "current_tool_status": "not_found",
+      "delivery_or_completion_from_tool": "UNVERIFIED",
+      "file_receipt_reused": true,
+      "requested_model": "gpt-6.1-sol",
+      "requested_reasoning": "high",
+      "actual_model": "unverified"
+    }
+  ],
+  "remaining": [
+    "Actual F01-F13/T1-T5 pure test evidence not obtained",
+    "PM environment remediation within original authorization required before new test execution; no retry/fallback by this owner",
+    "08 separate exact implementation review",
+    "PM exact one-attempt activation"
+  ],
+  "acceptance": "NOT_ACCEPTED_NO_TEST_PASS_NO_EXECUTION_ACTIVATION"
+}

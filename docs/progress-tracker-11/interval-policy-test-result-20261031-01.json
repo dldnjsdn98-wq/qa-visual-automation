@@ -1,0 +1,37 @@
+{
+  "scope": "60/120 interval policy delta only; pure fixtures and read-only existing publication binding",
+  "attempt": 1,
+  "maximum": 2,
+  "time": "2026-10-31T10:01:26.146Z",
+  "node": "v24.19.0",
+  "checks": [
+    {
+      "name": "60-minute boundary:59 not due, exact60 queues",
+      "result": "PASS"
+    },
+    {
+      "name": "Legacy120-minute boundary remains119/120",
+      "result": "PASS"
+    },
+    {
+      "name": "Both policies preserve UNKNOWN/stopped app and unknown baseline gate",
+      "result": "PASS"
+    },
+    {
+      "name": "Observed approval before due and coalesced dedup remain valid",
+      "result": "PASS"
+    },
+    {
+      "name": "Published legacy binding valid; draft60 and both schemas agree; invalid policy rejects",
+      "result": "PASS"
+    },
+    {
+      "name": "Events, sessions06/10, published files unchanged from fixed before",
+      "result": "PASS"
+    }
+  ],
+  "passed": 6,
+  "failed": 0,
+  "legacySuiteRerun": false,
+  "browserSchedulerAppDetectorPublication": "NOT_RUN"
+}

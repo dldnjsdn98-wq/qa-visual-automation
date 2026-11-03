@@ -1,0 +1,40 @@
+{
+  "task": "BACKEND-OCR-001",
+  "scope": "Runtime33 selection slice and retained negative policy/closure gates only",
+  "authority": "PM exact runtime-selection activation 2026-10-31",
+  "plan_sha256": "eeba170970d41f61e81210834ae15b30fe3aef78563ff2676958b3f90e0e7a06",
+  "attempt": 1,
+  "cycle_maximum": 2,
+  "automatic_retry": false,
+  "executable": "C:\\Dev\\qa-visual-automation\\.venv\\Scripts\\python.exe",
+  "arguments": [
+    "-B",
+    "-m",
+    "pytest",
+    "-q",
+    "-p",
+    "no:cacheprovider",
+    "--noconftest",
+    "tests/backend/test_desktop_builder_binding.py",
+    "-k",
+    "runtime_selection_slice or unknown_inputs_still_block_before_supply_or_output or unconfigured_real_policy_is_not_promoted_by_binding",
+    "--tb=short"
+  ],
+  "cwd": "C:\\Dev\\qa-visual-automation",
+  "environment": {
+    "PYTHONNOUSERSITE": "1",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "PYTHONPYCACHEPREFIX": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-runtime-selection-20261031-01\\unused-pycache",
+    "PYTEST_DISABLE_PLUGIN_AUTOLOAD": "1",
+    "PYTEST_ADDOPTS": "",
+    "PYTEST_PLUGINS": "",
+    "PYTHONHOME": null,
+    "PYTHONOPTIMIZE": null,
+    "PYTHONINSPECT": null,
+    "PYTHONPATH": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01\\crypto-target;C:\\Dev\\qa-visual-automation",
+    "TMP": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-runtime-selection-20261031-01\\execution-1\\tmp",
+    "TEMP": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-runtime-selection-20261031-01\\execution-1\\tmp"
+  },
+  "wrapper_pid": 47348,
+  "started_utc": "2026-10-31T09:39:19.9404299+00:00"
+}

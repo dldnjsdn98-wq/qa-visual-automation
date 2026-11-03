@@ -1,0 +1,15 @@
+{
+  "purpose": "P2 selection bijection correction: source pin/provenance only, existing observed bytes reused",
+  "builder_sha256": "e089761fcb4a00a0a218b486867477632ba00fbc6d9ec6036b10a27071a4578e",
+  "test_sha256": "5dc570cf74a86e27389b777c302cfe71933328cdee0351567b09332c80e270bd",
+  "script_sha256": "e7b4de615859193d6a34486afb946d20d29919fa9af6a56c42a2384bffbfa695",
+  "archive_sha256": "4acbed6dd1c744b0376e3b1cf57ce906f9dc9e95e68824584c8099a63025a3c3",
+  "executable": "C:/Dev/qa-visual-automation/.venv/Scripts/python.exe",
+  "argv": [
+    "-B",
+    "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-cpython-members-20261031-01\\materialize-selection-input.py"
+  ],
+  "maximum_invocations": 1,
+  "scope": "Guarded local source import/member bytes materialization only; no test/download/install/vendor execution",
+  "previous_candidate_sha256": "2fed34ebdbe8457976b7b6ef89e6f6af32c1838825eb26b37e114c7c056c9b6e"
+}

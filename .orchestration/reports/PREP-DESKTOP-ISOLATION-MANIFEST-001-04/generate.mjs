@@ -5,7 +5,7 @@ import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {performance} from 'node:perf_hooks';
 import {readBounded} from './io.mjs';
-import {CAPS,requireThat as check,relative,rootArgument,below,fold,certifyGraph,registerNamespace,budgetPath,parseSavedJSON} from './model.mjs';
+import {CAPS,requireThat as check,relative,rootArgument,below,fold,certifyGraph,certifyUIDeltas,registerNamespace,budgetPath,parseSavedJSON} from './model.mjs';
 const started=performance.now(),repo='C:/Dev/qa-visual-automation';
 const own=path.dirname(fileURLToPath(import.meta.url));
 check(process.argv.length===6 && process.argv[2]==='--root' && process.argv[4]==='--ui-sha256','CLI_ARGUMENTS');
@@ -99,7 +99,7 @@ const uiInputs=ui.inputs.map((i,index)=>{
  namespace.push([i.destinationSuffix,'file']);return {...i,category:'UI_CONFIG_INPUT',status:'NOT_MATERIALIZED'};
 });
 check(payload.length+uiInputs.length<=CAPS.files&&uiInputs.reduce((s,i)=>s+i.size,0)<=4194304,'AGGREGATE_FILE_UI_BUDGET');
-check(ui.copyOnlyDeltas.length===3&&ui.copyOnlyDeltas.every(d=>['next.config.ts','next-env.d.ts','tsconfig.json'].includes(d.file)&&d.status==='PROPOSED_NOT_APPLIED'),'DELTA_TARGET_WHITELIST');
+certifyUIDeltas(ui.copyOnlyDeltas);
 for(const d of ui.copyOnlyDeltas)budgetPath(root,d.file);
 budgetPath(root,ui.copyOnlyDeltas.find(d=>d.file==='tsconfig.json').set['compilerOptions.tsBuildInfoFile'].replace(/^\.\//,''));
 const namespaceObjects=registerNamespace(namespace);

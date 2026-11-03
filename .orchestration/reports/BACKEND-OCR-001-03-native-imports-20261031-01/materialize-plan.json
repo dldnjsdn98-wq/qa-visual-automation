@@ -1,0 +1,16 @@
+{
+  "scope": "Bounded static import metadata only; all dynamic/APIset/OS/qualification UNKNOWN",
+  "builder_sha256": "a84146013257f7c21cc8e7229daa2218070fbd0b96b88320ea51e46dc12a7e59",
+  "test_sha256": "3e40696188597237c9ccba0d4cd6b7715e5c254a429392e01bad163c7f000989",
+  "script_sha256": "aed31b5cf1ee8080161af6c4ef23683de2e7ca9ec1f97bb81aefcb470ba9c55b",
+  "basis_sha256": "d4626c6adf1aca9da335148e08d0cc927fafa519e81a441d8810a6b48b0d0d2d",
+  "executable": "C:/Dev/qa-visual-automation/.venv/Scripts/python.exe",
+  "argv": [
+    "-B",
+    "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-native-imports-20261031-01\\materialize-input.py"
+  ],
+  "maximum_invocations": 1,
+  "vendor_native_or_import_execution": false,
+  "extract_download": false,
+  "authority": "PM native-imports direct delegation"
+}

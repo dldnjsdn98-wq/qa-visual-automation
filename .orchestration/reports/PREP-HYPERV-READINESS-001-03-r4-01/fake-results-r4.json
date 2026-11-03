@@ -1,0 +1,130 @@
+{
+  "schema_version": 4,
+  "task_id": "PREP-HYPERV-READINESS-001",
+  "candidate_id": "PREP-HYPERV-READINESS-001/03/r4-01",
+  "scope": "STATIC_CORRECTION_ONLY",
+  "overall": "NOT_RUN_CORRECTED_CANDIDATE",
+  "suite_started": false,
+  "collected": null,
+  "passed": null,
+  "failed": null,
+  "runs": [],
+  "executed_source_sha256": null,
+  "executed_candidate_sha256": null,
+  "exit_code": null,
+  "raw_receipt": null,
+  "execution_time": null,
+  "reason": "Current PM correction authority prohibits Python start/import, pytest collection/run, owner PS/JS/parser/runtime/native probes; new code and authored regression behavior unverified.",
+  "historical_evidence": [
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/fake-results.json",
+      "sha256": "4ea7a8d0193779050bcc690886626a3e66e5fec5bec7dd8cd9c39cc10225984c",
+      "bytes": 7201,
+      "attribution": "Owner app launcher failure d1c637 before pytest; preserved, not retried"
+    },
+    {
+      "path": ".orchestration/reports/PM-hyperv-environment-diagnostic-20261004-01.md",
+      "attribution": "PM single approved launcher diagnostic ca065f failed before Python; authority consumed; not retried"
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-console186-01/user-console-receipt.json",
+      "sha256": "ccaf3a641853ad6bebd5e26f6cd6228fb2ad56ebab0a60c197f0cbd4486f3489",
+      "bytes": 1708,
+      "attribution": "USER_REPORTED predecessor186/0.53s; executionhash/exit/raw/time UNKNOWN; not this corrected candidate's PASS"
+    }
+  ],
+  "verification_gate": {
+    "status": "OPEN_PENDING_SEPARATE_AUTHORITY_AND_EVIDENCE",
+    "required": "Meaningful source-coupled pure regressions for this exact candidate, with attributable code/test/map/invocation pins, command/environment, actual suite/exit/receipt and measured final results. PM chooses/authorizes a supported verification route; independent08 closes findings. No human rerun requested in this correction.",
+    "unsupported_adapter_domain": "Must fail closed; no source or runtime PASS inferred from static mutation cases",
+    "independent_verdict": "CURRENT_CHANGES_REQUESTED_NOT_EXECUTABLE_FINDINGS_OPEN"
+  },
+  "actual_management": {
+    "launch": 0,
+    "R1": 0,
+    "R2": 0,
+    "R3": 0,
+    "input": 0,
+    "poll": 0,
+    "payload": "NOT_RUN",
+    "agent": "NOT_RUN",
+    "grant": "UNCONSUMED"
+  },
+  "requirements": {
+    "F01": "NOT_RUN_CURRENT_CANDIDATE",
+    "F02": "NOT_RUN_CURRENT_CANDIDATE",
+    "F03": "NOT_RUN_CURRENT_CANDIDATE",
+    "F04": "NOT_RUN_CURRENT_CANDIDATE",
+    "F05": "NOT_RUN_CURRENT_CANDIDATE",
+    "F06": "NOT_RUN_CURRENT_CANDIDATE",
+    "F07": "NOT_RUN_CURRENT_CANDIDATE",
+    "F08": "NOT_RUN_CURRENT_CANDIDATE",
+    "F09": "NOT_RUN_CURRENT_CANDIDATE",
+    "F10": "NOT_RUN_CURRENT_CANDIDATE",
+    "F11": "NOT_RUN_CURRENT_CANDIDATE",
+    "F12": "NOT_RUN_CURRENT_CANDIDATE",
+    "F13": "NOT_RUN_CURRENT_CANDIDATE",
+    "T1": "NOT_RUN_CURRENT_CANDIDATE",
+    "T2": "NOT_RUN_CURRENT_CANDIDATE",
+    "T3": "NOT_RUN_CURRENT_CANDIDATE",
+    "T4": "NOT_RUN_CURRENT_CANDIDATE",
+    "T5": "NOT_RUN_CURRENT_CANDIDATE"
+  },
+  "requested_model": "gpt-6.1-sol",
+  "requested_reasoning": "xhigh",
+  "actual_model": "unverified",
+  "code_bindings": {
+    "candidate_id": "PREP-HYPERV-READINESS-001/03/r4-01",
+    "candidate_manifest": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/candidate.json",
+    "source_test_adapter_pins": [
+      {
+        "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/readiness.ps1",
+        "sha256": "165d01e64a931ae874ee4892aeda2cc7ac1343075a07b83846364f5c40e87670",
+        "bytes": 12167
+      },
+      {
+        "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/readiness_policy.py",
+        "sha256": "5b8fd3043a4bdd6fc40afb3824ba08b5d6c7c2bcc8fb074897df7bd593a1c2d5",
+        "bytes": 44600
+      },
+      {
+        "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/payload_source_fake.py",
+        "sha256": "509af3b8a875682274dd5870bf252770bcd58daa071432bc4aea886be912a332",
+        "bytes": 36983
+      },
+      {
+        "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/test_readiness_policy.py",
+        "sha256": "dcfc59ed2360a37509bad4acc6cb510d67ce48fb9149d5dc956efd7e9fb9f91c",
+        "bytes": 44824
+      },
+      {
+        "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/agent-binding.js.txt",
+        "sha256": "a08c2045a52ea8b39e4e6ea8a357527f033f03c48033c13fd669fc6e531e9260",
+        "bytes": 20347
+      },
+      {
+        "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/test_payload_stream_regression.py",
+        "sha256": "53e705e5e1cb067792981f8d01ad9a031320fdbfe2f96f0e9302a94d1036424e",
+        "bytes": 17482
+      },
+      {
+        "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/test_evidence_regression.py",
+        "sha256": "f0b159bc8bc2073c1ff4bb5c24aebd844b78151f715ba06b751d9a26df4f2a94",
+        "bytes": 19075
+      },
+      {
+        "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/agent_source_fake.py",
+        "sha256": "377cb018969d34b2698b8e1cfb41becfce28edb06342bb67f8748d6a9d3debfb",
+        "bytes": 31973
+      },
+      {
+        "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/test_agent_source_regression.py",
+        "sha256": "d008bc55310f63d2e3bc450784494808090cb5c08d187c909eb01305e910c77c",
+        "bytes": 26134
+      }
+    ],
+    "map": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/test-case-map-r4.json",
+    "invocation": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/invocation-r4.json",
+    "meaning": "Exact file pins here are authored source attribution only; executed source/candidate remains null. Candidate manifest externally binds this result record and exact map/invocation."
+  }
+}

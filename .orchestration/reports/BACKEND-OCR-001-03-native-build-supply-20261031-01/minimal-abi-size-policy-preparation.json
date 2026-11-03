@@ -1,0 +1,320 @@
+{
+  "schema_version": 1,
+  "task": "BACKEND-OCR-001",
+  "scope": "BOUNDED_SIZE_POLICY_IMPLEMENTATION_SOURCE_ONLY",
+  "requested_model": "gpt-6.1-sol/high",
+  "actual_model": "unverified",
+  "client_date": "2026-11-01",
+  "authority": {
+    "policy_02_turn": "01a192b9-4534-76a1-9233-5d6a9b4f83ff",
+    "review_08_turn": "01a192bc-225b-7450-9dfa-c888b95c5ffd",
+    "disposition": "SOURCE_PREPARATION_ONLY;implementation08_review_pending"
+  },
+  "pins": [
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/minimal-abi-size-policy-source.ps1",
+      "length": 29396,
+      "sha256": "4a06bfec5c6de451df8eaef234a07ef3e1246829f68c0fbc280576b5ba9e36e6"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/minimal-abi-size-policy-cases.ps1",
+      "length": 7880,
+      "sha256": "d4f0f6f4e45f666c2dcb8047644c2b358fc5a0834a7bd40f9bf8d4a2665cdc5e"
+    }
+  ],
+  "frozen_evidence": [
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/minimal-abi.cc",
+      "length": 810,
+      "sha256": "6b713aebb2a81786b641db3f35c1dcc4589a391b9859fde878dba259f503c2ba"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/run-minimal-abi-diagnostic.ps1",
+      "length": 25652,
+      "sha256": "3894375c6ea04525dff57f17410268de8f6d2c3416881e2d54ba5a338dc59db4"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/assert-minimal-abi-pe.ps1",
+      "length": 20876,
+      "sha256": "1189dbaef89afbfcfddfbbdd145331f727651d1a4ba5a5b768f7f0d907c50cab"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/static-member-observations-isolated-bounded.json",
+      "length": 185199,
+      "sha256": "929de180dd8d208d04d61751d79c6d0d66b9a6bf42fcca0bcd7f31cf88aadb0c"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/python.3.12.10.nupkg",
+      "length": 14515433,
+      "sha256": "0eb85c2dfccccf1b17352de4c397f69194035b7d37149eacc16f1147d93de3b8"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-supply-binding-20261031-01/candidate-verification-lock.json",
+      "length": 421355,
+      "sha256": "312a94fef93bb2be2b6fe9f34e40782fd863ce6437faad4eaf515458f59a691b"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-supply-binding-20261031-01/source-binding.json",
+      "length": 2853,
+      "sha256": "df1dd55ae1f57fcd7b68a0442d170760875b8deaa31eb9d54c8d6fc29d7c0e50"
+    },
+    {
+      "path": ".orchestration/handoffs/REVIEW-03-isolated-bounded-result-20261031-01.md",
+      "length": 6868,
+      "sha256": "ccc2054e1c93910306e3a04211afbe309e8b53bae6edbc408838a10aa97b7726"
+    },
+    {
+      "path": ".orchestration/handoffs/REVIEW-03-native-supply-binding-20261031-01.md",
+      "length": 9595,
+      "sha256": "90c3327e55497f2ef9c68988fefc0da7f7e71baeeb746f57197004248d2918f9"
+    },
+    {
+      "path": "desktop/bootstrap/b_host_win.cc",
+      "length": 119472,
+      "sha256": "23a5b843799bb42bf3241c68f28b27f3adffab3dea8fcad55ee5251014080fc7"
+    },
+    {
+      "path": "desktop/bootstrap/build_bootstrap.py",
+      "length": 66170,
+      "sha256": "93a48038a34955834ab461ab1610720724a8737f442383f3dfed4def8fff8fe8"
+    },
+    {
+      "path": "desktop/bootstrap/trust-policy.json",
+      "length": 457,
+      "sha256": "511f76c8b7b3dbe605791589e0c1662f6724c3b4df421479778d0fb1fd2b1bdf"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/run-minimal-abi.ps1",
+      "length": 24462,
+      "sha256": "94b18251e8fc33fe4f368e0713a4470f3c592fba5ff169420edcfed264895195"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/minimal-abi-plan.json",
+      "length": 8513,
+      "sha256": "0a647bf59376af42848f767b67c7b5930904ca93f6d671cbc3f8afdb52cfca08"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/minimal-abi-submission.json",
+      "length": 6812,
+      "sha256": "0f0f98605bb8927122a12ce7774dec7ec9ad9ce937eadb681572114d80961789"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/minimal-abi-preparation.md",
+      "length": 14155,
+      "sha256": "103f0173c9d06f8904ede5efe149dbc7743db80914113af6e63b4efb04c72100"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/minimal-abi-execution-1-result.json",
+      "length": 3784,
+      "sha256": "8103138c2edb27e1c981e758fdbc5bbaadbd7d4749d60155077026be836f2bc8"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/compile-link-14-51-execution-1/intent.json",
+      "length": 292,
+      "sha256": "6e39c15da4607698314671cbe13261fe8b20286e6adeb76b9c9f9161cb22687d"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/compile-link-14-51-execution-1/stop.json",
+      "length": 215,
+      "sha256": "08cf75ce873fcbf566d254dcb00d2caa00bc87e6fde14698ee56b43207757abd"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/minimal-abi-diagnostic-plan.json",
+      "length": 13910,
+      "sha256": "043c0dc5ebbb1cdf0101ef7966994db7f90997690fb7e96436892cde5bf38b3d"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/minimal-abi-diagnostic-submission.json",
+      "length": 7002,
+      "sha256": "186286624e46f403b547834ba004f4a581db9fb0a7111295e49cb74c1a9cd901"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/minimal-abi-execution-2-result.json",
+      "length": 4733,
+      "sha256": "68835be6d539863e7faa81cd75f5ab302c40ba53b397e683ea672f275989d176"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/compile-link-14-51-execution-2/intent.json",
+      "length": 292,
+      "sha256": "3e8d9995e08a2287a125c79706c12e8aafd7325c18c43ea1d296b349889fc9f2"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/compile-link-14-51-execution-2/stop.json",
+      "length": 745,
+      "sha256": "cf3560842a6eccc62de2f5006fdd16e74b7f69c3db320b25a26ad53a64112933"
+    }
+  ],
+  "execution": {
+    "authorized": false,
+    "original_cycle": "2_OF_2_CONSUMED_ATTEMPT3_FORBIDDEN",
+    "entry_guards": "Both new ps1 files unconditionally throw before function definitions or I/O",
+    "invocation_candidate": null,
+    "new_plan_or_output_or_cycle": null,
+    "historical_skeleton": "Unreachable retained diagnostic-plan/output2/attempt2 markers are historical source context,not reusable authorization. No executable command is submitted.",
+    "future_execution_possibility": "NOT_ESTABLISHED_BY_SOURCE_PREPARATION"
+  },
+  "change_delta": [
+    "Exactly six fixed distinct release roles derive paths from existing validated roots. Only RELEASE_SDK_UCRT at selected SDKroot/Lib/10.0.26100.0/ucrt/x64/libucrt.lib has expected_length=fixed_cap=43370172.",
+    "This is a real bounded9815740-byte relaxation of the previous33554432 cap for one exact role+canonical path;basename,CLI,env,caller Max cannot widen policy.",
+    "GENERAL and other five release roles retain33554432 fixed cap;explicit requested Max can only restrict,including8388608. Capture33554432 and all five tree bounds unchanged.",
+    "Cached Hold-File resolves current role/exactpath policy and checks stored role/path/fixedcap/expected, current handle Length, expectedlength, current smaller cap, retained earlier cap and length drift before returning.",
+    "Stream/hash/unique row ownership is reused;no second qaLocks.Add on cachehit. Fresh row Add remains once after validation+Digest.",
+    "Digest ComputeHash(Stream),P2 lexical gate,F1 process/capture/cleanup/lifetime and HoldTree/ConfirmStability source blocks remain exact;no incrementalhash or resource ledger/framework."
+  ],
+  "identity": {
+    "ucrt_length": 43370172,
+    "sha256": "UNKNOWN_NOT_COMPUTED",
+    "length_equality": "SIZE_POLICY_ONLY_NOT_BYTE_IDENTITY",
+    "hash_and_held_named_stability": "RETAINED_SOURCE_NO_RUNTIME_VERIFICATION",
+    "host_requery": 0
+  },
+  "case_source": {
+    "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/minimal-abi-size-policy-cases.ps1",
+    "status": "PREPARED_NOT_RUN",
+    "covers": [
+      "exactrole/path expected=43370172 accepts;0/expected-1/expected+1 reject",
+      "samebasename otherpath,correctpathGENERAL,other/unknown release role reject",
+      "other5libs32MiB/default32MiB/explicit8MiB,callerMax expansion rejected",
+      "cached smallercap/role/expected/currentlength mismatch;GENERAL-to-special/special-to-GENERAL rejected",
+      "cached ownership/hash/one-unique-entry reused;earlier smallercap never expanded"
+    ],
+    "synthetic": "Numeric metadata/mockLength only;no43MB allocation or target host file",
+    "fresh_io_scope": "Fresh File.Open/Digest/initial registration integration not exercised;fresh Add line remains in guarded source,cache unique reuse has prepared assertions.",
+    "p2_scope": "Case lexical SafePath stub is not reparse/filesystem qualification;unexpected target GetItem throws before lookup"
+  },
+  "resource_arithmetic": {
+    "contract": "PARTIAL_UNIQUE_INPUT_AND_HASH_READ_BOUNDS_FROM_FIXED_SOURCE_GRAPH;NOT_TOTAL_EXECUTION_IO_OR_RUNTIME_LEDGER",
+    "release_libraries": {
+      "distinct": 6,
+      "cap_formula": "5*33554432+43370172",
+      "unique_cap": 211142332,
+      "prior_unique_cap": 201326592,
+      "increase": 9815740,
+      "hashes_at_most": 9,
+      "hash_formula": "initial1 + four stability calls * held/named2",
+      "hash_read_cap": 1900280988,
+      "prior_hash_read_cap": 1811939328,
+      "hash_read_increase": 88341660
+    },
+    "trees": {
+      "count": 5,
+      "scope": "toolbin+4include trees,each separate1GiB",
+      "each_cap": 1073741824,
+      "sum_of_caps": 5368709120,
+      "initial_and_four_stability_hashes": 9,
+      "not_global_one_GiB": true
+    },
+    "fixed_workspace": {
+      "basis": "Frozen diagnostic-plan19 file pins,not a newly admitted runtime plan",
+      "pin_count": 19,
+      "known_length_sum": 15432973,
+      "registered": "Before host preflight;one unique digest then4held/name checks",
+      "max_hashes": 9,
+      "hash_read_arithmetic": 138896757,
+      "new_source_preparation": "These new source/case/metadata artifacts do not become execution inputs or create a new grant."
+    },
+    "plan_file": {
+      "existing_cap": 1048576,
+      "registered": "First input hold;before four stability checks",
+      "max_hashes": 9,
+      "hash_read_cap": 9437184
+    },
+    "state_files": {
+      "maximum": 4,
+      "each_cap": 8388608,
+      "unique_cap": 33554432,
+      "registered": "Before first stability",
+      "max_hashes": 9,
+      "hash_read_cap": 301989888
+    },
+    "staged": {
+      "headers": 214,
+      "headers_bytes": 1287556,
+      "import_lib_bytes": 380202,
+      "unique_bytes": 1667758,
+      "each_existing_cap": 8388608,
+      "registered": "After each verified write+close and before first stability",
+      "max_hashes": 9,
+      "hash_read_arithmetic": 15009822
+    },
+    "obj": {
+      "cap": 33554432,
+      "registered": "After second stability",
+      "max_hashes": 5,
+      "hash_read_cap": 167772160
+    },
+    "exe": {
+      "cap": 33554432,
+      "registered": "After third stability",
+      "max_hashes": 3,
+      "hash_read_cap": 100663296
+    },
+    "cache": "cl/link already-held tree entries and header re-requests do not add unique registration/digest again;strict current policy still applied",
+    "excluded": "JSON rereads/ZIP read+write/staticPE reader/raw captures/child compiler+link/OS I/O,blocked syscalls,serialization and caller activity. No hard memory/IO/time guarantee.",
+    "time": "Existing5minute work observation is soft;ComputeHash(Stream) and OS calls can block;F1 uncertain lifetime still retains same caller without artificial cleanup success."
+  },
+  "static_validation": {
+    "command": "$qaRoot='C:/Dev/qa-visual-automation'; $qaOwn=Join-Path $qaRoot '.orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01'; $qaRel='.orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/'; $qaNewNames=@('minimal-abi-size-policy-source.ps1','minimal-abi-size-policy-cases.ps1'); $qaParse=@(); $qaPins=@(); foreach($qaName in $qaNewNames){$qaFile=Join-Path $qaOwn $qaName;$qaTokens=$null;$qaErrors=$null;[void][Management.Automation.Language.Parser]::ParseFile($qaFile,[ref]$qaTokens,[ref]$qaErrors);$qaText=[IO.File]::ReadAllText($qaFile);$qaParse+=[ordered]@{file=$qaName;error_count=$qaErrors.Count;errors=@($qaErrors|ForEach-Object{$_.Message});entry_guard_present=$qaText.StartsWith(\"throw '\")};$qaPins+=[ordered]@{path=$qaRel+$qaName;length=(Get-Item -LiteralPath $qaFile).Length;sha256=(Get-FileHash -LiteralPath $qaFile).Hash.ToLowerInvariant()}}; $qaOld=[IO.File]::ReadAllText((Join-Path $qaOwn 'run-minimal-abi-diagnostic.ps1')); $qaNew=[IO.File]::ReadAllText((Join-Path $qaOwn 'minimal-abi-size-policy-source.ps1')); $qaBlocks=@(foreach($qaMarkers in @(@('function Local-ToolRoot(','function Safe-Path(','function Safe-Path('),@('function Digest(','function Hold-File(','function Release-LibraryRoles('),@('function Hold-Tree(','function Capture-Phase(','function Capture-Phase('),@('function Capture-Phase(','$qaExit=1','$qaExit=1'))){$qaA=$qaOld.IndexOf($qaMarkers[0]);$qaB=$qaNew.IndexOf($qaMarkers[0]);$qaBefore=$qaOld.Substring($qaA,$qaOld.IndexOf($qaMarkers[1],$qaA)-$qaA);$qaAfter=$qaNew.Substring($qaB,$qaNew.IndexOf($qaMarkers[2],$qaB)-$qaB);[ordered]@{block=$qaMarkers[0];unchanged=($qaBefore -ceq $qaAfter)}}); $qaOldTail=$qaOld.Substring($qaOld.LastIndexOf('}finally{'));$qaNewTail=$qaNew.Substring($qaNew.LastIndexOf('}finally{'));$qaBlocks+=[ordered]@{block='main final lifetime/cleanup';unchanged=($qaOldTail -ceq $qaNewTail)}; $qaBase=Get-Content -LiteralPath (Join-Path $qaOwn 'minimal-abi-diagnostic-plan.json') -Raw|ConvertFrom-Json; $qaFrozenExpected=@($qaBase.pins)+@([pscustomobject]@{path=$qaRel+'minimal-abi-diagnostic-plan.json';length=13910;sha256='043c0dc5ebbb1cdf0101ef7966994db7f90997690fb7e96436892cde5bf38b3d'},[pscustomobject]@{path=$qaRel+'minimal-abi-diagnostic-submission.json';length=7002;sha256='186286624e46f403b547834ba004f4a581db9fb0a7111295e49cb74c1a9cd901'},[pscustomobject]@{path=$qaRel+'minimal-abi-execution-2-result.json';length=4733;sha256='68835be6d539863e7faa81cd75f5ab302c40ba53b397e683ea672f275989d176'},[pscustomobject]@{path=$qaRel+'compile-link-14-51-execution-2/intent.json';length=292;sha256='3e8d9995e08a2287a125c79706c12e8aafd7325c18c43ea1d296b349889fc9f2'},[pscustomobject]@{path=$qaRel+'compile-link-14-51-execution-2/stop.json';length=745;sha256='cf3560842a6eccc62de2f5006fdd16e74b7f69c3db320b25a26ad53a64112933'}); $qaBad=@();foreach($qaPin in $qaFrozenExpected){$qaFile=Join-Path $qaRoot $qaPin.path;if((Get-Item -LiteralPath $qaFile).Length -ne $qaPin.length -or (Get-FileHash -LiteralPath $qaFile).Hash.ToLowerInvariant() -cne $qaPin.sha256){$qaBad+=$qaPin.path}}; [ordered]@{purpose='SIZE_POLICY_SOURCE_ONLY_PARSE_PIN_DELTA';invocations=1;parse=$qaParse;new_pins=$qaPins;frozen_count=$qaFrozenExpected.Count;frozen_mismatches=$qaBad;protected_blocks=$qaBlocks;frozen_evidence=$qaFrozenExpected;project_function_test_runner_host_execution=$false}|ConvertTo-Json -Depth 8 -Compress; if(@($qaParse|Where-Object{$_.error_count -ne 0 -or -not $_.entry_guard_present}).Count -or $qaBad.Count -or @($qaBlocks|Where-Object{-not $_.unchanged}).Count){exit 1}",
+    "tool_chunk": "d6ccd3",
+    "caller_exit": 0,
+    "command_invocations": 1,
+    "parse": [
+      {
+        "file": "minimal-abi-size-policy-source.ps1",
+        "error_count": 0,
+        "errors": [],
+        "entry_guard_present": true
+      },
+      {
+        "file": "minimal-abi-size-policy-cases.ps1",
+        "error_count": 0,
+        "errors": [],
+        "entry_guard_present": true
+      }
+    ],
+    "protected_blocks": [
+      {
+        "block": "function Local-ToolRoot(",
+        "unchanged": true
+      },
+      {
+        "block": "function Digest(",
+        "unchanged": true
+      },
+      {
+        "block": "function Hold-Tree(",
+        "unchanged": true
+      },
+      {
+        "block": "function Capture-Phase(",
+        "unchanged": true
+      },
+      {
+        "block": "main final lifetime/cleanup",
+        "unchanged": true
+      }
+    ],
+    "frozen_count": 24,
+    "frozen_mismatches": [],
+    "scope": "ParseFile/static pin/delta only;new function/test source not executed"
+  },
+  "support": {
+    "subagent": "Lorentz",
+    "requested": "gpt-6.1-sol/medium",
+    "actual": "unverified",
+    "scope": "Disjoint saved-source registration/hash-count arithmetic only;no source edits/projectfunction/test/host execution;completed and closed;not08 review"
+  },
+  "not_run": [
+    "All new functions/cases/runner entry",
+    "host/preflight/staging/compiler/link/staticPE/native behavior",
+    "fresh open/hash/cache/stability behavior",
+    "any attempt3 or future execution"
+  ],
+  "residual": [
+    "08 implementation delta review only",
+    "Prepared cases still require separate exact test activation;no testPASS claimed",
+    "New execution authority/possibility has not been established;oldcycle remains exhausted",
+    "Two historical failures and both result records remain unchanged;attempt1 culprit not retroactively assigned",
+    "No product/sharedboard/TU/checker/installedhost/security/install/delete/commit/push modifications"
+  ]
+}

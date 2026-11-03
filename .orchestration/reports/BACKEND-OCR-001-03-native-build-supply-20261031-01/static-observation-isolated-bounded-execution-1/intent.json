@@ -1,0 +1,20 @@
+{
+  "plan_sha256": "62c5f540bbbb42869a8f4704936701f637c22accaef29a3bdd19dad3ffb003a6",
+  "wrapper": {
+    "pid": 45172,
+    "start_utc": "2026-10-31T10:30:22.9619834Z",
+    "invocation": "c495891b-61a4-4193-ac81-a9ccc27aecfc"
+  },
+  "executable": "C:/Dev/qa-visual-automation/.venv/Scripts/python.exe",
+  "argv": [
+    "-I",
+    "-S",
+    "-B",
+    "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-native-build-supply-20261031-01\\observe-package-isolated-bounded.py"
+  ],
+  "child_wait_ms": 60000,
+  "common_drain_ms": 10000,
+  "termination_confirm_ms": 5000,
+  "attempt": 1,
+  "maximum_attempts": 1
+}

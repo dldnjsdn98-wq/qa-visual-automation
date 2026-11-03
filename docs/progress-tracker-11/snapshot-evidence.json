@@ -1,0 +1,92 @@
+{
+  "snapshotContentCutoffKst": "2026-10-30T08:24:00+09:00",
+  "measurementTimeUtc": "2026-10-29T23:29:38.8544116Z",
+  "semantics": "Named public input measurements after content read; not atomic repository snapshot, no live runtime/probe, mutable PM inputs may change later. PM direct coordination confirms review dispatch only, not completion.",
+  "sourceInputs": [
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\AGENTS.md",
+      "bytes": 26260,
+      "sha256": "d3e029a6eb589fd91cdf8e90f0e87471d6bd1f7c69e741b640f1e201072d0e73",
+      "lastWriteTimeUtc": "2026-10-29T23:21:15.7113259Z"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\.orchestration\\TASKS.yaml",
+      "bytes": 874024,
+      "sha256": "3712dc340f4c3b0278774f4a71cf63a5a0783c91e8e764348909fd64e7c4b821",
+      "lastWriteTimeUtc": "2026-10-29T23:27:41.5787763Z"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\.orchestration\\PROJECT_STATE.yaml",
+      "bytes": 755322,
+      "sha256": "ac1c51a9dc371f5de702ed2975c060e2002ed349aad91951d4102bd4fe679d96",
+      "lastWriteTimeUtc": "2026-10-29T23:27:41.5491023Z"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\.orchestration\\ACCEPTANCE.yaml",
+      "bytes": 641991,
+      "sha256": "c32a7ecf79073809e9bc73bee65d0849fac32be0ec7712120442269f79b0360b",
+      "lastWriteTimeUtc": "2026-10-29T23:27:41.6026246Z"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\PM-q0-management-preparation-20261005-01\\record.json",
+      "bytes": 524819,
+      "sha256": "c5dd342ca69dac8ce7cfa8e81238063e7e6d4aa3042c418f1bca87a2707028cf",
+      "lastWriteTimeUtc": "2026-10-29T23:27:28.5000775Z"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\PM-first-execution-route-20261009-01\\api-ready-architect-delta-resume-20261030-01.patch.json",
+      "bytes": 1463,
+      "sha256": "2f78e9b9c6d6c955a0574cc080e953ac21698225f7c8584c37177eb703eba10e",
+      "lastWriteTimeUtc": "2026-10-29T23:17:40.5030643Z"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\PM-first-execution-route-20261009-01\\api-ready-architect-stale-cell-context-20261030-01.patch.json",
+      "bytes": 1193,
+      "sha256": "1b12589887811f6c8177f64590973867f5afd6ef61408e10915c21f28c444286",
+      "lastWriteTimeUtc": "2026-10-29T23:19:03.3617194Z"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\REVIEW-OCR-001-08-api-ready-observation-20261025-r2.md",
+      "bytes": 14274,
+      "sha256": "eb306ec770f74d977951b73ec05e44cbe68a49baea0ed4acd5cd92c638882913",
+      "lastWriteTimeUtc": "2026-10-25T14:43:16.3280580Z"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\.orchestration\\handoffs\\REVIEW-OCR-001-08-api-ready-actual-01-20261024-01.md",
+      "bytes": 6347,
+      "sha256": "a87514d576a7fdce80ae3fff066f2a32f7dac365b2d62a01a4d86a7e3b0a3279",
+      "lastWriteTimeUtc": "2026-10-23T15:39:29.7024469Z"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\.orchestration\\handoffs\\ARCH-OCR-001-02-prototype-next-slice-20261023-01.md",
+      "bytes": 5649,
+      "sha256": "aebb7ebf5fd46faa888504dda39aa68af02ab1959f92c28ae9b95c86199b7236",
+      "lastWriteTimeUtc": "2026-10-23T14:35:27.3544821Z"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\ARCH-OCR-001-02-api-ready-binding-closure-delta-20261025-01.md",
+      "bytes": 10523,
+      "sha256": "81a38df820f8b4c38e82daa8df8f497abd8aa58feb339a86f7d57baf66a35472",
+      "lastWriteTimeUtc": "2026-10-29T23:20:00.6246016Z"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\.orchestration\\handoffs\\ARCH-OCR-001-02-api-ready-binding-closure-delta-20261025-01.md",
+      "bytes": 4237,
+      "sha256": "664ca3572a97c47e22b93a283a7cefb96309c0f5ae808d6168f7eacdeb286c03",
+      "lastWriteTimeUtc": "2026-10-29T23:20:00.6316071Z"
+    }
+  ],
+  "facts": {
+    "phase1": "ACCEPTED",
+    "phase2": "ACCEPTED",
+    "phase3": "IN_PROGRESS",
+    "actual01Readiness": "FAIL",
+    "actual01DbClosure": "UNKNOWN",
+    "actual02": "NOT_AUTHORIZED",
+    "r2": "ACCEPTED_SOURCE_RECORDED_FAKE_ONLY",
+    "architectDelta": "READY_FOR_REVIEW_DESIGN_ONLY",
+    "reviewDispatch": "PM_DIRECT_MESSAGE_DELIVERED_NOT_COMPLETED",
+    "requestedModel": "gpt-6.1-sol/high",
+    "actualModel": "unverified"
+  }
+}

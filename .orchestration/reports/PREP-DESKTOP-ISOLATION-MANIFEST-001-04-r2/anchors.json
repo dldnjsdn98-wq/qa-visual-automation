@@ -1,0 +1,338 @@
+{
+  "status": "NOT_MATERIALIZED",
+  "finding": "R08-ISOLATION-PREP-003",
+  "oldRoot": "C:/Dev/qa-visual-automation/.orchestration/reports/PREP-DESKTOP-ISOLATION-MANIFEST-001-04",
+  "newRoot": "C:/Dev/qa-visual-automation/.orchestration/reports/PREP-DESKTOP-ISOLATION-MANIFEST-001-04-r2",
+  "anchors": [
+    {
+      "file": "model.mjs",
+      "label": "new generated category helper",
+      "before": "No generated-prefix helper in old model; existing budgetPath preserved.",
+      "after": "\n// R2 finding003: declared prefixes are known; generated file enumeration remains UNKNOWN.\nexport const GENERATED_PREFIXES=Object.freeze({\n  GENERATED_OUTPUT:'.next', EXPORT_OUTPUT:'out', CACHE:'.proof-cache',\n  TEMP:'.proof-temp', JOURNAL:'.proof-journal', LOG:'.proof-log'\n});\nexport function certifyGeneratedCategories(root,categories) {\n  rootArgument(root);\n  const declarations=categories.filter(c=>Object.hasOwn(GENERATED_PREFIXES,c.category));\n  requireThat(declarations.length===6&&new Set(declarations.map(c=>c.category)).size===6,'GENERATED_EXACT_SIX');\n  for(const category of declarations){\n    requireThat(Object.hasOwn(category,'prefix')&&Object.hasOwn(category,'maxAdditionalSuffixUtf16'),'GENERATED_REQUIRED_FIELDS');\n    budgetPath(root,category.prefix); // Absolute UTF-16 and D-relative depth admission before exact-map comparison.\n    requireThat(category.prefix===GENERATED_PREFIXES[category.category],'GENERATED_EXACT_PREFIX');\n    const allowance=category.maxAdditionalSuffixUtf16;\n    requireThat(Number.isSafeInteger(allowance)&&allowance>=0&&allowance<=CAPS.path,'GENERATED_ALLOWANCE_SAFE_NONNEGATIVE');\n    requireThat(allowance===CAPS.path-root.length-category.prefix.length-2,'GENERATED_EXACT_RESIDUAL');\n    requireThat(category.certificate==='UNKNOWN_NOT_ENUMERATED','GENERATED_ENUMERATION_STAYS_UNKNOWN');\n  }\n  return declarations;\n}\nexport function generatedDeclarations(root) {\n  const categories=Object.entries(GENERATED_PREFIXES).map(([category,prefix])=>({category,prefix,\n    maxAdditionalSuffixUtf16:CAPS.path-root.length-prefix.length-2,certificate:'UNKNOWN_NOT_ENUMERATED',\n    policy:'Future exact generated-file whitelist and immutable-namespace separation required; no prefix grants arbitrary reads/writes'}));\n  certifyGeneratedCategories(root,categories);return categories;\n}\n"
+    },
+    {
+      "file": "generate.mjs",
+      "label": "import helper",
+      "before": "certifyUIDeltas,registerNamespace",
+      "after": "certifyUIDeltas,generatedDeclarations,registerNamespace"
+    },
+    {
+      "file": "generate.mjs",
+      "label": "new output binding",
+      "before": "check(process.argv.length===6 && process.argv[2]==='--root' && process.argv[4]==='--ui-sha256','CLI_ARGUMENTS');",
+      "after": "check(process.argv.length===8 && process.argv[2]==='--root' && process.argv[4]==='--ui-sha256' && process.argv[6]==='--output-root','CLI_ARGUMENTS');\ncheck(own.replaceAll('\\\\','/')==='C:/Dev/qa-visual-automation/.orchestration/reports/PREP-DESKTOP-ISOLATION-MANIFEST-001-04-r2' && process.argv[7]===own.replaceAll('\\\\','/'),'R2_OUTPUT_ROOT_BINDING');"
+    },
+    {
+      "file": "generate.mjs",
+      "label": "exact generated map and budget admission",
+      "before": "...[['GENERATED_OUTPUT','.next'],['EXPORT_OUTPUT','out'],['CACHE','.proof-cache'],['TEMP','.proof-temp'],['JOURNAL','.proof-journal'],['LOG','.proof-log']].map(([category,prefix])=>({category,prefix,maxAdditionalSuffixUtf16:CAPS.path-root.length-prefix.length-2,certificate:'UNKNOWN_NOT_ENUMERATED',policy:'Future exact generated-file whitelist and immutable-namespace separation required; no prefix grants arbitrary reads/writes'}))",
+      "after": "...generatedDeclarations(root)"
+    },
+    {
+      "file": "schema.json",
+      "label": "category schema oneOf",
+      "before": {
+        "type": "object",
+        "required": [
+          "category",
+          "policy",
+          "certificate"
+        ],
+        "properties": {
+          "category": {
+            "enum": [
+              "PHYSICAL_PAYLOAD",
+              "ALIAS_ENTRY",
+              "ALIAS_INGRESS_PAYLOAD",
+              "UI_CONFIG_INPUT",
+              "GENERATED_OUTPUT",
+              "EXPORT_OUTPUT",
+              "CACHE",
+              "TEMP",
+              "JOURNAL",
+              "LOG",
+              "NATIVE_PAYLOAD"
+            ]
+          },
+          "policy": {
+            "type": "string"
+          },
+          "certificate": {
+            "enum": [
+              "DECLARATIVE_SAVED_FILE_PATHS_ONLY",
+              "DECLARATIVE_UNADOPTED",
+              "DECLARATIVE_KNOWN_SUFFIXES_ONLY",
+              "BOUNDED_CURRENT_TEXT_METADATA_ONLY",
+              "UNKNOWN_NOT_ENUMERATED",
+              "UNKNOWN_NATIVE_ABI_LOADER_AND_HOST_EXCEPTIONS"
+            ]
+          }
+        }
+      },
+      "after": {
+        "oneOf": [
+          {
+            "type": "object",
+            "required": [
+              "category",
+              "policy",
+              "certificate"
+            ],
+            "properties": {
+              "category": {
+                "enum": [
+                  "PHYSICAL_PAYLOAD",
+                  "ALIAS_ENTRY",
+                  "ALIAS_INGRESS_PAYLOAD",
+                  "UI_CONFIG_INPUT",
+                  "NATIVE_PAYLOAD"
+                ]
+              },
+              "policy": {
+                "type": "string"
+              },
+              "certificate": {
+                "enum": [
+                  "DECLARATIVE_SAVED_FILE_PATHS_ONLY",
+                  "DECLARATIVE_UNADOPTED",
+                  "DECLARATIVE_KNOWN_SUFFIXES_ONLY",
+                  "BOUNDED_CURRENT_TEXT_METADATA_ONLY",
+                  "UNKNOWN_NOT_ENUMERATED",
+                  "UNKNOWN_NATIVE_ABI_LOADER_AND_HOST_EXCEPTIONS"
+                ]
+              }
+            }
+          },
+          {
+            "type": "object",
+            "required": [
+              "category",
+              "policy",
+              "certificate",
+              "prefix",
+              "maxAdditionalSuffixUtf16"
+            ],
+            "properties": {
+              "category": {
+                "const": "GENERATED_OUTPUT"
+              },
+              "policy": {
+                "type": "string"
+              },
+              "certificate": {
+                "const": "UNKNOWN_NOT_ENUMERATED"
+              },
+              "prefix": {
+                "type": "string",
+                "const": ".next",
+                "maxLength": 5
+              },
+              "maxAdditionalSuffixUtf16": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 158,
+                "const": 153
+              }
+            }
+          },
+          {
+            "type": "object",
+            "required": [
+              "category",
+              "policy",
+              "certificate",
+              "prefix",
+              "maxAdditionalSuffixUtf16"
+            ],
+            "properties": {
+              "category": {
+                "const": "EXPORT_OUTPUT"
+              },
+              "policy": {
+                "type": "string"
+              },
+              "certificate": {
+                "const": "UNKNOWN_NOT_ENUMERATED"
+              },
+              "prefix": {
+                "type": "string",
+                "const": "out",
+                "maxLength": 3
+              },
+              "maxAdditionalSuffixUtf16": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 158,
+                "const": 155
+              }
+            }
+          },
+          {
+            "type": "object",
+            "required": [
+              "category",
+              "policy",
+              "certificate",
+              "prefix",
+              "maxAdditionalSuffixUtf16"
+            ],
+            "properties": {
+              "category": {
+                "const": "CACHE"
+              },
+              "policy": {
+                "type": "string"
+              },
+              "certificate": {
+                "const": "UNKNOWN_NOT_ENUMERATED"
+              },
+              "prefix": {
+                "type": "string",
+                "const": ".proof-cache",
+                "maxLength": 12
+              },
+              "maxAdditionalSuffixUtf16": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 158,
+                "const": 146
+              }
+            }
+          },
+          {
+            "type": "object",
+            "required": [
+              "category",
+              "policy",
+              "certificate",
+              "prefix",
+              "maxAdditionalSuffixUtf16"
+            ],
+            "properties": {
+              "category": {
+                "const": "TEMP"
+              },
+              "policy": {
+                "type": "string"
+              },
+              "certificate": {
+                "const": "UNKNOWN_NOT_ENUMERATED"
+              },
+              "prefix": {
+                "type": "string",
+                "const": ".proof-temp",
+                "maxLength": 11
+              },
+              "maxAdditionalSuffixUtf16": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 158,
+                "const": 147
+              }
+            }
+          },
+          {
+            "type": "object",
+            "required": [
+              "category",
+              "policy",
+              "certificate",
+              "prefix",
+              "maxAdditionalSuffixUtf16"
+            ],
+            "properties": {
+              "category": {
+                "const": "JOURNAL"
+              },
+              "policy": {
+                "type": "string"
+              },
+              "certificate": {
+                "const": "UNKNOWN_NOT_ENUMERATED"
+              },
+              "prefix": {
+                "type": "string",
+                "const": ".proof-journal",
+                "maxLength": 14
+              },
+              "maxAdditionalSuffixUtf16": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 158,
+                "const": 144
+              }
+            }
+          },
+          {
+            "type": "object",
+            "required": [
+              "category",
+              "policy",
+              "certificate",
+              "prefix",
+              "maxAdditionalSuffixUtf16"
+            ],
+            "properties": {
+              "category": {
+                "const": "LOG"
+              },
+              "policy": {
+                "type": "string"
+              },
+              "certificate": {
+                "const": "UNKNOWN_NOT_ENUMERATED"
+              },
+              "prefix": {
+                "type": "string",
+                "const": ".proof-log",
+                "maxLength": 10
+              },
+              "maxAdditionalSuffixUtf16": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 158,
+                "const": 148
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "file": "validate.mjs",
+      "label": "import helper",
+      "before": "certifyUIDeltas,registerNamespace",
+      "after": "certifyUIDeltas,GENERATED_PREFIXES,generatedDeclarations,certifyGeneratedCategories,registerNamespace"
+    },
+    {
+      "file": "validate.mjs",
+      "label": "new output binding",
+      "before": "const start=performance.now(),own=path.dirname(fileURLToPath(import.meta.url));",
+      "after": "const start=performance.now(),own=path.dirname(fileURLToPath(import.meta.url));\ncheck(process.argv.length===4 && process.argv[2]==='--output-root' && own.replaceAll('\\\\','/')==='C:/Dev/qa-visual-automation/.orchestration/reports/PREP-DESKTOP-ISOLATION-MANIFEST-001-04-r2' && process.argv[3]===own.replaceAll('\\\\','/'),'R2_OUTPUT_ROOT_BINDING');"
+    },
+    {
+      "file": "validate.mjs",
+      "label": "execute new schema keywords",
+      "before": " if(s.$ref){check(s.$ref.startsWith('#/$defs/'),'SCHEMA_REF');return shape(value,schema.$defs[s.$ref.slice(8)],label);}",
+      "after": " if(s.$ref){check(s.$ref.startsWith('#/$defs/'),'SCHEMA_REF');return shape(value,schema.$defs[s.$ref.slice(8)],label);}\n if(s.oneOf){let matches=0;for(const branch of s.oneOf){try{shape(value,branch,label);matches++;}catch{}}check(matches===1,'SCHEMA_ONEOF:'+label);}\n if(typeof value==='string'&&'maxLength'in s)check([...value].length<=s.maxLength,'SCHEMA_STRING_MAX:'+label);"
+    },
+    {
+      "file": "validate.mjs",
+      "label": "absolute exact prefix and safe residual",
+      "before": " for(const name of ['GENERATED_OUTPUT','EXPORT_OUTPUT','CACHE','TEMP','JOURNAL','LOG']){const category=c.get(name);relative(category.prefix);check(category.maxAdditionalSuffixUtf16===CAPS.path-v.root.exact.length-category.prefix.length-2&&category.certificate==='UNKNOWN_NOT_ENUMERATED','GENERATED_UNKNOWN_CAP');}",
+      "after": " certifyGeneratedCategories(v.root.exact,v.categories);"
+    },
+    {
+      "file": "validate.mjs",
+      "label": "fresh003 cases",
+      "before": "const result={status:'PASS_STATIC_ONLY'",
+      "after": "\n// Fresh r2 bounded finding003 cases. No generated files or branches are created.\nconst newGeneratedCases=[];\nfor(const declaration of generatedDeclarations(manifest.root.exact)){\n  shape(declaration,schema.properties.categories.items);certifyGeneratedCategories(manifest.root.exact,generatedDeclarations(manifest.root.exact));\n  const record={name:'normal generated prefix '+declaration.category,result:'PASS_NORMAL_DECLARATION',prefix:declaration.prefix,\n    absoluteUtf16:budgetPath(manifest.root.exact,declaration.prefix),allowance:declaration.maxAdditionalSuffixUtf16};\n  cases.push(record);newGeneratedCases.push(record);\n}\nfunction generatedCase(name,mutate,semanticExpected){\n  const categories=structuredClone(manifest.categories);const temp=categories.find(c=>c.category==='TEMP');mutate(temp,categories);\n  const before=cases.length;rejectCase(name+' semantic',()=>certifyGeneratedCategories(manifest.root.exact,categories),semanticExpected);newGeneratedCases.push(cases[before]);\n  const schemaBefore=cases.length;rejectCase(name+' schema',()=>{for(const c of categories)shape(c,schema.properties.categories.items);});newGeneratedCases.push(cases[schemaBefore]);\n}\ngeneratedCase('missing prefix',c=>{delete c.prefix;},'GENERATED_REQUIRED_FIELDS');\ngeneratedCase('missing residual',c=>{delete c.maxAdditionalSuffixUtf16;},'GENERATED_REQUIRED_FIELDS');\ngeneratedCase('drift prefix',c=>{c.prefix='.proof-temp2';c.maxAdditionalSuffixUtf16=CAPS.path-manifest.root.exact.length-c.prefix.length-2;},'GENERATED_EXACT_PREFIX');\ngeneratedCase('review TEMP200 residual -42',c=>{c.prefix='x'.repeat(200);c.maxAdditionalSuffixUtf16=-42;},'PATH_CAP');\ngeneratedCase('deep25 prefix',c=>{c.prefix=Array(25).fill('x').join('/');c.maxAdditionalSuffixUtf16=CAPS.path-manifest.root.exact.length-c.prefix.length-2;},'DEPTH_CAP');\ngeneratedCase('negative residual',c=>{c.maxAdditionalSuffixUtf16=-1;},'GENERATED_ALLOWANCE_SAFE_NONNEGATIVE');\ngeneratedCase('fractional residual',c=>{c.maxAdditionalSuffixUtf16=0.5;},'GENERATED_ALLOWANCE_SAFE_NONNEGATIVE');\ngeneratedCase('string residual',c=>{c.maxAdditionalSuffixUtf16='147';},'GENERATED_ALLOWANCE_SAFE_NONNEGATIVE');\ngeneratedCase('boolean residual',c=>{c.maxAdditionalSuffixUtf16=true;},'GENERATED_ALLOWANCE_SAFE_NONNEGATIVE');\ngeneratedCase('null residual',c=>{c.maxAdditionalSuffixUtf16=null;},'GENERATED_ALLOWANCE_SAFE_NONNEGATIVE');\ngeneratedCase('Infinity residual',c=>{c.maxAdditionalSuffixUtf16=Infinity;},'GENERATED_ALLOWANCE_SAFE_NONNEGATIVE');\ngeneratedCase('NaN residual',c=>{c.maxAdditionalSuffixUtf16=NaN;},'GENERATED_ALLOWANCE_SAFE_NONNEGATIVE');\ngeneratedCase('unsafe integer residual',c=>{c.maxAdditionalSuffixUtf16=Number.MAX_SAFE_INTEGER+1;},'GENERATED_ALLOWANCE_SAFE_NONNEGATIVE');\ngeneratedCase('wrong finite residual formula',c=>{c.maxAdditionalSuffixUtf16=146;},'GENERATED_EXACT_RESIDUAL');\nfor(const [name,mutate] of [\n ['review TEMP200/-42 full manifest',v=>{const c=v.categories.find(c=>c.category==='TEMP');c.prefix='x'.repeat(200);c.maxAdditionalSuffixUtf16=-42;}],\n ['generated category missing full manifest',v=>{v.categories=v.categories.filter(c=>c.category!=='TEMP');}],\n ['generated category duplicate full manifest',v=>{v.categories.find(c=>c.category==='LOG').category='TEMP';}]\n]){const before=cases.length;mutated(name,mutate);newGeneratedCases.push(cases[before]);}\nconst reviewCounterexample={prefixUnits:200,declaredAbsoluteUnits:80+1+200,pathCap:240,residual:240-80-200-2,\n  result:'REJECTED_BY_SCHEMA_AND_SEMANTIC_AND_FULL_MANIFEST',generatedFiles:'NOT_ENUMERATED_UNKNOWN'};\n\nconst result={status:'PASS_STATIC_ONLY'"
+    },
+    {
+      "file": "validate.mjs",
+      "label": "finding003 case ledger",
+      "before": " counts:totals,cases,sourceAndInputPins:",
+      "after": " counts:totals,cases,r2Finding003:{normalCases:6,newCases:newGeneratedCases,reviewCounterexample,findingClosure:\"PENDING_INDEPENDENT_REVIEW\",generatedFileWhitelist:\"UNKNOWN\"},sourceAndInputPins:"
+    }
+  ]
+}

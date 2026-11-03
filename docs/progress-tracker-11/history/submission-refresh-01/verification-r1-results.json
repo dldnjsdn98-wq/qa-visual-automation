@@ -1,0 +1,37 @@
+{
+  "scope": "R1 focused isolated DOM/storage/native-lock-contract doubles only; no browser/native-Web-Locks execution, HTTP, product runtime or DB",
+  "purpose": "PROGRESS-JSON-01 + PROGRESS-STORAGE-01 correction",
+  "attempt": 1,
+  "maximum": 2,
+  "sourceSha256": "cd756f218793446d6df5ce868c840b0437f26bdfaa062b75891c77c7af94046d",
+  "node": "v24.19.0",
+  "time": "2026-10-29T23:44:26.694Z",
+  "checks": [
+    {
+      "name": "PROGRESS-JSON-01: reject non-string statuses atomically; valid string survives filter and MD",
+      "result": "PASS"
+    },
+    {
+      "name": "PROGRESS-STORAGE-01: two prior readers serialize full current-read/write; stale second candidate retains memory",
+      "result": "PASS"
+    },
+    {
+      "name": "PROGRESS-STORAGE-01: external change after success invalidates persistence and enables backup/unload warning",
+      "result": "PASS"
+    },
+    {
+      "name": "PROGRESS-STORAGE-01: unavailable or denied native locks use explicit memory-only fallback without touching stored bytes",
+      "result": "PASS"
+    },
+    {
+      "name": "Changed save path: lock-protected form save/edit works; quota and corrupt storage preserve original data",
+      "result": "PASS"
+    },
+    {
+      "name": "R1 UI/MD scope text and only one lock-protected persistent write site",
+      "result": "PASS"
+    }
+  ],
+  "passed": 6,
+  "failed": 0
+}

@@ -1,0 +1,84 @@
+{
+  "revision": "prototype-precreate-collector-20261009-01",
+  "purpose": "Disabled PRE_CREATE collector fake-only finite orchestration and accepted-guard integration",
+  "attempt": 1,
+  "maximum_attempts": 2,
+  "owner": "OCR-001/05",
+  "owner_shell_pid": 52012,
+  "started_at": "2026-10-09T22:56:33.2476562+09:00",
+  "finished_at": "2026-10-09T22:56:35.1672703+09:00",
+  "cwd": "C:\\Dev\\qa-visual-automation",
+  "requested_model": "gpt-6.1-sol",
+  "requested_reasoning": "high",
+  "actual_model": "unverified",
+  "command": "$env:PYTEST_DISABLE_PLUGIN_AUTOLOAD='1'; & '.\\.venv\\Scripts\\python.exe' -B -m pytest -q -rs -p no:cacheprovider tests/ocr/test_preparation_collector.py --junitxml=.orchestration/reports/OCR-001-05-prototype-precreate-collector-20261009-01/pytest-01.xml",
+  "environment": {
+    "PYTEST_DISABLE_PLUGIN_AUTOLOAD": "1",
+    "pytest_cacheprovider": "disabled",
+    "bytecode": "disabled (-B)"
+  },
+  "inputs": [
+    {
+      "path": "worker/ocr/preparation_collector.py",
+      "bytes": 10828,
+      "sha256": "2d5827037738657c9699491b09d61e2bead910e4e3cbd793aa2cd6b9687195e2",
+      "snapshot": "preparation_collector-attempt01.py"
+    },
+    {
+      "path": "worker/ocr/preparation_guard.py",
+      "bytes": 20910,
+      "sha256": "18bd7a2496a9122dd04e516cdb30dbbe7c2c981262804253949a2931e781a294",
+      "snapshot": "preparation_guard.py"
+    },
+    {
+      "path": "docs/architecture/ocr31210-candidate-preparation-20261009-01.md",
+      "bytes": 30357,
+      "sha256": "3dd2f191eed9288decfee9cf5975afc69bbb9287e998a7d677053ec7f37f1d0f",
+      "snapshot": "contract.md"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 15721,
+      "sha256": "99145b016db5b87c3f37bddd9bda2d8118d57ec0a626b433773bc4b4c38e89be",
+      "snapshot": "AGENTS.md"
+    },
+    {
+      "path": ".orchestration/handoffs/PM-precreate-collector-activation-20261009-01.md",
+      "bytes": 6205,
+      "sha256": "0034c9aa91970e913696199c96d9973ef075204e1545975ebcbe0e81c8c29f0f",
+      "snapshot": "activation.md"
+    },
+    {
+      "path": "docs/prompts/05_ocr_verification.md",
+      "bytes": 2682,
+      "sha256": "564238023e5c7ae3de5c4f1fe76ee107394516d4a58b36540ee3e493ebfe8e17",
+      "snapshot": "role05.md"
+    },
+    {
+      "path": "pyproject.toml",
+      "bytes": 1064,
+      "sha256": "55aff766409ac914d161f7c42ddfda7e8a8f8d80213791af6b23fe595423ce57",
+      "snapshot": "pyproject.toml"
+    },
+    {
+      "path": "worker/ocr/__init__.py",
+      "bytes": 697,
+      "sha256": "4c407a0ab19db1821c7327aed0b206c3d6e36adca896d4fa3af2b844f008ce91",
+      "snapshot": "ocr-init.py"
+    },
+    {
+      "path": "tests/ocr/test_preparation_collector.py",
+      "bytes": 32394,
+      "sha256": "d48ee0fd8b0d0fde1c9f703d8f4f4559d00eafe979b57e583acb51f1475ad61b",
+      "snapshot": "test_preparation_collector.py"
+    }
+  ],
+  "optional_fixture": "NOT_CREATED",
+  "pretest_correction": "Completed support static review caught undocumented suffix requirement: bare synthetic: snapshot/source refs now accepted per prefix agreement. Initial source snapshot retained; tests/literal oracle/accepted guard/contract unchanged. No prior invocation.",
+  "support": "01a120e3-380c-7913-9f70-9941f4ba2fb6 COMPLETED_CLOSED; execution0",
+  "guard_cycle_reopened": false,
+  "live_authority": 0,
+  "status": "PASS",
+  "exit_code": 0,
+  "synchronous_completion": true
+}

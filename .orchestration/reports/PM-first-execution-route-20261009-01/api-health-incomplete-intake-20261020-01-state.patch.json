@@ -1,0 +1,54 @@
+{
+  "operations": [
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_health_preparation",
+        "status"
+      ],
+      "expected": "SOURCE_PURE_RESUME_DISPATCHED",
+      "value": "SOURCE_PREPARED_VALIDATION_INCOMPLETE_REVIEW_DISPATCHED"
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_health_preparation",
+        "review"
+      ],
+      "expected": "WAITING_OWNER_SUBMISSION",
+      "value": "08_SOURCE_AND_TEST_DELTA_SEND_SUCCEEDED_PENDING"
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_health_preparation",
+        "submission_20261020"
+      ],
+      "expected": null,
+      "value": {
+        "cycle": "EXHAUSTED_2_OF_2_NO_AUTOMATIC_RENEWAL",
+        "entry_sha256": "63d1a4d71333280b0f021ba6431d9694703a285d57e0282ef07675bf84bf870d",
+        "manifest_sha256": "64a158516c998440d6afb42c096735c9e021e79429267c2bd6ffddbb78c098ed",
+        "runtime_activated": false,
+        "review_actual_model": "unverified",
+        "report_sha256": "b7acc03ca2f9526448009673d81734db0bcfffe6d5aa5a35c4df1307e625d427",
+        "PM_test_runs": 0,
+        "review_requested_model": "gpt-6.1-sol/high",
+        "PM_four_pins_match": true,
+        "pure_results": [
+          "FAIL_OCCUPIED_PORT_NO_REQUEST",
+          "FAIL_NO_CREDENTIAL_DB_STORAGE_ACTION_TEXT"
+        ],
+        "confirmed_owner_pure_runs": 2,
+        "next": "08 source/test delta review and reasoned validation disposition; PM separate decision; runtime remains closed",
+        "PM_whole_read_pair": true,
+        "handoff_sha256": "85647e6d4c73586c909c866465744bd4a61f6f07f8c0d21cb0e3194785a65177",
+        "review_delivery": "SEND_SUCCEEDED",
+        "final_assertion_correction": "NOT_RUN"
+      }
+    }
+  ]
+}

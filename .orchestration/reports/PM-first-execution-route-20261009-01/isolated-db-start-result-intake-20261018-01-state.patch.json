@@ -1,0 +1,87 @@
+{
+  "operations": [
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "isolated_db_config",
+        "creation_start",
+        "status"
+      ],
+      "expected": "SOURCE_REVIEW_ADOPTED_EXACT_EXECUTION_ACTIVATED",
+      "value": "EXECUTED_SUCCESS_OBSERVED_PENDING_INDEPENDENT_RESULT_REVIEW"
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "isolated_db_config",
+        "creation_start",
+        "actual_creation_runs"
+      ],
+      "expected": 0,
+      "value": 1
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "isolated_db_config",
+        "creation_start",
+        "execution_activated"
+      ],
+      "expected": true,
+      "value": false
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "isolated_db_config",
+        "creation_start",
+        "activation",
+        "owner_status"
+      ],
+      "expected": "inProgress_RUNTIME_RESULT_PENDING",
+      "value": "EXECUTION_COMPLETED_CLAIM_CONSUMED_NO_REDISPATCH"
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "isolated_db_config",
+        "creation_start",
+        "actual_result"
+      ],
+      "expected": null,
+      "value": {
+        "status": "STARTED_SELECT1_AND_HOST_TCP_CONFIRMED",
+        "report": ".orchestration/reports/BACKEND-OCR-001-03-isolated-db-start-execution-20261018-01.md",
+        "report_sha256": "27fd76050a388f4dbd1abb68ba750c16f93de9aebcef5f8583217397e041eec1",
+        "receipt_sha256": "2f4fc6e3437ea53404a8b47bcee00bb2776bcb673fcc83aae476e9aaf52e2784",
+        "manifest_sha256": "fab5c2fe93415532cf656ad2c21905c8bf405aa7f33cfa96aff717b54bb9e439",
+        "PM_tool_output_directly_read": "exec-433c3d7d-d396-42fb-9adf-b63f24e58dbd",
+        "tool_exit": 0,
+        "printed_exit": 0,
+        "persisted_wrapper_exit": "NO_FIELD",
+        "native_attempts": 18,
+        "mutation_attempts": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "host_tcp_attempts": 1,
+        "health_second": "SKIPPED_ALREADY_READY",
+        "backend_host_authenticated": "NOT_TESTED",
+        "independent_result_review": "08_SEND_SUCCEEDED_PENDING",
+        "requested_review_model": "gpt-6.1-sol/high",
+        "actual_review_model": "unverified",
+        "stdout_anomaly": "Nonsecret System.Threading.Tasks.VoidTaskResult preceding JSON",
+        "resources": "LEFT_RUNNING_PRESERVED",
+        "secret_content_read_by_PM": false,
+        "PM_adopted": false
+      }
+    }
+  ]
+}

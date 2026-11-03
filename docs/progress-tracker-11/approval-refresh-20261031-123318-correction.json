@@ -1,0 +1,18 @@
+{
+  "correction": "Initial liveboard WAIT_USER and subsequently captured board conflated;stored board21:33:38 already scopeDONE/fixedsourceRUNNING. Corrected only descriptions/activity,not history or cutoff.",
+  "originalEvidence": "docs/progress-tracker-11/approval-refresh-20261031-123318-evidence.json",
+  "cutoff": "2026-10-31T12:34:19.031Z",
+  "validation": "validateInput PASS;baseline10 bindingPASS;no tests/browser/publish",
+  "draft": [
+    {
+      "path": "docs/progress-tracker-11/tracker-input.json",
+      "bytes": 37586,
+      "sha256": "19f70a9d48a7a3f164f61ce03386b5db19667abaecf33cfa803a86497b158a55"
+    },
+    {
+      "path": "docs/progress-tracker-11/tracker-template.html",
+      "bytes": 78010,
+      "sha256": "fd3c85fcaa3c670eb950b5b54cd50d4cff3476b7ab95d6204228010e9297a1c1"
+    }
+  ]
+}

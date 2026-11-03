@@ -1,0 +1,130 @@
+{
+  "schema_version": 1,
+  "task": "BACKEND-OCR-001",
+  "status": "PURE_COFF_35_CASES_PASSED_AWAIT_INDEPENDENT08_RESULT_REVIEW",
+  "requested_model": "gpt-6.1-sol/high",
+  "actual_model": "unverified",
+  "actual_invocation": {
+    "executable": "C:/Users/dldnj/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/powershell/pwsh.exe",
+    "executable_length": 301368,
+    "executable_sha256": "362a356ce7f0940ec74f73a8fc2c990a2cc24a38a11c90bbd8eca947110ad139",
+    "argv_prefix": [
+      "-NoProfile",
+      "-NonInteractive",
+      "-Command"
+    ],
+    "last_argument": "Exact5350UTF8byte script_argument from pinnedcoff-pure-fixture-packet.json;ProcessStartInfo.ArgumentList singleargument,no shell interpolation",
+    "script_sha256": "b23a0a818e8f32610fabdfdbf3452cc59b4fadef4e3c2760da130dc1befad720",
+    "full_exact_argv_evidence": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/coff-pure-execution-1/coff-pure-intent.json",
+    "cwd": "C:/Dev/qa-visual-automation",
+    "child_environment": "Freshpacketdeclaredallowlist only;no parent mutations/inheritedsecretlogging"
+  },
+  "actual_caller": {
+    "tool_chunk": "f52181",
+    "exit_code": 0,
+    "wall_time_seconds": 0.9807182,
+    "completed_inline": true,
+    "process_session_id": null,
+    "pending_tool_promise": false,
+    "wrapper_pid": 30700,
+    "wrapper_start_utc": "2026-11-01T12:11:41.313536Z"
+  },
+  "child": {
+    "pid": 43664,
+    "start_utc": "2026-11-01T12:11:41.7787173Z",
+    "retained_handle": "858",
+    "exit_code": 0,
+    "owned_exit": true,
+    "copy_flush_dispose_completed": true,
+    "termination_requests": 0,
+    "unknown_entered": false,
+    "descendant_quiescence": "NOT_GLOBALLY_OBSERVED"
+  },
+  "observed": {
+    "cases_planned": 35,
+    "cases_attempted": 35,
+    "cases_passed": 35,
+    "scoped_results": 4,
+    "exact_expected_rejections": 31,
+    "readonly_memory_streams_finally_disposed": 35,
+    "fixture_bytes_processed": 3973,
+    "unexpected_failures": 0,
+    "reported_regression": {
+      "case": "F6_nested_other_option_value_regression",
+      "actual_failure": "COFF_DIAGNOSTIC_SENTINEL_DIRECTIVE",
+      "passed": true,
+      "old_observer_reexecuted": false
+    },
+    "case_limit_acceptance": "No retry/second invocation;first sufficientPASS closes this purecycle"
+  },
+  "control_pins": {
+    "fixture": "54001ec332e55f698c9c9162997038c9f1240c1c8d708ed90a3ccab0cb85bbae",
+    "correction": "1da43dd31b8c69fde50141c9334af918d7145c826a2c81a6cd6b378d79c172c0",
+    "basis": "90289f5a5ecf1450a531df679af9cebd918010c81b6ae06f1b23713917aa0bd0",
+    "observer": "72411cdff3e3a4067a785eed28af0aa4a76d79d9c4ded02df55bd5137058defb",
+    "matrix": "b757c6a7856693b200072a54a515a02d39ed0f41089407cb8da3451df09bb72d",
+    "capture_model": "83aca8f181741470cc393a32e5a9a56b49ab2d889d699b99ef7b437606cd2d57"
+  },
+  "parent_custody": {
+    "fixed_files_pre_verified_and_held": 5,
+    "share_mode": "Read only,no write/delete sharing",
+    "known_owned_conflict": false,
+    "capture_absent_before_start": true,
+    "all_input_and_output_parent_nonreparse_checks": true,
+    "post_fixed_pin_mismatches": [],
+    "held_stream_length_and_named_hash_checked": true,
+    "parent_handles_closed": [
+      "fixture",
+      "fix",
+      "basis",
+      "pwsh",
+      "capture"
+    ],
+    "source_edits": 0,
+    "embedded_observer_matrix_script_verified_pre_and_files_unchanged_post": true
+  },
+  "evidence_directory": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/coff-pure-execution-1",
+  "artifacts": [
+    {
+      "name": "cases-result.json",
+      "length": 18881,
+      "sha256": "45fbe76ac307d16aa1aa3fe4e0ed0891b252d96a991a7d2ced3ec84255f2cec8",
+      "scope": "All35exact caseIDs,length/SHA/expectedactualresultorfailure/dispose andpassed fields"
+    },
+    {
+      "name": "coff-pure-stdout.bin",
+      "length": 1871,
+      "sha256": "d340bf5c9bb11d911cc30a97976af41ae7b208c329bef8226936ce2ea7abab00"
+    },
+    {
+      "name": "coff-pure-stderr.bin",
+      "length": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "coff-pure-terminal.json",
+      "length": 517,
+      "sha256": "d2a45749f49e2385c35750155f6f975a02f567b7e1085b5e4eeee2d5bf094b4e"
+    },
+    {
+      "name": "post-check.json",
+      "length": 467,
+      "sha256": "894e147d084ce327d07e0983703c9ee297336d06d760a47b34d9a3124784df1c"
+    }
+  ],
+  "unexercised": [
+    "GenericStream partialRead/earlyEOF andCOFF_TRUNCATED_HEADER/TABLE/DIRECTIVE branches",
+    "Null/unreadable/nonseekable Stream guard",
+    "Actual>32MiB inputlength guard",
+    "RealOBJ/COFF/compiler/link/sentinel-linkenforcement",
+    "FullMSVClinkergrammar/completeCOFF/OSnative/product qualification"
+  ],
+  "not_run": [
+    "Compiler or current3180SDK/header/library admission",
+    "Generation/pytest reruns",
+    "ActualOBJ/EXE/DLL/RC/link/importlibrary work",
+    "Install/DB/ACL/key/account/delete/push/deploy"
+  ],
+  "preserved": "Originalstage2/observer history unchanged;native2of2+extra1 exhausted;pureone consumed;notcompilegrant;installationUNKNOWN/providerUNKNOWN/productionUNCONFIGURED/namespaceHOLD.",
+  "next_owner": "PM routes08 independent actualpure35result review;any furtherpreparation/currentinput/compile needs separateexactdecision"
+}

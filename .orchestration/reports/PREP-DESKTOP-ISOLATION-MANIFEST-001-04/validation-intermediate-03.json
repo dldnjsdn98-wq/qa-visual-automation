@@ -1,0 +1,203 @@
+{
+  "status": "PASS_STATIC_ONLY",
+  "manifestSha256": "305f08e125cdc5c34b7867ed9f3309713bb37c4cc1f75ff0b1c184cbebbd5f33",
+  "schemaSha256": "f67115a434563a15325fcab757ccc0f933658df7ded5c89c84a288e52810ac76",
+  "counts": {
+    "physical": 121,
+    "contexts": 121,
+    "aliases": 172,
+    "contextAliases": 160,
+    "importerAliases": 12,
+    "files": 14099,
+    "bytes": 417985270,
+    "uiFiles": 21,
+    "uiBytes": 237842,
+    "positiveBindings": 160,
+    "graphNegatives": 83,
+    "snapshotObservedAbsences": 56,
+    "snapshotUnknowns": 1,
+    "namespaceObjects": 15956,
+    "ingressKnownFilePaths": 17185
+  },
+  "cases": [
+    {
+      "name": "uuid placeholder",
+      "expected": "UUID36_V4",
+      "actual": "UUID36_V4",
+      "result": "PASS_REJECTED_IN_MEMORY"
+    },
+    {
+      "name": "component escape",
+      "expected": "COMPONENT_CONTAINMENT",
+      "actual": "COMPONENT_CONTAINMENT",
+      "result": "PASS_REJECTED_IN_MEMORY"
+    },
+    {
+      "name": "ADS",
+      "expected": "ADS_OR_INVALID_COMPONENT",
+      "actual": "ADS_OR_INVALID_COMPONENT",
+      "result": "PASS_REJECTED_IN_MEMORY"
+    },
+    {
+      "name": "reserved extension",
+      "expected": "RESERVED_COMPONENT",
+      "actual": "RESERVED_COMPONENT",
+      "result": "PASS_REJECTED_IN_MEMORY"
+    },
+    {
+      "name": "superscript device",
+      "expected": "RESERVED_COMPONENT",
+      "actual": "RESERVED_COMPONENT",
+      "result": "PASS_REJECTED_IN_MEMORY"
+    },
+    {
+      "name": "trailing dot",
+      "expected": "TRAILING_DOT_SPACE",
+      "actual": "TRAILING_DOT_SPACE",
+      "result": "PASS_REJECTED_IN_MEMORY"
+    },
+    {
+      "name": "unpaired surrogate",
+      "expected": "PATH_STRING_OR_SURROGATE",
+      "actual": "PATH_STRING_OR_SURROGATE",
+      "result": "PASS_REJECTED_IN_MEMORY"
+    },
+    {
+      "name": "nonASCII Windows-case unknown",
+      "expected": "NON_ASCII_WINDOWS_CASE_UNQUALIFIED",
+      "actual": "NON_ASCII_WINDOWS_CASE_UNQUALIFIED",
+      "result": "PASS_REJECTED_IN_MEMORY"
+    },
+    {
+      "name": "package prefix lookalike",
+      "expected": "STRICT_COMPONENT_PREFIX",
+      "actual": "STRICT_COMPONENT_PREFIX",
+      "result": "PASS_REJECTED_IN_MEMORY"
+    },
+    {
+      "name": "case collision",
+      "expected": "CASE_OR_OBJECT_COLLISION",
+      "actual": "CASE_OR_OBJECT_COLLISION",
+      "result": "PASS_REJECTED_IN_MEMORY"
+    },
+    {
+      "name": "file ancestor collision",
+      "expected": "CASE_OR_OBJECT_COLLISION",
+      "actual": "CASE_OR_OBJECT_COLLISION",
+      "result": "PASS_REJECTED_IN_MEMORY"
+    },
+    {
+      "name": "alias descendant physical write",
+      "expected": "CASE_OR_OBJECT_COLLISION",
+      "actual": "CASE_OR_OBJECT_COLLISION",
+      "result": "PASS_REJECTED_IN_MEMORY"
+    },
+    {
+      "name": "unknown virtual context",
+      "expected": "UNBOUND_CONTEXT",
+      "actual": "UNBOUND_CONTEXT",
+      "result": "PASS_REJECTED_IN_MEMORY"
+    },
+    {
+      "name": "unaccounted importer is UNKNOWN",
+      "expected": "UNACCOUNTED_IMPORTER_NAMESPACE",
+      "actual": "UNACCOUNTED_IMPORTER_NAMESPACE",
+      "result": "PASS_REJECTED_IN_MEMORY"
+    },
+    {
+      "name": "absolute ingress cap",
+      "expected": "PATH_CAP",
+      "actual": "PATH_CAP",
+      "result": "PASS_REJECTED_IN_MEMORY"
+    },
+    {
+      "name": "JSON duplicate key",
+      "expected": "JSON_DUPLICATE_KEY",
+      "actual": "JSON_DUPLICATE_KEY",
+      "result": "PASS_REJECTED_IN_MEMORY"
+    },
+    {
+      "name": "forged execution GO",
+      "expected": "REJECT",
+      "actual": "SCHEMA_CONST:$.executionGo",
+      "result": "PASS_REJECTED_IN_MEMORY"
+    },
+    {
+      "name": "wrong same-byte source identity",
+      "expected": "REJECT",
+      "actual": "SOURCE_PER_FILE_BASELINE",
+      "result": "PASS_REJECTED_IN_MEMORY"
+    },
+    {
+      "name": "normalized source nlink2",
+      "expected": "REJECT",
+      "actual": "SOURCE_PER_FILE_BASELINE",
+      "result": "PASS_REJECTED_IN_MEMORY"
+    },
+    {
+      "name": "missing alias is not absence",
+      "expected": "REJECT",
+      "actual": "SCHEMA_ARRAY_MIN:$.aliases",
+      "result": "PASS_REJECTED_IN_MEMORY"
+    },
+    {
+      "name": "alias wrong provider",
+      "expected": "REJECT",
+      "actual": "ALIAS_EXACT_PROVENANCE",
+      "result": "PASS_REJECTED_IN_MEMORY"
+    },
+    {
+      "name": "unknown skip promoted to absence",
+      "expected": "REJECT",
+      "actual": "UNKNOWN_RECLASSIFICATION",
+      "result": "PASS_REJECTED_IN_MEMORY"
+    },
+    {
+      "name": "wrong summary",
+      "expected": "REJECT",
+      "actual": "SUMMARY:bytes",
+      "result": "PASS_REJECTED_IN_MEMORY"
+    },
+    {
+      "name": "source case ambiguity despite compact IDs",
+      "expected": "SOURCE_CASE_AMBIGUITY",
+      "actual": "SOURCE_CASE_AMBIGUITY",
+      "result": "PASS_REJECTED_IN_MEMORY"
+    },
+    {
+      "name": "duplicate positive binding drops another edge",
+      "expected": "CHECK_EDGE_BIJECTION",
+      "actual": "CHECK_EDGE_BIJECTION",
+      "result": "PASS_REJECTED_IN_MEMORY"
+    },
+    {
+      "name": "consumer changed with original slot",
+      "expected": "CONSUMER_FIRST_CANDIDATE",
+      "actual": "CONSUMER_FIRST_CANDIDATE",
+      "result": "PASS_REJECTED_IN_MEMORY"
+    },
+    {
+      "name": "false target is not observed null negative",
+      "expected": "POSITIVE_EXACT_SHAPE",
+      "actual": "POSITIVE_EXACT_SHAPE",
+      "result": "PASS_REJECTED_IN_MEMORY"
+    },
+    {
+      "name": "nonboolean skip cannot disappear from partition",
+      "expected": "SKIP_EXACT_PARTITION",
+      "actual": "SKIP_EXACT_PARTITION",
+      "result": "PASS_REJECTED_IN_MEMORY"
+    },
+    {
+      "name": "synthetic shared context multiple package roots",
+      "result": "PASS_SYNTHETIC_ONLY_NOT_SAVED_OBSERVATION"
+    }
+  ],
+  "sourceAndInputPins": "PRESERVED_SAVED_BYTES_ONLY",
+  "schemaValidation": "Built-in-only interpreter of the schema keywords used here; no external validator or package imported",
+  "runtime": "NOT_RUN",
+  "materialization": "NOT_RUN",
+  "independentReview": "PENDING",
+  "executionGo": false,
+  "elapsedMs": 2229
+}

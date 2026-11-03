@@ -1,0 +1,25 @@
+{
+  "operations": [
+    {
+      "value": {
+        "manifest_sha256": "5d5a30fe4cb911da9841d4bc80501c583bb64f272b597ef54f58066ac8480343",
+        "turn": "01a18fcb-8e15-7ef2-915a-85875984846c",
+        "path": ".orchestration/handoffs/BACKEND-OCR-001-03-desktop-closed-startup-source-20261031-01.md",
+        "pytest": "NOT_RUN",
+        "sha256": "711fdd52a92f498b6cf4ef57d237c001652e6d0be3a3fb274fc649b88b447a21",
+        "actual": "unverified",
+        "native": "NOT_RUN",
+        "syntax": "SOURCE_PARSE_OK exit0",
+        "start_observed": true,
+        "fresh_body": "HELD_S1",
+        "status": "REVIEW_RUNNING",
+        "requested_model": "gpt-6.1-sol/xhigh"
+      },
+      "expected": null,
+      "keys": [
+        "desktop_B_boundary_preparation_20261031",
+        "producer_current14_review"
+      ]
+    }
+  ]
+}

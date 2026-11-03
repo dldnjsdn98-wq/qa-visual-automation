@@ -1,0 +1,100 @@
+{
+  "operations": [
+    {
+      "value": {
+        "source_scope": "DONE_ACCEPTED",
+        "UI_validation": "HISTORICAL43PASS_ACCEPTED_NOT_RERUN",
+        "PM_receipt": "$EVENT_RECEIPT_PIN",
+        "future_phases": "DEPENDENCIES_UNMET",
+        "recommendation": "SELECT_SEPARATE_CPYTHON31210_OCR_CANDIDATE_PREPARATION",
+        "runtime_tasks": "PREREQUISITES_UNMET",
+        "handoff": {
+          "bytes": 5386,
+          "path": ".orchestration/handoffs/PM-prototype-next-work-audit-20261009-01.md",
+          "sha256": "8790f80a2f07af15ebdd131f4bfdb1c059e703aefe879a297ca7b27827efd2b2"
+        },
+        "role_activations": 0,
+        "status": "COMPLETE_NO_EVIDENCE_BACKED_READY_DELTA_FOUND"
+      },
+      "keys": [
+        "prototype_first_cut_20261009",
+        "next_work_audit"
+      ]
+    },
+    {
+      "value": "OCR_CANDIDATE_PREPARATION_DIRECTION_PENDING",
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "next_user_choice",
+        "status"
+      ]
+    },
+    {
+      "value": {
+        "user_answer": "PENDING",
+        "handoff": {
+          "bytes": 5386,
+          "path": ".orchestration/handoffs/PM-prototype-next-work-audit-20261009-01.md",
+          "sha256": "8790f80a2f07af15ebdd131f4bfdb1c059e703aefe879a297ca7b27827efd2b2"
+        },
+        "status": "SEND_SUCCEEDED_TO_COORDINATOR",
+        "install_or_probe_authorized": false,
+        "deduplicate_same_question": true
+      },
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "next_user_choice",
+        "ocr_choice_delivery"
+      ]
+    },
+    {
+      "value": "WAITING_OCR_DIRECTION_CHOICE_NO_ROLE_RESTART",
+      "keys": [
+        "prototype_first_cut_20261009",
+        "user_action_wait",
+        "status"
+      ]
+    },
+    {
+      "value": "PAUSE_REQUEST_SENT_TO_COORDINATOR_APPLICATION_UNVERIFIED",
+      "keys": [
+        "prototype_first_cut_20261009",
+        "user_action_wait",
+        "automation_pause_actual"
+      ]
+    },
+    {
+      "value": "No ready evidence-backed source delta found after current state audit. Await one OCR31210 separate candidate preparation direction choice;no install/native/modelread/DB/Docker query permission. Do not repeat completed work.",
+      "keys": [
+        "prototype_first_cut_20261009",
+        "next"
+      ]
+    },
+    {
+      "value": "PROTOTYPE_OCR_CANDIDATE_DIRECTION_PENDING",
+      "keys": [
+        "project_state_updates",
+        "current_milestone"
+      ]
+    }
+  ],
+  "name": "prototype-next-work-audit-and-choice",
+  "checks": [
+    {
+      "bytes": 5386,
+      "path": ".orchestration/handoffs/PM-prototype-next-work-audit-20261009-01.md",
+      "sha256": "8790f80a2f07af15ebdd131f4bfdb1c059e703aefe879a297ca7b27827efd2b2"
+    }
+  ],
+  "receipt": {
+    "tests_run": 0,
+    "live_queries": 0,
+    "status": "PASS_SAVED_STATE_AUDIT_AND_NEXT_CHOICE_DELIVERED",
+    "recipient_execution": "UNVERIFIED",
+    "delivery": "SEND_SUCCEEDED",
+    "new_role_activations": 0,
+    "recipient": "01a0d49d-f040-7e93-954c-25fcebdae0a8"
+  }
+}

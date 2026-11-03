@@ -1,0 +1,82 @@
+{
+  "operations": [
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "isolated_db_config",
+        "schema_admission",
+        "status"
+      ],
+      "expected": "EXECUTED_SCOPED_OBSERVATION_PENDING_INDEPENDENT_RESULT_REVIEW",
+      "value": "ACCEPTED_ACTUAL_SCHEMA_OBSERVATION_PM_ADOPTED"
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "isolated_db_config",
+        "schema_admission",
+        "actual_result",
+        "independent_review"
+      ],
+      "expected": "08_SEND_SUCCEEDED_PENDING",
+      "value": "ACCEPTED_ACTUAL_SCHEMA_OBSERVATION_ONLY"
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "isolated_db_config",
+        "schema_admission",
+        "actual_result",
+        "PM_adopted"
+      ],
+      "expected": false,
+      "value": true
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "isolated_db_config",
+        "schema_admission",
+        "actual_result",
+        "adoption"
+      ],
+      "expected": null,
+      "value": {
+        "handoff": ".orchestration/handoffs/PM-schema-observation-adoption-apply-preparation-20261018-01.md",
+        "review_report_sha256": "78af49b5874be488bee2a5c949a4c57929f7e8019a6c85224a0d662501c5ab73",
+        "review_handoff_sha256": "de5cbeb043cc8882035019c7c9d5ee0da979f4ac1d4a1a87fb8f4839932ec85a",
+        "PM_whole_read": true,
+        "PM_pins_match": 52,
+        "DDL_authorized": false
+      }
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "isolated_db_config",
+        "schema_apply"
+      ],
+      "expected": null,
+      "value": {
+        "task": "BACKEND-OCR-001",
+        "status": "READY_SOURCE_PURE_PREPARATION",
+        "owner": "03",
+        "handoff": ".orchestration/handoffs/PM-schema-observation-adoption-apply-preparation-20261018-01.md",
+        "difficulty": "high",
+        "requested_model": "gpt-6.1-sol",
+        "requested_reasoning": "high",
+        "actual_model": "unverified",
+        "reason": "DDL transaction, unknown commit, target/secret and graph verification risks",
+        "execution_activated": false,
+        "actual_runs": 0,
+        "delivery": "NOT_YET_SENT",
+        "review": "WAIT_OWNER_SUBMISSION"
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "status": "SUCCESS",
+  "operationAt": "2026-11-02T12:49:48.193Z",
+  "cutoffAt": "2026-11-02T12:46:42.977Z",
+  "savedBoardUpdatedAt": "2026-11-01T22:32:49.6849843+09:00",
+  "command": "node docs/progress-tracker-11/publish-tracker.cjs",
+  "attempts": 1,
+  "exitCode": 0,
+  "sessionId": null,
+  "rawToolChunk": "6053b2",
+  "closure": "exec_command completed exit0;no ongoing session",
+  "publicationRevision": 27,
+  "contentRevision": 30,
+  "pendingApprovals": 0,
+  "eventCount": 35,
+  "files": [
+    {
+      "path": "docs/progress-tracker-11/index.html",
+      "bytes": 120389,
+      "sha256": "df1f7eb7118a8cd3f48a47ab1285b15ddf7ee13aab5729fbe743f3dfaf504012"
+    },
+    {
+      "path": "docs/progress-tracker-11/tracker-state.json",
+      "bytes": 50850,
+      "sha256": "c2863f00f460464d878587cfc7de6c34f2ac6c9b22b2977a2a41008ee87daed5"
+    },
+    {
+      "path": "docs/progress-tracker-11/tracker-input.json",
+      "bytes": 50564,
+      "sha256": "e581273a6e7deb1405902faee503ef20c8f816ad41a368790309f5540d85f1ac"
+    },
+    {
+      "path": "docs/progress-tracker-11/tracker-template.html",
+      "bytes": 78024,
+      "sha256": "5431d9f9e0a017f90eb06833e715f0c23fcc338c8be23a90cf62bf5e726d07e1"
+    },
+    {
+      "path": "docs/progress-tracker-11/tracker-publication-20261102124948193.json",
+      "bytes": 771,
+      "sha256": "96935c0a8c4b36a2a55c22dd79cb6c8a94ef82012e4cb6890acd7fc1c0f8c2c0"
+    }
+  ],
+  "verification": "publicationBinding/canonical contentInput/receipt hashes/revision/events/06/10 PASS",
+  "limits": "tests/browser/native/remote NOT_RUN for this publication;product compile remains unconfirmed as frozen;later recovery not inserted;no catchup;denominators unchanged"
+}

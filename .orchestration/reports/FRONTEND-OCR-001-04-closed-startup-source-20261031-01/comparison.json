@@ -1,0 +1,98 @@
+[
+  {
+    "path": "AGENTS.md",
+    "identical": true
+  },
+  {
+    "path": ".codex/config.toml",
+    "identical": true
+  },
+  {
+    "path": ".orchestration/handoffs/PM-desktop-closed-startup-source-20261031-01.md",
+    "identical": true
+  },
+  {
+    "path": ".orchestration/handoffs/ARCH-OCR-001-02-desktop-B-boundary-20261031-01.md",
+    "identical": true
+  },
+  {
+    "path": ".orchestration/handoffs/ARCH-OCR-001-02-desktop-B-lifetime-correction-20261031-01.md",
+    "identical": true
+  },
+  {
+    "path": ".orchestration/handoffs/REVIEW-desktop-B-lifetime-correction-20261031-01.md",
+    "identical": true
+  },
+  {
+    "path": "frontend/package.json",
+    "identical": true
+  },
+  {
+    "path": "frontend/package-lock.json",
+    "identical": true
+  },
+  {
+    "path": "frontend/tsconfig.json",
+    "identical": true
+  },
+  {
+    "path": "frontend/vitest.config.mts",
+    "identical": true
+  },
+  {
+    "path": "frontend/components/catalog.tsx",
+    "identical": true
+  },
+  {
+    "path": "frontend/components/strings.tsx",
+    "identical": true
+  },
+  {
+    "path": "frontend/lib/desktop-ipc-preflight.ts",
+    "identical": true
+  },
+  {
+    "path": "frontend/lib/desktop-control-error.ts",
+    "identical": true
+  },
+  {
+    "path": "frontend/scripts/trace-vitest-net-use.cjs",
+    "identical": true
+  },
+  {
+    "path": "desktop/package.json",
+    "identical": true
+  },
+  {
+    "path": "desktop/package-lock.json",
+    "identical": true
+  },
+  {
+    "path": "desktop/tsconfig.json",
+    "identical": true
+  },
+  {
+    "path": "desktop/scripts/build.mjs",
+    "identical": true
+  },
+  {
+    "path": "desktop/main/index.ts",
+    "identical": true
+  },
+  {
+    "path": "desktop/main/control-request-boundary.ts",
+    "identical": true
+  },
+  {
+    "path": "desktop/preload/index.ts",
+    "identical": true
+  },
+  {
+    "path": "desktop/preload/control-request-bridge.ts",
+    "identical": true
+  },
+  {
+    "path": "frontend/tests/desktop-sender-binding.test.ts",
+    "identical": true
+  }
+]

@@ -1,0 +1,281 @@
+// @exec: {"max_output_tokens": 20000}
+// NOT_RUN. Complete future functions.exec source. PM must use these pinned bytes.
+// The external store is populated only after exact implementation review + PM
+// one-attempt activation/pin verification. This PREP does not populate it.
+const ID = "HYPERV-READINESS-001/r3/one";
+const PAYLOAD_SHA256 = "165d01e64a931ae874ee4892aeda2cc7ac1343075a07b83846364f5c40e87670";
+const POLICY_SHA256 = "f25122df0d90d03a76c9d64d7df216f8b90de048ea954738ce062864308da0a4";
+const INVOCATION = {
+  cmd: "& 'C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\PREP-HYPERV-READINESS-001-03\\readiness.ps1'",
+  workdir: "C:\\Dev\\qa-visual-automation", login: false, tty: true,
+  yield_time_ms: 10000, max_output_tokens: 2000
+};
+const EVIDENCE_CAP = 983040;
+const SUMMARY_CAP = 65536;
+const TOTAL_CAP = 1048576;
+const METADATA_RESERVE = 32768;
+const RESERVED_KEY = "HYPERV_R3_ONE_ATTEMPT_RESERVED";
+const admission = load("HYPERV_R3_APPROVED_ADMISSION");
+const record = {
+  schema_version: 3, task_id: "HYPERV-READINESS-001", purpose: "INFORMATION_ONLY",
+  attempt_id: ID, overall: "NOT_ESTABLISHED", transport_status: "NOT_EXECUTABLE",
+  cancel_status: "NOT_REQUESTED", exit_code: null, session_id: null, no_session: false,
+  input_attempted: false, input_response_ok: false,
+  pins: {payload_sha256: PAYLOAD_SHA256, policy_sha256: POLICY_SHA256},
+  routing: {orchestration: "functions.exec", launch: "tools.exec_command", input: "tools.write_stdin", invocation: INVOCATION},
+  admission: {policy_eligible: true, implementation_reviewed: false, pm_one_attempt_activated: false, runtime_support: "UNVERIFIED"},
+  counts: {controller: {launch: 0, input: 0, poll: 0}, payload: {R1: null, R2: null, R3: null}},
+  reads: Object.fromEntries(["R1", "R2", "R3"].map(step => [step, {execution: "UNKNOWN", outcome: "UNKNOWN", value: null, reason: "NO_USABLE_RECORD", error_id: null, error_category: null, error_code: null, provenance: "E"}])),
+  timing: {controller_relative_target_ms: 30000, controller_elapsed_ms: null, overshoot_ms: null, payload_p0_ticks: null, payload_last_ticks: null, payload_deadline_ticks: null, payload_local_elapsed_ticks: null, payload_tick_encoding: "DECIMAL_INT64_STRING_OR_NULL", origin_mapping: "UNKNOWN", payload_clock: "UTC_WALL_TICKS_NOT_MONOTONIC"},
+  domains: Object.fromEntries(["launcher", "controller", "runtime", "loader", "local_providers", "kernel_com_rpc"].map(name => [name, {handles: null, memory: null, peak: null, status: "UNKNOWN"}])),
+  provider_stop: "UNKNOWN", full_domain_stop: "UNKNOWN", input_caused_exit: "UNKNOWN",
+  events: [], transport_samples: [], primary_error: null,
+  evidence: {completeness: "EVIDENCE_INCOMPLETE", truncated: false, omitted: false, omitted_bytes: null, upstream_total_bytes: null, upstream_capture: "UNKNOWN", metadata_reserve_bytes: METADATA_RESERVE, report_handoff_summary_cap_bytes: SUMMARY_CAP}
+};
+function event(actor, name, detail = null) {
+  if (record.events.length >= 64) {
+    loss = true; record.evidence.omitted = true;
+    record.evidence.completeness = "EVIDENCE_INCOMPLETE";
+    if (record.overall !== "ERROR") record.overall = "NOT_ESTABLISHED";
+    return;
+  }
+  record.events.push({actor, name, detail});
+}
+function utf8Bytes(s) {
+  let size = 0;
+  for (let i = 0; i < s.length; i++) {
+    const unit = s.charCodeAt(i);
+    if (unit < 128) size++;
+    else if (unit < 2048) size += 2;
+    else if (unit >= 0xd800 && unit <= 0xdbff && i + 1 < s.length && s.charCodeAt(i + 1) >= 0xdc00 && s.charCodeAt(i + 1) <= 0xdfff) { size += 4; i++; }
+    else size += 3;
+  }
+  return size;
+}
+function incomplete(reason) {
+  record.evidence.completeness = "EVIDENCE_INCOMPLETE";
+  if (record.overall !== "ERROR") record.overall = "NOT_ESTABLISHED";
+  event("E", reason);
+}
+function error(reason, original) {
+  if (record.primary_error === null) record.primary_error = {source: "C", reason, selected_message: String(original).slice(0, 256), message_complete: String(original).length <= 256};
+  record.overall = "ERROR";
+  incomplete(reason);
+}
+const rows = new Map();
+const labels = new Set(["schema_version", "attempt_id", "purpose", "local_origin_ticks", "local_last_ticks", "local_elapsed_ticks", "local_deadline_ticks", "overall", "result", "local_stop_reason", "primary_error_id", "primary_error_category", "primary_error_code", "primary_error_id_clipped", "primary_error_category_clipped", "primary_error_code_clipped", "primary_error_id_omitted", "primary_error_category_omitted", "primary_error_code_omitted"]);
+for (const step of ["R1", "R2", "R3"]) for (const suffix of ["admission", "intent_count", "entry", "execution", "count", "outcome", "reason", "dispatch_failure", "Name", "Status", "class_name", "namespace", "cardinality", "error_id", "error_category", "error_code", "error_id_clipped", "error_category_clipped", "error_code_clipped", "error_id_omitted", "error_category_omitted", "error_code_omitted"]) labels.add(step + "_" + suffix);
+let payloadRows = 0;
+let loss = false;
+function parseReturnedOutput(output, originalTokens) {
+  if (typeof output !== "string") { loss = true; incomplete("MISSING_RETURNED_TEXT"); return; }
+  if (typeof originalTokens === "number" && originalTokens > 2000 || output.includes("Warning: truncated output")) { loss = true; incomplete("TOOL_TRUNCATION"); }
+  // Raw is retained separately. Only transport terminal control bytes are
+  // removed from this application-record view; no hidden native facts inferred.
+  const view = output.replace(/\x1b\][^\x07]*(?:\x07|\x1b\\)/g, "").replace(/\x1b\[[0-?]*[ -\/]*[@-~]/g, "");
+  for (const line of view.split(/\r?\n/)) {
+    if (!line) continue;
+    const match = /^([A-Za-z0-9_]{1,64})=(.*)$/.exec(line);
+    if (!match || !labels.has(match[1])) { loss = true; incomplete("UNEXPECTED_RETURNED_ROW"); continue; }
+    payloadRows++;
+    if (payloadRows > 64 || rows.has(match[1])) { loss = true; incomplete("ROW_BUDGET_OR_DUPLICATE"); continue; }
+    try {
+      const value = JSON.parse(match[2]);
+      if (typeof value !== "string" || value.length > 256 || /[^\x00-\x7f]/.test(match[2])) throw new Error("SCALAR_RULE");
+      rows.set(match[1], value);
+      if (match[1] === "overall" && value === "ERROR" || match[1].endsWith("_outcome") && value === "ERROR") {
+        record.overall = "ERROR";
+        if (record.primary_error === null) record.primary_error = {source: "E", reason: "OBSERVED_PAYLOAD_ERROR", step: match[1].split("_")[0], selected_id: null, category: null, code: null};
+      }
+      if (record.primary_error !== null && record.primary_error.source === "E") {
+        const first = record.primary_error.step;
+        if (match[1] === first + "_error_id" || match[1] === "primary_error_id") record.primary_error.selected_id = value;
+        if (match[1] === first + "_error_category" || match[1] === "primary_error_category") record.primary_error.category = value;
+        if (match[1] === first + "_error_code" || match[1] === "primary_error_code") record.primary_error.code = value;
+      }
+      if (match[1].endsWith("_clipped") || match[1].endsWith("_omitted")) { loss = true; incomplete("SELECTED_ERROR_PREFIX_OR_OMISSION"); }
+    } catch (_) { loss = true; incomplete("INVALID_SCALAR_ROW"); }
+  }
+}
+function capture(response, source) {
+  function numeric(key, integer, positive) {
+    const value = response[key];
+    if (value === null || value === undefined) return null;
+    if (typeof value === "number" && Number.isFinite(value) && (!integer || Number.isSafeInteger(value)) && (!positive || value > 0)) return value;
+    loss = true; incomplete("INVALID_TOOL_METADATA"); return null;
+  }
+  let chunk = response.chunk_id ?? null;
+  if (chunk !== null && (typeof chunk !== "string" || chunk.length > 256)) { chunk = typeof chunk === "string" ? chunk.slice(0, 256) : null; loss = true; incomplete("CLIPPED_OR_INVALID_CHUNK_ID"); }
+  const sample = {source, chunk_id: chunk, exit_code: numeric("exit_code", true, false), session_id: numeric("session_id", true, true), wall_time_seconds: numeric("wall_time_seconds", false, false), original_token_count: numeric("original_token_count", true, false), output: typeof response.output === "string" ? response.output : null};
+  record.transport_samples.push(sample);
+  parseReturnedOutput(sample.output, sample.original_token_count);
+  const overflow = utf8Bytes(JSON.stringify(record)) > EVIDENCE_CAP - METADATA_RESERVE;
+  if (overflow) { loss = true; incomplete("RECEIVER_OVERFLOW"); }
+  return overflow;
+}
+function toolResponseFailed(response) {
+  return response === null || typeof response !== "object" || Array.isArray(response) || response.isError === true || (Object.prototype.hasOwnProperty.call(response, "error") && response.error !== null && response.error !== undefined);
+}
+function toolErrorDetail(response) {
+  if (response && (typeof response.error === "string" || typeof response.error === "number")) return String(response.error);
+  return "INVALID_OR_EXPLICIT_ERROR_TOOL_RESPONSE";
+}
+function project() {
+  const bound = rows.get("schema_version") === "3" && rows.get("attempt_id") === ID && rows.get("purpose") === "INFORMATION_ONLY";
+  if (!bound) { loss = true; incomplete("MISSING_BOUND_HEADER"); }
+  function tick(label, allowZero = false) {
+    if (!bound || !rows.has(label)) return null;
+    const value = rows.get(label);
+    if (/^(0|[1-9][0-9]{0,18})$/.test(value) && (allowZero || value !== "0") && (value.length < 19 || value <= "9223372036854775807")) return value;
+    loss = true; incomplete("INVALID_TICK_RECORD"); return null;
+  }
+  record.timing.payload_p0_ticks = tick("local_origin_ticks");
+  record.timing.payload_last_ticks = tick("local_last_ticks");
+  record.timing.payload_local_elapsed_ticks = tick("local_elapsed_ticks", true);
+  record.timing.payload_deadline_ticks = tick("local_deadline_ticks");
+  for (const step of ["R1", "R2", "R3"]) {
+    if (!bound) continue;
+    const read = record.reads[step];
+    if (rows.get(step + "_entry") === "RETURNED_QUERY" && rows.get(step + "_execution") === "START_OBSERVED" && rows.get(step + "_count") === "1") { read.execution = "START_OBSERVED"; record.counts.payload[step] = 1; }
+    else if (rows.get(step + "_execution") === "NOT_RUN" && rows.get(step + "_count") === "0" && rows.get(step + "_outcome") === "NOT_RUN" && rows.has(step + "_reason")) { read.execution = "NOT_RUN"; record.counts.payload[step] = 0; }
+    // admission/intent_count are never actual entry evidence.
+    read.outcome = ["OBSERVED", "ERROR", "NOT_RUN"].includes(rows.get(step + "_outcome")) ? rows.get(step + "_outcome") : "UNKNOWN";
+    read.reason = rows.get(step + "_reason") ?? rows.get(step + "_dispatch_failure") ?? "NO_USABLE_OUTCOME";
+    read.error_id = rows.get(step + "_error_id") ?? null;
+    read.error_category = rows.get(step + "_error_category") ?? null;
+    read.error_code = rows.get(step + "_error_code") ?? null;
+    if (read.execution === "START_OBSERVED" && read.outcome === "OBSERVED") {
+      const keys = step === "R1" ? ["Name", "Status"] : step === "R2" ? ["class_name", "namespace"] : ["Name", "cardinality"];
+      if (keys.every(key => rows.has(step + "_" + key))) read.value = Object.fromEntries(keys.map(key => [key, rows.get(step + "_" + key)]));
+      else { read.outcome = "UNKNOWN"; loss = true; incomplete("MISSING_SELECTED_VALUE"); }
+    }
+  }
+  if (rows.has("primary_error_id")) {
+    record.primary_error = record.primary_error ?? {source: "E", selected_id: rows.get("primary_error_id"), category: rows.get("primary_error_category") ?? null, code: rows.get("primary_error_code") ?? null};
+    record.overall = "ERROR";
+  }
+  if (rows.get("result") !== "INFORMATION_ONLY_NOT_READINESS_PASS") { loss = true; incomplete("MISSING_TERMINAL"); }
+  if (!["OBSERVED", "NOT_ESTABLISHED", "ERROR"].includes(rows.get("overall"))) { loss = true; incomplete("MISSING_OVERALL_TERMINAL"); }
+  const observed = ["R1", "R2", "R3"].every(step => record.reads[step].execution === "START_OBSERVED" && record.reads[step].outcome === "OBSERVED" && record.reads[step].value !== null);
+  const exactValues = rows.get("R1_Name") === "vmms" && rows.get("R1_Status") === "Running" && rows.get("R2_class_name") === "Msvm_VirtualSystemManagementService" && rows.get("R2_namespace") === "root/virtualization/v2" && rows.get("R3_Name") === "vmms" && rows.get("R3_cardinality") === "1";
+  if (rows.get("overall") === "OBSERVED" && (!observed || !exactValues)) { loss = true; incomplete("INCONSISTENT_OBSERVED_TERMINAL"); }
+  if (!loss && record.overall !== "ERROR" && rows.get("overall") === "OBSERVED" && observed && exactValues) record.overall = "OBSERVED";
+  if (!loss && record.transport_status === "COMMAND_EXIT_OBSERVED") record.evidence.completeness = "RETURNED_RECORDS_COMPLETE";
+}
+function finalize() {
+  if (record.counts.controller.launch > 0) project();
+  // Leave <=65536 aggregate bytes for report/handoff/integrity publication.
+  // Raw excerpts preserve JSON meaning; never claim clipped content complete.
+  let serialized = JSON.stringify(record);
+  if (utf8Bytes(serialized) > EVIDENCE_CAP) {
+    loss = true; record.evidence.truncated = true; record.evidence.omitted = true;
+    incomplete("SERIALIZED_PUBLICATION_OVERFLOW");
+    for (const sample of record.transport_samples) {
+      if (typeof sample.output !== "string") continue;
+      const original = sample.output;
+      let low = 0, high = original.length;
+      while (low < high) {
+        const mid = Math.ceil((low + high) / 2);
+        sample.output = original.slice(0, mid);
+        if (utf8Bytes(JSON.stringify(record)) <= EVIDENCE_CAP - METADATA_RESERVE) low = mid;
+        else high = mid - 1;
+      }
+      if (low > 0 && low < original.length && original.charCodeAt(low - 1) >= 0xd800 && original.charCodeAt(low - 1) <= 0xdbff && original.charCodeAt(low) >= 0xdc00 && original.charCodeAt(low) <= 0xdfff) low--;
+      sample.output = original.slice(0, low);
+      sample.returned_text_total_utf8_bytes = utf8Bytes(original);
+      sample.returned_text_omitted_utf8_bytes = utf8Bytes(original) - utf8Bytes(sample.output);
+    }
+  }
+  // Fixed bounded metadata/terminal is reserved; measure final serialized bytes,
+  // including these byte-count fields, before publishing anything.
+  record.evidence.serialized_bytes = 0;
+  record.evidence.aggregate_reserved_bytes = 0;
+  for (let i = 0; i < 8; i++) {
+    const size = utf8Bytes(JSON.stringify(record));
+    if (record.evidence.serialized_bytes === size) break;
+    record.evidence.serialized_bytes = size;
+    record.evidence.aggregate_reserved_bytes = size + SUMMARY_CAP;
+  }
+  serialized = JSON.stringify(record);
+  if (utf8Bytes(serialized) > EVIDENCE_CAP || utf8Bytes(serialized) + SUMMARY_CAP > TOTAL_CAP) throw new Error("PUBLICATION_METADATA_OVERFLOW_NO_SIDEFILE");
+  store("HYPERV_R3_LAST_EVIDENCE", record);
+  text(serialized);
+}
+const validHex = value => typeof value === "string" && /^[0-9a-f]{64}$/.test(value);
+const admitted = admission && admission.identity === ID && admission.policy_sha256 === POLICY_SHA256 && admission.payload_sha256 === PAYLOAD_SHA256 && validHex(admission.agent_sha256) && admission.agent_sha256 === admission.reviewed_agent_sha256 && validHex(admission.invocation_sha256) && validHex(admission.activation_sha256) && admission.implementation_reviewed === true && admission.pm_one_attempt_activated === true && typeof tools.exec_command === "function" && typeof tools.write_stdin === "function" && typeof setTimeout === "function" && typeof clearTimeout === "function" && !load(RESERVED_KEY);
+if (!admitted) {
+  event("C", "PRELAUNCH_REJECTED");
+  for (const step of ["R1", "R2", "R3"]) { record.counts.payload[step] = 0; record.reads[step] = {...record.reads[step], execution: "NOT_RUN", outcome: "NOT_RUN", reason: "PRELAUNCH_REJECTED"}; }
+  finalize();
+} else {
+  record.admission.implementation_reviewed = true;
+  record.admission.pm_one_attempt_activated = true;
+  record.pins.agent_sha256 = admission.agent_sha256;
+  record.pins.invocation_sha256 = admission.invocation_sha256;
+  record.pins.activation_sha256 = admission.activation_sha256;
+  if (utf8Bytes(JSON.stringify(record)) > METADATA_RESERVE) throw new Error("PRELAUNCH_METADATA_OVERFLOW");
+  store(RESERVED_KEY, true); // Attempt consumed before launch dispatch; no retry.
+  let timerSettled = false, timerReady = false, timerResolve, timerHandle;
+  const timerGate = new Promise(resolve => { timerResolve = resolve; });
+  function settleTimer(reason) { if (!timerSettled) { timerSettled = true; event("C", "TIMER_GATE_SETTLED", reason); timerResolve(reason); } }
+  function disarm() {
+    try { if (timerHandle !== undefined) clearTimeout(timerHandle); }
+    catch (failure) { error("TIMER_DISARM_ERROR", failure); }
+    finally { settleTimer("DISARMED"); }
+  }
+  let inputReserved = false, ownedSession = null, inputPromise = null;
+  async function requestInput(reason) {
+    if (inputReserved || ownedSession === null || record.overall === "ERROR") return;
+    inputReserved = true; // Shared early-overflow/timer reservation BEFORE dispatch.
+    record.input_attempted = true;
+    record.counts.controller.input = 1;
+    event("C", "INPUT_RESERVED", reason);
+    try {
+      inputPromise = tools.write_stdin({session_id: ownedSession, chars: "\u0003", yield_time_ms: 250, max_output_tokens: 2000});
+      const response = await inputPromise;
+      if (toolResponseFailed(response)) throw new Error(toolErrorDetail(response));
+      record.input_response_ok = true;
+      record.cancel_status = "CANCEL_INPUT_SENT";
+      capture(response, "INPUT_RESPONSE");
+      if (response.exit_code !== null && response.exit_code !== undefined && !Number.isSafeInteger(response.exit_code)) { record.transport_status = "STOP_UNCONFIRMED"; error("INVALID_EXIT_CODE", response.exit_code); return; }
+      if (Number.isInteger(response.exit_code)) { record.exit_code = response.exit_code; record.transport_status = "COMMAND_EXIT_OBSERVED"; if (response.exit_code !== 0) error("NONZERO_COMMAND_EXIT", response.exit_code); }
+      else record.transport_status = "STOP_UNCONFIRMED";
+    } catch (failure) { record.cancel_status = "CANCEL_INPUT_FAILED"; record.input_response_ok = false; record.transport_status = "STOP_UNCONFIRMED"; error("INPUT_TOOL_ERROR", failure); }
+  }
+  // c0 is this relative timer arm, not payload p0 or an assumed monotonic clock.
+  let launchPromise = null;
+  try {
+    timerHandle = setTimeout(() => { timerReady = true; settleTimer("FIRED"); }, 30000);
+    record.counts.controller.launch = 1;
+    event("C", "LAUNCH_ATTEMPTED");
+    launchPromise = tools.exec_command(INVOCATION);
+    const initial = await launchPromise;
+    if (toolResponseFailed(initial)) throw new Error(toolErrorDetail(initial));
+    const overflow = capture(initial, "INITIAL_RESPONSE");
+    if (initial.exit_code !== null && initial.exit_code !== undefined && !Number.isSafeInteger(initial.exit_code)) throw new Error("INVALID_EXIT_CODE");
+    if (Number.isInteger(initial.exit_code)) {
+      record.exit_code = initial.exit_code;
+      record.transport_status = "COMMAND_EXIT_OBSERVED";
+      disarm();
+      if (initial.exit_code !== 0) error("NONZERO_COMMAND_EXIT", initial.exit_code);
+    } else if (!Number.isSafeInteger(initial.session_id) || initial.session_id <= 0) {
+      record.no_session = true; record.transport_status = "STOP_UNCONFIRMED";
+      event("C", "NO_SESSION"); disarm();
+    } else {
+      ownedSession = initial.session_id; record.session_id = ownedSession;
+      record.transport_status = "STOP_UNCONFIRMED";
+      if (record.overall === "ERROR") { disarm(); }
+      else if (overflow) { disarm(); await requestInput("EARLY_RECEIVER_OVERFLOW"); }
+      else { await timerGate; if (timerReady) await requestInput("RELATIVE_TARGET_REACHED"); }
+    }
+  } catch (failure) {
+    disarm();
+    record.transport_status = record.counts.controller.launch === 0 ? "NOT_EXECUTABLE" : "STOP_UNCONFIRMED";
+    error("LAUNCH_TOOL_ERROR", failure);
+    if (record.counts.controller.launch === 0) {
+      for (const step of ["R1", "R2", "R3"]) { record.counts.payload[step] = 0; record.reads[step] = {...record.reads[step], execution: "NOT_RUN", outcome: "NOT_RUN", reason: "PRELAUNCH_TIMER_ERROR", provenance: "C"}; }
+    }
+  }
+  finally { disarm(); await timerGate; if (inputPromise !== null) { try { await inputPromise; } catch (_) {} } }
+  finalize();
+}

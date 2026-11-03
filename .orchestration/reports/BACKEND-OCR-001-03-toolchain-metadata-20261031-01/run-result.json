@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "task": "BACKEND-OCR-001",
+  "status": "UNKNOWN_STOP_NO_OVERLAP_FIXED_PATH_PREFLIGHT_ABSENT",
+  "requested_model": "gpt-6.1-sol/high",
+  "actual_model": "unverified",
+  "review": {
+    "path": ".orchestration/handoffs/REVIEW-03-toolchain-metadata-preparation-20261031-01.md",
+    "length": 9371,
+    "sha256": "416bac8562114eeba7db29341522f800d97cafa69686b844040a3abea46c2ae0"
+  },
+  "plan": {
+    "path": ".orchestration/reports/BACKEND-OCR-001-03-toolchain-metadata-20261031-01/collector-plan.json",
+    "length": 7804,
+    "sha256": "5dcb4babfa326c69ca681f1f36c7e975e582495adabd18422b29d003a760409c"
+  },
+  "collector": {
+    "path": ".orchestration/reports/BACKEND-OCR-001-03-toolchain-metadata-20261031-01/collect-fixed-toolchain-metadata.ps1",
+    "length": 19696,
+    "sha256": "c0c42921ecfdcbb8d68943abdf7046f251561354cf3333f7c4020dceec644b34"
+  },
+  "preflight_tool_chunk": "b99068",
+  "invocation": {
+    "attempt": 1,
+    "maximum_attempts": 1,
+    "tool_chunk": "a41918",
+    "caller_completed": true,
+    "caller_exit_code": 1,
+    "wrapper_pid": 56404,
+    "safe_console": "TOOLCHAIN_METADATA_UNKNOWN_NO_RETRY",
+    "source_modified": false
+  },
+  "terminal": {
+    "path": ".orchestration/reports/BACKEND-OCR-001-03-toolchain-metadata-20261031-01/execution-1/terminal.json",
+    "length": 762,
+    "sha256": "02d2c94ff24c6638a1de50c1e5c99c779374d379ff1c8e40e237c421677f44a4"
+  },
+  "intent": {
+    "path": ".orchestration/reports/BACKEND-OCR-001-03-toolchain-metadata-20261031-01/execution-1/intent.json",
+    "length": 602,
+    "sha256": "a619c8051e4ac6782b37519181a085ed5ca870c6fc51f4e46a8d48d0a0f3f469"
+  },
+  "outcome": {
+    "failure_code": "HOST_PATH_ABSENT_UNKNOWN",
+    "failure_stage": "VSWHERE_FILE",
+    "meaning": "Fixed requested path or ancestor absent at this read. Not proof of toolchain uninstallation.",
+    "vswhere_starts": 0,
+    "child_identity": null,
+    "child_exit": "NOT_APPLICABLE_NOT_STARTED",
+    "process_record": "ABSENT",
+    "candidate": "ABSENT",
+    "stdout_stderr_capture": "NOT_ESTABLISHED_NO_CHILD",
+    "raw_stream_digests": 0,
+    "raw_files": 0,
+    "io_drained": false,
+    "post_input_pins_in_collector": false,
+    "timeout": false,
+    "termination_requests": 0,
+    "MSVC_metadata_reads": 0,
+    "cl_link_metadata_reads": 0,
+    "SDK_registry_reads": 0
+  },
+  "owner_postaudit": {
+    "tool_chunk": "a894ce",
+    "scope": "Only saved sanitized records and workspace6pins; no host recheck",
+    "six_input_pins": "UNCHANGED",
+    "identity": "Intent/terminal wrapper PID+nonce agree",
+    "allowed_saved_run_files": [
+      "intent.json",
+      "terminal.json"
+    ],
+    "limit": "Owner rehash is not a successful collector postpin or metadata receipt"
+  },
+  "limits": "No runtime test of stream caps/EOF/JSON/MSVC/SDK/digest snapshot/timeout cleanup branches; raw body and private roots not persisted",
+  "grant": "SINGLE_CALLER_CONSUMED_NO_RETRY_NO_RESET",
+  "not_run": [
+    "Alternative path/runtime/key/fallback/probe",
+    "vswhere/cl/link execution, MSVC/SDK metadata beyond failed fixed-path attribute query",
+    "GET/Python/pytest/install/native/build/ACL/account/delete/push"
+  ],
+  "source_product_shared_changes": 0,
+  "candidate_compiler_sdk": "UNCHANGED_NULL",
+  "compatibility": "UNKNOWN",
+  "operational": "HOLD",
+  "next": "PM08 review exact failed-scope evidence; PM/02 decide any separately reviewed exact next input route. No automatic alternative/installation or user-WAIT promotion.",
+  "completed_utc": "2026-10-31T11:22:54.5595458+00:00"
+}

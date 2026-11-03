@@ -1,5 +1,9 @@
 from copy import deepcopy
+from pathlib import Path
 
+from alembic.runtime.migration import MigrationContext
+from alembic.script import ScriptDirectory
+from alembic.util.exc import CommandError
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel
 from sqlalchemy import text
@@ -80,9 +84,18 @@ def health() -> HealthResponse:
 
 @app.get("/ready", response_model=HealthResponse, tags=["operations"])
 def ready() -> HealthResponse:
+    # Database schema readiness is independent of native OCR availability.
     try:
+        expected_heads = set(ScriptDirectory(
+            str(Path(__file__).resolve().parents[1] / "migrations")
+        ).get_heads())
+        if not expected_heads:
+            raise HTTPException(status_code=503, detail="Database unavailable")
         with engine.connect() as connection:
             connection.execute(text("SELECT 1"))
-    except SQLAlchemyError:
+            current_heads = set(MigrationContext.configure(connection).get_current_heads())
+        if current_heads != expected_heads:
+            raise HTTPException(status_code=503, detail="Database unavailable")
+    except (SQLAlchemyError, CommandError, OSError):
         raise HTTPException(status_code=503, detail="Database unavailable") from None
     return HealthResponse(status="ready")

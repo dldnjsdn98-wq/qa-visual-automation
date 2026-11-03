@@ -1,0 +1,32 @@
+{
+  "operations": [
+    {
+      "expected": "AUTHORIZED_NOT_DISPATCHED",
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_health_preparation",
+        "exact_runtime_one_20261023",
+        "status"
+      ],
+      "value": "OWNER_ACTIVE_PREFLIGHT_PENDING_RESULT"
+    },
+    {
+      "expected": null,
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_health_preparation",
+        "exact_runtime_one_20261023",
+        "dispatch"
+      ],
+      "value": {
+        "turn": "01a16441-b5e1-7083-8872-cf95c39f371e",
+        "delivered": true,
+        "thread": "01a06f50-21ad-7d41-9c55-676bf7d3d4fd",
+        "utc": "2026-10-22T15:36:53.6118326+00:00",
+        "actual_start_confirmed": true
+      }
+    }
+  ]
+}

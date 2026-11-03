@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "task": "BACKEND-OCR-001",
+  "scope": "CPython embedded member observations/consumer and actual18 focused tests",
+  "requested_model": "gpt-6.1-sol/high",
+  "actual_model": "unverified",
+  "created_at": "2026-10-31T14:53:09.2871709+09:00",
+  "artifacts": [
+    {
+      "path": "desktop/bootstrap/build_bootstrap.py",
+      "length": 48097,
+      "sha256": "909312e5f4bf6bb6888f7730367cb5424b95c49fa5f5467b5713bc2a2b1367dd"
+    },
+    {
+      "path": "tests/backend/test_desktop_builder_binding.py",
+      "length": 18658,
+      "sha256": "814d1b5dd2abdbc8fbbf069a217b498511c94f748911803fff2617eeba924045"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-cpython-members-20261031-01/build_bootstrap-before.py",
+      "length": 41747,
+      "sha256": "49687dc08dbc2e863571838931f8dcf3891b493b6e167ca1e6d7841b42ba8174"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-cpython-members-20261031-01/candidate-verification-lock.json",
+      "length": 148387,
+      "sha256": "2fed34ebdbe8457976b7b6ef89e6f6af32c1838825eb26b37e114c7c056c9b6e"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-cpython-members-20261031-01/download-archive-once.ps1",
+      "length": 4416,
+      "sha256": "def9c5cda0c622f2b35f5cd0b4ff3866cf1001bf0439b671a6aa7ffc7513069c"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-cpython-members-20261031-01/download-intent.json",
+      "length": 696,
+      "sha256": "5ffab9ad7dd74fe0765e5bf24a70fc44c733853c6aa4768b3ba5d34f9176cd39"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-cpython-members-20261031-01/download-plan.json",
+      "length": 1063,
+      "sha256": "2e9255b2003625e4e15f7dd3c1b210421f4b56fea3ee8aea9ba459a5ff68cf00"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-cpython-members-20261031-01/download-result.json",
+      "length": 542,
+      "sha256": "980a194e8881ba7b9a518633e5ca70b5ebe35d1e49afc2faca52d47e9e6681fb"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-cpython-members-20261031-01/handoff.md",
+      "length": 5366,
+      "sha256": "9a8072344f25d0dbe33b8e5b1eff8105d7c54e081d59456668e6a61766cfe4cf"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-cpython-members-20261031-01/materialize-input.py",
+      "length": 1807,
+      "sha256": "bf0b91631cc059b2897c99b96e917328caa9d7707e7acfc36022f1be0d355bb3"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-cpython-members-20261031-01/materialize-plan.json",
+      "length": 859,
+      "sha256": "5ba5ab81f12c31bea38b0a2516e4df89733aafbc7e714fe661bf17283ab4624e"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-cpython-members-20261031-01/materialize-result.json",
+      "length": 302,
+      "sha256": "0497943bdc224c233a6f0f3298590c8974473544ef5ec82f6ce9a1860e56f78b"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-cpython-members-20261031-01/python-3.12.10-embed-amd64.zip",
+      "length": 11133606,
+      "sha256": "4acbed6dd1c744b0376e3b1cf57ce906f9dc9e95e68824584c8099a63025a3c3"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-cpython-members-20261031-01/result.json",
+      "length": 6338,
+      "sha256": "49ba08104fa19a6f2382ee466dea3fc130fe42c5b7eb71f6421a08f755817a80"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-cpython-members-20261031-01/run-pure-cpython-tests.ps1",
+      "length": 7117,
+      "sha256": "e4cce77543b87352a20942e49b980f57df54120d7b981055820b7f12656f0cd7"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-cpython-members-20261031-01/source-binding.json",
+      "length": 2926,
+      "sha256": "ee4ec2b78752ddf424412bcaef72135980e023e4bbdcdec35d774a2d62ed816b"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-cpython-members-20261031-01/test_desktop_builder_binding-before.py",
+      "length": 12868,
+      "sha256": "97320e33aacfd8e2e83bed26a6c05be8bf7d7a70a72931f17792b85d3bfc5f97"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-cpython-members-20261031-01/test-plan.json",
+      "length": 11279,
+      "sha256": "f8f96f9803b8dc4fbcdf8258adf61f732d7abbaab7b60bc06680a07480039e0e"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-cpython-members-20261031-01/execution-1/intent.json",
+      "length": 1615,
+      "sha256": "405cd06147e81516d769a64c21e9fe8b4b98c74d40ccb8e644ff518090139c00"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-cpython-members-20261031-01/execution-1/post-check.json",
+      "length": 311,
+      "sha256": "5e2215dda86658f5624692394ee39e5f4d7524047b6841b30e941e11d9370e9b"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-cpython-members-20261031-01/execution-1/process.json",
+      "length": 108,
+      "sha256": "aec645f779d887a5eaa5a28bcf4fefc354f06e7730f20aa02495c178323e8360"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-cpython-members-20261031-01/execution-1/stderr.bin",
+      "length": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-cpython-members-20261031-01/execution-1/stdout.bin",
+      "length": 116,
+      "sha256": "6116519d0f920d3ebd393d96a067a9864ec678b0de18aa1631bdddde88ba3c7a"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-cpython-members-20261031-01/execution-1/terminal.json",
+      "length": 745,
+      "sha256": "f7e7f20bc9f5a88943ad5288d526245ef155acb452f10b45d920351bce044133"
+    }
+  ],
+  "collection": "One exact public ZIP GET;11133606 bytes/4acbed6d...;HTTP200/exit0",
+  "result": "18PASS0FAIL0SKIP44deselected;attempt1ofmax2;wrapper+child exit0",
+  "mapping": "outer35/runtime-candidate31/excluded4/nested599",
+  "qualification": "UNKNOWN_NOT_PROMOTED",
+  "product_readiness": "HOLD",
+  "independent08_review": "PENDING",
+  "self_hash": "Excluded to avoid cycle; PM receives exact SHA externally"
+}

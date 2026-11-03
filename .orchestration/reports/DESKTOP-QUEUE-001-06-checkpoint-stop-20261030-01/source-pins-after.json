@@ -1,0 +1,66 @@
+[
+  {
+    "sha256": "581031fc6d59370f9a6e95eaa9c301e6522300ccd58f43d0f142ad1650abb9c6",
+    "path": "agent/screenshot_upload/worker.py"
+  },
+  {
+    "sha256": "252bd5c5b7d32212f879c69431e832400e6122914a7726ccac00770ac2889b3c",
+    "path": "agent/screenshot_upload/runtime.py"
+  },
+  {
+    "sha256": "6e4c6217c063fd522c4e3600315aca62df17ca29075a95927b75515e76c87b72",
+    "path": "tests/upload/test_checkpoint_stop.py"
+  },
+  {
+    "sha256": "4994a233f7519fd6f6252810d58b73e4f655cd07ba7ff1b4226110409f9fe3f4",
+    "path": "tests/upload/conftest.py"
+  },
+  {
+    "sha256": "55aff766409ac914d161f7c42ddfda7e8a8f8d80213791af6b23fe595423ce57",
+    "path": "pyproject.toml"
+  },
+  {
+    "sha256": "3a1e99173d7efe67005b34ff02e85752199c5d4a093166e784e6a076b9a0d5d2",
+    "path": "agent/screenshot_upload/__init__.py"
+  },
+  {
+    "sha256": "39d71c9aa3080e00e05bb1a20cc111b6d689ccb9f49450cb083d38be391d8868",
+    "path": "agent/screenshot_upload/ack.py"
+  },
+  {
+    "sha256": "9f9355a33f85d4b4af23fbc22be8302842cdf1c544cb4163aefe1b40e5334160",
+    "path": "agent/screenshot_upload/client.py"
+  },
+  {
+    "sha256": "b4254ded8e240662af83df0783f60c6741fb27888e0d1c583e10c4424858cc18",
+    "path": "agent/screenshot_upload/config.py"
+  },
+  {
+    "sha256": "8c922ced83b0522587c120bd609bbd63b14f6567e4a71a5a9c92b6686b84ba4c",
+    "path": "agent/screenshot_upload/recovery.py"
+  },
+  {
+    "sha256": "72081aa1113c58bc148d85afb5e261c6666c3ce9bef82f20b37538ca218327b0",
+    "path": "agent/screenshot_upload/state.py"
+  },
+  {
+    "sha256": "0c6e3583201fd985c5e8f9f295fe8ab51843dcdc36304e4211c3f18ada058771",
+    "path": "agent/screenshot_upload/state_store.py"
+  },
+  {
+    "sha256": "e95a6df87812cbfb3c657170a465a1a7528c7380bba3e67d4c2d15b20a946f57",
+    "path": "agent/screenshot_upload/retry.py"
+  },
+  {
+    "sha256": "bd1f9525504b03dc73958aaf9aad4da5b6cf484446f0aed08c458d815ca53113",
+    "path": "agent/screenshot_upload/lock.py"
+  },
+  {
+    "sha256": "a10789d1cf040fc4c9369638d0acf6855b64d9208e59acffbec26320e1d8fda1",
+    "path": "agent/screenshot_upload/producer.py"
+  },
+  {
+    "sha256": "2b4ee1f81fc877d074903ccbfea05afef164ea6e2e007031ef2023a78be2e0e3",
+    "path": "docs/architecture/desktop-local-contract-r3.md"
+  }
+]

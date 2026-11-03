@@ -1,0 +1,61 @@
+{
+  "operations": [
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "isolated_db_config",
+        "host_auth",
+        "status"
+      ],
+      "expected": "SOURCE_PURE_SUBMITTED_INDEPENDENT_REVIEW_DISPATCHED",
+      "value": "SOURCE_REVIEW_ADOPTED_EXACT_EXECUTION_ACTIVATED"
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "isolated_db_config",
+        "host_auth",
+        "review"
+      ],
+      "expected": "08_SEND_SUCCEEDED_PENDING_RESULT",
+      "value": "ACCEPTED_SOURCE_PURE_ONLY_PM_ADOPTED"
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "isolated_db_config",
+        "host_auth",
+        "execution_activated"
+      ],
+      "expected": false,
+      "value": true
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "isolated_db_config",
+        "host_auth",
+        "activation"
+      ],
+      "expected": null,
+      "value": {
+        "handoff": ".orchestration/handoffs/PM-host-auth-exact-activation-20261018-01.md",
+        "review_report_sha256": "8c426a0d84fe9cbefa3fa20921101d00a8313c0259c536bb2e3cfd2d71c309ca",
+        "review_handoff_sha256": "03128ab5722664f4a0d9e3f3eca90ba9d2b639e4a4c01dbf435fc44f8e69eb28",
+        "PM_whole_read": true,
+        "PM_pins_match": 45,
+        "max_invocations": 1,
+        "requested_model": "gpt-6.1-sol",
+        "requested_reasoning": "medium",
+        "difficulty": "medium",
+        "actual_model": "unverified",
+        "delivery": "NOT_YET_SENT",
+        "result_review": "REQUIRED"
+      }
+    }
+  ]
+}

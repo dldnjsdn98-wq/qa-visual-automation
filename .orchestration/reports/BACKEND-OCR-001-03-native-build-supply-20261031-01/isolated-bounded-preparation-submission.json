@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "task": "BACKEND-OCR-001",
+  "scope": "Mandatory08 P2 finite-wait wrapper/plan preparation delta only",
+  "status": "SOURCE_PREPARED_NOT_RUN_REQUIRES08_REVIEW_THEN_PM_EXACT_ACTIVATION",
+  "requested_model": "gpt-6.1-sol/high",
+  "actual_model": "unverified",
+  "review": {
+    "path": ".orchestration/handoffs/REVIEW-03-isolated-observation-preparation-20261031-01.md",
+    "length": 9146,
+    "sha256": "02039d9ef9dacfe4cfdab8f977ebdbf6448200c1ca5dd9be95dad99c1265c38b"
+  },
+  "artifacts": [
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/observe-package-isolated-bounded.py",
+      "length": 8710,
+      "sha256": "161ef93ae7bd7239a88681792363b610e58b0902b426831e1a339308760ea47e"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/run-static-observation-isolated-bounded.ps1",
+      "length": 10190,
+      "sha256": "c3f93023a6123c196eaf736a5ae4e46659dc0178bd118212dc16d761d5cf74a2"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/isolated-bounded-observation-plan.json",
+      "length": 11369,
+      "sha256": "62c5f540bbbb42869a8f4704936701f637c22accaef29a3bdd19dad3ffb003a6"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/isolated-bounded-preparation.md",
+      "length": 5354,
+      "sha256": "e279997c01159a7bb931175744d6d8a826a61d69e44caae3386b8d9588091e13"
+    }
+  ],
+  "source_checks": {
+    "observer": "Inverse name replacement equals old isolated observer byte-for-byte",
+    "wrapper": "PowerShell AST text parse0errors, no scriptblock invocation",
+    "syntax_tool_chunk": "04c1a4",
+    "pins_tool_chunk": "9b187d",
+    "old_executed_artifacts": 32,
+    "old_executed_and_reviewed_pins": "UNCHANGED",
+    "new_plan_pins": 23,
+    "new_capture_receipt_cache": "ABSENT",
+    "no_parameterless_childwait_or_sync_Process_pending_capture_dispose": true
+  },
+  "bounded_policy": {
+    "child_wait_ms": 60000,
+    "one_common_COPY_FLUSH_DISPOSE_ms": 10000,
+    "identity_and_termination_confirm_ms": 5000,
+    "child_request": "Same owned Process+retained handle/PID/startUTC only, maximum1; no PID/name/tree lookup",
+    "unsafe_unconfirmed": "UNKNOWN_NO_OVERLAP_NO_RETRY",
+    "limit": "Explicit managed waits only, not all-OS/hard kernel or filesystem shutdown guarantee"
+  },
+  "source_sidecar": {
+    "agent_id": "01a18fbc-15db-7871-b3ce-72a5e7b9b358",
+    "result": "NO_ACTIONABLE_FINDING_WAIT_CLEANUP_SOURCE_ONLY",
+    "runtime": "NOT_RUN",
+    "plan_verification": "NOT_PERFORMED_BY_AGENT",
+    "independent08": "STILL_REQUIRED"
+  },
+  "sources_unchanged": [
+    {
+      "path": "desktop/bootstrap/build_bootstrap.py",
+      "length": 63277,
+      "sha256": "2ec95bf63761b907a89fac029abff512b1213322893a94a9182f2eb75d6290f6"
+    },
+    {
+      "path": "tests/backend/test_desktop_builder_binding.py",
+      "length": 38557,
+      "sha256": "459c5af2c1acb1fd8e02308f0a7fb31735c953e8ed6f9c580cfae2e9ae1a0ad9"
+    },
+    {
+      "path": "desktop/bootstrap/trust-policy.json",
+      "length": 457,
+      "sha256": "511f76c8b7b3dbe605791589e0c1662f6724c3b4df421479778d0fb1fd2b1bdf"
+    }
+  ],
+  "GET_Python_wrapper_rawunit_observation_pytest_native_build": 0,
+  "old_e6_caller": "REMAINS_NOT_AUTHORIZED",
+  "startup_P2_runtime": "UNRESOLVED_NOT_RUN",
+  "GET_grant": "CONSUMED_UNCHANGED",
+  "operational": "HOLD",
+  "next_owner": "PM dispatch08 delta review only then decide exact new caller activation",
+  "completed_utc": "2026-10-31T10:26:25.4597376+00:00"
+}

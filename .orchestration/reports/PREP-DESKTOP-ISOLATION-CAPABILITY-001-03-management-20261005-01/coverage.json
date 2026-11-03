@@ -1,0 +1,2030 @@
+{
+  "schema": "management-case-coverage/1",
+  "status": "SOURCE_IMPLEMENTED_BEHAVIOR_NOT_RUN",
+  "groups": [
+    {
+      "caseId": "I01",
+      "source": "test_validation.py",
+      "expected": "Raw UTF8/duplicate/unknown/depth/primitive/size equality and overflow strict rejection",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "caseId": "I02",
+      "source": "test_validation.py",
+      "expected": "Exact missing real group gaps, raw/rejection arms, zero predispatch counts",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "caseId": "I03",
+      "source": "test_validation.py",
+      "expected": "Prior independent source/subject/freshness/mode and fixed guest expectations",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "caseId": "O01",
+      "source": "test_core.py",
+      "expected": "Complete architecture match; zero and NOT_WOW64 preserved; noerror null/empty",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "caseId": "O02",
+      "source": "test_core.py",
+      "expected": "Supplied vCPU3 preserved; mismatch/FAIL_EXPECTATION without mutation",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "caseId": "O03",
+      "source": "test_core.py",
+      "expected": "Unknown/planned/declaration/uncovered guest facts remain unestablished",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "caseId": "O04",
+      "source": "test_core.py",
+      "expected": "Matching metadata cannot establish whole-byte provenance or entitlement",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "caseId": "O05",
+      "source": "test_core.py",
+      "expected": "Denial/malformed data never becomes absence; signed original error preserved",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "caseId": "O06",
+      "source": "test_core.py",
+      "expected": "Honest management unknown/peak/provider attribution and sample47 remain informational",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "caseId": "T01",
+      "source": "test_control.py",
+      "expected": "Queued24999 entry25000 rejects; hidden entry/dependency/duplicates gated",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "caseId": "T02",
+      "source": "test_control.py",
+      "expected": "Before-bootstrap injected origin and invalid/regressing clocks close admission",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "caseId": "T03",
+      "source": "test_control.py",
+      "expected": "At most one owned cancel; sent/exit0/CtrlC without ACK STOP_UNCONFIRMED; no polls",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "caseId": "T04",
+      "source": "test_control.py",
+      "expected": "Qualified scoped ACK retained; provider UNKNOWN; sealed late ACK cannot reopen",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "caseId": "T05",
+      "source": "test_control.py",
+      "expected": "Wrong owned target blocked; existing valid target only; late/missing cancel not success",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "caseId": "T06",
+      "source": "test_control.py",
+      "expected": "Earlier primary retained; evidence failures cannot suppress cancel; modeled coordinator settles",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "caseId": "E01",
+      "source": "test_ledger.py",
+      "expected": "Separate O/T predicates and exact UTF8/escaping equality/overflow/preflight bytes",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "caseId": "E02",
+      "source": "test_ledger.py",
+      "expected": "Single logical writer interleavings; partial/uncertain/knownzero keep entire charge",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "caseId": "E03",
+      "source": "test_ledger.py",
+      "expected": "Worst-case terminal preflight and dead channel; pending summary cannot selfconfirm",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "caseId": "E04",
+      "source": "test_ledger.py",
+      "expected": "Truncated/unknown upstream remains incomplete; unknown raw/omitted totals null",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "caseId": "P01",
+      "source": "test_validation.py",
+      "expected": "Supplied pin/path/no-link/hardlink/identity/solewriter/CREATE_NEW plus bounded diagnostics",
+      "actual": null,
+      "status": "NOT_RUN"
+    }
+  ],
+  "literalCaseRecords": [
+    {
+      "caseId": "I01-A-valid-full-scenario",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "{'status': 'OK', 'inputRef': 'input:0', 'gaps': []}",
+        "file": "test_validation.py",
+        "line": 111
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "I01-A-size-equality",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "'OK'",
+        "file": "test_validation.py",
+        "line": 113
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "I01-A-exact-malformed",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "{'status': 'SCHEMA_INVALID', 'inputRef': None, 'gaps': [\n        dict(code='SCHEMA_INVALID', field='$raw', owner='03', reason='JSON ended before the schema value was supplied.')]}",
+        "file": "test_validation.py",
+        "line": 122
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "I01-A-rejection-zero-error",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "(None, None, [], False, [0]*5)",
+        "file": "test_validation.py",
+        "line": 161
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "I01-A-rejection-valid-encoding",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "reject",
+        "file": "test_validation.py",
+        "line": 163
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "I01-A-rejection-cannot-accept-ok",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "True",
+        "file": "test_validation.py",
+        "line": 164
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "I02-A-exact-group-order",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "expected_missing",
+        "file": "test_validation.py",
+        "line": 173
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "I02-A-missing-envelope-mode-retained",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "('MISSING_INPUT', None, 'REAL_REQUEST')",
+        "file": "test_validation.py",
+        "line": 175
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "I02-A-input-gaps-no-suppression",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "expected_missing",
+        "file": "test_validation.py",
+        "line": 178
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "I02-A-license-member-owner",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "True",
+        "file": "test_validation.py",
+        "line": 187
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "I02-A-present-host-first-null",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "'host.bindingRef'",
+        "file": "test_validation.py",
+        "line": 190
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "I02-A-null-binding-no-extra-endpoint",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "1",
+        "file": "test_validation.py",
+        "line": 192
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "I02-A-missing-rejection-reasons",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "['MISSING_EXPECTED_SOURCE', 'MISSING_EXECUTION_GRANT', 'MISSING_TARGET', 'MISSING_VERSION_BINDING', 'MISSING_ROOT', 'MISSING_RUNTIME_CLOSURE']",
+        "file": "test_validation.py",
+        "line": 194
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "I03-A-source-reuse",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "True",
+        "file": "test_validation.py",
+        "line": 199
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "I03-A-wrong-subject",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "True",
+        "file": "test_validation.py",
+        "line": 204
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "I03-A-stale",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "True",
+        "file": "test_validation.py",
+        "line": 206
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "I03-A-coverage",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "True",
+        "file": "test_validation.py",
+        "line": 208
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "I03-A-after-observation-expectation",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "True",
+        "file": "test_validation.py",
+        "line": 210
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "I03-A-full-timestamp-precision",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "'OK'",
+        "file": "test_validation.py",
+        "line": 215
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "I03-A-mode-mix",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "'SCHEMA_INVALID'",
+        "file": "test_validation.py",
+        "line": 217
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "I03-A-unqualified",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "True",
+        "file": "test_validation.py",
+        "line": 219
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "I03-A-doc-label-not-a-reference",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "'SCHEMA_INVALID'",
+        "file": "test_validation.py",
+        "line": 220
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "P01-A-complete-declaration-bytes",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "'OK'",
+        "file": "test_validation.py",
+        "line": 224
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "P01-A-qualified",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "qualified",
+        "file": "test_validation.py",
+        "line": 226
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "P01-A-input-rejects-supplied-hardlink",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "True",
+        "file": "test_validation.py",
+        "line": 242
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "P01-A-unknown-pin-detailed",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "True",
+        "file": "test_validation.py",
+        "line": 257
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "P01-A-direct-parent-no-normalization",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "True",
+        "file": "test_validation.py",
+        "line": 266
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "P01-A-input-immutable",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "snapshot",
+        "file": "test_validation.py",
+        "line": 269
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "O01-A-no-error",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "None",
+        "file": "test_validation.py",
+        "line": 272
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "O01-A-scoped-complete-output",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "None",
+        "file": "test_validation.py",
+        "line": 273
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "O05-A-signed-preserved",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "(None, -2147024891)",
+        "file": "test_validation.py",
+        "line": 276
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "O05-A-secondary-retains-first",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "(None, before)",
+        "file": "test_validation.py",
+        "line": 279
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "O05-A-global-writer-event",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "None",
+        "file": "test_validation.py",
+        "line": 280
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "O05-A-scoped-writer-operation",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "None",
+        "file": "test_validation.py",
+        "line": 281
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "O05-A-global-writer-not-containing-operation",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "True",
+        "file": "test_validation.py",
+        "line": 283
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "O05-A-null-provider-operation-forbidden",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "True",
+        "file": "test_validation.py",
+        "line": 285
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "O05-A-domain-immutable",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "True",
+        "file": "test_validation.py",
+        "line": 287
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "O05-A-provider-declaration-rejected",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "True",
+        "file": "test_validation.py",
+        "line": 291
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "O05-A-no-primary-with-secondary",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "True",
+        "file": "test_validation.py",
+        "line": 293
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "O05-A-provider-null-source",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "True",
+        "file": "test_validation.py",
+        "line": 301
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "O05-A-other-operation",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "True",
+        "file": "test_validation.py",
+        "line": 303
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "O05-A-unknown-code-explanation",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "True",
+        "file": "test_validation.py",
+        "line": 305
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "O05-A-explained-null-original",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "None",
+        "file": "test_validation.py",
+        "line": 311
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "O05-A-full-denied-scenario-bytes",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "'OK'",
+        "file": "test_validation.py",
+        "line": 317
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "P01-A-aggregate-reasons",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "['BINDING_ERROR']*3",
+        "file": "test_validation.py",
+        "line": 337
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "P01-A-aggregate-indices",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "True",
+        "file": "test_validation.py",
+        "line": 338
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "P01-A-aggregate-bounds",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "True",
+        "file": "test_validation.py",
+        "line": 339
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "I03-A-guest-fixed-complete",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "'OK'",
+        "file": "test_validation.py",
+        "line": 353
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "I03-A-guest-expected-completeness",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "'SCHEMA_INVALID'",
+        "file": "test_validation.py",
+        "line": 360
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "I01-A-management-null-peak-and-stamp",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "'OK'",
+        "file": "test_validation.py",
+        "line": 374
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "E01",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "((N, 0, N, N - 1, None), (N, 0, N, N, N), None,\n          (N, 0, N, N, N), (N, R, B, N, None), (N, R, B, B, B),\n          False, 'EVIDENCE_INCOMPLETE')",
+        "file": "test_ledger.py",
+        "line": 364
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "E02",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "(True, True, None, (N, 0, N, N - 8, None),\n          (N, 0, N, N - 5, N - 5), None, (N, 0, N, N - 5, N - 5),\n          'EVIDENCE_INCOMPLETE')",
+        "file": "test_ledger.py",
+        "line": 367
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "E03",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "(True, True, 1, True, True, N, None, True, True)",
+        "file": "test_ledger.py",
+        "line": 370
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "E04",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "(True, True, 2, 'EVIDENCE_INCOMPLETE', 'EVIDENCE_INCOMPLETE',\n          None, None, True, False, True)",
+        "file": "test_ledger.py",
+        "line": 371
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "E01-R2-UTF8-7",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "(7, True, 1, (N - 1, 0, N - 1, N - 1, N - 1))",
+        "file": "test_ledger.py",
+        "line": 373
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "E01-R2-MULTIBYTE-9",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "(9, False, 0, (N - 8, 0, N - 8, N - 8, N - 8))",
+        "file": "test_ledger.py",
+        "line": 375
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "E01-R2-ESCAPE-9",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "(9, False, 0, (N - 8, 0, N - 8, N - 8, N - 8))",
+        "file": "test_ledger.py",
+        "line": 377
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "E01-R2-TERMINAL-OVERFLOW",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "(None, True, False, 'EVIDENCE_INCOMPLETE')",
+        "file": "test_ledger.py",
+        "line": 379
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "E01-R2-TERMINAL-ONE",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "(N, 1, N + 1, N + 1, N + 1)",
+        "file": "test_ledger.py",
+        "line": 381
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "E01-R2-EXHAUSTED",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "(None, (N, R, B, B, B))",
+        "file": "test_ledger.py",
+        "line": 383
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "E02-R2-COMPLETE-WINNER",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "(True, True, None, (N, 0, N, N - 8, None),\n          (N, 0, N, N, N), None, (N, 0, N, N, N), 'EVIDENCE_INCOMPLETE')",
+        "file": "test_ledger.py",
+        "line": 384
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "E02-R2-UNCERTAIN-WINNER",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "(True, True, None, (N, 0, N, N - 8, None),\n          (N, 0, N, N - 5, None), None, (N, 0, N, N - 5, None), 'EVIDENCE_INCOMPLETE')",
+        "file": "test_ledger.py",
+        "line": 387
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "E02-R2-MIXED-PENDING",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "((12, 0, 12, 8, None), (12, 0, 12, 10, 10))",
+        "file": "test_ledger.py",
+        "line": 390
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "E02-R2-BOUNDED-PENDING",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "(64, None, (64, 0, 64, 0, None), (64, 0, 64, 64, 64))",
+        "file": "test_ledger.py",
+        "line": 391
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "E02-R2-ZERO-NO-REFUND",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "((8, 0, 8, 0, 0), 'ValueError', None, 'FAILED')",
+        "file": "test_ledger.py",
+        "line": 392
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "E02-R2-STICKY-UNCERTAINTY",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "((12, 0, 12, 3, None), (12, 0, 12, 7, None), 'PARTIAL')",
+        "file": "test_ledger.py",
+        "line": 393
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "E02-R2-SINK-INTERLEAVING",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "(True, [False], 1, 0, (N, 0, N, N, N),\n          'EVIDENCE_INCOMPLETE')",
+        "file": "test_ledger.py",
+        "line": 394
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "E03-R2-REDUCED-PREFIX",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "(True, True,\n          ('PROVIDER', 'o:arch', 'HRESULT', -2147024891, 'PermissionDenied', 's:original-error'),\n          '', False, 'STOP_UNCONFIRMED', 'EVIDENCE_INCOMPLETE', ['EVIDENCE_INCOMPLETE'], 12, True)",
+        "file": "test_ledger.py",
+        "line": 396
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "E03-R2-MANDATORY-OVERSIZE",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "('ValueError', False, 0, (0, 0, 0, 0, 0),\n          'NOT_STARTED', 'EVIDENCE_INCOMPLETE')",
+        "file": "test_ledger.py",
+        "line": 399
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "E03-R2-ESCAPED-PREFLIGHT",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "(True, -2147024891, False, B, True)",
+        "file": "test_ledger.py",
+        "line": 401
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "E03-R2-EXACT-PREFLIGHT-BOUNDARY",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "(R, 'ValueError')",
+        "file": "test_ledger.py",
+        "line": 402
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "E03-R2-DEAD-CHANNEL",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "(None, False, 0, True, False, 'FAILED', 'EVIDENCE_INCOMPLETE')",
+        "file": "test_ledger.py",
+        "line": 403
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "E03-R2-TERMINAL-KNOWN-PARTIAL",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "((N, 128, N + 128, N, None),\n          (N, 128, N + 128, N + 32, N + 32), False, 0,\n          (N, 128, N + 128, N + 32, N + 32), False)",
+        "file": "test_ledger.py",
+        "line": 404
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "E03-R2-TERMINAL-UNCERTAIN",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "((N, 128, N + 128, N, None),\n          (N, 128, N + 128, N + 32, None), False, 0,\n          (N, 128, N + 128, N + 32, None), False)",
+        "file": "test_ledger.py",
+        "line": 407
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "E03-R2-EXCEPTION-UNCERTAIN",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "(False, 4, (4, 0, 4, 0, None), False,\n          1, 0, 'PARTIAL', False)",
+        "file": "test_ledger.py",
+        "line": 410
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "E03-R2-SEPARATELY-CHARGED-REPORT",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "(True, True, 2, True, True, None, True, True)",
+        "file": "test_ledger.py",
+        "line": 412
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "E03-R2-ORDINARY-NOT-TERMINAL",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "(False, 0, (0, 0, 0, 0, 0))",
+        "file": "test_ledger.py",
+        "line": 413
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "E03-R2-TERMINAL-NOT-ELIGIBLE",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "(None, (N, 0, N, N, N), 'EVIDENCE_INCOMPLETE')",
+        "file": "test_ledger.py",
+        "line": 414
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "E01-R2-BOOLEAN-SIZE",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "('ValueError', (0, 0, 0, 0, 0), False)",
+        "file": "test_ledger.py",
+        "line": 415
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "E01-R2-ENCODER-EXACT-SIZE",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "[34, 120, 34, 10]",
+        "file": "test_ledger.py",
+        "line": 427
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "E01-R2-ENCODER-PLUS-ONE",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "'ValueError'",
+        "file": "test_ledger.py",
+        "line": 428
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "E01-R2-ENCODER-LARGE-STRING",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "'ValueError'",
+        "file": "test_ledger.py",
+        "line": 430
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "E01-R2-ENCODER-DEPTH9",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "'ValueError'",
+        "file": "test_ledger.py",
+        "line": 432
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "E03-R2-ERROR-CODE-IDENTITY",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "(True, -2147024891)",
+        "file": "test_ledger.py",
+        "line": 434
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "E04-R2-UNKNOWN-IS-NOT-LOSS",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "('RETURNED_RECORDS_COMPLETE', None, None, False)",
+        "file": "test_ledger.py",
+        "line": 435
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "T01",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "{\n        'queuedResult': None, 'entries': [], 'hiddenAccepted': False,\n        'gateOpen': False, 'cutoff': True, 'issuedCompleted': 'COMPLETION_OBSERVED',\n        'issuedPending': [], 'issuedDispatches': 1,\n    }",
+        "file": "test_control.py",
+        "line": 340
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "T02",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "(False, [], 25000, False)",
+        "file": "test_control.py",
+        "line": 345
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "T03",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "{\n        'cancelReturns': [True, False], 'targets': [_OWNED], 'cancelAttempts': 1,\n        'stop': {'requestStatus': 'SENT', 'ownedStatus': 'UNKNOWN',\n                 'providerStatus': 'UNKNOWN', 'scope': 'OWNED_INTERACTION_ONLY',\n                 'ackSourceRef': None},\n        'result': 'STOP_UNCONFIRMED', 'modelState': 'SEALED', 'polls': 0,\n        'successor': None, 'lateUnchanged': True, 'coordinatorPending': False,\n    }",
+        "file": "test_control.py",
+        "line": 352
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "T04",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "(True, {\n        'requestStatus': 'SENT', 'ownedStatus': 'ACK_OBSERVED',\n        'providerStatus': 'UNKNOWN', 'scope': 'OWNED_INTERACTION_ONLY',\n        'ackSourceRef': None,\n    }, 'INFORMATION_ONLY', False, True, False)",
+        "file": "test_control.py",
+        "line": 360
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "T05",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "(False, [_OWNED], 'UNKNOWN', 'STOP_UNCONFIRMED', 'BINDING_ERROR')",
+        "file": "test_control.py",
+        "line": 365
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "T05-late",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "(1, 30123, 123, 'CANCEL_TIMING_ERROR', 'STOP_UNCONFIRMED')",
+        "file": "test_control.py",
+        "line": 366
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "T05-missing",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "(0, None, 'STOP_UNCONFIRMED', 'CANCEL_TIMING_ERROR', False)",
+        "file": "test_control.py",
+        "line": 367
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "T05-no-owned",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "(0, [], 'STOP_UNCONFIRMED')",
+        "file": "test_control.py",
+        "line": 368
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "T06",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "{\n        'primaryRetained': True, 'code': -2147024891,\n        'secondaryCodes': ['EVIDENCE_INCOMPLETE', 'EVIDENCE_INCOMPLETE'],\n        'cancelAttempts': 1, 'targets': [_OWNED], 'result': 'STOP_UNCONFIRMED',\n        'coordinatorPending': False, 'settled': True, 'gateOpen': False,\n    }",
+        "file": "test_control.py",
+        "line": 369
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "T06-ledger-cancel",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "(False, True, 1, [_OWNED], 'STOP_UNCONFIRMED')",
+        "file": "test_control.py",
+        "line": 375
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "T06-dead-writer-cancel",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "(False, True, 1, [_OWNED], 'STOP_UNCONFIRMED')",
+        "file": "test_control.py",
+        "line": 376
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "T06-simultaneous",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "('CONTROL_ERROR', 'NOT_ESTABLISHED', False, 1)",
+        "file": "test_control.py",
+        "line": 377
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "T01-dependencies",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "(None, [], 'CONTROL_ERROR')",
+        "file": "test_control.py",
+        "line": 378
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "T01-hidden-actual-entry",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "(True, False, ['o:read', 'o:hidden'], 1, 'STOP_UNCONFIRMED')",
+        "file": "test_control.py",
+        "line": 379
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "T01-duplicate-entry",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "(None, ['o:read'], 'CONTROL_ERROR')",
+        "file": "test_control.py",
+        "line": 380
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "T02-invalid-origin",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "(False, [], None, 'UNKNOWN', 'CLOCK_ERROR')",
+        "file": "test_control.py",
+        "line": 381
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "T02-missing-entry-gate",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "([], False, 'CONTROL_ERROR')",
+        "file": "test_control.py",
+        "line": 382
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "T03-no-early-cancel",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "(False, 0, [], True)",
+        "file": "test_control.py",
+        "line": 383
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "T05-binding-entry",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "(False, [], 0, 'BINDING_ERROR')",
+        "file": "test_control.py",
+        "line": 384
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "T05-result-subject",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "(None, [], 'BINDING_ERROR')",
+        "file": "test_control.py",
+        "line": 385
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "T01-dependency-completion",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "('o:read', ['o:read'], 'o:next', ['o:read', 'o:next'], 'INFORMATION_ONLY')",
+        "file": "test_control.py",
+        "line": 386
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "T04-completion-not-ack",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "(False, 'COMPLETION_OBSERVED', 'UNKNOWN', 0, 'INFORMATION_ONLY')",
+        "file": "test_control.py",
+        "line": 387
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "T06-detached",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "(0, ['o:read'], 'o:read')",
+        "file": "test_control.py",
+        "line": 388
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "T06-invalid-hresult",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "('CONTRACT', 'CONTROL_ERROR')",
+        "file": "test_control.py",
+        "line": 389
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "T02-real-unavailable",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "({\n        'admission': {'preparationStatus': 'RECORDS_VALIDATED',\n                      'realStatus': 'NO_GO_CURRENT_ADMISSION',\n                      'reasons': ['REAL_TRANSPORT_UNAVAILABLE']},\n        'execution': {'modelState': 'BLOCKED', 'realState': 'NOT_RUN'},\n        'counts': {'modeledDispatch': 0, 'realDispatch': 0, 'cancelAttempts': 0,\n                   'realCancelAttempts': 0, 'confirmationPolls': 0},\n        'primaryError': None, 'secondaryErrors': [], 'result': 'NO_GO',\n        'executionGo': False,\n    }, True)",
+        "file": "test_control.py",
+        "line": 390
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "O01-zero-is-observed",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "('INFORMATION_ONLY',0,'OBSERVED','NOT_WOW64',None,[])",
+        "file": "test_core.py",
+        "line": 25
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "O02-preserve-vcpu-mismatch",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "(3,'MISMATCH','FAIL_EXPECTATION')",
+        "file": "test_core.py",
+        "line": 26
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "O03-unknown-channel",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "(None,'UNKNOWN','NOT_ESTABLISHED')",
+        "file": "test_core.py",
+        "line": 27
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "O03-declared-never-effective",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "'NOT_ESTABLISHED'",
+        "file": "test_core.py",
+        "line": 28
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "O03-planned-unobserved",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "(None,'NOT_CREATED_UNOBSERVED','UNESTABLISHED','NOT_ESTABLISHED')",
+        "file": "test_core.py",
+        "line": 29
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "O04-metadata-not-entitlement",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "('NOT_ESTABLISHED',True,True)",
+        "file": "test_core.py",
+        "line": 30
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "O05-denial-not-absence",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "(-2147024891,'NOT_ESTABLISHED',False,{'ACCESS_DENIED'},'UNESTABLISHED')",
+        "file": "test_core.py",
+        "line": 40
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "O06-honest-management-unknown",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "('INFORMATION_ONLY',False,47,None)",
+        "file": "test_core.py",
+        "line": 41
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "E04-core-truncated-source",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "('NOT_ESTABLISHED',True,True)",
+        "file": "test_core.py",
+        "line": 48
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "O05-empty-malformed-not-absence",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "True",
+        "file": "test_core.py",
+        "line": 57
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "I03-core-source-reuse",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "('NOT_ESTABLISHED',True)",
+        "file": "test_core.py",
+        "line": 64
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "O03-effective-coverage-not-defaulted",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "'NOT_ESTABLISHED'",
+        "file": "test_core.py",
+        "line": 70
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "O01-complete-scoped-output",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "(True,True,{'operationId','kind','targetRef','mode','execution','expected','facts','comparisons','provenance','primaryError','secondaryErrors','reasonCodes'})",
+        "file": "test_core.py",
+        "line": 75
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "O01-integrated-full-model",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "('q0-management-observation/3','INFORMATION_ONLY',dict(modeledDispatch=1,realDispatch=0,cancelAttempts=0,realCancelAttempts=0,confirmationPolls=0),False,list(DOMAINS),True)",
+        "file": "test_core.py",
+        "line": 79
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "I01-integrated-rejection",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "(None,'q0-management-rejection/1','NO_GO',0)",
+        "file": "test_core.py",
+        "line": 80
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "I02-integrated-real-missing",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "('REAL_REQUEST','q0-management-rejection/1','NO_GO',0,False)",
+        "file": "test_core.py",
+        "line": 81
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "r2-output-union-schema",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "(True,True)",
+        "file": "test_core.py",
+        "line": 85
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "r2-output-reject-fabricated-real-count",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "'ValueError'",
+        "file": "test_core.py",
+        "line": 89
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "E03-integrated-worstcase-preflight",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "True",
+        "file": "test_core.py",
+        "line": 90
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "E02-integrated-publisher-no-self-confirm",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "(3,True,True,None,True,True,True,True)",
+        "file": "test_core.py",
+        "line": 100
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "E03-integrated-dead-no-fallback",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "(1,False,False,None,True)",
+        "file": "test_core.py",
+        "line": 108
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "T06-integrated-no-result-after-seal",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "(1,0,'STOP_UNCONFIRMED')",
+        "file": "test_core.py",
+        "line": 117
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    },
+    {
+      "caseId": "T04-integrated-bound-ACK-source",
+      "expected": {
+        "kind": "UNEVALUATED_SOURCE_ASSERTION",
+        "expression": "('ACK_OBSERVED','s:owned','UNKNOWN',1,0,True)",
+        "file": "test_core.py",
+        "line": 130
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "reason": "Interpreter process could not be created; no test body executed."
+    }
+  ],
+  "dynamicSourceCases": [
+    {
+      "idExpression": "'I01-A-'+name",
+      "sourceFile": "test_validation.py",
+      "line": 120,
+      "status": "NOT_RUN",
+      "coverage": "Finite suffix/vector expansions retained in source; not evaluated or counted as executed."
+    },
+    {
+      "idExpression": "'I01-A-'+name",
+      "sourceFile": "test_validation.py",
+      "line": 150,
+      "status": "NOT_RUN",
+      "coverage": "Finite suffix/vector expansions retained in source; not evaluated or counted as executed."
+    },
+    {
+      "idExpression": "'I01-A-'+name",
+      "sourceFile": "test_validation.py",
+      "line": 159,
+      "status": "NOT_RUN",
+      "coverage": "Finite suffix/vector expansions retained in source; not evaluated or counted as executed."
+    },
+    {
+      "idExpression": "'P01-A-'+name",
+      "sourceFile": "test_validation.py",
+      "line": 240,
+      "status": "NOT_RUN",
+      "coverage": "Finite suffix/vector expansions retained in source; not evaluated or counted as executed."
+    },
+    {
+      "idExpression": "'P01-A-'+name",
+      "sourceFile": "test_validation.py",
+      "line": 254,
+      "status": "NOT_RUN",
+      "coverage": "Finite suffix/vector expansions retained in source; not evaluated or counted as executed."
+    },
+    {
+      "idExpression": "'P01-A-path-'+name",
+      "sourceFile": "test_validation.py",
+      "line": 264,
+      "status": "NOT_RUN",
+      "coverage": "Finite suffix/vector expansions retained in source; not evaluated or counted as executed."
+    },
+    {
+      "idExpression": "'O05-A-'+name",
+      "sourceFile": "test_validation.py",
+      "line": 296,
+      "status": "NOT_RUN",
+      "coverage": "Finite suffix/vector expansions retained in source; not evaluated or counted as executed."
+    },
+    {
+      "idExpression": "'O05-A-'+name",
+      "sourceFile": "test_validation.py",
+      "line": 300,
+      "status": "NOT_RUN",
+      "coverage": "Finite suffix/vector expansions retained in source; not evaluated or counted as executed."
+    },
+    {
+      "idExpression": "'I03-A-guest-expected-'+key",
+      "sourceFile": "test_validation.py",
+      "line": 357,
+      "status": "NOT_RUN",
+      "coverage": "Finite suffix/vector expansions retained in source; not evaluated or counted as executed."
+    },
+    {
+      "idExpression": "case['caseId']+'-A-declared'",
+      "sourceFile": "test_validation.py",
+      "line": 382,
+      "status": "NOT_RUN",
+      "coverage": "Finite suffix/vector expansions retained in source; not evaluated or counted as executed."
+    },
+    {
+      "idExpression": "'E02-R2-INVALID-' + suffix",
+      "sourceFile": "test_ledger.py",
+      "line": 421,
+      "status": "NOT_RUN",
+      "coverage": "Finite suffix/vector expansions retained in source; not evaluated or counted as executed."
+    },
+    {
+      "idExpression": "'E01-R2-ENCODER-' + suffix",
+      "sourceFile": "test_ledger.py",
+      "line": 425,
+      "status": "NOT_RUN",
+      "coverage": "Finite suffix/vector expansions retained in source; not evaluated or counted as executed."
+    },
+    {
+      "idExpression": "id",
+      "sourceFile": "test_control.py",
+      "line": 339,
+      "status": "NOT_RUN",
+      "coverage": "Finite suffix/vector expansions retained in source; not evaluated or counted as executed."
+    },
+    {
+      "idExpression": "'T02-' + label",
+      "sourceFile": "test_control.py",
+      "line": 350,
+      "status": "NOT_RUN",
+      "coverage": "Finite suffix/vector expansions retained in source; not evaluated or counted as executed."
+    }
+  ],
+  "r2BindingCases": [
+    {
+      "caseId": "r2-P01-success",
+      "expected": {
+        "status": "QUALIFIED",
+        "realStatus": "NO_GO_CURRENT_ADMISSION",
+        "gaps": []
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "source": "contract-fixtures.json and run_fake.py"
+    },
+    {
+      "caseId": "r2-P01-subject",
+      "expected": {
+        "status": "REJECTED",
+        "realStatus": "NO_GO_CURRENT_ADMISSION",
+        "gaps": [
+          {
+            "code": "TARGET_MISMATCH",
+            "field": "bindings.PIN.subjectRef",
+            "owner": "03",
+            "reason": "Pin binding subject differs from the required subject."
+          }
+        ]
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "source": "contract-fixtures.json and run_fake.py"
+    },
+    {
+      "caseId": "r2-P01-pin",
+      "expected": {
+        "status": "REJECTED",
+        "realStatus": "NO_GO_CURRENT_ADMISSION",
+        "gaps": [
+          {
+            "code": "PROVENANCE_UNVERIFIED",
+            "field": "bindings.PIN.pinSha256",
+            "owner": "03",
+            "reason": "Supplied pin differs from the independent required pin."
+          }
+        ]
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "source": "contract-fixtures.json and run_fake.py"
+    },
+    {
+      "caseId": "r2-P01-root",
+      "expected": {
+        "status": "REJECTED",
+        "realStatus": "NO_GO_CURRENT_ADMISSION",
+        "gaps": [
+          {
+            "code": "TARGET_MISMATCH",
+            "field": "bindings.WRITER_CREATE.rootRef",
+            "owner": "03",
+            "reason": "Supplied root differs from the approved root."
+          }
+        ]
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "source": "contract-fixtures.json and run_fake.py"
+    },
+    {
+      "caseId": "r2-P01-ancestry",
+      "expected": {
+        "status": "REJECTED",
+        "realStatus": "NO_GO_CURRENT_ADMISSION",
+        "gaps": [
+          {
+            "code": "BINDING_ERROR",
+            "field": "bindings.ANCESTRY.nodes.reparseTag",
+            "owner": "03",
+            "reason": "A supplied ancestor has a nonzero reparse tag."
+          }
+        ]
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "source": "contract-fixtures.json and run_fake.py"
+    },
+    {
+      "caseId": "r2-P01-hardlink",
+      "expected": {
+        "status": "REJECTED",
+        "realStatus": "NO_GO_CURRENT_ADMISSION",
+        "gaps": [
+          {
+            "code": "BINDING_ERROR",
+            "field": "bindings.ANCESTRY.nodes.hardlinkCount",
+            "owner": "03",
+            "reason": "A supplied node has a hardlink count other than one."
+          }
+        ]
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "source": "contract-fixtures.json and run_fake.py"
+    },
+    {
+      "caseId": "r2-P01-identity",
+      "expected": {
+        "status": "REJECTED",
+        "realStatus": "NO_GO_CURRENT_ADMISSION",
+        "gaps": [
+          {
+            "code": "BINDING_ERROR",
+            "field": "bindings.ANCESTRY.nodes.currentIdentity",
+            "owner": "03",
+            "reason": "Supplied current identity differs from the sealed identity."
+          }
+        ]
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "source": "contract-fixtures.json and run_fake.py"
+    },
+    {
+      "caseId": "r2-P01-writer",
+      "expected": {
+        "status": "REJECTED",
+        "realStatus": "NO_GO_CURRENT_ADMISSION",
+        "gaps": [
+          {
+            "code": "BINDING_ERROR",
+            "field": "bindings.WRITER_CREATE.soleWriter",
+            "owner": "03",
+            "reason": "Exclusive writer ownership is not affirmed."
+          }
+        ]
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "source": "contract-fixtures.json and run_fake.py"
+    },
+    {
+      "caseId": "r2-P01-existing-leaf",
+      "expected": {
+        "status": "REJECTED",
+        "realStatus": "NO_GO_CURRENT_ADMISSION",
+        "gaps": [
+          {
+            "code": "WRITER_ERROR",
+            "field": "bindings.WRITER_CREATE.leafExists",
+            "owner": "03",
+            "reason": "CREATE_NEW cannot admit an existing leaf."
+          }
+        ]
+      },
+      "actual": null,
+      "status": "NOT_RUN",
+      "source": "contract-fixtures.json and run_fake.py"
+    }
+  ],
+  "r2OperationCases": [
+    {
+      "caseId": "r2-O01-complete-output",
+      "expected": "Exact complete supplied r2 OperationResult, comparisons recomputed by same core",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "caseId": "r2-O05-complete-output",
+      "expected": "Exact complete supplied r2 OperationResult, comparisons recomputed by same core",
+      "actual": null,
+      "status": "NOT_RUN"
+    }
+  ],
+  "rawFailure": {
+    "artifact": "raw-run-01.json",
+    "receipt": "395970",
+    "exit": 1,
+    "classification": "INTERPRETER_PROCESS_CREATION_FAILURE_PERMISSION_CAUSE_NOT_ESTABLISHED",
+    "automaticApprovalReviewRejectionObserved": false,
+    "retry": false,
+    "alternateRuntime": false
+  },
+  "limitations": [
+    "All behavioral assertions/finite r2 examples NOT_RUN; no AST-only check claimed as fake validation",
+    "Literal source index excludes evaluated dynamic suffix expansions; dynamic calls recorded separately",
+    "Logical interleavings do not certify real concurrency or filesystem/native confinement",
+    "Independent08 source/fake review pending; no implementation acceptance or actualQ0 claim"
+  ]
+}

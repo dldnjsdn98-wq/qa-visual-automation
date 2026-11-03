@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "task": "BACKEND-OCR-001",
+  "status": "PREPARATION_ONLY_EXECUTION_NOT_AUTHORIZED_REQUIRES08_AND_PM",
+  "requested_model": "gpt-6.1-sol/high",
+  "actual_model": "unverified",
+  "pins": [
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-toolchain-metadata-20261031-01/collect-fixed-toolchain-metadata.ps1",
+      "length": 19696,
+      "sha256": "c0c42921ecfdcbb8d68943abdf7046f251561354cf3333f7c4020dceec644b34"
+    },
+    {
+      "path": "desktop/bootstrap/build_bootstrap.py",
+      "length": 66170,
+      "sha256": "93a48038a34955834ab461ab1610720724a8737f442383f3dfed4def8fff8fe8"
+    },
+    {
+      "path": "tests/backend/test_desktop_builder_binding.py",
+      "length": 44778,
+      "sha256": "6feae5c79edae230619bd592f44c9b1028c58c9b2e38c95365ad91ae3c0c25d2"
+    },
+    {
+      "path": "desktop/bootstrap/trust-policy.json",
+      "length": 457,
+      "sha256": "511f76c8b7b3dbe605791589e0c1662f6724c3b4df421479778d0fb1fd2b1bdf"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-supply-binding-20261031-01/candidate-verification-lock.json",
+      "length": 421355,
+      "sha256": "312a94fef93bb2be2b6fe9f34e40782fd863ce6437faad4eaf515458f59a691b"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/run-static-observation-isolated-bounded.ps1",
+      "length": 10190,
+      "sha256": "c3f93023a6123c196eaf736a5ae4e46659dc0178bd118212dc16d761d5cf74a2"
+    }
+  ],
+  "caller_executable": "C:/Users/dldnj/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/powershell/pwsh.exe",
+  "caller_arguments": [
+    "-NoLogo",
+    "-NoProfile",
+    "-NonInteractive",
+    "-File",
+    "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-toolchain-metadata-20261031-01\\collect-fixed-toolchain-metadata.ps1",
+    "-PlanSha256",
+    "<exact externally supplied SHA256 after08/PM>"
+  ],
+  "cwd": "C:/Dev/qa-visual-automation",
+  "fresh_run": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-toolchain-metadata-20261031-01\\execution-1",
+  "receipt": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-toolchain-metadata-20261031-01\\toolchain-metadata-candidate.json",
+  "creation": "CreateNew only; existing run/receipt stops; preflight failure before run has only fixed CLI UNKNOWN/exit1, never permission for retry",
+  "host_preflight": "NOT_RUN_NOW. Fixed path only, no recursive/directory/provider discovery; absence/denial/unsupported metadata UNKNOWN, no alternate root/key/install/download",
+  "vswhere": {
+    "path": "C:/Program Files (x86)/Microsoft Visual Studio/Installer/vswhere.exe",
+    "expected_existence": "UNKNOWN_NOT_CHECKED",
+    "expected_hash": "UNKNOWN_NOT_CHECKED_NOT_AUTHENTICATED",
+    "argv": [
+      "-latest",
+      "-products",
+      "*",
+      "-requires",
+      "Microsoft.VisualStudio.Component.VC.Tools.x86.x64",
+      "-format",
+      "json",
+      "-utf8"
+    ],
+    "maximum_starts": 1,
+    "image_bytes_max": 16777216,
+    "before_after": "Hold read-only/share-read file stream during Start/run; repeated SHA256/length/creation/write/attributes/FileVersion and nonreparse path checks; no physical FileID or signer guarantee"
+  },
+  "scope": {
+    "VS_result": "Exactly one JSON object in array, depth8, duplicate top-level fields rejected, product enum + numeric version + complete/launchable, private absolute canonical nonreparse drive root",
+    "MSVC_default": "Only ${VS_ROOT}/VC/Auxiliary/Build/Microsoft.VCToolsVersion.default.txt",
+    "MSVC_default_bytes_max": 4096,
+    "MSVC_version": "Strict ASCII three numeric components, no interpolation/eval/environment expansion",
+    "MSVC_images": [
+      "${VS_ROOT}/VC/Tools/MSVC/<observed version>/bin/Hostx64/x64/cl.exe",
+      "${VS_ROOT}/VC/Tools/MSVC/<observed version>/bin/Hostx64/x64/link.exe"
+    ],
+    "image_bytes_max_each": 67108864,
+    "image_execution": "NEVER",
+    "hash_reads_each": 2,
+    "maximum_explicit_hash_bytes": 301998080,
+    "SDK_registry_view": "Registry32",
+    "SDK_key": "HKLM/SOFTWARE/Microsoft/Microsoft SDKs/Windows/v10.0",
+    "SDK_values": [
+      "ProductVersion",
+      "InstallationFolder"
+    ],
+    "registry": "Read-only single key, exactly those2 names plus kinds and same-value rereads; no enumeration/alternate view/key; REG_SZ only/DoNotExpandEnvironmentNames",
+    "SDK_root": "Private canonical nonreparse absolute drive directory; version/root checked, no SDK bin/include/lib enumeration or contents",
+    "file_identity": "Pre/post held and reopened read-only handles + repeated digest/length/creation/write/attributes/FileVersion; not a FileID/namespace lease",
+    "path_rules": "No UNC/device/relative/ADS/control/env/normalization/reserved/trailing-dot-space aliases; exact root+fixed relative path boundary; nonreparse regular local file/directory checks before/after"
+  },
+  "capture": {
+    "stdout_bytes_max": 65536,
+    "stderr_bytes_max": 65536,
+    "mechanism": "One at-most8192 ReadAsync outstanding per stream; request<=remaining; process clock polled in <=25ms slices; completed task result only; stop at exact cap without extra sentinel byte",
+    "at_cap": "UNKNOWN, even if exactly65536 would have been complete; no further read or fallback",
+    "raw_storage": "Memory only. Disk records completed-chunk-prefix length/SHA256+EOF/capped/failed. Complete_body true only on observed EOF without cap/fault; no stdout.bin/stderr.bin",
+    "privacy": "No raw JSON/absolute installation roots/exception messages/user/host/env/account/license/key/cert/connection values. Fixed failure codes/stages only. Root tokens ${VS_ROOT}/${SDK_ROOT}; whitelisted numeric metadata/length/hash only",
+    "sanitized_json_max_each": 32768,
+    "child_wait_ms": 60000,
+    "common_drain_ms": 10000,
+    "owned_termination_confirmation_ms": 5000,
+    "cleanup": "Reuses prior Process identity/same SafeHandle/PID/startUTC/one parameterless Kill()/finite remaining confirmation. No name/PID reacquisition/tree kill. Unsafe identity=>no request/UNKNOWN. Pending pipe/tasks rooted, no sync Process/pipe Dispose",
+    "outcome": "Any cap/format/drift/missing/denial/nonzero/deadline/unconfirmed path UNKNOWN/noRetry/noReset/noOverlap; candidate only after normal exit0/drain/metadata and postpins",
+    "limits": "Managed wait and explicit byte limits, not global OS IO/kernel/runtime shutdown or supplier-trust guarantee"
+  },
+  "output_fields": [
+    "Fixed source tokens and optional known relative names",
+    "vswhere/file metadata length/SHA256/numeric FileVersion and before_after_match",
+    "VS product enum+VS installationVersion distinct from MSVC defaultVersion/cl-link FileVersion",
+    "SDK productVersion and token root, repeated value/kind match",
+    "Child/wrapper identity, exit/deadline/drain/fixed error-stage status, raw stream digests only",
+    "candidate_auto_update=false; compatibility/signature/ABI/SDK files UNKNOWN; operationalHOLD"
+  ],
+  "missing_results": "VSWHERE_FILE/HOST_PATH_ABSENT_UNKNOWN is absence at that fixed path, NOT uninstalled. MSVC/SDK missing stops, no candidate/alternate path; terminal retains sanitized stage/code. Preflight cannot create record=>only safe CLI nonzero, grant not reset.",
+  "no_effects": "No current host lookups/registry/collector execution; future no cl/link execution, install/download/Python/pytest/nativebuild or product/shared changes",
+  "actual_executions": 0,
+  "current_compiler_sdk_values": "UNCHANGED_NULL",
+  "new_framework": "NONE; one fixed collector/capture script, no classes/modules/generic runner",
+  "created_utc": "2026-10-31T11:10:49.6538957+00:00"
+}

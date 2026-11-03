@@ -1,0 +1,10 @@
+{
+  "path": ".orchestration/handoffs/PM-mcp-retry-exception-20261012-01.md",
+  "bytes": 2263,
+  "sha256": "089875a7849c1715c5d39e5d3f44a0cc85b18b0bbc0d7a494181de5e35512bf8",
+  "notice_received": true,
+  "applicable_outstanding_denied_calls": 0,
+  "retries": 0,
+  "scope_expanded": false,
+  "effective_permission_claim": "UNVERIFIED_USER_REPORT_NOT_SETTINGS_CHANGE"
+}

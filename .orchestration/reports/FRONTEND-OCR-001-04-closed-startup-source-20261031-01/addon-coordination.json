@@ -1,0 +1,16 @@
+{
+  "producer_thread": "01a06f50-21ad-7d41-9c55-676bf7d3d4fd",
+  "api": "openBStartupDelivery({pipeName,inheritedBHandle,deadlineMs}) -> Promise<NativeBDelivery>",
+  "export_count": 1,
+  "cli": ["--b-pipe", "<locator>", "--b-handle", "<canonical positive decimal u64>"],
+  "methods": ["getStaticExpectation", "getObservedFacts", "readContextFrame", "writeAckFrame", "onLoss", "isActive", "revoke", "closeAndDrain"],
+  "factory_failure": "03 explicitly confirmed: reject only before work or after positive partial drain; partial UNKNOWN resolves inactive opaque delivery with retained native references; if safe delivery cannot be formed, keep Promise pending, never reject as an exit permit.",
+  "native_input": "desktop/native/build/Release/qa_b_startup_peer.node",
+  "native_installed": "desktop/dist/native/qa_b_startup_peer.node",
+  "pin_header_producer": "03 reports desktop/bootstrap/generated/b_build_pins.h; no04 writes",
+  "runtime_target": "Electron45.2.1; Node-API C/C++ only, no node-addon-api; native headers/ABI/toolchain NOT_RUN",
+  "m_closure": ["dist/main/index.cjs", "dist/main/control-request-boundary.js", "dist/native/qa_b_startup_peer.node"],
+  "producer_limitations_reported": "03 reports mandatory TUF/crypto dependencies absent, its pytest NOT_RUN; native finalizer/root-last implementation gaps still remain.04 does not claim producer completion or real verifier/native success.",
+  "latest_native_source_report": "03 subsequently reports APIv1/gyp/pin-header and factory UNKNOWN/reject boundary source complete, native build/load/test0; holds a restricted duplicate rather than claiming an observed full inherited granted-mask, and does not claim offline Authenticode fresh-revocation guarantees. Native post-PyFinalize tail still in progress; fresh-seed schema delta is with PM.",
+  "note": "Coordination statements, not independently observed kernel guarantees or executed native results. No ownership transfer. Existing04 checks are not rerun for this message."
+}

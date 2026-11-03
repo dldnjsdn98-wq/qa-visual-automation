@@ -159,6 +159,48 @@
       "result": "PASS_REJECTED_IN_MEMORY"
     },
     {
+      "name": "source case ambiguity despite compact IDs",
+      "expected": "SOURCE_CASE_AMBIGUITY",
+      "actual": "SOURCE_CASE_AMBIGUITY",
+      "result": "PASS_REJECTED_IN_MEMORY"
+    },
+    {
+      "name": "duplicate positive binding drops another edge",
+      "expected": "CHECK_EDGE_BIJECTION",
+      "actual": "CHECK_EDGE_BIJECTION",
+      "result": "PASS_REJECTED_IN_MEMORY"
+    },
+    {
+      "name": "consumer changed with original slot",
+      "expected": "CONSUMER_FIRST_CANDIDATE",
+      "actual": "CONSUMER_FIRST_CANDIDATE",
+      "result": "PASS_REJECTED_IN_MEMORY"
+    },
+    {
+      "name": "false target is not observed null negative",
+      "expected": "POSITIVE_EXACT_SHAPE",
+      "actual": "POSITIVE_EXACT_SHAPE",
+      "result": "PASS_REJECTED_IN_MEMORY"
+    },
+    {
+      "name": "nonboolean skip cannot disappear from partition",
+      "expected": "SKIP_EXACT_PARTITION",
+      "actual": "SKIP_EXACT_PARTITION",
+      "result": "PASS_REJECTED_IN_MEMORY"
+    },
+    {
+      "name": "duplicate delta target",
+      "expected": "DELTA_TARGET_BIJECTION",
+      "actual": "DELTA_TARGET_BIJECTION",
+      "result": "PASS_REJECTED_IN_MEMORY"
+    },
+    {
+      "name": "cache delta overwrites UI",
+      "expected": "DELTA_CACHE_CATEGORY",
+      "actual": "DELTA_CACHE_CATEGORY",
+      "result": "PASS_REJECTED_IN_MEMORY"
+    },
+    {
       "name": "synthetic shared context multiple package roots",
       "result": "PASS_SYNTHETIC_ONLY_NOT_SAVED_OBSERVATION"
     }
@@ -169,5 +211,5 @@
   "materialization": "NOT_RUN",
   "independentReview": "PENDING",
   "executionGo": false,
-  "elapsedMs": 1666
+  "elapsedMs": 1921
 }

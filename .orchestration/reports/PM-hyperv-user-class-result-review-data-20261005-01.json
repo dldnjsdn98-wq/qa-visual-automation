@@ -1,0 +1,16 @@
+{
+  "manifest": ".orchestration/reports/PM-hyperv-user-class-result-inputs-20261005-01.json",
+  "manifest_sha256": "695fa221ed04f5d7a88397e79537e7eab4ac98eda9c619512b0919ff036d5832",
+  "manifest_bytes": 2213,
+  "activation": ".orchestration/handoffs/REVIEW-HYPERV-READINESS-001-user-class-result-activation-20261005-01.md",
+  "activation_sha256": "1ca8f2c28ea29915ff07713cfd7b433476ed84eb8aee46c26801507669ec0367",
+  "activation_bytes": 3587,
+  "report": ".orchestration/reports/REVIEW-HYPERV-READINESS-001-08-user-class-result-20261005-01.md",
+  "report_sha256": "7f29dedf331c63e6480f1ae87c02fb760223ff86bb45043f921914a906bb99a1",
+  "report_bytes": 10731,
+  "handoff": ".orchestration/handoffs/REVIEW-HYPERV-READINESS-001-08-user-class-result-20261005-01.md",
+  "handoff_sha256": "e82a0eec59b8e8a574d7738ec3cee470fc10fcc6995b0a8494bfce0ea3897098",
+  "handoff_bytes": 4754,
+  "independent_verdict": "ACCEPTED",
+  "independent_executable": "NOT_APPLICABLE_RESULT_RECORD_ONLY"
+}

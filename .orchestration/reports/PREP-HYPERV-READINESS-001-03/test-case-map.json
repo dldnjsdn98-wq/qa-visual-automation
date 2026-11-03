@@ -1,0 +1,42 @@
+{
+  "schema_version": 3,
+  "task_id": "PREP-HYPERV-READINESS-001",
+  "owner": "03 tests support",
+  "requested_model": "gpt-6.1-sol",
+  "requested_reasoning": "high",
+  "actual_model": "unverified",
+  "test_execution": "NOT_RUN_BY_SUPPORT_PARENT_ONLY",
+  "actual_management_native_input_counts": {"management": 0, "native": 0, "input": 0},
+  "contract_sha256": "f25122df0d90d03a76c9d64d7df216f8b90de048ea954738ce062864308da0a4",
+  "activation_sha256": "ab2643150888a9cfa629aa80cb17d98a7d875c7d58f4e63affcf8cc08b966c0e",
+  "comparison_scope": "Saved Test-ClockValue, Test-ScalarAdmission and Test-ReadAdmission literal condition expressions translated to a restricted Python AST and independently evaluated; injected pure writer/clock/read callbacks compare admission outcomes. The complete PS payload is never interpreted or executed. JS has static anchors only.",
+  "actual_not_run": ["readiness.ps1", "agent-binding.js.txt", "PowerShell child", "historical PowerShell parser", "native management calls", "runtime qualification", "tool input/cancellation"],
+  "cases": [
+    {"id": "F01", "tests": "missing_actual_requirement, cross_boundary_latch_absence, wrong_payload_identity", "actual_anchors": ["Test-ReadAdmission identity/order/count", "JS admitted/prelaunch rejection"], "claim": "fake prelaunch rejection and model-only no-start"},
+    {"id": "F02", "tests": "three_actual_modeled_callbacks, explicit_exit_zero, JS_timer_lifetime", "actual_anchors": ["three exact saved calls in order", "Number.isInteger(initial.exit_code)", "disarm/settleTimer"], "claim": "modeled callback order and static binding; live execution NOT_RUN"},
+    {"id": "F03", "tests": "timer_29999_then_30000", "actual_anchors": ["setTimeout30000", "await timerGate", "one U+0003 input"], "claim": "injected timer boundary only"},
+    {"id": "F04", "tests": "delayed_payload_origin, timer_latches, ordinary_origin_late_R1, delayed_continuation_R2", "actual_anchors": ["Test-ClockValue now>=deadline", "local p0 initializer", "late explicit exit branch"], "claim": "separate fixture c0/p0; no real origin mapping"},
+    {"id": "F05", "tests": "no_session_missing_exit_terminal_text", "actual_anchors": ["JS NO_SESSION/disarm", "STOP_UNCONFIRMED"], "claim": "no native stop or per-read absence inferred"},
+    {"id": "F06", "tests": "input_failure_or_missing_exit_consumes_attempt", "actual_anchors": ["inputReserved before write_stdin", "CANCEL_INPUT_SENT/FAILED", "input response exit branch"], "claim": "fake request attempt, no cancellation success certificate"},
+    {"id": "F07", "tests": "tool_error_disarms", "actual_anchors": ["LAUNCH_TOOL_ERROR catch", "settled disarm"], "claim": "no fake further calls or absence inference"},
+    {"id": "F08", "tests": "R1_nonrunning, exact_error_identity, saved_read_admission", "actual_anchors": ["Test-ReadAdmission priorOk", "R1_NOT_RUNNING", "Write-InvocationError", "R2_INVALID_SCHEMA"], "claim": "selected state/error and modeled successor denial"},
+    {"id": "F09", "tests": "cardinality_schema_selected_fields_no_followup", "actual_anchors": ["Set-InvalidResult NOT_ESTABLISHED", "R3 cardinality", "Write-ReturnedEntry"], "claim": "returned query can prove entry even when selected result malformed; source error does not"},
+    {"id": "F10", "tests": "scalar_utf16, required_scalar_257, label_64_65, all_application_row_classes, 64_rows_size, exact_1MiB, serialized_JSON_escape, raw_envelope_edge, compound_error, serializer_faults", "actual_anchors": ["Test-ScalarAdmission", "ConvertTo-Json scalar", "UTF16 char normalization", "all rows++", "Write-SelectedError clipped row", "Set-FirstError"], "claim": "pure admission and serialization boundaries; source-label trailing-newline mismatch intentionally detectable"},
+    {"id": "F11", "tests": "receiver_loss, local_writer_failure, writer_callback_fault_phase, incomplete_prefix", "actual_anchors": ["Write-ScalarRow catch writerOk=false", "no fallback output", "JS receiver overflow"], "claim": "receiver loss never sets payload-local writer fault"},
+    {"id": "F12", "tests": "saved_clock_conditions, invalid_initial_clock, signed_long_boundary, post_writer_clock_recheck, source_boundary_mutation, clock_dispatch_gap, forward_jump", "actual_anchors": ["Test-ClockValue", "MaxValue-300000000", "Enter-Read clock check before/after admission row"], "claim": "strict equality/backward/range gates, no monotonic/wall-clock/runtime guarantee"},
+    {"id": "F13", "tests": "reservation_reentrant_dispatch, intent_increment_dispatch_failure, actor_spoof, conflicting_evidence, visibility_filtering", "actual_anchors": ["counts++ immediately before saved call", "error execution/count UNKNOWN", "inputReserved before dispatch", "await/disarm lifetime"], "claim": "native entry never inferred from intent; actual routing NOT_RUN"}
+  ],
+  "traces": [
+    {"id": "T1", "tests": "F01 missing actual requirement and wrong identity", "receiver": "prelaunch rejection yields NOT_RUN/count0"},
+    {"id": "T2", "tests": "F04 delayed payload origin, delayed owned response and R2 continuation", "receiver": "controller STOP_UNCONFIRMED; hidden P reads UNKNOWN despite model counts1/1/0"},
+    {"id": "T3", "tests": "F11 receiver-loss continuation, F04 companion late completion", "receiver": "usable entry only gives START_OBSERVED/outcomeUNKNOWN; hidden remaining reads UNKNOWN"},
+    {"id": "T4", "tests": "F04 ordinary origin expiry and F13 filtered local-denial evidence", "receiver": "visible model denial count0; hidden denial UNKNOWN"},
+    {"id": "T5", "tests": "F02 late exit0 and F11 writer failure with time remaining", "receiver": "exit0 alone leaves all read history UNKNOWN; local writer fault stops model progression"}
+  ],
+  "handoff_notes": [
+    "Support never ran pytest; parent must run the exact authorized project .venv command after freeze.",
+    "Native ancestor messaging was rejected by the app; no repeat or alternate routing attempted. Final handoff is the notification.",
+    "Test F10 label A plus final newline asserts rejection. The saved regex ending dollar may accept that label; parent should adjudicate and fix source within scalar contract rather than weaken this assertion.",
+    "Boundary tests count final JSON bytes and summary together. Valid trailing JSON whitespace pads the publication to exactly 983040+65536=1048576, then each allocation +1 is rejected. Serializer-specific raw reserve edge is separately exercised."
+  ]
+}

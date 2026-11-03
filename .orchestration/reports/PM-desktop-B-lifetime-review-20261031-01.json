@@ -1,0 +1,29 @@
+{
+  "operations": [
+    {
+      "expected": "F1_LIFETIME_CORRECTION_RUNNING",
+      "keys": [
+        "desktop_B_boundary_preparation_20261031",
+        "status"
+      ],
+      "value": "08_F1_LIFETIME_REVIEW_RUNNING"
+    },
+    {
+      "expected": null,
+      "keys": [
+        "desktop_B_boundary_preparation_20261031",
+        "lifetime_review"
+      ],
+      "value": {
+        "tests": "NOT_RUN",
+        "actual": "unverified",
+        "requested_model": "gpt-6.1-sol/high",
+        "sha256": "f485bd787f78f0797c1c240c01c3605e36eab5cd8c457ad178d0e21c6ff56407",
+        "product_activation": false,
+        "start_observed": true,
+        "turn": "01a18fa7-bfbf-7431-8830-8530285cc385",
+        "path": ".orchestration/handoffs/ARCH-OCR-001-02-desktop-B-lifetime-correction-20261031-01.md"
+      }
+    }
+  ]
+}

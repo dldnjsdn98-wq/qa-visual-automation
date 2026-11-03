@@ -1,0 +1,151 @@
+{
+  "checks": [
+    {
+      "sha256": "c6ea345e70c499a68013d4744550d5fa0bbf92301160cb5bf6639d5f470b3663",
+      "path": ".orchestration/handoffs/PM-prototype-container-identity-local-run-20261009-01.md",
+      "bytes": 3918
+    },
+    {
+      "sha256": "e38950df36530258eaec0c7cac07eed160a1d2374eced12fcc4e0b2b905e447c",
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-prototype-container-identity-20261009-01/container-identity.ps1",
+      "bytes": 5000
+    }
+  ],
+  "name": "prototype-container-identity-user-local-activation",
+  "receipt": {
+    "status": "PASS_DIRECT_USER_EXACT_ONE_LOCAL_ACTIVATION",
+    "question_message": "msg_0f31b60298f8acb5016ac8bfe1cb8c8191b7ee98f2c3bcb6e7",
+    "actual_execution": "NOT_OBSERVED",
+    "pause_message": "01a12058-ec4e-7492-bc14-8da70e64a222",
+    "source_message": "01a12058-c0d4-7432-bec5-235271c126db"
+  },
+  "operations": [
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "container_identity",
+        "status"
+      ],
+      "value": "USER_LOCAL_ONE_AUTHORIZED_WAITING_RESULT_QUIET"
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "container_identity",
+        "target_query_authorized"
+      ],
+      "value": true
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "container_identity",
+        "target_query_attempts"
+      ],
+      "value": null
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "container_identity",
+        "live_choice",
+        "status"
+      ],
+      "value": "DIRECT_USER_CONSENT_INTAKEN"
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "container_identity",
+        "live_choice",
+        "authorization"
+      ],
+      "value": true
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "container_identity",
+        "live_choice",
+        "actual_invocations"
+      ],
+      "value": null
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "container_identity",
+        "local_execution"
+      ],
+      "value": {
+        "handoff": {
+          "sha256": "c6ea345e70c499a68013d4744550d5fa0bbf92301160cb5bf6639d5f470b3663",
+          "path": ".orchestration/handoffs/PM-prototype-container-identity-local-run-20261009-01.md",
+          "bytes": 3918
+        },
+        "instruction_delivery": "PENDING",
+        "max_invocations": 1,
+        "PM_role_execution_authorized": false,
+        "actual_execution": "NOT_OBSERVED",
+        "status": "AUTHORIZED_USER_LOCAL_ONLY",
+        "source_text": "ㅇㅇ 파워셀 시작 알려줘",
+        "actual_invocations": null,
+        "source_message": "01a12058-c0d4-7432-bec5-235271c126db",
+        "fixed_packet": {
+          "sha256": "e38950df36530258eaec0c7cac07eed160a1d2374eced12fcc4e0b2b905e447c",
+          "path": ".orchestration/reports/BACKEND-OCR-001-03-prototype-container-identity-20261009-01/container-identity.ps1",
+          "bytes": 5000
+        },
+        "PM_receipt": "$EVENT_RECEIPT_PIN",
+        "DB_execution_authorized": false
+      }
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "user_action_wait"
+      ],
+      "value": {
+        "automation_pause_actual": "NOT_VERIFIED_BY_PM",
+        "no_role_restart": true,
+        "next": "User result or new direct instruction only",
+        "not_permanent_stop": true,
+        "status": "QUIET_WAIT_AFTER_CURRENT_INSTRUCTION_DELIVERY",
+        "source_text": "그리고 부탁하는거 있으면 지시갱신도 잠시 멈춰줘!",
+        "no_followup_or_reminder": true,
+        "automation_pause_owner": "COORDINATOR",
+        "source_message": "01a12058-ec4e-7492-bc14-8da70e64a222"
+      }
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "next_user_choice",
+        "status"
+      ],
+      "value": "EXACT_ONE_CONSENT_RECEIVED_WAITING_USER_RESULT"
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "next"
+      ],
+      "value": "Deliver fixed reviewed script once for user-local execution only, then quiet wait. Coordinator handles qa pause; no role restarts/reminders/new probes while waiting."
+    },
+    {
+      "keys": [
+        "project_state_updates",
+        "current_milestone"
+      ],
+      "value": "PROTOTYPE_CONTAINER_IDENTITY_USER_RESULT_QUIET_WAIT"
+    }
+  ]
+}

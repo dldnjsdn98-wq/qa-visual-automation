@@ -1,0 +1,12 @@
+{
+  "task": "BACKEND-OCR-001",
+  "mode": "Initial",
+  "activation_id": "PM-CRYPTO-INITIAL-20261031-01",
+  "manifest_sha256": "f9b894276da1e50eef6e0c6e0dd708344dfc1b1a61aafb7051373cdb9a5b856d",
+  "review_path": "C:\\Dev\\qa-visual-automation\\.orchestration\\handoffs\\REVIEW-03-fixed-crypto-execution-20261031-01.md",
+  "review_sha256": "1b2dfefda0b44414e91f410c970878a30e56f868d924de0e2f9064eb5f73483e",
+  "caller_correlation_tag": "PM03-CRYPTO-INITIAL-20261031-01",
+  "wrapper_pid": 23204,
+  "started_at": "2026-10-31T04:34:53.6147492+00:00",
+  "authority": "External explicit PM activation required; supplied identifiers alone are not proof"
+}

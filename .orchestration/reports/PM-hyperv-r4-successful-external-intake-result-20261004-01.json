@@ -1,0 +1,84 @@
+{
+  "result": "PASS_CURRENT_HUMAN_EXTERNAL_R4_EXECUTION_EVIDENCE_INTAKE",
+  "channel": "HUMAN_EXTERNAL_POWERSHELL",
+  "receipt": ".orchestration/reports/PM-hyperv-r4-pure-verification-20261004-01/run-20261004T134532716Z-cc838af614dd48bd91bd4f471fadd220/receipt.json",
+  "receipt_sha256": "a82393b556aaffa3f26b3c40ff30ba633d2e994f4ff8af159cb7a5a88e73821b",
+  "receipt_bytes": 42717,
+  "candidate_id": "PREP-HYPERV-READINESS-001/03/r4-01",
+  "candidate_sha256": "b4dae85f12d6440c0c6c4a2f90e1c3b49395d47114aa5ee5860d6d2f03215720",
+  "runner": ".orchestration/reports/PM-hyperv-r4-pure-verification-20261004-01/verify-r4-utf8.ps1",
+  "runner_sha256": "460e605261ce5cae80e6f5c5cb3038075f086d277f9ec28b5938b7e7501bd0b7",
+  "runner_bytes": 16586,
+  "execution_attempts": 1,
+  "process_started": true,
+  "exit_code": 0,
+  "start_utc": "2026-10-04T13:45:32.9834823Z",
+  "end_utc": "2026-10-04T13:45:35.3583370Z",
+  "observed_process_seconds": 2.374855,
+  "argv": [
+    "-m",
+    "pytest",
+    ".orchestration/reports/PREP-HYPERV-READINESS-001-03/test_readiness_policy.py",
+    "-q",
+    "--tb=line",
+    "-p",
+    "no:cacheprovider",
+    "--junitxml=C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\PM-hyperv-r4-pure-verification-20261004-01\\run-20261004T134532716Z-cc838af614dd48bd91bd4f471fadd220\\pytest.xml",
+    "--confcutdir=C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\PREP-HYPERV-READINESS-001-03",
+    "-c",
+    "C:\\Dev\\qa-visual-automation\\pyproject.toml"
+  ],
+  "powershell_version": "5.1.26100.9444",
+  "actual_python_version": null,
+  "actual_pytest_version": null,
+  "executed_testcases": 480,
+  "passed": 480,
+  "failed": 0,
+  "errors": 0,
+  "skipped": 0,
+  "collected": null,
+  "collected_basis": "No explicit collection header; actual JUnit testcase total recorded separately",
+  "stdout_result": "480 passed in 2.07s",
+  "junit_suite": {
+    "name": "pytest",
+    "tests": "480",
+    "failures": "0",
+    "errors": "0",
+    "skipped": "0",
+    "time": "2.044"
+  },
+  "class_counts": {
+    ".orchestration.reports.PREP-HYPERV-READINESS-001-03.test_readiness_policy": 480
+  },
+  "before_after_candidate_pins": 47,
+  "before_after_runtime_pins": 5,
+  "current_input_hashes": "MATCH",
+  "output_pins": {
+    "stdout.txt": {
+      "sha256": "c9b251085668fba94584e2ce6875175cd3ecd081e05f3927f563acdaa95f77f9",
+      "bytes": 588
+    },
+    "stderr.txt": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "pytest.xml": {
+      "sha256": "328756b1eafa892f25a068ca441c3ec51d1da19536401bb4eadb9f7d27c48a87",
+      "bytes": 111362
+    }
+  },
+  "evidence_total_bytes": 154667,
+  "unique_files_read": 61,
+  "data_read_bytes": 1241976,
+  "independent_findings": "OPEN_PENDING_08",
+  "native_executable_verdict": "NOT_GRANTED",
+  "management_reads": 0,
+  "grant": "UNCONSUMED",
+  "agent_owner_test_execution": "NOT_RUN_HUMAN_EXTERNAL_EVIDENCE_ONLY",
+  "limitations": [
+    "Name/source mapping and adequate assertions require separate review",
+    "Receipt describes the recorded external attempt; no global hard resource attestation",
+    "Before/after and current hash observations are sequential, not continuous race proof",
+    "Observed pure tests do not execute native PowerShell/JS transport/provider commands"
+  ]
+}

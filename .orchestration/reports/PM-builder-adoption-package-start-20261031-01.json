@@ -1,0 +1,15 @@
+{
+  "status": "RUNNING",
+  "shared_sync": "WINERROR5_NOT_RETRIED",
+  "next": "Existing7 verified-wheel explicit package member mapping and bounded pure test",
+  "download_install": "NOT_AUTHORIZED",
+  "requested_model": "gpt-6.1-sol/high",
+  "actual": "unverified",
+  "native": "NOT_AUTHORIZED",
+  "start_observed": true,
+  "owner": "03",
+  "tests": "Changed-scope pure1/max2 firstPASSstop; old67 no rerun",
+  "builder_adoption": "SOURCE_AND_RECORDED_17PASS_ONLY",
+  "turn": "01a19060-6526-70a3-8095-b01a0cdc97c1",
+  "review_sha256": "aaa10c04a80da6610738eb03543a835df3f9445bbecdd4e54bbd3a2d4739deb5"
+}

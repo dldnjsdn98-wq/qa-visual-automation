@@ -1,0 +1,11 @@
+{
+  "status": "ONE_DESELECTED_EXPECTED_REASON_CORRECTED",
+  "tested_test_sha256": "63d80de64b089af5b2a43750b3fec5e77a2948fd6b8c2b3de058cd6371ee8738",
+  "final_test_sha256": "459c5af2c1acb1fd8e02308f0a7fb31735c953e8ed6f9c580cfae2e9ae1a0ad9",
+  "builder_sha256": "2ec95bf63761b907a89fac029abff512b1213322893a94a9182f2eb75d6290f6",
+  "correction": "extra_alias in old deselected PE metadata negative test expects earlier duplicate-module RUNTIME_SELECTION_COLLISION; duplicate expectation already corrected before run",
+  "comparison": "Exact one-string substitution verified; all26 executed selected cases unchanged",
+  "extra_test_run": "NOT_RUN_FIRST_SUFFICIENT_PASS_STOP",
+  "review": "08 inspect this source-only expectation delta with recorded26PASS",
+  "created_utc": "2026-10-31T09:40:22.6084928+00:00"
+}

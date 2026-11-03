@@ -1,0 +1,158 @@
+{
+  "schema_version": 1,
+  "task": "BACKEND-OCR-001",
+  "scope": "Explicit7package member mapping and raw ZIP path guard",
+  "requested_model": "gpt-6.1-sol/high",
+  "actual_model": "unverified",
+  "changed_sources": [
+    {
+      "path": "desktop/bootstrap/build_bootstrap.py",
+      "length": 41747,
+      "sha256": "49687dc08dbc2e863571838931f8dcf3891b493b6e167ca1e6d7841b42ba8174"
+    },
+    {
+      "path": "tests/backend/test_desktop_builder_binding.py",
+      "length": 12868,
+      "sha256": "97320e33aacfd8e2e83bed26a6c05be8bf7d7a70a72931f17792b85d3bfc5f97"
+    }
+  ],
+  "package_mapping": {
+    "packages": 7,
+    "archive_members": 281,
+    "native_observed_members": 2,
+    "valid_empty_files": 9,
+    "native": [
+      {
+        "artifact": "cryptography-46.0.3-cp311-abi3-win_amd64.whl",
+        "length": 9245696,
+        "member": "cryptography/hazmat/bindings/_rust.pyd",
+        "module": "cryptography.hazmat.bindings._rust",
+        "path": "runtime/cryptography/hazmat/bindings/_rust.pyd",
+        "publisher_sha256": null,
+        "sha256": "92f58bb4f01a75a0ef4dd9425dc2a96ddfe25fc93fd9dc11ea8f0d05b7a4f085",
+        "signature_binding": null
+      },
+      {
+        "artifact": "cffi-2.0.0-cp312-cp312-win_amd64.whl",
+        "length": 181248,
+        "member": "_cffi_backend.cp312-win_amd64.pyd",
+        "module": "_cffi_backend",
+        "path": "runtime/_cffi_backend.cp312-win_amd64.pyd",
+        "publisher_sha256": null,
+        "sha256": "53de34afc3939d81bf2498b77425c52e2c3f3164f8cfe2543d3acc8f24134488",
+        "signature_binding": null
+      }
+    ],
+    "runtime_files": null,
+    "closure_review_status": "DERIVATIVE_CANDIDATE_UNRESOLVED_NOT_BUILDABLE",
+    "candidate_path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-package-members-20261031-01/candidate-verification-lock-r2.json",
+    "candidate_sha256": "4f19a302894a3c9f4aeed13d5ce9f8979f85bbc7fbaa0953dc1af129b11870a8"
+  },
+  "first_run": {
+    "passed": 43,
+    "failed": 1,
+    "skipped": 0,
+    "duration_seconds": 13.65,
+    "actual_session": 17229,
+    "terminal_chunk": "1fccc0",
+    "wrapper_exit_code": 1,
+    "cause": "Synthetic ZIP writer normalized backslashes; CPython reader also normalizes raw names. Preserved first inputs and added orig_filename equality guard plus real raw-name synthetic fixture."
+  },
+  "final_run": {
+    "passed": 44,
+    "failed": 0,
+    "skipped": 0,
+    "duration_seconds": 13.58,
+    "attempt": 2,
+    "maximum_cycle": 2,
+    "actual_session": 80055,
+    "launch_chunk": "8c3da4",
+    "terminal_chunk": "25e3c0",
+    "wrapper_exit_code": 0,
+    "wrapper_pid": 62748,
+    "child_pid": 11764,
+    "executable": "C:\\Dev\\qa-visual-automation\\.venv\\Scripts\\python.exe",
+    "argv": [
+      "-B",
+      "-m",
+      "pytest",
+      "-q",
+      "-p",
+      "no:cacheprovider",
+      "--noconftest",
+      "tests/backend/test_desktop_builder_binding.py",
+      "--tb=short"
+    ],
+    "cwd": "C:\\Dev\\qa-visual-automation",
+    "environment": {
+      "PYTHONNOUSERSITE": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "PYTHONPYCACHEPREFIX": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-package-members-20261031-01\\unused-pycache",
+      "PYTEST_DISABLE_PLUGIN_AUTOLOAD": "1",
+      "PYTEST_ADDOPTS": "",
+      "PYTEST_PLUGINS": "",
+      "PYTHONHOME": null,
+      "PYTHONOPTIMIZE": null,
+      "PYTHONINSPECT": null,
+      "PYTHONPATH": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01\\crypto-target;C:\\Dev\\qa-visual-automation",
+      "TMP": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-package-members-20261031-01\\execution-2\\tmp",
+      "TEMP": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-package-members-20261031-01\\execution-2\\tmp"
+    },
+    "started_utc": "2026-10-31T14:27:23.4554296+09:00",
+    "child_completed_utc": "2026-10-31T14:27:37.8108109+09:00",
+    "post_check_completed_utc": "2026-10-31T14:27:44.3320151+09:00",
+    "post_check_completed_kst": "2026-10-31T14:27:44.0000000+09:00",
+    "stdout": {
+      "path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-package-members-20261031-01\\execution-2\\stdout.bin",
+      "length": 102,
+      "sha256": "572121e6e18ed287a94acda6019cb4cd7b77f3005331420a01ff0809bfad7541"
+    },
+    "stderr": {
+      "path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-package-members-20261031-01\\execution-2\\stderr.bin",
+      "length": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "terminal_path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-package-members-20261031-01\\execution-2\\terminal.json",
+    "terminal_sha256": "fa5400e4607934f81634c316cda831e7e039ebf906ea24ff58f0e75dc71942ef",
+    "post_status": "INPUT_AND_TARGET_PINS_UNCHANGED",
+    "plan_sha256": "2d40c4348e3cb2d702384414507e52953e7da2975f20a4fca3b77b1256b932aa",
+    "first_sufficient_PASS_ended": true,
+    "unconfirmed_owned_session": false
+  },
+  "post_pins": {
+    "artifacts_matched": 33,
+    "source_pins_matched": 12,
+    "raw_streams_matched": 2,
+    "target_snapshot_files_unchanged": 297,
+    "drift": []
+  },
+  "preserved": "Original historical lock/policy/bases/candidates/crypto67 evidence/builder17 evidence unchanged. This task first candidate/plan/runner/results and first source bytes retained; R2 uses explicit new filenames/binding, no reset.",
+  "readonly_support": {
+    "agent": "01a18fbc-15db-7871-b3ce-72a5e7b9b358",
+    "scope": "Initial package mapping/hashcycle/native-UNKNOWN source delta before materialization and raw-path correction",
+    "major_findings": 0,
+    "status": "COMPLETED_CLOSED",
+    "execution": 0
+  },
+  "operations": {
+    "current_cycle_pytest": 2,
+    "third_run": 0,
+    "old67_rerun": 0,
+    "download": 0,
+    "install": 0,
+    "filesystem_extract": 0,
+    "product_prepare_compile_sign": 0,
+    "product_native_runtime": 0,
+    "DB": 0,
+    "ACL": 0,
+    "delete": 0
+  },
+  "NOT_RUN": [
+    "prepare/actual build/compiler/signing/Authenticode/native product",
+    "Native runtime signature/publisher/import qualification",
+    "Full CPython/import/runtime/toolchain/namespace qualification",
+    "old67 suite rerun"
+  ],
+  "remaining": "All7 package archive_members lists resolved; native observation signature fields remain null and full runtime_files remains null. No runtime admission or policy promotion. Source/product readiness HOLD until separate required gates.",
+  "next": "08 bounded source+actual44results review via PM; sufficient PASS ends this cycle."
+}

@@ -5,6 +5,7 @@ from collections.abc import Mapping
 from typing import Any
 
 from .errors import AdapterError
+from .schemas import validate_schema_instance
 from .validation import require_closed_mapping, require_int, require_sha256
 
 
@@ -76,9 +77,14 @@ def ocr_execute(
         source_sha256 = hashlib.sha256(source_bytes).hexdigest()
         if source_sha256 != facts["source_sha256"]:
             raise AdapterError("INPUT_HASH_MISMATCH", "OCR")
+        validate_schema_instance("source-facts", facts, stage="OCR")
         if not isinstance(profile_manifest, Mapping):
             raise AdapterError("PROFILE_DIGEST_MISMATCH", "OCR")
         manifest_dict = dict(profile_manifest)
+        try:
+            validate_schema_instance("profile-manifest", manifest_dict, stage="OCR")
+        except AdapterError as error:
+            raise AdapterError("PROFILE_DIGEST_MISMATCH", "OCR") from error
         try:
             import rfc8785
         except ImportError as error:

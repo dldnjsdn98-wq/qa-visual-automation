@@ -1,0 +1,21 @@
+# REVIEW-ARCH-HYPERV-READINESS-001 — r3 activation
+
+ACTIVE_INDEPENDENT_R3_CONTRACT_REVIEW_ONLY. Current root C:/Dev/qa-visual-automation. Existing08 「리뷰」01a06d9e-1f60-74e0-b8f2-c5af626c0f32, independent of02 owner. High/gpt-6.1-sol/high requested;actualunverified. Same TaskID/new directlyapproved revision;accepted r2 publications andfindingclosure remainhistorical. Ifactualcwd differs,firstverify safecurrentrepositoryaccess. Branch/commit null/null.
+
+Prerequisites satisfiedforcontractreview: final02r3pairedsubmission received;PMentirepairedreport/notes andcompleteamendmentsectionsread,including boundedreadbackfortruncatedmiddle;PMactualexplicit5fileartifactintake exit0 PASS91670bytes.02turn01a10292-773b-7d42-9079-2a4715a80a36 completed/errornull/idle,cursor41. Thisactivation permits onlyindependentstaticcontractreview;hostqueries/behavioralfakes/implementation/execution remainNOT_ACTIVATED. ContextYAMLismutable,notfrozeninputauthority.
+
+Frozen currentownerinputs:
+
+| Root-relative input | SHA256 | Bytes |
+|---|---|---:|
+| docs/architecture/hyperv-readiness-amendment.md |f25122df0d90d03a76c9d64d7df216f8b90de048ea954738ce062864308da0a4|35831|
+| .orchestration/reports/ARCH-HYPERV-READINESS-001-02-r3/amendment-before.md |b924489c166b60386b360733fcee3db5c61afa4920f797980b2ed1d72a469977|29589|
+| .orchestration/reports/ARCH-HYPERV-READINESS-001-02-r3/local-policy-notes.md |196c1322a5fc66032183c81ba90d0e2ec324a0a2afb6255cb614a5d3c33fad2d|9074|
+| .orchestration/reports/ARCH-HYPERV-READINESS-001-02-r3.md |28f2c646d41c2e79abaaa90f670a4957406ce847491a08b146005266817b2232|11097|
+| .orchestration/handoffs/ARCH-HYPERV-READINESS-001-02-r3.md |cb41090b94c47dbf34ba8056e5d18fa287ea08e7738107506a0efa2745fc94dd|6079|
+
+Policyauthority f2fcf62244007cd25d9038387e5c303a5842f053293b6d0b0f615501cf252cf7/4305 and02activation cac6b5171fd66a1ccfbf2fd277f968f679ee90c45e79bf5c57857d5f8534cc22/3748 remainunchanged. Priorr2report/handoff/historypins reused,notnewr3results.
+
+Read liveAGENTS,docs/prompts/08_reviewer.md and PM-hyperv-internal-read-policy-20261004-01.md f2fcf62244007cd25d9038387e5c303a5842f053293b6d0b0f615501cf252cf7. PMverifiedhuman01a10286-9858-7331-9ee6-49793299a1d7 approves exactlimited policy andimplementation withretainedgates. Evaluate r3 againstthis currentpolicy,not old controller-payload-latch requirement. Fixed already-started sameattempt R1-R3 maycontinue afterexternaldeadline/receiverloss withU+0003 effectunknown. Verify actualimplementable payload-local attempt/start/target/outcome/writer rules,concreteclock/writer primitives,errorprecedence,nofallback,localtargetorigin separatefromcontroller30s cancellationtarget. No externalSTOP/exit0/fakeBOUND->actualbinding/fullstop/NOT_RUN promotion. Receiverloss isnotlocalwriterfault. Unobserved internalcounts UNKNOWN. Existing session hard32/64MiB/fullstop/ack waivers retained.
+
+Reviewonly changed narrowdelta/03-readycontract andmeaningful fake obligations without redoingcompletedwholeQ0/r2review. Launch<=1,R1-R3each<=1/inorder,input<=1,polls0;no newIPC/runtime/tools/probe/alternatequery/VM/security/fixture/copy/build. Contractreviewmust distinguish implementableinscopecontract from actualcode/runtime verification (notyet submitted). AssessDateTimewallticks/clockgaps versusexplicitnotguaranteedstop,scalarJSON-ASCII-writer/errorprecedence/schema3intent-versusactualentry,agent-binding.js.txt exactfuturetoolrouting/await/disarmsettlement andF01-F13/T1-T5 obligations. Sourceversion limitations/installedsupportunverified areexplicit;actual03runtimebranchescanfailclosed,notanotherqualificationprobe. Contradictions/actionableimplementationblockers mustbenamed;do notrequirewaivedhardstop/caps/externalstoplatch. NEW reports/REVIEW-ARCH-HYPERV-READINESS-001-08-r3.md andpairedhandoff,narrowownr3notes only;preserve earlier08files. UsefuldisjointsupportperliveAGENTS sol/highor-medium permitted,notduplicatingmainrevieworclaimingindependentPASS;closefinishedagents. Record exactinput/outputpins,commands/environment/results andallbehavioralNOT_RUN. Requiredfindings orscopedACCEPTED;neverPhase3/wholeQ0PASS. NoPMsharedwrites/CommitPush/newuserchat. Subsequent03implementation and08implementationreview remain separate PMgates. Delivery/start/verdict remainseparate.

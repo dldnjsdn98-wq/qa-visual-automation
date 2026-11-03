@@ -1,0 +1,18 @@
+{
+  "field": "sessions[id=11].dimensions.acceptance",
+  "before": "pending0;QA ACTIVE는coordinator보고·실행성공아님",
+  "after": "pending1;사용자검증결과미수신. QA PAUSED는coordinator보고이며11의직접automation확인·변경아님",
+  "draft": [
+    {
+      "path": "docs/progress-tracker-11/tracker-input.json",
+      "bytes": 42769,
+      "sha256": "98fae77e8e4ee2ca9306182e2302741de07fea150684573102b9fa86d8cd7f3c"
+    },
+    {
+      "path": "docs/progress-tracker-11/tracker-template.html",
+      "bytes": 77964,
+      "sha256": "593bb911174a88e084bdd4e16d412d2e59aa6721713f9ecbd9e1ed9a71b5003a"
+    }
+  ],
+  "notRun": "publish/tests/browser/command retransmission"
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "source": "PM_DIRECT_READ_SAVED_COORDINATION_TOOL_OUTPUTS_NOT_NEW_QUERY",
+  "source_thread_id": "01a0d49d-f040-7e93-954c-25fcebdae0a8",
+  "source_turn": "01a10b99-8b41-7d02-93b3-ccea3602b5f1",
+  "human_message": "01a10b99-f798-7b10-8908-acc39fbe165d",
+  "human_request": "추가했는데 확인 한번만",
+  "token_observation": {
+    "command": "\"C:\\\\Users\\\\dldnj\\\\.cache\\\\codex-runtimes\\\\codex-primary-runtime\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command 'whoami /user; whoami /groups'",
+    "tool_item": "exec-be341ccf-9c8e-4cd2-bcf4-4207a7bfbc95",
+    "owner_reported_chunk": "1a87ca",
+    "exit_code": 0,
+    "current_account": "wonwoo\\codexsandboxonline",
+    "integrity": "Medium Mandatory Level",
+    "administrators_sid_present": false,
+    "original_native03_token": "NOT_ESTABLISHED"
+  },
+  "group_observation": {
+    "command": "\"C:\\\\Users\\\\dldnj\\\\.cache\\\\codex-runtimes\\\\codex-primary-runtime\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command \"Get-LocalGroup -SID 'S-1-5-32-544' | Get-LocalGroupMember | Select-Object Name,ObjectClass,PrincipalSource\"",
+    "tool_item": "exec-845592ff-f274-41a2-ba2c-aa31834d99b9",
+    "owner_reported_chunk": "cf90fb",
+    "exit_code": 0,
+    "selected_members": [
+      {
+        "name": "wonwoo\\Administrator",
+        "principal_source": "Local"
+      },
+      {
+        "name": "wonwoo\\dldnj",
+        "principal_source": "MicrosoftAccount"
+      }
+    ],
+    "registration_change_time": "UNKNOWN",
+    "historical_membership": "UNKNOWN"
+  },
+  "scope": "Current shell token and current registered group members only; not historical native token or causal proof",
+  "raw_full_user_sid": "EXCLUDED_FROM_PM_PUBLICATION",
+  "new_pm_queries": "NOT_RUN",
+  "security_changes_by_agent": "NOT_RUN",
+  "pending_token_proposal": "SUPERSEDED_DO_NOT_REPEAT_CURRENT_SANDBOX_TOKEN_QUERY",
+  "future_cim_probe": "NOT_AUTHORIZED"
+}

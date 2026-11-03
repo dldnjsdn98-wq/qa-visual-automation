@@ -34,6 +34,23 @@ class WorkerHalted(RuntimeError):
     pass
 
 
+class UploadCheckpointReached(RuntimeError):
+    """Cooperative stop at a safe boundary; not a queue-item failure."""
+
+
+class UploadStopCheckError(RuntimeError):
+    """A broken control predicate must never be classified as an item error."""
+
+
+def checkpoint_stop_requested(predicate: Callable[[], bool] | None) -> bool:
+    if predicate is None:
+        return False
+    try:
+        return bool(predicate())
+    except Exception as exc:
+        raise UploadStopCheckError("upload stop predicate failed") from exc
+
+
 def _state_name(state: object) -> str:
     value = getattr(state, "state")
     return getattr(value, "value", value)
@@ -101,6 +118,7 @@ class UploadWorker:
         sleep: Callable[[float], None] = time.sleep,
         uniform: Callable[[float, float], float] = random.uniform,
         faults: FaultInjector = NO_FAULTS,
+        stop_requested: Callable[[], bool] | None = None,
     ) -> None:
         self.guard = guard
         self.state_store = state_store
@@ -115,6 +133,11 @@ class UploadWorker:
         self.sleep = sleep
         self.uniform = uniform
         self.faults = faults
+        self.stop_requested = stop_requested
+
+    def _checkpoint(self) -> None:
+        if checkpoint_stop_requested(self.stop_requested):
+            raise UploadCheckpointReached("upload checkpoint stop requested")
 
     def _error(self, code: str, result: HttpResult | None = None) -> object:
         factory = self.error_factory
@@ -141,6 +164,7 @@ class UploadWorker:
     def _wait_until(self, deadline: datetime) -> None:
         deadline = deadline.astimezone(timezone.utc)
         while True:
+            self._checkpoint()
             now = self.wall_clock().astimezone(timezone.utc)
             remaining = (deadline - now).total_seconds()
             if remaining <= 0:
@@ -154,10 +178,13 @@ class UploadWorker:
     def run(self, items: Iterable[tuple[object, str]]) -> list[object]:
         """Process a discovery snapshot; discovery must occur under the same guard."""
 
+        self._checkpoint()
         self.guard.check()
         return [self.run_item(item, location=location) for item, location in items]
 
     def run_item(self, item: object, *, location: str = "pending") -> object:
+        # StateStore.load may publish a missing initialization marker.
+        self._checkpoint()
         state = self.state_store.load(item)
         if state is None:
             if location != "pending":
@@ -172,6 +199,7 @@ class UploadWorker:
             return state
 
         while _state_name(state) in ("PENDING", "RETRY_WAIT", "IN_FLIGHT"):
+            self._checkpoint()
             deadline = getattr(state, "next_attempt_at")
             if deadline is not None:
                 self._wait_until(deadline)
@@ -228,6 +256,8 @@ class UploadWorker:
             return self._fail(item, state, "RETRY_EXHAUSTED", None), True
         now = self.wall_clock().astimezone(timezone.utc)
         fallback = plan_retry(attempt, now, self.uniform)
+        # Once IN_FLIGHT is durable, finish the whole existing outcome sequence.
+        self._checkpoint()
         state = self._transition(
             item,
             state,

@@ -1,0 +1,4124 @@
+{
+  "schema": "management-correction-source-coverage/2",
+  "revision": "management-implementation-20261006-02",
+  "scope": "STATIC_CORRECTION_ONLY",
+  "status": "SOURCE_AUTHORED_BEHAVIOR_NOT_RUN",
+  "behavior": {
+    "attempts": 0,
+    "tests": 0,
+    "passed": 0,
+    "failed": 0,
+    "actual": null,
+    "status": "NOT_RUN"
+  },
+  "groups": [
+    {
+      "caseId": "I01",
+      "source": "test_validation.py",
+      "expected": "Raw UTF8/duplicate/unknown/depth/primitive/size equality and overflow strict rejection",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "caseId": "I02",
+      "source": "test_validation.py",
+      "expected": "Exact missing real group gaps, raw/rejection arms, zero predispatch counts",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "caseId": "I03",
+      "source": "test_validation.py",
+      "expected": "Prior independent source/subject/freshness/mode and fixed guest expectations",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "caseId": "O01",
+      "source": "test_core.py",
+      "expected": "Complete architecture match; zero and NOT_WOW64 preserved; noerror null/empty",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "caseId": "O02",
+      "source": "test_core.py",
+      "expected": "Supplied vCPU3 preserved; mismatch/FAIL_EXPECTATION without mutation",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "caseId": "O03",
+      "source": "test_core.py",
+      "expected": "Unknown/planned/declaration/uncovered guest facts remain unestablished",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "caseId": "O04",
+      "source": "test_core.py",
+      "expected": "Matching metadata cannot establish whole-byte provenance or entitlement",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "caseId": "O05",
+      "source": "test_core.py",
+      "expected": "Denial/malformed data never becomes absence; signed original error preserved",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "caseId": "O06",
+      "source": "test_core.py",
+      "expected": "Honest management unknown/peak/provider attribution and sample47 remain informational",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "caseId": "T01",
+      "source": "test_control.py",
+      "expected": "Queued24999 entry25000 rejects; hidden entry/dependency/duplicates gated",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "caseId": "T02",
+      "source": "test_control.py",
+      "expected": "Before-bootstrap injected origin and invalid/regressing clocks close admission",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "caseId": "T03",
+      "source": "test_control.py",
+      "expected": "At most one owned cancel; sent/exit0/CtrlC without ACK STOP_UNCONFIRMED; no polls",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "caseId": "T04",
+      "source": "test_control.py",
+      "expected": "Qualified scoped ACK retained; provider UNKNOWN; sealed late ACK cannot reopen",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "caseId": "T05",
+      "source": "test_control.py",
+      "expected": "Wrong owned target blocked; existing valid target only; late/missing cancel not success",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "caseId": "T06",
+      "source": "test_control.py",
+      "expected": "Earlier primary retained; evidence failures cannot suppress cancel; modeled coordinator settles",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "caseId": "E01",
+      "source": "test_ledger.py",
+      "expected": "Separate O/T predicates and exact UTF8/escaping equality/overflow/preflight bytes",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "caseId": "E02",
+      "source": "test_ledger.py",
+      "expected": "Single logical writer interleavings; partial/uncertain/knownzero keep entire charge",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "caseId": "E03",
+      "source": "test_ledger.py",
+      "expected": "Worst-case terminal preflight and dead channel; pending summary cannot selfconfirm",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "caseId": "E04",
+      "source": "test_ledger.py",
+      "expected": "Truncated/unknown upstream remains incomplete; unknown raw/omitted totals null",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "caseId": "P01",
+      "source": "test_validation.py",
+      "expected": "Supplied pin/path/no-link/hardlink/identity/solewriter/CREATE_NEW plus bounded diagnostics",
+      "actual": null,
+      "status": "NOT_RUN"
+    }
+  ],
+  "sourceSiteCounts": {
+    "literalCheckSites": 170,
+    "dynamicCheckSites": 31,
+    "optionalUninvokedCheckSites": 1,
+    "literalMutationSites": 36,
+    "dynamicMutationSites": 43,
+    "scope": "Textual source declarations, including helper callback sites. Not expanded runtime tests or executed coverage."
+  },
+  "sourceCheckSites": [
+    {
+      "sourceFile": "test_core.py",
+      "line": 35,
+      "idExpression": "'O01-zero-is-observed'",
+      "caseId": "O01-zero-is-observed",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('O01-zero-is-observed',('INFORMATION_ONLY',0,'OBSERVED','NOT_WOW64',None,[]),lambda:(lambda v:(v[1],v[0]['facts'][0]['valueOrNull'],v[0]['facts'][0]['status'],v[0]['facts'][2]['valueOrNull'],v[0]['primaryError'],v[0]['secondaryErrors']))(evaluate(env)))",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_core.py",
+      "line": 36,
+      "idExpression": "'O02-preserve-vcpu-mismatch'",
+      "caseId": "O02-preserve-vcpu-mismatch",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('O02-preserve-vcpu-mismatch',(3,'MISMATCH','FAIL_EXPECTATION'),lambda:(lambda v:(next(f['valueOrNull'] for f in v[0]['facts'] if f['key']=='vCpu'),next(c['outcome'] for c in v[0]['comparisons'] if c['key']=='vCpu'),v[1]))(evaluate(guest_change('vCpu',3))))",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_core.py",
+      "line": 37,
+      "idExpression": "'O03-unknown-channel'",
+      "caseId": "O03-unknown-channel",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('O03-unknown-channel',(None,'UNKNOWN','NOT_ESTABLISHED'),lambda:(lambda v:(next(f['valueOrNull'] for f in v[0]['facts'] if f['key']=='socketBroker'),next(f['status'] for f in v[0]['facts'] if f['key']=='socketBroker'),v[1]))(evaluate(guest_change('socketBroker',None,'UNKNOWN'))))",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_core.py",
+      "line": 38,
+      "idExpression": "'O03-declared-never-effective'",
+      "caseId": "O03-declared-never-effective",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('O03-declared-never-effective','NOT_ESTABLISHED',lambda:evaluate(guest_change('network',False,'DECLARED_ONLY','DECLARATION'))[1])",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_core.py",
+      "line": 39,
+      "idExpression": "'O03-planned-unobserved'",
+      "caseId": "O03-planned-unobserved",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('O03-planned-unobserved',(None,'NOT_CREATED_UNOBSERVED','UNESTABLISHED','NOT_ESTABLISHED'),lambda:(lambda v:(next(f['valueOrNull'] for f in v[0]['facts'] if f['key']=='vCpu'),next(f['status'] for f in v[0]['facts'] if f['key']=='vCpu'),next(c['outcome'] for c in v[0]['comparisons'] if c['key']=='vCpu'),v[1]))(evaluate(guest_change('vCpu',None,'NOT_CREATED_UNOBSERVED'))))",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_core.py",
+      "line": 40,
+      "idExpression": "'O04-metadata-not-entitlement'",
+      "caseId": "O04-metadata-not-entitlement",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('O04-metadata-not-entitlement',('NOT_ESTABLISHED',True,True),lambda:(lambda v:(v[1],'MISSING_LICENSE' in v[0]['reasonCodes'],'MISSING_EXPECTED_SOURCE' in v[0]['reasonCodes']))(evaluate(envelope('IMAGE_METADATA_RESULT','O04'))))",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_core.py",
+      "line": 50,
+      "idExpression": "'O05-denial-not-absence'",
+      "caseId": "O05-denial-not-absence",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('O05-denial-not-absence',(-2147024891,'NOT_ESTABLISHED',False,{'ACCESS_DENIED'},'UNESTABLISHED'),denied)",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_core.py",
+      "line": 51,
+      "idExpression": "'O06-honest-management-unknown'",
+      "caseId": "O06-honest-management-unknown",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('O06-honest-management-unknown',('INFORMATION_ONLY',False,47,None),lambda:(lambda v:(v[1],v[2],next(f['valueOrNull'] for f in v[0]['facts'] if f['key']=='value'),next(f['valueOrNull'] for f in v[0]['facts'] if f['key']=='peak')))(evaluate(envelope('MANAGEMENT_DOMAIN_RESULT','O06'))))",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_core.py",
+      "line": 58,
+      "idExpression": "'E04-core-truncated-source'",
+      "caseId": "E04-core-truncated-source",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('E04-core-truncated-source',('NOT_ESTABLISHED',True,True),incomplete)",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_core.py",
+      "line": 67,
+      "idExpression": "'O05-empty-malformed-not-absence'",
+      "caseId": "O05-empty-malformed-not-absence",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('O05-empty-malformed-not-absence',True,malformed)",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_core.py",
+      "line": 74,
+      "idExpression": "'I03-core-source-reuse'",
+      "caseId": "I03-core-source-reuse",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('I03-core-source-reuse',('NOT_ESTABLISHED',True),reused)",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_core.py",
+      "line": 80,
+      "idExpression": "'O03-effective-coverage-not-defaulted'",
+      "caseId": "O03-effective-coverage-not-defaulted",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('O03-effective-coverage-not-defaulted','NOT_ESTABLISHED',source_gap)",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_core.py",
+      "line": 85,
+      "idExpression": "'O01-complete-scoped-output'",
+      "caseId": "O01-complete-scoped-output",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('O01-complete-scoped-output',(True,True,{'operationId','kind','targetRef','mode','execution','expected','facts','comparisons','provenance','primaryError','secondaryErrors','reasonCodes'}),retained)",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_core.py",
+      "line": 89,
+      "idExpression": "'O01-integrated-full-model'",
+      "caseId": "O01-integrated-full-model",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('O01-integrated-full-model',('q0-management-observation/3','INFORMATION_ONLY',dict(modeledDispatch=1,realDispatch=0,cancelAttempts=0,realCancelAttempts=0,confirmationPolls=0),False,list(DOMAINS),True),full)",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_core.py",
+      "line": 90,
+      "idExpression": "'I01-integrated-rejection'",
+      "caseId": "I01-integrated-rejection",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('I01-integrated-rejection',(None,'q0-management-rejection/1','NO_GO',0),lambda:(lambda o:(o['mode'],o['schema'],o['result'],o['counts']['modeledDispatch']))(run_model(b'{\"schema\":')))",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_core.py",
+      "line": 91,
+      "idExpression": "'I02-integrated-real-missing'",
+      "caseId": "I02-integrated-real-missing",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('I02-integrated-real-missing',('REAL_REQUEST','q0-management-rejection/1','NO_GO',0,False),lambda:(lambda o:(o['mode'],o['schema'],o['result'],o['counts']['realDispatch'],o['executionGo']))(run_model(bounded_json(empty('REAL_REQUEST'),65536))))",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_core.py",
+      "line": 95,
+      "idExpression": "'r2-output-union-schema'",
+      "caseId": "r2-output-union-schema",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('r2-output-union-schema',(True,True),output_schema)",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_core.py",
+      "line": 99,
+      "idExpression": "'r2-output-reject-fabricated-real-count'",
+      "caseId": "r2-output-reject-fabricated-real-count",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('r2-output-reject-fabricated-real-count','ValueError',invalid_real_count)",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_core.py",
+      "line": 100,
+      "idExpression": "'E03-integrated-worstcase-preflight'",
+      "caseId": "E03-integrated-worstcase-preflight",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('E03-integrated-worstcase-preflight',True,lambda:preflight_worst_case(run_model(bounded_json(envelope(),65536)))<=16384)",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_core.py",
+      "line": 110,
+      "idExpression": "'E02-integrated-publisher-no-self-confirm'",
+      "caseId": "E02-integrated-publisher-no-self-confirm",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('E02-integrated-publisher-no-self-confirm',(3,True,True,None,True,True,True,True),published)",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_core.py",
+      "line": 118,
+      "idExpression": "'E03-integrated-dead-no-fallback'",
+      "caseId": "E03-integrated-dead-no-fallback",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('E03-integrated-dead-no-fallback',(1,False,False,None,True),dead_publisher)",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_core.py",
+      "line": 127,
+      "idExpression": "'T06-integrated-no-result-after-seal'",
+      "caseId": "T06-integrated-no-result-after-seal",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('T06-integrated-no-result-after-seal',(1,0,'STOP_UNCONFIRMED'),late_return)",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_core.py",
+      "line": 140,
+      "idExpression": "'T04-integrated-bound-ACK-source'",
+      "caseId": "T04-integrated-bound-ACK-source",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('T04-integrated-bound-ACK-source',('ACK_OBSERVED','s:owned','UNKNOWN',1,0,True),qualified_ack)",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_core.py",
+      "line": 154,
+      "idExpression": "'R002-required-null-'+status",
+      "caseId": null,
+      "kind": "DYNAMIC_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('R002-required-null-'+status,('NOT_ESTABLISHED',True,True,True),required_null)",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_core.py",
+      "line": 158,
+      "idExpression": "'R002-required-zero-available'",
+      "caseId": "R002-required-zero-available",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('R002-required-zero-available',('INFORMATION_ONLY',0,False),zero)",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_core.py",
+      "line": 163,
+      "idExpression": "'R003-core-selected-missing'",
+      "caseId": "R003-core-selected-missing",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('R003-core-selected-missing',('NOT_ESTABLISHED',True,{'UNESTABLISHED'}),missing_guest)",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_core.py",
+      "line": 172,
+      "idExpression": "'R004-core-fact-'+label",
+      "caseId": null,
+      "kind": "DYNAMIC_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('R004-core-fact-'+label,wanted,fact_time)",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_core.py",
+      "line": 180,
+      "idExpression": "'R004-core-fact-provenance-subject'",
+      "caseId": "R004-core-fact-provenance-subject",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('R004-core-fact-provenance-subject',('NOT_ESTABLISHED',True,'UNESTABLISHED'),wrong_source_subject)",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_core.py",
+      "line": 191,
+      "idExpression": "'R005-core-'+label",
+      "caseId": null,
+      "kind": "DYNAMIC_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('R005-core-'+label,wanted,precise)",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_core.py",
+      "line": 199,
+      "idExpression": "'R008-integrated-duplicate-return'",
+      "caseId": "R008-integrated-duplicate-return",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('R008-integrated-duplicate-return',(1,1,'NOT_ESTABLISHED','CONTROL_ERROR',True),duplicate)",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_core.py",
+      "line": 204,
+      "idExpression": "'R008-integrated-return-no-entry'",
+      "caseId": "R008-integrated-return-no-entry",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('R008-integrated-return-no-entry',(0,0,'NO_GO','CONTROL_ERROR',True),no_entry)",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_core.py",
+      "line": 210,
+      "idExpression": "'R008-integrated-regressing-return'",
+      "caseId": "R008-integrated-regressing-return",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('R008-integrated-regressing-return',(1,0,'CLOCK_ERROR',True),regressing)",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_core.py",
+      "line": 219,
+      "idExpression": "'R008-integrated-return-after-seal'",
+      "caseId": "R008-integrated-return-after-seal",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('R008-integrated-return-after-seal',(1,0,'STOP_UNCONFIRMED',True),after_seal)",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_core.py",
+      "line": 220,
+      "idExpression": "'R008-integrated-single-accepted'",
+      "caseId": "R008-integrated-single-accepted",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('R008-integrated-single-accepted',(1,1,'INFORMATION_ONLY'),",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_core.py",
+      "line": 233,
+      "idExpression": "'R007-integrated-owned-completion-'+str(elapsed)",
+      "caseId": null,
+      "kind": "DYNAMIC_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('R007-integrated-owned-completion-'+str(elapsed),(aggregate,code,0,1,True),owned_completion)",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_validation.py",
+      "line": 111,
+      "idExpression": "'I01-A-valid-full-scenario'",
+      "caseId": "I01-A-valid-full-scenario",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('I01-A-valid-full-scenario', {'status': 'OK', 'inputRef': 'input:0', 'gaps': []}, lambda: validate_input(good))",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_validation.py",
+      "line": 113,
+      "idExpression": "'I01-A-size-equality'",
+      "caseId": "I01-A-size-equality",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('I01-A-size-equality', 'OK', lambda: validate_input(padded)['status'])",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_validation.py",
+      "line": 120,
+      "idExpression": "'I01-A-'+name",
+      "caseId": null,
+      "kind": "DYNAMIC_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('I01-A-'+name, ('SCHEMA_INVALID', '$raw', None),",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_validation.py",
+      "line": 122,
+      "idExpression": "'I01-A-exact-malformed'",
+      "caseId": "I01-A-exact-malformed",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('I01-A-exact-malformed', {'status': 'SCHEMA_INVALID', 'inputRef': None, 'gaps': [",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_validation.py",
+      "line": 150,
+      "idExpression": "'I01-A-'+name",
+      "caseId": null,
+      "kind": "DYNAMIC_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('I01-A-'+name, 'SCHEMA_INVALID', lambda raw=raw: validate_input(raw)['status'])",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_validation.py",
+      "line": 159,
+      "idExpression": "'I01-A-'+name",
+      "caseId": null,
+      "kind": "DYNAMIC_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('I01-A-'+name, 'SCHEMA_INVALID', lambda x=x: validate_input(json.dumps(x).encode('utf-8'))['status'])",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_validation.py",
+      "line": 161,
+      "idExpression": "'I01-A-rejection-zero-error'",
+      "caseId": "I01-A-rejection-zero-error",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('I01-A-rejection-zero-error', (None, None, [], False, [0]*5),",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_validation.py",
+      "line": 163,
+      "idExpression": "'I01-A-rejection-valid-encoding'",
+      "caseId": "I01-A-rejection-valid-encoding",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('I01-A-rejection-valid-encoding', reject, lambda: json.loads(bounded_json(reject)))",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_validation.py",
+      "line": 164,
+      "idExpression": "'I01-A-rejection-cannot-accept-ok'",
+      "caseId": "I01-A-rejection-cannot-accept-ok",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('I01-A-rejection-cannot-accept-ok', True, lambda: _raises(lambda: rejection(validate_input(good))))",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_validation.py",
+      "line": 173,
+      "idExpression": "'I02-A-exact-group-order'",
+      "caseId": "I02-A-exact-group-order",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('I02-A-exact-group-order', expected_missing,",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_validation.py",
+      "line": 175,
+      "idExpression": "'I02-A-missing-envelope-mode-retained'",
+      "caseId": "I02-A-missing-envelope-mode-retained",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('I02-A-missing-envelope-mode-retained', ('MISSING_INPUT', None, 'REAL_REQUEST'),",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_validation.py",
+      "line": 178,
+      "idExpression": "'I02-A-input-gaps-no-suppression'",
+      "caseId": "I02-A-input-gaps-no-suppression",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('I02-A-input-gaps-no-suppression', expected_missing,",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_validation.py",
+      "line": 187,
+      "idExpression": "'I02-A-license-member-owner'",
+      "caseId": "I02-A-license-member-owner",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('I02-A-license-member-owner', True,",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_validation.py",
+      "line": 190,
+      "idExpression": "'I02-A-present-host-first-null'",
+      "caseId": "I02-A-present-host-first-null",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('I02-A-present-host-first-null', 'host.bindingRef',",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_validation.py",
+      "line": 192,
+      "idExpression": "'I02-A-null-binding-no-extra-endpoint'",
+      "caseId": "I02-A-null-binding-no-extra-endpoint",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('I02-A-null-binding-no-extra-endpoint', 1,",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_validation.py",
+      "line": 194,
+      "idExpression": "'I02-A-missing-rejection-reasons'",
+      "caseId": "I02-A-missing-rejection-reasons",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('I02-A-missing-rejection-reasons', ['MISSING_EXPECTED_SOURCE', 'MISSING_EXECUTION_GRANT', 'MISSING_TARGET', 'MISSING_VERSION_BINDING', 'MISSING_ROOT', 'MISSING_RUNTIME_CLOSURE'],",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_validation.py",
+      "line": 199,
+      "idExpression": "'I03-A-source-reuse'",
+      "caseId": "I03-A-source-reuse",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('I03-A-source-reuse', True, lambda: 'EXPECTED_OBSERVED_SOURCE_REUSE' in _codes(_bytes(reused)))",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_validation.py",
+      "line": 204,
+      "idExpression": "'I03-A-wrong-subject'",
+      "caseId": "I03-A-wrong-subject",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('I03-A-wrong-subject', True, lambda: 'TARGET_MISMATCH' in _codes(_bytes(wrong)))",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_validation.py",
+      "line": 206,
+      "idExpression": "'I03-A-stale'",
+      "caseId": "I03-A-stale",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('I03-A-stale', True, lambda: 'STALE_EVIDENCE' in _codes(_bytes(stale)))",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_validation.py",
+      "line": 208,
+      "idExpression": "'I03-A-coverage'",
+      "caseId": "I03-A-coverage",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('I03-A-coverage', True, lambda: 'COVERAGE_GAP' in _codes(_bytes(coverage)))",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_validation.py",
+      "line": 210,
+      "idExpression": "'I03-A-after-observation-expectation'",
+      "caseId": "I03-A-after-observation-expectation",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('I03-A-after-observation-expectation', True, lambda: 'EXPECTED_OBSERVED_SOURCE_REUSE' in _codes(_bytes(late)))",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_validation.py",
+      "line": 215,
+      "idExpression": "'I03-A-full-timestamp-precision'",
+      "caseId": "I03-A-full-timestamp-precision",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('I03-A-full-timestamp-precision', 'OK', lambda: validate_input(_bytes(precise))['status'])",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_validation.py",
+      "line": 217,
+      "idExpression": "'I03-A-mode-mix'",
+      "caseId": "I03-A-mode-mix",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('I03-A-mode-mix', 'SCHEMA_INVALID', lambda: validate_input(_bytes(mixed))['status'])",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_validation.py",
+      "line": 219,
+      "idExpression": "'I03-A-unqualified'",
+      "caseId": "I03-A-unqualified",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('I03-A-unqualified', True, lambda: 'PROVENANCE_UNVERIFIED' in _codes(_bytes(unqualified)))",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_validation.py",
+      "line": 220,
+      "idExpression": "'I03-A-doc-label-not-a-reference'",
+      "caseId": "I03-A-doc-label-not-a-reference",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('I03-A-doc-label-not-a-reference', 'SCHEMA_INVALID',",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_validation.py",
+      "line": 224,
+      "idExpression": "'P01-A-complete-declaration-bytes'",
+      "caseId": "P01-A-complete-declaration-bytes",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('P01-A-complete-declaration-bytes', 'OK', lambda: validate_input(_bytes(binding_env))['status'])",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_validation.py",
+      "line": 226,
+      "idExpression": "'P01-A-qualified'",
+      "caseId": "P01-A-qualified",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('P01-A-qualified', qualified, lambda: evaluate_binding(binding_env, request))",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_validation.py",
+      "line": 240,
+      "idExpression": "'P01-A-'+name",
+      "caseId": null,
+      "kind": "DYNAMIC_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('P01-A-'+name, expected, lambda candidate=candidate: evaluate_binding(candidate, request))",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_validation.py",
+      "line": 242,
+      "idExpression": "'P01-A-input-rejects-supplied-hardlink'",
+      "caseId": "P01-A-input-rejects-supplied-hardlink",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('P01-A-input-rejects-supplied-hardlink', True,",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_validation.py",
+      "line": 254,
+      "idExpression": "'P01-A-'+name",
+      "caseId": null,
+      "kind": "DYNAMIC_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('P01-A-'+name, 'SCHEMA_INVALID', lambda candidate=candidate: evaluate_binding(candidate, request)['gaps'][0]['code'])",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_validation.py",
+      "line": 257,
+      "idExpression": "'P01-A-unknown-pin-detailed'",
+      "caseId": "P01-A-unknown-pin-detailed",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('P01-A-unknown-pin-detailed', True, lambda: 'REQUIRED_UNKNOWN' in [g['code'] for g in evaluate_binding(unknown, request)['gaps']])",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_validation.py",
+      "line": 264,
+      "idExpression": "'P01-A-path-'+name",
+      "caseId": null,
+      "kind": "DYNAMIC_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('P01-A-path-'+name, 'SCHEMA_INVALID', lambda candidate=candidate: evaluate_binding(candidate, request)['gaps'][0]['code'])",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_validation.py",
+      "line": 266,
+      "idExpression": "'P01-A-direct-parent-no-normalization'",
+      "caseId": "P01-A-direct-parent-no-normalization",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('P01-A-direct-parent-no-normalization', True, lambda: 'BINDING_ERROR' in [g['code'] for g in evaluate_binding(drift, request)['gaps']])",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_validation.py",
+      "line": 269,
+      "idExpression": "'P01-A-input-immutable'",
+      "caseId": "P01-A-input-immutable",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('P01-A-input-immutable', snapshot, lambda: binding_env)",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_validation.py",
+      "line": 272,
+      "idExpression": "'O01-A-no-error'",
+      "caseId": "O01-A-no-error",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('O01-A-no-error', None, lambda: validate_error_state(None, [], e, 'o:arch'))",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_validation.py",
+      "line": 273,
+      "idExpression": "'O01-A-scoped-complete-output'",
+      "caseId": "O01-A-scoped-complete-output",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('O01-A-scoped-complete-output', None, lambda: validate_operation_result(e['scenario']['results'][0], e, 'o:arch'))",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_validation.py",
+      "line": 276,
+      "idExpression": "'O05-A-signed-preserved'",
+      "caseId": "O05-A-signed-preserved",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('O05-A-signed-preserved', (None, -2147024891), lambda: (validate_error(primary, e, 'o:arch'), primary['codeOrNull']))",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_validation.py",
+      "line": 279,
+      "idExpression": "'O05-A-secondary-retains-first'",
+      "caseId": "O05-A-secondary-retains-first",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('O05-A-secondary-retains-first', (None, before), lambda: (validate_error_state(primary, [secondary], e), primary))",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_validation.py",
+      "line": 280,
+      "idExpression": "'O05-A-global-writer-event'",
+      "caseId": "O05-A-global-writer-event",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('O05-A-global-writer-event', None, lambda: validate_error(secondary, e))",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_validation.py",
+      "line": 281,
+      "idExpression": "'O05-A-scoped-writer-operation'",
+      "caseId": "O05-A-scoped-writer-operation",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('O05-A-scoped-writer-operation', None,",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_validation.py",
+      "line": 283,
+      "idExpression": "'O05-A-global-writer-not-containing-operation'",
+      "caseId": "O05-A-global-writer-not-containing-operation",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('O05-A-global-writer-not-containing-operation', True,",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_validation.py",
+      "line": 285,
+      "idExpression": "'O05-A-null-provider-operation-forbidden'",
+      "caseId": "O05-A-null-provider-operation-forbidden",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('O05-A-null-provider-operation-forbidden', True,",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_validation.py",
+      "line": 287,
+      "idExpression": "'O05-A-domain-immutable'",
+      "caseId": "O05-A-domain-immutable",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('O05-A-domain-immutable', True,",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_validation.py",
+      "line": 291,
+      "idExpression": "'O05-A-provider-declaration-rejected'",
+      "caseId": "O05-A-provider-declaration-rejected",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('O05-A-provider-declaration-rejected', True,",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_validation.py",
+      "line": 293,
+      "idExpression": "'O05-A-no-primary-with-secondary'",
+      "caseId": "O05-A-no-primary-with-secondary",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('O05-A-no-primary-with-secondary', True, lambda: _raises(lambda: validate_error_state(None, [secondary], e)))",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_validation.py",
+      "line": 296,
+      "idExpression": "'O05-A-'+name",
+      "caseId": null,
+      "kind": "DYNAMIC_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('O05-A-'+name, True, lambda err=err: _raises(lambda: validate_error(err, e, 'o:arch')))",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_validation.py",
+      "line": 300,
+      "idExpression": "'O05-A-'+name",
+      "caseId": null,
+      "kind": "DYNAMIC_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('O05-A-'+name, None, lambda err=err: validate_error(err, e, 'o:arch'))",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_validation.py",
+      "line": 301,
+      "idExpression": "'O05-A-provider-null-source'",
+      "caseId": "O05-A-provider-null-source",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('O05-A-provider-null-source', True,",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_validation.py",
+      "line": 303,
+      "idExpression": "'O05-A-other-operation'",
+      "caseId": "O05-A-other-operation",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('O05-A-other-operation', True,",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_validation.py",
+      "line": 305,
+      "idExpression": "'O05-A-unknown-code-explanation'",
+      "caseId": "O05-A-unknown-code-explanation",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('O05-A-unknown-code-explanation', True,",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_validation.py",
+      "line": 311,
+      "idExpression": "'O05-A-explained-null-original'",
+      "caseId": "O05-A-explained-null-original",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('O05-A-explained-null-original', None, lambda: validate_error(unknown_error, explained, 'o:arch'))",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_validation.py",
+      "line": 317,
+      "idExpression": "'O05-A-full-denied-scenario-bytes'",
+      "caseId": "O05-A-full-denied-scenario-bytes",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('O05-A-full-denied-scenario-bytes', 'OK', lambda: validate_input(_bytes(denied))['status'])",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_validation.py",
+      "line": 338,
+      "idExpression": "'P01-A-aggregate-reasons'",
+      "caseId": "P01-A-aggregate-reasons",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('P01-A-aggregate-reasons', ['BINDING_ERROR']*3, lambda: [g['code'] for g in outcome['gaps']])",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_validation.py",
+      "line": 339,
+      "idExpression": "'P01-A-aggregate-indices'",
+      "caseId": "P01-A-aggregate-indices",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('P01-A-aggregate-indices', True, lambda: all('2,3,4' in g['reason'] and '30,31' in g['reason'] for g in outcome['gaps']))",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_validation.py",
+      "line": 340,
+      "idExpression": "'P01-A-aggregate-bounds'",
+      "caseId": "P01-A-aggregate-bounds",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('P01-A-aggregate-bounds', True, lambda: len(outcome['gaps']) <= 64 and all(len(g['reason'].encode('utf-8')) <= 1024 for g in outcome['gaps']))",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_validation.py",
+      "line": 360,
+      "idExpression": "'I03-A-guest-fixed-complete'",
+      "caseId": "I03-A-guest-fixed-complete",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('I03-A-guest-fixed-complete', 'OK', lambda: validate_input(_bytes(e))['status'])",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_validation.py",
+      "line": 364,
+      "idExpression": "'I03-A-guest-expected-'+key",
+      "caseId": null,
+      "kind": "DYNAMIC_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('I03-A-guest-expected-'+key, 'SCHEMA_INVALID', lambda candidate=candidate: validate_input(_bytes(candidate))['status'])",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_validation.py",
+      "line": 367,
+      "idExpression": "'I03-A-guest-expected-completeness'",
+      "caseId": "I03-A-guest-expected-completeness",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('I03-A-guest-expected-completeness', 'SCHEMA_INVALID', lambda: validate_input(_bytes(candidate))['status'])",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_validation.py",
+      "line": 381,
+      "idExpression": "'I01-A-management-null-peak-and-stamp'",
+      "caseId": "I01-A-management-null-peak-and-stamp",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('I01-A-management-null-peak-and-stamp', 'OK', lambda: validate_input(_bytes(management))['status'])",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_validation.py",
+      "line": 402,
+      "idExpression": "'R006-schema-bounded-'+label",
+      "caseId": null,
+      "kind": "DYNAMIC_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('R006-schema-bounded-'+label, ('SCHEMA_INVALID', None, True, 0, True), rejected)",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_validation.py",
+      "line": 405,
+      "idExpression": "'R006-schema-useful-coordinate'",
+      "caseId": "R006-schema-useful-coordinate",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('R006-schema-useful-coordinate', 'authority.baseSpecSha256',",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_validation.py",
+      "line": 409,
+      "idExpression": "'R003-selected-complete'",
+      "caseId": "R003-selected-complete",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('R003-selected-complete', 'OK', lambda: validate_input(_bytes(guest))['status'])",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_validation.py",
+      "line": 411,
+      "idExpression": "'R003-selected-missing'",
+      "caseId": "R003-selected-missing",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('R003-selected-missing', ('MISSING_INPUT', True),",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_validation.py",
+      "line": 416,
+      "idExpression": "'R003-selected-wrong-subject'",
+      "caseId": "R003-selected-wrong-subject",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('R003-selected-wrong-subject', ('MISSING_INPUT', True),",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_validation.py",
+      "line": 421,
+      "idExpression": "'R003-selected-incomplete-binding'",
+      "caseId": "R003-selected-incomplete-binding",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('R003-selected-incomplete-binding', 'SCHEMA_INVALID', lambda: validate_input(_bytes(short))['status'])",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_validation.py",
+      "line": 423,
+      "idExpression": "'R003-unselected-real-only-null-allowed'",
+      "caseId": "R003-unselected-real-only-null-allowed",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('R003-unselected-real-only-null-allowed', 'OK', lambda: validate_input(_bytes(unselected))['status'])",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_validation.py",
+      "line": 427,
+      "idExpression": "'R004-validator-fact-after-expiry'",
+      "caseId": "R004-validator-fact-after-expiry",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('R004-validator-fact-after-expiry', ('MISSING_INPUT', True),",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_validation.py",
+      "line": 430,
+      "idExpression": "'R004-validator-fact-in-window'",
+      "caseId": "R004-validator-fact-in-window",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('R004-validator-fact-in-window', 'OK', lambda: validate_input(_bytes(valid))['status'])",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_validation.py",
+      "line": 438,
+      "idExpression": "'R005-UTC-'+label",
+      "caseId": null,
+      "kind": "DYNAMIC_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('R005-UTC-'+label, order,",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_validation.py",
+      "line": 447,
+      "idExpression": "case['caseId']+'-A-declared'",
+      "caseId": null,
+      "kind": "DYNAMIC_SOURCE_SITE",
+      "reachability": "OPTIONAL_UNINVOKED_SOURCE_DECLARATION",
+      "callHead": "check(case['caseId']+'-A-declared', case['expected'], lambda e=e, case=case: evaluate_binding(e, case['request']))",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_control.py",
+      "line": 423,
+      "idExpression": "'T01'",
+      "caseId": "T01",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('T01', {",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_control.py",
+      "line": 428,
+      "idExpression": "'T02'",
+      "caseId": "T02",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('T02', (False, [], 25000, False), _startup)",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_control.py",
+      "line": 433,
+      "idExpression": "'T02-' + label",
+      "caseId": null,
+      "kind": "DYNAMIC_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('T02-' + label, (False, False, [], 'UNKNOWN', 'CLOCK_ERROR'),",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_control.py",
+      "line": 435,
+      "idExpression": "'T03'",
+      "caseId": "T03",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('T03', {",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_control.py",
+      "line": 443,
+      "idExpression": "'T04'",
+      "caseId": "T04",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('T04', (True, {",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_control.py",
+      "line": 448,
+      "idExpression": "'T05'",
+      "caseId": "T05",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('T05', (False, [_OWNED], 'UNKNOWN', 'STOP_UNCONFIRMED', 'BINDING_ERROR'), _wrong_target)",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_control.py",
+      "line": 449,
+      "idExpression": "'T05-late'",
+      "caseId": "T05-late",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('T05-late', (1, 30123, 123, 'CANCEL_TIMING_ERROR', 'STOP_UNCONFIRMED'), _late_cancel)",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_control.py",
+      "line": 450,
+      "idExpression": "'T05-missing'",
+      "caseId": "T05-missing",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('T05-missing', (0, None, 'STOP_UNCONFIRMED', 'CANCEL_TIMING_ERROR', False), _missing_cancel)",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_control.py",
+      "line": 451,
+      "idExpression": "'T05-no-owned'",
+      "caseId": "T05-no-owned",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('T05-no-owned', (0, [], 'STOP_UNCONFIRMED'), _no_owned)",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_control.py",
+      "line": 467,
+      "idExpression": "'T05-return-29999'",
+      "caseId": "T05-return-29999",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('T05-return-29999', deadline_expected, lambda: _return_deadline(29999))",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_control.py",
+      "line": 468,
+      "idExpression": "'T05-return-30000'",
+      "caseId": "T05-return-30000",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('T05-return-30000', dict(deadline_expected, timing={",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_control.py",
+      "line": 480,
+      "idExpression": "'T05-return-30001'",
+      "caseId": "T05-return-30001",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('T05-return-30001', missed_expected, lambda: _return_deadline(30001))",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_control.py",
+      "line": 481,
+      "idExpression": "'T05-return-35000'",
+      "caseId": "T05-return-35000",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('T05-return-35000', dict(missed_expected, timing={",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_control.py",
+      "line": 486,
+      "idExpression": "'T05-return-origin-offset'",
+      "caseId": "T05-return-origin-offset",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('T05-return-origin-offset', missed_expected,",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_control.py",
+      "line": 488,
+      "idExpression": "'T05-ontime-cancel-late-return-onecancel'",
+      "caseId": "T05-ontime-cancel-late-return-onecancel",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('T05-ontime-cancel-late-return-onecancel', dict(deadline_expected,",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_control.py",
+      "line": 499,
+      "idExpression": "'T05-return-unowned-overdue'",
+      "caseId": "T05-return-unowned-overdue",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('T05-return-unowned-overdue', dict(deadline_expected, timing={",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_control.py",
+      "line": 504,
+      "idExpression": "'T06-missed-cancel-primary-retained'",
+      "caseId": "T06-missed-cancel-primary-retained",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('T06-missed-cancel-primary-retained', {",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_control.py",
+      "line": 525,
+      "idExpression": "'T01-return-unique-duplicate'",
+      "caseId": "T01-return-unique-duplicate",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('T01-return-unique-duplicate', return_expected,",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_control.py",
+      "line": 527,
+      "idExpression": "'T02-return-regression'",
+      "caseId": "T02-return-regression",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('T02-return-regression', dict(return_expected, accepted=[False],",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_control.py",
+      "line": 531,
+      "idExpression": "'T01-return-no-entry'",
+      "caseId": "T01-return-no-entry",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('T01-return-no-entry', dict(return_expected, accepted=[False],",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_control.py",
+      "line": 535,
+      "idExpression": "'T01-return-after-seal'",
+      "caseId": "T01-return-after-seal",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('T01-return-after-seal', dict(return_expected, primaryCode=None,",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_control.py",
+      "line": 538,
+      "idExpression": "'T06-return-valid-provider-error'",
+      "caseId": "T06-return-valid-provider-error",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('T06-return-valid-provider-error', dict(return_expected, accepted=[True],",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_control.py",
+      "line": 543,
+      "idExpression": "'T06-return-invalid-error'",
+      "caseId": "T06-return-invalid-error",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('T06-return-invalid-error', dict(return_expected, accepted=[False],",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_control.py",
+      "line": 546,
+      "idExpression": "'T06-return-error-operation-mismatch'",
+      "caseId": "T06-return-error-operation-mismatch",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('T06-return-error-operation-mismatch', dict(return_expected, accepted=[False],",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_control.py",
+      "line": 549,
+      "idExpression": "'T06'",
+      "caseId": "T06",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('T06', {",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_control.py",
+      "line": 555,
+      "idExpression": "'T06-ledger-cancel'",
+      "caseId": "T06-ledger-cancel",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('T06-ledger-cancel', (False, True, 1, [_OWNED], 'STOP_UNCONFIRMED'), _ledger_cancel)",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_control.py",
+      "line": 556,
+      "idExpression": "'T06-dead-writer-cancel'",
+      "caseId": "T06-dead-writer-cancel",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('T06-dead-writer-cancel', (False, True, 1, [_OWNED], 'STOP_UNCONFIRMED'), lambda: _ledger_cancel(True))",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_control.py",
+      "line": 557,
+      "idExpression": "'T06-simultaneous'",
+      "caseId": "T06-simultaneous",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('T06-simultaneous', ('CONTROL_ERROR', 'NOT_ESTABLISHED', False, 1), _simultaneous_failure)",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_control.py",
+      "line": 558,
+      "idExpression": "'T01-dependencies'",
+      "caseId": "T01-dependencies",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('T01-dependencies', (None, [], 'CONTROL_ERROR'), _dependencies)",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_control.py",
+      "line": 559,
+      "idExpression": "'T01-hidden-actual-entry'",
+      "caseId": "T01-hidden-actual-entry",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('T01-hidden-actual-entry', (True, False, ['o:read', 'o:hidden'], 1, 'STOP_UNCONFIRMED'), _hidden_entries)",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_control.py",
+      "line": 560,
+      "idExpression": "'T01-duplicate-entry'",
+      "caseId": "T01-duplicate-entry",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('T01-duplicate-entry', (None, ['o:read'], 'CONTROL_ERROR'), _duplicate_entry)",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_control.py",
+      "line": 561,
+      "idExpression": "'T02-invalid-origin'",
+      "caseId": "T02-invalid-origin",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('T02-invalid-origin', (False, [], None, 'UNKNOWN', 'CLOCK_ERROR'), _clock_origin)",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_control.py",
+      "line": 562,
+      "idExpression": "'T02-missing-entry-gate'",
+      "caseId": "T02-missing-entry-gate",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('T02-missing-entry-gate', ([], False, 'CONTROL_ERROR'), _missing_gate)",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_control.py",
+      "line": 563,
+      "idExpression": "'T03-no-early-cancel'",
+      "caseId": "T03-no-early-cancel",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('T03-no-early-cancel', (False, 0, [], True), _early_cancel)",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_control.py",
+      "line": 564,
+      "idExpression": "'T05-binding-entry'",
+      "caseId": "T05-binding-entry",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('T05-binding-entry', (False, [], 0, 'BINDING_ERROR'), _binding_entry)",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_control.py",
+      "line": 565,
+      "idExpression": "'T05-result-subject'",
+      "caseId": "T05-result-subject",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('T05-result-subject', (None, [], 'BINDING_ERROR'), _wrong_result_subject)",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_control.py",
+      "line": 566,
+      "idExpression": "'T01-dependency-completion'",
+      "caseId": "T01-dependency-completion",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('T01-dependency-completion', ('o:read', ['o:read'], 'o:next', ['o:read', 'o:next'], 'INFORMATION_ONLY'), _dependency_completion)",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_control.py",
+      "line": 567,
+      "idExpression": "'T04-completion-not-ack'",
+      "caseId": "T04-completion-not-ack",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('T04-completion-not-ack', (False, 'COMPLETION_OBSERVED', 'UNKNOWN', 0, 'INFORMATION_ONLY'), _completion_only)",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_control.py",
+      "line": 568,
+      "idExpression": "'T06-detached'",
+      "caseId": "T06-detached",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('T06-detached', (0, ['o:read'], 'o:read'), _detached)",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_control.py",
+      "line": 569,
+      "idExpression": "'T06-invalid-hresult'",
+      "caseId": "T06-invalid-hresult",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('T06-invalid-hresult', ('CONTRACT', 'CONTROL_ERROR'), _malformed_provider_error)",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_control.py",
+      "line": 570,
+      "idExpression": "'T02-real-unavailable'",
+      "caseId": "T02-real-unavailable",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('T02-real-unavailable', ({",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_ledger.py",
+      "line": 364,
+      "idExpression": "'E01'",
+      "caseId": "E01",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('E01', ((N, 0, N, N - 1, None), (N, 0, N, N, N), None,",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_ledger.py",
+      "line": 367,
+      "idExpression": "'E02'",
+      "caseId": "E02",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('E02', (True, True, None, (N, 0, N, N - 8, None),",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_ledger.py",
+      "line": 370,
+      "idExpression": "'E03'",
+      "caseId": "E03",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('E03', (True, True, 1, True, True, N, None, True, True), _e03)",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_ledger.py",
+      "line": 371,
+      "idExpression": "'E04'",
+      "caseId": "E04",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('E04', (True, True, 2, 'EVIDENCE_INCOMPLETE', 'EVIDENCE_INCOMPLETE',",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_ledger.py",
+      "line": 373,
+      "idExpression": "'E01-R2-UTF8-7'",
+      "caseId": "E01-R2-UTF8-7",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('E01-R2-UTF8-7', (7, True, 1, (N - 1, 0, N - 1, N - 1, N - 1)),",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_ledger.py",
+      "line": 375,
+      "idExpression": "'E01-R2-MULTIBYTE-9'",
+      "caseId": "E01-R2-MULTIBYTE-9",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('E01-R2-MULTIBYTE-9', (9, False, 0, (N - 8, 0, N - 8, N - 8, N - 8)),",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_ledger.py",
+      "line": 377,
+      "idExpression": "'E01-R2-ESCAPE-9'",
+      "caseId": "E01-R2-ESCAPE-9",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('E01-R2-ESCAPE-9', (9, False, 0, (N - 8, 0, N - 8, N - 8, N - 8)),",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_ledger.py",
+      "line": 379,
+      "idExpression": "'E01-R2-TERMINAL-OVERFLOW'",
+      "caseId": "E01-R2-TERMINAL-OVERFLOW",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('E01-R2-TERMINAL-OVERFLOW', (None, True, False, 'EVIDENCE_INCOMPLETE'),",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_ledger.py",
+      "line": 381,
+      "idExpression": "'E01-R2-TERMINAL-ONE'",
+      "caseId": "E01-R2-TERMINAL-ONE",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('E01-R2-TERMINAL-ONE', (N, 1, N + 1, N + 1, N + 1),",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_ledger.py",
+      "line": 383,
+      "idExpression": "'E01-R2-EXHAUSTED'",
+      "caseId": "E01-R2-EXHAUSTED",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('E01-R2-EXHAUSTED', (None, (N, R, B, B, B)), lambda: _exhausted())",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_ledger.py",
+      "line": 384,
+      "idExpression": "'E02-R2-COMPLETE-WINNER'",
+      "caseId": "E02-R2-COMPLETE-WINNER",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('E02-R2-COMPLETE-WINNER', (True, True, None, (N, 0, N, N - 8, None),",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_ledger.py",
+      "line": 387,
+      "idExpression": "'E02-R2-UNCERTAIN-WINNER'",
+      "caseId": "E02-R2-UNCERTAIN-WINNER",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('E02-R2-UNCERTAIN-WINNER', (True, True, None, (N, 0, N, N - 8, None),",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_ledger.py",
+      "line": 390,
+      "idExpression": "'E02-R2-MIXED-PENDING'",
+      "caseId": "E02-R2-MIXED-PENDING",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('E02-R2-MIXED-PENDING', ((12, 0, 12, 8, None), (12, 0, 12, 10, 10)), _mixed_pending)",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_ledger.py",
+      "line": 391,
+      "idExpression": "'E02-R2-BOUNDED-PENDING'",
+      "caseId": "E02-R2-BOUNDED-PENDING",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('E02-R2-BOUNDED-PENDING', (64, None, (64, 0, 64, 0, None), (64, 0, 64, 64, 64)), _bounded_pending)",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_ledger.py",
+      "line": 392,
+      "idExpression": "'E02-R2-ZERO-NO-REFUND'",
+      "caseId": "E02-R2-ZERO-NO-REFUND",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('E02-R2-ZERO-NO-REFUND', ((8, 0, 8, 0, 0), 'ValueError', None, 'FAILED'), _low_level_zero)",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_ledger.py",
+      "line": 393,
+      "idExpression": "'E02-R2-STICKY-UNCERTAINTY'",
+      "caseId": "E02-R2-STICKY-UNCERTAINTY",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('E02-R2-STICKY-UNCERTAINTY', ((12, 0, 12, 3, None), (12, 0, 12, 7, None), 'PARTIAL'), _sticky_uncertainty)",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_ledger.py",
+      "line": 394,
+      "idExpression": "'E02-R2-SINK-INTERLEAVING'",
+      "caseId": "E02-R2-SINK-INTERLEAVING",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('E02-R2-SINK-INTERLEAVING', (True, [False], 1, 0, (N, 0, N, N, N),",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_ledger.py",
+      "line": 396,
+      "idExpression": "'E03-R2-REDUCED-PREFIX'",
+      "caseId": "E03-R2-REDUCED-PREFIX",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('E03-R2-REDUCED-PREFIX', (True, True,",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_ledger.py",
+      "line": 399,
+      "idExpression": "'E03-R2-MANDATORY-OVERSIZE'",
+      "caseId": "E03-R2-MANDATORY-OVERSIZE",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('E03-R2-MANDATORY-OVERSIZE', ('ValueError', False, 0, (0, 0, 0, 0, 0),",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_ledger.py",
+      "line": 401,
+      "idExpression": "'E03-R2-ESCAPED-PREFLIGHT'",
+      "caseId": "E03-R2-ESCAPED-PREFLIGHT",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('E03-R2-ESCAPED-PREFLIGHT', (True, -2147024891, False, B, True), _preflight_escape_worst)",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_ledger.py",
+      "line": 402,
+      "idExpression": "'E03-R2-EXACT-PREFLIGHT-BOUNDARY'",
+      "caseId": "E03-R2-EXACT-PREFLIGHT-BOUNDARY",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('E03-R2-EXACT-PREFLIGHT-BOUNDARY', (R, 'ValueError'), _preflight_boundary)",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_ledger.py",
+      "line": 403,
+      "idExpression": "'E03-R2-DEAD-CHANNEL'",
+      "caseId": "E03-R2-DEAD-CHANNEL",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('E03-R2-DEAD-CHANNEL', (None, False, 0, True, False, 'FAILED', 'EVIDENCE_INCOMPLETE'), _dead_channel)",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_ledger.py",
+      "line": 404,
+      "idExpression": "'E03-R2-TERMINAL-KNOWN-PARTIAL'",
+      "caseId": "E03-R2-TERMINAL-KNOWN-PARTIAL",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('E03-R2-TERMINAL-KNOWN-PARTIAL', ((N, 128, N + 128, N, None),",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_ledger.py",
+      "line": 407,
+      "idExpression": "'E03-R2-TERMINAL-UNCERTAIN'",
+      "caseId": "E03-R2-TERMINAL-UNCERTAIN",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('E03-R2-TERMINAL-UNCERTAIN', ((N, 128, N + 128, N, None),",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_ledger.py",
+      "line": 410,
+      "idExpression": "'E03-R2-EXCEPTION-UNCERTAIN'",
+      "caseId": "E03-R2-EXCEPTION-UNCERTAIN",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('E03-R2-EXCEPTION-UNCERTAIN', (False, 4, (4, 0, 4, 0, None), False,",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_ledger.py",
+      "line": 412,
+      "idExpression": "'E03-R2-SEPARATELY-CHARGED-REPORT'",
+      "caseId": "E03-R2-SEPARATELY-CHARGED-REPORT",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('E03-R2-SEPARATELY-CHARGED-REPORT', (True, True, 2, True, True, None, True, True), _settled_report)",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_ledger.py",
+      "line": 413,
+      "idExpression": "'E03-R2-ORDINARY-NOT-TERMINAL'",
+      "caseId": "E03-R2-ORDINARY-NOT-TERMINAL",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('E03-R2-ORDINARY-NOT-TERMINAL', (False, 0, (0, 0, 0, 0, 0)), _reject_semantic_extra)",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_ledger.py",
+      "line": 414,
+      "idExpression": "'E03-R2-TERMINAL-NOT-ELIGIBLE'",
+      "caseId": "E03-R2-TERMINAL-NOT-ELIGIBLE",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('E03-R2-TERMINAL-NOT-ELIGIBLE', (None, (N, 0, N, N, N), 'EVIDENCE_INCOMPLETE'), _terminal_ineligible)",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_ledger.py",
+      "line": 415,
+      "idExpression": "'E01-R2-BOOLEAN-SIZE'",
+      "caseId": "E01-R2-BOOLEAN-SIZE",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('E01-R2-BOOLEAN-SIZE', ('ValueError', (0, 0, 0, 0, 0), False), _bool_n)",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_ledger.py",
+      "line": 421,
+      "idExpression": "'E02-R2-INVALID-' + suffix",
+      "caseId": null,
+      "kind": "DYNAMIC_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('E02-R2-INVALID-' + suffix, (False, 1, (4, 0, 4, 0, None), False),",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_ledger.py",
+      "line": 425,
+      "idExpression": "'E01-R2-ENCODER-' + suffix",
+      "caseId": null,
+      "kind": "DYNAMIC_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('E01-R2-ENCODER-' + suffix, 'ValueError',",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_ledger.py",
+      "line": 427,
+      "idExpression": "'E01-R2-ENCODER-EXACT-SIZE'",
+      "caseId": "E01-R2-ENCODER-EXACT-SIZE",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('E01-R2-ENCODER-EXACT-SIZE', [34, 120, 34, 10], lambda: list(serialize_record('x', 4)))",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_ledger.py",
+      "line": 428,
+      "idExpression": "'E01-R2-ENCODER-PLUS-ONE'",
+      "caseId": "E01-R2-ENCODER-PLUS-ONE",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('E01-R2-ENCODER-PLUS-ONE', 'ValueError',",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_ledger.py",
+      "line": 430,
+      "idExpression": "'E01-R2-ENCODER-LARGE-STRING'",
+      "caseId": "E01-R2-ENCODER-LARGE-STRING",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('E01-R2-ENCODER-LARGE-STRING', 'ValueError',",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_ledger.py",
+      "line": 432,
+      "idExpression": "'E01-R2-ENCODER-DEPTH9'",
+      "caseId": "E01-R2-ENCODER-DEPTH9",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('E01-R2-ENCODER-DEPTH9', 'ValueError',",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_ledger.py",
+      "line": 434,
+      "idExpression": "'E03-R2-ERROR-CODE-IDENTITY'",
+      "caseId": "E03-R2-ERROR-CODE-IDENTITY",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('E03-R2-ERROR-CODE-IDENTITY', (True, -2147024891), _code_identity)",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_ledger.py",
+      "line": 435,
+      "idExpression": "'E04-R2-UNKNOWN-IS-NOT-LOSS'",
+      "caseId": "E04-R2-UNKNOWN-IS-NOT-LOSS",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('E04-R2-UNKNOWN-IS-NOT-LOSS', ('RETURNED_RECORDS_COMPLETE', None, None, False),",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "run_fake.py",
+      "line": 90,
+      "idExpression": "'r2-'+case['caseId']",
+      "caseId": null,
+      "kind": "DYNAMIC_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('r2-'+case['caseId'],expected,binding)",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "run_fake.py",
+      "line": 101,
+      "idExpression": "'fix009-'+case['caseId']+'-'+mutation['id']",
+      "caseId": null,
+      "kind": "DYNAMIC_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('fix009-'+case['caseId']+'-'+mutation['id'],False,lambda mutant=mutant,expected=expected:exact_match(mutant,expected))",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "run_fake.py",
+      "line": 109,
+      "idExpression": "'r2-'+cid+'-complete-output'",
+      "caseId": null,
+      "kind": "DYNAMIC_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('r2-'+cid+'-complete-output',golden,lambda env=env,supplied=supplied:evaluate_operation(env['operations'][0],supplied,env)[0])",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "run_fake.py",
+      "line": 117,
+      "idExpression": "'schema-retained-'+kind",
+      "caseId": null,
+      "kind": "DYNAMIC_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('schema-retained-'+kind,expected,lambda out=out,env=env,expected=expected:positive_observation(out,env,expected),record_limit=32768)",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "run_fake.py",
+      "line": 120,
+      "idExpression": "'fix010-'+kind+'-rejection-schema'",
+      "caseId": null,
+      "kind": "DYNAMIC_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('fix010-'+kind+'-rejection-schema',True,lambda rejected=rejected,env=env:validate_output(rejected,env))",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "run_fake.py",
+      "line": 121,
+      "idExpression": "'fix010-'+kind+'-rejection-substitution'",
+      "caseId": null,
+      "kind": "DYNAMIC_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('fix010-'+kind+'-rejection-substitution','ValueError',lambda rejected=rejected,env=env,expected=expected:capture_error(lambda:positive_observation(rejected,env,expected)))",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "run_fake.py",
+      "line": 128,
+      "idExpression": "'fix010-'+kind+'-lost-'+fact['key']",
+      "caseId": null,
+      "kind": "DYNAMIC_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('fix010-'+kind+'-lost-'+fact['key'],'ValueError',lambda lost=lost,env=env,expected=expected:capture_error(lambda:positive_observation(lost,env,expected)))",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "run_fake.py",
+      "line": 129,
+      "idExpression": "'fix010-'+kind+'-misbound-'+fact['key']",
+      "caseId": null,
+      "kind": "DYNAMIC_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('fix010-'+kind+'-misbound-'+fact['key'],'ValueError',lambda misbound=misbound,env=env,expected=expected:capture_error(lambda:positive_observation(misbound,env,expected)))",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 100,
+      "idExpression": "'R001-'+case_id",
+      "caseId": null,
+      "kind": "DYNAMIC_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('R001-'+case_id,'REJECTED',",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 112,
+      "idExpression": "'R001-original-'+kind",
+      "caseId": null,
+      "kind": "DYNAMIC_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('R001-original-'+kind,(True,OBSERVATION_SCHEMA,'INFORMATION_ONLY',1,1,True,True,True),original)",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 119,
+      "idExpression": "'R001-original-negative-'+kind",
+      "caseId": null,
+      "kind": "DYNAMIC_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('R001-original-negative-'+kind,(True,status),original_negative)",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 126,
+      "idExpression": "'R001-original-rejection-'+status",
+      "caseId": null,
+      "kind": "DYNAMIC_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('R001-original-rejection-'+status,(True,True,REJECTION_SCHEMA,'NO_GO'),valid_rejection)",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 138,
+      "idExpression": "'R001-operation-duplicate'",
+      "caseId": "R001-operation-duplicate",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('R001-operation-duplicate','REJECTED',_duplicate_operation)",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 272,
+      "idExpression": "'R001-exact-extra-retained-provenance'",
+      "caseId": "R001-exact-extra-retained-provenance",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('R001-exact-extra-retained-provenance',True,_extra_provenance)",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 273,
+      "idExpression": "'R001-domain-qualified-retained-participant'",
+      "caseId": "R001-domain-qualified-retained-participant",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('R001-domain-qualified-retained-participant',True,_bound_domain)",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 274,
+      "idExpression": "'R001-issued-completion-after-cutoff'",
+      "caseId": "R001-issued-completion-after-cutoff",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('R001-issued-completion-after-cutoff',(True,'INFORMATION_ONLY',True,None,1),_cutoff_completion)",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 275,
+      "idExpression": "'R001-honest-management-null'",
+      "caseId": "R001-honest-management-null",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('R001-honest-management-null',(True,'INFORMATION_ONLY',None,'UNKNOWN'),_management_null)",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 276,
+      "idExpression": "'R001-active-unestablished-observation'",
+      "caseId": "R001-active-unestablished-observation",
+      "kind": "LITERAL_SOURCE_SITE",
+      "reachability": "HARNESS_WIRED_SOURCE_SITE",
+      "callHead": "check('R001-active-unestablished-observation',True,_active_unestablished)",
+      "actual": null,
+      "status": "NOT_RUN"
+    }
+  ],
+  "mutationSourceSites": [
+    {
+      "sourceFile": "test_observation.py",
+      "line": 120,
+      "idExpression": "'negative-'+kind+'-forged-information'",
+      "caseId": null,
+      "kind": "DYNAMIC_MUTATION_SOURCE_SITE",
+      "callHead": "mutate('negative-'+kind+'-forged-information',('result',),'INFORMATION_ONLY',",
+      "reachability": "HARNESS_WIRED_THROUGH_MUTATE_CHECK_CALLBACK",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 130,
+      "idExpression": "'full-omit-'+key",
+      "caseId": null,
+      "kind": "DYNAMIC_MUTATION_SOURCE_SITE",
+      "callHead": "mutate('full-omit-'+key,(key,),remove=True)",
+      "reachability": "HARNESS_WIRED_THROUGH_MUTATE_CHECK_CALLBACK",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 131,
+      "idExpression": "'full-malformed-'+key",
+      "caseId": null,
+      "kind": "DYNAMIC_MUTATION_SOURCE_SITE",
+      "callHead": "mutate('full-malformed-'+key,(key,),{} if key=='primaryError' else None)",
+      "reachability": "HARNESS_WIRED_THROUGH_MUTATE_CHECK_CALLBACK",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 136,
+      "idExpression": "'operation-omit-'+key",
+      "caseId": null,
+      "kind": "DYNAMIC_MUTATION_SOURCE_SITE",
+      "callHead": "mutate('operation-omit-'+key,('operations',0,key),remove=True)",
+      "reachability": "HARNESS_WIRED_THROUGH_MUTATE_CHECK_CALLBACK",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 137,
+      "idExpression": "'operation-malformed-'+key",
+      "caseId": null,
+      "kind": "DYNAMIC_MUTATION_SOURCE_SITE",
+      "callHead": "mutate('operation-malformed-'+key,('operations',0,key),bad)",
+      "reachability": "HARNESS_WIRED_THROUGH_MUTATE_CHECK_CALLBACK",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 139,
+      "idExpression": "'operation-extra-key'",
+      "caseId": "R001-operation-extra-key",
+      "kind": "LITERAL_MUTATION_SOURCE_SITE",
+      "callHead": "mutate('operation-extra-key',('operations',0,'extra'),False)",
+      "reachability": "HARNESS_WIRED_THROUGH_MUTATE_CHECK_CALLBACK",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 144,
+      "idExpression": "'fact-omit-'+kind+'-'+key",
+      "caseId": null,
+      "kind": "DYNAMIC_MUTATION_SOURCE_SITE",
+      "callHead": "mutate('fact-omit-'+kind+'-'+key,('operations',0,'facts',index),remove=True,",
+      "reachability": "HARNESS_WIRED_THROUGH_MUTATE_CHECK_CALLBACK",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 147,
+      "idExpression": "'fact-field-omit-'+key",
+      "caseId": null,
+      "kind": "DYNAMIC_MUTATION_SOURCE_SITE",
+      "callHead": "mutate('fact-field-omit-'+key,('operations',0,'facts',0,key),remove=True)",
+      "reachability": "HARNESS_WIRED_THROUGH_MUTATE_CHECK_CALLBACK",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 148,
+      "idExpression": "'fact-field-malformed-'+key",
+      "caseId": null,
+      "kind": "DYNAMIC_MUTATION_SOURCE_SITE",
+      "callHead": "mutate('fact-field-malformed-'+key,('operations',0,'facts',0,key),bad)",
+      "reachability": "HARNESS_WIRED_THROUGH_MUTATE_CHECK_CALLBACK",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 149,
+      "idExpression": "'fact-extra-key'",
+      "caseId": "R001-fact-extra-key",
+      "kind": "LITERAL_MUTATION_SOURCE_SITE",
+      "callHead": "mutate('fact-extra-key',('operations',0,'facts',0,'extra'),False)",
+      "reachability": "HARNESS_WIRED_THROUGH_MUTATE_CHECK_CALLBACK",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 150,
+      "idExpression": "'fact-duplicate-key'",
+      "caseId": "R001-fact-duplicate-key",
+      "kind": "LITERAL_MUTATION_SOURCE_SITE",
+      "callHead": "mutate('fact-duplicate-key',('operations',0,'facts',1,'key'),'processMachine')",
+      "reachability": "HARNESS_WIRED_THROUGH_MUTATE_CHECK_CALLBACK",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 151,
+      "idExpression": "'fact-valid-but-not-supplied'",
+      "caseId": "R001-fact-valid-but-not-supplied",
+      "kind": "LITERAL_MUTATION_SOURCE_SITE",
+      "callHead": "mutate('fact-valid-but-not-supplied',('operations',0,'facts',0,'valueOrNull'),1)",
+      "reachability": "HARNESS_WIRED_THROUGH_MUTATE_CHECK_CALLBACK",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 153,
+      "idExpression": "'expected-field-omit-'+key",
+      "caseId": null,
+      "kind": "DYNAMIC_MUTATION_SOURCE_SITE",
+      "callHead": "mutate('expected-field-omit-'+key,('operations',0,'expected',0,key),remove=True)",
+      "reachability": "HARNESS_WIRED_THROUGH_MUTATE_CHECK_CALLBACK",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 154,
+      "idExpression": "'expected-field-malformed-'+key",
+      "caseId": null,
+      "kind": "DYNAMIC_MUTATION_SOURCE_SITE",
+      "callHead": "mutate('expected-field-malformed-'+key,('operations',0,'expected',0,key),bad)",
+      "reachability": "HARNESS_WIRED_THROUGH_MUTATE_CHECK_CALLBACK",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 155,
+      "idExpression": "'expected-extra-key'",
+      "caseId": "R001-expected-extra-key",
+      "kind": "LITERAL_MUTATION_SOURCE_SITE",
+      "callHead": "mutate('expected-extra-key',('operations',0,'expected',0,'extra'),False)",
+      "reachability": "HARNESS_WIRED_THROUGH_MUTATE_CHECK_CALLBACK",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 156,
+      "idExpression": "'comparison-omit-cell'",
+      "caseId": "R001-comparison-omit-cell",
+      "kind": "LITERAL_MUTATION_SOURCE_SITE",
+      "callHead": "mutate('comparison-omit-cell',('operations',0,'comparisons',0),remove=True)",
+      "reachability": "HARNESS_WIRED_THROUGH_MUTATE_CHECK_CALLBACK",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 158,
+      "idExpression": "'comparison-field-omit-'+key",
+      "caseId": null,
+      "kind": "DYNAMIC_MUTATION_SOURCE_SITE",
+      "callHead": "mutate('comparison-field-omit-'+key,('operations',0,'comparisons',0,key),remove=True)",
+      "reachability": "HARNESS_WIRED_THROUGH_MUTATE_CHECK_CALLBACK",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 159,
+      "idExpression": "'comparison-field-malformed-'+key",
+      "caseId": null,
+      "kind": "DYNAMIC_MUTATION_SOURCE_SITE",
+      "callHead": "mutate('comparison-field-malformed-'+key,('operations',0,'comparisons',0,key),bad)",
+      "reachability": "HARNESS_WIRED_THROUGH_MUTATE_CHECK_CALLBACK",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 160,
+      "idExpression": "'comparison-extra-key'",
+      "caseId": "R001-comparison-extra-key",
+      "kind": "LITERAL_MUTATION_SOURCE_SITE",
+      "callHead": "mutate('comparison-extra-key',('operations',0,'comparisons',0,'extra'),False)",
+      "reachability": "HARNESS_WIRED_THROUGH_MUTATE_CHECK_CALLBACK",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 161,
+      "idExpression": "'comparison-duplicate'",
+      "caseId": "R001-comparison-duplicate",
+      "kind": "LITERAL_MUTATION_SOURCE_SITE",
+      "callHead": "mutate('comparison-duplicate',('operations',0,'comparisons'),dict(key='nativeMachine',outcome='MATCH'),append=True)",
+      "reachability": "HARNESS_WIRED_THROUGH_MUTATE_CHECK_CALLBACK",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 163,
+      "idExpression": "'comparison-unjustified-'+outcome",
+      "caseId": null,
+      "kind": "DYNAMIC_MUTATION_SOURCE_SITE",
+      "callHead": "mutate('comparison-unjustified-'+outcome,('operations',0,'comparisons',0,'outcome'),outcome)",
+      "reachability": "HARNESS_WIRED_THROUGH_MUTATE_CHECK_CALLBACK",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 165,
+      "idExpression": "'comparison-forged-MATCH-'+kind",
+      "caseId": null,
+      "kind": "DYNAMIC_MUTATION_SOURCE_SITE",
+      "callHead": "mutate('comparison-forged-MATCH-'+kind,('operations',0,'comparisons',0,'outcome'),'MATCH',",
+      "reachability": "HARNESS_WIRED_THROUGH_MUTATE_CHECK_CALLBACK",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 168,
+      "idExpression": "'aggregate-unjustified-'+result",
+      "caseId": null,
+      "kind": "DYNAMIC_MUTATION_SOURCE_SITE",
+      "callHead": "mutate('aggregate-unjustified-'+result,('result',),result)",
+      "reachability": "HARNESS_WIRED_THROUGH_MUTATE_CHECK_CALLBACK",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 172,
+      "idExpression": "'pin-omit-'+key",
+      "caseId": null,
+      "kind": "DYNAMIC_MUTATION_SOURCE_SITE",
+      "callHead": "mutate('pin-omit-'+key,('pins',key),remove=True)",
+      "reachability": "HARNESS_WIRED_THROUGH_MUTATE_CHECK_CALLBACK",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 173,
+      "idExpression": "'pin-malformed-'+key",
+      "caseId": null,
+      "kind": "DYNAMIC_MUTATION_SOURCE_SITE",
+      "callHead": "mutate('pin-malformed-'+key,('pins',key),'not-a-sha256')",
+      "reachability": "HARNESS_WIRED_THROUGH_MUTATE_CHECK_CALLBACK",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 175,
+      "idExpression": "'pin-not-retained-'+key",
+      "caseId": null,
+      "kind": "DYNAMIC_MUTATION_SOURCE_SITE",
+      "callHead": "mutate('pin-not-retained-'+key,('pins',key),'f'*64)",
+      "reachability": "HARNESS_WIRED_THROUGH_MUTATE_CHECK_CALLBACK",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 176,
+      "idExpression": "'pin-extra-key'",
+      "caseId": "R001-pin-extra-key",
+      "kind": "LITERAL_MUTATION_SOURCE_SITE",
+      "callHead": "mutate('pin-extra-key',('pins','extra'),None)",
+      "reachability": "HARNESS_WIRED_THROUGH_MUTATE_CHECK_CALLBACK",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 177,
+      "idExpression": "'full-missing-origin-gap'",
+      "caseId": "R001-full-missing-origin-gap",
+      "kind": "LITERAL_MUTATION_SOURCE_SITE",
+      "callHead": "mutate('full-missing-origin-gap',('gaps',),[])",
+      "reachability": "HARNESS_WIRED_THROUGH_MUTATE_CHECK_CALLBACK",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 183,
+      "idExpression": "arm+'-empty-gap'",
+      "caseId": null,
+      "kind": "DYNAMIC_MUTATION_SOURCE_SITE",
+      "callHead": "mutate(arm+'-empty-gap',path,{},factory=factory)",
+      "reachability": "HARNESS_WIRED_THROUGH_MUTATE_CHECK_CALLBACK",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 185,
+      "idExpression": "arm+'-gap-omit-'+key",
+      "caseId": null,
+      "kind": "DYNAMIC_MUTATION_SOURCE_SITE",
+      "callHead": "mutate(arm+'-gap-omit-'+key,path+(key,),remove=True,factory=factory)",
+      "reachability": "HARNESS_WIRED_THROUGH_MUTATE_CHECK_CALLBACK",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 186,
+      "idExpression": "arm+'-gap-malformed-'+key",
+      "caseId": null,
+      "kind": "DYNAMIC_MUTATION_SOURCE_SITE",
+      "callHead": "mutate(arm+'-gap-malformed-'+key,path+(key,),bad,factory=factory)",
+      "reachability": "HARNESS_WIRED_THROUGH_MUTATE_CHECK_CALLBACK",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 187,
+      "idExpression": "arm+'-gap-extra-key'",
+      "caseId": null,
+      "kind": "DYNAMIC_MUTATION_SOURCE_SITE",
+      "callHead": "mutate(arm+'-gap-extra-key',path+('extra',),False,factory=factory)",
+      "reachability": "HARNESS_WIRED_THROUGH_MUTATE_CHECK_CALLBACK",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 188,
+      "idExpression": "arm+'-gap-overlong-field'",
+      "caseId": null,
+      "kind": "DYNAMIC_MUTATION_SOURCE_SITE",
+      "callHead": "mutate(arm+'-gap-overlong-field',path+('field',),'x'*129,factory=factory)",
+      "reachability": "HARNESS_WIRED_THROUGH_MUTATE_CHECK_CALLBACK",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 189,
+      "idExpression": "arm+'-gap-overlong-reason'",
+      "caseId": null,
+      "kind": "DYNAMIC_MUTATION_SOURCE_SITE",
+      "callHead": "mutate(arm+'-gap-overlong-reason',path+('reason',),'x'*1025,factory=factory)",
+      "reachability": "HARNESS_WIRED_THROUGH_MUTATE_CHECK_CALLBACK",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 191,
+      "idExpression": "'rejection-omit-'+key",
+      "caseId": null,
+      "kind": "DYNAMIC_MUTATION_SOURCE_SITE",
+      "callHead": "mutate('rejection-omit-'+key,(key,),remove=True,factory=_rejection)",
+      "reachability": "HARNESS_WIRED_THROUGH_MUTATE_CHECK_CALLBACK",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 193,
+      "idExpression": "'rejection-malformed-'+key",
+      "caseId": null,
+      "kind": "DYNAMIC_MUTATION_SOURCE_SITE",
+      "callHead": "mutate('rejection-malformed-'+key,(key,),bad,factory=_rejection)",
+      "reachability": "HARNESS_WIRED_THROUGH_MUTATE_CHECK_CALLBACK",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 195,
+      "idExpression": "'rejection-validation-omit-'+key",
+      "caseId": null,
+      "kind": "DYNAMIC_MUTATION_SOURCE_SITE",
+      "callHead": "mutate('rejection-validation-omit-'+key,('validation',key),remove=True,factory=_rejection)",
+      "reachability": "HARNESS_WIRED_THROUGH_MUTATE_CHECK_CALLBACK",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 196,
+      "idExpression": "'rejection-validation-malformed-'+key",
+      "caseId": null,
+      "kind": "DYNAMIC_MUTATION_SOURCE_SITE",
+      "callHead": "mutate('rejection-validation-malformed-'+key,('validation',key),bad,factory=_rejection)",
+      "reachability": "HARNESS_WIRED_THROUGH_MUTATE_CHECK_CALLBACK",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 197,
+      "idExpression": "'rejection-wrong-schema-code'",
+      "caseId": "R001-rejection-wrong-schema-code",
+      "kind": "LITERAL_MUTATION_SOURCE_SITE",
+      "callHead": "mutate('rejection-wrong-schema-code',('validation','gaps',0,'code'),'MISSING_TARGET',factory=_rejection)",
+      "reachability": "HARNESS_WIRED_THROUGH_MUTATE_CHECK_CALLBACK",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 198,
+      "idExpression": "'rejection-wrong-admission-reasons'",
+      "caseId": "R001-rejection-wrong-admission-reasons",
+      "kind": "LITERAL_MUTATION_SOURCE_SITE",
+      "callHead": "mutate('rejection-wrong-admission-reasons',('admission','reasons'),[],factory=_rejection)",
+      "reachability": "HARNESS_WIRED_THROUGH_MUTATE_CHECK_CALLBACK",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 199,
+      "idExpression": "'missing-rejection-wrong-mode'",
+      "caseId": "R001-missing-rejection-wrong-mode",
+      "kind": "LITERAL_MUTATION_SOURCE_SITE",
+      "callHead": "mutate('missing-rejection-wrong-mode',('mode',),None,factory=lambda:_rejection('MISSING_INPUT'))",
+      "reachability": "HARNESS_WIRED_THROUGH_MUTATE_CHECK_CALLBACK",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 203,
+      "idExpression": "'domain-omit-'+key",
+      "caseId": null,
+      "kind": "DYNAMIC_MUTATION_SOURCE_SITE",
+      "callHead": "mutate('domain-omit-'+key,('domains',0,key),remove=True)",
+      "reachability": "HARNESS_WIRED_THROUGH_MUTATE_CHECK_CALLBACK",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 204,
+      "idExpression": "'domain-malformed-'+key",
+      "caseId": null,
+      "kind": "DYNAMIC_MUTATION_SOURCE_SITE",
+      "callHead": "mutate('domain-malformed-'+key,('domains',0,key),bad)",
+      "reachability": "HARNESS_WIRED_THROUGH_MUTATE_CHECK_CALLBACK",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 205,
+      "idExpression": "'domain-extra-key'",
+      "caseId": "R001-domain-extra-key",
+      "kind": "LITERAL_MUTATION_SOURCE_SITE",
+      "callHead": "mutate('domain-extra-key',('domains',0,'extra'),False)",
+      "reachability": "HARNESS_WIRED_THROUGH_MUTATE_CHECK_CALLBACK",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 206,
+      "idExpression": "'domain-duplicate'",
+      "caseId": "R001-domain-duplicate",
+      "kind": "LITERAL_MUTATION_SOURCE_SITE",
+      "callHead": "mutate('domain-duplicate',('domains',1,'domain'),'LAUNCHER')",
+      "reachability": "HARNESS_WIRED_THROUGH_MUTATE_CHECK_CALLBACK",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 207,
+      "idExpression": "'domain-omit-participant'",
+      "caseId": "R001-domain-omit-participant",
+      "kind": "LITERAL_MUTATION_SOURCE_SITE",
+      "callHead": "mutate('domain-omit-participant',('domains',0),remove=True)",
+      "reachability": "HARNESS_WIRED_THROUGH_MUTATE_CHECK_CALLBACK",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 208,
+      "idExpression": "'domain-unbound-lifetime'",
+      "caseId": "R001-domain-unbound-lifetime",
+      "kind": "LITERAL_MUTATION_SOURCE_SITE",
+      "callHead": "mutate('domain-unbound-lifetime',('domains',0,'lifetime'),'OWNED_COMPLETION_OBSERVED')",
+      "reachability": "HARNESS_WIRED_THROUGH_MUTATE_CHECK_CALLBACK",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 209,
+      "idExpression": "'domain-unbound-reason'",
+      "caseId": "R001-domain-unbound-reason",
+      "kind": "LITERAL_MUTATION_SOURCE_SITE",
+      "callHead": "mutate('domain-unbound-reason',('domains',0,'membershipReason'),'')",
+      "reachability": "HARNESS_WIRED_THROUGH_MUTATE_CHECK_CALLBACK",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 210,
+      "idExpression": "'domain-wrong-retained-participant'",
+      "caseId": "R001-domain-wrong-retained-participant",
+      "kind": "LITERAL_MUTATION_SOURCE_SITE",
+      "callHead": "mutate('domain-wrong-retained-participant',('domains',0,'identityRef'),'t:subject')",
+      "reachability": "HARNESS_WIRED_THROUGH_MUTATE_CHECK_CALLBACK",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 211,
+      "idExpression": "'domain-wrong-target-kind'",
+      "caseId": "R001-domain-wrong-target-kind",
+      "kind": "LITERAL_MUTATION_SOURCE_SITE",
+      "callHead": "mutate('domain-wrong-target-kind',('domains',0,'identityRef'),'t:subject',",
+      "reachability": "HARNESS_WIRED_THROUGH_MUTATE_CHECK_CALLBACK",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 216,
+      "idExpression": "'metric-omit-'+key",
+      "caseId": null,
+      "kind": "DYNAMIC_MUTATION_SOURCE_SITE",
+      "callHead": "mutate('metric-omit-'+key,('domains',0,'metrics',0,key),remove=True)",
+      "reachability": "HARNESS_WIRED_THROUGH_MUTATE_CHECK_CALLBACK",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 217,
+      "idExpression": "'metric-malformed-'+key",
+      "caseId": null,
+      "kind": "DYNAMIC_MUTATION_SOURCE_SITE",
+      "callHead": "mutate('metric-malformed-'+key,('domains',0,'metrics',0,key),bad)",
+      "reachability": "HARNESS_WIRED_THROUGH_MUTATE_CHECK_CALLBACK",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 218,
+      "idExpression": "'metric-extra-key'",
+      "caseId": "R001-metric-extra-key",
+      "kind": "LITERAL_MUTATION_SOURCE_SITE",
+      "callHead": "mutate('metric-extra-key',('domains',0,'metrics',0,'extra'),False)",
+      "reachability": "HARNESS_WIRED_THROUGH_MUTATE_CHECK_CALLBACK",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 219,
+      "idExpression": "'metric-duplicate'",
+      "caseId": "R001-metric-duplicate",
+      "kind": "LITERAL_MUTATION_SOURCE_SITE",
+      "callHead": "mutate('metric-duplicate',('domains',0,'metrics',1,'kind'),'HANDLE_COUNT')",
+      "reachability": "HARNESS_WIRED_THROUGH_MUTATE_CHECK_CALLBACK",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 234,
+      "idExpression": "object_name+'-omit-'+key",
+      "caseId": null,
+      "kind": "DYNAMIC_MUTATION_SOURCE_SITE",
+      "callHead": "mutate(object_name+'-omit-'+key,(object_name,key),remove=True)",
+      "reachability": "HARNESS_WIRED_THROUGH_MUTATE_CHECK_CALLBACK",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 235,
+      "idExpression": "object_name+'-malformed-'+key",
+      "caseId": null,
+      "kind": "DYNAMIC_MUTATION_SOURCE_SITE",
+      "callHead": "mutate(object_name+'-malformed-'+key,(object_name,key),bad)",
+      "reachability": "HARNESS_WIRED_THROUGH_MUTATE_CHECK_CALLBACK",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 236,
+      "idExpression": "object_name+'-extra-key'",
+      "caseId": null,
+      "kind": "DYNAMIC_MUTATION_SOURCE_SITE",
+      "callHead": "mutate(object_name+'-extra-key',(object_name,'extra'),False)",
+      "reachability": "HARNESS_WIRED_THROUGH_MUTATE_CHECK_CALLBACK",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 237,
+      "idExpression": "'dispatch-count-missing-operation'",
+      "caseId": "R001-dispatch-count-missing-operation",
+      "kind": "LITERAL_MUTATION_SOURCE_SITE",
+      "callHead": "mutate('dispatch-count-missing-operation',('counts','modeledDispatch'),0)",
+      "reachability": "HARNESS_WIRED_THROUGH_MUTATE_CHECK_CALLBACK",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 238,
+      "idExpression": "'information-with-active-execution'",
+      "caseId": "R001-information-with-active-execution",
+      "kind": "LITERAL_MUTATION_SOURCE_SITE",
+      "callHead": "mutate('information-with-active-execution',('execution','modelState'),'ACTIVE')",
+      "reachability": "HARNESS_WIRED_THROUGH_MUTATE_CHECK_CALLBACK",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 239,
+      "idExpression": "'information-with-records-only-admission'",
+      "caseId": "R001-information-with-records-only-admission",
+      "kind": "LITERAL_MUTATION_SOURCE_SITE",
+      "callHead": "mutate('information-with-records-only-admission',('admission','preparationStatus'),'RECORDS_VALIDATED')",
+      "reachability": "HARNESS_WIRED_THROUGH_MUTATE_CHECK_CALLBACK",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 240,
+      "idExpression": "'information-with-incomplete-evidence'",
+      "caseId": "R001-information-with-incomplete-evidence",
+      "kind": "LITERAL_MUTATION_SOURCE_SITE",
+      "callHead": "mutate('information-with-incomplete-evidence',('evidence','completeness'),'EVIDENCE_INCOMPLETE')",
+      "reachability": "HARNESS_WIRED_THROUGH_MUTATE_CHECK_CALLBACK",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 241,
+      "idExpression": "'complete-with-truncation'",
+      "caseId": "R001-complete-with-truncation",
+      "kind": "LITERAL_MUTATION_SOURCE_SITE",
+      "callHead": "mutate('complete-with-truncation',('evidence','truncated'),True)",
+      "reachability": "HARNESS_WIRED_THROUGH_MUTATE_CHECK_CALLBACK",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 242,
+      "idExpression": "'complete-with-failed-writer'",
+      "caseId": "R001-complete-with-failed-writer",
+      "kind": "LITERAL_MUTATION_SOURCE_SITE",
+      "callHead": "mutate('complete-with-failed-writer',('evidence','writerState'),'FAILED')",
+      "reachability": "HARNESS_WIRED_THROUGH_MUTATE_CHECK_CALLBACK",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 243,
+      "idExpression": "'clock-observed-without-source'",
+      "caseId": "R001-clock-observed-without-source",
+      "kind": "LITERAL_MUTATION_SOURCE_SITE",
+      "callHead": "mutate('clock-observed-without-source',('timing','coverage'),'OBSERVED')",
+      "reachability": "HARNESS_WIRED_THROUGH_MUTATE_CHECK_CALLBACK",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 244,
+      "idExpression": "'clock-malformed-reference-object'",
+      "caseId": "R001-clock-malformed-reference-object",
+      "kind": "LITERAL_MUTATION_SOURCE_SITE",
+      "callHead": "mutate('clock-malformed-reference-object',('timing','originRef'),{})",
+      "reachability": "HARNESS_WIRED_THROUGH_MUTATE_CHECK_CALLBACK",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 245,
+      "idExpression": "'ACK-malformed-reference-array'",
+      "caseId": "R001-ACK-malformed-reference-array",
+      "kind": "LITERAL_MUTATION_SOURCE_SITE",
+      "callHead": "mutate('ACK-malformed-reference-array',('stop','ackSourceRef'),[])",
+      "reachability": "HARNESS_WIRED_THROUGH_MUTATE_CHECK_CALLBACK",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 247,
+      "idExpression": "'information-with-fatal-reason-'+reason",
+      "caseId": null,
+      "kind": "DYNAMIC_MUTATION_SOURCE_SITE",
+      "callHead": "mutate('information-with-fatal-reason-'+reason,('admission','reasons'),[reason])",
+      "reachability": "HARNESS_WIRED_THROUGH_MUTATE_CHECK_CALLBACK",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 250,
+      "idExpression": "'provenance-omit-'+label",
+      "caseId": null,
+      "kind": "DYNAMIC_MUTATION_SOURCE_SITE",
+      "callHead": "mutate('provenance-omit-'+label,('operations',0,'provenance',index),remove=True)",
+      "reachability": "HARNESS_WIRED_THROUGH_MUTATE_CHECK_CALLBACK",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 251,
+      "idExpression": "'provenance-changed-source'",
+      "caseId": "R001-provenance-changed-source",
+      "kind": "LITERAL_MUTATION_SOURCE_SITE",
+      "callHead": "mutate('provenance-changed-source',('operations',0,'provenance',0,'sha256'),'f'*64)",
+      "reachability": "HARNESS_WIRED_THROUGH_MUTATE_CHECK_CALLBACK",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 252,
+      "idExpression": "'provenance-extra-source-key'",
+      "caseId": "R001-provenance-extra-source-key",
+      "kind": "LITERAL_MUTATION_SOURCE_SITE",
+      "callHead": "mutate('provenance-extra-source-key',('operations',0,'provenance',0,'extra'),False)",
+      "reachability": "HARNESS_WIRED_THROUGH_MUTATE_CHECK_CALLBACK",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 257,
+      "idExpression": "'provenance-field-omit-'+key",
+      "caseId": null,
+      "kind": "DYNAMIC_MUTATION_SOURCE_SITE",
+      "callHead": "mutate('provenance-field-omit-'+key,('operations',0,'provenance',0,key),remove=True)",
+      "reachability": "HARNESS_WIRED_THROUGH_MUTATE_CHECK_CALLBACK",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 258,
+      "idExpression": "'provenance-field-malformed-'+key",
+      "caseId": null,
+      "kind": "DYNAMIC_MUTATION_SOURCE_SITE",
+      "callHead": "mutate('provenance-field-malformed-'+key,('operations',0,'provenance',0,key),bad)",
+      "reachability": "HARNESS_WIRED_THROUGH_MUTATE_CHECK_CALLBACK",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 262,
+      "idExpression": "'operation-error-omit-'+key",
+      "caseId": null,
+      "kind": "DYNAMIC_MUTATION_SOURCE_SITE",
+      "callHead": "mutate('operation-error-omit-'+key,('operations',0,'primaryError',key),remove=True,",
+      "reachability": "HARNESS_WIRED_THROUGH_MUTATE_CHECK_CALLBACK",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 264,
+      "idExpression": "'operation-error-malformed-'+key",
+      "caseId": null,
+      "kind": "DYNAMIC_MUTATION_SOURCE_SITE",
+      "callHead": "mutate('operation-error-malformed-'+key,('operations',0,'primaryError',key),bad,",
+      "reachability": "HARNESS_WIRED_THROUGH_MUTATE_CHECK_CALLBACK",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 266,
+      "idExpression": "'top-error-omit-'+key",
+      "caseId": null,
+      "kind": "DYNAMIC_MUTATION_SOURCE_SITE",
+      "callHead": "mutate('top-error-omit-'+key,('primaryError',key),remove=True,factory=lambda:_negative('denial'))",
+      "reachability": "HARNESS_WIRED_THROUGH_MUTATE_CHECK_CALLBACK",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 267,
+      "idExpression": "'top-error-malformed-'+key",
+      "caseId": null,
+      "kind": "DYNAMIC_MUTATION_SOURCE_SITE",
+      "callHead": "mutate('top-error-malformed-'+key,('primaryError',key),bad,factory=lambda:_negative('denial'))",
+      "reachability": "HARNESS_WIRED_THROUGH_MUTATE_CHECK_CALLBACK",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 268,
+      "idExpression": "'denial-lost-top-primary'",
+      "caseId": "R001-denial-lost-top-primary",
+      "kind": "LITERAL_MUTATION_SOURCE_SITE",
+      "callHead": "mutate('denial-lost-top-primary',('primaryError',),None,factory=lambda:_negative('denial'))",
+      "reachability": "HARNESS_WIRED_THROUGH_MUTATE_CHECK_CALLBACK",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 269,
+      "idExpression": "'denial-lost-admission-reason'",
+      "caseId": "R001-denial-lost-admission-reason",
+      "kind": "LITERAL_MUTATION_SOURCE_SITE",
+      "callHead": "mutate('denial-lost-admission-reason',('admission','reasons'),[],factory=lambda:_negative('denial'))",
+      "reachability": "HARNESS_WIRED_THROUGH_MUTATE_CHECK_CALLBACK",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "sourceFile": "test_observation.py",
+      "line": 270,
+      "idExpression": "'guest-canonical-qualification-source-omitted'",
+      "caseId": "R001-guest-canonical-qualification-source-omitted",
+      "kind": "LITERAL_MUTATION_SOURCE_SITE",
+      "callHead": "mutate('guest-canonical-qualification-source-omitted',('operations',0,'provenance',2),remove=True,",
+      "reachability": "HARNESS_WIRED_THROUGH_MUTATE_CHECK_CALLBACK",
+      "actual": null,
+      "status": "NOT_RUN"
+    }
+  ],
+  "excludedDocstrings": [],
+  "optionalPolicy": "run_contract_tests remains authored but uninvoked by runner; counted separately. Docstrings excluded. Harness reachability labels reflect textual wiring, not execution.",
+  "r2BindingCases": [
+    {
+      "caseId": "r2-P01-success",
+      "expected": {
+        "status": "QUALIFIED",
+        "realStatus": "NO_GO_CURRENT_ADMISSION",
+        "gaps": []
+      },
+      "comparator": "Entire returned object, no status/code projection",
+      "source": "contract-fixtures.json P01 cases and run_fake.py exact_match/check",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "caseId": "r2-P01-subject",
+      "expected": {
+        "status": "REJECTED",
+        "realStatus": "NO_GO_CURRENT_ADMISSION",
+        "gaps": [
+          {
+            "code": "TARGET_MISMATCH",
+            "field": "bindings.PIN.subjectRef",
+            "owner": "03",
+            "reason": "Pin binding subject differs from the required subject."
+          }
+        ]
+      },
+      "comparator": "Entire returned object, no status/code projection",
+      "source": "contract-fixtures.json P01 cases and run_fake.py exact_match/check",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "caseId": "r2-P01-pin",
+      "expected": {
+        "status": "REJECTED",
+        "realStatus": "NO_GO_CURRENT_ADMISSION",
+        "gaps": [
+          {
+            "code": "PROVENANCE_UNVERIFIED",
+            "field": "bindings.PIN.pinSha256",
+            "owner": "03",
+            "reason": "Supplied pin differs from the independent required pin."
+          }
+        ]
+      },
+      "comparator": "Entire returned object, no status/code projection",
+      "source": "contract-fixtures.json P01 cases and run_fake.py exact_match/check",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "caseId": "r2-P01-root",
+      "expected": {
+        "status": "REJECTED",
+        "realStatus": "NO_GO_CURRENT_ADMISSION",
+        "gaps": [
+          {
+            "code": "TARGET_MISMATCH",
+            "field": "bindings.WRITER_CREATE.rootRef",
+            "owner": "03",
+            "reason": "Supplied root differs from the approved root."
+          }
+        ]
+      },
+      "comparator": "Entire returned object, no status/code projection",
+      "source": "contract-fixtures.json P01 cases and run_fake.py exact_match/check",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "caseId": "r2-P01-ancestry",
+      "expected": {
+        "status": "REJECTED",
+        "realStatus": "NO_GO_CURRENT_ADMISSION",
+        "gaps": [
+          {
+            "code": "BINDING_ERROR",
+            "field": "bindings.ANCESTRY.nodes.reparseTag",
+            "owner": "03",
+            "reason": "A supplied ancestor has a nonzero reparse tag."
+          }
+        ]
+      },
+      "comparator": "Entire returned object, no status/code projection",
+      "source": "contract-fixtures.json P01 cases and run_fake.py exact_match/check",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "caseId": "r2-P01-hardlink",
+      "expected": {
+        "status": "REJECTED",
+        "realStatus": "NO_GO_CURRENT_ADMISSION",
+        "gaps": [
+          {
+            "code": "BINDING_ERROR",
+            "field": "bindings.ANCESTRY.nodes.hardlinkCount",
+            "owner": "03",
+            "reason": "A supplied node has a hardlink count other than one."
+          }
+        ]
+      },
+      "comparator": "Entire returned object, no status/code projection",
+      "source": "contract-fixtures.json P01 cases and run_fake.py exact_match/check",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "caseId": "r2-P01-identity",
+      "expected": {
+        "status": "REJECTED",
+        "realStatus": "NO_GO_CURRENT_ADMISSION",
+        "gaps": [
+          {
+            "code": "BINDING_ERROR",
+            "field": "bindings.ANCESTRY.nodes.currentIdentity",
+            "owner": "03",
+            "reason": "Supplied current identity differs from the sealed identity."
+          }
+        ]
+      },
+      "comparator": "Entire returned object, no status/code projection",
+      "source": "contract-fixtures.json P01 cases and run_fake.py exact_match/check",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "caseId": "r2-P01-writer",
+      "expected": {
+        "status": "REJECTED",
+        "realStatus": "NO_GO_CURRENT_ADMISSION",
+        "gaps": [
+          {
+            "code": "BINDING_ERROR",
+            "field": "bindings.WRITER_CREATE.soleWriter",
+            "owner": "03",
+            "reason": "Exclusive writer ownership is not affirmed."
+          }
+        ]
+      },
+      "comparator": "Entire returned object, no status/code projection",
+      "source": "contract-fixtures.json P01 cases and run_fake.py exact_match/check",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "caseId": "r2-P01-existing-leaf",
+      "expected": {
+        "status": "REJECTED",
+        "realStatus": "NO_GO_CURRENT_ADMISSION",
+        "gaps": [
+          {
+            "code": "WRITER_ERROR",
+            "field": "bindings.WRITER_CREATE.leafExists",
+            "owner": "03",
+            "reason": "CREATE_NEW cannot admit an existing leaf."
+          }
+        ]
+      },
+      "comparator": "Entire returned object, no status/code projection",
+      "source": "contract-fixtures.json P01 cases and run_fake.py exact_match/check",
+      "actual": null,
+      "status": "NOT_RUN"
+    }
+  ],
+  "p01MutationDeclarations": [
+    {
+      "id": "realStatus",
+      "path": "realStatus",
+      "value": "NOT_EVALUATED"
+    },
+    {
+      "id": "field",
+      "path": "gaps.0.field",
+      "value": "unrelated.field"
+    },
+    {
+      "id": "owner",
+      "path": "gaps.0.owner",
+      "value": "PM"
+    },
+    {
+      "id": "reason",
+      "path": "gaps.0.reason",
+      "value": "Unrelated supplied diagnostic."
+    },
+    {
+      "id": "extra-key",
+      "path": "oracleExtra",
+      "value": true
+    }
+  ],
+  "operationCases": [
+    {
+      "caseId": "r2-O01-complete-output",
+      "expected": {
+        "operationId": "o:arch",
+        "kind": "OBSERVER_ARCH_RESULT",
+        "targetRef": "t:observer",
+        "mode": "SYNTHETIC_FIXTURE",
+        "execution": "ENTRY_OBSERVED",
+        "expected": [
+          {
+            "key": "nativeMachine",
+            "type": "U16",
+            "value": 34404,
+            "sourceRef": "s:archExpected",
+            "requirement": "REQUIRED_FACT"
+          }
+        ],
+        "provenance": [
+          {
+            "id": "s:archExpected",
+            "mode": "SYNTHETIC_FIXTURE",
+            "sourceKind": "DECLARATION",
+            "issuer": "fixture-expectation",
+            "documentRef": "doc:archExpected",
+            "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+            "subjectRef": "t:observer",
+            "coverageKeys": [
+              "nativeMachine"
+            ],
+            "versionRef": "ver:fixture-1",
+            "observedAt": "2026-10-05T00:00:00Z",
+            "validUntil": "2026-10-06T00:00:00Z",
+            "validity": "QUALIFIED",
+            "fixtureId": "O01-O05"
+          },
+          {
+            "id": "s:observed",
+            "mode": "SYNTHETIC_FIXTURE",
+            "sourceKind": "API_OBSERVATION",
+            "issuer": "fixture-observation",
+            "documentRef": "doc:observed",
+            "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "subjectRef": "t:observer",
+            "coverageKeys": [
+              "processMachine",
+              "nativeMachine",
+              "wow64Interpretation",
+              "error.code",
+              "error.category"
+            ],
+            "versionRef": "ver:fixture-1",
+            "observedAt": "2026-10-05T00:00:01Z",
+            "validUntil": "2026-10-06T00:00:00Z",
+            "validity": "QUALIFIED",
+            "fixtureId": "O01-O05"
+          }
+        ],
+        "facts": [
+          {
+            "key": "processMachine",
+            "type": "U16",
+            "status": "OBSERVED",
+            "valueOrNull": 0,
+            "sourceRef": "s:observed"
+          },
+          {
+            "key": "nativeMachine",
+            "type": "U16",
+            "status": "OBSERVED",
+            "valueOrNull": 34404,
+            "sourceRef": "s:observed"
+          },
+          {
+            "key": "wow64Interpretation",
+            "type": "WOW64",
+            "status": "OBSERVED",
+            "valueOrNull": "NOT_WOW64",
+            "sourceRef": "s:observed"
+          }
+        ],
+        "comparisons": [
+          {
+            "key": "nativeMachine",
+            "outcome": "MATCH"
+          }
+        ],
+        "primaryError": null,
+        "secondaryErrors": [],
+        "reasonCodes": []
+      },
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "caseId": "r2-O05-complete-output",
+      "expected": {
+        "operationId": "o:arch",
+        "kind": "OBSERVER_ARCH_RESULT",
+        "targetRef": "t:observer",
+        "mode": "SYNTHETIC_FIXTURE",
+        "execution": "ENTRY_OBSERVED",
+        "expected": [
+          {
+            "key": "nativeMachine",
+            "type": "U16",
+            "value": 34404,
+            "sourceRef": "s:archExpected",
+            "requirement": "REQUIRED_FACT"
+          }
+        ],
+        "provenance": [
+          {
+            "id": "s:archExpected",
+            "mode": "SYNTHETIC_FIXTURE",
+            "sourceKind": "DECLARATION",
+            "issuer": "fixture-expectation",
+            "documentRef": "doc:archExpected",
+            "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+            "subjectRef": "t:observer",
+            "coverageKeys": [
+              "nativeMachine"
+            ],
+            "versionRef": "ver:fixture-1",
+            "observedAt": "2026-10-05T00:00:00Z",
+            "validUntil": "2026-10-06T00:00:00Z",
+            "validity": "QUALIFIED",
+            "fixtureId": "O01-O05"
+          },
+          {
+            "id": "s:observed",
+            "mode": "SYNTHETIC_FIXTURE",
+            "sourceKind": "API_OBSERVATION",
+            "issuer": "fixture-observation",
+            "documentRef": "doc:observed",
+            "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "subjectRef": "t:observer",
+            "coverageKeys": [
+              "processMachine",
+              "nativeMachine",
+              "wow64Interpretation",
+              "error.code",
+              "error.category"
+            ],
+            "versionRef": "ver:fixture-1",
+            "observedAt": "2026-10-05T00:00:01Z",
+            "validUntil": "2026-10-06T00:00:00Z",
+            "validity": "QUALIFIED",
+            "fixtureId": "O01-O05"
+          }
+        ],
+        "facts": [
+          {
+            "key": "processMachine",
+            "type": "U16",
+            "status": "ACCESS_DENIED",
+            "valueOrNull": null,
+            "sourceRef": "s:observed"
+          },
+          {
+            "key": "nativeMachine",
+            "type": "U16",
+            "status": "ACCESS_DENIED",
+            "valueOrNull": null,
+            "sourceRef": "s:observed"
+          },
+          {
+            "key": "wow64Interpretation",
+            "type": "WOW64",
+            "status": "ACCESS_DENIED",
+            "valueOrNull": null,
+            "sourceRef": "s:observed"
+          }
+        ],
+        "comparisons": [
+          {
+            "key": "nativeMachine",
+            "outcome": "UNESTABLISHED"
+          }
+        ],
+        "primaryError": {
+          "domain": "PROVIDER",
+          "operationId": "o:arch",
+          "codeKind": "HRESULT",
+          "codeOrNull": -2147024891,
+          "categoryOrNull": "PermissionDenied",
+          "messagePrefix": "Access denied.",
+          "messageComplete": true,
+          "sourceRef": "s:observed"
+        },
+        "secondaryErrors": [],
+        "reasonCodes": [
+          "ACCESS_DENIED"
+        ]
+      },
+      "actual": null,
+      "status": "NOT_RUN"
+    }
+  ],
+  "retainedPositiveExpectedTemplate": {
+    "schema": "q0-management-observation/3",
+    "taskId": "ARCH-DESKTOP-Q0-SPEC-001",
+    "revision": "management-admission-20261005-02",
+    "mode": "SYNTHETIC_FIXTURE",
+    "pins": {},
+    "admission": {
+      "preparationStatus": "MODEL_ADMITTED",
+      "realStatus": "NO_GO_CURRENT_ADMISSION",
+      "reasons": []
+    },
+    "execution": {
+      "modelState": "SEALED",
+      "realState": "NOT_RUN"
+    },
+    "counts": {
+      "modeledDispatch": 1,
+      "realDispatch": 0,
+      "cancelAttempts": 0,
+      "realCancelAttempts": 0,
+      "confirmationPolls": 0
+    },
+    "operations": [],
+    "domains": [
+      {
+        "domain": "LAUNCHER",
+        "name": "fixture-LAUNCHER",
+        "identityRef": null,
+        "membershipReason": "Named management participant; no host measurement performed.",
+        "metrics": [
+          {
+            "kind": "HANDLE_COUNT",
+            "value": null,
+            "unit": "EXECUTIVE_TABLE_ENTRIES",
+            "attribution": "UNKNOWN",
+            "coverage": "UNKNOWN",
+            "measuredAt": null,
+            "peak": null,
+            "reason": "Not measured by supplied fixture."
+          },
+          {
+            "kind": "COMMIT_BYTES",
+            "value": null,
+            "unit": "BYTES",
+            "attribution": "UNKNOWN",
+            "coverage": "UNKNOWN",
+            "measuredAt": null,
+            "peak": null,
+            "reason": "Not measured by supplied fixture."
+          }
+        ],
+        "lifetime": "UNKNOWN"
+      },
+      {
+        "domain": "CONTROLLER",
+        "name": "fixture-CONTROLLER",
+        "identityRef": null,
+        "membershipReason": "Named management participant; no host measurement performed.",
+        "metrics": [
+          {
+            "kind": "HANDLE_COUNT",
+            "value": null,
+            "unit": "EXECUTIVE_TABLE_ENTRIES",
+            "attribution": "UNKNOWN",
+            "coverage": "UNKNOWN",
+            "measuredAt": null,
+            "peak": null,
+            "reason": "Not measured by supplied fixture."
+          },
+          {
+            "kind": "COMMIT_BYTES",
+            "value": null,
+            "unit": "BYTES",
+            "attribution": "UNKNOWN",
+            "coverage": "UNKNOWN",
+            "measuredAt": null,
+            "peak": null,
+            "reason": "Not measured by supplied fixture."
+          }
+        ],
+        "lifetime": "UNKNOWN"
+      },
+      {
+        "domain": "RUNTIME",
+        "name": "fixture-RUNTIME",
+        "identityRef": null,
+        "membershipReason": "Named management participant; no host measurement performed.",
+        "metrics": [
+          {
+            "kind": "HANDLE_COUNT",
+            "value": null,
+            "unit": "EXECUTIVE_TABLE_ENTRIES",
+            "attribution": "UNKNOWN",
+            "coverage": "UNKNOWN",
+            "measuredAt": null,
+            "peak": null,
+            "reason": "Not measured by supplied fixture."
+          },
+          {
+            "kind": "COMMIT_BYTES",
+            "value": null,
+            "unit": "BYTES",
+            "attribution": "UNKNOWN",
+            "coverage": "UNKNOWN",
+            "measuredAt": null,
+            "peak": null,
+            "reason": "Not measured by supplied fixture."
+          }
+        ],
+        "lifetime": "UNKNOWN"
+      },
+      {
+        "domain": "LOADER",
+        "name": "fixture-LOADER",
+        "identityRef": null,
+        "membershipReason": "Named management participant; no host measurement performed.",
+        "metrics": [
+          {
+            "kind": "HANDLE_COUNT",
+            "value": null,
+            "unit": "EXECUTIVE_TABLE_ENTRIES",
+            "attribution": "UNKNOWN",
+            "coverage": "UNKNOWN",
+            "measuredAt": null,
+            "peak": null,
+            "reason": "Not measured by supplied fixture."
+          },
+          {
+            "kind": "COMMIT_BYTES",
+            "value": null,
+            "unit": "BYTES",
+            "attribution": "UNKNOWN",
+            "coverage": "UNKNOWN",
+            "measuredAt": null,
+            "peak": null,
+            "reason": "Not measured by supplied fixture."
+          }
+        ],
+        "lifetime": "UNKNOWN"
+      },
+      {
+        "domain": "WORKER",
+        "name": "fixture-WORKER",
+        "identityRef": null,
+        "membershipReason": "Named management participant; no host measurement performed.",
+        "metrics": [
+          {
+            "kind": "HANDLE_COUNT",
+            "value": null,
+            "unit": "EXECUTIVE_TABLE_ENTRIES",
+            "attribution": "UNKNOWN",
+            "coverage": "UNKNOWN",
+            "measuredAt": null,
+            "peak": null,
+            "reason": "Not measured by supplied fixture."
+          },
+          {
+            "kind": "COMMIT_BYTES",
+            "value": null,
+            "unit": "BYTES",
+            "attribution": "UNKNOWN",
+            "coverage": "UNKNOWN",
+            "measuredAt": null,
+            "peak": null,
+            "reason": "Not measured by supplied fixture."
+          }
+        ],
+        "lifetime": "UNKNOWN"
+      },
+      {
+        "domain": "PROVIDER",
+        "name": "fixture-PROVIDER",
+        "identityRef": null,
+        "membershipReason": "Named management participant; no host measurement performed.",
+        "metrics": [
+          {
+            "kind": "HANDLE_COUNT",
+            "value": null,
+            "unit": "EXECUTIVE_TABLE_ENTRIES",
+            "attribution": "UNKNOWN",
+            "coverage": "UNKNOWN",
+            "measuredAt": null,
+            "peak": null,
+            "reason": "Not measured by supplied fixture."
+          },
+          {
+            "kind": "COMMIT_BYTES",
+            "value": null,
+            "unit": "BYTES",
+            "attribution": "UNKNOWN",
+            "coverage": "UNKNOWN",
+            "measuredAt": null,
+            "peak": null,
+            "reason": "Not measured by supplied fixture."
+          }
+        ],
+        "lifetime": "UNKNOWN"
+      },
+      {
+        "domain": "KERNEL_HYPERVISOR",
+        "name": "fixture-KERNEL_HYPERVISOR",
+        "identityRef": null,
+        "membershipReason": "Named management participant; no host measurement performed.",
+        "metrics": [
+          {
+            "kind": "HANDLE_COUNT",
+            "value": null,
+            "unit": "EXECUTIVE_TABLE_ENTRIES",
+            "attribution": "UNKNOWN",
+            "coverage": "UNKNOWN",
+            "measuredAt": null,
+            "peak": null,
+            "reason": "Not measured by supplied fixture."
+          },
+          {
+            "kind": "COMMIT_BYTES",
+            "value": null,
+            "unit": "BYTES",
+            "attribution": "UNKNOWN",
+            "coverage": "UNKNOWN",
+            "measuredAt": null,
+            "peak": null,
+            "reason": "Not measured by supplied fixture."
+          }
+        ],
+        "lifetime": "UNKNOWN"
+      }
+    ],
+    "timing": {
+      "originRef": null,
+      "requestCutoffMs": 25000,
+      "cancelTargetMs": 30000,
+      "lastElapsedMs": 3,
+      "cancelElapsedMs": null,
+      "overshootMs": null,
+      "coverage": "MODELED"
+    },
+    "stop": {
+      "requestStatus": "NOT_ATTEMPTED",
+      "ownedStatus": "COMPLETION_OBSERVED",
+      "providerStatus": "UNKNOWN",
+      "scope": "OWNED_INTERACTION_ONLY",
+      "ackSourceRef": null
+    },
+    "primaryError": null,
+    "secondaryErrors": [],
+    "gaps": [
+      {
+        "code": "PROVENANCE_UNVERIFIED",
+        "field": "timing.originRef",
+        "owner": "03",
+        "reason": "Clock is injected for this model; no retained attestation of a real clock origin is supplied."
+      }
+    ],
+    "evidence": {
+      "completeness": "RETURNED_RECORDS_COMPLETE",
+      "ordinaryAllocatedBytes": 1032192,
+      "terminalAllocatedBytes": 16384,
+      "ordinaryReservedBytes": 0,
+      "terminalReservedBytes": 0,
+      "totalChargedBytes": 0,
+      "confirmedPublishedBytes": 0,
+      "totalPublishedBytes": 0,
+      "rawSourceBytes": null,
+      "omittedBytes": null,
+      "truncated": false,
+      "writerState": "NOT_STARTED"
+    },
+    "result": "INFORMATION_ONLY",
+    "executionGo": false
+  },
+  "retainedPositiveSource": "fixtures.py positive_observation_expected fills immutable supplied input facts/expected/source records and pins; run_fake.py positive_observation compares the entire golden; not evaluated here.",
+  "findingMap": [
+    {
+      "findingId": "R08-MGMT-IMPL-001",
+      "priority": "P1",
+      "owner": "A",
+      "sourceFiles": [
+        "observation.py"
+      ],
+      "oracleFiles": [
+        "test_observation.py"
+      ],
+      "oracleExpressions": "R001-*",
+      "closureRequirement": "Complete typed retained output and independent omission/malformed/outcome mutations",
+      "sourceDisposition": "ADDRESSED_PENDING_INDEPENDENT08",
+      "reviewStatus": "OPEN_PENDING_INDEPENDENT08",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "findingId": "R08-MGMT-IMPL-002",
+      "priority": "P1",
+      "owner": "Parent",
+      "sourceFiles": [
+        "core.py"
+      ],
+      "oracleFiles": [
+        "test_core.py"
+      ],
+      "oracleExpressions": "R002-*",
+      "closureRequirement": "Required null/stopped/unknown retains reason and provenance; zero remains available",
+      "sourceDisposition": "ADDRESSED_PENDING_INDEPENDENT08",
+      "reviewStatus": "OPEN_PENDING_INDEPENDENT08",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "findingId": "R08-MGMT-IMPL-003",
+      "priority": "P1",
+      "owner": "Parent+C",
+      "sourceFiles": [
+        "validation.py",
+        "core.py",
+        "fixtures.py"
+      ],
+      "oracleFiles": [
+        "test_validation.py",
+        "test_core.py",
+        "run_fake.py"
+      ],
+      "oracleExpressions": "R003-*,schema-retained-GUEST_EFFECTIVE_RESULT",
+      "closureRequirement": "Selected qualified guest/subject/effective/channel/lifecycle; incomplete/missing/wrong subject; unselected real-only null",
+      "sourceDisposition": "ADDRESSED_PENDING_INDEPENDENT08",
+      "reviewStatus": "OPEN_PENDING_INDEPENDENT08",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "findingId": "R08-MGMT-IMPL-004",
+      "priority": "P1",
+      "owner": "Parent",
+      "sourceFiles": [
+        "validation.py",
+        "core.py"
+      ],
+      "oracleFiles": [
+        "test_validation.py",
+        "test_core.py"
+      ],
+      "oracleExpressions": "R004-*",
+      "closureRequirement": "Every compared actual source authority expiry/order/subject; in-window and expiry boundary",
+      "sourceDisposition": "ADDRESSED_PENDING_INDEPENDENT08",
+      "reviewStatus": "OPEN_PENDING_INDEPENDENT08",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "findingId": "R08-MGMT-IMPL-005",
+      "priority": "P2",
+      "owner": "Parent",
+      "sourceFiles": [
+        "shared.py",
+        "validation.py",
+        "core.py"
+      ],
+      "oracleFiles": [
+        "test_validation.py",
+        "test_core.py"
+      ],
+      "oracleExpressions": "R005-*",
+      "closureRequirement": "Exact UTC ordering with aliases/equal instants/fractions beyond six digits",
+      "sourceDisposition": "ADDRESSED_PENDING_INDEPENDENT08",
+      "reviewStatus": "OPEN_PENDING_INDEPENDENT08",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "findingId": "R08-MGMT-IMPL-006",
+      "priority": "P2",
+      "owner": "Parent",
+      "sourceFiles": [
+        "shared.py",
+        "validation.py"
+      ],
+      "oracleFiles": [
+        "test_validation.py"
+      ],
+      "oracleExpressions": "R006-*",
+      "closureRequirement": "Bounded total SCHEMA_INVALID raw-key/nesting diagnostics with useful admitted coordinate",
+      "sourceDisposition": "ADDRESSED_PENDING_INDEPENDENT08",
+      "reviewStatus": "OPEN_PENDING_INDEPENDENT08",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "findingId": "R08-MGMT-IMPL-007",
+      "priority": "P2",
+      "owner": "B+Parent",
+      "sourceFiles": [
+        "control.py",
+        "core.py"
+      ],
+      "oracleFiles": [
+        "test_control.py",
+        "test_core.py"
+      ],
+      "oracleExpressions": "T05-return-*,T05-ontime-cancel-late-return-onecancel,T06-missed-cancel-primary-retained,R007-*",
+      "closureRequirement": "Owned deadline before pending clear; timely/late/primary/onecancel; no fabricated cancel",
+      "sourceDisposition": "ADDRESSED_PENDING_INDEPENDENT08",
+      "reviewStatus": "OPEN_PENDING_INDEPENDENT08",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "findingId": "R08-MGMT-IMPL-008",
+      "priority": "P2",
+      "owner": "Parent+B",
+      "sourceFiles": [
+        "control.py",
+        "core.py"
+      ],
+      "oracleFiles": [
+        "test_control.py",
+        "test_core.py"
+      ],
+      "oracleExpressions": "T01-return-*,T02-return-regression,R008-*",
+      "closureRequirement": "Accepted-return bool before append/usability; duplicate/no-entry/regression/seal",
+      "sourceDisposition": "ADDRESSED_PENDING_INDEPENDENT08",
+      "reviewStatus": "OPEN_PENDING_INDEPENDENT08",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "findingId": "R08-MGMT-IMPL-009",
+      "priority": "P2",
+      "owner": "C",
+      "sourceFiles": [
+        "run_fake.py",
+        "contract-fixtures.json"
+      ],
+      "oracleFiles": [
+        "run_fake.py"
+      ],
+      "oracleExpressions": "r2-P01-*,fix009-*",
+      "closureRequirement": "Nine entire expected objects; independent realStatus/field/owner/reason/extra key mutations",
+      "sourceDisposition": "ADDRESSED_PENDING_INDEPENDENT08",
+      "reviewStatus": "OPEN_PENDING_INDEPENDENT08",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "findingId": "R08-MGMT-IMPL-010",
+      "priority": "P2",
+      "owner": "C",
+      "sourceFiles": [
+        "run_fake.py",
+        "fixtures.py",
+        "contract-fixtures.json"
+      ],
+      "oracleFiles": [
+        "run_fake.py"
+      ],
+      "oracleExpressions": "schema-retained-*,fix010-*",
+      "closureRequirement": "Full positive observation equality plus proper arm/aggregate/dispatch/binding/supplied facts; rejection/lost/misbound mutations",
+      "sourceDisposition": "ADDRESSED_PENDING_INDEPENDENT08",
+      "reviewStatus": "OPEN_PENDING_INDEPENDENT08",
+      "actual": null,
+      "status": "NOT_RUN"
+    }
+  ],
+  "history": {
+    "oldSourceCounts": {
+      "groups": 20,
+      "literalCheckSites": 133,
+      "dynamicIndexedPatterns": 14,
+      "bindingCases": 9,
+      "operationCases": 2
+    },
+    "oldDynamicReconciliation": "12 reachable calls, one optional uninvoked comparator and one docstring. Historical counts not rewritten.",
+    "historicalRawArtifact": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261005-01/raw-run-01.json",
+    "receipt": "395970",
+    "exit": 1,
+    "underlyingCause": "UNKNOWN",
+    "automaticApprovalReviewRejectionObserved": false,
+    "retried": false
+  },
+  "limitations": [
+    "Source text index is not AST/parser/type/syntax verification; suffix and loop declarations not evaluated.",
+    "Behavior, stdout serialization completeness and transitive runtime identity remain unverified.",
+    "Independent08 source re-review pending; no finding self-closed or fake/source acceptance."
+  ]
+}

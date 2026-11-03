@@ -1,0 +1,78 @@
+{
+  "cutoffAt": "2026-10-31T14:20:37.771Z",
+  "reason": "PS51 candidate preflight request already answered with controlled rightsHOLD",
+  "before": [
+    {
+      "path": "docs/progress-tracker-11/tracker-input.json",
+      "stored": "docs/progress-tracker-11/history/approval-response-20261031-141946/tracker-input.json",
+      "bytes": 43990,
+      "sha256": "48712a391d963c624a2543e797b856d821b0856d24b48a7a754ab762aa5ef023"
+    },
+    {
+      "path": "docs/progress-tracker-11/tracker-template.html",
+      "stored": "docs/progress-tracker-11/history/approval-response-20261031-141946/tracker-template.html",
+      "bytes": 77973,
+      "sha256": "fe10a7f1487c9a8455555211a847a8fbe1ad75edb06ffa78693bb39ae0217662"
+    },
+    {
+      "path": "docs/progress-tracker-11/tracker-state.json",
+      "stored": "docs/progress-tracker-11/history/approval-response-20261031-141946/tracker-state.json",
+      "bytes": 44276,
+      "sha256": "84bd17c7e2fe511ab6c2e1738683f140bc62f9d9c12dffa784351e29263eb17a"
+    },
+    {
+      "path": "docs/progress-tracker-11/index.html",
+      "stored": "docs/progress-tracker-11/history/approval-response-20261031-141946/index.html",
+      "bytes": 114030,
+      "sha256": "e852364c1d257e7547e1c8389d1913089eafdcb487ac7f1af54c760b35a484e5"
+    }
+  ],
+  "sources": [
+    {
+      "path": ".orchestration/EXECUTION_BOARD.json",
+      "stored": "docs/progress-tracker-11/history/approval-response-20261031-141946/EXECUTION_BOARD.json",
+      "bytes": 100914,
+      "sha256": "cd6502a167464cce290d3ff10b445a9916b416b27e379b1b8ba4979a99a8c4a9"
+    },
+    {
+      "path": "AGENTS.md",
+      "stored": "docs/progress-tracker-11/history/approval-response-20261031-141946/AGENTS.md",
+      "bytes": 43462,
+      "sha256": "5afc4b237e5b57b0736bf7559db8dab0397e97db38099935cf8cfd78f13bd749"
+    }
+  ],
+  "conversation": {
+    "thread": "01a0d49d-f040-7e93-954c-25fcebdae0a8",
+    "requestMessage": "msg_09ddbc4900bc0529016ae5f80651dc81918a3002ddf9bd6977",
+    "replyMessage": "01a19251-677a-78f3-a4e1-0ffe63708d0f",
+    "sourceSha256": "a4dc0e9e28b3d80a91a0abf7ec53aa432a3fcd544095dced839a995b5ac8c788",
+    "result": "D_HOLD",
+    "firstFailure": "D_USE_RIGHTS_UNKNOWN_HOLD",
+    "childStarted": false,
+    "launchEvidence": "NOT_ATTEMPTED",
+    "scriptReturned": true,
+    "scriptExitCode": 1,
+    "wrapperElapsedMs": 355,
+    "sourceElapsedMs": 211,
+    "elevated": true,
+    "nativeMachine": 34404,
+    "copyRequested": false,
+    "parentCreationRequested": false,
+    "layoutCreationRequested": false,
+    "scope": "User reported readonly preflight evidence and controlled stop only;not download/install/source entire acceptance"
+  },
+  "boardStatus": "BLOCKED_INTERNAL",
+  "draft": [
+    {
+      "path": "docs/progress-tracker-11/tracker-input.json",
+      "bytes": 46162,
+      "sha256": "9a250b1672639ba62812b7eb2af8a67c041b310bb9d2f695a2c80965b2302065"
+    },
+    {
+      "path": "docs/progress-tracker-11/tracker-template.html",
+      "bytes": 77951,
+      "sha256": "8d691c364748da7a845112810aaa56ee7bcf35874e6afdc4d0228de16edbc04e"
+    }
+  ],
+  "validation": "validateInput/baseline15 bindingPASS;pending0;tests/browser/publishNOT_RUN"
+}

@@ -1,0 +1,29 @@
+{
+  "operations": [
+    {
+      "value": "SEND_SUCCEEDED",
+      "keys": [
+        "prototype_first_cut_20261009",
+        "user_action_wait",
+        "db_ownership_choice",
+        "delivery"
+      ]
+    },
+    {
+      "value": "$EVENT_RECEIPT_PIN",
+      "keys": [
+        "prototype_first_cut_20261009",
+        "user_action_wait",
+        "db_ownership_choice",
+        "delivery_receipt"
+      ]
+    }
+  ],
+  "receipt": {
+    "user_reply": "NOT_RECEIVED",
+    "delivery": "SEND_SUCCEEDED",
+    "recipient": "01a0d49d-f040-7e93-954c-25fcebdae0a8"
+  },
+  "name": "prototype-db-ownership-choice-delivery-20261014-01",
+  "checks": []
+}

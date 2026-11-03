@@ -1,0 +1,19 @@
+{
+  "status": "EXITED",
+  "stage": "download-1",
+  "manifest_sha256": "f9b894276da1e50eef6e0c6e0dd708344dfc1b1a61aafb7051373cdb9a5b856d",
+  "activation_id": "PM-CRYPTO-INITIAL-20261031-01",
+  "child_pid": 61652,
+  "exit_code": 0,
+  "completed_at": "2026-10-31T04:35:23.7693071+00:00",
+  "stdout": {
+    "path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01\\run-evidence\\download-1\\stdout.bin",
+    "length": 2926,
+    "sha256": "ca1e7a467f2823b3d81f4e1303bbe7735b0b5b07f645c6ffacd37c212f7cf6e0"
+  },
+  "stderr": {
+    "path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01\\run-evidence\\download-1\\stderr.bin",
+    "length": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

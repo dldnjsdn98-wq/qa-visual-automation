@@ -1,0 +1,28 @@
+{
+  "operations": [
+    {
+      "value": "INTEGRATED_POLICY_UNDER_INDEPENDENT_08_REVIEW",
+      "expected": "02_INTEGRATION_DISPATCHED_AFTER_03_SUBMISSION_NO_EXECUTION",
+      "keys": [
+        "e7_future_writer_boundary_preparation_20261031",
+        "status"
+      ]
+    },
+    {
+      "value": {
+        "architect_delta": ".orchestration/handoffs/ARCH-OCR-001-02-E7-domain-policy-delta-20261031-01.md",
+        "requested_model": "gpt-6.1-sol/xhigh",
+        "start_observed": true,
+        "sha256": "8fee8f626632cf8f43693c1e497e188c3b2d1c2f8ce409fffc8d9663a3100c1d",
+        "review_turn": "01a18f88-1640-7f21-86ca-fc18d26689f7",
+        "actual": "unverified",
+        "execution_authorized": false
+      },
+      "expected": null,
+      "keys": [
+        "e7_future_writer_boundary_preparation_20261031",
+        "integrated_review"
+      ]
+    }
+  ]
+}

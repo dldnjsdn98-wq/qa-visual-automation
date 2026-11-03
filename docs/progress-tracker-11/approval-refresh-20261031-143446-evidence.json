@@ -1,0 +1,65 @@
+{
+  "cutoffAt": "2026-10-31T14:35:31.251Z",
+  "reason": "Delivered indispensable license/device facts question",
+  "before": [
+    {
+      "path": "docs/progress-tracker-11/tracker-input.json",
+      "stored": "docs/progress-tracker-11/history/approval-refresh-20261031-143446/tracker-input.json",
+      "bytes": 46162,
+      "sha256": "9a250b1672639ba62812b7eb2af8a67c041b310bb9d2f695a2c80965b2302065"
+    },
+    {
+      "path": "docs/progress-tracker-11/tracker-template.html",
+      "stored": "docs/progress-tracker-11/history/approval-refresh-20261031-143446/tracker-template.html",
+      "bytes": 77951,
+      "sha256": "8d691c364748da7a845112810aaa56ee7bcf35874e6afdc4d0228de16edbc04e"
+    },
+    {
+      "path": "docs/progress-tracker-11/tracker-state.json",
+      "stored": "docs/progress-tracker-11/history/approval-refresh-20261031-143446/tracker-state.json",
+      "bytes": 46448,
+      "sha256": "e5819b2a496838151ad2ba6d40a165a8abdf322df7304b6207376fce272045bc"
+    },
+    {
+      "path": "docs/progress-tracker-11/index.html",
+      "stored": "docs/progress-tracker-11/history/approval-refresh-20261031-143446/index.html",
+      "bytes": 116066,
+      "sha256": "77de08e32174944f41246a27b7b10b971441522e3e3054fb4f9a948c08886f0e"
+    }
+  ],
+  "sources": [
+    {
+      "path": ".orchestration/EXECUTION_BOARD.json",
+      "stored": "docs/progress-tracker-11/history/approval-refresh-20261031-143446/EXECUTION_BOARD.json",
+      "bytes": 104477,
+      "sha256": "7f17a0192a8cf17f0dd24aaf1dbd6b3aaa485f0d6c055712f51ed9cc9ea9bcc1"
+    },
+    {
+      "path": "AGENTS.md",
+      "stored": "docs/progress-tracker-11/history/approval-refresh-20261031-143446/AGENTS.md",
+      "bytes": 43462,
+      "sha256": "5afc4b237e5b57b0736bf7559db8dab0397e97db38099935cf8cfd78f13bd749"
+    }
+  ],
+  "request": {
+    "thread": "01a0d49d-f040-7e93-954c-25fcebdae0a8",
+    "turn": "01a1925e-be8e-7c11-b8de-4a55d8e978db",
+    "message": "msg_0eef9ffc2477ebda016ae5fba69d00819191a4d40040fe469c",
+    "facts": "Applicable VisualStudio Community/Professional/Enterprise and one-line eligibility basis;device owned or dedicated to applicable user/org",
+    "privacy": "No key/account/person/company name/receipt needed;unknown or absent is valid answer",
+    "scope": "Facts only;not purchase/install/repeated execution approval;QA pause reported by coordinator"
+  },
+  "draft": [
+    {
+      "path": "docs/progress-tracker-11/tracker-input.json",
+      "bytes": 46957,
+      "sha256": "945b6c8fabd69cbd61d58c0682157fceb0627e65c6a789e01a80ff91da0beb55"
+    },
+    {
+      "path": "docs/progress-tracker-11/tracker-template.html",
+      "bytes": 77959,
+      "sha256": "7265a09865442226e5c45a511cf2096e68511ca343071ea81bf77afaa7f038df"
+    }
+  ],
+  "validation": "validateInput/baseline16 bindingPASS;pending1;tests/browser/publishNOT_RUN"
+}

@@ -1,0 +1,15 @@
+{
+  "identity": {
+    "pid": 44996,
+    "start_utc": "2026-11-01T12:48:24.2234275Z",
+    "handle": "3fa4"
+  },
+  "exit_code": 2,
+  "owned_exit": true,
+  "copy_flush_dispose_completed": true,
+  "termination_requests": 0,
+  "stdout_sha256": "ba8c905397fda93389b717fea1d885d2c5fc4f4faba5d387b017b3e0aeccb303",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "descendant_quiescence": "NOT_GLOBALLY_OBSERVED",
+  "completed_utc": "2026-11-01T12:48:25.1151456+00:00"
+}

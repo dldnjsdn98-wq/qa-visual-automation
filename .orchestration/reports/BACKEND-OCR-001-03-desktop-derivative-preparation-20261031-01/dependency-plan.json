@@ -1,0 +1,178 @@
+{
+  "schema_version": 1,
+  "kind": "PREPARATION_ONLY_NOT_EXECUTION_AUTHORITY",
+  "task": "BACKEND-OCR-001",
+  "difficulty": "HIGH",
+  "difficulty_reason": "Supply closure and separation of historical/current build bindings",
+  "requested_model": "gpt-6.1-sol/high",
+  "actual_model": "unverified",
+  "cwd": "C:/Dev/qa-visual-automation",
+  "status": "READY_FOR_INDEPENDENT_PREPARATION_REVIEW",
+  "pure_test_boundary": "Product native/toolchain/Electron/namespace/policy qualification is NOT a prerequisite for this isolated crypto-fixture test. Those UNKNOWNs block their corresponding build/native/product execution only. Pure test requires its own fixed interpreter/dependency/source guards and independent review/PM activation.",
+  "strategy": {
+    "selected": "Seven-package project-local --target overlay; existing pytest/base reused",
+    "isolation": "PARTIAL_ENVIRONMENT_ISOLATION_NOT_SEALED_RUNTIME",
+    "preserves": ".venv installed package files remain untouched",
+    "native_dependency_limit": "Crypto/cffi binary dependency loading is expected during future pytest; product B/A/M/addon/native Windows qualification remains NOT_RUN",
+    "alternative": "Fresh standalone venv blocked on UNKNOWN pytest/base wheel supply hashes; not selected"
+  },
+  "pins": {
+    "source": "source-binding.json",
+    "supply": "candidate-verification-lock.json packages[7]",
+    "requirements": "crypto-requirements.txt",
+    "base": "base-pytest-metadata.json",
+    "supply_evidence": {
+      "thread": "01a18fac-f70c-70b2-b5ab-5eeb61027ad4",
+      "commands": [
+        "exec-5a0ca311-06c6-4300-bc46-ab7710b652e4",
+        "exec-d3f335b0-084b-4aa9-85b5-16020f632972"
+      ],
+      "rfc_message": "msg_0f65af0c2f58bf6f016ae559405424819180c46f576514a62c"
+    },
+    "wheel_payload_metadata": "UNKNOWN_UNTIL_FUTURE_WHEEL_AUDIT",
+    "base_record_consistency": "Prior readonly agent:511 hashed pytest/base entries,0 mismatches; not wheel supply qualification",
+    "pip_record_consistency": "RECORD/METADATA pinned; pip RECORD members not verified"
+  },
+  "paths": {
+    "prep": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01",
+    "interpreter": "C:/Dev/qa-visual-automation/.venv/Scripts/python.exe",
+    "future_subdirectories": [
+      "wheelhouse",
+      "crypto-target",
+      "pip-tmp"
+    ],
+    "bytecode_prefix": "unused-pycache MUST remain absent before/after each stage",
+    "audit_output": "wheel-metadata-audit.json"
+  },
+  "future_variables": [
+    "$qaPrep = 'C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01'",
+    "$qaPy = 'C:/Dev/qa-visual-automation/.venv/Scripts/python.exe'",
+    "$qaReq = $qaPrep + '/crypto-requirements.txt'",
+    "$qaWheels = $qaPrep + '/wheelhouse'",
+    "$qaTarget = $qaPrep + '/crypto-target'",
+    "$qaWheelAudit = dependency-plan.json.future_scripts.wheel_audit (literal string, no shell interpolation)",
+    "$qaMetadataPreflight = dependency-plan.json.future_scripts.overlay_metadata (literal string, no shell interpolation)"
+  ],
+  "environment": {
+    "all_stages": {
+      "PYTHONNOUSERSITE": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "PYTHONPYCACHEPREFIX": "$qaPrep/unused-pycache",
+      "PYTEST_DISABLE_PLUGIN_AUTOLOAD": "1",
+      "PYTEST_ADDOPTS": "",
+      "PYTEST_PLUGINS": "",
+      "TMP": "$qaPrep/pip-tmp",
+      "TEMP": "$qaPrep/pip-tmp",
+      "PYTHONHOME": "UNSET",
+      "PYTHONOPTIMIZE": "UNSET; save/restore prior value without printing"
+    },
+    "download_audit_install": {
+      "PYTHONPATH": "UNSET; do not activate overlay for pip/audit"
+    },
+    "preflight_pytest": {
+      "PYTHONPATH": "$qaTarget;C:/Dev/qa-visual-automation"
+    },
+    "restore": "Save process environment in memory, do not print prior values; restore every changed variable in finally",
+    "bytecode": "-B prevents writes; absent PYTHONPYCACHEPREFIX additionally prevents reuse of old __pycache__ artifacts"
+  },
+  "preactivation_guards": [
+    "PM confirms adopted independent08 review and hashes preparation-manifest plus all referenced artifacts. This plan is not a grant.",
+    "Validate every source-binding pin/length, base METADATA/RECORD pins, interpreter/pyvenv.cfg, requirements; drift means STOP.",
+    "Interpreter runtime version/architecture and base runtime DLL qualification remain unexecuted; enforce CPython3.12 WindowsAMD64 before payload use and record observed executable/version. Binary supply release qualification is not claimed.",
+    "Validate exact resolved project boundary and no reparse/link ancestry for future output paths; do not touch ACL or ownership.",
+    "No unconfirmed running prior session; await exact original session to a terminal result before any new activation.",
+    "Wheelhouse must initially be absent (create only on separate download activation); crypto-target absent before install. No implicit reuse/overwrite/upgrade.",
+    "Create only exact pip-tmp directory when activated. unused-pycache must be absent throughout; otherwise STOP and preserve.",
+    "Capture wrapper for fixed commands, environment scope, raw stdout/stderr, session/process identity and terminal evidence must be bound and reviewed before activation; no executing a loose command from this JSON.",
+    "Selected-wheel metadata/tag/Requires-Python/active dependency audit must PASS before install; UNKNOWN or extra dependency means STOP before install."
+  ],
+  "stages": [
+    {
+      "id": "download",
+      "authorization": "Separate PM exact download activation after08 preparation review and all guards",
+      "maximum_invocations": 1,
+      "command": "& $qaPy -B -m pip --isolated --disable-pip-version-check --no-input --no-cache-dir download --index-url https://pypi.org/simple --require-hashes --only-binary=:all: --no-deps --platform win_amd64 --implementation cp --python-version 3.12 --abi cp312 --abi abi3 --dest $qaWheels -r $qaReq",
+      "expected": "Exactly7 fixed filenames,lengths,hashes; no dependency resolver expansion",
+      "failure": "STOP, preserve partial artifacts; no same-call retry/cache/alternate index/runtime"
+    },
+    {
+      "id": "wheel_audit",
+      "authorization": "Separate exact audit activation after successful download terminal evidence",
+      "maximum_invocations": 1,
+      "command": "& $qaPy -B -c $qaWheelAudit $qaPrep",
+      "expected": "Safe read-only ZIP metadata check; new wheel-metadata-audit.json and WHEEL_AUDIT_PASS packages=7, actual terminal exit0",
+      "failure": "STOP before installation on any mismatch/new active dependency/unknown; no extraction/import of selected payload"
+    },
+    {
+      "id": "offline_install",
+      "authorization": "Separate PM exact installation activation after adopted wheel audit and repinning audit output",
+      "maximum_invocations": 1,
+      "command": "& $qaPy -B -m pip --isolated --disable-pip-version-check --no-input --no-cache-dir install --no-index --find-links $qaWheels --require-hashes --only-binary=:all: --no-deps --no-compile --ignore-installed --target $qaTarget -r $qaReq",
+      "expected": "Only7 pinned wheels into initially absent project-local target; base .venv unchanged",
+      "failure": "STOP,preserve target/temp evidence; no cleanup/reinstall/upgrade"
+    },
+    {
+      "id": "overlay_metadata",
+      "authorization": "Separate exact metadata preflight activation after install terminal evidence",
+      "maximum_invocations": 1,
+      "command": "& $qaPy -B -c $qaMetadataPreflight $qaPrep",
+      "expected": "Exactly7 expected version/location distributions resolved from target; no crypto/product import",
+      "failure": "STOP before pytest"
+    },
+    {
+      "id": "pytest",
+      "authorization": "Separate PM fixed test activation after adopted prior stages; never automatic progression",
+      "necessary_invocations": 1,
+      "maximum_invocations": 2,
+      "command": "& $qaPy -B -m pytest -q -p no:cacheprovider --noconftest tests/backend/test_desktop_bootstrap_entry.py --tb=short",
+      "expected": "Recorded counts and real terminal exit; collection failure/skip is not PASS",
+      "failure": "Any failure STOP. Second slot only following exact PM reactivation for this fixed source/purpose cycle; no reset of historical grants. First sufficient PASS ends cycle."
+    }
+  ],
+  "future_scripts": {
+    "wheel_audit": "import hashlib, json, sys, zipfile\nif sys.flags.optimize != 0:\n    raise RuntimeError(\"Audit requires optimization disabled\")\nfrom email.parser import BytesParser\nfrom pathlib import Path, PurePosixPath\nfrom packaging.markers import default_environment\nfrom packaging.requirements import Requirement\nfrom packaging.specifiers import SpecifierSet\nfrom packaging.tags import sys_tags\nfrom packaging.utils import canonicalize_name, parse_wheel_filename\np = Path(sys.argv[1]).resolve()\ncandidate = json.loads((p / \"candidate-verification-lock.json\").read_text(encoding=\"utf-8-sig\"))\npins = {canonicalize_name(x[\"distribution\"]): x for x in candidate[\"packages\"]}\nassert len(pins) == 7\nwheels = p / \"wheelhouse\"\nassert {x.name for x in wheels.iterdir()} == {x[\"filename\"] for x in pins.values()}\nsupported = set(sys_tags())\nenv = default_environment()\nassert env[\"python_version\"] == \"3.12\" and env[\"implementation_name\"] == \"cpython\" and env[\"sys_platform\"] == \"win32\"\nrequirements, rows = {}, []\nfor name, pin in pins.items():\n    path = wheels / pin[\"filename\"]\n    assert path.is_file() and not path.is_symlink()\n    data = path.read_bytes()\n    assert len(data) == pin[\"length\"] and hashlib.sha256(data).hexdigest() == pin[\"sha256\"]\n    dist, version, _, tags = parse_wheel_filename(path.name)\n    assert canonicalize_name(dist) == name and str(version) == pin[\"version\"] and tags & supported\n    with zipfile.ZipFile(path) as z:\n        infos = z.infolist()\n        names = [i.filename for i in infos]\n        assert len(names) == len(set(names)) and sum(i.file_size for i in infos) <= 100 * 1024 * 1024\n        for i in infos:\n            q = PurePosixPath(i.filename)\n            assert not q.is_absolute() and \"..\" not in q.parts and \"\\\\\" not in i.filename and \":\" not in i.filename\n            assert (i.external_attr >> 16) & 0o170000 != 0o120000\n            assert not i.filename.lower().endswith((\".pth\", \".pyc\"))\n        metas = [i for i in infos if i.filename.endswith(\".dist-info/METADATA\")]\n        wh = [i for i in infos if i.filename.endswith(\".dist-info/WHEEL\")]\n        assert len(metas) == len(wh) == 1 and metas[0].file_size <= 1048576 and wh[0].file_size <= 1048576\n        assert metas[0].filename.rsplit(\"/\", 1)[0] == wh[0].filename.rsplit(\"/\", 1)[0]\n        m = BytesParser().parsebytes(z.read(metas[0]))\n        w = BytesParser().parsebytes(z.read(wh[0]))\n        assert canonicalize_name(m[\"Name\"]) == name and m[\"Version\"] == pin[\"version\"]\n        assert m.get(\"Requires-Python\") and SpecifierSet(m[\"Requires-Python\"]).contains(env[\"python_full_version\"])\n        assert set(w.get_all(\"Tag\", [])) == {str(t) for t in tags}\n        requirements[name] = [Requirement(r) for r in m.get_all(\"Requires-Dist\", [])]\n        rows.append({\"distribution\": name, \"version\": pin[\"version\"], \"filename\": path.name, \"sha256\": pin[\"sha256\"], \"length\": len(data), \"requires_python\": m[\"Requires-Python\"], \"requires_dist\": m.get_all(\"Requires-Dist\", []), \"metadata_sha256\": hashlib.sha256(z.read(metas[0])).hexdigest()})\nextras = {name: {\"\"} for name in pins}\nextras[\"securesystemslib\"].add(\"crypto\")\nchanged = True\nwhile changed:\n    changed = False\n    for name, deps in requirements.items():\n        for dep in deps:\n            if dep.marker and not any(dep.marker.evaluate(dict(env, extra=e)) for e in tuple(extras[name])):\n                continue\n            child = canonicalize_name(dep.name)\n            assert not dep.url and child in pins\n            assert dep.specifier.contains(pins[child][\"version\"])\n            old = len(extras[child])\n            extras[child].update(dep.extras)\n            changed |= len(extras[child]) != old\nout = p / \"wheel-metadata-audit.json\"\nwith out.open(\"x\", encoding=\"utf-8\") as f:\n    json.dump({\"status\": \"AUDIT_PASS_NOT_INSTALL_AUTHORITY\", \"environment\": env, \"packages\": rows, \"selected_extras\": {k: sorted(v) for k,v in extras.items()}}, f, indent=2)\nprint(\"WHEEL_AUDIT_PASS packages=7\")\n",
+    "overlay_metadata": "import importlib.metadata as md, json, sys\nif sys.flags.optimize != 0:\n    raise RuntimeError(\"Audit requires optimization disabled\")\nfrom pathlib import Path\np = Path(sys.argv[1]).resolve()\npins = json.loads((p / \"candidate-verification-lock.json\").read_text(encoding=\"utf-8-sig\"))[\"packages\"]\ntarget = p / \"crypto-target\"\nexpected = {x[\"distribution\"].lower().replace(\"_\",\"-\"): x[\"version\"] for x in pins}\nfound = list(md.distributions(path=[str(target)]))\nassert len(found) == 7\nactual = {}\nfor d in found:\n    name = d.metadata[\"Name\"].lower().replace(\"_\",\"-\")\n    assert name not in actual and name in expected and d.version == expected[name]\n    assert Path(d.locate_file(\"\")).resolve() == target.resolve()\n    assert md.distribution(d.metadata[\"Name\"]).version == d.version\n    assert Path(md.distribution(d.metadata[\"Name\"]).locate_file(\"\")).resolve() == target.resolve()\n    actual[name] = d.version\nassert actual == expected\nprint(\"OVERLAY_METADATA_PASS packages=7; no product or crypto import\")\n"
+  },
+  "dependency_marker_evidence": {
+    "tuf": "securesystemslib~=1.0; urllib3>=1.21.1,<3",
+    "securesystemslib_crypto": "cryptography>=40",
+    "cryptography": "CPython>=3.9 cffi>=2; typing-extensions Python<3.11 excluded here",
+    "cffi": "non-PyPy pycparser",
+    "pycparser_urllib3_rfc8785": "No active base dependencies in stored metadata",
+    "pytest": "colorama(win32),iniconfig,packaging,pluggy,pygments; exceptiongroup/tomli Python<3.11 excluded; optional extras excluded",
+    "limitation": "Stored metadata only; selected wheel audit has final active closure check, not optional extras promotion"
+  },
+  "execution_evidence": {
+    "before": [
+      "UTC/KST start,owner,task,purpose,exact command/cwd,scoped environment (no inherited secrets),fixed source/manifest pins,attempt number and remaining budget",
+      "Capture both streams separately into exclusive new stage/attempt files; never overwrite earlier evidence"
+    ],
+    "after": [
+      "Raw stdout/stderr paths+hashes, tool session identity/owned PID, exact terminal exit code, completed timestamp, created-file inventory",
+      "Timeout or yielded session is not terminal exit; await that exact session with no overlapping command",
+      "Unknown termination remains UNKNOWN; no process kill or broad process/host query authorized"
+    ]
+  },
+  "failure_stop": [
+    "Actual tool permission denial: no repeated request, alternate shell/host/runtime or ACL workaround",
+    "Any failure/drift/unknown required input: stop stage and report exact constraint; preserve partial artifacts and previous evidence",
+    "No manual deletion commands; no stale grant or max2 reset"
+  ],
+  "actual_operations": {
+    "download": 0,
+    "HTTP": 0,
+    "install": 0,
+    "Python_execution": 0,
+    "package_import": 0,
+    "pytest": 0,
+    "build": 0,
+    "load": 0,
+    "start": 0,
+    "provision": 0,
+    "DB": 0,
+    "ACL": 0,
+    "delete": 0
+  },
+  "next": "Independent08 preparation review then PM disposition. Builder candidate consumption still requires separate fixed input binding source delta; no current build runnable.",
+  "corrected_review_finding": "Readonly delta review P2: inherited PYTHONOPTIMIZE could strip assertion checks. Both future scripts now explicitly raise if optimize !=0, and future wrapper unsets/restores PYTHONOPTIMIZE. Readback only; scripts remain NOT_RUN."
+}

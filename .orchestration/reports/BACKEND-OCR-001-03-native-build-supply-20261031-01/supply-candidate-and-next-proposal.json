@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "status": "PROPOSAL_ONLY_NOT_ACTIVATED",
+  "task": "BACKEND-OCR-001",
+  "requested_model": "gpt-6.1-sol/high",
+  "actual_model": "unverified",
+  "supplier_candidates_examined": 1,
+  "chosen_supplier": "CPython official python NuGet package",
+  "version": "3.12.10",
+  "declared_architecture": "64-bit per Python official Windows docs/NuGet page; actual COFF AMD64 UNKNOWN",
+  "package": {
+    "url": "https://api.nuget.org/v3-flatcontainer/python/3.12.10/python.3.12.10.nupkg",
+    "filename": "python.3.12.10.nupkg",
+    "length": 14515433,
+    "public_hash_algorithm": "SHA512",
+    "public_hash_base64": "u9pNz2iKlCEbYtUJaKkbOPMF0LjR7NkCafdKhvigpPzrt8oWKgdTpHaR6z3wyWQAm9PYGUxv0Zr66NX9AeHMDw==",
+    "public_hash_hex": "bbda4dcf688a94211b62d50968a91b38f305d0b8d1ecd90269f74a86f8a0a4fcebb7ca162a0753a47691eb3df0c964009bd3d8194c6fd19afae8d5fd01e1cc0f",
+    "public_sha256": null,
+    "local_sha256": null,
+    "head_status": 200,
+    "archive_payload_downloaded": false
+  },
+  "roles": {
+    "headers_artifact": {
+      "same_package": true,
+      "expected_member": "tools/include/Python.h",
+      "expected_closure": "All published tools/include/ headers including pyconfig.h/cpython/internal; exact list and byte pins UNKNOWN until archive observation",
+      "staging_prefix": "build/include/",
+      "files": null,
+      "sha256": null
+    },
+    "import_library_artifact": {
+      "same_package": true,
+      "expected_member": "tools/libs/python312.lib",
+      "staging_path": "build/lib/python312.lib",
+      "files": null,
+      "sha256": null,
+      "coff_machine": "UNKNOWN",
+      "import_target": "Expected python312.dll; actual member bytes UNKNOWN"
+    }
+  },
+  "next_exact_activation_proposal": {
+    "method": "GET",
+    "url": "https://api.nuget.org/v3-flatcontainer/python/3.12.10/python.3.12.10.nupkg",
+    "maximum_requests": 1,
+    "automatic_retry": false,
+    "redirects_allowed": false,
+    "expected_and_maximum_bytes": 14515433,
+    "destination": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-native-build-supply-20261031-01\\python.3.12.10.nupkg",
+    "destination_mode": "CreateNew only; stop if exists/reparse; preserve failure bytes and terminal, no deletion",
+    "verification": "Exact length and SHA512 equal saved public metadata; compute SHA256 of received bytes for new candidate pin. Hash match is not signer/Authenticode qualification.",
+    "static_only": [
+      "Bounded ZIP central-directory/member listing using existing stdlib ZIP and path/pin checks; no extract-to-files",
+      "Check tools/include/Python.h, pyconfig.h, patchlevel.h version text and full include subtree; record sorted member length/SHA256",
+      "Read only selected tools/libs/python312.lib bytes; record hash/length and bounded ar magic/target-name observations. Actual COFF architecture/ABI remains UNKNOWN unless supported static evidence; no new parser/helper",
+      "Optional exact tools/python312.dll hash comparison with already pinned CPython DLL to detect differing builds; not a new runtime selection"
+    ],
+    "bounds": {
+      "archive_bytes": 14515433,
+      "zip_entries_max": 10000,
+      "expanded_aggregate_max": 134217728,
+      "selected_header_member_max": 4194304,
+      "import_library_member_max": 8388608
+    },
+    "no_effects": [
+      "NuGet/client/install/MSBuild/props/script/vendor import/native execution",
+      "extract/staging/collect/build/signature verification",
+      "host compiler/SDK discovery",
+      "product/shared/trust-policy modification",
+      "DB/HTTP application testing/ACL/delete/push/deploy"
+    ],
+    "stop": "Any denial/redirect/non200/length/hash drift/unsupported input/unknown termination stops; no retry or alternate route"
+  },
+  "compatibility": {
+    "host_crt_required": "MT",
+    "delay_load_required": [
+      "python312.dll"
+    ],
+    "exact_compiler_version": "UNKNOWN",
+    "exact_windows_sdk_version": "UNKNOWN",
+    "compiler_host_presence": "NOT_PROBED",
+    "msvc_link_runtime_compatibility": "NOT_QUALIFIED",
+    "signed_host_identity": "UNKNOWN",
+    "namespace": "UNKNOWN",
+    "operational": "HOLD"
+  },
+  "created_utc": "2026-10-31T09:53:22.8105207+00:00"
+}

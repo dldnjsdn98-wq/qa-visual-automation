@@ -1,0 +1,18 @@
+{
+  "scope": "Fixed runtime33 structural selection derivative; no execution trust",
+  "authority": "PM direct runtime-selection delegation; guarded prior materializer reused",
+  "builder_sha256": "2ec95bf63761b907a89fac029abff512b1213322893a94a9182f2eb75d6290f6",
+  "test_sha256": "b377ef0cd54ec5c9e1f276ca72c866c1c115f096f81aa13ed6db69ac4f49bb9e",
+  "script_sha256": "70273850ea8da0266567c107c25b88e8c3b1441267b5645a724e26f83bac1ff7",
+  "basis_sha256": "8ae5bdb23e5af5c3e5a6fe90cb01fe6063f46e7ce0e6ea9865de3d555aae6b5d",
+  "decision_handoff_sha256": "ef020eba2bcde10ba67bc9d6cda9ea55a030956797d0ee65885608e8624fd3e4",
+  "executable": "C:/Dev/qa-visual-automation/.venv/Scripts/python.exe",
+  "argv": [
+    "-B",
+    "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-runtime-selection-20261031-01\\materialize-input.py"
+  ],
+  "maximum_invocations": 1,
+  "vendor_native_or_import_execution": false,
+  "collect_staging_build": false,
+  "extract_download": false
+}

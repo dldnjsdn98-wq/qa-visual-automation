@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "status": "EXPLICIT_USER_EXTRA_ONE_APPROVED",
+  "scope": "EXHAUSTED_MINIMAL_ABI_ADDITIONAL_ONE_EXCEPTION",
+  "plan_sha256": "d46ef235933e5050f760e49e1c0b819d10238af257232a159bd816a2aecd953c",
+  "runner_sha256": "83aca8f181741470cc393a32e5a9a56b49ab2d889d699b99ef7b437606cd2d57",
+  "output_relative": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/compile-link-14-51-extra-one-exception-1",
+  "original_attempts_used": 2,
+  "extra_invocations": 1,
+  "integrated_invocation_ordinal": 3,
+  "no_retry": true,
+  "no_reset": true,
+  "human_actor_kind": "user",
+  "human_thread_id": "01a0d49d-f040-7e93-954c-25fcebdae0a8",
+  "human_message_id": "01a19674-7ec5-7260-b262-672f4e0d939f",
+  "human_message_text": "ㄱㄱ",
+  "review_thread_id": "01a06d9e-1f60-74e0-b8f2-c5af626c0f32",
+  "review_turn_id": "01a1966e-f513-7602-8489-fcc22a06a02e",
+  "reviewed_plan_sha256": "d46ef235933e5050f760e49e1c0b819d10238af257232a159bd816a2aecd953c"
+}

@@ -1,0 +1,30 @@
+{
+  "revision": "prototype-precreate-collector-20261009-01",
+  "target_thread_id": "01a06f36-8c18-7e01-8783-34f726415b9b",
+  "delivery": "SEND_TOOL_SUCCESS",
+  "independent_review_started": "UNVERIFIED",
+  "independent_review_completed": "UNVERIFIED",
+  "no_acknowledgement_poll": true,
+  "report": {
+    "bytes": 12533,
+    "sha256": "485b24ac736aeef1ac2ad73fc99db41f4dbba68a0e3efb68d6d4302da60ed7d0"
+  },
+  "handoff": {
+    "bytes": 6085,
+    "sha256": "81be742afb0537b16252fca9c30e71e2dd3409143106f16f2ffd9a00db8b94a6"
+  },
+  "evidence_manifest": {
+    "bytes": 3810,
+    "sha256": "9394be3f02263da48f791b4f66d5f5b5bca30cdc92c6364e1e36734c4f2c490b"
+  },
+  "note": "After-manifest delivery receipt; not included in the immutable 16-file test evidence manifest. Transmission is distinct from PM intake/review start/completion.",
+  "tool_result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"threadId\":\"01a06f36-8c18-7e01-8783-34f726415b9b\"}"
+      }
+    ],
+    "isError": false
+  }
+}

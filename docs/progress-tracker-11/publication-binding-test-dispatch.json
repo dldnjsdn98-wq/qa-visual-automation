@@ -1,0 +1,56 @@
+{
+  "purpose": "New corrected revision for R08-PROGRESS11-REFRESH-001, not consumed prior cycle",
+  "command": "node docs/progress-tracker-11/verify-publication-binding.cjs",
+  "cwd": "C:/Dev/qa-visual-automation",
+  "environment": "Existing Node v24.19.0 built-ins; injected memory I/O only",
+  "sourceInputs": [
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\index.html",
+      "bytes": 57914,
+      "sha256": "1284adf3c0790d0bd5758d42c734cb5e2afb81e175fd18238e0018e07eb7ec48"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\tracker-state.json",
+      "bytes": 2664,
+      "sha256": "f2ef9ad8e5a9d0006b6a47b6eef08b806b6c41687c24be820886310e74cdfa9e"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\tracker-input.json",
+      "bytes": 2417,
+      "sha256": "c0f07357dc6e2d9387776d2d9e8b5b0f37db6bf05a568b559e5e504e07cf51e4"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\tracker-template.html",
+      "bytes": 57914,
+      "sha256": "1284adf3c0790d0bd5758d42c734cb5e2afb81e175fd18238e0018e07eb7ec48"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\tracker-model.cjs",
+      "bytes": 11337,
+      "sha256": "375fcf290eed6f2ed32b1ff7d944a4575403f65d89cd2a3b4d49e489f15a0738"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\publish-tracker.cjs",
+      "bytes": 3802,
+      "sha256": "71aa013e6b5f526bfdd3fc086f89740afc58e831f6caf6b51f1054e708a322d4"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\tracker-input.schema.json",
+      "bytes": 7315,
+      "sha256": "3297c05e1686c98c75bdfeba59c373db514e9cd9360a96e0f814e20c3e03bd09"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\verify-publication-binding.cjs",
+      "bytes": 9150,
+      "sha256": "5210d18be57e18ba66a38387069841c33197f51e1d3a0f7b748813c61f9c1a0d"
+    }
+  ],
+  "attempt": 1,
+  "maximum": 2,
+  "ownership": "One tool-owned Node, no child/server/browser",
+  "termination": "Terminal completion required; actual denial no retry/bypass",
+  "requestedModel": "gpt-6.1-sol/high",
+  "actualModel": "unverified",
+  "preserved": "Prior UI2/2 and native1CONSUMED, not reused",
+  "recordedUtc": "2026-10-30T00:25:47.9051180Z"
+}

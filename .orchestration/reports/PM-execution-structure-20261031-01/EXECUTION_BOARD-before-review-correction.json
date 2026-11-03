@@ -1,0 +1,225 @@
+{
+  "schema_version": 1,
+  "kind": "CURRENT_COORDINATION_PROJECTION_NOT_EXECUTION_AUTHORITY",
+  "updated_at": "2026-10-31T10:04:09+09:00",
+  "writer": "PM",
+  "authority": "AGENTS.md current execution rules; original acceptance and execution gates unchanged",
+  "pm_requested_model": "gpt-6-astra/medium",
+  "actual_model": "unverified",
+  "preserved": {
+    "phase3": "BLOCKED",
+    "E7": "UNKNOWN",
+    "actual02": "NOT_AUTHORIZED",
+    "historical_grants": "UNCHANGED"
+  },
+  "items": [
+    {
+      "id": "E7-POLICY-CHOICE",
+      "scope": "ARCH-OCR-001: future writer overlap policy, one concrete option; design only",
+      "owner_thread": "01a06f38-6916-7d00-998d-649ed5482d43",
+      "status": "RUNNING",
+      "next_action": "Complete exact policy option; PM combines03 evidence then08 review",
+      "dependency": [],
+      "blocker_class": "NONE",
+      "unblock_owner": "02",
+      "unblock_action": "Policy preparation now; no DB/runtime actions",
+      "evidence": [
+        ".orchestration/handoffs/PM-db-future-readonly-policy-disposition-20261030-01.md"
+      ],
+      "dispatch": {
+        "delivery": "SUCCESS",
+        "turn_id": "01a18f7c-2436-7791-8a8c-d57e3c1a70a9",
+        "start_observed": true,
+        "start_evidence": "wait_threads active/inProgress"
+      },
+      "resume_trigger": null,
+      "updated_at": "2026-10-31T10:04:09+09:00"
+    },
+    {
+      "id": "E7-TECHNICAL-BOUNDARY",
+      "scope": "BACKEND-OCR-001: stored client exit/server-generation/reconnect evidence and finite operation proposal only",
+      "owner_thread": "01a06f50-21ad-7d41-9c55-676bf7d3d4fd",
+      "status": "RUNNING",
+      "next_action": "Submit exact target/stop/restart feasibility and no-writer failure conditions",
+      "dependency": [],
+      "blocker_class": "NONE",
+      "unblock_owner": "03",
+      "unblock_action": "Technical judgment from saved evidence; no queries/stop/write",
+      "evidence": [
+        ".orchestration/handoffs/BACKEND-OCR-001-03-required-live-path-prerequisites-20261030-01.md"
+      ],
+      "dispatch": {
+        "delivery": "SUCCESS",
+        "turn_id": "01a18f7c-253f-7d11-b189-75e490f219f9",
+        "start_observed": true,
+        "start_evidence": "wait_threads active/inProgress"
+      },
+      "resume_trigger": null,
+      "updated_at": "2026-10-31T10:04:09+09:00"
+    },
+    {
+      "id": "E7-CONSOLIDATE-REVIEW",
+      "scope": "PM combines one complete E7 resolution choice and routes independent08 review",
+      "owner_thread": "01a06f36-8c18-7e01-8783-34f726415b9b",
+      "status": "BLOCKED_INTERNAL",
+      "next_action": "On02/03 final inputs prepare exact integrated choice and dispatch08",
+      "dependency": [
+        "E7-POLICY-CHOICE",
+        "E7-TECHNICAL-BOUNDARY"
+      ],
+      "blocker_class": "DEPENDENCY",
+      "unblock_owner": "PM",
+      "unblock_action": "Do not stop at input-needed; resolve findings then present exact human-only policy choice",
+      "evidence": [
+        ".orchestration/handoffs/PM-real-integration-entry-decision-20261030-01.md"
+      ],
+      "dispatch": {
+        "delivery": "NOT_APPLICABLE_OR_NOT_DISPATCHED",
+        "turn_id": null,
+        "start_observed": false,
+        "start_evidence": "PM current turn for RUNNING; no role execution inferred"
+      },
+      "resume_trigger": "Listed dependency evidence or exact unblock action completed",
+      "updated_at": "2026-10-31T10:04:09+09:00"
+    },
+    {
+      "id": "OPERATING-STRUCTURE",
+      "scope": "AGENTS/PM prompt/current execution board correction, not product policy",
+      "owner_thread": "01a06f36-8c18-7e01-8783-34f726415b9b",
+      "status": "RUNNING",
+      "next_action": "Validate projection and preserved snapshots, dispatch08 operations review",
+      "dependency": [],
+      "blocker_class": "NONE",
+      "unblock_owner": "PM",
+      "unblock_action": "Complete current edits and independent review",
+      "evidence": [
+        ".orchestration/reports/PM-execution-structure-20261031-01/AGENTS-before.md",
+        ".orchestration/reports/PM-execution-structure-20261031-01/01_pm-before.md"
+      ],
+      "dispatch": {
+        "delivery": "NOT_APPLICABLE_OR_NOT_DISPATCHED",
+        "turn_id": null,
+        "start_observed": false,
+        "start_evidence": "PM current turn for RUNNING; no role execution inferred"
+      },
+      "resume_trigger": null,
+      "updated_at": "2026-10-31T10:04:09+09:00"
+    },
+    {
+      "id": "P3-LIVE-ENTRY",
+      "scope": "Actual current OCR/API/DB/Web qualification and final phase review",
+      "owner_thread": "01a06f36-8c18-7e01-8783-34f726415b9b",
+      "status": "BLOCKED_INTERNAL",
+      "next_action": "Resolve E7 choice before exact current target/source/image/admission batch",
+      "dependency": [
+        "E7-CONSOLIDATE-REVIEW"
+      ],
+      "blocker_class": "POLICY_AND_QUALIFICATION",
+      "unblock_owner": "PM with03/05/04",
+      "unblock_action": "Separate internal policy preparation from not-authorized runtime; current model/image packet required",
+      "evidence": [
+        ".orchestration/handoffs/PM-remaining-requirements-disposition-20261031-01.md"
+      ],
+      "dispatch": {
+        "delivery": "NOT_APPLICABLE_OR_NOT_DISPATCHED",
+        "turn_id": null,
+        "start_observed": false,
+        "start_evidence": "PM current turn for RUNNING; no role execution inferred"
+      },
+      "resume_trigger": "Listed dependency evidence or exact unblock action completed",
+      "updated_at": "2026-10-31T10:04:09+09:00"
+    },
+    {
+      "id": "DESKTOP-ENTRY",
+      "scope": "B startup, sender document binding, assets/build and owned lifecycle",
+      "owner_thread": "01a06f36-8c18-7e01-8783-34f726415b9b",
+      "status": "BLOCKED_INTERNAL",
+      "next_action": "After priorityE7 decision select concrete producer/boundary solution; no repeatedD1 retrieval",
+      "dependency": [
+        "E7-CONSOLIDATE-REVIEW"
+      ],
+      "blocker_class": "DESIGN_INPUT",
+      "unblock_owner": "PM with02/03/04",
+      "unblock_action": "New verifiable pinnedD1 evidence or reviewable explicit boundary change plus genuineB/assets producers",
+      "evidence": [
+        ".orchestration/handoffs/PM-D1-invoke-terminal-intake-20261030-01.md"
+      ],
+      "dispatch": {
+        "delivery": "NOT_APPLICABLE_OR_NOT_DISPATCHED",
+        "turn_id": null,
+        "start_observed": false,
+        "start_evidence": "PM current turn for RUNNING; no role execution inferred"
+      },
+      "resume_trigger": "Listed dependency evidence or exact unblock action completed",
+      "updated_at": "2026-10-31T10:04:09+09:00"
+    },
+    {
+      "id": "LATER-PHASES",
+      "scope": "AUTO-001/RECORD-001/GRAPH-001/INTEGRATION-001 registered requirements",
+      "owner_thread": "01a06f36-8c18-7e01-8783-34f726415b9b",
+      "status": "BLOCKED_INTERNAL",
+      "next_action": "Retain ordered phase dependencies; activate corresponding07/09 after required acceptance",
+      "dependency": [
+        "P3-LIVE-ENTRY"
+      ],
+      "blocker_class": "PHASE_DEPENDENCY",
+      "unblock_owner": "PM",
+      "unblock_action": "Use existing phase acceptance gates; no synthetic substitutes",
+      "evidence": [
+        ".orchestration/handoffs/PM-remaining-requirements-disposition-20261031-01.md"
+      ],
+      "dispatch": {
+        "delivery": "NOT_APPLICABLE_OR_NOT_DISPATCHED",
+        "turn_id": null,
+        "start_observed": false,
+        "start_evidence": "PM current turn for RUNNING; no role execution inferred"
+      },
+      "resume_trigger": "Listed dependency evidence or exact unblock action completed",
+      "updated_at": "2026-10-31T10:04:09+09:00"
+    },
+    {
+      "id": "SITUATION-EDIT-DELTA",
+      "scope": "Accepted bounded Situation row editor fix and recorded2PASS/typePASS",
+      "owner_thread": "01a070d8-d6fd-7773-bb3b-64813e89e1d8",
+      "status": "DONE",
+      "next_action": "Preserve accepted evidence; no repeat assignment",
+      "dependency": [],
+      "blocker_class": "NONE",
+      "unblock_owner": null,
+      "unblock_action": null,
+      "evidence": [
+        ".orchestration/reports/PM-situation-edit-adoption-20261031-01.json"
+      ],
+      "dispatch": {
+        "delivery": "NOT_APPLICABLE_OR_NOT_DISPATCHED",
+        "turn_id": null,
+        "start_observed": false,
+        "start_evidence": "PM current turn for RUNNING; no role execution inferred"
+      },
+      "resume_trigger": null,
+      "updated_at": "2026-10-31T10:04:09+09:00"
+    },
+    {
+      "id": "EXPECTED-POSITION-DELTA",
+      "scope": "Accepted expected position limit fix and recorded13purePASS",
+      "owner_thread": "01a07127-0569-7a52-baa7-9829f2886e1b",
+      "status": "DONE",
+      "next_action": "Preserve accepted evidence; no repeat assignment",
+      "dependency": [],
+      "blocker_class": "NONE",
+      "unblock_owner": null,
+      "unblock_action": null,
+      "evidence": [
+        ".orchestration/reports/PM-expected-position-adoption-20261031-01.json"
+      ],
+      "dispatch": {
+        "delivery": "NOT_APPLICABLE_OR_NOT_DISPATCHED",
+        "turn_id": null,
+        "start_observed": false,
+        "start_evidence": "PM current turn for RUNNING; no role execution inferred"
+      },
+      "resume_trigger": null,
+      "updated_at": "2026-10-31T10:04:09+09:00"
+    }
+  ]
+}

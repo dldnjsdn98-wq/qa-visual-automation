@@ -1,0 +1,7 @@
+{
+  "chunk_id": "55cf48",
+  "wall_time_seconds": 2.0014869,
+  "exit_code": 0,
+  "original_token_count": 172,
+  "output": "START_UTC=2026-10-30T12:20:04.0333232Z\r\nCOMMAND=npm.cmd test -- tests/desktop-ipc-preflight.test.ts; QA_API_BASE_URL=empty; NODE_OPTIONS=inherited-private + approved trace-r1 require\r\n\n> qa-visual-automation-web@0.1.0 test\n> vitest run tests/desktop-ipc-preflight.test.ts\n\nSPAWN_DIAGNOSTIC {\"event\":\"spawn-attempt\",\"pid\":47172,\"call\":1,\"executableClass\":\"WINDOWS_SYSTEM32_CMD\",\"commandSignature\":\"NET_USE_TOKEN_PRESENT\",\"argc\":5}\n\n RUN  v5.0.1 C:/Dev/qa-visual-automation/frontend\n\n\n Test Files  1 passed (1)\n      Tests  129 passed (129)\n   Start at  21:20:04\n   Duration  874ms (setup 63%, tests 29%, transform 5%, import 1%, worker 1%)\n\nEND_UTC=2026-10-30T12:20:05.8869451Z\r\nEXIT=0\r\n"
+}

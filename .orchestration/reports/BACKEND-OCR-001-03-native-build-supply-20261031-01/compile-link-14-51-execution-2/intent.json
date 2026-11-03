@@ -1,0 +1,9 @@
+{
+  "plan_sha256": "043c0dc5ebbb1cdf0101ef7966994db7f90997690fb7e96436892cde5bf38b3d",
+  "wrapper_pid": 27636,
+  "wrapper_start_utc": "2026-10-31T16:06:22.6939009Z",
+  "attempt": 2,
+  "scope": "MINIMAL_ABI_COMPILE_LINK_ONLY",
+  "historical_grants": "UNCHANGED",
+  "no_retry": true
+}

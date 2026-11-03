@@ -1,0 +1,64 @@
+{
+  "operations": [
+    {
+      "value": "STOP_PRECHECK_ERROR_TEST_NOT_RUN_REVIEW_PENDING",
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_health_preparation",
+        "status"
+      ],
+      "expected": "HUMAN_ONE_CORRECTED_PURE_EXCEPTION_DISPATCHED"
+    },
+    {
+      "value": "STOP_PRECHECK_ERROR_TEST_NOT_RUN",
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_health_preparation",
+        "pure_exception_20261020",
+        "result"
+      ],
+      "expected": "PENDING"
+    },
+    {
+      "value": "OUTER_WRAPPER_STARTED_COMPLETED_ERROR_BEFORE_TEST",
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_health_preparation",
+        "pure_exception_20261020",
+        "actual_start"
+      ],
+      "expected": "NOT_CONFIRMED"
+    },
+    {
+      "value": {
+        "exception_test_invocations": 0,
+        "execution_authorized": false,
+        "review_delivery": "SEND_SUCCEEDED",
+        "PM_tests": 0,
+        "wrapper_exit": 1,
+        "incident": "Separate broad filename search7legacy access denials; no retry/bypass; exact paths only",
+        "next": "08 stopped evidence review and minimal correction disposition; no automatic replay",
+        "finding": "HLT01_OPEN",
+        "review_actual_model": "unverified",
+        "test_exit": null,
+        "PM_whole_read_pair_receipt": true,
+        "review_requested_model": "gpt-6.1-sol/medium",
+        "PM_three_pins_match": true,
+        "handoff_sha256": "45872058cc34d2aa5ed1b4ead91be299b2bb09e0f8da2b4c3c9d9c4555bb0181",
+        "report_sha256": "3808c73b0e252b5a94cd6222d7a945df4d3b166dbd3951b9ba69a23b90234602",
+        "cause": "PSCustomObject Contains method missing before claim/test",
+        "receipt_sha256": "194f48260717a99e69a606a712e6d2d82f382600a0699929e995c9b46a57493c"
+      },
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_health_preparation",
+        "pure_exception_stop_intake"
+      ],
+      "expected": null
+    }
+  ]
+}

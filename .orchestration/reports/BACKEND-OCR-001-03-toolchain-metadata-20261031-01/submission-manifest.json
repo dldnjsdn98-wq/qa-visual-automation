@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "task": "BACKEND-OCR-001",
+  "status": "FIXED_COLLECTOR_CAPTURE_PLAN_PREPARED_NOT_RUN_AWAIT08_THEN_PM",
+  "requested_model": "gpt-6.1-sol/high",
+  "actual_model": "unverified",
+  "artifacts": [
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-toolchain-metadata-20261031-01/collect-fixed-toolchain-metadata.ps1",
+      "length": 19696,
+      "sha256": "c0c42921ecfdcbb8d68943abdf7046f251561354cf3333f7c4020dceec644b34"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-toolchain-metadata-20261031-01/collector-plan.json",
+      "length": 7804,
+      "sha256": "5dcb4babfa326c69ca681f1f36c7e975e582495adabd18422b29d003a760409c"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-toolchain-metadata-20261031-01/preparation.md",
+      "length": 5540,
+      "sha256": "37363f558d088f606c01677b8ee0450be2177e8e50e45eb128ed7c23c340bc94"
+    }
+  ],
+  "input_pins": [
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-toolchain-metadata-20261031-01/collect-fixed-toolchain-metadata.ps1",
+      "length": 19696,
+      "sha256": "c0c42921ecfdcbb8d68943abdf7046f251561354cf3333f7c4020dceec644b34"
+    },
+    {
+      "path": "desktop/bootstrap/build_bootstrap.py",
+      "length": 66170,
+      "sha256": "93a48038a34955834ab461ab1610720724a8737f442383f3dfed4def8fff8fe8"
+    },
+    {
+      "path": "tests/backend/test_desktop_builder_binding.py",
+      "length": 44778,
+      "sha256": "6feae5c79edae230619bd592f44c9b1028c58c9b2e38c95365ad91ae3c0c25d2"
+    },
+    {
+      "path": "desktop/bootstrap/trust-policy.json",
+      "length": 457,
+      "sha256": "511f76c8b7b3dbe605791589e0c1662f6724c3b4df421479778d0fb1fd2b1bdf"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-supply-binding-20261031-01/candidate-verification-lock.json",
+      "length": 421355,
+      "sha256": "312a94fef93bb2be2b6fe9f34e40782fd863ce6437faad4eaf515458f59a691b"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/run-static-observation-isolated-bounded.ps1",
+      "length": 10190,
+      "sha256": "c3f93023a6123c196eaf736a5ae4e46659dc0178bd118212dc16d761d5cf74a2"
+    }
+  ],
+  "static_checks": "Own PowerShell AST text parse0errors; no scriptblock invocation;6pinsmatch; fresh run/receipt absent",
+  "source_check_tool_chunk": "2a38a9",
+  "sidecar": {
+    "agent_id": "01a18fbc-15db-7871-b3ce-72a5e7b9b358",
+    "scope": "Privacy implicit-output/error leaks, actual pipe caps and identity boundary source only",
+    "result": "NO_ACTIONABLE_FINDING",
+    "limits": "File identity is metadata/digest consistency, not physical FileID; no execution/not08 verdict"
+  },
+  "current_host_path_reads": 0,
+  "registry_reads": 0,
+  "vswhere_starts": 0,
+  "source_execution_tests": 0,
+  "GET_pytest_install_build_native": 0,
+  "product_shared_policy_writes": 0,
+  "new_framework_helper_task": 0,
+  "candidate_compiler_sdk": "UNCHANGED_NULL",
+  "raw_body_evidence_limit": "No body persisted; digest/prefix length only on future run, exact roots redacted",
+  "next": "PM08 source/plan review then separate precise execution activation only",
+  "operational": "HOLD",
+  "owner_thread": "01a06f50-21ad-7d41-9c55-676bf7d3d4fd",
+  "completed_utc": "2026-10-31T11:14:26.1927848+00:00"
+}

@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "kind": "FIXED_PREPARATION_SUBMISSION_NOT_EXECUTION_AUTHORITY",
+  "task": "BACKEND-OCR-001",
+  "owner": "03",
+  "root": "C:/Dev/qa-visual-automation",
+  "created_at": "2026-10-31T13:11:15.8644000+09:00",
+  "requested_model": "gpt-6.1-sol/high",
+  "actual_model": "unverified",
+  "execution_authorized": false,
+  "artifacts": [
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01/source-binding.json",
+      "length": 4366,
+      "sha256": "d68680f80a5686915ebd3eb5b22d197c3b0687fae7bdf3da07d0e5887db3df3c"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01/candidate-verification-lock.json",
+      "length": 11759,
+      "sha256": "ec7bc81ce61bf7ebedf711e78c87cbcb9a49f0769540ec1db44ed095e8b8ea5d"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01/build-input-map.json",
+      "length": 4962,
+      "sha256": "25d4b922aa846e0775b77aaa0f1728f0c66f1d689473efce9b34b7360c0c66b6"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01/crypto-requirements.txt",
+      "length": 667,
+      "sha256": "e5d1ccb9609182ed54bd35d8b7ef63ee503bedd46f7c2e0b0687d2b7b73edb93"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01/base-pytest-metadata.json",
+      "length": 5537,
+      "sha256": "04a5183ebcbbae75b2d5ee44ebc8039fb10128cef2d4e6d02ba65af823082b26"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01/dependency-plan.json",
+      "length": 16155,
+      "sha256": "755db20e4f48fd69c3bca0fad057371f5f4646c71a38498400bafa6c4ee4f50d"
+    }
+  ],
+  "accepted_review_sha256": "1c4f7d08eacb219a84e6e23d9b351465c22ddcf2ea418aabff0f2bcdc1db6956",
+  "historical_lock_sha256": "73021aaa1dbed8a68ea1c4836965bb7abcdfd3236e666e72bf77fff8e42f4e4d",
+  "source_and_extra_pins_matched": 21,
+  "new_json_files_parsed": 5,
+  "requirements_supply_matches": 7,
+  "readonly_support": {
+    "agent": "01a18fbc-15db-7871-b3ce-72a5e7b9b358",
+    "status": "COMPLETED_CLOSED",
+    "record_entries": 511,
+    "mismatches": 0,
+    "delta_finding": "P2 PYTHONOPTIMIZE assertion bypass corrected as preparation text; guards readback confirmed, scripts NOT_RUN"
+  },
+  "validation_commands": [
+    "18e51a: JSON/source/supply validation exit0",
+    "890c00: future runtime artifact absence exit0",
+    "2cb058: optimization guard JSON readback exit0"
+  ],
+  "actual_operations": {
+    "download": 0,
+    "HTTP": 0,
+    "install": 0,
+    "Python_execution": 0,
+    "package_import": 0,
+    "pytest": 0,
+    "build": 0,
+    "load": 0,
+    "start": 0,
+    "provision": 0,
+    "DB": 0,
+    "ACL": 0,
+    "delete": 0
+  },
+  "unknown": [
+    "Selected wheel METADATA active closure until future audit",
+    "Full interpreter/runtime qualification; partial overlay uses current pinned local interpreter",
+    "Base pytest wheel supply hashes; pip RECORD members unverified",
+    "Product build import closure/toolchain/Electron/namespace qualification/policy; not pure-test prerequisites"
+  ],
+  "next_action": "Independent08 preparation review -> PM fixed guarded dependency/test stage decisions; no automatic execution",
+  "exclusions": "Manifest self and final handoff excluded from artifact hashes to avoid circular binding; send their hashes separately to PM"
+}

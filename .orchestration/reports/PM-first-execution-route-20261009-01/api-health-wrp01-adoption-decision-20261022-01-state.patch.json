@@ -1,0 +1,37 @@
+{
+  "operations": [
+    {
+      "value": "WRP01_SOURCE_ACCEPTED_PENDING_NEW_EXACT_HUMAN_ONE",
+      "expected": "WRP01_THREE_LINE_CORRECTION_SUBMITTED_REVIEW_DISPATCHED",
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_health_preparation",
+        "status"
+      ]
+    },
+    {
+      "value": {
+        "PM_tests": 0,
+        "PM_three_pins_match": true,
+        "runtime_activated": false,
+        "execution_authorized": false,
+        "HLT01": "OPEN",
+        "wrapper_sha256": "25078f72b02dfb5a0a4849432fce700811bc1005882e21b1b1866ff829b95597",
+        "WRP01": "SOURCE_CLOSED_ONLY",
+        "report_sha256": "ac15b8d7aa377573332c9ca4b79c98ae7fff64f8fb2e63953f42278635c91eb2",
+        "handoff_sha256": "8fbead84601d5d34d35e2fceeea77d6b78a427e0a6ff55e83a6cba73b35ee002",
+        "PM_whole_read_pair": true,
+        "next": "New explicit humanONE acknowledging priorSTOP before PMexactactivation",
+        "request": ".orchestration/handoffs/PM-api-health-corrected-wrapper-user-decision-20261022-01.md"
+      },
+      "expected": null,
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_health_preparation",
+        "wrp01_source_adoption"
+      ]
+    }
+  ]
+}

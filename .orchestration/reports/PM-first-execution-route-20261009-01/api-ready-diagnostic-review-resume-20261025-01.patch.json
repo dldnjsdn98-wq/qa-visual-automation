@@ -1,0 +1,37 @@
+{
+  "operations": [
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_ready_preparation_20261023",
+        "source_diagnosis_20261024",
+        "independent_review",
+        "resume_20261025"
+      ],
+      "value": {
+        "turn": "01a17342-e593-7602-a0ee-63c90b2ed24d",
+        "previous_turn": "01a1697b-1049-7001-a213-7437a791378d",
+        "authority": "Existing autonomous development 2026-10-18 and role coordination",
+        "previous_status": "interrupted",
+        "failed_duration_ms": 0,
+        "requested_model": "gpt-6.1-sol",
+        "cursor": "77572fc4-0a5d-4edd-ab9c-a22cbbef4a39:2",
+        "requested_reasoning": "high",
+        "actual_model": "unverified",
+        "failed_exit": -1073741502,
+        "runtime_authorized": false,
+        "failure_output": "NONE_RECORDED",
+        "failed_command_repeated": false,
+        "scope": "Finish remaining diagnostic design review using prior successful source/evidence reads; no repeat of failed pin batch or runtime workaround",
+        "dispatch_delivered": true,
+        "observed_status": "inProgress",
+        "PM_read_original": true,
+        "temporary_policy": "EXPIRED",
+        "failed_tool": "exec-2f009b42-a2ce-475d-a493-6478d05dc08a",
+        "failure_classification": "PROCESS_START_FAILURE_EXACT_CAUSE_UNKNOWN_NO_PERMISSION_DENIAL_OBSERVED"
+      },
+      "expected": null
+    }
+  ]
+}

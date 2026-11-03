@@ -1,0 +1,38 @@
+{
+  "operations": [
+    {
+      "expected": "STOP_PRECHECK_ERROR_TEST_NOT_RUN_REVIEW_PENDING",
+      "value": "STOPPED_EVIDENCE_ACCEPTED_PM_ADOPTED_WRAPPER_SOURCE_PREPARATION_PENDING",
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_health_preparation",
+        "status"
+      ]
+    },
+    {
+      "expected": null,
+      "value": {
+        "exception_test_invocations": 0,
+        "PM_new_tests": 0,
+        "handoff_sha256": "d6fb2fe2a31bee707d7ffdcb1e86eeae045a4476c4ece47bab7dbe3b1e74f3c4",
+        "next": "03 minimal wrapper source preparation already dispatched;08 delta review;exact new user authorization before any renewed attempt",
+        "PM_whole_read_report_prior_turn_and_new_handoff": true,
+        "report_sha256": "c6955e18e453682f73d78f7e944beaecceb09b9b4bd8d1c875fa1baa7cb9f4bb",
+        "prior_failures": 2,
+        "verdict": "ACCEPTED_STOPPED_EVIDENCE_ONLY",
+        "runtime_activated": false,
+        "HLT01": "OPEN",
+        "STP01": "PROSPECTIVE_WRAPPER_FIX_PENDING",
+        "execution_authorized": false,
+        "PM_pair_pins_match": true
+      },
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_health_preparation",
+        "stopped_review_adoption_20261022"
+      ]
+    }
+  ]
+}

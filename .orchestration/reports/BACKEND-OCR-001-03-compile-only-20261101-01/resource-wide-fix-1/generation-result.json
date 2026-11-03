@@ -1,0 +1,84 @@
+{
+  "validation_cycle_attempt": 2,
+  "validation_cycle_max_attempts": 2,
+  "prior_attempt": {
+    "attempt": 1,
+    "tool": "exec-cd24a4d9-0ffd-4465-b0f6-c9a6c8fa5db8",
+    "outer_exit": 1,
+    "duration_ms": 584,
+    "status": "PREFLIGHT_FAILED",
+    "reason": "EXACT_DECLARATION_COMMAND_OR_OUTPUT",
+    "child_starts": 0,
+    "cli_invocations": 0,
+    "emitter_invocations": 0,
+    "output_files": 0
+  },
+  "path_guard_correction": "Both output paths IO.Path.GetFullPath then case-sensitive -cne; exact command unchanged",
+  "raw_output_comparison_before": false,
+  "normalized_output_comparison_after": true,
+  "total_actual_cli_limit": 1,
+  "status": "NEW_RESOURCE_WIDE_DECLARATIONS_OBSERVED_REQUIRE_ACTUAL_OUTER_CALLER_EXIT",
+  "succeeded": true,
+  "failure": null,
+  "command": "& 'C:/Dev/qa-visual-automation/.venv/Scripts/python.exe' -I -S -B 'C:/Dev/qa-visual-automation/desktop/bootstrap/build_bootstrap.py' --prepare-compile-only-declarations",
+  "executable": "C:/Dev/qa-visual-automation/.venv/Scripts/python.exe",
+  "argv": [
+    "-I",
+    "-S",
+    "-B",
+    "C:/Dev/qa-visual-automation/desktop/bootstrap/build_bootstrap.py",
+    "--prepare-compile-only-declarations"
+  ],
+  "cwd": "C:/Dev/qa-visual-automation",
+  "environment": {
+    "scope": "CHILD_ONLY",
+    "unset": [
+      "PYTHONHOME",
+      "PYTHONPATH",
+      "PYTHONSTARTUP",
+      "PYTHONOPTIMIZE",
+      "PYTHONINSPECT"
+    ],
+    "set": {
+      "PYTHONDONTWRITEBYTECODE": "1"
+    },
+    "parent_mutations": 0,
+    "inherited_secrets_logged": false
+  },
+  "attempt": 2,
+  "authorized_invocations": 1,
+  "actual_outputs": [
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-compile-only-20261101-01\\resource-wide-fix-1\\declarations-1\\qa_b_compile_contract.hpp",
+      "length": 1536,
+      "sha256": "42936a5df811267fe07c9c0d7bfb84cc926d81e961cac50ab81212c135d586f0"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-compile-only-20261101-01\\resource-wide-fix-1\\declarations-1\\diagnostic-receipt.json",
+      "length": 589,
+      "sha256": "4cc754cb1a1d669c63fea4e6d5d328138d3d091df70bda7b322a818775becc3b"
+    }
+  ],
+  "header_contract_verified": true,
+  "externs": 25,
+  "shared_structs": 3,
+  "synthetic_extent1_arrays": 5,
+  "receipt_binds_new_B_and_builder": true,
+  "production_values_or_initializers": 0,
+  "pre_post_pin_count": 14,
+  "pin_mismatches": [],
+  "pre_hash_calls": 14,
+  "pre_hash_bytes": 1427310,
+  "post_hash_calls": 14,
+  "post_hash_bytes": 1427310,
+  "bootstrap_independent_text_reads": 3,
+  "bootstrap_independent_text_bytes": 45886,
+  "preparation_extra_text_bytes": 17045,
+  "new_output_content_reads": 2,
+  "new_output_content_bytes": 2125.0,
+  "source_edits": 0,
+  "unknown": false,
+  "compiler_link_COFF_test_or_SDKquery": 0,
+  "qualification": "NOT_ESTABLISHED",
+  "history": "Alloldcandidate/receipt/header/failureproofpreserved;oldconsumedcyclesunchanged"
+}

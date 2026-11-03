@@ -1,0 +1,20 @@
+{
+  "plan_sha256": "7068941872e32ba8d41e597c999a675430392920f36e055060d7b58f4bb2b272",
+  "wrapper": {
+    "pid": 53072,
+    "start_utc": "2026-10-31T10:42:20.8821933Z",
+    "invocation": "dec22ad2-c563-4d55-b260-f9015ce21089"
+  },
+  "executable": "C:/Dev/qa-visual-automation/.venv/Scripts/python.exe",
+  "argv": [
+    "-I",
+    "-S",
+    "-B",
+    "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-native-supply-binding-20261031-01\\materialize-input.py"
+  ],
+  "child_wait_ms": 60000,
+  "common_drain_ms": 10000,
+  "termination_confirm_ms": 5000,
+  "attempt": 1,
+  "maximum_attempts": 1
+}

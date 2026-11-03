@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "task": "BACKEND-OCR-001",
+  "scope": "MINIMAL_ABI_COMPILE_LINK_PREPARATION_ONLY",
+  "requested_model": "gpt-6.1-sol/high",
+  "actual_model": "unverified",
+  "independent08": "PENDING",
+  "pm_exact_execution": "NOT_ACTIVATED",
+  "pins": [
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/minimal-abi-plan.json",
+      "length": 5596,
+      "sha256": "2f64d90a45be25335c28352083f30b7a8f332496bf7870a6a5c638af8a89514f"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/minimal-abi-preparation.md",
+      "length": 9198,
+      "sha256": "7d6a874bbfc02e38770a0200b873bf66611687158e3c58fb953c537bd88f0da2"
+    }
+  ],
+  "future_command": {
+    "cwd": "C:/Dev/qa-visual-automation",
+    "executable": "C:/Users/dldnj/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/powershell/pwsh.exe",
+    "argv": [
+      "-NoProfile",
+      "-NonInteractive",
+      "-File",
+      "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/run-minimal-abi.ps1",
+      "-PlanSha256",
+      "2f64d90a45be25335c28352083f30b7a8f332496bf7870a6a5c638af8a89514f"
+    ]
+  },
+  "actual_validation": {
+    "parsefile_exit": 0,
+    "pin_check": "12 MATCHED",
+    "runner_errors": 0,
+    "checker_errors": 0,
+    "pe_checker_runtime": "NOT_RUN",
+    "parsefile_tool_chunk": "ccef8d",
+    "compiler_preflight_staging_build": "NOT_RUN"
+  },
+  "new_files": [
+    ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/minimal-abi.cc",
+    ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/run-minimal-abi.ps1",
+    ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/assert-minimal-abi-pe.ps1",
+    ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/minimal-abi-plan.json",
+    ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/minimal-abi-preparation.md",
+    ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/minimal-abi-submission.json"
+  ],
+  "residual": "Review new runner/checker/TU;activate exact integrated attempt1 only after prerequisites/no-known-conflict;separate actual caller exit evidence required",
+  "created_utc": "2026-11-01T00:36:57.2331071+09:00"
+}

@@ -1,0 +1,298 @@
+{
+  "schema_version": 4,
+  "task_id": "PREP-HYPERV-READINESS-001",
+  "future_task_id": "HYPERV-READINESS-001",
+  "attempt_id": "HYPERV-READINESS-001/r3/one",
+  "purpose": "INFORMATION_ONLY",
+  "status": "STATIC_CORRECTION_CANDIDATE_NOT_EXECUTABLE_NOT_ACTIVATION",
+  "requested_model": "gpt-6.1-sol",
+  "requested_reasoning": "xhigh",
+  "actual_model": "unverified",
+  "difficulty": "최상",
+  "difficulty_reason": "Seven interacting implementation findings, bounded PS/JS source coupling, visible error/loss preservation and unknown executed candidate attribution.",
+  "input_pins": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "622d7b46d2f59b53205c11ce9261657f37e9651fbab2e6e57ce28f147e01eb2e",
+      "bytes": 9012
+    },
+    {
+      "path": "docs/prompts/03_backend.md",
+      "sha256": "2f522843b5ebfc04ae80c2dce2198382e445f397548c20b05f0d508bdd2ed079",
+      "bytes": 2618
+    },
+    {
+      "path": ".orchestration/handoffs/PREP-HYPERV-READINESS-001-r3-corrections-01.md",
+      "sha256": "b063ddd1f54f00d7f6eac093549cf5dbfbeace67827eccbb37d34e41f7e4d703",
+      "bytes": 8260
+    },
+    {
+      "path": ".orchestration/reports/REVIEW-HYPERV-READINESS-001-08-r3-implementation-01.md",
+      "sha256": "8afd93b7a77e4c825d37b483ccc6f95dee9cd09aa922d5d8fb9b6cecc46deb50",
+      "bytes": 24848
+    },
+    {
+      "path": ".orchestration/handoffs/REVIEW-HYPERV-READINESS-001-08-r3-implementation-01.md",
+      "sha256": "9bcd36bf3fefe69c16ac9e30cedef6a7ce83253ffa4b887e301b4c52a4680cc8",
+      "bytes": 7454
+    },
+    {
+      "path": ".orchestration/reports/PM-hyperv-implementation-review-inputs-20261004-01.json",
+      "sha256": "62d72866cceeafb1afe84efccc217bbe07c4e1248b2904fea8364ab3f999cf74",
+      "bytes": 4520
+    },
+    {
+      "path": ".orchestration/handoffs/PM-hyperv-internal-read-policy-20261004-01.md",
+      "sha256": "f2fcf62244007cd25d9038387e5c303a5842f053293b6d0b0f615501cf252cf7",
+      "bytes": 4305
+    },
+    {
+      "path": "docs/architecture/hyperv-readiness-amendment.md",
+      "sha256": "f25122df0d90d03a76c9d64d7df216f8b90de048ea954738ce062864308da0a4",
+      "bytes": 35831
+    }
+  ],
+  "implementation_pins": [
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/readiness.ps1",
+      "sha256": "165d01e64a931ae874ee4892aeda2cc7ac1343075a07b83846364f5c40e87670",
+      "bytes": 12167
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/readiness_policy.py",
+      "sha256": "5b8fd3043a4bdd6fc40afb3824ba08b5d6c7c2bcc8fb074897df7bd593a1c2d5",
+      "bytes": 44600
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/payload_source_fake.py",
+      "sha256": "509af3b8a875682274dd5870bf252770bcd58daa071432bc4aea886be912a332",
+      "bytes": 36983
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/test_readiness_policy.py",
+      "sha256": "dcfc59ed2360a37509bad4acc6cb510d67ce48fb9149d5dc956efd7e9fb9f91c",
+      "bytes": 44824
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/agent-binding.js.txt",
+      "sha256": "a08c2045a52ea8b39e4e6ea8a357527f033f03c48033c13fd669fc6e531e9260",
+      "bytes": 20347
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/test_payload_stream_regression.py",
+      "sha256": "53e705e5e1cb067792981f8d01ad9a031320fdbfe2f96f0e9302a94d1036424e",
+      "bytes": 17482
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/test_evidence_regression.py",
+      "sha256": "f0b159bc8bc2073c1ff4bb5c24aebd844b78151f715ba06b751d9a26df4f2a94",
+      "bytes": 19075
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/agent_source_fake.py",
+      "sha256": "377cb018969d34b2698b8e1cfb41becfce28edb06342bb67f8748d6a9d3debfb",
+      "bytes": 31973
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/test_agent_source_regression.py",
+      "sha256": "d008bc55310f63d2e3bc450784494808090cb5c08d187c909eb01305e910c77c",
+      "bytes": 26134
+    }
+  ],
+  "future_launch": {
+    "orchestration": "functions.exec",
+    "source_path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/agent-binding.js.txt",
+    "source_sha256": "a08c2045a52ea8b39e4e6ea8a357527f033f03c48033c13fd669fc6e531e9260",
+    "tool": "tools.exec_command",
+    "arguments": {
+      "cmd": "& 'C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\PREP-HYPERV-READINESS-001-03\\readiness.ps1'",
+      "workdir": "C:\\Dev\\qa-visual-automation",
+      "login": false,
+      "tty": true,
+      "yield_time_ms": 10000,
+      "max_output_tokens": 2000
+    },
+    "ordinary_sandbox": true,
+    "shell_override": null
+  },
+  "future_input": {
+    "tool": "tools.write_stdin",
+    "arguments": {
+      "session_id": "EXACT_POSITIVE_SAFE_INTEGER_RETURNED_BY_OWNED_INITIAL_RESPONSE_ONLY",
+      "chars": "\u0003",
+      "yield_time_ms": 250,
+      "max_output_tokens": 2000
+    },
+    "input_limit": 1,
+    "poll_limit": 0,
+    "reservation": "SHARED_TIMER_OVERFLOW_BEFORE_DISPATCH_FAILED_INPUT_CONSUMES_RESERVATION"
+  },
+  "timer": {
+    "api": "functions.exec setTimeout/clearTimeout",
+    "target_ms": 30000,
+    "origin": "CONTROLLER_C0_BEFORE_LAUNCH",
+    "disarm": "SETTLES_AWAITED_GATE_EVEN_IF_CLEAR_THROWS",
+    "lifetime": "AWAIT_LAUNCH_TIMER_AND_INPUT_NO_DETACHED_PROMISE",
+    "true_elapsed_ms": null,
+    "overshoot_ms": null
+  },
+  "payload": {
+    "clock": "DateTime.UtcNow.Ticks",
+    "p0": "AFTER_STARTUP_POSITIVE_INT64_AT_MOST_MAX_MINUS_300000000",
+    "duration_ticks": 300000000,
+    "admission": "RESET_SEPARATE_SCALAR_READ_ADMITTED_FALSE; STANDALONE_ENTER_READ_FORWARDS_OUTPUT; STATE_ORDER_COUNT_WRITER_PRIOR_RESULT_THEN_CLOCK_ADMISSION_ROW_CLOCK_RECHECK; SET_SCALAR_TRUE_ONLY_AFTER_SECOND_GATE; CALLER_CHECKS_SCALAR_BEFORE_INTENT_INCREMENT_NATIVE_DISPATCH",
+    "wall_clock_monotonic": false,
+    "atomic_dispatch": false,
+    "inflight_duration_bound": null,
+    "receiver_loss_sets_local_writer_fault": false,
+    "approved_internal_continuation": true
+  },
+  "future_admission": {
+    "store_key": "HYPERV_R3_APPROVED_ADMISSION",
+    "reserved_key": "HYPERV_R3_ONE_ATTEMPT_RESERVED",
+    "populated_in_prep": false,
+    "trust_boundary": "PM externally reads exact bytes and matches SHA256/size of policy,payload,agent,invocation,independent implementation review and future one-attempt activation before populating store. Source validates supplied attestations; no file self-hash or runtime probe.",
+    "required_fields": {
+      "identity": "HYPERV-READINESS-001/r3/one",
+      "policy_sha256": "f25122df0d90d03a76c9d64d7df216f8b90de048ea954738ce062864308da0a4",
+      "payload_sha256": "165d01e64a931ae874ee4892aeda2cc7ac1343075a07b83846364f5c40e87670",
+      "agent_sha256": "a08c2045a52ea8b39e4e6ea8a357527f033f03c48033c13fd669fc6e531e9260",
+      "reviewed_agent_sha256": "SAME_EXACT_AGENT_SHA256_AFTER_08_IMPLEMENTATION_REVIEW",
+      "invocation_sha256": "SHA256_OF_THIS_NEW_INVOCATION_R4_FILE_FROM_CANDIDATE_AND_EXTERNAL_INTAKE",
+      "activation_sha256": "FUTURE_EXACT_PM_ONE_ATTEMPT_ACTIVATION_NOT_PREP_ACTIVATION",
+      "implementation_reviewed": true,
+      "pm_one_attempt_activated": true
+    },
+    "conditions": [
+      "Meaningful source-coupled pure regressions executed successfully for exact current source/tests/map/command with attributable results",
+      "08 independent closure of HYI08-001..007 and executable implementation verdict",
+      "PM separate exact one-attempt activation",
+      "Existing consumed reservation must never be cleared/retried"
+    ]
+  },
+  "production_schema": {
+    "schema_version": "fixed integer 3",
+    "task_id": "fixed HYPERV-READINESS-001",
+    "purpose": "fixed INFORMATION_ONLY",
+    "attempt_id": "fixed HYPERV-READINESS-001/r3/one",
+    "overall": [
+      "OBSERVED",
+      "NOT_ESTABLISHED",
+      "ERROR"
+    ],
+    "transport_status": [
+      "NOT_EXECUTABLE",
+      "COMMAND_EXIT_OBSERVED",
+      "STOP_UNCONFIRMED"
+    ],
+    "no_session": "boolean C observation; no-session keeps STOP_UNCONFIRMED",
+    "cancel_status": [
+      "NOT_REQUESTED",
+      "CANCEL_INPUT_SENT",
+      "CANCEL_INPUT_FAILED"
+    ],
+    "session_id": "positive safe integer or null",
+    "exit_code": "safe integer or null, explicit zero recognized",
+    "input_attempted": "boolean known controller dispatch state",
+    "input_response_ok": "boolean successful tool response, never cancel effectiveness",
+    "counts": "controller launch 0..1/input 0..1/poll 0; payload R1/R2/R3 0/1/null; intent does not establish native counts",
+    "reads": "fixed R1,R2,R3: execution NOT_RUN/START_OBSERVED/UNKNOWN; outcome OBSERVED/ERROR/UNKNOWN/NOT_RUN; selected scalar value object or null; scalar error ID/category/code or null; provenance E",
+    "timing": "nullable bounded decimal Int64 strings; elapsed permits zero. Controller true elapsed/overshoot and origin mapping UNKNOWN",
+    "events": "at most 64 bounded C/P/E records; omitted marks EVIDENCE_INCOMPLETE",
+    "transport_samples": "at most initial and input response; numeric metadata nullable and bounded chunk string; raw returned output or marked prefix retained",
+    "primary_error": "nullable first observed bounded selected error; ERROR precedence retained",
+    "domains": "fixed launcher/controller/runtime/loader/local_providers/kernel_com_rpc; handles/memory/peak null/status UNKNOWN",
+    "provider_stop": "fixed UNKNOWN",
+    "full_domain_stop": "fixed UNKNOWN",
+    "input_caused_exit": "fixed UNKNOWN",
+    "evidence": "RETURNED_RECORDS_COMPLETE or EVIDENCE_INCOMPLETE scoped only to returned declared records; upstream bytes UNKNOWN; final UTF8 JSON bytes and reserved aggregate included",
+    "unchanged_accepted_r3_schema": true
+  },
+  "pure_model_schema_note": "Pure serialize_evidence uses counts.C/P and visible injected events. This is fake evidence representation, not the executable JS production schema or live routing proof.",
+  "publication_budget": {
+    "evidence_bytes": 983040,
+    "metadata_reserve_in_evidence": 32768,
+    "combined_report_handoff_integrity_bytes": 65536,
+    "aggregate_utf8_bytes": 1048576,
+    "raw_sidefiles": false,
+    "source_or_test_code_is_not_execution_evidence": true
+  },
+  "tests": {
+    "command": ".venv/Scripts/python.exe -m pytest .orchestration/reports/PREP-HYPERV-READINESS-001-03/test_readiness_policy.py -q",
+    "status": "NOT_RUN_STATIC_CORRECTION_ONLY",
+    "retry_or_fallback": false,
+    "root_target": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/test_readiness_policy.py",
+    "case_map_path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/test-case-map-r4.json",
+    "execution_attribution": {
+      "executed_source_sha256": null,
+      "executed_candidate_sha256": null,
+      "collected": null,
+      "passed": null,
+      "failed": null,
+      "exit_code": null,
+      "raw_receipt": null,
+      "execution_time": null
+    },
+    "environment_note": "Single prior approved launcher diagnostic failed before Python and is consumed. No retry, fallback, import, collection, environment change or human rerun requested. Future verification requires separate supported authority."
+  },
+  "execution": {
+    "readiness_ps1": "NOT_RUN",
+    "agent_binding": "NOT_RUN",
+    "management_launch": 0,
+    "R1": 0,
+    "R2": 0,
+    "R3": 0,
+    "input": 0,
+    "poll": 0,
+    "grant": "UNCONSUMED",
+    "runtime_support": "UNVERIFIED",
+    "initial_host_facts": "COMPLETED_EXHAUSTED_NOT_REQUERIED",
+    "pure_tests": "NOT_RUN",
+    "independent_findings": "OPEN"
+  },
+  "candidate_id": "PREP-HYPERV-READINESS-001/03/r4-01",
+  "before_reference_pins": [
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/before/readiness.ps1.txt",
+      "sha256": "3dea0d9e74810df766f4e089773471d4b15225ba2a8c6f7dcb0bab0f84ff5ca4",
+      "bytes": 12034,
+      "source_path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/readiness.ps1",
+      "role": "HISTORICAL_ADMISSION_COUNTEREXAMPLE"
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/before/readiness_policy.py.txt",
+      "sha256": "3b849f0add477cb4dcb7156f943dfc38727ea2dcd845f99a8ba7b69759b518a8",
+      "bytes": 36307,
+      "source_path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/readiness_policy.py",
+      "role": "EXACT_PRE_EDIT_PRESERVATION"
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/before/payload_source_fake.py.txt",
+      "sha256": "a10e2e5d4fc48343e86146c54f691d24315e04a55190216a0f887eca9f6095e1",
+      "bytes": 10086,
+      "source_path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/payload_source_fake.py",
+      "role": "EXACT_PRE_EDIT_PRESERVATION"
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/before/test_readiness_policy.py.txt",
+      "sha256": "0cee1488acb9a50f8163c504e973a51d9ee99439c8b43a820a8bc2e59dab56bf",
+      "bytes": 44209,
+      "source_path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/test_readiness_policy.py",
+      "role": "EXACT_PRE_EDIT_PRESERVATION"
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/before/agent-binding.js.txt.txt",
+      "sha256": "4be8eb83f481f127538d429cd9c5873c775b5314719f1258c6067f62207c08de",
+      "bytes": 20347,
+      "source_path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/agent-binding.js.txt",
+      "role": "IMMUTABLE_REVIEWED_REFERENCE_FOR_FINITE_JS_GRAMMAR"
+    }
+  ],
+  "historical_invocation": {
+    "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/invocation.json",
+    "sha256": "472f820b590f5b24ab3903b3d3afad7d0c05c27cbc9c43fff95a8e892467520f",
+    "bytes": 10567,
+    "status": "BYTE_PRESERVED_PREDECESSOR_ONLY"
+  },
+  "fixed_future_arguments_unchanged": true
+}

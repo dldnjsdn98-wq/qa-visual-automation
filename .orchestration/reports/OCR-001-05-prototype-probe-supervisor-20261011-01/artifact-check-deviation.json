@@ -1,0 +1,13 @@
+{
+  "tool_chunk": "d8db3f",
+  "exit_code": 1,
+  "kind": "PowerShell ParserError",
+  "purpose": "Post-test evidence-manifest creation and formatted pin output",
+  "failing_command_tail": "foreach ($p in @('evidence-manifest.json','test-source-support-final.py','pytest-01.xml','attempt01.json')) { $item=Get-Item -LiteralPath \"$taskEvidence/$p\"; [pscustomobject]@{name=$p;bytes=$item.Length;sha256=(Get-FileHash -LiteralPath $item.FullName -Algorithm SHA256).Hash.ToLower()} } | ConvertTo-Json -Depth 4",
+  "diagnostic_excerpt": "An empty pipe element is not allowed.",
+  "effect": "Whole PowerShell command failed parsing before executing; manifest not created by this call. No test, process or native action attempted.",
+  "correction": "Wrap the foreach output in an array before piping. Preserve this failure record and include it in the actual named manifest.",
+  "permission_denial": false,
+  "test_rerun": false,
+  "alternate_runtime": false
+}

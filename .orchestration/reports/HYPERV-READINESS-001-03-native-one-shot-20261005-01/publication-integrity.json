@@ -1,0 +1,144 @@
+{
+  "schema": 1,
+  "status": "READY_FOR_REVIEW_THROUGH_PM_NOT_ACCEPTED",
+  "task": "HYPERV-READINESS-001/r3/one",
+  "requested_model": "gpt-6.1-sol",
+  "requested_reasoning": "medium",
+  "actual_model": "unverified",
+  "artifacts": [
+    {
+      "path": ".orchestration/reports/HYPERV-READINESS-001-03-native-one-shot-20261005-01/evidence.json",
+      "sha256": "44e28d3cd59d1cc628295c60550b23a2e18ab5fa9ab0119ecfe42a0ede4c6e88",
+      "bytes": 5414
+    },
+    {
+      "path": ".orchestration/reports/HYPERV-READINESS-001-03-native-one-shot-20261005-01.md",
+      "sha256": "03774c2ca9b9d52005f6edce94a60330e39602b1a78ffad33661c24a006c2ca5",
+      "bytes": 9717
+    },
+    {
+      "path": ".orchestration/handoffs/HYPERV-READINESS-001-03-native-one-shot-20261005-01.md",
+      "sha256": "64754b66f60eb592b63655ccfa59c797f6b1f03b74c92985723702046c6f4345",
+      "bytes": 6647
+    }
+  ],
+  "provenance": {
+    "activation": {
+      "sha256": "89af6a6c2d9fdd8b0230a7a57a199c7e1bb8b0e028a44971b1c7447353370ad3",
+      "bytes": 8440
+    },
+    "manifest": {
+      "sha256": "d62472d66bb1230d1936c5d733a0c8681b7923710f0cb7e2a52312c4b1e32e89",
+      "bytes": 14176
+    },
+    "named_inputs": 52,
+    "named_input_bytes": 932757,
+    "admission_total_bytes": 946933,
+    "no_link_named_checks": 65,
+    "policy_sha256": "f25122df0d90d03a76c9d64d7df216f8b90de048ea954738ce062864308da0a4",
+    "payload_sha256": "165d01e64a931ae874ee4892aeda2cc7ac1343075a07b83846364f5c40e87670",
+    "agent_sha256": "a08c2045a52ea8b39e4e6ea8a357527f033f03c48033c13fd669fc6e531e9260",
+    "invocation_sha256": "d8777d49ac381a6e29057df316faf4d9062a47682b7248231623feb8fa7096d6",
+    "implementation_review": "ACCEPTED/EXECUTABLE; 7 CLOSED; not native evidence acceptance",
+    "verification_receipts": [
+      {
+        "chunk": "2d7825",
+        "exit": 0
+      },
+      {
+        "chunk": "c43abb",
+        "exit": 0
+      },
+      {
+        "chunk": "4bc712",
+        "exit": 0
+      },
+      {
+        "chunk": "eabc73",
+        "exit": 0
+      },
+      {
+        "chunk": "a12abe",
+        "exit": 0
+      }
+    ]
+  },
+  "execution": {
+    "reservation_consumed": true,
+    "launch": 1,
+    "input": 0,
+    "poll": 0,
+    "initial_chunk": "55d1f4",
+    "exit": 1,
+    "result": "ERROR",
+    "termination": "COMMAND_EXIT_OBSERVED",
+    "R1": {
+      "count": 1,
+      "result": "OBSERVED",
+      "Name": "vmms",
+      "Status": "Running"
+    },
+    "R2": {
+      "count": null,
+      "execution": "UNKNOWN",
+      "result": "ERROR",
+      "reason": "UNRESOLVED_ENTRY_ATTRIBUTION",
+      "error_category": "PermissionDenied",
+      "error_id": "HRESULT 0x80041003,Microsoft.Management.Infrastructure.CimCmdlets.GetCimClassCommand",
+      "error_code": -2146233088
+    },
+    "R3": {
+      "count": 0,
+      "result": "NOT_RUN",
+      "reason": "INVOCATION_ERROR"
+    },
+    "cancel": "NOT_REQUESTED",
+    "timer": "DISARMED",
+    "retry": false
+  },
+  "evidence": {
+    "serialized_json_bytes": 5413,
+    "file_bytes": 5414,
+    "added_LF_bytes": 1,
+    "completeness": "EVIDENCE_INCOMPLETE",
+    "parser_errors": [
+      "INVALID_SCALAR_ROW",
+      "UNEXPECTED_RETURNED_ROW"
+    ],
+    "repair": false,
+    "raw_sidefiles": false,
+    "upstream_total_bytes": null,
+    "omitted_bytes": null
+  },
+  "qualification": {
+    "native_readiness": "UNKNOWN",
+    "guest_readiness": "UNKNOWN",
+    "provider_full_domain_stop": "UNKNOWN",
+    "resources": "UNKNOWN",
+    "controller_true_elapsed": "UNKNOWN",
+    "external_492_PASS": "Historical separate pure verification only",
+    "full_Q0": "NO_GO",
+    "AC12": "NOT_RUN",
+    "PROOF": "BLOCKED",
+    "Phase3": "IN_PROGRESS"
+  },
+  "accounting": {
+    "evidence_cap": 983040,
+    "pair_and_integrity_cap": 65536,
+    "total_cap": 1048576,
+    "integrity_file_bytes": 4296,
+    "pair_and_integrity_bytes": 20660,
+    "total_new_file_bytes": 26074,
+    "new_file_count": 4
+  },
+  "integrity_selfhash": "Supplied externally in PM delivery; excluded here to avoid hash cycles",
+  "next": "PM evidence intake and separate existing08 independent evidence review; no second native attempt",
+  "not_run": [
+    "pure pytest",
+    "project Python",
+    "additional native/service/CIM/VM/network probes",
+    "permission remediation",
+    "poll/input/cleanup",
+    "push/deploy"
+  ]
+}

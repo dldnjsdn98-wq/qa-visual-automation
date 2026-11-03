@@ -1,0 +1,75 @@
+{
+  "cutoffAt": "2026-10-31T14:10:24.012Z",
+  "reason": "Architecture user result received;awaiting cleared",
+  "before": [
+    {
+      "path": "docs/progress-tracker-11/tracker-input.json",
+      "stored": "docs/progress-tracker-11/history/approval-response-20261031-140946/tracker-input.json",
+      "bytes": 42769,
+      "sha256": "98fae77e8e4ee2ca9306182e2302741de07fea150684573102b9fa86d8cd7f3c"
+    },
+    {
+      "path": "docs/progress-tracker-11/tracker-template.html",
+      "stored": "docs/progress-tracker-11/history/approval-response-20261031-140946/tracker-template.html",
+      "bytes": 77964,
+      "sha256": "593bb911174a88e084bdd4e16d412d2e59aa6721713f9ecbd9e1ed9a71b5003a"
+    },
+    {
+      "path": "docs/progress-tracker-11/tracker-state.json",
+      "stored": "docs/progress-tracker-11/history/approval-response-20261031-140946/tracker-state.json",
+      "bytes": 43055,
+      "sha256": "a9751a9a6e23fb1a743e6a0b1bd9061b37dc9f31a6d34f01bd7b7d5f3777a2ea"
+    },
+    {
+      "path": "docs/progress-tracker-11/index.html",
+      "stored": "docs/progress-tracker-11/history/approval-response-20261031-140946/index.html",
+      "bytes": 112877,
+      "sha256": "e2d2b8d821c8410c95123c8729a66abe68ebcc0efcecefe42a1455d82ef5d1ac"
+    }
+  ],
+  "sources": [
+    {
+      "path": ".orchestration/EXECUTION_BOARD.json",
+      "stored": "docs/progress-tracker-11/history/approval-response-20261031-140946/EXECUTION_BOARD.json",
+      "bytes": 95088,
+      "sha256": "7f7193fe9f2162e3a166828be197fddac191e781a5ba16b6ee143361a722bac2"
+    },
+    {
+      "path": "AGENTS.md",
+      "stored": "docs/progress-tracker-11/history/approval-response-20261031-140946/AGENTS.md",
+      "bytes": 43462,
+      "sha256": "5afc4b237e5b57b0736bf7559db8dab0397e97db38099935cf8cfd78f13bd749"
+    }
+  ],
+  "response": {
+    "thread": "01a0d49d-f040-7e93-954c-25fcebdae0a8",
+    "message": "01a19247-b777-7173-bd14-32c2b205425e",
+    "kind": "ARCH_EVIDENCE_RETURNED",
+    "compiled": true,
+    "attempts": 1,
+    "queryReturned": true,
+    "querySucceeded": true,
+    "nativeMachine": 34404,
+    "processMachine": 0,
+    "is64BitOperatingSystem": true,
+    "equivalentAmd64PredicateObserved": true,
+    "elapsedMs": 134,
+    "withinObservationBudget": true,
+    "sourceInvoked": false,
+    "promptReturned": "PS C:\\WINDOWS\\system32> reported",
+    "acceptance": "PM/08 limited AMD64 predicate and interactive-return evidence only;not entire source compatibility/install success"
+  },
+  "draft": [
+    {
+      "path": "docs/progress-tracker-11/tracker-input.json",
+      "bytes": 43990,
+      "sha256": "48712a391d963c624a2543e797b856d821b0856d24b48a7a754ab762aa5ef023"
+    },
+    {
+      "path": "docs/progress-tracker-11/tracker-template.html",
+      "bytes": 77973,
+      "sha256": "fe10a7f1487c9a8455555211a847a8fbe1ad75edb06ffa78693bb39ae0217662"
+    }
+  ],
+  "validation": "validateInput/baseline14 bindingPASS;pending0;tests/browser/publishNOT_RUN"
+}

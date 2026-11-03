@@ -1,0 +1,325 @@
+{
+  "schema_version": 1,
+  "task": "BACKEND-OCR-001",
+  "status": "TWO_SEPARATE_STAGES_PREPARATION_ONLY_NO_EXECUTION_AUTHORITY",
+  "requested_model": "gpt-6.1-sol/high",
+  "actual_model": "unverified",
+  "root": "C:/Dev/qa-visual-automation",
+  "reuse": "PM adopted08 ACCEPTED_FOCUSED_SYNTHETIC_26PASS_ONLY finding0. Do not rerun26 or prior minimalTU. Source unchanged.",
+  "stage1": {
+    "status": "READY_FOR_EXACT_PACKET_REVIEW_NOT_ACTIVATED",
+    "purpose": "Actual accepted declaration-only CLI generation in fixed own declarations-1;no compiler/production data",
+    "command": "& 'C:/Dev/qa-visual-automation/.venv/Scripts/python.exe' -I -S -B 'C:/Dev/qa-visual-automation/desktop/bootstrap/build_bootstrap.py' --prepare-compile-only-declarations",
+    "cwd": "C:/Dev/qa-visual-automation",
+    "environment": {
+      "scope": "childonly;saveparent;noinheritedsecretvaluesincaptures",
+      "unset": [
+        "PYTHONHOME",
+        "PYTHONPATH",
+        "PYTHONSTARTUP",
+        "PYTHONOPTIMIZE",
+        "PYTHONINSPECT"
+      ],
+      "set": {
+        "PYTHONDONTWRITEBYTECODE": "1"
+      },
+      "isolation": "-I -S -B;not a qualified complete interpreter/OS import closure"
+    },
+    "pins_source": "stage1_pins below;11 known workspace pins,1370149bytes. Current exactsource/candidate checks allowed before dispatch;this preparation does not rehash installedinputs.",
+    "output": {
+      "directory": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/declarations-1",
+      "must_be_absent_including_dangling_or_partial": true,
+      "create_new": true,
+      "no_overwrite_cleanup_reuse": true,
+      "allowlist": [
+        {
+          "name": "qa_b_compile_contract.hpp",
+          "cap_bytes": 65536,
+          "actual_length": null,
+          "actual_sha256": null
+        },
+        {
+          "name": "diagnostic-receipt.json",
+          "cap_bytes": 32768,
+          "actual_length": null,
+          "actual_sha256": null
+        }
+      ],
+      "forbidden": "production generated/vendor;runtime/resources/policy/seed/hostidentity;EXE/DLL/OBJ/RC/RES;link/copy/hardlink promotion"
+    },
+    "capture": {
+      "directory": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/generation-execution-1",
+      "must_be_absent": true,
+      "owned_model": "Reuse prior5declared Budget/New-Json/Capture-Phase/Invoke-Owned/Wait-UncertainOwned from pinned83aca8... (no gate/main). Same onlyprojectcwd and secretfreeintent adaptations as acceptedfocusedpytest;no new persisted runner/framework.",
+      "child_wait_ms": 60000,
+      "common_capture_ms": 10000,
+      "stdout_stderr_acceptance_cap_each": 33554432,
+      "kill": false,
+      "cancel": false,
+      "unknown": "retain actual process/handle/streams/tasks in same caller,no further launch;observe only same references;no retry/reset even if laterresolved"
+    },
+    "evidence": [
+      "Exact argv/cwd/childenvdelta and actual outercaller exit0",
+      "Retained directchild identity/exit0+EOF/COPY/FLUSH/DISPOSE",
+      "Output contains exactly2allowlisted regular nonreparse newlycreated files;read actual bytes and hash,do not predict them",
+      "Receipt binds both exactsourcepins,header observed length/SHA,scope SYNTHETIC_DECLARATIONS_ONLY,extent1,definitions0,production_inputsfalse,qualificationNOT_ESTABLISHED",
+      "Header actual content has extern-only25symbol contract/sharedstructs/exactmacroguard;no initializers/root/cert/permissiondata",
+      "Post11pins unchanged,policy/history preserved;actualheader/receipt pins submitted to08 resultreview"
+    ],
+    "read_accounting": {
+      "workspace_pre_post_hash_passes": 2,
+      "workspace_hash_bytes": 2740298,
+      "emitter_candidate_plus_two_source_reads": 612862,
+      "capture_model_ast_read": 37133,
+      "plan_self_separate_cap": 1048576,
+      "plan_self_pre_post_hash_upper": 2097152,
+      "output_two_reads_upper": 196608,
+      "total_listed_upper_excluding_python_os_loader_and_capture": 5684053,
+      "notes": "2*1370149+612862+37133+2*1048576+2*98304=5684053. Header/receipt <=98304 newoutputbytes. Capture writes each accepted<=32MiB,actual streamed bytes/disk writes not hardcapped;Python/stdlib/OSimplicitIOnotclaimedbounded."
+    },
+    "after": "Stop after sufficient success;PM intake+08 actual generationreview must supply exactreal header/receipt/generation-result pins beforestage2 can be finalized."
+  },
+  "stage2": {
+    "status": "FUTURE_INPUTS_UNPINNED_NOT_EXECUTABLE_NOT_AUTHORIZED",
+    "purpose": "One direct cl.exe /c,ordinary AMD64 COFF diagnostic object only,not production B compile or runnablehost",
+    "gates": [
+      "Stage1 actualheader+receipt+realcallerexit0 independent08 accepted;exactsha/length notyetavailable",
+      "PM checks existingactual user/coordinator installationcompletion and knownownedexit evidence;installation/reboot/globalquiescence remainUNKNOWN unless exactnew evidence supplies them. Do not ask again for an alreadyrecordedcompletion or inferidle=exit.",
+      "After that confirmation,a separatelyauthorized bounded preflight only on exacthistorical cl+selected compilerDLL/header paths below;fresh exactpath/read-only size/hash/stability comparisons required beforecl. Do not assume historical snapshot currentlymatches. Anydrift/denied/incomplete/conflict stops without broadcensus/registry/vswhere/install/libraryquery/fallback.",
+      "Freeze actually generated pins plus exactcurrentboundedinput evidence and stage2 exactcommand for08 review thenPM dispatch;newpurpose isnot an automaticgrant."
+    ],
+    "smallest_prerequisite_observation": {
+      "cl_path": "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/cl.exe",
+      "historical_length": 893288,
+      "historical_sha256": "b0a1818ebae6da7f18230a84e76ce839212584ac4c2ab55b97a0d5268085da57",
+      "historical_file_version": "19.51.36260.0",
+      "historical_product_version": "14.51.36260.0",
+      "method": "ExactlocalPath nonreparse/regular bounded readonlyopen+length/hash and FileVersionInfo(cl only),then same transaction selected fixed compilerDLL/header snapshot comparisons;no execute-for-version,no installedinstance/registry/host/installer census",
+      "admission": "Samebytes orSTOP. A changed installationneeds exactnewinputdisposition,not autorepin/samecommandretry. This is limited inputadmission,not installation completeness/ABI/vendor qualification."
+    },
+    "historical_input_snapshot": {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/compile-link-14-51-extra-one-exception-1/preflight.json",
+      "length": 774708,
+      "sha256": "da9c52303adaaa003046dc53c7faea68ca737c4aa51e4e49f97e3211f4aaa7f2",
+      "meaning": "HISTORICAL_BYTES_ONLY;currentstateUNKNOWN",
+      "selection": {
+        "compiler_root": "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64",
+        "compiler_predicate": "Recorded files strictly below compiler_root whose extension case-insensitively .dll,plus exact cl.exe only;52 files/85807296bytes. Do not admit/read/start otherEXEs(including link/lib/dumpbin/cvtres).",
+        "header_roots": [
+          "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/include",
+          "C:/Program Files (x86)/Windows Kits/10/Include/10.0.26100.0/ucrt",
+          "C:/Program Files (x86)/Windows Kits/10/Include/10.0.26100.0/shared",
+          "C:/Program Files (x86)/Windows Kits/10/Include/10.0.26100.0/um"
+        ],
+        "header_predicate": "All exact recorded files strictly below these4roots;2914files/157135879bytes",
+        "cpython_header_root": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/compile-link-14-51-extra-one-exception-1/build/include",
+        "cpython_predicate": "All214 recorded files strictlybelow thisexactown historicalbuild/include root;1287556bytes;no importlibrary or UCRT.lib read/staging",
+        "selected_files": 3180,
+        "selected_bytes": 244230731,
+        "tree_name_check": "Bounded enumeration only of fixed selected namespaces,compare exact selectedDLL/header names to historical set;unexpectedselectedname/subdirectory/reparse/missing/alias ->STOP. NonselectedEXEs not started/read. ObservationnotatomicdirectorysealorproofofruntimeDLL/OSclosure."
+      }
+    },
+    "generated_inputs": [
+      {
+        "path": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/declarations-1/qa_b_compile_contract.hpp",
+        "actual_length": null,
+        "actual_sha256": null,
+        "cap": 65536
+      },
+      {
+        "path": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/declarations-1/diagnostic-receipt.json",
+        "actual_length": null,
+        "actual_sha256": null,
+        "cap": 32768
+      },
+      {
+        "path": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/generation-result.json",
+        "actual_length": null,
+        "actual_sha256": null,
+        "cap": 32768,
+        "meaning": "Expected final actualstage1submission;filename proposalonly,not present/approved"
+      }
+    ],
+    "argv": [
+      "/nologo",
+      "/c",
+      "/O2",
+      "/MT",
+      "/EHsc",
+      "/std:c++17",
+      "/W4",
+      "/Z7",
+      "/GL-",
+      "/Brepro",
+      "/showIncludes",
+      "/DQA_B_COMPILE_ONLY=1",
+      "/FoC:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/object-compile-1/b-host-compile-only.obj",
+      "/IC:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/declarations-1",
+      "/IC:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/compile-link-14-51-extra-one-exception-1/build/include",
+      "/IC:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/include",
+      "/IC:/Program Files (x86)/Windows Kits/10/Include/10.0.26100.0/ucrt",
+      "/IC:/Program Files (x86)/Windows Kits/10/Include/10.0.26100.0/shared",
+      "/IC:/Program Files (x86)/Windows Kits/10/Include/10.0.26100.0/um",
+      "C:/Dev/qa-visual-automation/desktop/bootstrap/b_host_win.cc"
+    ],
+    "command": "& 'C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/cl.exe' '/nologo' '/c' '/O2' '/MT' '/EHsc' '/std:c++17' '/W4' '/Z7' '/GL-' '/Brepro' '/showIncludes' '/DQA_B_COMPILE_ONLY=1' '/FoC:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/object-compile-1/b-host-compile-only.obj' '/IC:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/declarations-1' '/IC:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/compile-link-14-51-extra-one-exception-1/build/include' '/IC:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/include' '/IC:/Program Files (x86)/Windows Kits/10/Include/10.0.26100.0/ucrt' '/IC:/Program Files (x86)/Windows Kits/10/Include/10.0.26100.0/shared' '/IC:/Program Files (x86)/Windows Kits/10/Include/10.0.26100.0/um' 'C:/Dev/qa-visual-automation/desktop/bootstrap/b_host_win.cc'",
+    "cwd": "C:/Dev/qa-visual-automation",
+    "child_environment": {
+      "replace_entire_environment": true,
+      "only": {
+        "SystemRoot": "C:\\WINDOWS",
+        "WINDIR": "C:\\WINDOWS",
+        "PATH": "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\bin\\Hostx64\\x64;C:\\WINDOWS\\System32",
+        "TEMP": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-compile-only-20261101-01\\object-compile-1\\temp",
+        "TMP": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-compile-only-20261101-01\\object-compile-1\\temp",
+        "VSLANG": "1033",
+        "INCLUDE": "",
+        "LIB": "",
+        "LIBPATH": ""
+      },
+      "absence_by_allowlist": [
+        "CL",
+        "_CL_",
+        "LINK",
+        "_LINK_",
+        "CFLAGS",
+        "CXXFLAGS",
+        "LDFLAGS",
+        "VCINSTALLDIR",
+        "VCToolsInstallDir",
+        "WindowsSdkDir",
+        "WindowsSDKVersion",
+        "VSINSTALLDIR"
+      ],
+      "no_vcvars_or_shell_fallback": true,
+      "all_include_paths": "fixed explicit /I argv only;production generated path absent"
+    },
+    "output": {
+      "directory": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/object-compile-1",
+      "must_be_new": true,
+      "object": "b-host-compile-only.obj",
+      "cap_each_object_stdout_stderr": 33554432,
+      "other_allowed": "own newtemp for compiler temporary work plus exactintent/process/rawstdout/rawstderr/terminal/preflight/COFF/result/stop evidence;preserve partial/unexpectedoutput andstop,no cleanup",
+      "forbidden": "EXE DLL RES RC productionheader manifest bootstrapZIP PDB signing seed addon promotion;no /link /LD /Fe /GL+/LTCG"
+    },
+    "read_observation_bounds": {
+      "soft_total_work_ms": 300000,
+      "direct_cl_wait_ms": 60000,
+      "common_capture_ms": 10000,
+      "kill": false,
+      "per_input_file_cap": 33554432,
+      "generated_header_cap": 65536,
+      "generated_receipt_cap": 32768,
+      "generation_result_cap": 32768,
+      "per_tree_file_count": 10000,
+      "per_tree_directory_count": 1024,
+      "per_directory_entries": 4096,
+      "per_tree_byte_cap": 1073741824,
+      "cap_rule": "Each fixed tree separate1GiB cap,not global;actual recorded selected244230731B. No UCRT43370172library exception needed/read. capsacceptance,not hardOSreadtime/disklimits.",
+      "input_hash_passes": 7,
+      "input_hash_formula": "initial1 +prelaunch held/name2 +postchild held/name2 +postCOFF held/name2;reuse sameopenedinputs andexactname checks,hold through same ownedchild+capture. No repeated freshgrant afterfailure.",
+      "known_input_bytes_including_11_stage1_controls_and_preflight": 246375588,
+      "unknown_generated_control_upper_bytes": 131072,
+      "plan_self_separate_upper_bytes": 1048576,
+      "known_plus_unknown_input_hash_upper_bytes": 1725546620,
+      "plan_self_hash_upper_bytes": 7340032,
+      "object_hash_upper_bytes": 100663296,
+      "object_static_read_upper_bytes": 33554432,
+      "formula_scope": "Bounded selected synchronous hash/static reads only;implicitcompiler/OSloaderreads,actualcapture/diskwrites andnativeelapsedtime arenot hardbounded. No completecompilerdependency/runtimequalification claim."
+    },
+    "coff_check": {
+      "tool": "Inline boundedread-only bytes from heldnewOBJ afterchildexit+capturecomplete;no dumpbin/link/LoadLibrary",
+      "scope": "ORDINARY_COFF_AMD64_IDENTIFICATION_AND_DIAGNOSTIC_DIRECTIVE_ONLY_NOT_FULL_VALIDATION",
+      "file_cap": 33554432,
+      "header_bytes": 20,
+      "machine": 34404,
+      "optional_header_size": 0,
+      "section_count_min": 1,
+      "section_count_max": 4096,
+      "section_table": "20+40*section_count <=actualfilelength;all reads/rangescheckedbeforeuse",
+      "reject": [
+        "MZ/PE image",
+        "anonymous/BigObj header",
+        "executable or DLL characteristics",
+        "missing/malformed/outofboundssectiontable"
+      ],
+      "directive": "Locate bounded .drectve section byitsCOFFsectionheader;validate rawrange withinfile,ASCIIcase-insensitivecontains /include:qa_b_compile_only_unresolved_link_sentinel. Not a linkattempt or proof linkerrefusal.",
+      "not_claimed": [
+        "completeCOFFrelocation/symbol/debugvalidity",
+        "undefinedsymbolenforcement",
+        "actualproductionheader/cardinality/constexprbehavior",
+        "resourcecompile/fulllink/fullhost/runtime/native/product"
+      ]
+    },
+    "process_model": "Reuse accepted same Processobject/SafeHandle/COPY-FLUSH-DISPOSE/no-kill/no-overlap model. One directlyowned cl driver;globaldescendantquiescencenotobserved. AnyUNKNOWN retains same caller/references;no newstep/kill/retry.",
+    "test5": "No planvalidator/driver-framework exists or is added. Fixed exactargv/manual packet review is sufficient for this preparation;do not invent a validator solely to create tests. Reconsider only if actualargument/COFF implementation changes need focusedtest coverage."
+  },
+  "policy_preserved": "ProductionUNCONFIGURED/providerUNKNOWN/namespaceHOLD,installation/reboot/globalUNKNOWN and native2of2+extra1 exhausted unchanged",
+  "actual_operations": {
+    "source_changes": 0,
+    "tests": 0,
+    "emitter_writer": 0,
+    "compiler": 0,
+    "SDK_host_library_queries": 0,
+    "link_rc_images": 0,
+    "install_DB_key_account_ACL_delete_push_deploy": 0
+  },
+  "next_owner": "08 exactstage1packet review ->PM separateactualstage1activation ->actualgenerationreview ->pin/finalizestage2boundedinputpacket ->08/PM separateactivation. No actualstage enabled bythisJSON.",
+  "stage1_pins": [
+    {
+      "path": "desktop/bootstrap/b_host_win.cc",
+      "length": 120056,
+      "sha256": "0035562eeb8b1525109f87cce348603eb12ad1c092d838775304aa088447e86b"
+    },
+    {
+      "path": "desktop/bootstrap/build_bootstrap.py",
+      "length": 71453,
+      "sha256": "5c41dc4ab84929e94ac6e72370959df7ac2277bdb30cf703e8c828fad950a870"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/candidate-verification-lock.json",
+      "length": 421353,
+      "sha256": "c432f191dd4455cab8f9c120e4c57824e683274dd511f3ffc5ded4edd4bdc98a"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/source-binding.json",
+      "length": 8292,
+      "sha256": "4ae7bfb5e9d770e55316932c6c11a0f76d4cc01da5ab99ad66c4e95995fc6e21"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/focused-pytest-result.json",
+      "length": 5155,
+      "sha256": "753c66cb2f57edd9d0b30b299f0540fbc54d7a008c226e1882fd1ffb9ffe24bc"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-supply-binding-20261031-01/candidate-verification-lock.json",
+      "length": 421355,
+      "sha256": "312a94fef93bb2be2b6fe9f34e40782fd863ce6437faad4eaf515458f59a691b"
+    },
+    {
+      "path": "desktop/bootstrap/trust-policy.json",
+      "length": 457,
+      "sha256": "511f76c8b7b3dbe605791589e0c1662f6724c3b4df421479778d0fb1fd2b1bdf"
+    },
+    {
+      "path": "desktop/bootstrap/verification-lock.json",
+      "length": 10152,
+      "sha256": "73021aaa1dbed8a68ea1c4836965bb7abcdfd3236e666e72bf77fff8e42f4e4d"
+    },
+    {
+      "path": ".venv/Scripts/python.exe",
+      "length": 274424,
+      "sha256": "0b471133e110cfb53a061cad528ce8e517d7b9ac41a0a396c39ad795a487fc14"
+    },
+    {
+      "path": ".venv/pyvenv.cfg",
+      "length": 319,
+      "sha256": "105b80924da90a9db4628d1ee6a6e7cf3518243aca2c39d2301db9aa6a93d1ca"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/minimal-abi-extra-one-candidate.ps1",
+      "length": 37133,
+      "sha256": "83aca8f181741470cc393a32e5a9a56b49ab2d889d699b99ef7b437606cd2d57"
+    }
+  ]
+}

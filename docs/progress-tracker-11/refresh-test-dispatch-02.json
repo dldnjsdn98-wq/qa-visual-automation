@@ -1,0 +1,45 @@
+{
+  "purpose": "Same new approval/refresh focused cycle",
+  "attempt": 2,
+  "maximum": 2,
+  "command": "node docs/progress-tracker-11/verify-refresh.cjs",
+  "cwd": "C:/Dev/qa-visual-automation",
+  "environment": "Existing Node v24.19.0; built-ins; pure model + DOM/storage doubles",
+  "sourceInputs": [
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\index.html",
+      "bytes": 57914,
+      "sha256": "1284adf3c0790d0bd5758d42c734cb5e2afb81e175fd18238e0018e07eb7ec48"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\tracker-state.json",
+      "bytes": 2664,
+      "sha256": "f2ef9ad8e5a9d0006b6a47b6eef08b806b6c41687c24be820886310e74cdfa9e"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\tracker-state.schema.json",
+      "bytes": 8459,
+      "sha256": "7712b41935ee00c21b1de79ff0fc80747ec3935542f1434b5a213fd50b1122b0"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\tracker-model.cjs",
+      "bytes": 8933,
+      "sha256": "6d614348b351f3dfc820a5fab80dcca925b9bbf5c418d0460484ee40bebd7883"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\publish-tracker.cjs",
+      "bytes": 2484,
+      "sha256": "e740d5e168028e8ebfa97295e642dbe2750b4738adf8b4ebdb5978cc8fb139d0"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\verify-refresh.cjs",
+      "bytes": 13390,
+      "sha256": "2de5d9d48e01dd447a3065337174d8cdde737478ce2e2cd87763d02d7c29c6cf"
+    }
+  ],
+  "change": "Test fixture correction only: 119m after new publication is NOT_DUE; verify duplicate-completed at121m. Production HTML/state/model unchanged.",
+  "previous": "verification-refresh-attempt-01.json:8PASS1FAIL exit1 preserved",
+  "ownership": "One tool-owned Node; no subprocess/browser/preview",
+  "termination": "Terminal result required, no further executions this cycle",
+  "recordedUtc": "2026-10-30T00:06:52.3838609Z"
+}

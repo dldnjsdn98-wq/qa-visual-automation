@@ -1,0 +1,6 @@
+--- test-before.py.txt
++++ ../PREP-HYPERV-READINESS-001-03/test_readiness_policy.py
+@@ -605,1 +605,1 @@
+-@pytest.mark.parametrize("raw", ["x"*(950_272+1), "\""*500_000, "\\"*500_000, "\x00"*160_000, "한"*160_000, "\U0001f600"*80_000, "\ud800"*160_000])
++@pytest.mark.parametrize("raw", ["x"*(950_272+1), "\""*500_000, "\\"*500_000, "\x00"*160_000, "한"*160_000, "\U0001f600"*80_000, "\ud800"*160_000], ids=["ascii-envelope-plus-one", "quotes-500k", "backslash-500k", "nul-160k", "korean-160k", "emoji-80k", "surrogate-160k"])
+

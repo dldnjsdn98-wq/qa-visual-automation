@@ -1,0 +1,48 @@
+{
+  "revision": "prototype-probe-receipt-adapter-20261012-01",
+  "purpose": "NEW_SOURCE_FAKE_PROBE_ADAPTER",
+  "attempt": 1,
+  "maximum": 2,
+  "root": "C:/Dev/qa-visual-automation",
+  "runner": "C:/Dev/qa-visual-automation/.venv/Scripts/python.exe",
+  "arguments": [
+    "-B",
+    "-m",
+    "pytest",
+    "-q",
+    "-rs",
+    "-p",
+    "no:cacheprovider",
+    "--noconftest",
+    "tests/ocr/test_preparation_probe_adapter.py",
+    "--junitxml=.orchestration/reports/OCR-001-05-prototype-probe-receipt-adapter-20261012-01/pytest-01.xml"
+  ],
+  "environment": {
+    "PYTEST_PLUGINS": "",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "PYTEST_DISABLE_PLUGIN_AUTOLOAD": "1",
+    "PYTEST_ADDOPTS": ""
+  },
+  "started_utc": "2026-10-12T14:09:09.4789357Z",
+  "ended_utc": "2026-10-12T14:09:12.5358999Z",
+  "runner_pid": 14748,
+  "started": true,
+  "completion": "EXIT_OBSERVED",
+  "exit_code": 0,
+  "error": null,
+  "real_probe_processes": 0,
+  "real_job_api_calls": 0,
+  "inputs": [
+    {
+      "path": "worker/ocr/preparation_probe_adapter.py",
+      "bytes": 26202,
+      "sha256": "1edf51b8c3904d345bb8de3b70cbaaed3a72e2a92f1d1f2a703682264f8fa0a2"
+    },
+    {
+      "path": "tests/ocr/test_preparation_probe_adapter.py",
+      "bytes": 64158,
+      "sha256": "415d9f886c73928e0f53b0e480eba678db2405bc1e6c674cff50922842276211"
+    }
+  ],
+  "owned_runner_handle_obtained": true
+}

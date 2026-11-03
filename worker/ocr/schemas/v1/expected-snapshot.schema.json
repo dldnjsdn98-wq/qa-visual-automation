@@ -17,6 +17,6 @@
     "items": {"type": "array", "maxItems": 1000, "items": {"$ref": "#/$defs/item"}}
   },
   "$defs": {
-    "item": {"type": "object", "additionalProperties": false, "required": ["position", "string_key_id", "string_id", "entry_id", "expected_text", "translation_status"], "properties": {"position": {"type": "integer", "minimum": 0, "maximum": 999}, "string_key_id": {"type": "string", "minLength": 1}, "string_id": {"type": "string", "minLength": 1}, "entry_id": {"type": ["string", "null"]}, "expected_text": {"type": ["string", "null"], "maxLength": 10000}, "translation_status": {"type": "string", "enum": ["present", "missing"]}}}
+    "item": {"type": "object", "additionalProperties": false, "required": ["position", "string_key_id", "string_id", "entry_id", "expected_text", "translation_status"], "properties": {"position": {"type": "integer", "minimum": 0}, "string_key_id": {"type": "string", "minLength": 1}, "string_id": {"type": "string", "minLength": 1}, "entry_id": {"type": ["string", "null"]}, "expected_text": {"type": ["string", "null"], "maxLength": 10000}, "translation_status": {"type": "string", "enum": ["present", "missing"]}}}
   }
 }

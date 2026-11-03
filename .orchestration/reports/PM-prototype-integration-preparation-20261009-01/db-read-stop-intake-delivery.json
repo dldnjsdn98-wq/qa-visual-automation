@@ -1,0 +1,26 @@
+{
+  "status": "DELIVERED",
+  "recipientThread": "01a0d49d-f040-7e93-954c-25fcebdae0a8",
+  "scope": "DB guard-stop intake result and one consolidated facts/additional-one confirmation",
+  "toolResult": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"threadId\":\"01a0d49d-f040-7e93-954c-25fcebdae0a8\"}"
+      }
+    ],
+    "isError": false
+  },
+  "recipientExecution": "UNVERIFIED",
+  "userAnswer": "PENDING",
+  "retryActivated": false,
+  "sharedSync": {
+    "status": "PASS",
+    "records_equal": true,
+    "task_count": 66,
+    "old_accepted_evidence_preserved": true
+  },
+  "PMRequestedModel": "gpt-6-astra",
+  "PMRequestedReasoning": "medium",
+  "PMActualModel": "unverified"
+}

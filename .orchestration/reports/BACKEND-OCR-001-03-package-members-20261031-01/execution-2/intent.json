@@ -1,0 +1,38 @@
+{
+  "task": "BACKEND-OCR-001",
+  "scope": "Pure package-member intake and mapping only",
+  "authority": "PM existing package-members delegation 2026-10-31",
+  "plan_sha256": "2d40c4348e3cb2d702384414507e52953e7da2975f20a4fca3b77b1256b932aa",
+  "attempt": 2,
+  "cycle_maximum": 2,
+  "automatic_retry": false,
+  "executable": "C:\\Dev\\qa-visual-automation\\.venv\\Scripts\\python.exe",
+  "arguments": [
+    "-B",
+    "-m",
+    "pytest",
+    "-q",
+    "-p",
+    "no:cacheprovider",
+    "--noconftest",
+    "tests/backend/test_desktop_builder_binding.py",
+    "--tb=short"
+  ],
+  "cwd": "C:\\Dev\\qa-visual-automation",
+  "environment": {
+    "PYTHONNOUSERSITE": "1",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "PYTHONPYCACHEPREFIX": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-package-members-20261031-01\\unused-pycache",
+    "PYTEST_DISABLE_PLUGIN_AUTOLOAD": "1",
+    "PYTEST_ADDOPTS": "",
+    "PYTEST_PLUGINS": "",
+    "PYTHONHOME": null,
+    "PYTHONOPTIMIZE": null,
+    "PYTHONINSPECT": null,
+    "PYTHONPATH": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01\\crypto-target;C:\\Dev\\qa-visual-automation",
+    "TMP": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-package-members-20261031-01\\execution-2\\tmp",
+    "TEMP": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-package-members-20261031-01\\execution-2\\tmp"
+  },
+  "wrapper_pid": 62748,
+  "started_utc": "2026-10-31T05:27:23.4554296+00:00"
+}

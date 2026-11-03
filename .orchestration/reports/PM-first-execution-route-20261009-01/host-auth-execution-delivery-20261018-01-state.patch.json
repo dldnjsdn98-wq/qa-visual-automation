@@ -1,0 +1,40 @@
+{
+  "operations": [
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "isolated_db_config",
+        "host_auth",
+        "activation",
+        "delivery"
+      ],
+      "expected": "NOT_YET_SENT",
+      "value": "SEND_SUCCEEDED"
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "isolated_db_config",
+        "host_auth",
+        "activation",
+        "owner_turn"
+      ],
+      "expected": null,
+      "value": "01a14d9d-cee3-7a53-8b92-4e06b8013498"
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "isolated_db_config",
+        "host_auth",
+        "activation",
+        "owner_status"
+      ],
+      "expected": null,
+      "value": "inProgress_RUNTIME_RESULT_PENDING"
+    }
+  ]
+}

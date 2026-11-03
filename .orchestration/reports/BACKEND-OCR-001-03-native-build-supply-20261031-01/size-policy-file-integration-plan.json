@@ -1,0 +1,204 @@
+{
+  "schema_version": 1,
+  "task": "BACKEND-OCR-001",
+  "purpose": "SMALL_OWN_WORKSPACE_FRESH_OPEN_HASH_CACHE_STABILITY",
+  "status": "PREPARATION_ONLY_PENDING08_RISK_DELTA_REVIEW_THEN_PM_EXACT_ACTIVATION",
+  "requested_model": "gpt-6.1-sol/high",
+  "actual_model": "unverified",
+  "maximum_invocations": 1,
+  "original_native_cycle": "2_OF_2_EXHAUSTED_NO_ATTEMPT3",
+  "prior_pure27": "COMPLETED_AND_GRANT_CONSUMED_NOT_RERUN",
+  "pins": [
+    {
+      "name": "run-size-policy-file-integration.ps1",
+      "length": 15448,
+      "sha256": "c2d79622328c17311e46593c1ddc82096cb91f3a9c2b562298538ff552c9d49c"
+    },
+    {
+      "name": "minimal-abi-size-policy-source.ps1",
+      "length": 29396,
+      "sha256": "4a06bfec5c6de451df8eaef234a07ef3e1246829f68c0fbc280576b5ba9e36e6"
+    }
+  ],
+  "frozen_reference_pins": [
+    {
+      "name": "minimal-abi-size-policy-cases.ps1",
+      "length": 7880,
+      "sha256": "d4f0f6f4e45f666c2dcb8047644c2b358fc5a0834a7bd40f9bf8d4a2665cdc5e"
+    },
+    {
+      "name": "minimal-abi-size-policy-preparation.json",
+      "length": 17834,
+      "sha256": "2a26445bc80e110d8b1ace4e5ea3116d21e27c1cf6cbb7cf6bdf8b8cac29c840"
+    }
+  ],
+  "allowed_source_functions": [
+    "Budget",
+    "Safe-Path",
+    "Digest",
+    "Resolve-FileSizePolicy",
+    "Assert-HeldFilePolicy",
+    "Hold-File",
+    "Confirm-Stability"
+  ],
+  "purpose_difference": "Former27cases used only synthetic metadata/cache and did not admit fresh target File.Open/Digest/initial Add/held-name stability. This entry admits only new tiny owned workspace fixtures through those missing functions;no prior main/case/release constructor/build invocation.",
+  "definition_loading": "Exactly seven unique pinned FunctionDefinitionAst.Extent.Text;source top-level/unconditionalguard never evaluated or modified;qaReleaseLibraries empty;all requests GENERAL only.",
+  "input_fixture_vectors": [
+    {
+      "name": "abc.bin",
+      "initial_ascii": "abc",
+      "initial_length": 3,
+      "expected_sha256": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "first_request_cap": 8,
+      "cached_request_cap": 4
+    },
+    {
+      "name": "nist56.bin",
+      "initial_ascii": "abcdbcdecdefdefgefghfghighijhijkijkljklmklmnlmnomnopnopq",
+      "initial_length": 56,
+      "expected_sha256": "248d6a61d20638b8e5c026930c3e6039a33ce45964ff2167f6ecedd419db06c1",
+      "request_cap": 64
+    }
+  ],
+  "known_answer_provenance": "Fixed published SHA-256 known-answer values for abc and the56-byte NIST test vector;expected values are literals,not recomputed with the implementation under test.",
+  "input_bounds": {
+    "unique_total_including_plan_two_control_pins_and_max_live_fixtures": 65536,
+    "calculation": "UTF8planBytes + declared exact two pins +60 <=65536 before remaining control reads/fixture creation",
+    "control_file_each_max": 32768,
+    "initial_fixture_bytes": 59,
+    "max_live_fixture_bytes": 60,
+    "total_known_fixture_bytes_written": 66,
+    "fixture_file_each_max": 56,
+    "initial_input_and_all_mutation_payloads_under_64KiB": true,
+    "size_policy_expansion": 0,
+    "repeated_hash_reads": "Not a claim total executionIO<=64KiB;fixed rereads and outputs are separate"
+  },
+  "paths": {
+    "directory": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/size-policy-file-integration-1",
+    "files": [
+      "abc.bin",
+      "nist56.bin",
+      "result.json"
+    ],
+    "existing_directory_or_file": "Stop before creation;preserve all;empty/partial folder consumes any future one-shot grant,no retry/reset/deletion",
+    "creation": "Only this exact known-new workspace directory and CreateNew fixtures/result. Directory absence rechecked;single writer required;Directory.CreateDirectory is not a hostile namespace atomic-create guarantee."
+  },
+  "case_names": [
+    "fresh-open-digest-two-known-vectors",
+    "actual-cache-single-registration-same-stream-hash",
+    "actual-held-and-named-stability",
+    "original-read-handles-normal-release",
+    "reacquired-same-length-hash-drift",
+    "reacquired-length-drift"
+  ],
+  "case_mechanics": {
+    "positive": "Fresh Hold-File -> actual File.Open Read/FileShare.Read -> exact Digest(Stream) -> unique row Add. Compare independent knownSHA/length. Real cache returns same row+FileStream/hash withCount2/no duplicate. Confirm-Stability performs held+exactname reads for both unchanged fixtures.",
+    "normal_release": "Dispose returned original read FileStreams,once each,captured SafeFileHandle.IsClosed and CanRead/CanWrite false before any fixture rewrite.",
+    "hash_drift": "After original holders closed,write OWN abc file via Open/Write/FileShare.None with abd,flush+close writer,reacquire new Read/FileShare.Read handle,retain original abc length/digest metadata,require HELD_FILE_DRIFT.",
+    "length_drift": "Close reacquired prior handle;write OWN same file with abcd,flush+close,reacquire Read/FileShare.Read retaining original length3;Confirm-Stability requires HELD_FILE_DRIFT at held Length4 !=3 before Digest.",
+    "no_coverage_inflation": "Both negative cases intentionally span a custodygap. They do not prove continuous-held tamper detection,file identity continuity,NAMED_FILE_DRIFT,rename/replacement/adversarial namespace or security qualification.",
+    "unsafe_mutation": "No live writer while read holder active,no deletion/replacement/ACL/share weakening. Continuous-held or named mutation remains NOT_TESTED rather than forced."
+  },
+  "io_boundary": {
+    "target_get_item": "Entry wrapper admits only exact2fixture paths and their known workspace ancestors;calls fullyqualified Get-Item only there. Others fail before source target Open.",
+    "control_reads": "Only exact plan/entry/acceptedsource names in same report folder;source/cases references are not behavior retests.",
+    "release_sdk_role": "Release-LibraryRoles/Local-ToolRoot constructor not loaded;release-policy array empty,GENERAL only. No SDK/VS/System32/lib query,registry or toolchain preflight.",
+    "forbidden": "No compiler/link/PE/productbuilder/staging/image or other process start/native qualification;no install/delete/security/remote mutation.",
+    "namespace_limit": "Read-share held handles and per-path no-reparse checks,not atomic directory namespace seal/OSqualification.",
+    "entry_file_operations": "Pure exactpath+Mode/Access/Share tuple allowlist BEFORE path I/O:control3+fixtures Read/Open/Read;fixtures CreateNew/Write/None;OWNabconly Open/Write/None;resultonly CreateNew/Write/Read"
+  },
+  "owner_lifetime": {
+    "known": "Retain every returned or entry-opened FileStream before capturing SafeFileHandle;cached aliases not registered twice. Dispose stream once,observe captured handle closure;never dispose captured SafeHandle independently.",
+    "exception_registered_row": "Recover any available qaLocks row not yet tracked for cleanup;retain references. This does not attest invisible internal temporary stream cleanup.",
+    "source_internal_limit": "Exact Hold-File may throw before return or Confirm-Stability may fail in internal named stream. Source catch/finally attempts Dispose;external owner cannot root or attest an unreturned internal ref. Dispose may mask prior error. Preserve OBSERVED error only,mark source-operation-unconfirmed,do not claim cleanup or invent original cause.",
+    "unknown": "Keep same actual caller and available references in30s observation loop;observe known closure without repeating Dispose/test/open. No automatic kill/cancel/close/new invocation. Source-internal uncertainty cannot be cleared by known-handle closure;PM disposition needed.",
+    "external_shutdown": "Destroys reference/lock retention;no guarantee survives app/OS/caller termination. RemainsUNKNOWN/NO_OVERLAP,never permission to restart.",
+    "output_finalization": "ResultJSON can only record cases pending final owner release. No PASS from JSON alone;actual outer caller exit0 + completionstdout + resultcases + postpins required. Result close/write error -> no exit0. Partial result retained."
+  },
+  "result": {
+    "path": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/size-policy-file-integration-1/result.json",
+    "mode": "CreateNew stream reserved before fixtures;write bounded final JSON once to same stream,flush,close",
+    "max_bytes": 16384,
+    "normal_json_status": "SMALL_WORKSPACE_CASES_RECORDED_AWAIT_FINAL_CALLER_EXIT0",
+    "normal_stdout": "SMALL_WORKSPACE_IO_CASES_COMPLETED count=6",
+    "success_requires": "all6cases+known nonresult handle closure,no dispose errors,result finalization AND actualcaller0;PM08 independentlyadopts smallworkspaceIO scope only"
+  },
+  "invocation_candidate": {
+    "authorization": "NOT_AUTHORIZED",
+    "cwd": "C:/Dev/qa-visual-automation",
+    "executable": "C:/Users/dldnj/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/powershell/pwsh.exe",
+    "arguments_before_plan_sha": [
+      "-NoProfile",
+      "-NonInteractive",
+      "-File",
+      "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/run-size-policy-file-integration.ps1",
+      "-PlanSha256"
+    ],
+    "final_plan_sha": "FINAL_SERIALIZED_SHA_REPORTED_IN_PM_HANDOFF_NOT_SELF_PINNED",
+    "invocations": 1,
+    "soft_work_observation_ms": 60000,
+    "source_budget_soft_ms": 300000,
+    "unknown_lifetime": "UNBOUNDED_SAME_CALLER_NOT_HARD_TIMEOUT",
+    "exec_yield_time_ms": 1000,
+    "process_session": "Preserve actual returned processsession_id,observe same write_stdin <=30-60s;await yielded functions.cell separately;no cancel/kill/closure"
+  },
+  "not_run": [
+    "New entry and all projectfunctions/cases",
+    "Actual fixture folder/files/data/digests/owner release/drift behavior",
+    "Host/native/compile/preflight/staging/PE"
+  ],
+  "static_validation": {
+    "purpose": "PREPARATION_STATIC_ONLY",
+    "exact_command": "$qaOwn='C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01';$qaEntry=Join-Path $qaOwn 'run-size-policy-file-integration.ps1';$qaTokens=$null;$qaErrors=$null;[void][Management.Automation.Language.Parser]::ParseFile($qaEntry,[ref]$qaTokens,[ref]$qaErrors);$qaPlanPath=Join-Path $qaOwn 'size-policy-file-integration-plan.json';$qaPlan=Get-Content -LiteralPath $qaPlanPath -Raw|ConvertFrom-Json;$qaBad=@(foreach($qaPin in @($qaPlan.pins)+@($qaPlan.frozen_reference_pins)){$qaPath=Join-Path $qaOwn $qaPin.name;if((Get-Item -LiteralPath $qaPath).Length -ne $qaPin.length -or (Get-FileHash -LiteralPath $qaPath).Hash.ToLowerInvariant() -cne $qaPin.sha256){$qaPin.name}});$qaText=[IO.File]::ReadAllText((Join-Path $qaOwn 'minimal-abi-size-policy-source.ps1'));$qaSourceTokens=$null;$qaSourceErrors=$null;$qaAst=[Management.Automation.Language.Parser]::ParseInput($qaText,[ref]$qaSourceTokens,[ref]$qaSourceErrors);$qaNodes=@(foreach($qaName in $qaPlan.allowed_source_functions){$qaFound=@($qaAst.FindAll({param($node)$node -is [Management.Automation.Language.FunctionDefinitionAst] -and $node.Name -ceq $qaName},$true));[ordered]@{name=$qaName;count=$qaFound.Count}});$qaInputBytes=(Get-Item -LiteralPath $qaPlanPath).Length+($qaPlan.pins|Measure-Object -Property length -Sum).Sum+60;$qaExists=Test-Path -LiteralPath (Join-Path $qaOwn 'size-policy-file-integration-1');[ordered]@{purpose='SMALL_FILE_INTEGRATION_PREPARATION_STATIC_ONLY';command_invocations=1;entry_parse_errors=$qaErrors.Count;errors=@($qaErrors|ForEach-Object{$_.Message});source_parse_errors=$qaSourceErrors.Count;source_definitions=$qaNodes;pins_checked=4;pin_mismatches=$qaBad;source_guard_unchanged=$qaText.StartsWith(\"throw 'SOURCE_ONLY_SIZE_POLICY_PREPARATION_CYCLE_2_OF_2_EXHAUSTED_NO_EXECUTION'\");unique_control_plus_live_fixture_bytes=$qaInputBytes;input_cap=65536;fixture_directory_exists=$qaExists;entry_projectfunctions_fixtures_behavior_executed=$false}|ConvertTo-Json -Depth 5 -Compress;if($qaErrors.Count -or $qaSourceErrors.Count -or $qaBad.Count -or @($qaNodes|Where-Object count -ne 1).Count -or $qaInputBytes -gt 65536 -or $qaExists){exit 1}",
+    "tool_chunk": "5ebc6c",
+    "caller_exit": 0,
+    "command_invocations": 1,
+    "observed": {
+      "purpose": "SMALL_FILE_INTEGRATION_PREPARATION_STATIC_ONLY",
+      "command_invocations": 1,
+      "entry_parse_errors": 0,
+      "errors": [],
+      "source_parse_errors": 0,
+      "source_definitions": [
+        {
+          "name": "Budget",
+          "count": 1
+        },
+        {
+          "name": "Safe-Path",
+          "count": 1
+        },
+        {
+          "name": "Digest",
+          "count": 1
+        },
+        {
+          "name": "Resolve-FileSizePolicy",
+          "count": 1
+        },
+        {
+          "name": "Assert-HeldFilePolicy",
+          "count": 1
+        },
+        {
+          "name": "Hold-File",
+          "count": 1
+        },
+        {
+          "name": "Confirm-Stability",
+          "count": 1
+        }
+      ],
+      "pins_checked": 4,
+      "pin_mismatches": [],
+      "source_guard_unchanged": true,
+      "unique_control_plus_live_fixture_bytes": 55448,
+      "input_cap": 65536,
+      "fixture_directory_exists": false,
+      "entry_projectfunctions_fixtures_behavior_executed": false
+    },
+    "scope": "Entry ParseFile + static pinned source AST uniqueness/pins/budget/pathabsence;no target functions/fixtures/test invoked"
+  },
+  "support": "Bounded read-only sol/high exception-source review,actualunverified,closed;initial wrong-path FileNotFound corrected using exact path,no denial retry;not08 final review",
+  "residual": "08 risk-appropriate entry/owner/fixture-boundary review then PM exact activation decision. Normal path is short;unexpected internal ownership remains explicitUNKNOWN constraint. No new native execution possibility established."
+}

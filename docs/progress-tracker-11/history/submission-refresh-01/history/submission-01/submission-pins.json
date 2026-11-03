@@ -1,0 +1,69 @@
+{
+  "owner": "11",
+  "status": "OWNER_READY_FOR_REVIEW_NOT_INDEPENDENT_ACCEPTED",
+  "capturedUtc": "2026-10-29T23:32:40.7013083Z",
+  "requestedModel": "gpt-6.1-sol/high",
+  "actualModel": "unverified",
+  "files": [
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\index.html",
+      "bytes": 46537,
+      "sha256": "42e49f4e99e03fa85885f5c8abb7ae6f8a22cb33da3fea8af86f30a1c73e35d1"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\HANDOFF.md",
+      "bytes": 12113,
+      "sha256": "2253df096c07cf8e01938e5e5e12501d5c8c5c6b0c014daae940c6bda066bd3e"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\verification.md",
+      "bytes": 7439,
+      "sha256": "6bc46c81dcbabd51535d146647fcb33442b10c663882348b63e22d9b15536506"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\snapshot-evidence.json",
+      "bytes": 4438,
+      "sha256": "f8422ac6512aa38661dda5af96b2d8cafd5970e8d02bc79dc52d41408c64a911"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\verify.cjs",
+      "bytes": 12228,
+      "sha256": "611eb584ecd198fd4d16d4c4e5fe0a927f6dc74d262d247413accbaad1cca8fd"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\verification-results.json",
+      "bytes": 1861,
+      "sha256": "53e998a9d0e2e76aa53146ff602b6fe8731e7aab3599273f1dc74f41bfc26a2a"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\verification-cycle-01.json",
+      "bytes": 1861,
+      "sha256": "751df7a6eed6c148c352ead147e0da0e9e6cd24f1cae02604679ec857a1d2834"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\preview.cjs",
+      "bytes": 736,
+      "sha256": "266cc6db3e1dc7c2f6a6b832e881fb738865e17c07ea186d715947f64f02672e"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\preview-desktop.jpg",
+      "bytes": 81907,
+      "sha256": "747384aedb3c11e7fc25b94d003bed22a45eb984c8ed56ee7a80cc5f29dc7632"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\preview-mobile.jpg",
+      "bytes": 35027,
+      "sha256": "c1b822889cd71769f3d962a40b1935a0f2e24fac48ca2f6dc848ca20016b071f"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\browser-backup-fixture.json",
+      "bytes": 10383,
+      "sha256": "66b86e4ee851e618b98a140a7a36b7d61ffa2770f1bc5859c97c0b8afce5d3ca"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\browser-handoff-fixture.md",
+      "bytes": 4180,
+      "sha256": "7e72866b2dd381568161021292b996656ed3d3a79c0ba17e33080c259aace330"
+    }
+  ]
+}

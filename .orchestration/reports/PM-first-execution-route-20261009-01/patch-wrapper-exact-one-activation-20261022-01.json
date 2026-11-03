@@ -1,0 +1,43 @@
+{
+  "operations": [
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_health_preparation",
+        "status"
+      ],
+      "expected": "WRP01_SOURCE_ACCEPTED_PENDING_NEW_EXACT_HUMAN_ONE",
+      "value": "CORRECTED_WRAPPER_EXACT_ONE_AUTHORIZED_PENDING_OWNER"
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_health_preparation",
+        "corrected_wrapper_exact_one"
+      ],
+      "expected": null,
+      "value": {
+        "human_message": "01a16404-cb76-7251-8409-7af44066c58e",
+        "activation_sha256": "309b61120d700072854f69aec105d4822396f36ed0c54f225287a61db52ec360",
+        "grant_id": "b2c2ee16f9ed42d4b0d6059e59cc99a0",
+        "requested_reasoning": "medium",
+        "runtime_activated": false,
+        "PM_direct_read": true,
+        "question_message": "msg_09c0797b077f9541016ada1dd2f7fc81918a68597363afc6af",
+        "activation_path": ".orchestration/handoffs/PM-api-health-wrapper-exact-activation-20261022-01.json",
+        "max_test_invocations": 1,
+        "HLT01": "OPEN",
+        "difficulty_reason": "Fixed reviewed pure-suite execution and evidence custody; no contract or runtime change",
+        "requested_model": "gpt-6.1-sol",
+        "no_retry": true,
+        "wrapper_sha256": "25078f72b02dfb5a0a4849432fce700811bc1005882e21b1b1866ff829b95597",
+        "difficulty": "medium",
+        "status": "AUTHORIZED_NOT_DISPATCHED",
+        "max_wrapper_invocations": 1,
+        "actual_model": "unverified"
+      }
+    }
+  ]
+}

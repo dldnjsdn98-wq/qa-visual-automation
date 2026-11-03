@@ -1,0 +1,405 @@
+{
+  "schema_version": 1,
+  "task": "BACKEND-OCR-001",
+  "purpose": "SAME_EXHAUSTED_MINIMAL_ABI_ADDITIONAL_ONE_EXCEPTION_CANDIDATE",
+  "status": "SOURCE_ONLY_PENDING08_EXACT_PACKET_REVIEW_NO_USER_EXCEPTION_NO_EXECUTION_GRANT",
+  "requested_model": "gpt-6.1-sol/high",
+  "actual_model": "unverified",
+  "client_date": "2026-11-01",
+  "eligibility_review": "01a19650-28c0-7bf1-8282-dbbf794d410d NOT_AUTHORIZED_UNDER_CURRENT_EXHAUSTED_COMPILE_GRANT",
+  "original_cycle_attempts_used": 2,
+  "original_cycle_limit": 2,
+  "original_cycle": "CLOSED_EXHAUSTED_NO_RESET",
+  "proposed_extra_invocations": 1,
+  "proposed_integrated_invocation_ordinal": 3,
+  "new_cycle": false,
+  "pins": [
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/minimal-abi-extra-one-candidate.ps1",
+      "length": 37133,
+      "sha256": "83aca8f181741470cc393a32e5a9a56b49ab2d889d699b99ef7b437606cd2d57"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/minimal-abi.cc",
+      "length": 810,
+      "sha256": "6b713aebb2a81786b641db3f35c1dcc4589a391b9859fde878dba259f503c2ba"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/run-minimal-abi-diagnostic.ps1",
+      "length": 25652,
+      "sha256": "3894375c6ea04525dff57f17410268de8f6d2c3416881e2d54ba5a338dc59db4"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/assert-minimal-abi-pe.ps1",
+      "length": 20876,
+      "sha256": "1189dbaef89afbfcfddfbbdd145331f727651d1a4ba5a5b768f7f0d907c50cab"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/static-member-observations-isolated-bounded.json",
+      "length": 185199,
+      "sha256": "929de180dd8d208d04d61751d79c6d0d66b9a6bf42fcca0bcd7f31cf88aadb0c"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/python.3.12.10.nupkg",
+      "length": 14515433,
+      "sha256": "0eb85c2dfccccf1b17352de4c397f69194035b7d37149eacc16f1147d93de3b8"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-supply-binding-20261031-01/candidate-verification-lock.json",
+      "length": 421355,
+      "sha256": "312a94fef93bb2be2b6fe9f34e40782fd863ce6437faad4eaf515458f59a691b"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-supply-binding-20261031-01/source-binding.json",
+      "length": 2853,
+      "sha256": "df1dd55ae1f57fcd7b68a0442d170760875b8deaa31eb9d54c8d6fc29d7c0e50"
+    },
+    {
+      "path": ".orchestration/handoffs/REVIEW-03-isolated-bounded-result-20261031-01.md",
+      "length": 6868,
+      "sha256": "ccc2054e1c93910306e3a04211afbe309e8b53bae6edbc408838a10aa97b7726"
+    },
+    {
+      "path": ".orchestration/handoffs/REVIEW-03-native-supply-binding-20261031-01.md",
+      "length": 9595,
+      "sha256": "90c3327e55497f2ef9c68988fefc0da7f7e71baeeb746f57197004248d2918f9"
+    },
+    {
+      "path": "desktop/bootstrap/b_host_win.cc",
+      "length": 119472,
+      "sha256": "23a5b843799bb42bf3241c68f28b27f3adffab3dea8fcad55ee5251014080fc7"
+    },
+    {
+      "path": "desktop/bootstrap/build_bootstrap.py",
+      "length": 66170,
+      "sha256": "93a48038a34955834ab461ab1610720724a8737f442383f3dfed4def8fff8fe8"
+    },
+    {
+      "path": "desktop/bootstrap/trust-policy.json",
+      "length": 457,
+      "sha256": "511f76c8b7b3dbe605791589e0c1662f6724c3b4df421479778d0fb1fd2b1bdf"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/run-minimal-abi.ps1",
+      "length": 24462,
+      "sha256": "94b18251e8fc33fe4f368e0713a4470f3c592fba5ff169420edcfed264895195"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/minimal-abi-plan.json",
+      "length": 8513,
+      "sha256": "0a647bf59376af42848f767b67c7b5930904ca93f6d671cbc3f8afdb52cfca08"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/minimal-abi-submission.json",
+      "length": 6812,
+      "sha256": "0f0f98605bb8927122a12ce7774dec7ec9ad9ce937eadb681572114d80961789"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/minimal-abi-preparation.md",
+      "length": 14155,
+      "sha256": "103f0173c9d06f8904ede5efe149dbc7743db80914113af6e63b4efb04c72100"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/minimal-abi-execution-1-result.json",
+      "length": 3784,
+      "sha256": "8103138c2edb27e1c981e758fdbc5bbaadbd7d4749d60155077026be836f2bc8"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/compile-link-14-51-execution-1/intent.json",
+      "length": 292,
+      "sha256": "6e39c15da4607698314671cbe13261fe8b20286e6adeb76b9c9f9161cb22687d"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/compile-link-14-51-execution-1/stop.json",
+      "length": 215,
+      "sha256": "08cf75ce873fcbf566d254dcb00d2caa00bc87e6fde14698ee56b43207757abd"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/minimal-abi-diagnostic-plan.json",
+      "length": 13910,
+      "sha256": "043c0dc5ebbb1cdf0101ef7966994db7f90997690fb7e96436892cde5bf38b3d"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/minimal-abi-diagnostic-submission.json",
+      "length": 7002,
+      "sha256": "186286624e46f403b547834ba004f4a581db9fb0a7111295e49cb74c1a9cd901"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/minimal-abi-execution-2-result.json",
+      "length": 4733,
+      "sha256": "68835be6d539863e7faa81cd75f5ab302c40ba53b397e683ea672f275989d176"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/compile-link-14-51-execution-2/intent.json",
+      "length": 292,
+      "sha256": "3e8d9995e08a2287a125c79706c12e8aafd7325c18c43ea1d296b349889fc9f2"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/compile-link-14-51-execution-2/stop.json",
+      "length": 745,
+      "sha256": "cf3560842a6eccc62de2f5006fdd16e74b7f69c3db320b25a26ad53a64112933"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/minimal-abi-size-policy-source.ps1",
+      "length": 29396,
+      "sha256": "4a06bfec5c6de451df8eaef234a07ef3e1246829f68c0fbc280576b5ba9e36e6"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/minimal-abi-size-policy-cases.ps1",
+      "length": 7880,
+      "sha256": "d4f0f6f4e45f666c2dcb8047644c2b358fc5a0834a7bd40f9bf8d4a2665cdc5e"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/minimal-abi-size-policy-preparation.json",
+      "length": 17834,
+      "sha256": "2a26445bc80e110d8b1ace4e5ea3116d21e27c1cf6cbb7cf6bdf8b8cac29c840"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/run-size-policy-pure-cases.ps1",
+      "length": 9029,
+      "sha256": "6a97f6aafcbbd009f7c84b09608986740f0761a273bfa6d13b95b94e967a4234"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/size-policy-pure-cases-plan.json",
+      "length": 13007,
+      "sha256": "3a391c7ba873ecd09a7a42186bc4c477d0d4e73f41a6a20c264a38846b12d48b"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/size-policy-pure-cases-result-1.json",
+      "length": 1503,
+      "sha256": "9907fe591f02af83489bbaef0169070b9db013f083235c635fc740c7528e7608"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/run-size-policy-file-integration.ps1",
+      "length": 15448,
+      "sha256": "c2d79622328c17311e46593c1ddc82096cb91f3a9c2b562298538ff552c9d49c"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/size-policy-file-integration-plan.json",
+      "length": 14050,
+      "sha256": "5f8d524bb709ce2e2be88f52c8ef2041c73cb7b285a790d2f05ea10a5e5b8b1a"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/size-policy-file-integration-1/result.json",
+      "length": 4719,
+      "sha256": "2c2066ed2eb8350da0a1873321475fbc29a0109695e34f3d515e439edb3b0a50"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/read-exact-ucrt-identity.ps1",
+      "length": 12183,
+      "sha256": "8f7b1943251842ebe970f6206f487863b5ec6bfa45b0256f4b2c88b7fb8900b2"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/exact-ucrt-read-plan.json",
+      "length": 15243,
+      "sha256": "d6f7b428af86769e4ef1639701e5dfa32d824cb47d9de52ff5ed42ae7d97f72c"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/exact-ucrt-read-result-1.json",
+      "length": 2308,
+      "sha256": "2c69026ced236b8b1ba82cfb6129cebf0fc4d82a6cee80e08d77292549f549f0"
+    }
+  ],
+  "output_directory": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/compile-link-14-51-extra-one-exception-1",
+  "output_policy": "CreateNew only;existing/empty/partial stops;preserve,no delete/overwrite/name-reset",
+  "ucrt_candidate_pin": {
+    "path": "C:/Program Files (x86)/Windows Kits/10/Lib/10.0.26100.0/ucrt/x64/libucrt.lib",
+    "role": "RELEASE_SDK_UCRT",
+    "length": 43370172,
+    "sha256": "c3a20426b5142bfd0848468a3b95c47440759f0391ef2764e5020672811803cb",
+    "observation": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/exact-ucrt-read-result-1.json",
+    "meaning": "MANDATORY_FUTURE_INPUT_BYTE_PIN_NOT_VENDOR_AUTHENTICITY_ABI_OR_NATIVE_QUALIFICATION"
+  },
+  "authorization": {
+    "current": "NOT_GRANTED",
+    "decision_file_created": false,
+    "decision_sha256": null,
+    "decision_path": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/minimal-abi-extra-one-decision.json",
+    "maximum_bytes": 8192,
+    "default_guard": "Absent DecisionSha256 throws before any workspace/SDK/main action. Missing/bad/unknown record rejects before main/output/compiler. No allowflag or approveddefault.",
+    "mechanism": "After08 final exactpacket review,PM presents actual frozenplan/effects/risks to human. Only a direct human exception to this SAME exhaustedpurpose permits PM to create immutable decisionrecord from actual App message+actual08review and dispatch exactcommand once with actual recordSHA.",
+    "trust_boundary": "Decision JSON/SHA are binding/audit artifacts,NOT authentication of a human App message. Program cannot verify App provenance. PM must directly read real human and08sources before creation+dispatch;selfasserted record/status/reference/text/CLI is not authority.",
+    "decision_contract": {
+      "actual_values_current": null,
+      "do_not_create_fake_or_approved_template": true,
+      "schema": "Flat JSON exact18keys,no unknown/duplicate/case-alias keys;JsonDocument strictinteger/bool/string access",
+      "fields": [
+        "schema_version",
+        "status",
+        "scope",
+        "plan_sha256",
+        "runner_sha256",
+        "output_relative",
+        "original_attempts_used",
+        "extra_invocations",
+        "integrated_invocation_ordinal",
+        "no_retry",
+        "no_reset",
+        "human_actor_kind",
+        "human_thread_id",
+        "human_message_id",
+        "human_message_text",
+        "review_thread_id",
+        "review_turn_id",
+        "reviewed_plan_sha256"
+      ],
+      "required_semantics": "schema1;EXPLICIT_USER_EXTRA_ONE_APPROVED;EXHAUSTED_MINIMAL_ABI_ADDITIONAL_ONE_EXCEPTION;exact finalplan/selfrunner/output;used2+extra1=ordinal3;no_retry/no_reset true;actoruser;actual bounded source IDs/text;actual08samepacketreview",
+      "review_role_thread": "01a06d9e-1f60-74e0-b8f2-c5af626c0f32",
+      "human_text_max_chars": 1024,
+      "not_authority": "No record now,not a sampleapproval. Schema strings describe validator requirements only;real userdecision andreviewIDs not yetavailable.",
+      "encoding": "UTF8withoutBOM,<=8192bytes,flatJson;no comments/trailingcomma/duplicate/unknown/casealias keys;typedvalues only"
+    },
+    "pending_control_input": "Future decision bytes+SHA cannot be finalized before real human decision. All executable/data pins are frozen now;only authorized decision metadata is deferred. No semantic plan/command/output override comes from record.",
+    "single_dispatch": "PM consumes any approved extraone when exactcommand is dispatched. Pin/gate/preflight/output failure or compiler-not-started does not refund it. Candidate output reservation is local defense,not a global anti-replay broker."
+  },
+  "changes": [
+    "New candidate only;accepted guardedsource andallpriorrunners/results unchanged.",
+    "Reuses accepted role/path/expectedsize/cache policy functions andmain library-rolebinding from guardedsource.",
+    "Before library staging/compile,require SDKconstructed UCRT canonicalpath equals exactobservedpath androle/length/SHA mandatorypin. Othercaps/CPython/TU/MT/linkflags unchanged.",
+    "New explicit human-exception gate and separately pinned8KiB authorizationcontrol;its readonly streams held throughsamecaller/F1 and it participates main held/name stability via GENERAL restrictivecap8192.",
+    "Intent/result label used2+extra1/ordinal3,never attempt/cycle reset. Distinct candidateoutput does not grant permission."
+  ],
+  "unchanged": {
+    "toolchain_candidate": {
+      "msvc_folder": "14.51.36231",
+      "cl_file_version": "19.51.36260.0",
+      "cl_product_version": "14.51.36260.0",
+      "link_file_product": "14.51.36260.0",
+      "sdk_directory": "10.0.26100.0",
+      "paths": "Bounded installedstate/Registry32 preflight only after actual exception;no guessededition/newresearch"
+    },
+    "CPython": "Reviewed3.12.10 package SHA0eb85c2dfccccf1b17352de4c397f69194035b7d37149eacc16f1147d93de3b8;214headers+python312.lib exactmemberpins",
+    "TU": "minimal-abi.cc810bytes SHA6b713aebb2a81786b641db3f35c1dcc4589a391b9859fde878dba259f503c2ba;not b_host",
+    "compile_argv": "/nologo /c /O2 /MT /EHsc /std:c++17 /W4 /Z7 /Brepro /showIncludes /Fo<newOBJ> <sameTU>",
+    "link_argv": "/NOLOGO /MACHINE:X64 /SUBSYSTEM:CONSOLE /INCREMENTAL:NO /DYNAMICBASE /NXCOMPAT /Brepro /NODEFAULTLIB /DELAYLOAD:python312.dll /DEPENDENTLOADFLAG:0x800 /OUT:<newEXE> <OBJ> <reviewedpython312.lib> <same6releaselibroles>",
+    "caps": "Other5release/general32MiB,explicit8MiB,capture32MiB,5trees each1GiB,OBJ/EXE32MiB unchanged;onlyexactUCRTrole43370172 policy retained.",
+    "environment": "Same cleared childenv fixedINCLUDE/exactLIB behavior,cl/c1xx toolinput files pinned duringboundedpreflight;no inherited CL/_CL_/LINK injection",
+    "lifetime": "SameF1 ownedProcess/retainedhandle/exitcode+COPY/FLUSH/asyncDISPOSE;Startfalse/throwuncertain;no kill/PIDreacquire/globalprocessquery. Samecaller held alive for unresolvedownership,no overlap/retry;authcontrolstreams retained untilsafe.",
+    "P2": "Samecanonical/local-prefix checks BEFORE rawVS/SDK I/O;no reparse admission",
+    "image_execution": 0,
+    "product_builder": 0,
+    "production_binding_changes": 0
+  },
+  "no_overlap_evidence": [
+    "Original integratedattempt1actualcaller b9c0cd/session99998 exit1 andattempt2 0fb499/session32295 exit1;bothbeforecl/link,grantsconsumed;no reset",
+    "Pure27actual868a3c exit0;smallworkspaceIO0ab41b exit0;exactUCRT04843b exit0;separatescopes closed/consumed,not fullcompile authority",
+    "Original saved metadata/observer/source-binding actual exits remainasrecorded;historicalUNKNOWNnotcleared",
+    "Before ANY future approvedexactdispatch,PM+03 must reconfirm no knownstillrunning/unknownconflictingowner;notLoaded/idle is not process-exit proof;no globalcensus"
+  ],
+  "resource_cost": {
+    "library_unique_cap": 211142332,
+    "library_hash_passes_at_most": 9,
+    "library_hash_read_cap": 1900280988,
+    "library_cap_increase": 9815740,
+    "library_hash_read_increase": 88341660,
+    "ucrt_role_hash_read_upper": 390331548,
+    "formula": "All6libs registerbefore4ConfirmStability calls;initial1+held/name8=9;UCRT43370172*9,other5*33554432*9",
+    "trees": "5separatetrees each<=1GiB/1024dirs/4096entriesperdir/10000selectedfiles;possiblehashread9times each;not global1GiB",
+    "fixed_workspace_pin_count": 37,
+    "fixed_workspace_pin_bytes": 15639388,
+    "workspace_hash_read_bound_formula": "37 fixed workspace pins:9*(initial held bytes15639388)+candidate gate self hash37133=140791625. Plan itself is OUTSIDE this set and accounted separately;not totalprogramIO.",
+    "plan_cap": 1048576,
+    "decision_cap": 8192,
+    "decision_hash_passes_at_most": 10,
+    "decision_hash_read_upper": 81920,
+    "state": "At most4state files each8MiB;no installedtoolchain requalification census",
+    "staged": "214headers1287556+lib380202=1667758bytes;selectedonly,9hash upper15009822;no productvendor outputs",
+    "OBJ": "32MiB max,registeraftersecondConfirm,atmost5hash",
+    "EXE": "32MiB max,registerafterthirdConfirm,atmost3hash",
+    "excluded": "ZIP read/write,metadataJSON/capture/staticPE/child+OS I/O andplatformloading;no single runtime ledger/framework,totalIO/memoryhardcap assertion",
+    "timing": "5min work/eachchild60s/drain10s are soft observations. SynchronousOS calls canblock;UNKNOWNsamecaller retention has no finite exitguarantee.",
+    "workspace_hash_read_bound_bytes": 140791625,
+    "workspace_gate_self_hash_addition_bytes": 37133,
+    "plan_hash_passes_at_most": 10,
+    "plan_hash_read_bound_formula": "Plan outside37-pin workspace set:gate1+main initial1+four held/name checks8=10 passes;10*frozen plan bytes;at1MiB cap<=10485760bytes,separate from140791625.",
+    "plan_hash_read_upper_at_cap_bytes": 10485760
+  },
+  "user_choice_packet": {
+    "not_sent_by03": true,
+    "not_wait_user_yet": true,
+    "choices": [
+      "After08exactpacket review,explicitly allow ONE additional exception to sameexhaustedminimalABI purpose,withused2preserved/ordinal3/noRetry/noReset",
+      "Keep compile stopped andpreserve currentdata/source/evidence"
+    ],
+    "effect_if_allowed": "Bounded integratedinstalledinputpreflight,controlled214+1testlocalstaging,one cl /c andone link invocation,OBJ/EXE creation+staticPE check inonlynewcandidatefolder;NO generatedimage/PythonDLL/addonexecution or productbuild.",
+    "material_risks": "Real compiler/linker starts,up to declaredfile/hashreadcost andnewtestlocaloutputs. Newcap/hash/path/dependency/gate/runtime failure may stopbeforecompiler. Unknown ownedprocess/capture may retaincaller pendingPM handling. Byte/hashnormal does not authenticatevendor/ABI.",
+    "stop_conditions": "Missingexplicitactualdecision/08review/binding,pin/path/version/length/hash drift,existingoutput,knownconflict,realpermissiondenial,preflight/environment mismatch,nonzeroexit,capture/terminationevidenceunknown,PEpolicyfailure. Preserve,no fallback/install/capexception/retry.",
+    "gate_runtime_limit": "Gate/JsonDocument behavior untested under source-only scope. A future authorized command can fail even beforeoutput/compiler;that invocation still consumes the singleexception,no refund/retry."
+  },
+  "invocation_candidate": {
+    "authorization": "NOT_AUTHORIZED",
+    "cwd": "C:/Dev/qa-visual-automation",
+    "executable": "C:/Users/dldnj/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/powershell/pwsh.exe",
+    "arguments_closed_form_before_plan_sha": [
+      "-NoProfile",
+      "-NonInteractive",
+      "-File",
+      "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/minimal-abi-extra-one-candidate.ps1",
+      "-PlanSha256"
+    ],
+    "closed_form": "OmitDecisionSha256:mechanicaldefaultrefusalbeforeworkspace/SDK. This form isforreview only,not a testinvocation.",
+    "activation_append_only_after_actual_decision": [
+      "-DecisionSha256",
+      "ACTUAL_FUTURE_PM_VERIFIED_HUMAN_DECISION_RECORD_SHA_NOT_AVAILABLE_NOW"
+    ],
+    "final_plan_sha": "Reportedafterfinalserializationinhandoff,no selfpin",
+    "exec_yield_time_ms": 1000,
+    "session": "Awaittoolpromises,preserveactualprocesssession_id andwrite_stdin same session <=30-60s. functions.cell_id separate,no cancel/kill/close/duplicatecommand."
+  },
+  "expected_evidence": "Realoutercaller completion+exit,exactplan/decision/context/preflight,cl/link actualexits/rawcaptures,staticPE+outputpins,sourcepostpins. JSONalone or successfuldelivery isnotPASS. ScopeonlynewminimalTUcompile/link/staticPE,notb_host/runtime/native/productacceptance.",
+  "not_run": [
+    "Exceptiongate behavior",
+    "DecisionJSON/schema validators",
+    "Any candidate/sourcefunction/SDK/preflight/staging/compiler/PE/imageexecution",
+    "Any fakeapprovedrecord or activation"
+  ],
+  "static_validation": {
+    "purpose": "SOURCE_ONLY_FINAL_EXCEPTION_PACKET",
+    "exact_command": "$qaRoot='C:/Dev/qa-visual-automation';$qaOwn=Join-Path $qaRoot '.orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01';$qaFile=Join-Path $qaOwn 'minimal-abi-extra-one-candidate.ps1';$qaTokens=$null;$qaErrors=$null;[void][Management.Automation.Language.Parser]::ParseFile($qaFile,[ref]$qaTokens,[ref]$qaErrors);$qaPlan=Get-Content -LiteralPath (Join-Path $qaOwn 'minimal-abi-extra-one-plan.json') -Raw|ConvertFrom-Json;$qaBad=@(foreach($qaPin in $qaPlan.pins){$qaPath=Join-Path $qaRoot $qaPin.path;if((Get-Item -LiteralPath $qaPath).Length -ne $qaPin.length -or (Get-FileHash -LiteralPath $qaPath).Hash.ToLowerInvariant() -cne $qaPin.sha256){$qaPin.path}});$qaOld=[IO.File]::ReadAllText((Join-Path $qaOwn 'minimal-abi-size-policy-source.ps1'));$qaNew=[IO.File]::ReadAllText($qaFile);$qaBlocks=@(foreach($qaMark in @(@('function Local-ToolRoot(','function Safe-Path('),@('function Digest(','function Release-LibraryRoles('),@('function Release-LibraryRoles(','function Assert-Pin('),@('function Hold-Tree(','function Capture-Phase('),@('function Capture-Phase(','$qaExit=1'))){$qaA=$qaOld.IndexOf($qaMark[0]);$qaB=$qaNew.IndexOf($qaMark[0]);$qaX=$qaOld.Substring($qaA,$qaOld.IndexOf($qaMark[1],$qaA)-$qaA);$qaY=$qaNew.Substring($qaB,$qaNew.IndexOf($qaMark[1],$qaB)-$qaB);[ordered]@{block=$qaMark[0];unchanged=($qaX -ceq $qaY)}});$qaCompileOld=[regex]::Match($qaOld,'(?m)^    \\$compile=.*$').Value;$qaCompileNew=[regex]::Match($qaNew,'(?m)^    \\$compile=.*$').Value;$qaLinkOld=[regex]::Match($qaOld,'(?m)^    \\$linkArgs=.*$').Value;$qaLinkNew=[regex]::Match($qaNew,'(?m)^    \\$linkArgs=.*$').Value;$qaDecisionExists=Test-Path -LiteralPath (Join-Path $qaOwn 'minimal-abi-extra-one-decision.json');$qaOutputExists=Test-Path -LiteralPath (Join-Path $qaOwn 'compile-link-14-51-extra-one-exception-1');[ordered]@{purpose='FINAL_EXTRA_ONE_PACKET_PREPARATION_STATIC_ONLY';command_invocations=1;parse_errors=$qaErrors.Count;errors=@($qaErrors|ForEach-Object{$_.Message});workspace_pins_checked=$qaPlan.pins.Count;pin_mismatches=$qaBad;protected_blocks=$qaBlocks;compile_flags_unchanged=($qaCompileOld -ceq $qaCompileNew -and $qaCompileOld.Length -gt 0);link_flags_unchanged=($qaLinkOld -ceq $qaLinkNew -and $qaLinkOld.Length -gt 0);original_unconditional_guard_preserved=$qaOld.StartsWith(\"throw 'SOURCE_ONLY_SIZE_POLICY_PREPARATION_CYCLE_2_OF_2_EXHAUSTED_NO_EXECUTION'\");candidate_default_denial_present=($qaNew.Contains('IsNullOrEmpty($DecisionSha256)') -and $qaNew.Contains('EXPLICIT_USER_ADDITIONAL_ONE_EXCEPTION_NOT_AUTHORIZED'));decision_record_exists=$qaDecisionExists;candidate_output_exists=$qaOutputExists;project_functions_gate_or_runner_invoked=$false;SDK_queries=0}|ConvertTo-Json -Depth 5 -Compress;if($qaErrors.Count -or $qaBad.Count -or @($qaBlocks|Where-Object{-not $_.unchanged}).Count -or $qaCompileOld -cne $qaCompileNew -or $qaLinkOld -cne $qaLinkNew -or $qaDecisionExists -or $qaOutputExists -or $qaPlan.pins.Count -ne 37){exit 1}",
+    "tool_chunk": "3d2850",
+    "caller_exit": 0,
+    "actual_shell_command_invocations": 1,
+    "observed": {
+      "purpose": "FINAL_EXTRA_ONE_PACKET_PREPARATION_STATIC_ONLY",
+      "command_invocations": 1,
+      "parse_errors": 0,
+      "errors": [],
+      "workspace_pins_checked": 37,
+      "pin_mismatches": [],
+      "protected_blocks": [
+        {
+          "block": "function Local-ToolRoot(",
+          "unchanged": true
+        },
+        {
+          "block": "function Digest(",
+          "unchanged": true
+        },
+        {
+          "block": "function Release-LibraryRoles(",
+          "unchanged": true
+        },
+        {
+          "block": "function Hold-Tree(",
+          "unchanged": true
+        },
+        {
+          "block": "function Capture-Phase(",
+          "unchanged": true
+        }
+      ],
+      "compile_flags_unchanged": true,
+      "link_flags_unchanged": true,
+      "original_unconditional_guard_preserved": true,
+      "candidate_default_denial_present": true,
+      "decision_record_exists": false,
+      "candidate_output_exists": false,
+      "project_functions_gate_or_runner_invoked": false,
+      "SDK_queries": 0
+    },
+    "orchestration_note": "One earlier JS string SyntaxError occurred before exec_command/shell started;no project command or grant consumed. Corrected static command is the sole actual validation invocation.",
+    "scope": "ParseFile/pins/textdelta/pathabsence only;gate/decision validators/SDK/runner not executed;no approvalfile/fakegrant generated"
+  },
+  "source_support": "One sol/high conceptual failclosedauthority review,no tools/files/tests;completedclosed,actualunverified;not08 independentreview.",
+  "status_semantics": "Immutable preparation snapshot,not a grant. Do not edit thisplan to self-approve. Only later actual human exception/08review+PM verifieddecisionrecord+exactdispatch supplies external authority."
+}

@@ -1,0 +1,20 @@
+# PM01 — host/error source-only correction decision (DRAFT)
+
+NOT_READY_FOR_USER_DECISION. Exact owner diff and independent changed-proposal review pending. Root C:/Dev/qa-visual-automation. Phase1/2 ACCEPTED, Phase3 IN_PROGRESS. Reported trial CLOSED/noRetry/noReset/cause-start-reservation UNKNOWN/actualfake UNVERIFIED_NO_RECEIPT/fullQ0 NO_GO/12AC NOT_RUN/PROOF BLOCKED. Historical source approvals/final and own role artifacts unchanged.
+
+PM directly read coordinator human01a11edb-2d50-7f10-bbc4-5357d49ed0cc request `진행중인 쓰레드가 없엋`, ambient excluded. AGENTS authorizes preparation/coordination and PMprompt orchestration docs. Current closed03 result handoff explicitly says "소스·manifest·integrity·기존finalrecord/index·shared4·과거pair변경없음. 새implementation/수정package없음." Final PM-reported-r2-outcome-intake leaves fresh repair a separate concrete scope. This is task scope/design gating, not sandbox or automatic-approval rejection. Current unapplied proposal preparation is authorized. Applying a new source derivative is the one subsequent concrete scope decision. Do not reopen past source acceptance or revive closed execution authority.
+
+Single proposed decision AFTER exact changed-proposal review: authorize only NEW .orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-host-errors-source-20261009-01/wrapper.ps1 and owner evidence, with unconditional execution-disabled veto. Accepted r2 and active commands/grant/evidence/adoption/index remain unchanged. No runtime/fake/parser/import/compile/probe/installation/shell switching/newgrant/reset/retry authorization bundled.
+
+Concrete proposed behavior:
+- Preparation-only veto precedes file/environment/process/capability work regardless of historical activation flags; no runnable user command.
+- Dormant guard requires Core PowerShell>=7.5 before modern hash/JSON. Clearly unsupported hosts produce static safe rejection, without DateKind/duplicate-key/string-scalar/hash/parser fallback. Passing guard attests only prerequisite, not transitive runtime identity.
+- Dormant allowlisted stage markers and outer-catch token identify source progression, not actual Start0/Start1/reservation state/fullstop/grant freshness. No raw exception/path/stack. Retain primary/secondary precedence and console128UTF8 total including newline. No new prestart evidence writes or resetting reservations.
+
+Limitation: Windows PowerShell5.1 remains unsupported. This improves explicit prerequisites and diagnosis, not full5.1 compatibility/environment repair or proof of original cause. Parse/binding failures before script entry cannot be captured by guards. Behavior/capacity/start/stop remain NOT_RUN; source approval is not Phase3 or runtime approval.
+
+Current verification: named plaintext diff/context/literal byte lengths/saved JSON/hash/size/whole artifacts/pin preservation only; no candidate parser/AST/import/compile/pytest/functions/helpers/runtime. Later approved application requires exact derivative own source seals, report and existing08 changed-source review; no runtime silently enabled. No new architecture/resource policy unless completed proposal actually changes those boundaries.
+
+Existing03 PREP-DESKTOP-ISOLATION-CAPABILITY-001 revision host-errors-unapplied-change-proposal-20261009-01 IN_PROGRESS; own unapplied patch/report/handoff; 상/requested gpt-6.1-sol/high/actual unverified. Existing08 REVIEW-DESKTOP-ISOLATION-PREPARATION-001 same revision BLOCKED until PM exact draft intake; planned 상/gpt-6.1-sol/high/not dispatched. 58fa67/3a34c9/589ab7exit0 recorded actual03turn01a11edd-9e74-7f82-b531-f3e8880bbc60 inProgress/errornull, shared4 equal/task66/oldAC preserved. Delivery, start, completion distinct.
+
+Final packet must add owner final external seals, exact output hashes, changed-proposal verdict/findings and PM adoption before one source-only question goes to coordinator. No same assurance question/new static-spec loop or duplicate finished analysis. No deletion/CommitPush/deploy/configsecurityACL/DBuserdata/VM/copybuild/newchat/support/subagent/TaskID. Exact approved in-root deletion only RecycleBin/outside direct permission/unavailable preserve.

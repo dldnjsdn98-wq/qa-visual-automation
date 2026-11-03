@@ -1,0 +1,61 @@
+{
+  "operations": [
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_health_preparation",
+        "exact_runtime_one_20261023",
+        "status"
+      ],
+      "expected": "OWNER_ACTIVE_PREFLIGHT_PENDING_RESULT",
+      "value": "EXECUTED_OWNER_PASS_PENDING_INDEPENDENT_REVIEW"
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_health_preparation",
+        "exact_runtime_one_20261023",
+        "execution_authorized"
+      ],
+      "expected": true,
+      "value": false
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_health_preparation",
+        "exact_runtime_one_20261023",
+        "actual_entry_invocations"
+      ],
+      "expected": 0,
+      "value": 1
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_health_preparation",
+        "exact_runtime_one_20261023",
+        "owner_result"
+      ],
+      "expected": null,
+      "value": {
+        "receipt_sha256": "fa384dbe63dec43066b86dbac56113c453a1b69cc732683f5675e111362e6419",
+        "child_starts": 1,
+        "database_readiness": "NOT_TESTED",
+        "health_observation": "PASS",
+        "lifecycle_complete": true,
+        "instrumented_db_attempts": 0,
+        "status": "INSTRUMENTED_HEALTH_AND_SHUTDOWN_CONFIRMED",
+        "independent_review": "PENDING",
+        "descendant_termination": "UNKNOWN",
+        "requests": 1,
+        "wrapper_exit": 0,
+        "grant_consumed": true
+      }
+    }
+  ]
+}

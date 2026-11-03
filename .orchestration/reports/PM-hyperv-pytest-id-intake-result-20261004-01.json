@@ -1,0 +1,34 @@
+{
+  "status": "PASS",
+  "files": [
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/test_readiness_policy.py",
+      "sha256": "0cee1488acb9a50f8163c504e973a51d9ee99439c8b43a820a8bc2e59dab56bf",
+      "bytes": 44209
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-pytest-id-01/test-before.py.txt",
+      "sha256": "a97afe3489dcf69155ec20f9dba92e739fc61628b5e59bce0377ccf9573b234a",
+      "bytes": 44085
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-pytest-id-01/staticdiff.txt",
+      "sha256": "71c6ab96d6ed79a163803f29e369c570ef5bed4091eb90ff6860dc5e34c6109e",
+      "bytes": 529
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-pytest-id-01.md",
+      "sha256": "1a5c8247b8d439b5ed9cb3cd21edb261cb77560c0a8112cbede4b4c412a91837",
+      "bytes": 6945
+    },
+    {
+      "path": ".orchestration/handoffs/PREP-HYPERV-READINESS-001-03-pytest-id-01.md",
+      "sha256": "85f5fe35eadb6035056cbd29d2ddeaae8c36180f83c7e220b199b43b47567c57",
+      "bytes": 4057
+    }
+  ],
+  "total_bytes": 99825,
+  "source_receipt": "72e1d1",
+  "exit_code": 0,
+  "scope": "READ_ONLY_STATIC_CORRECTION_HASH_SIZE_NOT_TEST_PASS"
+}

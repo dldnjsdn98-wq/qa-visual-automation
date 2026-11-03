@@ -1,0 +1,65 @@
+{
+  "execution": {
+    "startedAt": "2026-10-30T11:37:00.886Z",
+    "finishedAt": "2026-10-30T11:37:01.326Z",
+    "command": "node docs/progress-tracker-11/publish-tracker.cjs",
+    "cwd": "C:/Dev/qa-visual-automation",
+    "invocations": 1,
+    "result": {
+      "chunk_id": "f10dee",
+      "wall_time_seconds": 0.2572685,
+      "exit_code": 0,
+      "original_token_count": 223,
+      "output": "{\n  \"status\": \"SUCCESS\",\n  \"operationAt\": \"2026-10-30T11:37:01.252Z\",\n  \"timeSemantics\": \"Timestamp of the operation whose HTML/draft writes, exact readbacks and published marker completed; not a browser load or scheduler observation\",\n  \"artifact\": \"C:\\\\Dev\\\\qa-visual-automation\\\\docs\\\\progress-tracker-11\\\\index.html\",\n  \"artifactSha256\": \"ae963fa44f5ef7cda58a51cf158e9f2b1abf954b42accff0c32366d929fbc757\",\n  \"statePath\": \"C:\\\\Dev\\\\qa-visual-automation\\\\docs\\\\progress-tracker-11\\\\tracker-state.json\",\n  \"inputPath\": \"C:\\\\Dev\\\\qa-visual-automation\\\\docs\\\\progress-tracker-11\\\\tracker-input.json\",\n  \"stateSha256\": \"84839a675984c3b0c965e07cd1784af758afbc3174b31386189b827720d6f435\",\n  \"publicationRevision\": 4,\n  \"schedulerChanged\": false,\n  \"nativeExecuted\": false,\n  \"resultPath\": \"C:\\\\Dev\\\\qa-visual-automation\\\\docs\\\\progress-tracker-11\\\\tracker-publication-20261030113701252.json\"\n}\n"
+    }
+  },
+  "readback": {
+    "htmlHash": true,
+    "embeddedExternal": true,
+    "sourceDigest": true,
+    "inputContent": true,
+    "receipt": true,
+    "sessionCount": 11,
+    "contentRevision": 5,
+    "publicationRevision": 4,
+    "snapshotAt": "2026-10-30T11:18:05.093Z",
+    "publicationAt": "2026-10-30T11:37:01.252Z"
+  },
+  "outputs": [
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/index.html",
+      "bytes": 94112,
+      "sha256": "ae963fa44f5ef7cda58a51cf158e9f2b1abf954b42accff0c32366d929fbc757"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/tracker-state.json",
+      "bytes": 27056,
+      "sha256": "84839a675984c3b0c965e07cd1784af758afbc3174b31386189b827720d6f435"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/tracker-input.json",
+      "bytes": 26771,
+      "sha256": "a9cfbc3dc0a0acbac88a3b56380f7f3eeff0b5fed1edd87e9f14d1b4441ed1a4"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/tracker-template.html",
+      "bytes": 74128,
+      "sha256": "1cacc79017fa23a656ce738bbdd664f1e2eedac38d2a6b42e7908b25aa6fa03d"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/tracker-publication-20261030113701252.json",
+      "bytes": 770,
+      "sha256": "9c51c8f0d236bde144257f2781fddf0dfd4aca07a8fbd15193decf9af3abc3aa"
+    }
+  ],
+  "tests": "13PASS_first;14PASS_second_final;cycle2of2closed",
+  "browserLayout": "NOT_RUN",
+  "appRunningObserved": "UNKNOWN",
+  "scheduledHold": true,
+  "F1": "WITHDRAWN_REVIEWER_INTERPRETATION_ERROR",
+  "preflightMetadataCorrection": {
+    "recordedSnapshotAt": "2026-10-30T08:26:43.568Z",
+    "actualAcceptedAndPublishedSnapshotAt": "2026-10-30T11:18:05.093Z",
+    "reason": "Stale authoring variable in the new preflight metadata only; exact reviewed input hashes were matched correctly. Original preflight retained unchanged."
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "cutoff": "2026-10-31T04:04:15.491Z",
+  "additional_execution_authorized": false,
+  "result": "docs/progress-tracker-11/board-session-publication-result-20261031-01.json",
+  "published_at": "2026-10-31T04:18:56.543Z",
+  "tests": "NOT_RUN",
+  "review": "REVIEW-11-board-session-refresh-20261031-01.md",
+  "status": "DONE_LOCAL_DATA_TEXT_PUBLICATION_ONLY",
+  "invocations": 1,
+  "owner": "11",
+  "exit_code": 0,
+  "publication": 6,
+  "content": 7,
+  "phase3": "BLOCKED",
+  "pm_verification": "Read whole result/raw exit0 and receipt; current index/state/input/result/receipt hashes matched",
+  "result_sha256": "7b79f5d8ce983d370c7dba28c9f29093a040ba531fb22ebea7d765d08dffce5a",
+  "browser": "NOT_RUN"
+}

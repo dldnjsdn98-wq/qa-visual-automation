@@ -1,0 +1,94 @@
+{
+  "operations": [
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_health_preparation",
+        "status"
+      ],
+      "value": "ACCEPTED_EXACT_INSTRUMENTED_HEALTH_RUNTIME_ONLY_GRANT_CONSUMED",
+      "expected": "CORRECTED_WRAPPER_PURE_VALIDATION_ACCEPTED_RUNTIME_NOT_ACTIVATED"
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_health_preparation",
+        "actual_runtime_runs"
+      ],
+      "value": 1,
+      "expected": 0
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_health_preparation",
+        "exact_runtime_one_20261023",
+        "status"
+      ],
+      "value": "ACCEPTED_EXACT_ONE_INSTRUMENTED_LIVENESS_SHUTDOWN_PUBLICATION",
+      "expected": "EXECUTED_OWNER_PASS_PENDING_INDEPENDENT_REVIEW"
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_health_preparation",
+        "exact_runtime_one_20261023",
+        "owner_result",
+        "independent_review"
+      ],
+      "value": "ACCEPTED_SCOPE_ONLY",
+      "expected": "PENDING"
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_health_preparation",
+        "exact_runtime_one_20261023",
+        "runtime_result_review_dispatch",
+        "status"
+      ],
+      "value": "ACCEPTED_PM_ADOPTED",
+      "expected": "DELIVERED_PENDING_INDEPENDENT_VERDICT"
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_health_preparation",
+        "exact_runtime_one_20261023",
+        "PM_adoption"
+      ],
+      "value": {
+        "whole_read_pair": true,
+        "scope": "Exact one instrumented API liveness owned shutdown and final publication",
+        "report": ".orchestration/reports/REVIEW-OCR-001-08-api-health-runtime-result-20261023-01.md",
+        "handoff": ".orchestration/handoffs/REVIEW-OCR-001-08-api-health-runtime-result-20261023-01.md",
+        "pins_match": true,
+        "grant_consumed": true,
+        "handoff_sha256": "800bd22562dd4e7bce64ed1bbf4b079ea74bde81598c1727ec252bbf88dcfb3e",
+        "execution_authorized": false,
+        "DB_readiness": "NOT_TESTED",
+        "blocking_findings": [],
+        "PM_new_target_runs": 0,
+        "report_sha256": "b1967004a62f7bee2a36eb7a9a189e9e57fcde579aea2883dcfaccc146594384",
+        "descendant_termination": "UNKNOWN",
+        "Phase3_accepted": false
+      },
+      "expected": null
+    },
+    {
+      "value": "Consumed health accepted; 02 next minimum prototype delta design active; no health rerun",
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_health_preparation",
+        "next"
+      ]
+    }
+  ]
+}

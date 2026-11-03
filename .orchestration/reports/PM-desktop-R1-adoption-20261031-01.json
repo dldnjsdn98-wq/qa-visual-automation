@@ -1,0 +1,30 @@
+{
+  "operations": [
+    {
+      "keys": [
+        "desktop_B_boundary_preparation_20261031",
+        "producer_current14_review",
+        "status"
+      ],
+      "expected": "R1_CORRECTION_RUNNING",
+      "value": "R1_SOURCE_CORRECTION_ADOPTED_FRESH_DELTA_SEPARATE"
+    },
+    {
+      "keys": [
+        "desktop_B_boundary_preparation_20261031",
+        "producer_R1_adoption"
+      ],
+      "expected": null,
+      "value": {
+        "pytest": "NOT_RUN",
+        "native": "NOT_RUN",
+        "sha256": "123ddc7a240377dc178f79da382d9148ff9d71fbc5765fe7eb787d7e4215912b",
+        "addon_sha256": "25e48eb42db2fb7985168a21e01febe850f13238f845fc0ee889b75493a8d5fc",
+        "full_batch": "PARTIAL_FRESH_DELTA_IN_PROGRESS",
+        "scope": "R1 native hash lifetime source only",
+        "path": ".orchestration/handoffs/REVIEW-03-desktop-native-hash-R1-20261031-01.md",
+        "finding_count": 0
+      }
+    }
+  ]
+}

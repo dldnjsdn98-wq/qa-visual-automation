@@ -1,0 +1,7 @@
+{
+  "chunk_id": "5334fa",
+  "wall_time_seconds": 0.3828802,
+  "exit_code": 0,
+  "original_token_count": 300,
+  "output": "[\r\n  {\r\n    \"path\": \"frontend/components/catalog.tsx\",\r\n    \"bytes\": 9531,\r\n    \"sha256\": \"68171BA591441C47503026429F7EA1F22AFEF21642B0345AF589460AA5F22EB5\"\r\n  },\r\n  {\r\n    \"path\": \"frontend/components/strings.tsx\",\r\n    \"bytes\": 8578,\r\n    \"sha256\": \"7EB5E71719D4ED101F85C4AE47F458E5B73538E3D8FEEB7CC18ADDCCBEBAD12A\"\r\n  },\r\n  {\r\n    \"path\": \"frontend/tests/string-edit-recovery.test.tsx\",\r\n    \"bytes\": 5753,\r\n    \"sha256\": \"6A30FB94DFC6174C066D5ED789EE5D468796E6985FA04A0414EB42BD15C82C4F\"\r\n  },\r\n  {\r\n    \"path\": \".orchestration/reports/FRONTEND-OCR-001-04-string-edit-recovery-20261030-01/before-catalog.tsx.txt\",\r\n    \"bytes\": 9304,\r\n    \"sha256\": \"4244738643E78AA74A119770C8EEFFCD31EDF661D8CB2B2C929CDDF8C14020BC\"\r\n  },\r\n  {\r\n    \"path\": \".orchestration/reports/FRONTEND-OCR-001-04-string-edit-recovery-20261030-01/before-strings.tsx.txt\",\r\n    \"bytes\": 8578,\r\n    \"sha256\": \"7EB5E71719D4ED101F85C4AE47F458E5B73538E3D8FEEB7CC18ADDCCBEBAD12A\"\r\n  },\r\n  {\r\n    \"path\": \".orchestration/reports/FRONTEND-OCR-001-04-string-edit-recovery-20261030-01/test-before-type-correction.tsx.txt\",\r\n    \"bytes\": 5775,\r\n    \"sha256\": \"B5B2EAABD06BF2F7F14256312A515ACD4119EFB8F0C27F7F4A69B77CDF97CA63\"\r\n  }\r\n]\r\n"
+}

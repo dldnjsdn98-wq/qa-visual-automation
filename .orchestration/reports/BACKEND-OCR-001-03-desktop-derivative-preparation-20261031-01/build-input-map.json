@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "scope": "PREPARATION_ONLY",
+  "execution_authorized": false,
+  "consumer": {
+    "path": "desktop/bootstrap/build_bootstrap.py",
+    "sha256": "e89e825b2b49e314d1144521480da8afcf655b3430d72d32fe3c85a0d34a333c",
+    "current_lock_constant": "HERE / verification-lock.json",
+    "current_candidate_consumption_supported": false,
+    "future_fixed_input_proposal": ".orchestration/reports/BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01/candidate-verification-lock.json",
+    "future_action": "Separate explicit PM activation for one fixed LOCK binding; no CLI/env arbitrary lock path, no copying over history. Repin changed builder source and recompute dependent binding then."
+  },
+  "resolved": [
+    "10 source archive inputs at current accepted source pins",
+    "2 native build-source pins",
+    "7 exact supply-wheel name/version/hash/length metadata pins",
+    "CPython supply ZIP digest/length metadata reused",
+    "fresh selector/bundle candidate syntax and source consumer mapping"
+  ],
+  "inputs": [
+    {
+      "field": "source_files",
+      "status": "RESOLVED_CURRENT_SOURCE_PINS",
+      "consumer": "explicit_lock + collect",
+      "rule": "Exact SOURCE_FILES order and current bytes; backend/__init__.py old pin retained and checked"
+    },
+    {
+      "field": "native_build.source_files",
+      "status": "RESOLVED_CURRENT_SOURCE_PINS",
+      "consumer": "explicit_lock",
+      "rule": "Exact b_host_win.cc/build_bootstrap.py order"
+    },
+    {
+      "field": "packages[*].archive_members",
+      "status": "UNKNOWN",
+      "consumer": "collect/member_bytes",
+      "required": "Complete wheel member -> archive_path SHA256/length list, including dist-info METADATA; no wildcard/discovery"
+    },
+    {
+      "field": "runtime_files",
+      "status": "UNKNOWN",
+      "consumer": "collect/restrict_loader",
+      "required": "Exact DLL/PYD/stdlib/runtime file paths/hash/length/publisher/importer names; no version-only acceptance"
+    },
+    {
+      "field": "native_build.headers_artifact/import_library_artifact/compiler_version/windows_sdk_version",
+      "status": "UNKNOWN",
+      "consumer": "explicit_lock/native_build_inputs",
+      "required": "Reviewed supply artifact and extracted member pins, exact compiler/SDK/CRT"
+    },
+    {
+      "field": "fresh_provision",
+      "status": "PROPOSED_NOT_RELEASE_SELECTED",
+      "consumer": "namespace_inputs -> sealed seed_target/seed_bundle_relative",
+      "required": "Names fixed in build inputs; future custodian signed targets still UNKNOWN"
+    },
+    {
+      "field": "namespace_durability_qualification",
+      "status": "UNKNOWN_NULL",
+      "consumer": "namespace_inputs -> resource104 + native namespace_support",
+      "required": "Reviewed recipe/evidence for exact build/OS/ntdll/NTFS/volume/rights; no fake positive"
+    },
+    {
+      "field": "trust-policy.json",
+      "status": "UNCONFIGURED_PM_OWNED_UNCHANGED",
+      "consumer": "configured_policy/host",
+      "required": "Separate actual public policy/custodian selection; no test-anchor promotion"
+    },
+    {
+      "field": "electron runtime/headers",
+      "status": "UNKNOWN",
+      "consumer": "signed installed catalog/native ABI",
+      "required": "Actual runtime ZIP/headers/import closure pins and qualification, npm wrapper integrity does not qualify them"
+    }
+  ],
+  "namespace_recipe_template": {
+    "schema_version": 1,
+    "recipe_id": "ntfs-directory-ntflushbuffersfileex/v1",
+    "qualification_status": "UNKNOWN_NOT_QUALIFIED",
+    "build_binding_sha256": null,
+    "qualification_evidence_sha256": null,
+    "documentation_url": "https://learn.microsoft.com/en-us/windows-hardware/drivers/ddi/ntifs/nf-ntifs-ntflushbuffersfileex",
+    "api_flags": 0,
+    "file_access_mask": 1048707,
+    "directory_access_mask": 1048967,
+    "os_major": 10,
+    "os_minor": 0,
+    "os_build": null,
+    "ntdll_sha256": null,
+    "filesystem_name": "NTFS",
+    "filesystem_flags": null,
+    "volume_serial": null,
+    "ancestor_lease": "deny-write-delete-open-reparse/1",
+    "barrier_order": "files-bottom-up-directories-readback"
+  },
+  "namespace_template_status": "NOT_A_SUPPLY_ARTIFACT_NOT_SELECTED_BY_CANDIDATE_NULL_VALUES_BLOCK_USE",
+  "hash_cycle_rule": "namespace_inputs build-binding excludes qualification own digest but includes native/source/archive/policy/runtime/toolchain/fresh-selector inputs; archive/policy/runtime/toolchain unknown means build_binding_sha256 remains null",
+  "unchanged_history": [
+    "verification-lock.json",
+    "trust-policy.json",
+    "product sources",
+    "prior AST/source review artifacts"
+  ],
+  "actual_operations": {
+    "download": 0,
+    "install": 0,
+    "build": 0,
+    "load": 0,
+    "start": 0,
+    "provision": 0,
+    "pytest": 0,
+    "DB": 0,
+    "HTTP": 0,
+    "ACL": 0,
+    "delete": 0
+  }
+}

@@ -1,0 +1,314 @@
+{
+  "at": "2026-10-31T04:18:49.702Z",
+  "status": "MATCH",
+  "command": "node docs/progress-tracker-11/publish-tracker.cjs",
+  "cwd": "C:/Dev/qa-visual-automation",
+  "maxInvocations": 1,
+  "requestedModel": "gpt-6.1-sol/medium",
+  "actualModel": "unverified",
+  "activationSha256": "e644299d720fc13cf58756de9a9290a1d51b80f987eb458210ed2318d9c0fb0e",
+  "reviewSha256": "297338795748aaa4b4a3f71cb417dc42909267c37bba404c6dce748082d801ee",
+  "prospectiveAgentsBinding": {
+    "historical": "c8c5e9e9ef27f19090c6e206dbcc14eaf7e0d73f111f5af30b2cb0b219c3f739",
+    "live": "a628402ec1550d7526e38929342842b93f160e4fa28da77d60d5eaf5e7a17696"
+  },
+  "references": [
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/tracker-input.json",
+      "bytes": 35540,
+      "sha256": "ce57705d0733a485a6ac8f5d843f4b85d5e74cebb3f8efb3b02fabe4c0df2c9a",
+      "actualBytes": 35540,
+      "actualSha256": "ce57705d0733a485a6ac8f5d843f4b85d5e74cebb3f8efb3b02fabe4c0df2c9a",
+      "match": true
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/tracker-template.html",
+      "bytes": 78392,
+      "sha256": "6f46bc19f4d3d9d4f4147e2b46934939eb82ad34e60fbad8e917f602b1b29f0f",
+      "actualBytes": 78392,
+      "actualSha256": "6f46bc19f4d3d9d4f4147e2b46934939eb82ad34e60fbad8e917f602b1b29f0f",
+      "match": true
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/board-session-refresh-evidence-20261031-01.json",
+      "bytes": 22123,
+      "sha256": "56a0b9a1aea1eee5eb105c06c6f4f32227c5b7dc79f1dfd0ac168c3ed62f944d",
+      "actualBytes": 22123,
+      "actualSha256": "56a0b9a1aea1eee5eb105c06c6f4f32227c5b7dc79f1dfd0ac168c3ed62f944d",
+      "match": true
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/BOARD_SESSION_REFRESH_HANDOFF-20261031-01.md",
+      "bytes": 3453,
+      "sha256": "39f4d1f80f2df30205661634cd71d9852fee3a7ed7a47805ed113169becb60be",
+      "actualBytes": 3453,
+      "actualSha256": "39f4d1f80f2df30205661634cd71d9852fee3a7ed7a47805ed113169becb60be",
+      "match": true
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/history/board-session-refresh-20261031-01/index.html",
+      "bytes": 101733,
+      "sha256": "118ef85037112b47b442ea0b57afe487254d835773abd15bb954f9c052159866",
+      "actualBytes": 101733,
+      "actualSha256": "118ef85037112b47b442ea0b57afe487254d835773abd15bb954f9c052159866",
+      "match": true
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/history/board-session-refresh-20261031-01/tracker-state.json",
+      "bytes": 32507,
+      "sha256": "2daea848d1f0906215163cb1a76332a4b6c17f95a15173a79ba31a2a107c1b64",
+      "actualBytes": 32507,
+      "actualSha256": "2daea848d1f0906215163cb1a76332a4b6c17f95a15173a79ba31a2a107c1b64",
+      "match": true
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/history/board-session-refresh-20261031-01/tracker-input.json",
+      "bytes": 32222,
+      "sha256": "5df70859e6c596fb0f1639e414092d95b2de95a7ccfe285cb93e15fdcda3385a",
+      "actualBytes": 32222,
+      "actualSha256": "5df70859e6c596fb0f1639e414092d95b2de95a7ccfe285cb93e15fdcda3385a",
+      "match": true
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/history/board-session-refresh-20261031-01/tracker-template.html",
+      "bytes": 76620,
+      "sha256": "558d9b1b84afeac3a0ac5eea4009909b3e3ded29df2a9e4a82da1865db6e59c6",
+      "actualBytes": 76620,
+      "actualSha256": "558d9b1b84afeac3a0ac5eea4009909b3e3ded29df2a9e4a82da1865db6e59c6",
+      "match": true
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/history/board-session-refresh-20261031-01/submission-pins-manual-session-publication-20261030-01.json",
+      "bytes": 1882,
+      "sha256": "79a64fc117f15f445f385ff288211318cccd095fb93f1683af31f4702863bbb7",
+      "actualBytes": 1882,
+      "actualSha256": "79a64fc117f15f445f385ff288211318cccd095fb93f1683af31f4702863bbb7",
+      "match": true
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/session-progress.cjs",
+      "bytes": 4714,
+      "sha256": "b6002516d18a92a6e57ed4e769b8637b296d0b036fc577610b5a6435b8ba0268",
+      "actualBytes": 4714,
+      "actualSha256": "b6002516d18a92a6e57ed4e769b8637b296d0b036fc577610b5a6435b8ba0268",
+      "match": true
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/tracker-model.cjs",
+      "bytes": 11610,
+      "sha256": "b482cafcebd40333ba3e88362e6f0babad1062928b608b532a3a17bbd1b8f5ea",
+      "actualBytes": 11610,
+      "actualSha256": "b482cafcebd40333ba3e88362e6f0babad1062928b608b532a3a17bbd1b8f5ea",
+      "match": true
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/publish-tracker.cjs",
+      "bytes": 3802,
+      "sha256": "71aa013e6b5f526bfdd3fc086f89740afc58e831f6caf6b51f1054e708a322d4",
+      "actualBytes": 3802,
+      "actualSha256": "71aa013e6b5f526bfdd3fc086f89740afc58e831f6caf6b51f1054e708a322d4",
+      "match": true
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/tracker-input.schema.json",
+      "bytes": 12444,
+      "sha256": "026a4069534eb2adbaa2a59102d3f6b94bf5a020918e30317fc76cade08cd469",
+      "actualBytes": 12444,
+      "actualSha256": "026a4069534eb2adbaa2a59102d3f6b94bf5a020918e30317fc76cade08cd469",
+      "match": true
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/tracker-state.schema.json",
+      "bytes": 13588,
+      "sha256": "ce073ff22bdcc1e5cf65a91912a2e97ce7a05f833c09d5aa5e7adc060bf64966",
+      "actualBytes": 13588,
+      "actualSha256": "ce073ff22bdcc1e5cf65a91912a2e97ce7a05f833c09d5aa5e7adc060bf64966",
+      "match": true
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/history/board-session-refresh-20261031-01/evidence/01-EXECUTION_BOARD.json",
+      "bytes": 16731,
+      "sha256": "05b795a237e1184b7caed3b4f5eafb3820e92bbfcc3fe0a6a2059dc7cec3046a",
+      "kind": "stored_source",
+      "actualBytes": 16731,
+      "actualSha256": "05b795a237e1184b7caed3b4f5eafb3820e92bbfcc3fe0a6a2059dc7cec3046a",
+      "match": true
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/history/board-session-refresh-20261031-01/evidence/02-AGENTS.md",
+      "bytes": 38308,
+      "sha256": "c8c5e9e9ef27f19090c6e206dbcc14eaf7e0d73f111f5af30b2cb0b219c3f739",
+      "kind": "stored_source",
+      "actualBytes": 38308,
+      "actualSha256": "c8c5e9e9ef27f19090c6e206dbcc14eaf7e0d73f111f5af30b2cb0b219c3f739",
+      "match": true
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/history/board-session-refresh-20261031-01/evidence/03-PM-fresh-source-adoption-20261031-01.json",
+      "bytes": 2127,
+      "sha256": "e975ac6d8cf38731fad83ebffbc4f11dcb5e94acbf2a859cba505e39311c0bac",
+      "kind": "stored_source",
+      "actualBytes": 2127,
+      "actualSha256": "e975ac6d8cf38731fad83ebffbc4f11dcb5e94acbf2a859cba505e39311c0bac",
+      "match": true
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/history/board-session-refresh-20261031-01/evidence/04-REVIEW-E7-F1-F2-correction-20261031-01.md",
+      "bytes": 4904,
+      "sha256": "608d9dca08ba7537f37b77ca6e42e4622c9acb89764f32c9d7b4d1529a3200a6",
+      "kind": "stored_source",
+      "actualBytes": 4904,
+      "actualSha256": "608d9dca08ba7537f37b77ca6e42e4622c9acb89764f32c9d7b4d1529a3200a6",
+      "match": true
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/history/board-session-refresh-20261031-01/evidence/05-PM-remaining-requirements-disposition-20261031-01.md",
+      "bytes": 12688,
+      "sha256": "b6e0dc274c0be9611a443a1a0dfc93e8c1daa44c30c8fcb0a6d3c65d7ee2c357",
+      "kind": "stored_source",
+      "actualBytes": 12688,
+      "actualSha256": "b6e0dc274c0be9611a443a1a0dfc93e8c1daa44c30c8fcb0a6d3c65d7ee2c357",
+      "match": true
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/history/board-session-refresh-20261031-01/evidence/06-REVIEW-04-closed-startup-source-20261031-01.md",
+      "bytes": 12926,
+      "sha256": "92dd26f062bb0bdd1f08c56f7277768df7c80c93cedf1a0012404e1933c5fe7a",
+      "kind": "stored_source",
+      "actualBytes": 12926,
+      "actualSha256": "92dd26f062bb0bdd1f08c56f7277768df7c80c93cedf1a0012404e1933c5fe7a",
+      "match": true
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/history/board-session-refresh-20261031-01/evidence/07-REVIEW-03-fresh-commit-source-20261031-01.md",
+      "bytes": 15675,
+      "sha256": "1c4f7d08eacb219a84e6e23d9b351465c22ddcf2ea418aabff0f2bcdc1db6956",
+      "kind": "stored_source",
+      "actualBytes": 15675,
+      "actualSha256": "1c4f7d08eacb219a84e6e23d9b351465c22ddcf2ea418aabff0f2bcdc1db6956",
+      "match": true
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/history/board-session-refresh-20261031-01/evidence/08-PM-situation-edit-adoption-20261031-01.json",
+      "bytes": 1531,
+      "sha256": "67645321bd9d46299d52858cd638355bcc8fb51cedbd9e036c59737c58c4ccf5",
+      "kind": "stored_source",
+      "actualBytes": 1531,
+      "actualSha256": "67645321bd9d46299d52858cd638355bcc8fb51cedbd9e036c59737c58c4ccf5",
+      "match": true
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/history/board-session-refresh-20261031-01/evidence/09-PM-expected-position-adoption-20261031-01.json",
+      "bytes": 1853,
+      "sha256": "3c7848b45001d8a1b6243c8796571fe1e644a29f4929e25204698b3b81788fd8",
+      "kind": "stored_source",
+      "actualBytes": 1853,
+      "actualSha256": "3c7848b45001d8a1b6243c8796571fe1e644a29f4929e25204698b3b81788fd8",
+      "match": true
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/EXECUTION_BOARD.json",
+      "bytes": 16731,
+      "sha256": "05b795a237e1184b7caed3b4f5eafb3820e92bbfcc3fe0a6a2059dc7cec3046a",
+      "kind": "live_source",
+      "actualBytes": 16731,
+      "actualSha256": "05b795a237e1184b7caed3b4f5eafb3820e92bbfcc3fe0a6a2059dc7cec3046a",
+      "match": true
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/AGENTS.md",
+      "bytes": 41799,
+      "sha256": "a628402ec1550d7526e38929342842b93f160e4fa28da77d60d5eaf5e7a17696",
+      "kind": "prospective_live_policy",
+      "actualBytes": 41799,
+      "actualSha256": "a628402ec1550d7526e38929342842b93f160e4fa28da77d60d5eaf5e7a17696",
+      "match": true
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/reports/PM-fresh-source-adoption-20261031-01.json",
+      "bytes": 2127,
+      "sha256": "e975ac6d8cf38731fad83ebffbc4f11dcb5e94acbf2a859cba505e39311c0bac",
+      "kind": "live_source",
+      "actualBytes": 2127,
+      "actualSha256": "e975ac6d8cf38731fad83ebffbc4f11dcb5e94acbf2a859cba505e39311c0bac",
+      "match": true
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/handoffs/REVIEW-E7-F1-F2-correction-20261031-01.md",
+      "bytes": 4904,
+      "sha256": "608d9dca08ba7537f37b77ca6e42e4622c9acb89764f32c9d7b4d1529a3200a6",
+      "kind": "live_source",
+      "actualBytes": 4904,
+      "actualSha256": "608d9dca08ba7537f37b77ca6e42e4622c9acb89764f32c9d7b4d1529a3200a6",
+      "match": true
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/handoffs/PM-remaining-requirements-disposition-20261031-01.md",
+      "bytes": 12688,
+      "sha256": "b6e0dc274c0be9611a443a1a0dfc93e8c1daa44c30c8fcb0a6d3c65d7ee2c357",
+      "kind": "live_source",
+      "actualBytes": 12688,
+      "actualSha256": "b6e0dc274c0be9611a443a1a0dfc93e8c1daa44c30c8fcb0a6d3c65d7ee2c357",
+      "match": true
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/handoffs/REVIEW-04-closed-startup-source-20261031-01.md",
+      "bytes": 12926,
+      "sha256": "92dd26f062bb0bdd1f08c56f7277768df7c80c93cedf1a0012404e1933c5fe7a",
+      "kind": "live_source",
+      "actualBytes": 12926,
+      "actualSha256": "92dd26f062bb0bdd1f08c56f7277768df7c80c93cedf1a0012404e1933c5fe7a",
+      "match": true
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/handoffs/REVIEW-03-fresh-commit-source-20261031-01.md",
+      "bytes": 15675,
+      "sha256": "1c4f7d08eacb219a84e6e23d9b351465c22ddcf2ea418aabff0f2bcdc1db6956",
+      "kind": "live_source",
+      "actualBytes": 15675,
+      "actualSha256": "1c4f7d08eacb219a84e6e23d9b351465c22ddcf2ea418aabff0f2bcdc1db6956",
+      "match": true
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/reports/PM-situation-edit-adoption-20261031-01.json",
+      "bytes": 1531,
+      "sha256": "67645321bd9d46299d52858cd638355bcc8fb51cedbd9e036c59737c58c4ccf5",
+      "kind": "live_source",
+      "actualBytes": 1531,
+      "actualSha256": "67645321bd9d46299d52858cd638355bcc8fb51cedbd9e036c59737c58c4ccf5",
+      "match": true
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/reports/PM-expected-position-adoption-20261031-01.json",
+      "bytes": 1853,
+      "sha256": "3c7848b45001d8a1b6243c8796571fe1e644a29f4929e25204698b3b81788fd8",
+      "kind": "live_source",
+      "actualBytes": 1853,
+      "actualSha256": "3c7848b45001d8a1b6243c8796571fe1e644a29f4929e25204698b3b81788fd8",
+      "match": true
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/index.html",
+      "bytes": 101733,
+      "sha256": "118ef85037112b47b442ea0b57afe487254d835773abd15bb954f9c052159866",
+      "actualBytes": 101733,
+      "actualSha256": "118ef85037112b47b442ea0b57afe487254d835773abd15bb954f9c052159866",
+      "match": true
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/tracker-state.json",
+      "bytes": 32507,
+      "sha256": "2daea848d1f0906215163cb1a76332a4b6c17f95a15173a79ba31a2a107c1b64",
+      "actualBytes": 32507,
+      "actualSha256": "2daea848d1f0906215163cb1a76332a4b6c17f95a15173a79ba31a2a107c1b64",
+      "match": true
+    }
+  ],
+  "binding": true,
+  "contentRevision": 7,
+  "snapshotAt": "2026-10-31T04:04:15.491Z",
+  "baselinePublication": 5,
+  "ownedPublisherActive": false,
+  "basis": "No owned command running; last publisher observed exit0; no host probe",
+  "appRunningObserved": "UNKNOWN"
+}

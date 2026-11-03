@@ -1,0 +1,28 @@
+{
+  "operations": [
+    {
+      "expected": null,
+      "value": {
+        "difficulty": "medium",
+        "reason": "Independent exact execution and publication evidence review, no source redesign",
+        "owner_report_sha256": "2028ca9e8d0edcc0067574503e1a26bb1685c1ab01b6d649c2b5efc903c12829",
+        "thread": "01a06d9e-1f60-74e0-b8f2-c5af626c0f32",
+        "owner_handoff_sha256": "556b103eaeea9a158395818f805698c6add6387a54528819236f8977b75a918f",
+        "actual_model": "unverified",
+        "status": "DELIVERED_PENDING_VERDICT",
+        "requested_reasoning": "medium",
+        "utc": "2026-10-22T14:45:19.2633650+00:00",
+        "PM_whole_read_pair": true,
+        "delivered": true,
+        "requested_model": "gpt-6.1-sol"
+      },
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_health_preparation",
+        "corrected_wrapper_exact_one",
+        "review_dispatch"
+      ]
+    }
+  ]
+}

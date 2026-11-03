@@ -1,0 +1,104 @@
+[
+  {
+    "path": "AGENTS.md",
+    "bytes": 15721,
+    "sha256": "99145b016db5b87c3f37bddd9bda2d8118d57ec0a626b433773bc4b4c38e89be",
+    "ancestry_nonreparse": true
+  },
+  {
+    "path": "docs/prompts/05_ocr_verification.md",
+    "bytes": 2682,
+    "sha256": "564238023e5c7ae3de5c4f1fe76ee107394516d4a58b36540ee3e493ebfe8e17",
+    "ancestry_nonreparse": true
+  },
+  {
+    "path": ".orchestration/handoffs/PM-precreate-composition-activation-20261013-01.md",
+    "bytes": 5250,
+    "sha256": "aee5788c52f777217b57da1e42ce8b6ec2330ba6ee7f53541e99096f19b17da4",
+    "ancestry_nonreparse": true
+  },
+  {
+    "path": ".orchestration/handoffs/PM-probe-adapter-source-fake-closure-20261012-01.md",
+    "bytes": 3361,
+    "sha256": "8d471ad44dc9e847985260af2f92e7a75f64fb80ebfdcab595505d449a6ee788",
+    "ancestry_nonreparse": true
+  },
+  {
+    "path": "worker/ocr/preparation_collector.py",
+    "bytes": 10828,
+    "sha256": "2d5827037738657c9699491b09d61e2bead910e4e3cbd793aa2cd6b9687195e2",
+    "ancestry_nonreparse": true
+  },
+  {
+    "path": "worker/ocr/preparation_guard.py",
+    "bytes": 20910,
+    "sha256": "18bd7a2496a9122dd04e516cdb30dbbe7c2c981262804253949a2931e781a294",
+    "ancestry_nonreparse": true
+  },
+  {
+    "path": "worker/ocr/preparation_windows_binding.py",
+    "bytes": 27063,
+    "sha256": "9338f17a131131448faa6971c980d3dc6195fdc891dd4a0d9c6b05a91b7ba3be",
+    "ancestry_nonreparse": true
+  },
+  {
+    "path": "worker/ocr/preparation_probe_adapter.py",
+    "bytes": 26202,
+    "sha256": "1edf51b8c3904d345bb8de3b70cbaaed3a72e2a92f1d1f2a703682264f8fa0a2",
+    "ancestry_nonreparse": true
+  },
+  {
+    "path": "worker/ocr/preparation_probe_supervisor.py",
+    "bytes": 31356,
+    "sha256": "06d742e281e59697950d337411053c3d5c872bd37ad5e53e864bf71b7b44b728",
+    "ancestry_nonreparse": true
+  },
+  {
+    "path": "docs/architecture/ocr31210-candidate-preparation-20261009-01.md",
+    "bytes": 30357,
+    "sha256": "3dd2f191eed9288decfee9cf5975afc69bbb9287e998a7d677053ec7f37f1d0f",
+    "ancestry_nonreparse": true
+  },
+  {
+    "path": "docs/architecture/probe-receipt-adapter-20261011-01.md",
+    "bytes": 20647,
+    "sha256": "d87b2e2c4d7cb467106d9eb95fa6b0eb645a295f7af24600dd82abea621226c2",
+    "ancestry_nonreparse": true
+  },
+  {
+    "path": ".orchestration/handoffs/OCR-001-05-prototype-precreate-collector-20261009-01.md",
+    "bytes": 6085,
+    "sha256": "81be742afb0537b16252fca9c30e71e2dd3409143106f16f2ffd9a00db8b94a6",
+    "ancestry_nonreparse": true
+  },
+  {
+    "path": ".orchestration/handoffs/OCR-001-05-prototype-precreate-windows-binding-20261009-01.md",
+    "bytes": 7882,
+    "sha256": "aac01135c2968ed53a42ff5f795e7abc57a638243748b87b140d0324f668fecb",
+    "ancestry_nonreparse": true
+  },
+  {
+    "path": ".orchestration/handoffs/OCR-001-05-prototype-probe-receipt-adapter-20261012-01.md",
+    "bytes": 3937,
+    "sha256": "11d24f0836b6140f0b3e916ac4ed21bbc55c1b7c319f8889ba89e5940fefc27f",
+    "ancestry_nonreparse": true
+  },
+  {
+    "path": ".orchestration/handoffs/REVIEW-OCR-001-08-prototype-precreate-collector-20261009-01.md",
+    "bytes": 4480,
+    "sha256": "af8da093ce54a3fe5f22afe74d57bf71a61b191ae22d16f6ce857e0d7f7aa94c",
+    "ancestry_nonreparse": true
+  },
+  {
+    "path": ".orchestration/handoffs/TEMPLATE.md",
+    "bytes": 261,
+    "sha256": "c96c6986488e95cc0ef5042fdaa6f6568cfa37fafce4bc2de75ad595876d3b8f",
+    "ancestry_nonreparse": true
+  },
+  {
+    "path": "pyproject.toml",
+    "bytes": 1064,
+    "sha256": "55aff766409ac914d161f7c42ddfda7e8a8f8d80213791af6b23fe595423ce57",
+    "ancestry_nonreparse": true
+  }
+]

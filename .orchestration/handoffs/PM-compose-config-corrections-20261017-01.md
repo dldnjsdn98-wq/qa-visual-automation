@@ -1,0 +1,7 @@
+# BACKEND-OCR-001 /03 CC-01/02 narrow correction
+
+PM2f3813 whole-read/pinmatched08 report9580/ddabd48994f2ecf33a8eda336ff078dbb460bd730859cee59153f6b0bff04bc5 and handoff3839/7a9f951a96c94be67bde6f927ebfeb5d11e0f4233ef27a7f57bdbbe84298ca9f. CHANGES_REQUESTED adopted. Existing03 owns same compose-config.ps1 only plus new correction pair, old reports preserved. No run/claim creation; human max1 authorization remains unconsumed.
+
+Correct CC-01: authoritative final verdict after guarded cleanup; cleanup wait/metadata/disposal errors revoke provisional success, never promote prior STOP. Correct CC-02: claim-created/consumed state immediately after successful CreateNew return before fallible Write/Flush/Dispose; preserve partial claim and attempt safe receipt without reset. Keep original argv/pins/env/timeout/output scope unchanged. Preserve original script as a named historical snapshot in own packet before editing so prior review pins remain traceable; no executable alternate entry point or retry route. No CLI/surrogate process tests, only named static parse/inspection. Submit precise diff/new script and own correction pins for focused08 rereview. No new human question or fullQ0 redesign.
+
+Requested gpt-6.1-sol/high, actual unverified: exception/async-process result accuracy justifies high for this correction. Root C:/Dev/qa-visual-automation. Shared4 PM-only. No accepted config/test/ignore edits, runtime/probe/DB/Docker start/install/security/delete/push. Existing max1 actualruns0 and all historical evidence preserved.

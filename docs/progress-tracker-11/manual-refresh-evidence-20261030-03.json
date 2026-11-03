@@ -1,0 +1,292 @@
+{
+  "owner": "11",
+  "userRequest": {
+    "thread": "01a189f4-f527-7280-b1c6-ced6e8798be1",
+    "turn": "01a18bea-1a02-7c23-8e61-9c6e1abb40c8",
+    "message": "01a18bea-1a61-7681-a048-237088e220a2",
+    "text": "갱신한번만",
+    "source": "Direct human text; ambient URL excluded"
+  },
+  "requestedModel": "gpt-6.1-sol/medium",
+  "actualModel": "unverified",
+  "cutoff": "2026-10-30T08:26:43.568Z",
+  "atomic": false,
+  "sources": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 31192,
+      "sha256": "15ddc765757fd28b7a0436747cb31b6b47cd706a3b635d5649881161597ad057",
+      "readStartedAt": "2026-10-30T08:26:33.992Z",
+      "readFinishedAt": "2026-10-30T08:26:33.992Z",
+      "savedCopy": "history/manual-refresh-20261030-03/evidence/01-AGENTS.md"
+    },
+    {
+      "path": ".orchestration/reports/PM-q0-management-preparation-20261005-01/record.json",
+      "bytes": 584038,
+      "sha256": "f5b75d53f11c4e6d79d1b292efb8ba1b5048f3dd10ddfb931be2d0768577fd73",
+      "readStartedAt": "2026-10-30T08:26:33.993Z",
+      "readFinishedAt": "2026-10-30T08:26:33.994Z",
+      "savedCopy": "history/manual-refresh-20261030-03/evidence/02-record.json"
+    },
+    {
+      "path": ".orchestration/reports/REVIEW-OCR-001-08-precreate-native-entry-source-result-20261030-01.md",
+      "bytes": 8344,
+      "sha256": "fe31cc9e45cf826ed8121c00c1a4df4301a0cfe101c0fb2c32ab8bf49d776148",
+      "readStartedAt": "2026-10-30T08:26:33.996Z",
+      "readFinishedAt": "2026-10-30T08:26:33.997Z",
+      "savedCopy": "history/manual-refresh-20261030-03/evidence/03-REVIEW-OCR-001-08-precreate-native-entry-source-result-20261030-01.md"
+    },
+    {
+      "path": ".orchestration/reports/REVIEW-OCR-001-08-preparation-control-reader-20261030-01.md",
+      "bytes": 9141,
+      "sha256": "4fd155f92a71a2a97b3ea1ff6132a03761e6ccc86b5515c8d17155a8024ec651",
+      "readStartedAt": "2026-10-30T08:26:33.997Z",
+      "readFinishedAt": "2026-10-30T08:26:33.998Z",
+      "savedCopy": "history/manual-refresh-20261030-03/evidence/04-REVIEW-OCR-001-08-preparation-control-reader-20261030-01.md"
+    },
+    {
+      "path": ".orchestration/reports/REVIEW-OCR-001-08-control-os-provider-20261030-01.md",
+      "bytes": 14517,
+      "sha256": "69aee63b1bfa72e75335f68d825c224de6cb46b1da85f875b3e25e3559efa2a6",
+      "readStartedAt": "2026-10-30T08:26:33.999Z",
+      "readFinishedAt": "2026-10-30T08:26:33.999Z",
+      "savedCopy": "history/manual-refresh-20261030-03/evidence/05-REVIEW-OCR-001-08-control-os-provider-20261030-01.md"
+    },
+    {
+      "path": ".orchestration/reports/REVIEW-OCR-001-08-control-collection-20261030-01.md",
+      "bytes": 17412,
+      "sha256": "c459efa4d5d576b33548e4d9b72bfe54bebdfdb8f47ecddc52f2c9fba8792609",
+      "readStartedAt": "2026-10-30T08:26:34.000Z",
+      "readFinishedAt": "2026-10-30T08:26:34.000Z",
+      "savedCopy": "history/manual-refresh-20261030-03/evidence/06-REVIEW-OCR-001-08-control-collection-20261030-01.md"
+    },
+    {
+      "path": ".orchestration/reports/PM-vitest-fresh-failure-adoption-20261030-01.json",
+      "bytes": 1129,
+      "sha256": "63b90cb57f0c920667cfa06ed9b1dc4a5549e541df388c2e588f6c39a67fe947",
+      "readStartedAt": "2026-10-30T08:26:34.002Z",
+      "readFinishedAt": "2026-10-30T08:26:34.002Z",
+      "savedCopy": "history/manual-refresh-20261030-03/evidence/07-PM-vitest-fresh-failure-adoption-20261030-01.json"
+    },
+    {
+      "path": ".orchestration/handoffs/PM-control-native-fixture-preparation-20261030-01.md",
+      "bytes": 4789,
+      "sha256": "8653c75e8218dd7ff56c556d93debf46920748b3b935e21f477b5e59700f09a3",
+      "readStartedAt": "2026-10-30T08:26:34.003Z",
+      "readFinishedAt": "2026-10-30T08:26:34.003Z",
+      "savedCopy": "history/manual-refresh-20261030-03/evidence/08-PM-control-native-fixture-preparation-20261030-01.md"
+    },
+    {
+      "path": ".orchestration/handoffs/OCR-001-05-control-native-fixture-preparation-result-20261030-01.md",
+      "bytes": 11648,
+      "sha256": "720218befb18c76870ff5da16ca0ba3ed0bbd246c8a5622d31a058f8c3946101",
+      "readStartedAt": "2026-10-30T08:26:43.568Z",
+      "readFinishedAt": "2026-10-30T08:26:43.568Z",
+      "savedCopy": "history/manual-refresh-20261030-03/evidence/09-OCR-001-05-control-native-fixture-preparation-result-20261030-01.md"
+    }
+  ],
+  "history": [
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/history/manual-refresh-20261030-03/index.html",
+      "bytes": 67259,
+      "sha256": "d076857331dffce09ff79a1df1b8bb5306725597c166a235e5096a56fcc0a15b"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/history/manual-refresh-20261030-03/tracker-state.json",
+      "bytes": 8792,
+      "sha256": "c401beae5afcb25210ea85e9083765908757a39731308bded7d1b1ad1036e8e8"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/history/manual-refresh-20261030-03/tracker-input.json",
+      "bytes": 8507,
+      "sha256": "48a7991339f21e381479a0fe0fa71792080d5e3fbe2ba646a79940511af631a5"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/history/manual-refresh-20261030-03/tracker-template.html",
+      "bytes": 61765,
+      "sha256": "46598c7777900ad076aced12ee42cf7dd98b93a5accfea4f58cc69bf5f66a4e1"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/history/manual-refresh-20261030-03/submission-pins-manual-publication-20261030-02.json",
+      "bytes": 1860,
+      "sha256": "8ba30730823355cfca27b86f4d718fee54c64a1c34fcedf53ef010de34e0bffb"
+    }
+  ],
+  "selections": {
+    "nativeEntry": {
+      "PM_review_whole_read_hash_match": true,
+      "current_source_test_pins_match": true,
+      "review_sha256": "fe31cc9e45cf826ed8121c00c1a4df4301a0cfe101c0fb2c32ab8bf49d776148",
+      "verdict": "ACCEPTED_SOURCE_AND_RECORDED_FIXED_FAKE_ONLY",
+      "new_findings": 0,
+      "tests": 60,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "independent_execution_evidence_checked": true,
+      "grant": "1/1_CONSUMED_NO_SECOND",
+      "scope": "Two new files and recorded fixed fake only",
+      "native_ready": false,
+      "current_runtime": "UNKNOWN",
+      "current_quiescence": "UNKNOWN",
+      "current_child_termination": "UNKNOWN",
+      "actual02_authorized": false,
+      "phase3": "BLOCKED",
+      "remaining_native_gate": [
+        "External exact packet",
+        "Current SystemRoot and four content pins",
+        "Native enforcement and content freeze evidence",
+        "Live control-plane reader and capability binding"
+      ],
+      "next": "Preserve accepted implementation and test evidence; no repeat of completed mapping/source/fake; actual read requires separate satisfied native gate"
+    },
+    "reader": {
+      "review": ".orchestration/reports/REVIEW-OCR-001-08-preparation-control-reader-20261030-01.md",
+      "review_sha256": "4fd155f92a71a2a97b3ea1ff6132a03761e6ccc86b5515c8d17155a8024ec651",
+      "handoff_sha256": "4c603c16546448829a1b1ffc16e772e18a2d23f80f9b413c6f1049c688ef700e",
+      "PM_whole_read_pair": true,
+      "current_source_test_hashes_match": true,
+      "independent_recorded_tests": 43,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "owned_exit": 0,
+      "attempts": 1,
+      "cycle": "CLOSED_FIRST_PASS_NO_RERUN",
+      "new_PM_behavior_tests": 0,
+      "resolved": "Bounded explicit IO control acquisition seam implemented and independently reviewed",
+      "remaining": [
+        "Real OS provider and native composition unbound",
+        "Trusted external activation and live packet absent",
+        "Current environment and enforceable OS name identity lifetime not qualified",
+        "New module not automatically included in existing native source pins"
+      ],
+      "native_status": "NOT_READY",
+      "actual02_authorized": false,
+      "phase3": "BLOCKED",
+      "historical_DBclosure": "UNKNOWN"
+    },
+    "provider": {
+      "review": ".orchestration/reports/REVIEW-OCR-001-08-control-os-provider-20261030-01.md",
+      "review_sha256": "69aee63b1bfa72e75335f68d825c224de6cb46b1da85f875b3e25e3559efa2a6",
+      "handoff_sha256": "52b04fe7ea3a9ebe0c5cf5250afb8911267ca118dbb5a631feb425171e532a82",
+      "PM_whole_read_pair": true,
+      "current_source_test_hashes_match": true,
+      "independently_verified_recorded_tests": 70,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "owned_exit": 0,
+      "attempts": 1,
+      "cycle": "CLOSED_FIRST_PASS_NO_RERUN",
+      "PM_behavior_executions": 0,
+      "resolved": "Concrete injected Win32 control read session provider source and recorded fake results",
+      "remaining": [
+        "Native composition and collect wiring",
+        "Authenticated external activation and current packet",
+        "Ancestor/name continuity and writable-map exclusion",
+        "Wall latency and actual Windows qualification"
+      ],
+      "native_status": "NOT_READY",
+      "actual02_authorized": false,
+      "phase3": "BLOCKED",
+      "historical_DBclosure": "UNKNOWN"
+    },
+    "collection": {
+      "review": ".orchestration/reports/REVIEW-OCR-001-08-control-collection-20261030-01.md",
+      "review_sha256": "c459efa4d5d576b33548e4d9b72bfe54bebdfdb8f47ecddc52f2c9fba8792609",
+      "handoff_sha256": "40927a2efd210bb9326c70ead66a6523b56174f23773b87181fe4e97a4572428",
+      "PM_whole_read_pair": true,
+      "current_source_test_hashes_match": true,
+      "independently_verified_recorded_tests": 38,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "owned_exit": 0,
+      "attempts": 1,
+      "cycle": "CLOSED_FIRST_PASS_NO_RERUN",
+      "PM_behavior_executions": 0,
+      "resolved": "Expected scope to accepted provider and reader to coherent detached preparation/lifetime evidence",
+      "remaining": [
+        "Actual native DLL ABI qualification",
+        "Trusted issuer current packet and reviewed source inclusion",
+        "Current content/environment identities",
+        "Ancestor/name continuity",
+        "Writable mapping exclusion",
+        "Synchronous call wall latency"
+      ],
+      "next_candidate": "New benign review fixture exact harness preparation and review; actual execution not activated",
+      "native_status": "NOT_READY",
+      "execute": false,
+      "authority": false,
+      "actual02_authorized": false,
+      "phase3": "BLOCKED",
+      "historical_DBclosure": "UNKNOWN"
+    },
+    "nativeFixture": {
+      "task": "OCR-001",
+      "owner": "05",
+      "status": "SOURCE_PURE18_AND_NATIVE_CANDIDATE_IN_INDEPENDENT_REVIEW",
+      "handoff": ".orchestration/handoffs/PM-control-native-fixture-preparation-20261030-01.md",
+      "difficulty": "high",
+      "requested_model": "gpt-6.1-sol",
+      "requested_reasoning": "high",
+      "actual_model": "unverified",
+      "delivery": "SUCCESS_05_TURN_01a18bd6-be7d-7e40-9e52-52676610567a_IN_PROGRESS_RESULTS_PENDING",
+      "native_execution": "NOT_AUTHORIZED_PENDING_EXACT_HARNESS_REVIEW_AND_PM_DECISION",
+      "independent_review": "DISPATCH_SUCCESS_EXISTING_08_SOL_HIGH_ACTUAL_UNVERIFIED",
+      "owner_submission": {
+        "handoff": ".orchestration/handoffs/OCR-001-05-control-native-fixture-preparation-result-20261030-01.md",
+        "sha256": "720218befb18c76870ff5da16ca0ba3ed0bbd246c8a5622d31a058f8c3946101",
+        "PM_whole_read": true,
+        "source_test_wrapper_manifest_hashes_match": true,
+        "reported_pure_tests": 18,
+        "recorded_test_exit": 0,
+        "recorded_test_termination": "EXIT_OBSERVED",
+        "PM_behavior_reruns": 0,
+        "native_candidate": "PREPARED_NOT_AUTHORIZED",
+        "review_result": "PENDING",
+        "specific_risk_review": "Expected OS failure classification and parent timeout/process-handle retention under actual app command lifetime"
+      }
+    },
+    "frontendFailure": {
+      "PM_review_whole_read_hash_match": true,
+      "review_sha256": "36f2d57ef0bf1c850f00290f2114884a3dabfdfdcaf6d3fc6c05d07ea957d642",
+      "verdict": "ACCEPTED_SINGLE_STARTUP_FAILURE_EVIDENCE_ONLY",
+      "new_findings": 0,
+      "owned_command_exit": 1,
+      "ongoing_session": null,
+      "behavior": "NOT_RUN_STARTUP_BLOCKED",
+      "enforcer": "UNKNOWN",
+      "auto_review_rejection_observed": false,
+      "grant": "1/1_CONSUMED",
+      "additional_execution_authorized": false,
+      "next": "Preserve failure and source/type acceptance; no unchanged retry/permission loop/config-runtime bypass; wait for concrete permissible remediation evidence"
+    },
+    "testPolicy": {
+      "human_thread": "01a0d49d-f040-7e93-954c-25fcebdae0a8",
+      "human_message": "01a18b6c-c3e3-7472-b9f8-529e6e7b161c",
+      "PM_direct_read": true,
+      "instruction": "테스트에 사용할 승인 필요한거는 그냥 묻지말고 진행해줘",
+      "expires": null,
+      "scope": "PM decides routine project test permissions/exact execution and normal cleanup of newly test-generated temporary files without repeated user questions",
+      "preserved": "Independent review/fixed purpose commands maximum2 per cycle/termination/ownership/tool-denial no bypass/historical consumed rights",
+      "excluded": "Existing user/source/evidence deletion, DB destruction, out-of-scope installation/account/security, remote push/deployment",
+      "agents_before": ".orchestration/reports/PM-test-autonomy-20261030-AGENTS-before.md",
+      "agents_before_sha256": "4ef46366c50c315319ec19c73a54951bc04db326f416f8531631ceedeb6f1e80",
+      "agents_current_sha256": "15ddc765757fd28b7a0436747cb31b6b47cd706a3b635d5649881161597ad057",
+      "ongoing_vitest_scope": "Exact previously approved1 unchanged; no duplicate/restart/count expansion",
+      "role_delivery": "Apply live policy at next natural assignment; do not interrupt running test"
+    }
+  },
+  "sourceVerifiedMeaning": "Saved PM/reviewer bytes; owner pure18 still pending review. No live runtime/app or native proof",
+  "appRunningObserved": "UNKNOWN",
+  "scheduledHold": true,
+  "tests": "NOT_RUN",
+  "publish": "NOT_RUN_AWAITING_REVIEW_AND_PM_EXACT_ACTIVATION",
+  "staticBaseline": {
+    "htmlSha256": "d076857331dffce09ff79a1df1b8bb5306725597c166a235e5096a56fcc0a15b",
+    "stateSha256": "c401beae5afcb25210ea85e9083765908757a39731308bded7d1b1ad1036e8e8",
+    "canonicalInlineMatch": true
+  }
+}

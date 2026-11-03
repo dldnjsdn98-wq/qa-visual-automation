@@ -1,0 +1,7 @@
+{
+  "chunk_id": "a2b7a2",
+  "wall_time_seconds": 2.2384991,
+  "exit_code": 0,
+  "original_token_count": 20,
+  "output": "\n> qa-visual-automation-web@0.1.0 typecheck\n> tsc --noEmit --incremental false\n\n"
+}

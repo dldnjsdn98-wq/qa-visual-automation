@@ -1,0 +1,12 @@
+# Handoff
+- Task / owner: BACKEND-OCR-001 /03; isolated-db-config-20261014-01; 중/solmedium requested, actual unverified.
+- Status: BLOCKED_FILESYSTEM_WRITE, not READY_FOR_REVIEW. Activation read06a582; scope configuration/pure checks only.
+- Actual changes: own blocked report/handoff/evidence directory only. Config/test drafts memory-only; absent runnable artifact, no workaround save.
+- Exact denied targets: C:/Dev/qa-visual-automation/backend/dev/isolated-db via IO.Directory.CreateDirectory; C:/Dev/qa-visual-automation/tests/backend/test_isolated_db_config.py via IO.File.Open CreateNew.
+- Raw reasons: Access to the path 'C:\Dev\qa-visual-automation\backend\dev\isolated-db' is denied. / Access to the path 'C:\Dev\qa-visual-automation\tests\backend\test_isolated_db_config.py' is denied.
+- Command/result: f35de4/exit1 batch write failed. Missing-parent/nullstream diagnostics followed because batch did not Stop-on-error; no manual new retry/alternate route. Future evidence writes use ErrorActionPreferenceStop.
+- Checks: pure/static/unittest NOT_RUN; pure attempts0. No Docker/DB/appstartup/host/native/provider queries. Existing named config hashes recorded before write, preservation read rechecked separately.
+- Contract/branch/commit: none/null/null.
+- Review: no absent artifacts sent for08 review; blocked result toPM.
+- Next owner: PM consolidates exact new-folder/test write permission issue, preserves no-retry/no-bypass. No direct runtime/user rerun instructions.
+- Limits: ports/names/volume availabilityUNKNOWN; oldownershipUNKNOWN/exit5/STOP/terminationUNKNOWN/consumed/live0/fullQ0NO_GO/Phase3IN_PROGRESS preserved. No installs/start/security/delete/push/config-old/shared4 changes.

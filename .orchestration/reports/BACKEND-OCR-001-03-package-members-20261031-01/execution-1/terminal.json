@@ -1,0 +1,17 @@
+{
+  "status": "EXITED",
+  "exit_code": 1,
+  "plan_sha256": "1cfe89038eaad203f35403901a0d98d6d0bcb51f3c94f3cf531311179311582c",
+  "child_pid": 55252,
+  "completed_utc": "2026-10-31T05:23:28.3060690+00:00",
+  "stdout": {
+    "path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-package-members-20261031-01\\execution-1\\stdout.bin",
+    "length": 793,
+    "sha256": "58e1b2456396298cf452177963ed2fbfbc04a974a1870564c20c5ba03a369796"
+  },
+  "stderr": {
+    "path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-package-members-20261031-01\\execution-1\\stderr.bin",
+    "length": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

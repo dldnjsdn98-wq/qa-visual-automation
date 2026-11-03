@@ -1,0 +1,32 @@
+{
+  "operations": [
+    {
+      "value": "DESIGN_ADOPTED_FRESH_SOURCE_RUNNING",
+      "keys": [
+        "desktop_B_boundary_preparation_20261031",
+        "seed_contract_review",
+        "status"
+      ],
+      "expected": "S1_CORRECTION_UNDER_REVIEW"
+    },
+    {
+      "value": {
+        "sha256": "b4203b4a7236ed0d7e5c0772f89274449c4a012563c8b034b1bc8b971cf55c8d",
+        "provision_authorized": false,
+        "start_observed": true,
+        "finding_count": 0,
+        "requested_model": "gpt-6.1-sol/xhigh",
+        "turn": "01a18fdf-d102-7562-a958-3d8ff5bdb906",
+        "addon_pin_preserved": "25e48eb42db2fb7985168a21e01febe850f13238f845fc0ee889b75493a8d5fc",
+        "actual": "unverified",
+        "scope": "Seed plusS1 design/source activation only",
+        "path": ".orchestration/handoffs/REVIEW-provision-commit-correction-20261031-01.md"
+      },
+      "keys": [
+        "desktop_B_boundary_preparation_20261031",
+        "seed_adoption"
+      ],
+      "expected": null
+    }
+  ]
+}

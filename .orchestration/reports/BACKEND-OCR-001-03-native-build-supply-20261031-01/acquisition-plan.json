@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "task": "BACKEND-OCR-001",
+  "authority": "PM exact native-build-supply acquisition activation in current delegation",
+  "requested_model": "gpt-6.1-sol/high",
+  "actual_model": "unverified",
+  "pins": [
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/acquire-package-once.ps1",
+      "length": 4912,
+      "sha256": "1b4d557d4541663a42fb1eba7ad299231dc618cb57e06aeaea6e97d1f6dd5f7e"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/run-acquisition.ps1",
+      "length": 4645,
+      "sha256": "77d749908368e82bdea37e90a8651134e515c0167528cba7b8080e51ec6038cc"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/supply-candidate-and-next-proposal.json",
+      "length": 4305,
+      "sha256": "ed80a35b0d836a0611326a7ac11a60a9e01ea6c92bb7bb3d69ce69177bf7ec28"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/metadata-observation.json",
+      "length": 1751,
+      "sha256": "8df23acd966f19d8cc14125021f71df836cff618d3d4fc8906f90be208be66c3"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/nuget-python-3.12.10-metadata.xml",
+      "length": 2876,
+      "sha256": "32e0cba7c6a88a3384c3e46ee2e7b291993ba0d3fd83fc8d458c7286e56268d2"
+    },
+    {
+      "path": "desktop/bootstrap/build_bootstrap.py",
+      "length": 63277,
+      "sha256": "2ec95bf63761b907a89fac029abff512b1213322893a94a9182f2eb75d6290f6"
+    },
+    {
+      "path": "tests/backend/test_desktop_builder_binding.py",
+      "length": 38557,
+      "sha256": "459c5af2c1acb1fd8e02308f0a7fb31735c953e8ed6f9c580cfae2e9ae1a0ad9"
+    },
+    {
+      "path": "desktop/bootstrap/trust-policy.json",
+      "length": 457,
+      "sha256": "511f76c8b7b3dbe605791589e0c1662f6724c3b4df421479778d0fb1fd2b1bdf"
+    }
+  ],
+  "executable": "C:/Users/dldnj/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/powershell/pwsh.exe",
+  "executable_sha256": "362a356ce7f0940ec74f73a8fc2c990a2cc24a38a11c90bbd8eca947110ad139",
+  "arguments": [
+    "-NoLogo",
+    "-NoProfile",
+    "-NonInteractive",
+    "-File",
+    "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-native-build-supply-20261031-01\\acquire-package-once.ps1"
+  ],
+  "method": "GET",
+  "url": "https://api.nuget.org/v3-flatcontainer/python/3.12.10/python.3.12.10.nupkg",
+  "maximum_requests": 1,
+  "redirects": false,
+  "automatic_retry": false,
+  "network_timeout_seconds": 90,
+  "expected_and_max_bytes": 14515433,
+  "sha512": "bbda4dcf688a94211b62d50968a91b38f305d0b8d1ecd90269f74a86f8a0a4fcebb7ca162a0753a47691eb3df0c964009bd3d8194c6fd19afae8d5fd01e1cc0f",
+  "destination": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-native-build-supply-20261031-01\\python.3.12.10.nupkg",
+  "capture": "Owned direct process PID/WaitForExit/raw stdout+stderr drain/terminal/postpins; response headers plus exact archive body retained",
+  "native_install_extract_build": false,
+  "stop": "Any denial/non200/redirect/length/hash drift/UNKNOWN STOP; preserve bytes, no retry/fallback/delete",
+  "created_utc": "2026-10-31T09:58:03.6393318+00:00"
+}

@@ -1,0 +1,152 @@
+{
+  "status": "PASS_FINAL_SAVED_FAKE_EVIDENCE",
+  "attempts": 2,
+  "maximum": 2,
+  "purpose_reset": false,
+  "first_result": "148PASS_EXIT0_PRESERVED",
+  "final_result": "149PASS_EXIT0",
+  "runner_completion": "EXIT_OBSERVED",
+  "runner_exit": 0,
+  "xml_tests": 149,
+  "xml_cases": 149,
+  "xml_failures": 0,
+  "xml_errors": 0,
+  "xml_skipped": 0,
+  "bad_case_children": 0,
+  "source_test_groups": 58,
+  "xml_test_groups": 58,
+  "name_differences": [],
+  "fixed_input_count": 12,
+  "fixed_inputs_all_unchanged": true,
+  "run_input_matches": [
+    {
+      "path": "worker/ocr/preparation_probe_supervisor.py",
+      "before_after_same": true,
+      "current_live_same": true,
+      "saved_snapshot_same": true
+    },
+    {
+      "path": "tests/ocr/test_preparation_probe_supervisor.py",
+      "before_after_same": true,
+      "current_live_same": true,
+      "saved_snapshot_same": true
+    }
+  ],
+  "runner_pin_unchanged": true,
+  "first_evidence_preservation": [
+    {
+      "historic_path": "worker/ocr/preparation_probe_supervisor.py",
+      "resolved_evidence_path": "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-prototype-probe-supervisor-20261011-01/supervisor-source-final.py",
+      "unchanged": true
+    },
+    {
+      "historic_path": "tests/ocr/test_preparation_probe_supervisor.py",
+      "resolved_evidence_path": "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-prototype-probe-supervisor-20261011-01/test-source-final.py",
+      "unchanged": true
+    },
+    {
+      "historic_path": ".orchestration/reports/OCR-001-05-prototype-probe-supervisor-20261011-01/fixed-inputs-before.json",
+      "resolved_evidence_path": ".orchestration/reports/OCR-001-05-prototype-probe-supervisor-20261011-01/fixed-inputs-before.json",
+      "unchanged": true
+    },
+    {
+      "historic_path": ".orchestration/reports/OCR-001-05-prototype-probe-supervisor-20261011-01/AGENTS-before.md",
+      "resolved_evidence_path": ".orchestration/reports/OCR-001-05-prototype-probe-supervisor-20261011-01/AGENTS-before.md",
+      "unchanged": true
+    },
+    {
+      "historic_path": ".orchestration/reports/OCR-001-05-prototype-probe-supervisor-20261011-01/shared-activation-observed.json",
+      "resolved_evidence_path": ".orchestration/reports/OCR-001-05-prototype-probe-supervisor-20261011-01/shared-activation-observed.json",
+      "unchanged": true
+    },
+    {
+      "historic_path": ".orchestration/reports/OCR-001-05-prototype-probe-supervisor-20261011-01/runner-pin-before.json",
+      "resolved_evidence_path": ".orchestration/reports/OCR-001-05-prototype-probe-supervisor-20261011-01/runner-pin-before.json",
+      "unchanged": true
+    },
+    {
+      "historic_path": ".orchestration/reports/OCR-001-05-prototype-probe-supervisor-20261011-01/cycle-plan.md",
+      "resolved_evidence_path": ".orchestration/reports/OCR-001-05-prototype-probe-supervisor-20261011-01/cycle-plan.md",
+      "unchanged": true
+    },
+    {
+      "historic_path": ".orchestration/reports/OCR-001-05-prototype-probe-supervisor-20261011-01/run-fake-cycle.ps1",
+      "resolved_evidence_path": ".orchestration/reports/OCR-001-05-prototype-probe-supervisor-20261011-01/run-fake-cycle.ps1",
+      "unchanged": true
+    },
+    {
+      "historic_path": ".orchestration/reports/OCR-001-05-prototype-probe-supervisor-20261011-01/support-result.json",
+      "resolved_evidence_path": ".orchestration/reports/OCR-001-05-prototype-probe-supervisor-20261011-01/support-result.json",
+      "unchanged": true
+    },
+    {
+      "historic_path": ".orchestration/reports/OCR-001-05-prototype-probe-supervisor-20261011-01/test-source-support-final.py",
+      "resolved_evidence_path": ".orchestration/reports/OCR-001-05-prototype-probe-supervisor-20261011-01/test-source-support-final.py",
+      "unchanged": true
+    },
+    {
+      "historic_path": ".orchestration/reports/OCR-001-05-prototype-probe-supervisor-20261011-01/run-inputs-before.json",
+      "resolved_evidence_path": ".orchestration/reports/OCR-001-05-prototype-probe-supervisor-20261011-01/run-inputs-before.json",
+      "unchanged": true
+    },
+    {
+      "historic_path": ".orchestration/reports/OCR-001-05-prototype-probe-supervisor-20261011-01/supervisor-source-final.py",
+      "resolved_evidence_path": ".orchestration/reports/OCR-001-05-prototype-probe-supervisor-20261011-01/supervisor-source-final.py",
+      "unchanged": true
+    },
+    {
+      "historic_path": ".orchestration/reports/OCR-001-05-prototype-probe-supervisor-20261011-01/test-source-final.py",
+      "resolved_evidence_path": ".orchestration/reports/OCR-001-05-prototype-probe-supervisor-20261011-01/test-source-final.py",
+      "unchanged": true
+    },
+    {
+      "historic_path": ".orchestration/reports/OCR-001-05-prototype-probe-supervisor-20261011-01/attempt01-start.json",
+      "resolved_evidence_path": ".orchestration/reports/OCR-001-05-prototype-probe-supervisor-20261011-01/attempt01-start.json",
+      "unchanged": true
+    },
+    {
+      "historic_path": ".orchestration/reports/OCR-001-05-prototype-probe-supervisor-20261011-01/pytest-01.stdout.log",
+      "resolved_evidence_path": ".orchestration/reports/OCR-001-05-prototype-probe-supervisor-20261011-01/pytest-01.stdout.log",
+      "unchanged": true
+    },
+    {
+      "historic_path": ".orchestration/reports/OCR-001-05-prototype-probe-supervisor-20261011-01/pytest-01.stderr.log",
+      "resolved_evidence_path": ".orchestration/reports/OCR-001-05-prototype-probe-supervisor-20261011-01/pytest-01.stderr.log",
+      "unchanged": true
+    },
+    {
+      "historic_path": ".orchestration/reports/OCR-001-05-prototype-probe-supervisor-20261011-01/pytest-01.xml",
+      "resolved_evidence_path": ".orchestration/reports/OCR-001-05-prototype-probe-supervisor-20261011-01/pytest-01.xml",
+      "unchanged": true
+    },
+    {
+      "historic_path": ".orchestration/reports/OCR-001-05-prototype-probe-supervisor-20261011-01/attempt01.json",
+      "resolved_evidence_path": ".orchestration/reports/OCR-001-05-prototype-probe-supervisor-20261011-01/attempt01.json",
+      "unchanged": true
+    },
+    {
+      "historic_path": ".orchestration/reports/OCR-001-05-prototype-probe-supervisor-20261011-01/run-inputs-after.json",
+      "resolved_evidence_path": ".orchestration/reports/OCR-001-05-prototype-probe-supervisor-20261011-01/run-inputs-after.json",
+      "unchanged": true
+    },
+    {
+      "historic_path": ".orchestration/reports/OCR-001-05-prototype-probe-supervisor-20261011-01/fixed-inputs-after.json",
+      "resolved_evidence_path": ".orchestration/reports/OCR-001-05-prototype-probe-supervisor-20261011-01/fixed-inputs-after.json",
+      "unchanged": true
+    },
+    {
+      "historic_path": ".orchestration/reports/OCR-001-05-prototype-probe-supervisor-20261011-01/verification.json",
+      "resolved_evidence_path": ".orchestration/reports/OCR-001-05-prototype-probe-supervisor-20261011-01/verification.json",
+      "unchanged": true
+    },
+    {
+      "historic_path": ".orchestration/reports/OCR-001-05-prototype-probe-supervisor-20261011-01/artifact-check-deviation.json",
+      "resolved_evidence_path": ".orchestration/reports/OCR-001-05-prototype-probe-supervisor-20261011-01/artifact-check-deviation.json",
+      "unchanged": true
+    }
+  ],
+  "native_abi_and_creation": "NOT_RUN",
+  "real_probe_calls": 0,
+  "real_job_calls": 0,
+  "old_test_reruns": 0
+}

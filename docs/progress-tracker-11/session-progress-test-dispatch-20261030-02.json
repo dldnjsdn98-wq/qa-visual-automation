@@ -1,0 +1,73 @@
+{
+  "owner": "11",
+  "requestedModel": "gpt-6.1-sol/medium",
+  "actualModel": "unverified",
+  "command": "node docs/progress-tracker-11/verify-session-progress.cjs",
+  "cwd": "C:/Dev/qa-visual-automation",
+  "purpose": "F1 actual decoded RegExp acceptance/rejection on both live and preserved original schemas; original13 meaningful checks retained",
+  "expectedChecks": 14,
+  "invocationsAlready": 1,
+  "maximumAdditionalInvocations": 1,
+  "cycleMaximum": 2,
+  "first13PassPreserved": "session-progress-test-result-20261030-01.json",
+  "changes": "Only source-path regex simplified to [.] in two live schemas; no double-escape timestamp found in actual decoded characters, so no speculative timestamp edit. Add actual RegExp test including preserved original schemas.",
+  "sideEffects": "Named owned reads including two archived schemas, VM/DOM/storage doubles, stdout only; no CLI publish/browser/native/network/child",
+  "files": [
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/session-progress.cjs",
+      "bytes": 4714,
+      "sha256": "b6002516d18a92a6e57ed4e769b8637b296d0b036fc577610b5a6435b8ba0268"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/tracker-model.cjs",
+      "bytes": 11610,
+      "sha256": "b482cafcebd40333ba3e88362e6f0babad1062928b608b532a3a17bbd1b8f5ea"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/tracker-input.schema.json",
+      "bytes": 12444,
+      "sha256": "026a4069534eb2adbaa2a59102d3f6b94bf5a020918e30317fc76cade08cd469"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/tracker-state.schema.json",
+      "bytes": 13588,
+      "sha256": "ce073ff22bdcc1e5cf65a91912a2e97ce7a05f833c09d5aa5e7adc060bf64966"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/tracker-input.json",
+      "bytes": 26771,
+      "sha256": "a9cfbc3dc0a0acbac88a3b56380f7f3eeff0b5fed1edd87e9f14d1b4441ed1a4"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/tracker-template.html",
+      "bytes": 74128,
+      "sha256": "1cacc79017fa23a656ce738bbdd664f1e2eedac38d2a6b42e7908b25aa6fa03d"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/verify-session-progress.cjs",
+      "bytes": 11221,
+      "sha256": "95074f91a8f809098a4a3b101cad4819f1d39a4d314aae261a09f6e3ffa4b9df"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/index.html",
+      "bytes": 71583,
+      "sha256": "d528d047ba41df3c53a67a3a84684393f9dfa4d92400899d3f32b11adef481a3"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/tracker-state.json",
+      "bytes": 11377,
+      "sha256": "663f22b419c533782687427afbf76016daa2c63b144fa209638ed0049dd29922"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/history/session-progress-review-F1-before/tracker-input.schema.json",
+      "bytes": 12444,
+      "sha256": "d22fc186b94d39ca1b9cf482788391b3119fecf57aa163827a53b6212c1a3b9d"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/history/session-progress-review-F1-before/tracker-state.schema.json",
+      "bytes": 13588,
+      "sha256": "6acfd9ab3b8e6caff9c43b46993532b849b6bda5ae684c647573114daaa9c6eb"
+    }
+  ],
+  "publication": "NOT_RUN"
+}

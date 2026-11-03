@@ -1,0 +1,75 @@
+{
+  "cutoffAt": "2026-11-01T12:53:38.467Z",
+  "savedBoardUpdatedAt": "2026-11-01T21:53:28.3159271+09:00",
+  "reason": "60-minute data/text refresh",
+  "before": [
+    {
+      "path": "docs/progress-tracker-11/tracker-input.json",
+      "bytes": 50668,
+      "sha256": "d2c33971c2111e6384561ae9d2c155ac22760682aaaaf48dd6186bed9f9e6f24",
+      "stored": "docs/progress-tracker-11/history/hourly-refresh-20261101-215306/tracker-input.json"
+    },
+    {
+      "path": "docs/progress-tracker-11/tracker-template.html",
+      "bytes": 78037,
+      "sha256": "af4520c8d679cb225a9ff59026f6da7f5076d63efce4b62a0d2ad5c83680af16",
+      "stored": "docs/progress-tracker-11/history/hourly-refresh-20261101-215306/tracker-template.html"
+    },
+    {
+      "path": "docs/progress-tracker-11/tracker-state.json",
+      "bytes": 50954,
+      "sha256": "f23b912d4c55a78756560349242113bc01acc94904b00822705ac6fe8c0b6350",
+      "stored": "docs/progress-tracker-11/history/hourly-refresh-20261101-215306/tracker-state.json"
+    },
+    {
+      "path": "docs/progress-tracker-11/index.html",
+      "bytes": 120310,
+      "sha256": "02297ac2f86ef9113f47d6b08d5a97c6ec280e3bd95d3b81745560cfaad1da24",
+      "stored": "docs/progress-tracker-11/history/hourly-refresh-20261101-215306/index.html"
+    }
+  ],
+  "sources": [
+    {
+      "path": ".orchestration/EXECUTION_BOARD.json",
+      "bytes": 167831,
+      "sha256": "e5bc518bf6534be55d7d2e10551a3f61e1c1d8401103e696f9e5d3fb5dd7385f",
+      "stored": "docs/progress-tracker-11/history/hourly-refresh-20261101-215306/EXECUTION_BOARD.json"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 43462,
+      "sha256": "5afc4b237e5b57b0736bf7559db8dab0397e97db38099935cf8cfd78f13bd749",
+      "stored": "docs/progress-tracker-11/history/hourly-refresh-20261101-215306/AGENTS.md"
+    }
+  ],
+  "baselinePublication": 25,
+  "pmObservation": {
+    "thread": "01a06f36-8c18-7e01-8783-34f726415b9b",
+    "turn": "01a1972b-3eb0-73f0-95d1-6a622ab546bc",
+    "message": "msg_00ac7b638d09b5b8016ae73618507081918979e57b9f4fa83a",
+    "text": "컴파일러가 소스의 Windows 문자열 타입 불일치로 종료됐다는 보고입니다. SDK 설치 문제로 보지는 않겠습니다. 실패 증거를 08의 독립 검토에 넘기고, 03에는 해당 호출의 최소 수정만 배정하겠습니다. 재컴파일은 수정 검토 후 별도로 결정합니다.",
+    "limit": "PM commentary report only;role11 did not inspect raw execution or independently verify failure"
+  },
+  "scope": "sessions01/03/08/11 and SNAPSHOT only;events/06/10/denominators unchanged",
+  "approval": "pending0;no new verified approval request",
+  "preserved": {
+    "phase3": "BLOCKED",
+    "E7": "UNKNOWN",
+    "actual02": "NOT_AUTHORIZED",
+    "historical_grants": "UNCHANGED"
+  },
+  "draft": [
+    {
+      "path": "docs/progress-tracker-11/tracker-input.json",
+      "bytes": 50945,
+      "sha256": "bf90a235b2ac66485e7dfe4f33ec93d92fa4aa7e598198faa8d9de87e933f39b"
+    },
+    {
+      "path": "docs/progress-tracker-11/tracker-template.html",
+      "bytes": 78053,
+      "sha256": "27bc7e36cfaaa4857bdbfdbe6baacd9cd9bf085b83ed7aea5e799f7a3d23d375"
+    }
+  ],
+  "validation": "validateInput/baseline publicationBinding PASS;tests/browser/publication NOT_RUN",
+  "captureClarification": "Captured board updated21:53:28 already confirms source type error and parallel result review/minimal Wide-resource correction;read-before-capture older result-pending wording corrected before submission."
+}

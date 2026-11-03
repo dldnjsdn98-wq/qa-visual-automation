@@ -1,0 +1,179 @@
+{
+  "schema_version": 1,
+  "task": "BACKEND-OCR-001",
+  "owner": "03",
+  "status": "F1_P2_STATIC_CORRECTION_ONLY_PENDING08_DELTA_REVIEW_AND_PM_EXACT_ACTIVATION",
+  "requested_model": "gpt-6.1-sol/high",
+  "actual_model": "unverified",
+  "scope": "NEW_MINIMAL_ABI_TU_COMPILE_LINK_STATIC_PE_ONLY_NOT_B_HOST_OR_PRODUCT_QUALIFICATION",
+  "pins": [
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/minimal-abi.cc",
+      "length": 810,
+      "sha256": "6b713aebb2a81786b641db3f35c1dcc4589a391b9859fde878dba259f503c2ba"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/run-minimal-abi.ps1",
+      "length": 24462,
+      "sha256": "94b18251e8fc33fe4f368e0713a4470f3c592fba5ff169420edcfed264895195"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/assert-minimal-abi-pe.ps1",
+      "length": 20876,
+      "sha256": "1189dbaef89afbfcfddfbbdd145331f727651d1a4ba5a5b768f7f0d907c50cab"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/static-member-observations-isolated-bounded.json",
+      "length": 185199,
+      "sha256": "929de180dd8d208d04d61751d79c6d0d66b9a6bf42fcca0bcd7f31cf88aadb0c"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/python.3.12.10.nupkg",
+      "length": 14515433,
+      "sha256": "0eb85c2dfccccf1b17352de4c397f69194035b7d37149eacc16f1147d93de3b8"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-supply-binding-20261031-01/candidate-verification-lock.json",
+      "length": 421355,
+      "sha256": "312a94fef93bb2be2b6fe9f34e40782fd863ce6437faad4eaf515458f59a691b"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-supply-binding-20261031-01/source-binding.json",
+      "length": 2853,
+      "sha256": "df1dd55ae1f57fcd7b68a0442d170760875b8deaa31eb9d54c8d6fc29d7c0e50"
+    },
+    {
+      "path": ".orchestration/handoffs/REVIEW-03-isolated-bounded-result-20261031-01.md",
+      "length": 6868,
+      "sha256": "ccc2054e1c93910306e3a04211afbe309e8b53bae6edbc408838a10aa97b7726"
+    },
+    {
+      "path": ".orchestration/handoffs/REVIEW-03-native-supply-binding-20261031-01.md",
+      "length": 9595,
+      "sha256": "90c3327e55497f2ef9c68988fefc0da7f7e71baeeb746f57197004248d2918f9"
+    },
+    {
+      "path": "desktop/bootstrap/b_host_win.cc",
+      "length": 119472,
+      "sha256": "23a5b843799bb42bf3241c68f28b27f3adffab3dea8fcad55ee5251014080fc7"
+    },
+    {
+      "path": "desktop/bootstrap/build_bootstrap.py",
+      "length": 66170,
+      "sha256": "93a48038a34955834ab461ab1610720724a8737f442383f3dfed4def8fff8fe8"
+    },
+    {
+      "path": "desktop/bootstrap/trust-policy.json",
+      "length": 457,
+      "sha256": "511f76c8b7b3dbe605791589e0c1662f6724c3b4df421479778d0fb1fd2b1bdf"
+    }
+  ],
+  "toolchain": {
+    "cl_product_version": "14.51.36260.0",
+    "msvc_directory": "14.51.36231",
+    "link_file_version": "14.51.36260.0",
+    "paths": "BOUND_INSIDE_ACTIVATED_TEST_PREFLIGHT_NOT_GUESSED",
+    "architecture": "AMD64_STATIC_PE_TARGET_CHECK_NOT_OS_QUALIFICATION",
+    "sdk_directory": "10.0.26100.0",
+    "cl_file_version": "19.51.36260.0",
+    "link_product_version": "14.51.36260.0",
+    "rc": "NOT_USED_FILEVERSION_UNEMITTED"
+  },
+  "crt": "MT",
+  "python_supply": "CPython3.12.10 reviewed214headers+python312.lib",
+  "delay_load": [
+    "python312.dll"
+  ],
+  "output_directory": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/compile-link-14-51-execution-1",
+  "output_policy": "CREATE_NEW_ONLY_PRESERVE_FAILURE_NO_RESET_NO_DELETE",
+  "maximum_explicit_child_starts": 2,
+  "children": [
+    "cl.exe /c",
+    "link.exe"
+  ],
+  "image_executions": 0,
+  "attempt": 1,
+  "cycle_maximum": 2,
+  "second_attempt": "NOT_IMPLEMENTED_NOT_AUTOMATIC_REQUIRES_MEANINGFUL_CORRECTION_REVIEW_AND_PM_EXACT_DECISION",
+  "timeouts_ms": {
+    "common_copy_flush_async_dispose": 10000,
+    "overall_observation": 300000,
+    "each_child": 60000
+  },
+  "kill_permission": false,
+  "no_overlap_evidence": [
+    "Accepted metadata caller06021b exit0;PMturn01a1928d-3706-70b2-8029-b76c13d96af7 intake;metadata grant consumed",
+    "Prior isolated observer9a7ddf wrapper45172/child59396 exit0 drained;isolated-bounded-run-handoff.md",
+    "Prior source-binding materializer89a1a059 and tests18c278af exit0 per REVIEW-03-native-supply-binding-20261031-01.md",
+    "PM must confirm no known current conflicting action at exact activation;new runner starts none before preflight;all historical UNKNOWN/grants preserved"
+  ],
+  "unknowns": [
+    "global installer exit",
+    "reboot",
+    "global descendant/process quiescence",
+    "atomic directory namespace stability",
+    "tool and OS supply/signature qualification",
+    "actual b_host compilation",
+    "Python/runtime/CRT ownership behavior",
+    "production qualification"
+  ],
+  "not_run": [
+    "integrated host preflight",
+    "test-local staging",
+    "cl invocation",
+    "link invocation",
+    "new static PE checker runtime",
+    "native/image execution",
+    "production build",
+    "F1 lifetime observation/fault branches",
+    "P2 lexical function behavior"
+  ],
+  "syntax_validation": {
+    "tool_chunk": "c04621",
+    "caller_exit_code": 0,
+    "attempt": 1,
+    "runner_parse_errors": 0,
+    "runner_sha256": "94b18251e8fc33fe4f368e0713a4470f3c592fba5ff169420edcfed264895195",
+    "checker": "UNCHANGED_PRIOR_PARSE_ONLY",
+    "scope": "F1_P2_CURRENT_RUNNER_PARSEFILE_ONLY_NOT_FUNCTION_OR_RUNNER_EXECUTION"
+  },
+  "created_utc": "2026-11-01T00:36:41.5937854+09:00",
+  "revision": "F1_P2_STATIC_CORRECTION_1",
+  "prior_submission": {
+    "preserved_directory": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/minimal-abi-before-review-F1-P2",
+    "submission_sha256": "0df804cbdc7f6406676edff1d5b76ccfbf67db459a5f75a31dc15c11969aefee",
+    "plan_sha256": "2f64d90a45be25335c28352083f30b7a8f332496bf7870a6a5c638af8a89514f",
+    "execution": "NOT_ACTIVATED_NOT_RUN",
+    "review_turn": "01a1929c-d72f-7d10-8375-a529863f1865",
+    "review_result": "CHANGES_REQUIRED_F1_P2"
+  },
+  "lifetime_failure": {
+    "new_child_retry_kill_census": 0,
+    "stderr_status_interval_ms": 30000,
+    "unresolved_start_missing_copy_or_fault": "KEEP_SAME_CALLER_ALIVE_FOR_PM_DISPOSITION_NO_SAFE_RELEASE_INFERENCE",
+    "record": "Best-effort UNKNOWN stop before observation;failure writes bypass only work-budget check",
+    "observation_interval_ms": 1000,
+    "outer_executor": "Retain live exec session;yield_time_ms1000 then observe same session;no automatic deadline cancellation/kill/closure",
+    "owner": "Same still-live pwsh -File caller retains original Process/copy/phase tasks/streams/input handles",
+    "phase_creation": "Once only;retain partial tasks;observe original pending task;advance only not-yet-started next cleanup phase",
+    "observation_lifetime_timeout": null,
+    "caller_exit_condition": "Owned exit+ExitCode and successfulCOPY/FLUSH/asyncDISPOSE confirmed;then exit1,no link/PASS rejoin",
+    "external_interruption": "Destroys retention;UNKNOWN/NO_OVERLAP remains;explicit PM recovery disposition required;no automatic termination authority",
+    "start_exception": "Attempt set BEFORE Start;false/throw is uncertain,not proof of no child"
+  },
+  "lexical_root_boundary": {
+    "vs": "C:\\Program Files[ (x86)]\\Microsoft Visual Studio\\nonempty-canonical-suffix",
+    "rejected": "UNC/device/relative/non-C/dot traversal/ADS/duplicate separators/trailing dot-space/DOS-device segments/slash aliases/out-of-scope",
+    "sdk": "C:\\Program Files[ (x86)]\\Windows Kits\\10;at most one trailing backslash",
+    "io_order": "Pure canonical local C: string validation BEFORE Safe-Path/Get-Item"
+  },
+  "user_installation_notice": "PM corrected stale installation-in-progress claim:later coordinator completion notice already present;no new notice wait;installerexit/reboot/globalquiescence UNKNOWN",
+  "prior_syntax_validation": {
+    "caller_exit_code": 0,
+    "tool_chunk": "ccef8d",
+    "runner_parse_errors": 0,
+    "checker_parse_errors": 0,
+    "scope": "CURRENT_POWERSHELL_PARSEFILE_ONLY_NOT_SCRIPT_EXECUTION"
+  },
+  "corrected_utc": "2026-10-31T15:50:01.6056674+00:00"
+}

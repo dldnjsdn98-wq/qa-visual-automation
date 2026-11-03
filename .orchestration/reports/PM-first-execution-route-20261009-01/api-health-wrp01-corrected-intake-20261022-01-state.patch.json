@@ -1,0 +1,40 @@
+{
+  "operations": [
+    {
+      "value": "WRP01_THREE_LINE_CORRECTION_SUBMITTED_REVIEW_DISPATCHED",
+      "expected": "WRP01_CHANGES_REQUESTED_SOURCE_CORRECTION_DISPATCHED",
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_health_preparation",
+        "status"
+      ]
+    },
+    {
+      "value": {
+        "scope": "Three numeric type checks only; owner reports previous5 artifacts preserved",
+        "next": "08 exact delta verdict then concrete new user exception request",
+        "PM_tests": 0,
+        "runtime_activated": false,
+        "execution_authorized": false,
+        "seal_sha256": "5f5ce9123a645fe85a1ebbcc7437b990760e50602a1b5a33a366fcdb97593389",
+        "report_sha256": "a156a0ada70df7ba87e411daf3b7f66329e2aa12767cf9232ab3df6116140991",
+        "review_requested_model": "gpt-6.1-sol/medium",
+        "handoff_sha256": "853acd58a1813cbe9a4f4d5cfb3b6aa6fd67c29c1df68c945cffdcf2339d9f1b",
+        "review_actual_model": "unverified",
+        "review_delivery": "SEND_SUCCEEDED",
+        "tests": "NOT_RUN",
+        "PM_four_pins_match": true,
+        "wrapper_sha256": "25078f72b02dfb5a0a4849432fce700811bc1005882e21b1b1866ff829b95597",
+        "PM_whole_read_pair": true
+      },
+      "expected": null,
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_health_preparation",
+        "wrp01_corrected_submission"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "status": "STATIC_OBSERVATION_ONLY",
+  "tool_chunk": "240f24",
+  "exit_code": 0,
+  "candidate": {
+    "path": ".orchestration/reports/BACKEND-OCR-001-03-native-imports-20261031-01/candidate-verification-lock.json",
+    "length": 369630,
+    "sha256": "8ae5bdb23e5af5c3e5a6fe90cb01fe6063f46e7ce0e6ea9865de3d555aae6b5d"
+  },
+  "native_members": 31,
+  "normal_dll_rows": 236,
+  "delay_dll_rows": 1,
+  "delayed_members": [
+    "_wmi.pyd"
+  ],
+  "runtime_files": null,
+  "qualification": "UNKNOWN",
+  "build": "NOT_RUN",
+  "native_execution": "NOT_RUN",
+  "first_failure": "materialize-failure-1.json",
+  "correction": "All-zero reserved bound delay IAT accepted only for timestamp0; still bounded and lookup-derived"
+}

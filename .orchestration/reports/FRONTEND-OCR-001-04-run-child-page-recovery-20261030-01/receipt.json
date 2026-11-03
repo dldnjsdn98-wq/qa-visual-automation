@@ -1,0 +1,60 @@
+{
+  "task": "FRONTEND-OCR-001",
+  "owner": "04",
+  "requested_model": "gpt-6.1-sol",
+  "requested_reasoning": "medium",
+  "actual_model": "unverified",
+  "cwd": "C:/Dev/qa-visual-automation/frontend",
+  "purpose": "contract245 existing child page error recovery ONE synthetic case",
+  "typecheck": {
+    "exact_command": "$env:QA_API_BASE_URL = ''\n$childTypeStart = [DateTime]::UtcNow.ToString('o')\nWrite-Output \"START_UTC=$childTypeStart\"\nnpm.cmd run typecheck -- --incremental false\n$childTypeExit = $LASTEXITCODE\nWrite-Output \"END_UTC=$([DateTime]::UtcNow.ToString('o'))\"\nWrite-Output \"EXIT_CODE=$childTypeExit\"\nexit $childTypeExit",
+    "start_utc": "2026-10-30T10:05:33.0352306Z",
+    "end_utc": "2026-10-30T10:05:37.7110861Z",
+    "exit_code": 0,
+    "session_id": null,
+    "chunk": "f96589",
+    "invocations": 1,
+    "first_pass_stopped": true,
+    "raw_capture": "COMPLETE_RETURNED_OUTPUT_NO_TRUNCATION_INDICATOR",
+    "display_budget_tokens": 4000
+  },
+  "targeted_test": {
+    "exact_command": "$env:QA_API_BASE_URL = ''\n$env:NODE_OPTIONS = ($env:NODE_OPTIONS + ' --require=C:/Dev/qa-visual-automation/frontend/scripts/trace-vitest-net-use.cjs').Trim()\n$childTestStart = [DateTime]::UtcNow.ToString('o')\nWrite-Output \"START_UTC=$childTestStart\"\nnpm.cmd test -- tests/run-child-page-recovery.test.tsx\n$childTestExit = $LASTEXITCODE\nWrite-Output \"END_UTC=$([DateTime]::UtcNow.ToString('o'))\"\nWrite-Output \"EXIT_CODE=$childTestExit\"\nexit $childTestExit",
+    "start_utc": "2026-10-30T10:05:49.8076285Z",
+    "end_utc": "2026-10-30T10:05:53.1132763Z",
+    "exit_code": 0,
+    "session_id": null,
+    "chunk": "cbb460",
+    "invocations": 1,
+    "first_pass_stopped": true,
+    "raw_capture": "COMPLETE_RETURNED_OUTPUT_NO_TRUNCATION_INDICATOR",
+    "display_budget_tokens": 4000
+  },
+  "app_lineage": [
+    {
+      "turn_id": "01a18c42-cf50-73c0-b6f2-aae6f578a093",
+      "item_id": "exec-7acc2b8b-893f-4cff-8d17-fbd1ed7c1381",
+      "kind": "typecheck",
+      "status": "completed",
+      "exitCode": 0,
+      "durationMs": 4894
+    },
+    {
+      "turn_id": "01a18c42-cf50-73c0-b6f2-aae6f578a093",
+      "item_id": "exec-25d275ec-461f-493a-9aea-14f6b3eb4dbc",
+      "kind": "targeted test",
+      "status": "completed",
+      "exitCode": 0,
+      "durationMs": 3538
+    }
+  ],
+  "frozen_pin_count": 16,
+  "pre_post_match": true,
+  "product_source_edits": 0,
+  "new_test_cases": 1,
+  "behavior_result": "1 FILE / 1 CASE PASS",
+  "typecheck_result": "PASS_SEPARATE_COMMAND",
+  "environment_delta": "QA_API_BASE_URL empty per command; test only privately preserves inherited NODE_OPTIONS and appends approved trace-r1 require; no persistent environment changes",
+  "hard_aggregate_capture_cap_claimed": false,
+  "old_suite_runs": 0
+}

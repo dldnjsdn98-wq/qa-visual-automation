@@ -1,0 +1,20 @@
+{
+  "name": "qa-desktop-closed-startup",
+  "version": "0.1.0",
+  "private": true,
+  "type": "commonjs",
+  "main": "dist/main/index.cjs",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "node ../frontend/node_modules/typescript/bin/tsc --project tsconfig.json --noEmit --incremental false"
+  },
+  "qaRuntime": {
+    "electron": "45.2.1",
+    "provider": "B-verified installed-current catalog; not npm or PATH",
+    "nativeAbiQualification": "NOT_RUN"
+  },
+  "qaBuildTools": {
+    "typescript": "5.9.3",
+    "provider": "existing sibling frontend development tools"
+  }
+}

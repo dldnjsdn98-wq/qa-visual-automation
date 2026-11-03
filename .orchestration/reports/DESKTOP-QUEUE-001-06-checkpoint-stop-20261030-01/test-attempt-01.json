@@ -1,0 +1,11 @@
+{
+  "status": "COMPLETED",
+  "cwd": "C:/Dev/qa-visual-automation",
+  "command": ".\\.venv\\Scripts\\python.exe -B -m pytest tests/upload/test_checkpoint_stop.py -q -p no:cacheprovider",
+  "exit_code": 0,
+  "environment_delta": "PYTEST_DISABLE_PLUGIN_AUTOLOAD=1; PYTEST_ADDOPTS and PYTEST_PLUGINS empty; original values privately restored",
+  "ended_utc": "2026-10-30T12:18:03.9716083Z",
+  "attempt": 1,
+  "started_utc": "2026-10-30T12:18:02.9383199Z",
+  "execution": "foreground synchronous; no owned child process spawned by tests"
+}

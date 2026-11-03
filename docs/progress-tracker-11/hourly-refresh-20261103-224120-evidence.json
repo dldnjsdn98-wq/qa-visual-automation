@@ -1,0 +1,93 @@
+{
+  "cutoffAt": "2026-11-03T13:41:54.282Z",
+  "savedBoardUpdatedAt": "2026-11-03T22:40:22.8247769+09:00",
+  "before": [
+    {
+      "path": "docs/progress-tracker-11/tracker-input.json",
+      "bytes": 51323,
+      "sha256": "93d9d8b9c6173424bd1ec32f3056ea26dafa93acbd9f90692209fa4bc8de43df",
+      "stored": "docs/progress-tracker-11/history/hourly-refresh-20261103-224120/tracker-input.json"
+    },
+    {
+      "path": "docs/progress-tracker-11/tracker-template.html",
+      "bytes": 78046,
+      "sha256": "8f5f48bb3a6156fae34018ef6d2a3cbd918ea46f45f863be2bf8c4a567e76b52",
+      "stored": "docs/progress-tracker-11/history/hourly-refresh-20261103-224120/tracker-template.html"
+    },
+    {
+      "path": "docs/progress-tracker-11/tracker-state.json",
+      "bytes": 51609,
+      "sha256": "a8d6e2bd5f06959749bc359af95362279a12278c5cbbe39ed53f92940391e267",
+      "stored": "docs/progress-tracker-11/history/hourly-refresh-20261103-224120/tracker-state.json"
+    },
+    {
+      "path": "docs/progress-tracker-11/index.html",
+      "bytes": 121150,
+      "sha256": "bb646fcf4a4c7d1f02e0710ccb53193d79397fdbc39a696f79420b5ef51200db",
+      "stored": "docs/progress-tracker-11/history/hourly-refresh-20261103-224120/index.html"
+    }
+  ],
+  "sources": [
+    {
+      "path": ".orchestration/EXECUTION_BOARD.json",
+      "bytes": 200033,
+      "sha256": "17521f9d68a2d4a07d55ac56acd533892196eea2d6a174c91b82ee16a55234f5",
+      "stored": "docs/progress-tracker-11/history/hourly-refresh-20261103-224120/EXECUTION_BOARD.json"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 43462,
+      "sha256": "5afc4b237e5b57b0736bf7559db8dab0397e97db38099935cf8cfd78f13bd749",
+      "stored": "docs/progress-tracker-11/history/hourly-refresh-20261103-224120/AGENTS.md"
+    }
+  ],
+  "baselinePublication": 30,
+  "scope": "01/03/08/11 cards and SNAPSHOT only;events/06/10/denominators preserved",
+  "pmObservation": {
+    "thread": "01a06f36-8c18-7e01-8783-34f726415b9b",
+    "message": "msg_0222c727cd43251c016ae9e44c669c819190a7648b4ff096aa",
+    "turn": "01a1a1a2-4880-75d3-8fc2-6f740a2a1066",
+    "text": "여러 차례 PC를 껐다 켰다는 보고 보존·진행03에 전달. 같은 확인 반복하지 않음. 사용자 답변 대기 아닌 내부 판단 진행;과거UNKNOWN 유지."
+  },
+  "draft": [
+    {
+      "path": "docs/progress-tracker-11/tracker-input.json",
+      "bytes": 51023,
+      "sha256": "2f3416839f81edea3c5d4a073a6a3c198297007268f30cac69b91287efbcd627"
+    },
+    {
+      "path": "docs/progress-tracker-11/tracker-template.html",
+      "bytes": 78077,
+      "sha256": "0949e80b4675b9d1a35fef0e66f68f7eb9f05b4c040d110e4acec40713ba37e2"
+    }
+  ],
+  "validation": "validateInput/baselineBinding PASS;tests/browser/publication NOT_RUN",
+  "pendingApprovals": 0,
+  "preserved": {
+    "phase3": "BLOCKED",
+    "E7": "UNKNOWN",
+    "actual02": "NOT_AUTHORIZED",
+    "historical_grants": "UNCHANGED"
+  },
+  "reviewCorrections": [
+    {
+      "finding": "F1",
+      "at": "2026-11-03T13:43:51.272Z",
+      "originalDraftPins": [
+        {
+          "path": "docs/progress-tracker-11/tracker-input.json",
+          "bytes": 51051,
+          "sha256": "8e837315f75fc1f2736ebfcab1776cf3328ea61aae76a07b2998223433a857cc"
+        },
+        {
+          "path": "docs/progress-tracker-11/tracker-template.html",
+          "bytes": 78077,
+          "sha256": "0949e80b4675b9d1a35fef0e66f68f7eb9f05b4c040d110e4acec40713ba37e2"
+        }
+      ],
+      "scope": "Only dimensions.execution in01/03/08/11;all other fields and SNAPSHOT unchanged",
+      "reason": "Pre-cutoff actual post CIM once completed/consumed;new boot boundary not established;not unobserved",
+      "authority": "PM exact F1 correction dispatch;08 CHANGES_REQUESTED"
+    }
+  ]
+}

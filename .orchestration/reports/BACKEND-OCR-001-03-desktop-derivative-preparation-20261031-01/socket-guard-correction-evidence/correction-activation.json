@@ -1,0 +1,20 @@
+{
+  "mode": "ChangedFixtureCorrection",
+  "activation_id": "PM-CRYPTO-CORRECTION-20261031-01",
+  "binding_sha256": "003161d0ba22673ff09c651e664ce7c74fad0abbbd4b9165db2924acd7753834",
+  "original_manifest_sha256": "f9b894276da1e50eef6e0c6e0dd708344dfc1b1a61aafb7051373cdb9a5b856d",
+  "original_test_sha256": "179a13daae1d6836f54c9289ea77024d96a5781670467b6a0300b371a08b339d",
+  "corrected_test": {
+    "path": "tests/backend/test_desktop_bootstrap_entry.py",
+    "length": 46030,
+    "sha256": "572f5b6ec5c36db88fe01f57bc473a437f98345a72dbc6101500feeb6216473b"
+  },
+  "first_actual_session": 84176,
+  "total_problem_execution": 2,
+  "maximum_total_problem_executions": 2,
+  "review_path": "C:\\Dev\\qa-visual-automation\\.orchestration\\handoffs\\REVIEW-03-socket-guard-correction-20261031-01.md",
+  "review_sha256": "f6eb2730ec452da74d99b9a8afb9333ae7c7ccc4b22b9866ef46fcc47363ca58",
+  "caller_correlation_tag": "PM03-CRYPTO-CORRECTION-20261031-01",
+  "authority": "Separate exact PM correction activation required after08 review; not old SecondPytest",
+  "started_at": "2026-10-31T04:53:44.8072872+00:00"
+}

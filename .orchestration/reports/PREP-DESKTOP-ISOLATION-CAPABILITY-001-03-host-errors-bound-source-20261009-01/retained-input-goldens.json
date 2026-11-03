@@ -1,0 +1,2658 @@
+{
+  "schema": "management-retained-input-goldens/1",
+  "revision": "management-wrapper-preparation-20261008-02",
+  "ownerSourceStatus": "CORRECTED_PENDING_INDEPENDENT08",
+  "scope": "INDEPENDENT_STATIC_SOURCE_EXPECTATIONS_NOT_RUNTIME_OUTPUT",
+  "provenance": [
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261006-03/fixtures.py",
+      "sha256": "917be54f0751eb3bb869b8268a960495ba18fae108dd4a0bd590b63075e365ad",
+      "bytes": 6054,
+      "fields": "source/empty/envelope declaration;positive_observation_expected field-replacement specification;no functions evaluated"
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261006-03/shared.py",
+      "sha256": "0ec06eaa66af3696b955a09be766a9a79cdbb7ee4584dbc1a60a36a863753a11",
+      "bytes": 5001,
+      "fields": "TASK/REVISION/INPUT_SCHEMA/CATALOGUE key order and bounded_json ensure_ascii=True,allow_nan=False,separators comma-colon;no serializer evaluated"
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261006-03/contract-fixtures.json",
+      "sha256": "e3cbbfb72398a5f76c3a4633b889c16a58b03ad97fc570d55a734bdad43aa977",
+      "bytes": 42426,
+      "fields": "retainedPositiveExpected;O01O05 target/sources/operation/expectedOutputs.O01/O05;P01.subjects exact synthetic identities; saved JSON metadata read only"
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-wrapper-20261008-01/run_fake.py",
+      "sha256": "5ad34902cd668c236ef763ae5f691240053038f2d23fa2270ec986703c3667e9",
+      "bytes": 9923,
+      "fields": "fixed3kind order/schema-retained IDs;O01/O05 supplied comparisons=[]/completecaseIDs;no code evaluated"
+    }
+  ],
+  "canonicalRule": {
+    "id": "FIXED_LITERAL_ASCII_INPUT_NO_BOM_NO_LF_INSERTION_ORDER",
+    "definition": "canonicalText is independently hand-authored source-declared compact JSON ASCII, original insertion order, no key sorting, ensure_ascii=True, integer/boolean/null literals; exact UTF8 bytes excluding LF/BOM are SHA256-bound. Saving this metadata JSON is not target encoder execution. No runtime output used to choose expected bytes.",
+    "fit": "NOT_RUN; target bounded_json result output not serialized/estimated"
+  },
+  "observationTemplate": {
+    "schema": "q0-management-observation/3",
+    "taskId": "ARCH-DESKTOP-Q0-SPEC-001",
+    "revision": "management-admission-20261005-02",
+    "mode": "SYNTHETIC_FIXTURE",
+    "pins": {},
+    "admission": {
+      "preparationStatus": "MODEL_ADMITTED",
+      "realStatus": "NO_GO_CURRENT_ADMISSION",
+      "reasons": []
+    },
+    "execution": {
+      "modelState": "SEALED",
+      "realState": "NOT_RUN"
+    },
+    "counts": {
+      "modeledDispatch": 1,
+      "realDispatch": 0,
+      "cancelAttempts": 0,
+      "realCancelAttempts": 0,
+      "confirmationPolls": 0
+    },
+    "operations": [],
+    "domains": [
+      {
+        "domain": "LAUNCHER",
+        "name": "fixture-LAUNCHER",
+        "identityRef": null,
+        "membershipReason": "Named management participant; no host measurement performed.",
+        "metrics": [
+          {
+            "kind": "HANDLE_COUNT",
+            "value": null,
+            "unit": "EXECUTIVE_TABLE_ENTRIES",
+            "attribution": "UNKNOWN",
+            "coverage": "UNKNOWN",
+            "measuredAt": null,
+            "peak": null,
+            "reason": "Not measured by supplied fixture."
+          },
+          {
+            "kind": "COMMIT_BYTES",
+            "value": null,
+            "unit": "BYTES",
+            "attribution": "UNKNOWN",
+            "coverage": "UNKNOWN",
+            "measuredAt": null,
+            "peak": null,
+            "reason": "Not measured by supplied fixture."
+          }
+        ],
+        "lifetime": "UNKNOWN"
+      },
+      {
+        "domain": "CONTROLLER",
+        "name": "fixture-CONTROLLER",
+        "identityRef": null,
+        "membershipReason": "Named management participant; no host measurement performed.",
+        "metrics": [
+          {
+            "kind": "HANDLE_COUNT",
+            "value": null,
+            "unit": "EXECUTIVE_TABLE_ENTRIES",
+            "attribution": "UNKNOWN",
+            "coverage": "UNKNOWN",
+            "measuredAt": null,
+            "peak": null,
+            "reason": "Not measured by supplied fixture."
+          },
+          {
+            "kind": "COMMIT_BYTES",
+            "value": null,
+            "unit": "BYTES",
+            "attribution": "UNKNOWN",
+            "coverage": "UNKNOWN",
+            "measuredAt": null,
+            "peak": null,
+            "reason": "Not measured by supplied fixture."
+          }
+        ],
+        "lifetime": "UNKNOWN"
+      },
+      {
+        "domain": "RUNTIME",
+        "name": "fixture-RUNTIME",
+        "identityRef": null,
+        "membershipReason": "Named management participant; no host measurement performed.",
+        "metrics": [
+          {
+            "kind": "HANDLE_COUNT",
+            "value": null,
+            "unit": "EXECUTIVE_TABLE_ENTRIES",
+            "attribution": "UNKNOWN",
+            "coverage": "UNKNOWN",
+            "measuredAt": null,
+            "peak": null,
+            "reason": "Not measured by supplied fixture."
+          },
+          {
+            "kind": "COMMIT_BYTES",
+            "value": null,
+            "unit": "BYTES",
+            "attribution": "UNKNOWN",
+            "coverage": "UNKNOWN",
+            "measuredAt": null,
+            "peak": null,
+            "reason": "Not measured by supplied fixture."
+          }
+        ],
+        "lifetime": "UNKNOWN"
+      },
+      {
+        "domain": "LOADER",
+        "name": "fixture-LOADER",
+        "identityRef": null,
+        "membershipReason": "Named management participant; no host measurement performed.",
+        "metrics": [
+          {
+            "kind": "HANDLE_COUNT",
+            "value": null,
+            "unit": "EXECUTIVE_TABLE_ENTRIES",
+            "attribution": "UNKNOWN",
+            "coverage": "UNKNOWN",
+            "measuredAt": null,
+            "peak": null,
+            "reason": "Not measured by supplied fixture."
+          },
+          {
+            "kind": "COMMIT_BYTES",
+            "value": null,
+            "unit": "BYTES",
+            "attribution": "UNKNOWN",
+            "coverage": "UNKNOWN",
+            "measuredAt": null,
+            "peak": null,
+            "reason": "Not measured by supplied fixture."
+          }
+        ],
+        "lifetime": "UNKNOWN"
+      },
+      {
+        "domain": "WORKER",
+        "name": "fixture-WORKER",
+        "identityRef": null,
+        "membershipReason": "Named management participant; no host measurement performed.",
+        "metrics": [
+          {
+            "kind": "HANDLE_COUNT",
+            "value": null,
+            "unit": "EXECUTIVE_TABLE_ENTRIES",
+            "attribution": "UNKNOWN",
+            "coverage": "UNKNOWN",
+            "measuredAt": null,
+            "peak": null,
+            "reason": "Not measured by supplied fixture."
+          },
+          {
+            "kind": "COMMIT_BYTES",
+            "value": null,
+            "unit": "BYTES",
+            "attribution": "UNKNOWN",
+            "coverage": "UNKNOWN",
+            "measuredAt": null,
+            "peak": null,
+            "reason": "Not measured by supplied fixture."
+          }
+        ],
+        "lifetime": "UNKNOWN"
+      },
+      {
+        "domain": "PROVIDER",
+        "name": "fixture-PROVIDER",
+        "identityRef": null,
+        "membershipReason": "Named management participant; no host measurement performed.",
+        "metrics": [
+          {
+            "kind": "HANDLE_COUNT",
+            "value": null,
+            "unit": "EXECUTIVE_TABLE_ENTRIES",
+            "attribution": "UNKNOWN",
+            "coverage": "UNKNOWN",
+            "measuredAt": null,
+            "peak": null,
+            "reason": "Not measured by supplied fixture."
+          },
+          {
+            "kind": "COMMIT_BYTES",
+            "value": null,
+            "unit": "BYTES",
+            "attribution": "UNKNOWN",
+            "coverage": "UNKNOWN",
+            "measuredAt": null,
+            "peak": null,
+            "reason": "Not measured by supplied fixture."
+          }
+        ],
+        "lifetime": "UNKNOWN"
+      },
+      {
+        "domain": "KERNEL_HYPERVISOR",
+        "name": "fixture-KERNEL_HYPERVISOR",
+        "identityRef": null,
+        "membershipReason": "Named management participant; no host measurement performed.",
+        "metrics": [
+          {
+            "kind": "HANDLE_COUNT",
+            "value": null,
+            "unit": "EXECUTIVE_TABLE_ENTRIES",
+            "attribution": "UNKNOWN",
+            "coverage": "UNKNOWN",
+            "measuredAt": null,
+            "peak": null,
+            "reason": "Not measured by supplied fixture."
+          },
+          {
+            "kind": "COMMIT_BYTES",
+            "value": null,
+            "unit": "BYTES",
+            "attribution": "UNKNOWN",
+            "coverage": "UNKNOWN",
+            "measuredAt": null,
+            "peak": null,
+            "reason": "Not measured by supplied fixture."
+          }
+        ],
+        "lifetime": "UNKNOWN"
+      }
+    ],
+    "timing": {
+      "originRef": null,
+      "requestCutoffMs": 25000,
+      "cancelTargetMs": 30000,
+      "lastElapsedMs": 3,
+      "cancelElapsedMs": null,
+      "overshootMs": null,
+      "coverage": "MODELED"
+    },
+    "stop": {
+      "requestStatus": "NOT_ATTEMPTED",
+      "ownedStatus": "COMPLETION_OBSERVED",
+      "providerStatus": "UNKNOWN",
+      "scope": "OWNED_INTERACTION_ONLY",
+      "ackSourceRef": null
+    },
+    "primaryError": null,
+    "secondaryErrors": [],
+    "gaps": [
+      {
+        "code": "PROVENANCE_UNVERIFIED",
+        "field": "timing.originRef",
+        "owner": "03",
+        "reason": "Clock is injected for this model; no retained attestation of a real clock origin is supplied."
+      }
+    ],
+    "evidence": {
+      "completeness": "RETURNED_RECORDS_COMPLETE",
+      "ordinaryAllocatedBytes": 1032192,
+      "terminalAllocatedBytes": 16384,
+      "ordinaryReservedBytes": 0,
+      "terminalReservedBytes": 0,
+      "totalChargedBytes": 0,
+      "confirmedPublishedBytes": 0,
+      "totalPublishedBytes": 0,
+      "rawSourceBytes": null,
+      "omittedBytes": null,
+      "truncated": false,
+      "writerState": "NOT_STARTED"
+    },
+    "result": "INFORMATION_ONLY",
+    "executionGo": false
+  },
+  "syntheticPathIdentities": [
+    "C:\\",
+    "C:\\q0",
+    "C:\\other",
+    "C:\\q0\\out.json"
+  ],
+  "retained": [
+    {
+      "caseId": "schema-retained-OBSERVER_ARCH_RESULT",
+      "kind": "OBSERVER_ARCH_RESULT",
+      "canonicalText": "{\"schema\":\"q0-management-input/3\",\"taskId\":\"ARCH-DESKTOP-Q0-SPEC-001\",\"revision\":\"management-admission-20261005-02\",\"mode\":\"SYNTHETIC_FIXTURE\",\"authority\":{\"preparationActivationSha256\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"baseSpecSha256\":\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"amendmentSha256\":\"cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc\",\"reviewSha256\":null,\"executionGrantSha256\":null},\"host\":null,\"environment\":null,\"guest\":null,\"image\":null,\"roots\":null,\"binding\":null,\"sources\":[{\"id\":\"s:expected\",\"mode\":\"SYNTHETIC_FIXTURE\",\"sourceKind\":\"DECLARATION\",\"issuer\":\"fixture-expectation\",\"documentRef\":\"doc:expected\",\"sha256\":\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"subjectRef\":\"t:subject\",\"coverageKeys\":[\"nativeMachine\"],\"versionRef\":\"ver:fixture-1\",\"observedAt\":\"2026-10-05T00:00:00Z\",\"validUntil\":\"2026-10-06T00:00:00Z\",\"validity\":\"QUALIFIED\",\"fixtureId\":\"O01\"},{\"id\":\"s:observed\",\"mode\":\"SYNTHETIC_FIXTURE\",\"sourceKind\":\"API_OBSERVATION\",\"issuer\":\"fixture-observation\",\"documentRef\":\"doc:observed\",\"sha256\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"subjectRef\":\"t:subject\",\"coverageKeys\":[\"processMachine\",\"nativeMachine\",\"wow64Interpretation\",\"error.code\",\"error.category\",\"ownedAck\",\"clockOrigin\"],\"versionRef\":\"ver:fixture-1\",\"observedAt\":\"2026-10-05T00:00:01Z\",\"validUntil\":\"2026-10-06T00:00:00Z\",\"validity\":\"QUALIFIED\",\"fixtureId\":\"O01\"}],\"targets\":[{\"id\":\"t:subject\",\"mode\":\"SYNTHETIC_FIXTURE\",\"kind\":\"OBSERVER\",\"identity\":\"fixture-subject\",\"expectedSourceRef\":\"s:expected\"}],\"operations\":[{\"id\":\"o:sample\",\"kind\":\"OBSERVER_ARCH_RESULT\",\"targetRef\":\"t:subject\",\"expected\":[{\"key\":\"nativeMachine\",\"type\":\"U16\",\"value\":34404,\"sourceRef\":\"s:expected\",\"requirement\":\"REQUIRED_FACT\"}],\"requiredKeys\":[\"processMachine\",\"nativeMachine\",\"wow64Interpretation\"],\"sourceRef\":\"s:observed\",\"dependencyIds\":[]}],\"bindingSubjects\":[],\"bindingRecords\":[],\"gaps\":[],\"scenario\":{\"fixtureId\":\"O01\",\"events\":[{\"sequence\":0,\"timeMs\":0,\"event\":\"ADMISSION_OK\",\"operationId\":null,\"interactionRef\":null,\"resultRef\":null},{\"sequence\":1,\"timeMs\":1,\"event\":\"REQUEST_ENTRY\",\"operationId\":\"o:sample\",\"interactionRef\":null,\"resultRef\":null},{\"sequence\":2,\"timeMs\":2,\"event\":\"RESULT_RETURN\",\"operationId\":\"o:sample\",\"interactionRef\":null,\"resultRef\":\"o:sample\"},{\"sequence\":3,\"timeMs\":3,\"event\":\"SEAL\",\"operationId\":null,\"interactionRef\":null,\"resultRef\":null}],\"results\":[{\"operationId\":\"o:sample\",\"kind\":\"OBSERVER_ARCH_RESULT\",\"targetRef\":\"t:subject\",\"mode\":\"SYNTHETIC_FIXTURE\",\"execution\":\"ENTRY_OBSERVED\",\"expected\":[{\"key\":\"nativeMachine\",\"type\":\"U16\",\"value\":34404,\"sourceRef\":\"s:expected\",\"requirement\":\"REQUIRED_FACT\"}],\"facts\":[{\"key\":\"processMachine\",\"type\":\"U16\",\"status\":\"OBSERVED\",\"valueOrNull\":0,\"sourceRef\":\"s:observed\"},{\"key\":\"nativeMachine\",\"type\":\"U16\",\"status\":\"OBSERVED\",\"valueOrNull\":34404,\"sourceRef\":\"s:observed\"},{\"key\":\"wow64Interpretation\",\"type\":\"WOW64\",\"status\":\"OBSERVED\",\"valueOrNull\":\"NOT_WOW64\",\"sourceRef\":\"s:observed\"}],\"comparisons\":[],\"provenance\":[{\"id\":\"s:expected\",\"mode\":\"SYNTHETIC_FIXTURE\",\"sourceKind\":\"DECLARATION\",\"issuer\":\"fixture-expectation\",\"documentRef\":\"doc:expected\",\"sha256\":\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"subjectRef\":\"t:subject\",\"coverageKeys\":[\"nativeMachine\"],\"versionRef\":\"ver:fixture-1\",\"observedAt\":\"2026-10-05T00:00:00Z\",\"validUntil\":\"2026-10-06T00:00:00Z\",\"validity\":\"QUALIFIED\",\"fixtureId\":\"O01\"},{\"id\":\"s:observed\",\"mode\":\"SYNTHETIC_FIXTURE\",\"sourceKind\":\"API_OBSERVATION\",\"issuer\":\"fixture-observation\",\"documentRef\":\"doc:observed\",\"sha256\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"subjectRef\":\"t:subject\",\"coverageKeys\":[\"processMachine\",\"nativeMachine\",\"wow64Interpretation\",\"error.code\",\"error.category\",\"ownedAck\",\"clockOrigin\"],\"versionRef\":\"ver:fixture-1\",\"observedAt\":\"2026-10-05T00:00:01Z\",\"validUntil\":\"2026-10-06T00:00:00Z\",\"validity\":\"QUALIFIED\",\"fixtureId\":\"O01\"}],\"primaryError\":null,\"secondaryErrors\":[],\"reasonCodes\":[]}]}}",
+      "canonicalSha256": "b65ebaf4c86dd315e2529ac5a65460147b3d87a8bebe88f7f515c7a463cbc43b",
+      "canonicalUTF8Bytes": 4082,
+      "expectedEnvelope": {
+        "schema": "q0-management-input/3",
+        "taskId": "ARCH-DESKTOP-Q0-SPEC-001",
+        "revision": "management-admission-20261005-02",
+        "mode": "SYNTHETIC_FIXTURE",
+        "authority": {
+          "preparationActivationSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "baseSpecSha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "amendmentSha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+          "reviewSha256": null,
+          "executionGrantSha256": null
+        },
+        "host": null,
+        "environment": null,
+        "guest": null,
+        "image": null,
+        "roots": null,
+        "binding": null,
+        "sources": [
+          {
+            "id": "s:expected",
+            "mode": "SYNTHETIC_FIXTURE",
+            "sourceKind": "DECLARATION",
+            "issuer": "fixture-expectation",
+            "documentRef": "doc:expected",
+            "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+            "subjectRef": "t:subject",
+            "coverageKeys": [
+              "nativeMachine"
+            ],
+            "versionRef": "ver:fixture-1",
+            "observedAt": "2026-10-05T00:00:00Z",
+            "validUntil": "2026-10-06T00:00:00Z",
+            "validity": "QUALIFIED",
+            "fixtureId": "O01"
+          },
+          {
+            "id": "s:observed",
+            "mode": "SYNTHETIC_FIXTURE",
+            "sourceKind": "API_OBSERVATION",
+            "issuer": "fixture-observation",
+            "documentRef": "doc:observed",
+            "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "subjectRef": "t:subject",
+            "coverageKeys": [
+              "processMachine",
+              "nativeMachine",
+              "wow64Interpretation",
+              "error.code",
+              "error.category",
+              "ownedAck",
+              "clockOrigin"
+            ],
+            "versionRef": "ver:fixture-1",
+            "observedAt": "2026-10-05T00:00:01Z",
+            "validUntil": "2026-10-06T00:00:00Z",
+            "validity": "QUALIFIED",
+            "fixtureId": "O01"
+          }
+        ],
+        "targets": [
+          {
+            "id": "t:subject",
+            "mode": "SYNTHETIC_FIXTURE",
+            "kind": "OBSERVER",
+            "identity": "fixture-subject",
+            "expectedSourceRef": "s:expected"
+          }
+        ],
+        "operations": [
+          {
+            "id": "o:sample",
+            "kind": "OBSERVER_ARCH_RESULT",
+            "targetRef": "t:subject",
+            "expected": [
+              {
+                "key": "nativeMachine",
+                "type": "U16",
+                "value": 34404,
+                "sourceRef": "s:expected",
+                "requirement": "REQUIRED_FACT"
+              }
+            ],
+            "requiredKeys": [
+              "processMachine",
+              "nativeMachine",
+              "wow64Interpretation"
+            ],
+            "sourceRef": "s:observed",
+            "dependencyIds": []
+          }
+        ],
+        "bindingSubjects": [],
+        "bindingRecords": [],
+        "gaps": [],
+        "scenario": {
+          "fixtureId": "O01",
+          "events": [
+            {
+              "sequence": 0,
+              "timeMs": 0,
+              "event": "ADMISSION_OK",
+              "operationId": null,
+              "interactionRef": null,
+              "resultRef": null
+            },
+            {
+              "sequence": 1,
+              "timeMs": 1,
+              "event": "REQUEST_ENTRY",
+              "operationId": "o:sample",
+              "interactionRef": null,
+              "resultRef": null
+            },
+            {
+              "sequence": 2,
+              "timeMs": 2,
+              "event": "RESULT_RETURN",
+              "operationId": "o:sample",
+              "interactionRef": null,
+              "resultRef": "o:sample"
+            },
+            {
+              "sequence": 3,
+              "timeMs": 3,
+              "event": "SEAL",
+              "operationId": null,
+              "interactionRef": null,
+              "resultRef": null
+            }
+          ],
+          "results": [
+            {
+              "operationId": "o:sample",
+              "kind": "OBSERVER_ARCH_RESULT",
+              "targetRef": "t:subject",
+              "mode": "SYNTHETIC_FIXTURE",
+              "execution": "ENTRY_OBSERVED",
+              "expected": [
+                {
+                  "key": "nativeMachine",
+                  "type": "U16",
+                  "value": 34404,
+                  "sourceRef": "s:expected",
+                  "requirement": "REQUIRED_FACT"
+                }
+              ],
+              "facts": [
+                {
+                  "key": "processMachine",
+                  "type": "U16",
+                  "status": "OBSERVED",
+                  "valueOrNull": 0,
+                  "sourceRef": "s:observed"
+                },
+                {
+                  "key": "nativeMachine",
+                  "type": "U16",
+                  "status": "OBSERVED",
+                  "valueOrNull": 34404,
+                  "sourceRef": "s:observed"
+                },
+                {
+                  "key": "wow64Interpretation",
+                  "type": "WOW64",
+                  "status": "OBSERVED",
+                  "valueOrNull": "NOT_WOW64",
+                  "sourceRef": "s:observed"
+                }
+              ],
+              "comparisons": [],
+              "provenance": [
+                {
+                  "id": "s:expected",
+                  "mode": "SYNTHETIC_FIXTURE",
+                  "sourceKind": "DECLARATION",
+                  "issuer": "fixture-expectation",
+                  "documentRef": "doc:expected",
+                  "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+                  "subjectRef": "t:subject",
+                  "coverageKeys": [
+                    "nativeMachine"
+                  ],
+                  "versionRef": "ver:fixture-1",
+                  "observedAt": "2026-10-05T00:00:00Z",
+                  "validUntil": "2026-10-06T00:00:00Z",
+                  "validity": "QUALIFIED",
+                  "fixtureId": "O01"
+                },
+                {
+                  "id": "s:observed",
+                  "mode": "SYNTHETIC_FIXTURE",
+                  "sourceKind": "API_OBSERVATION",
+                  "issuer": "fixture-observation",
+                  "documentRef": "doc:observed",
+                  "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                  "subjectRef": "t:subject",
+                  "coverageKeys": [
+                    "processMachine",
+                    "nativeMachine",
+                    "wow64Interpretation",
+                    "error.code",
+                    "error.category",
+                    "ownedAck",
+                    "clockOrigin"
+                  ],
+                  "versionRef": "ver:fixture-1",
+                  "observedAt": "2026-10-05T00:00:01Z",
+                  "validUntil": "2026-10-06T00:00:00Z",
+                  "validity": "QUALIFIED",
+                  "fixtureId": "O01"
+                }
+              ],
+              "primaryError": null,
+              "secondaryErrors": [],
+              "reasonCodes": []
+            }
+          ]
+        }
+      },
+      "expectedOperation": {
+        "operationId": "o:sample",
+        "kind": "OBSERVER_ARCH_RESULT",
+        "targetRef": "t:subject",
+        "mode": "SYNTHETIC_FIXTURE",
+        "execution": "ENTRY_OBSERVED",
+        "expected": [
+          {
+            "key": "nativeMachine",
+            "type": "U16",
+            "value": 34404,
+            "sourceRef": "s:expected",
+            "requirement": "REQUIRED_FACT"
+          }
+        ],
+        "facts": [
+          {
+            "key": "processMachine",
+            "type": "U16",
+            "status": "OBSERVED",
+            "valueOrNull": 0,
+            "sourceRef": "s:observed"
+          },
+          {
+            "key": "nativeMachine",
+            "type": "U16",
+            "status": "OBSERVED",
+            "valueOrNull": 34404,
+            "sourceRef": "s:observed"
+          },
+          {
+            "key": "wow64Interpretation",
+            "type": "WOW64",
+            "status": "OBSERVED",
+            "valueOrNull": "NOT_WOW64",
+            "sourceRef": "s:observed"
+          }
+        ],
+        "comparisons": [
+          {
+            "key": "nativeMachine",
+            "outcome": "MATCH"
+          }
+        ],
+        "provenance": [
+          {
+            "id": "s:expected",
+            "mode": "SYNTHETIC_FIXTURE",
+            "sourceKind": "DECLARATION",
+            "issuer": "fixture-expectation",
+            "documentRef": "doc:expected",
+            "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+            "subjectRef": "t:subject",
+            "coverageKeys": [
+              "nativeMachine"
+            ],
+            "versionRef": "ver:fixture-1",
+            "observedAt": "2026-10-05T00:00:00Z",
+            "validUntil": "2026-10-06T00:00:00Z",
+            "validity": "QUALIFIED",
+            "fixtureId": "O01"
+          },
+          {
+            "id": "s:observed",
+            "mode": "SYNTHETIC_FIXTURE",
+            "sourceKind": "API_OBSERVATION",
+            "issuer": "fixture-observation",
+            "documentRef": "doc:observed",
+            "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "subjectRef": "t:subject",
+            "coverageKeys": [
+              "processMachine",
+              "nativeMachine",
+              "wow64Interpretation",
+              "error.code",
+              "error.category",
+              "ownedAck",
+              "clockOrigin"
+            ],
+            "versionRef": "ver:fixture-1",
+            "observedAt": "2026-10-05T00:00:01Z",
+            "validUntil": "2026-10-06T00:00:00Z",
+            "validity": "QUALIFIED",
+            "fixtureId": "O01"
+          }
+        ],
+        "primaryError": null,
+        "secondaryErrors": [],
+        "reasonCodes": []
+      },
+      "derivation": "Manual fixed source-input literal + declared MATCH comparison cells/provenance-all-sources; no runtime/helper calls; guest qualification preserved; management UNKNOWN peak preserved"
+    },
+    {
+      "caseId": "schema-retained-GUEST_EFFECTIVE_RESULT",
+      "kind": "GUEST_EFFECTIVE_RESULT",
+      "canonicalText": "{\"schema\":\"q0-management-input/3\",\"taskId\":\"ARCH-DESKTOP-Q0-SPEC-001\",\"revision\":\"management-admission-20261005-02\",\"mode\":\"SYNTHETIC_FIXTURE\",\"authority\":{\"preparationActivationSha256\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"baseSpecSha256\":\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"amendmentSha256\":\"cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc\",\"reviewSha256\":null,\"executionGrantSha256\":null},\"host\":null,\"environment\":null,\"guest\":{\"mode\":\"EXISTING_STOPPED_GUEST\",\"subjectRef\":\"t:subject\",\"configurationRef\":\"b:guestConfiguration\"},\"image\":null,\"roots\":null,\"binding\":null,\"sources\":[{\"id\":\"s:expected\",\"mode\":\"SYNTHETIC_FIXTURE\",\"sourceKind\":\"DECLARATION\",\"issuer\":\"fixture-expectation\",\"documentRef\":\"doc:expected\",\"sha256\":\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"subjectRef\":\"t:subject\",\"coverageKeys\":[\"guestCount\",\"vCpu\",\"fixedMemoryBytes\",\"systemDiskBytes\",\"evidenceDiskBytes\",\"network\",\"clipboard\",\"sharedFolders\",\"driveRedirect\",\"deviceRedirect\",\"socketBroker\",\"hostProjectMap\",\"hostStoreMap\",\"hostUserdataMap\",\"stoppedEvidenceRetained\",\"originalsPreserved\"],\"versionRef\":\"ver:fixture-1\",\"observedAt\":\"2026-10-05T00:00:00Z\",\"validUntil\":\"2026-10-06T00:00:00Z\",\"validity\":\"QUALIFIED\",\"fixtureId\":\"O01\"},{\"id\":\"s:observed\",\"mode\":\"SYNTHETIC_FIXTURE\",\"sourceKind\":\"API_OBSERVATION\",\"issuer\":\"fixture-observation\",\"documentRef\":\"doc:observed\",\"sha256\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"subjectRef\":\"t:subject\",\"coverageKeys\":[\"guestCount\",\"vCpu\",\"fixedMemoryBytes\",\"systemDiskBytes\",\"evidenceDiskBytes\",\"network\",\"clipboard\",\"sharedFolders\",\"driveRedirect\",\"deviceRedirect\",\"socketBroker\",\"hostProjectMap\",\"hostStoreMap\",\"hostUserdataMap\",\"stoppedEvidenceRetained\",\"originalsPreserved\",\"error.code\",\"error.category\",\"ownedAck\",\"clockOrigin\"],\"versionRef\":\"ver:fixture-1\",\"observedAt\":\"2026-10-05T00:00:01Z\",\"validUntil\":\"2026-10-06T00:00:00Z\",\"validity\":\"QUALIFIED\",\"fixtureId\":\"O01\"},{\"id\":\"s:guestConfiguration\",\"mode\":\"SYNTHETIC_FIXTURE\",\"sourceKind\":\"API_OBSERVATION\",\"issuer\":\"fixture-observation\",\"documentRef\":\"doc:guestConfiguration\",\"sha256\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"subjectRef\":\"t:subject\",\"coverageKeys\":[\"effectiveConfiguration\",\"channelCoverage\",\"lifecycleCoverage\"],\"versionRef\":\"ver:fixture-1\",\"observedAt\":\"2026-10-05T00:00:01Z\",\"validUntil\":\"2026-10-06T00:00:00Z\",\"validity\":\"QUALIFIED\",\"fixtureId\":\"O01\"}],\"targets\":[{\"id\":\"t:subject\",\"mode\":\"SYNTHETIC_FIXTURE\",\"kind\":\"GUEST\",\"identity\":\"fixture-subject\",\"expectedSourceRef\":\"s:expected\"}],\"operations\":[{\"id\":\"o:sample\",\"kind\":\"GUEST_EFFECTIVE_RESULT\",\"targetRef\":\"t:subject\",\"expected\":[{\"key\":\"guestCount\",\"type\":\"U64\",\"value\":1,\"sourceRef\":\"s:expected\",\"requirement\":\"REQUIRED_GUEST_EFFECTIVE\"},{\"key\":\"vCpu\",\"type\":\"U64\",\"value\":2,\"sourceRef\":\"s:expected\",\"requirement\":\"REQUIRED_GUEST_EFFECTIVE\"},{\"key\":\"fixedMemoryBytes\",\"type\":\"U64\",\"value\":4294967296,\"sourceRef\":\"s:expected\",\"requirement\":\"REQUIRED_GUEST_EFFECTIVE\"},{\"key\":\"systemDiskBytes\",\"type\":\"U64\",\"value\":34359738368,\"sourceRef\":\"s:expected\",\"requirement\":\"REQUIRED_GUEST_EFFECTIVE\"},{\"key\":\"evidenceDiskBytes\",\"type\":\"U64\",\"value\":4294967296,\"sourceRef\":\"s:expected\",\"requirement\":\"REQUIRED_GUEST_EFFECTIVE\"},{\"key\":\"network\",\"type\":\"BOOL\",\"value\":false,\"sourceRef\":\"s:expected\",\"requirement\":\"REQUIRED_GUEST_EFFECTIVE\"},{\"key\":\"clipboard\",\"type\":\"BOOL\",\"value\":false,\"sourceRef\":\"s:expected\",\"requirement\":\"REQUIRED_GUEST_EFFECTIVE\"},{\"key\":\"sharedFolders\",\"type\":\"BOOL\",\"value\":false,\"sourceRef\":\"s:expected\",\"requirement\":\"REQUIRED_GUEST_EFFECTIVE\"},{\"key\":\"driveRedirect\",\"type\":\"BOOL\",\"value\":false,\"sourceRef\":\"s:expected\",\"requirement\":\"REQUIRED_GUEST_EFFECTIVE\"},{\"key\":\"deviceRedirect\",\"type\":\"BOOL\",\"value\":false,\"sourceRef\":\"s:expected\",\"requirement\":\"REQUIRED_GUEST_EFFECTIVE\"},{\"key\":\"socketBroker\",\"type\":\"BOOL\",\"value\":false,\"sourceRef\":\"s:expected\",\"requirement\":\"REQUIRED_GUEST_EFFECTIVE\"},{\"key\":\"hostProjectMap\",\"type\":\"BOOL\",\"value\":false,\"sourceRef\":\"s:expected\",\"requirement\":\"REQUIRED_GUEST_EFFECTIVE\"},{\"key\":\"hostStoreMap\",\"type\":\"BOOL\",\"value\":false,\"sourceRef\":\"s:expected\",\"requirement\":\"REQUIRED_GUEST_EFFECTIVE\"},{\"key\":\"hostUserdataMap\",\"type\":\"BOOL\",\"value\":false,\"sourceRef\":\"s:expected\",\"requirement\":\"REQUIRED_GUEST_EFFECTIVE\"},{\"key\":\"stoppedEvidenceRetained\",\"type\":\"BOOL\",\"value\":true,\"sourceRef\":\"s:expected\",\"requirement\":\"REQUIRED_GUEST_EFFECTIVE\"},{\"key\":\"originalsPreserved\",\"type\":\"BOOL\",\"value\":true,\"sourceRef\":\"s:expected\",\"requirement\":\"REQUIRED_GUEST_EFFECTIVE\"}],\"requiredKeys\":[\"guestCount\",\"vCpu\",\"fixedMemoryBytes\",\"systemDiskBytes\",\"evidenceDiskBytes\",\"network\",\"clipboard\",\"sharedFolders\",\"driveRedirect\",\"deviceRedirect\",\"socketBroker\",\"hostProjectMap\",\"hostStoreMap\",\"hostUserdataMap\",\"stoppedEvidenceRetained\",\"originalsPreserved\"],\"sourceRef\":\"s:observed\",\"dependencyIds\":[]}],\"bindingSubjects\":[],\"bindingRecords\":[{\"id\":\"b:guestConfiguration\",\"mode\":\"SYNTHETIC_FIXTURE\",\"kind\":\"QUALIFICATION\",\"role\":\"GUEST_CONFIGURATION\",\"subjectRef\":\"t:subject\",\"sourceRef\":\"s:guestConfiguration\",\"status\":\"QUALIFIED\",\"coverageKeys\":[\"effectiveConfiguration\",\"channelCoverage\",\"lifecycleCoverage\"]}],\"gaps\":[],\"scenario\":{\"fixtureId\":\"O01\",\"events\":[{\"sequence\":0,\"timeMs\":0,\"event\":\"ADMISSION_OK\",\"operationId\":null,\"interactionRef\":null,\"resultRef\":null},{\"sequence\":1,\"timeMs\":1,\"event\":\"REQUEST_ENTRY\",\"operationId\":\"o:sample\",\"interactionRef\":null,\"resultRef\":null},{\"sequence\":2,\"timeMs\":2,\"event\":\"RESULT_RETURN\",\"operationId\":\"o:sample\",\"interactionRef\":null,\"resultRef\":\"o:sample\"},{\"sequence\":3,\"timeMs\":3,\"event\":\"SEAL\",\"operationId\":null,\"interactionRef\":null,\"resultRef\":null}],\"results\":[{\"operationId\":\"o:sample\",\"kind\":\"GUEST_EFFECTIVE_RESULT\",\"targetRef\":\"t:subject\",\"mode\":\"SYNTHETIC_FIXTURE\",\"execution\":\"ENTRY_OBSERVED\",\"expected\":[{\"key\":\"guestCount\",\"type\":\"U64\",\"value\":1,\"sourceRef\":\"s:expected\",\"requirement\":\"REQUIRED_GUEST_EFFECTIVE\"},{\"key\":\"vCpu\",\"type\":\"U64\",\"value\":2,\"sourceRef\":\"s:expected\",\"requirement\":\"REQUIRED_GUEST_EFFECTIVE\"},{\"key\":\"fixedMemoryBytes\",\"type\":\"U64\",\"value\":4294967296,\"sourceRef\":\"s:expected\",\"requirement\":\"REQUIRED_GUEST_EFFECTIVE\"},{\"key\":\"systemDiskBytes\",\"type\":\"U64\",\"value\":34359738368,\"sourceRef\":\"s:expected\",\"requirement\":\"REQUIRED_GUEST_EFFECTIVE\"},{\"key\":\"evidenceDiskBytes\",\"type\":\"U64\",\"value\":4294967296,\"sourceRef\":\"s:expected\",\"requirement\":\"REQUIRED_GUEST_EFFECTIVE\"},{\"key\":\"network\",\"type\":\"BOOL\",\"value\":false,\"sourceRef\":\"s:expected\",\"requirement\":\"REQUIRED_GUEST_EFFECTIVE\"},{\"key\":\"clipboard\",\"type\":\"BOOL\",\"value\":false,\"sourceRef\":\"s:expected\",\"requirement\":\"REQUIRED_GUEST_EFFECTIVE\"},{\"key\":\"sharedFolders\",\"type\":\"BOOL\",\"value\":false,\"sourceRef\":\"s:expected\",\"requirement\":\"REQUIRED_GUEST_EFFECTIVE\"},{\"key\":\"driveRedirect\",\"type\":\"BOOL\",\"value\":false,\"sourceRef\":\"s:expected\",\"requirement\":\"REQUIRED_GUEST_EFFECTIVE\"},{\"key\":\"deviceRedirect\",\"type\":\"BOOL\",\"value\":false,\"sourceRef\":\"s:expected\",\"requirement\":\"REQUIRED_GUEST_EFFECTIVE\"},{\"key\":\"socketBroker\",\"type\":\"BOOL\",\"value\":false,\"sourceRef\":\"s:expected\",\"requirement\":\"REQUIRED_GUEST_EFFECTIVE\"},{\"key\":\"hostProjectMap\",\"type\":\"BOOL\",\"value\":false,\"sourceRef\":\"s:expected\",\"requirement\":\"REQUIRED_GUEST_EFFECTIVE\"},{\"key\":\"hostStoreMap\",\"type\":\"BOOL\",\"value\":false,\"sourceRef\":\"s:expected\",\"requirement\":\"REQUIRED_GUEST_EFFECTIVE\"},{\"key\":\"hostUserdataMap\",\"type\":\"BOOL\",\"value\":false,\"sourceRef\":\"s:expected\",\"requirement\":\"REQUIRED_GUEST_EFFECTIVE\"},{\"key\":\"stoppedEvidenceRetained\",\"type\":\"BOOL\",\"value\":true,\"sourceRef\":\"s:expected\",\"requirement\":\"REQUIRED_GUEST_EFFECTIVE\"},{\"key\":\"originalsPreserved\",\"type\":\"BOOL\",\"value\":true,\"sourceRef\":\"s:expected\",\"requirement\":\"REQUIRED_GUEST_EFFECTIVE\"}],\"facts\":[{\"key\":\"guestCount\",\"type\":\"U64\",\"status\":\"OBSERVED\",\"valueOrNull\":1,\"sourceRef\":\"s:observed\"},{\"key\":\"vCpu\",\"type\":\"U64\",\"status\":\"OBSERVED\",\"valueOrNull\":2,\"sourceRef\":\"s:observed\"},{\"key\":\"fixedMemoryBytes\",\"type\":\"U64\",\"status\":\"OBSERVED\",\"valueOrNull\":4294967296,\"sourceRef\":\"s:observed\"},{\"key\":\"systemDiskBytes\",\"type\":\"U64\",\"status\":\"OBSERVED\",\"valueOrNull\":34359738368,\"sourceRef\":\"s:observed\"},{\"key\":\"evidenceDiskBytes\",\"type\":\"U64\",\"status\":\"OBSERVED\",\"valueOrNull\":4294967296,\"sourceRef\":\"s:observed\"},{\"key\":\"network\",\"type\":\"BOOL\",\"status\":\"OBSERVED\",\"valueOrNull\":false,\"sourceRef\":\"s:observed\"},{\"key\":\"clipboard\",\"type\":\"BOOL\",\"status\":\"OBSERVED\",\"valueOrNull\":false,\"sourceRef\":\"s:observed\"},{\"key\":\"sharedFolders\",\"type\":\"BOOL\",\"status\":\"OBSERVED\",\"valueOrNull\":false,\"sourceRef\":\"s:observed\"},{\"key\":\"driveRedirect\",\"type\":\"BOOL\",\"status\":\"OBSERVED\",\"valueOrNull\":false,\"sourceRef\":\"s:observed\"},{\"key\":\"deviceRedirect\",\"type\":\"BOOL\",\"status\":\"OBSERVED\",\"valueOrNull\":false,\"sourceRef\":\"s:observed\"},{\"key\":\"socketBroker\",\"type\":\"BOOL\",\"status\":\"OBSERVED\",\"valueOrNull\":false,\"sourceRef\":\"s:observed\"},{\"key\":\"hostProjectMap\",\"type\":\"BOOL\",\"status\":\"OBSERVED\",\"valueOrNull\":false,\"sourceRef\":\"s:observed\"},{\"key\":\"hostStoreMap\",\"type\":\"BOOL\",\"status\":\"OBSERVED\",\"valueOrNull\":false,\"sourceRef\":\"s:observed\"},{\"key\":\"hostUserdataMap\",\"type\":\"BOOL\",\"status\":\"OBSERVED\",\"valueOrNull\":false,\"sourceRef\":\"s:observed\"},{\"key\":\"stoppedEvidenceRetained\",\"type\":\"BOOL\",\"status\":\"OBSERVED\",\"valueOrNull\":true,\"sourceRef\":\"s:observed\"},{\"key\":\"originalsPreserved\",\"type\":\"BOOL\",\"status\":\"OBSERVED\",\"valueOrNull\":true,\"sourceRef\":\"s:observed\"}],\"comparisons\":[],\"provenance\":[{\"id\":\"s:expected\",\"mode\":\"SYNTHETIC_FIXTURE\",\"sourceKind\":\"DECLARATION\",\"issuer\":\"fixture-expectation\",\"documentRef\":\"doc:expected\",\"sha256\":\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"subjectRef\":\"t:subject\",\"coverageKeys\":[\"guestCount\",\"vCpu\",\"fixedMemoryBytes\",\"systemDiskBytes\",\"evidenceDiskBytes\",\"network\",\"clipboard\",\"sharedFolders\",\"driveRedirect\",\"deviceRedirect\",\"socketBroker\",\"hostProjectMap\",\"hostStoreMap\",\"hostUserdataMap\",\"stoppedEvidenceRetained\",\"originalsPreserved\"],\"versionRef\":\"ver:fixture-1\",\"observedAt\":\"2026-10-05T00:00:00Z\",\"validUntil\":\"2026-10-06T00:00:00Z\",\"validity\":\"QUALIFIED\",\"fixtureId\":\"O01\"},{\"id\":\"s:observed\",\"mode\":\"SYNTHETIC_FIXTURE\",\"sourceKind\":\"API_OBSERVATION\",\"issuer\":\"fixture-observation\",\"documentRef\":\"doc:observed\",\"sha256\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"subjectRef\":\"t:subject\",\"coverageKeys\":[\"guestCount\",\"vCpu\",\"fixedMemoryBytes\",\"systemDiskBytes\",\"evidenceDiskBytes\",\"network\",\"clipboard\",\"sharedFolders\",\"driveRedirect\",\"deviceRedirect\",\"socketBroker\",\"hostProjectMap\",\"hostStoreMap\",\"hostUserdataMap\",\"stoppedEvidenceRetained\",\"originalsPreserved\",\"error.code\",\"error.category\",\"ownedAck\",\"clockOrigin\"],\"versionRef\":\"ver:fixture-1\",\"observedAt\":\"2026-10-05T00:00:01Z\",\"validUntil\":\"2026-10-06T00:00:00Z\",\"validity\":\"QUALIFIED\",\"fixtureId\":\"O01\"}],\"primaryError\":null,\"secondaryErrors\":[],\"reasonCodes\":[]}]}}",
+      "canonicalSha256": "dcec2d91e3c6496c459a90b1c2b03d771f0b16dd691d6948926ef468ee71cb4e",
+      "canonicalUTF8Bytes": 10942,
+      "expectedEnvelope": {
+        "schema": "q0-management-input/3",
+        "taskId": "ARCH-DESKTOP-Q0-SPEC-001",
+        "revision": "management-admission-20261005-02",
+        "mode": "SYNTHETIC_FIXTURE",
+        "authority": {
+          "preparationActivationSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "baseSpecSha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "amendmentSha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+          "reviewSha256": null,
+          "executionGrantSha256": null
+        },
+        "host": null,
+        "environment": null,
+        "guest": {
+          "mode": "EXISTING_STOPPED_GUEST",
+          "subjectRef": "t:subject",
+          "configurationRef": "b:guestConfiguration"
+        },
+        "image": null,
+        "roots": null,
+        "binding": null,
+        "sources": [
+          {
+            "id": "s:expected",
+            "mode": "SYNTHETIC_FIXTURE",
+            "sourceKind": "DECLARATION",
+            "issuer": "fixture-expectation",
+            "documentRef": "doc:expected",
+            "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+            "subjectRef": "t:subject",
+            "coverageKeys": [
+              "guestCount",
+              "vCpu",
+              "fixedMemoryBytes",
+              "systemDiskBytes",
+              "evidenceDiskBytes",
+              "network",
+              "clipboard",
+              "sharedFolders",
+              "driveRedirect",
+              "deviceRedirect",
+              "socketBroker",
+              "hostProjectMap",
+              "hostStoreMap",
+              "hostUserdataMap",
+              "stoppedEvidenceRetained",
+              "originalsPreserved"
+            ],
+            "versionRef": "ver:fixture-1",
+            "observedAt": "2026-10-05T00:00:00Z",
+            "validUntil": "2026-10-06T00:00:00Z",
+            "validity": "QUALIFIED",
+            "fixtureId": "O01"
+          },
+          {
+            "id": "s:observed",
+            "mode": "SYNTHETIC_FIXTURE",
+            "sourceKind": "API_OBSERVATION",
+            "issuer": "fixture-observation",
+            "documentRef": "doc:observed",
+            "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "subjectRef": "t:subject",
+            "coverageKeys": [
+              "guestCount",
+              "vCpu",
+              "fixedMemoryBytes",
+              "systemDiskBytes",
+              "evidenceDiskBytes",
+              "network",
+              "clipboard",
+              "sharedFolders",
+              "driveRedirect",
+              "deviceRedirect",
+              "socketBroker",
+              "hostProjectMap",
+              "hostStoreMap",
+              "hostUserdataMap",
+              "stoppedEvidenceRetained",
+              "originalsPreserved",
+              "error.code",
+              "error.category",
+              "ownedAck",
+              "clockOrigin"
+            ],
+            "versionRef": "ver:fixture-1",
+            "observedAt": "2026-10-05T00:00:01Z",
+            "validUntil": "2026-10-06T00:00:00Z",
+            "validity": "QUALIFIED",
+            "fixtureId": "O01"
+          },
+          {
+            "id": "s:guestConfiguration",
+            "mode": "SYNTHETIC_FIXTURE",
+            "sourceKind": "API_OBSERVATION",
+            "issuer": "fixture-observation",
+            "documentRef": "doc:guestConfiguration",
+            "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "subjectRef": "t:subject",
+            "coverageKeys": [
+              "effectiveConfiguration",
+              "channelCoverage",
+              "lifecycleCoverage"
+            ],
+            "versionRef": "ver:fixture-1",
+            "observedAt": "2026-10-05T00:00:01Z",
+            "validUntil": "2026-10-06T00:00:00Z",
+            "validity": "QUALIFIED",
+            "fixtureId": "O01"
+          }
+        ],
+        "targets": [
+          {
+            "id": "t:subject",
+            "mode": "SYNTHETIC_FIXTURE",
+            "kind": "GUEST",
+            "identity": "fixture-subject",
+            "expectedSourceRef": "s:expected"
+          }
+        ],
+        "operations": [
+          {
+            "id": "o:sample",
+            "kind": "GUEST_EFFECTIVE_RESULT",
+            "targetRef": "t:subject",
+            "expected": [
+              {
+                "key": "guestCount",
+                "type": "U64",
+                "value": 1,
+                "sourceRef": "s:expected",
+                "requirement": "REQUIRED_GUEST_EFFECTIVE"
+              },
+              {
+                "key": "vCpu",
+                "type": "U64",
+                "value": 2,
+                "sourceRef": "s:expected",
+                "requirement": "REQUIRED_GUEST_EFFECTIVE"
+              },
+              {
+                "key": "fixedMemoryBytes",
+                "type": "U64",
+                "value": 4294967296,
+                "sourceRef": "s:expected",
+                "requirement": "REQUIRED_GUEST_EFFECTIVE"
+              },
+              {
+                "key": "systemDiskBytes",
+                "type": "U64",
+                "value": 34359738368,
+                "sourceRef": "s:expected",
+                "requirement": "REQUIRED_GUEST_EFFECTIVE"
+              },
+              {
+                "key": "evidenceDiskBytes",
+                "type": "U64",
+                "value": 4294967296,
+                "sourceRef": "s:expected",
+                "requirement": "REQUIRED_GUEST_EFFECTIVE"
+              },
+              {
+                "key": "network",
+                "type": "BOOL",
+                "value": false,
+                "sourceRef": "s:expected",
+                "requirement": "REQUIRED_GUEST_EFFECTIVE"
+              },
+              {
+                "key": "clipboard",
+                "type": "BOOL",
+                "value": false,
+                "sourceRef": "s:expected",
+                "requirement": "REQUIRED_GUEST_EFFECTIVE"
+              },
+              {
+                "key": "sharedFolders",
+                "type": "BOOL",
+                "value": false,
+                "sourceRef": "s:expected",
+                "requirement": "REQUIRED_GUEST_EFFECTIVE"
+              },
+              {
+                "key": "driveRedirect",
+                "type": "BOOL",
+                "value": false,
+                "sourceRef": "s:expected",
+                "requirement": "REQUIRED_GUEST_EFFECTIVE"
+              },
+              {
+                "key": "deviceRedirect",
+                "type": "BOOL",
+                "value": false,
+                "sourceRef": "s:expected",
+                "requirement": "REQUIRED_GUEST_EFFECTIVE"
+              },
+              {
+                "key": "socketBroker",
+                "type": "BOOL",
+                "value": false,
+                "sourceRef": "s:expected",
+                "requirement": "REQUIRED_GUEST_EFFECTIVE"
+              },
+              {
+                "key": "hostProjectMap",
+                "type": "BOOL",
+                "value": false,
+                "sourceRef": "s:expected",
+                "requirement": "REQUIRED_GUEST_EFFECTIVE"
+              },
+              {
+                "key": "hostStoreMap",
+                "type": "BOOL",
+                "value": false,
+                "sourceRef": "s:expected",
+                "requirement": "REQUIRED_GUEST_EFFECTIVE"
+              },
+              {
+                "key": "hostUserdataMap",
+                "type": "BOOL",
+                "value": false,
+                "sourceRef": "s:expected",
+                "requirement": "REQUIRED_GUEST_EFFECTIVE"
+              },
+              {
+                "key": "stoppedEvidenceRetained",
+                "type": "BOOL",
+                "value": true,
+                "sourceRef": "s:expected",
+                "requirement": "REQUIRED_GUEST_EFFECTIVE"
+              },
+              {
+                "key": "originalsPreserved",
+                "type": "BOOL",
+                "value": true,
+                "sourceRef": "s:expected",
+                "requirement": "REQUIRED_GUEST_EFFECTIVE"
+              }
+            ],
+            "requiredKeys": [
+              "guestCount",
+              "vCpu",
+              "fixedMemoryBytes",
+              "systemDiskBytes",
+              "evidenceDiskBytes",
+              "network",
+              "clipboard",
+              "sharedFolders",
+              "driveRedirect",
+              "deviceRedirect",
+              "socketBroker",
+              "hostProjectMap",
+              "hostStoreMap",
+              "hostUserdataMap",
+              "stoppedEvidenceRetained",
+              "originalsPreserved"
+            ],
+            "sourceRef": "s:observed",
+            "dependencyIds": []
+          }
+        ],
+        "bindingSubjects": [],
+        "bindingRecords": [
+          {
+            "id": "b:guestConfiguration",
+            "mode": "SYNTHETIC_FIXTURE",
+            "kind": "QUALIFICATION",
+            "role": "GUEST_CONFIGURATION",
+            "subjectRef": "t:subject",
+            "sourceRef": "s:guestConfiguration",
+            "status": "QUALIFIED",
+            "coverageKeys": [
+              "effectiveConfiguration",
+              "channelCoverage",
+              "lifecycleCoverage"
+            ]
+          }
+        ],
+        "gaps": [],
+        "scenario": {
+          "fixtureId": "O01",
+          "events": [
+            {
+              "sequence": 0,
+              "timeMs": 0,
+              "event": "ADMISSION_OK",
+              "operationId": null,
+              "interactionRef": null,
+              "resultRef": null
+            },
+            {
+              "sequence": 1,
+              "timeMs": 1,
+              "event": "REQUEST_ENTRY",
+              "operationId": "o:sample",
+              "interactionRef": null,
+              "resultRef": null
+            },
+            {
+              "sequence": 2,
+              "timeMs": 2,
+              "event": "RESULT_RETURN",
+              "operationId": "o:sample",
+              "interactionRef": null,
+              "resultRef": "o:sample"
+            },
+            {
+              "sequence": 3,
+              "timeMs": 3,
+              "event": "SEAL",
+              "operationId": null,
+              "interactionRef": null,
+              "resultRef": null
+            }
+          ],
+          "results": [
+            {
+              "operationId": "o:sample",
+              "kind": "GUEST_EFFECTIVE_RESULT",
+              "targetRef": "t:subject",
+              "mode": "SYNTHETIC_FIXTURE",
+              "execution": "ENTRY_OBSERVED",
+              "expected": [
+                {
+                  "key": "guestCount",
+                  "type": "U64",
+                  "value": 1,
+                  "sourceRef": "s:expected",
+                  "requirement": "REQUIRED_GUEST_EFFECTIVE"
+                },
+                {
+                  "key": "vCpu",
+                  "type": "U64",
+                  "value": 2,
+                  "sourceRef": "s:expected",
+                  "requirement": "REQUIRED_GUEST_EFFECTIVE"
+                },
+                {
+                  "key": "fixedMemoryBytes",
+                  "type": "U64",
+                  "value": 4294967296,
+                  "sourceRef": "s:expected",
+                  "requirement": "REQUIRED_GUEST_EFFECTIVE"
+                },
+                {
+                  "key": "systemDiskBytes",
+                  "type": "U64",
+                  "value": 34359738368,
+                  "sourceRef": "s:expected",
+                  "requirement": "REQUIRED_GUEST_EFFECTIVE"
+                },
+                {
+                  "key": "evidenceDiskBytes",
+                  "type": "U64",
+                  "value": 4294967296,
+                  "sourceRef": "s:expected",
+                  "requirement": "REQUIRED_GUEST_EFFECTIVE"
+                },
+                {
+                  "key": "network",
+                  "type": "BOOL",
+                  "value": false,
+                  "sourceRef": "s:expected",
+                  "requirement": "REQUIRED_GUEST_EFFECTIVE"
+                },
+                {
+                  "key": "clipboard",
+                  "type": "BOOL",
+                  "value": false,
+                  "sourceRef": "s:expected",
+                  "requirement": "REQUIRED_GUEST_EFFECTIVE"
+                },
+                {
+                  "key": "sharedFolders",
+                  "type": "BOOL",
+                  "value": false,
+                  "sourceRef": "s:expected",
+                  "requirement": "REQUIRED_GUEST_EFFECTIVE"
+                },
+                {
+                  "key": "driveRedirect",
+                  "type": "BOOL",
+                  "value": false,
+                  "sourceRef": "s:expected",
+                  "requirement": "REQUIRED_GUEST_EFFECTIVE"
+                },
+                {
+                  "key": "deviceRedirect",
+                  "type": "BOOL",
+                  "value": false,
+                  "sourceRef": "s:expected",
+                  "requirement": "REQUIRED_GUEST_EFFECTIVE"
+                },
+                {
+                  "key": "socketBroker",
+                  "type": "BOOL",
+                  "value": false,
+                  "sourceRef": "s:expected",
+                  "requirement": "REQUIRED_GUEST_EFFECTIVE"
+                },
+                {
+                  "key": "hostProjectMap",
+                  "type": "BOOL",
+                  "value": false,
+                  "sourceRef": "s:expected",
+                  "requirement": "REQUIRED_GUEST_EFFECTIVE"
+                },
+                {
+                  "key": "hostStoreMap",
+                  "type": "BOOL",
+                  "value": false,
+                  "sourceRef": "s:expected",
+                  "requirement": "REQUIRED_GUEST_EFFECTIVE"
+                },
+                {
+                  "key": "hostUserdataMap",
+                  "type": "BOOL",
+                  "value": false,
+                  "sourceRef": "s:expected",
+                  "requirement": "REQUIRED_GUEST_EFFECTIVE"
+                },
+                {
+                  "key": "stoppedEvidenceRetained",
+                  "type": "BOOL",
+                  "value": true,
+                  "sourceRef": "s:expected",
+                  "requirement": "REQUIRED_GUEST_EFFECTIVE"
+                },
+                {
+                  "key": "originalsPreserved",
+                  "type": "BOOL",
+                  "value": true,
+                  "sourceRef": "s:expected",
+                  "requirement": "REQUIRED_GUEST_EFFECTIVE"
+                }
+              ],
+              "facts": [
+                {
+                  "key": "guestCount",
+                  "type": "U64",
+                  "status": "OBSERVED",
+                  "valueOrNull": 1,
+                  "sourceRef": "s:observed"
+                },
+                {
+                  "key": "vCpu",
+                  "type": "U64",
+                  "status": "OBSERVED",
+                  "valueOrNull": 2,
+                  "sourceRef": "s:observed"
+                },
+                {
+                  "key": "fixedMemoryBytes",
+                  "type": "U64",
+                  "status": "OBSERVED",
+                  "valueOrNull": 4294967296,
+                  "sourceRef": "s:observed"
+                },
+                {
+                  "key": "systemDiskBytes",
+                  "type": "U64",
+                  "status": "OBSERVED",
+                  "valueOrNull": 34359738368,
+                  "sourceRef": "s:observed"
+                },
+                {
+                  "key": "evidenceDiskBytes",
+                  "type": "U64",
+                  "status": "OBSERVED",
+                  "valueOrNull": 4294967296,
+                  "sourceRef": "s:observed"
+                },
+                {
+                  "key": "network",
+                  "type": "BOOL",
+                  "status": "OBSERVED",
+                  "valueOrNull": false,
+                  "sourceRef": "s:observed"
+                },
+                {
+                  "key": "clipboard",
+                  "type": "BOOL",
+                  "status": "OBSERVED",
+                  "valueOrNull": false,
+                  "sourceRef": "s:observed"
+                },
+                {
+                  "key": "sharedFolders",
+                  "type": "BOOL",
+                  "status": "OBSERVED",
+                  "valueOrNull": false,
+                  "sourceRef": "s:observed"
+                },
+                {
+                  "key": "driveRedirect",
+                  "type": "BOOL",
+                  "status": "OBSERVED",
+                  "valueOrNull": false,
+                  "sourceRef": "s:observed"
+                },
+                {
+                  "key": "deviceRedirect",
+                  "type": "BOOL",
+                  "status": "OBSERVED",
+                  "valueOrNull": false,
+                  "sourceRef": "s:observed"
+                },
+                {
+                  "key": "socketBroker",
+                  "type": "BOOL",
+                  "status": "OBSERVED",
+                  "valueOrNull": false,
+                  "sourceRef": "s:observed"
+                },
+                {
+                  "key": "hostProjectMap",
+                  "type": "BOOL",
+                  "status": "OBSERVED",
+                  "valueOrNull": false,
+                  "sourceRef": "s:observed"
+                },
+                {
+                  "key": "hostStoreMap",
+                  "type": "BOOL",
+                  "status": "OBSERVED",
+                  "valueOrNull": false,
+                  "sourceRef": "s:observed"
+                },
+                {
+                  "key": "hostUserdataMap",
+                  "type": "BOOL",
+                  "status": "OBSERVED",
+                  "valueOrNull": false,
+                  "sourceRef": "s:observed"
+                },
+                {
+                  "key": "stoppedEvidenceRetained",
+                  "type": "BOOL",
+                  "status": "OBSERVED",
+                  "valueOrNull": true,
+                  "sourceRef": "s:observed"
+                },
+                {
+                  "key": "originalsPreserved",
+                  "type": "BOOL",
+                  "status": "OBSERVED",
+                  "valueOrNull": true,
+                  "sourceRef": "s:observed"
+                }
+              ],
+              "comparisons": [],
+              "provenance": [
+                {
+                  "id": "s:expected",
+                  "mode": "SYNTHETIC_FIXTURE",
+                  "sourceKind": "DECLARATION",
+                  "issuer": "fixture-expectation",
+                  "documentRef": "doc:expected",
+                  "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+                  "subjectRef": "t:subject",
+                  "coverageKeys": [
+                    "guestCount",
+                    "vCpu",
+                    "fixedMemoryBytes",
+                    "systemDiskBytes",
+                    "evidenceDiskBytes",
+                    "network",
+                    "clipboard",
+                    "sharedFolders",
+                    "driveRedirect",
+                    "deviceRedirect",
+                    "socketBroker",
+                    "hostProjectMap",
+                    "hostStoreMap",
+                    "hostUserdataMap",
+                    "stoppedEvidenceRetained",
+                    "originalsPreserved"
+                  ],
+                  "versionRef": "ver:fixture-1",
+                  "observedAt": "2026-10-05T00:00:00Z",
+                  "validUntil": "2026-10-06T00:00:00Z",
+                  "validity": "QUALIFIED",
+                  "fixtureId": "O01"
+                },
+                {
+                  "id": "s:observed",
+                  "mode": "SYNTHETIC_FIXTURE",
+                  "sourceKind": "API_OBSERVATION",
+                  "issuer": "fixture-observation",
+                  "documentRef": "doc:observed",
+                  "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                  "subjectRef": "t:subject",
+                  "coverageKeys": [
+                    "guestCount",
+                    "vCpu",
+                    "fixedMemoryBytes",
+                    "systemDiskBytes",
+                    "evidenceDiskBytes",
+                    "network",
+                    "clipboard",
+                    "sharedFolders",
+                    "driveRedirect",
+                    "deviceRedirect",
+                    "socketBroker",
+                    "hostProjectMap",
+                    "hostStoreMap",
+                    "hostUserdataMap",
+                    "stoppedEvidenceRetained",
+                    "originalsPreserved",
+                    "error.code",
+                    "error.category",
+                    "ownedAck",
+                    "clockOrigin"
+                  ],
+                  "versionRef": "ver:fixture-1",
+                  "observedAt": "2026-10-05T00:00:01Z",
+                  "validUntil": "2026-10-06T00:00:00Z",
+                  "validity": "QUALIFIED",
+                  "fixtureId": "O01"
+                }
+              ],
+              "primaryError": null,
+              "secondaryErrors": [],
+              "reasonCodes": []
+            }
+          ]
+        }
+      },
+      "expectedOperation": {
+        "operationId": "o:sample",
+        "kind": "GUEST_EFFECTIVE_RESULT",
+        "targetRef": "t:subject",
+        "mode": "SYNTHETIC_FIXTURE",
+        "execution": "ENTRY_OBSERVED",
+        "expected": [
+          {
+            "key": "guestCount",
+            "type": "U64",
+            "value": 1,
+            "sourceRef": "s:expected",
+            "requirement": "REQUIRED_GUEST_EFFECTIVE"
+          },
+          {
+            "key": "vCpu",
+            "type": "U64",
+            "value": 2,
+            "sourceRef": "s:expected",
+            "requirement": "REQUIRED_GUEST_EFFECTIVE"
+          },
+          {
+            "key": "fixedMemoryBytes",
+            "type": "U64",
+            "value": 4294967296,
+            "sourceRef": "s:expected",
+            "requirement": "REQUIRED_GUEST_EFFECTIVE"
+          },
+          {
+            "key": "systemDiskBytes",
+            "type": "U64",
+            "value": 34359738368,
+            "sourceRef": "s:expected",
+            "requirement": "REQUIRED_GUEST_EFFECTIVE"
+          },
+          {
+            "key": "evidenceDiskBytes",
+            "type": "U64",
+            "value": 4294967296,
+            "sourceRef": "s:expected",
+            "requirement": "REQUIRED_GUEST_EFFECTIVE"
+          },
+          {
+            "key": "network",
+            "type": "BOOL",
+            "value": false,
+            "sourceRef": "s:expected",
+            "requirement": "REQUIRED_GUEST_EFFECTIVE"
+          },
+          {
+            "key": "clipboard",
+            "type": "BOOL",
+            "value": false,
+            "sourceRef": "s:expected",
+            "requirement": "REQUIRED_GUEST_EFFECTIVE"
+          },
+          {
+            "key": "sharedFolders",
+            "type": "BOOL",
+            "value": false,
+            "sourceRef": "s:expected",
+            "requirement": "REQUIRED_GUEST_EFFECTIVE"
+          },
+          {
+            "key": "driveRedirect",
+            "type": "BOOL",
+            "value": false,
+            "sourceRef": "s:expected",
+            "requirement": "REQUIRED_GUEST_EFFECTIVE"
+          },
+          {
+            "key": "deviceRedirect",
+            "type": "BOOL",
+            "value": false,
+            "sourceRef": "s:expected",
+            "requirement": "REQUIRED_GUEST_EFFECTIVE"
+          },
+          {
+            "key": "socketBroker",
+            "type": "BOOL",
+            "value": false,
+            "sourceRef": "s:expected",
+            "requirement": "REQUIRED_GUEST_EFFECTIVE"
+          },
+          {
+            "key": "hostProjectMap",
+            "type": "BOOL",
+            "value": false,
+            "sourceRef": "s:expected",
+            "requirement": "REQUIRED_GUEST_EFFECTIVE"
+          },
+          {
+            "key": "hostStoreMap",
+            "type": "BOOL",
+            "value": false,
+            "sourceRef": "s:expected",
+            "requirement": "REQUIRED_GUEST_EFFECTIVE"
+          },
+          {
+            "key": "hostUserdataMap",
+            "type": "BOOL",
+            "value": false,
+            "sourceRef": "s:expected",
+            "requirement": "REQUIRED_GUEST_EFFECTIVE"
+          },
+          {
+            "key": "stoppedEvidenceRetained",
+            "type": "BOOL",
+            "value": true,
+            "sourceRef": "s:expected",
+            "requirement": "REQUIRED_GUEST_EFFECTIVE"
+          },
+          {
+            "key": "originalsPreserved",
+            "type": "BOOL",
+            "value": true,
+            "sourceRef": "s:expected",
+            "requirement": "REQUIRED_GUEST_EFFECTIVE"
+          }
+        ],
+        "facts": [
+          {
+            "key": "guestCount",
+            "type": "U64",
+            "status": "OBSERVED",
+            "valueOrNull": 1,
+            "sourceRef": "s:observed"
+          },
+          {
+            "key": "vCpu",
+            "type": "U64",
+            "status": "OBSERVED",
+            "valueOrNull": 2,
+            "sourceRef": "s:observed"
+          },
+          {
+            "key": "fixedMemoryBytes",
+            "type": "U64",
+            "status": "OBSERVED",
+            "valueOrNull": 4294967296,
+            "sourceRef": "s:observed"
+          },
+          {
+            "key": "systemDiskBytes",
+            "type": "U64",
+            "status": "OBSERVED",
+            "valueOrNull": 34359738368,
+            "sourceRef": "s:observed"
+          },
+          {
+            "key": "evidenceDiskBytes",
+            "type": "U64",
+            "status": "OBSERVED",
+            "valueOrNull": 4294967296,
+            "sourceRef": "s:observed"
+          },
+          {
+            "key": "network",
+            "type": "BOOL",
+            "status": "OBSERVED",
+            "valueOrNull": false,
+            "sourceRef": "s:observed"
+          },
+          {
+            "key": "clipboard",
+            "type": "BOOL",
+            "status": "OBSERVED",
+            "valueOrNull": false,
+            "sourceRef": "s:observed"
+          },
+          {
+            "key": "sharedFolders",
+            "type": "BOOL",
+            "status": "OBSERVED",
+            "valueOrNull": false,
+            "sourceRef": "s:observed"
+          },
+          {
+            "key": "driveRedirect",
+            "type": "BOOL",
+            "status": "OBSERVED",
+            "valueOrNull": false,
+            "sourceRef": "s:observed"
+          },
+          {
+            "key": "deviceRedirect",
+            "type": "BOOL",
+            "status": "OBSERVED",
+            "valueOrNull": false,
+            "sourceRef": "s:observed"
+          },
+          {
+            "key": "socketBroker",
+            "type": "BOOL",
+            "status": "OBSERVED",
+            "valueOrNull": false,
+            "sourceRef": "s:observed"
+          },
+          {
+            "key": "hostProjectMap",
+            "type": "BOOL",
+            "status": "OBSERVED",
+            "valueOrNull": false,
+            "sourceRef": "s:observed"
+          },
+          {
+            "key": "hostStoreMap",
+            "type": "BOOL",
+            "status": "OBSERVED",
+            "valueOrNull": false,
+            "sourceRef": "s:observed"
+          },
+          {
+            "key": "hostUserdataMap",
+            "type": "BOOL",
+            "status": "OBSERVED",
+            "valueOrNull": false,
+            "sourceRef": "s:observed"
+          },
+          {
+            "key": "stoppedEvidenceRetained",
+            "type": "BOOL",
+            "status": "OBSERVED",
+            "valueOrNull": true,
+            "sourceRef": "s:observed"
+          },
+          {
+            "key": "originalsPreserved",
+            "type": "BOOL",
+            "status": "OBSERVED",
+            "valueOrNull": true,
+            "sourceRef": "s:observed"
+          }
+        ],
+        "comparisons": [
+          {
+            "key": "guestCount",
+            "outcome": "MATCH"
+          },
+          {
+            "key": "vCpu",
+            "outcome": "MATCH"
+          },
+          {
+            "key": "fixedMemoryBytes",
+            "outcome": "MATCH"
+          },
+          {
+            "key": "systemDiskBytes",
+            "outcome": "MATCH"
+          },
+          {
+            "key": "evidenceDiskBytes",
+            "outcome": "MATCH"
+          },
+          {
+            "key": "network",
+            "outcome": "MATCH"
+          },
+          {
+            "key": "clipboard",
+            "outcome": "MATCH"
+          },
+          {
+            "key": "sharedFolders",
+            "outcome": "MATCH"
+          },
+          {
+            "key": "driveRedirect",
+            "outcome": "MATCH"
+          },
+          {
+            "key": "deviceRedirect",
+            "outcome": "MATCH"
+          },
+          {
+            "key": "socketBroker",
+            "outcome": "MATCH"
+          },
+          {
+            "key": "hostProjectMap",
+            "outcome": "MATCH"
+          },
+          {
+            "key": "hostStoreMap",
+            "outcome": "MATCH"
+          },
+          {
+            "key": "hostUserdataMap",
+            "outcome": "MATCH"
+          },
+          {
+            "key": "stoppedEvidenceRetained",
+            "outcome": "MATCH"
+          },
+          {
+            "key": "originalsPreserved",
+            "outcome": "MATCH"
+          }
+        ],
+        "provenance": [
+          {
+            "id": "s:expected",
+            "mode": "SYNTHETIC_FIXTURE",
+            "sourceKind": "DECLARATION",
+            "issuer": "fixture-expectation",
+            "documentRef": "doc:expected",
+            "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+            "subjectRef": "t:subject",
+            "coverageKeys": [
+              "guestCount",
+              "vCpu",
+              "fixedMemoryBytes",
+              "systemDiskBytes",
+              "evidenceDiskBytes",
+              "network",
+              "clipboard",
+              "sharedFolders",
+              "driveRedirect",
+              "deviceRedirect",
+              "socketBroker",
+              "hostProjectMap",
+              "hostStoreMap",
+              "hostUserdataMap",
+              "stoppedEvidenceRetained",
+              "originalsPreserved"
+            ],
+            "versionRef": "ver:fixture-1",
+            "observedAt": "2026-10-05T00:00:00Z",
+            "validUntil": "2026-10-06T00:00:00Z",
+            "validity": "QUALIFIED",
+            "fixtureId": "O01"
+          },
+          {
+            "id": "s:observed",
+            "mode": "SYNTHETIC_FIXTURE",
+            "sourceKind": "API_OBSERVATION",
+            "issuer": "fixture-observation",
+            "documentRef": "doc:observed",
+            "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "subjectRef": "t:subject",
+            "coverageKeys": [
+              "guestCount",
+              "vCpu",
+              "fixedMemoryBytes",
+              "systemDiskBytes",
+              "evidenceDiskBytes",
+              "network",
+              "clipboard",
+              "sharedFolders",
+              "driveRedirect",
+              "deviceRedirect",
+              "socketBroker",
+              "hostProjectMap",
+              "hostStoreMap",
+              "hostUserdataMap",
+              "stoppedEvidenceRetained",
+              "originalsPreserved",
+              "error.code",
+              "error.category",
+              "ownedAck",
+              "clockOrigin"
+            ],
+            "versionRef": "ver:fixture-1",
+            "observedAt": "2026-10-05T00:00:01Z",
+            "validUntil": "2026-10-06T00:00:00Z",
+            "validity": "QUALIFIED",
+            "fixtureId": "O01"
+          },
+          {
+            "id": "s:guestConfiguration",
+            "mode": "SYNTHETIC_FIXTURE",
+            "sourceKind": "API_OBSERVATION",
+            "issuer": "fixture-observation",
+            "documentRef": "doc:guestConfiguration",
+            "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "subjectRef": "t:subject",
+            "coverageKeys": [
+              "effectiveConfiguration",
+              "channelCoverage",
+              "lifecycleCoverage"
+            ],
+            "versionRef": "ver:fixture-1",
+            "observedAt": "2026-10-05T00:00:01Z",
+            "validUntil": "2026-10-06T00:00:00Z",
+            "validity": "QUALIFIED",
+            "fixtureId": "O01"
+          }
+        ],
+        "primaryError": null,
+        "secondaryErrors": [],
+        "reasonCodes": []
+      },
+      "derivation": "Manual fixed source-input literal + declared MATCH comparison cells/provenance-all-sources; no runtime/helper calls; guest qualification preserved; management UNKNOWN peak preserved"
+    },
+    {
+      "caseId": "schema-retained-MANAGEMENT_DOMAIN_RESULT",
+      "kind": "MANAGEMENT_DOMAIN_RESULT",
+      "canonicalText": "{\"schema\":\"q0-management-input/3\",\"taskId\":\"ARCH-DESKTOP-Q0-SPEC-001\",\"revision\":\"management-admission-20261005-02\",\"mode\":\"SYNTHETIC_FIXTURE\",\"authority\":{\"preparationActivationSha256\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"baseSpecSha256\":\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"amendmentSha256\":\"cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc\",\"reviewSha256\":null,\"executionGrantSha256\":null},\"host\":null,\"environment\":null,\"guest\":null,\"image\":null,\"roots\":null,\"binding\":null,\"sources\":[{\"id\":\"s:expected\",\"mode\":\"SYNTHETIC_FIXTURE\",\"sourceKind\":\"DECLARATION\",\"issuer\":\"fixture-expectation\",\"documentRef\":\"doc:expected\",\"sha256\":\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"subjectRef\":\"t:subject\",\"coverageKeys\":[\"domain\",\"metric\"],\"versionRef\":\"ver:fixture-1\",\"observedAt\":\"2026-10-05T00:00:00Z\",\"validUntil\":\"2026-10-06T00:00:00Z\",\"validity\":\"QUALIFIED\",\"fixtureId\":\"O01\"},{\"id\":\"s:observed\",\"mode\":\"SYNTHETIC_FIXTURE\",\"sourceKind\":\"API_OBSERVATION\",\"issuer\":\"fixture-observation\",\"documentRef\":\"doc:observed\",\"sha256\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"subjectRef\":\"t:subject\",\"coverageKeys\":[\"domain\",\"metric\",\"value\",\"attribution\",\"coverage\",\"measuredAt\",\"peak\",\"error.code\",\"error.category\",\"ownedAck\",\"clockOrigin\"],\"versionRef\":\"ver:fixture-1\",\"observedAt\":\"2026-10-05T00:00:01Z\",\"validUntil\":\"2026-10-06T00:00:00Z\",\"validity\":\"QUALIFIED\",\"fixtureId\":\"O01\"}],\"targets\":[{\"id\":\"t:subject\",\"mode\":\"SYNTHETIC_FIXTURE\",\"kind\":\"MANAGEMENT_DOMAIN\",\"identity\":\"fixture-subject\",\"expectedSourceRef\":\"s:expected\"}],\"operations\":[{\"id\":\"o:sample\",\"kind\":\"MANAGEMENT_DOMAIN_RESULT\",\"targetRef\":\"t:subject\",\"expected\":[{\"key\":\"domain\",\"type\":\"DOMAIN\",\"value\":\"PROVIDER\",\"sourceRef\":\"s:expected\",\"requirement\":\"MANAGEMENT_INFORMATIONAL\"},{\"key\":\"metric\",\"type\":\"METRIC\",\"value\":\"HANDLE_COUNT\",\"sourceRef\":\"s:expected\",\"requirement\":\"MANAGEMENT_INFORMATIONAL\"}],\"requiredKeys\":[\"domain\",\"metric\",\"value\",\"attribution\",\"coverage\",\"measuredAt\",\"peak\"],\"sourceRef\":\"s:observed\",\"dependencyIds\":[]}],\"bindingSubjects\":[],\"bindingRecords\":[],\"gaps\":[],\"scenario\":{\"fixtureId\":\"O01\",\"events\":[{\"sequence\":0,\"timeMs\":0,\"event\":\"ADMISSION_OK\",\"operationId\":null,\"interactionRef\":null,\"resultRef\":null},{\"sequence\":1,\"timeMs\":1,\"event\":\"REQUEST_ENTRY\",\"operationId\":\"o:sample\",\"interactionRef\":null,\"resultRef\":null},{\"sequence\":2,\"timeMs\":2,\"event\":\"RESULT_RETURN\",\"operationId\":\"o:sample\",\"interactionRef\":null,\"resultRef\":\"o:sample\"},{\"sequence\":3,\"timeMs\":3,\"event\":\"SEAL\",\"operationId\":null,\"interactionRef\":null,\"resultRef\":null}],\"results\":[{\"operationId\":\"o:sample\",\"kind\":\"MANAGEMENT_DOMAIN_RESULT\",\"targetRef\":\"t:subject\",\"mode\":\"SYNTHETIC_FIXTURE\",\"execution\":\"ENTRY_OBSERVED\",\"expected\":[{\"key\":\"domain\",\"type\":\"DOMAIN\",\"value\":\"PROVIDER\",\"sourceRef\":\"s:expected\",\"requirement\":\"MANAGEMENT_INFORMATIONAL\"},{\"key\":\"metric\",\"type\":\"METRIC\",\"value\":\"HANDLE_COUNT\",\"sourceRef\":\"s:expected\",\"requirement\":\"MANAGEMENT_INFORMATIONAL\"}],\"facts\":[{\"key\":\"domain\",\"type\":\"DOMAIN\",\"status\":\"OBSERVED\",\"valueOrNull\":\"PROVIDER\",\"sourceRef\":\"s:observed\"},{\"key\":\"metric\",\"type\":\"METRIC\",\"status\":\"OBSERVED\",\"valueOrNull\":\"HANDLE_COUNT\",\"sourceRef\":\"s:observed\"},{\"key\":\"value\",\"type\":\"U64\",\"status\":\"OBSERVED\",\"valueOrNull\":47,\"sourceRef\":\"s:observed\"},{\"key\":\"attribution\",\"type\":\"ATTRIBUTION\",\"status\":\"OBSERVED\",\"valueOrNull\":\"SHARED_UNATTRIBUTABLE\",\"sourceRef\":\"s:observed\"},{\"key\":\"coverage\",\"type\":\"COVERAGE\",\"status\":\"OBSERVED\",\"valueOrNull\":\"SAMPLED_ONLY\",\"sourceRef\":\"s:observed\"},{\"key\":\"measuredAt\",\"type\":\"STAMP\",\"status\":\"OBSERVED\",\"valueOrNull\":\"2026-10-05T00:00:01Z\",\"sourceRef\":\"s:observed\"},{\"key\":\"peak\",\"type\":\"U64\",\"status\":\"UNKNOWN\",\"valueOrNull\":null,\"sourceRef\":\"s:observed\"}],\"comparisons\":[],\"provenance\":[{\"id\":\"s:expected\",\"mode\":\"SYNTHETIC_FIXTURE\",\"sourceKind\":\"DECLARATION\",\"issuer\":\"fixture-expectation\",\"documentRef\":\"doc:expected\",\"sha256\":\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"subjectRef\":\"t:subject\",\"coverageKeys\":[\"domain\",\"metric\"],\"versionRef\":\"ver:fixture-1\",\"observedAt\":\"2026-10-05T00:00:00Z\",\"validUntil\":\"2026-10-06T00:00:00Z\",\"validity\":\"QUALIFIED\",\"fixtureId\":\"O01\"},{\"id\":\"s:observed\",\"mode\":\"SYNTHETIC_FIXTURE\",\"sourceKind\":\"API_OBSERVATION\",\"issuer\":\"fixture-observation\",\"documentRef\":\"doc:observed\",\"sha256\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"subjectRef\":\"t:subject\",\"coverageKeys\":[\"domain\",\"metric\",\"value\",\"attribution\",\"coverage\",\"measuredAt\",\"peak\",\"error.code\",\"error.category\",\"ownedAck\",\"clockOrigin\"],\"versionRef\":\"ver:fixture-1\",\"observedAt\":\"2026-10-05T00:00:01Z\",\"validUntil\":\"2026-10-06T00:00:00Z\",\"validity\":\"QUALIFIED\",\"fixtureId\":\"O01\"}],\"primaryError\":null,\"secondaryErrors\":[],\"reasonCodes\":[]}]}}",
+      "canonicalSha256": "6c7e4b4ade05ff48f78ec14d34e7420cce533b0e1fbfbc78fd0c3e3f717507d3",
+      "canonicalUTF8Bytes": 4849,
+      "expectedEnvelope": {
+        "schema": "q0-management-input/3",
+        "taskId": "ARCH-DESKTOP-Q0-SPEC-001",
+        "revision": "management-admission-20261005-02",
+        "mode": "SYNTHETIC_FIXTURE",
+        "authority": {
+          "preparationActivationSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "baseSpecSha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "amendmentSha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+          "reviewSha256": null,
+          "executionGrantSha256": null
+        },
+        "host": null,
+        "environment": null,
+        "guest": null,
+        "image": null,
+        "roots": null,
+        "binding": null,
+        "sources": [
+          {
+            "id": "s:expected",
+            "mode": "SYNTHETIC_FIXTURE",
+            "sourceKind": "DECLARATION",
+            "issuer": "fixture-expectation",
+            "documentRef": "doc:expected",
+            "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+            "subjectRef": "t:subject",
+            "coverageKeys": [
+              "domain",
+              "metric"
+            ],
+            "versionRef": "ver:fixture-1",
+            "observedAt": "2026-10-05T00:00:00Z",
+            "validUntil": "2026-10-06T00:00:00Z",
+            "validity": "QUALIFIED",
+            "fixtureId": "O01"
+          },
+          {
+            "id": "s:observed",
+            "mode": "SYNTHETIC_FIXTURE",
+            "sourceKind": "API_OBSERVATION",
+            "issuer": "fixture-observation",
+            "documentRef": "doc:observed",
+            "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "subjectRef": "t:subject",
+            "coverageKeys": [
+              "domain",
+              "metric",
+              "value",
+              "attribution",
+              "coverage",
+              "measuredAt",
+              "peak",
+              "error.code",
+              "error.category",
+              "ownedAck",
+              "clockOrigin"
+            ],
+            "versionRef": "ver:fixture-1",
+            "observedAt": "2026-10-05T00:00:01Z",
+            "validUntil": "2026-10-06T00:00:00Z",
+            "validity": "QUALIFIED",
+            "fixtureId": "O01"
+          }
+        ],
+        "targets": [
+          {
+            "id": "t:subject",
+            "mode": "SYNTHETIC_FIXTURE",
+            "kind": "MANAGEMENT_DOMAIN",
+            "identity": "fixture-subject",
+            "expectedSourceRef": "s:expected"
+          }
+        ],
+        "operations": [
+          {
+            "id": "o:sample",
+            "kind": "MANAGEMENT_DOMAIN_RESULT",
+            "targetRef": "t:subject",
+            "expected": [
+              {
+                "key": "domain",
+                "type": "DOMAIN",
+                "value": "PROVIDER",
+                "sourceRef": "s:expected",
+                "requirement": "MANAGEMENT_INFORMATIONAL"
+              },
+              {
+                "key": "metric",
+                "type": "METRIC",
+                "value": "HANDLE_COUNT",
+                "sourceRef": "s:expected",
+                "requirement": "MANAGEMENT_INFORMATIONAL"
+              }
+            ],
+            "requiredKeys": [
+              "domain",
+              "metric",
+              "value",
+              "attribution",
+              "coverage",
+              "measuredAt",
+              "peak"
+            ],
+            "sourceRef": "s:observed",
+            "dependencyIds": []
+          }
+        ],
+        "bindingSubjects": [],
+        "bindingRecords": [],
+        "gaps": [],
+        "scenario": {
+          "fixtureId": "O01",
+          "events": [
+            {
+              "sequence": 0,
+              "timeMs": 0,
+              "event": "ADMISSION_OK",
+              "operationId": null,
+              "interactionRef": null,
+              "resultRef": null
+            },
+            {
+              "sequence": 1,
+              "timeMs": 1,
+              "event": "REQUEST_ENTRY",
+              "operationId": "o:sample",
+              "interactionRef": null,
+              "resultRef": null
+            },
+            {
+              "sequence": 2,
+              "timeMs": 2,
+              "event": "RESULT_RETURN",
+              "operationId": "o:sample",
+              "interactionRef": null,
+              "resultRef": "o:sample"
+            },
+            {
+              "sequence": 3,
+              "timeMs": 3,
+              "event": "SEAL",
+              "operationId": null,
+              "interactionRef": null,
+              "resultRef": null
+            }
+          ],
+          "results": [
+            {
+              "operationId": "o:sample",
+              "kind": "MANAGEMENT_DOMAIN_RESULT",
+              "targetRef": "t:subject",
+              "mode": "SYNTHETIC_FIXTURE",
+              "execution": "ENTRY_OBSERVED",
+              "expected": [
+                {
+                  "key": "domain",
+                  "type": "DOMAIN",
+                  "value": "PROVIDER",
+                  "sourceRef": "s:expected",
+                  "requirement": "MANAGEMENT_INFORMATIONAL"
+                },
+                {
+                  "key": "metric",
+                  "type": "METRIC",
+                  "value": "HANDLE_COUNT",
+                  "sourceRef": "s:expected",
+                  "requirement": "MANAGEMENT_INFORMATIONAL"
+                }
+              ],
+              "facts": [
+                {
+                  "key": "domain",
+                  "type": "DOMAIN",
+                  "status": "OBSERVED",
+                  "valueOrNull": "PROVIDER",
+                  "sourceRef": "s:observed"
+                },
+                {
+                  "key": "metric",
+                  "type": "METRIC",
+                  "status": "OBSERVED",
+                  "valueOrNull": "HANDLE_COUNT",
+                  "sourceRef": "s:observed"
+                },
+                {
+                  "key": "value",
+                  "type": "U64",
+                  "status": "OBSERVED",
+                  "valueOrNull": 47,
+                  "sourceRef": "s:observed"
+                },
+                {
+                  "key": "attribution",
+                  "type": "ATTRIBUTION",
+                  "status": "OBSERVED",
+                  "valueOrNull": "SHARED_UNATTRIBUTABLE",
+                  "sourceRef": "s:observed"
+                },
+                {
+                  "key": "coverage",
+                  "type": "COVERAGE",
+                  "status": "OBSERVED",
+                  "valueOrNull": "SAMPLED_ONLY",
+                  "sourceRef": "s:observed"
+                },
+                {
+                  "key": "measuredAt",
+                  "type": "STAMP",
+                  "status": "OBSERVED",
+                  "valueOrNull": "2026-10-05T00:00:01Z",
+                  "sourceRef": "s:observed"
+                },
+                {
+                  "key": "peak",
+                  "type": "U64",
+                  "status": "UNKNOWN",
+                  "valueOrNull": null,
+                  "sourceRef": "s:observed"
+                }
+              ],
+              "comparisons": [],
+              "provenance": [
+                {
+                  "id": "s:expected",
+                  "mode": "SYNTHETIC_FIXTURE",
+                  "sourceKind": "DECLARATION",
+                  "issuer": "fixture-expectation",
+                  "documentRef": "doc:expected",
+                  "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+                  "subjectRef": "t:subject",
+                  "coverageKeys": [
+                    "domain",
+                    "metric"
+                  ],
+                  "versionRef": "ver:fixture-1",
+                  "observedAt": "2026-10-05T00:00:00Z",
+                  "validUntil": "2026-10-06T00:00:00Z",
+                  "validity": "QUALIFIED",
+                  "fixtureId": "O01"
+                },
+                {
+                  "id": "s:observed",
+                  "mode": "SYNTHETIC_FIXTURE",
+                  "sourceKind": "API_OBSERVATION",
+                  "issuer": "fixture-observation",
+                  "documentRef": "doc:observed",
+                  "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                  "subjectRef": "t:subject",
+                  "coverageKeys": [
+                    "domain",
+                    "metric",
+                    "value",
+                    "attribution",
+                    "coverage",
+                    "measuredAt",
+                    "peak",
+                    "error.code",
+                    "error.category",
+                    "ownedAck",
+                    "clockOrigin"
+                  ],
+                  "versionRef": "ver:fixture-1",
+                  "observedAt": "2026-10-05T00:00:01Z",
+                  "validUntil": "2026-10-06T00:00:00Z",
+                  "validity": "QUALIFIED",
+                  "fixtureId": "O01"
+                }
+              ],
+              "primaryError": null,
+              "secondaryErrors": [],
+              "reasonCodes": []
+            }
+          ]
+        }
+      },
+      "expectedOperation": {
+        "operationId": "o:sample",
+        "kind": "MANAGEMENT_DOMAIN_RESULT",
+        "targetRef": "t:subject",
+        "mode": "SYNTHETIC_FIXTURE",
+        "execution": "ENTRY_OBSERVED",
+        "expected": [
+          {
+            "key": "domain",
+            "type": "DOMAIN",
+            "value": "PROVIDER",
+            "sourceRef": "s:expected",
+            "requirement": "MANAGEMENT_INFORMATIONAL"
+          },
+          {
+            "key": "metric",
+            "type": "METRIC",
+            "value": "HANDLE_COUNT",
+            "sourceRef": "s:expected",
+            "requirement": "MANAGEMENT_INFORMATIONAL"
+          }
+        ],
+        "facts": [
+          {
+            "key": "domain",
+            "type": "DOMAIN",
+            "status": "OBSERVED",
+            "valueOrNull": "PROVIDER",
+            "sourceRef": "s:observed"
+          },
+          {
+            "key": "metric",
+            "type": "METRIC",
+            "status": "OBSERVED",
+            "valueOrNull": "HANDLE_COUNT",
+            "sourceRef": "s:observed"
+          },
+          {
+            "key": "value",
+            "type": "U64",
+            "status": "OBSERVED",
+            "valueOrNull": 47,
+            "sourceRef": "s:observed"
+          },
+          {
+            "key": "attribution",
+            "type": "ATTRIBUTION",
+            "status": "OBSERVED",
+            "valueOrNull": "SHARED_UNATTRIBUTABLE",
+            "sourceRef": "s:observed"
+          },
+          {
+            "key": "coverage",
+            "type": "COVERAGE",
+            "status": "OBSERVED",
+            "valueOrNull": "SAMPLED_ONLY",
+            "sourceRef": "s:observed"
+          },
+          {
+            "key": "measuredAt",
+            "type": "STAMP",
+            "status": "OBSERVED",
+            "valueOrNull": "2026-10-05T00:00:01Z",
+            "sourceRef": "s:observed"
+          },
+          {
+            "key": "peak",
+            "type": "U64",
+            "status": "UNKNOWN",
+            "valueOrNull": null,
+            "sourceRef": "s:observed"
+          }
+        ],
+        "comparisons": [
+          {
+            "key": "domain",
+            "outcome": "MATCH"
+          },
+          {
+            "key": "metric",
+            "outcome": "MATCH"
+          }
+        ],
+        "provenance": [
+          {
+            "id": "s:expected",
+            "mode": "SYNTHETIC_FIXTURE",
+            "sourceKind": "DECLARATION",
+            "issuer": "fixture-expectation",
+            "documentRef": "doc:expected",
+            "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+            "subjectRef": "t:subject",
+            "coverageKeys": [
+              "domain",
+              "metric"
+            ],
+            "versionRef": "ver:fixture-1",
+            "observedAt": "2026-10-05T00:00:00Z",
+            "validUntil": "2026-10-06T00:00:00Z",
+            "validity": "QUALIFIED",
+            "fixtureId": "O01"
+          },
+          {
+            "id": "s:observed",
+            "mode": "SYNTHETIC_FIXTURE",
+            "sourceKind": "API_OBSERVATION",
+            "issuer": "fixture-observation",
+            "documentRef": "doc:observed",
+            "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "subjectRef": "t:subject",
+            "coverageKeys": [
+              "domain",
+              "metric",
+              "value",
+              "attribution",
+              "coverage",
+              "measuredAt",
+              "peak",
+              "error.code",
+              "error.category",
+              "ownedAck",
+              "clockOrigin"
+            ],
+            "versionRef": "ver:fixture-1",
+            "observedAt": "2026-10-05T00:00:01Z",
+            "validUntil": "2026-10-06T00:00:00Z",
+            "validity": "QUALIFIED",
+            "fixtureId": "O01"
+          }
+        ],
+        "primaryError": null,
+        "secondaryErrors": [],
+        "reasonCodes": []
+      },
+      "derivation": "Manual fixed source-input literal + declared MATCH comparison cells/provenance-all-sources; no runtime/helper calls; guest qualification preserved; management UNKNOWN peak preserved"
+    }
+  ],
+  "scoped": [
+    {
+      "caseId": "r2-O01-complete-output",
+      "retainedInput": {
+        "schema": "q0-management-input/3",
+        "taskId": "ARCH-DESKTOP-Q0-SPEC-001",
+        "revision": "management-admission-20261005-02",
+        "mode": "SYNTHETIC_FIXTURE",
+        "authority": {
+          "preparationActivationSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "baseSpecSha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "amendmentSha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+          "reviewSha256": null,
+          "executionGrantSha256": null
+        },
+        "host": null,
+        "environment": null,
+        "guest": null,
+        "image": null,
+        "roots": null,
+        "binding": null,
+        "sources": [
+          {
+            "id": "s:archExpected",
+            "mode": "SYNTHETIC_FIXTURE",
+            "sourceKind": "DECLARATION",
+            "issuer": "fixture-expectation",
+            "documentRef": "doc:archExpected",
+            "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+            "subjectRef": "t:observer",
+            "coverageKeys": [
+              "nativeMachine"
+            ],
+            "versionRef": "ver:fixture-1",
+            "observedAt": "2026-10-05T00:00:00Z",
+            "validUntil": "2026-10-06T00:00:00Z",
+            "validity": "QUALIFIED",
+            "fixtureId": "O01-O05"
+          },
+          {
+            "id": "s:observed",
+            "mode": "SYNTHETIC_FIXTURE",
+            "sourceKind": "API_OBSERVATION",
+            "issuer": "fixture-observation",
+            "documentRef": "doc:observed",
+            "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "subjectRef": "t:observer",
+            "coverageKeys": [
+              "processMachine",
+              "nativeMachine",
+              "wow64Interpretation",
+              "error.code",
+              "error.category"
+            ],
+            "versionRef": "ver:fixture-1",
+            "observedAt": "2026-10-05T00:00:01Z",
+            "validUntil": "2026-10-06T00:00:00Z",
+            "validity": "QUALIFIED",
+            "fixtureId": "O01-O05"
+          }
+        ],
+        "targets": [
+          {
+            "id": "t:observer",
+            "mode": "SYNTHETIC_FIXTURE",
+            "kind": "OBSERVER",
+            "identity": "fixture-observer",
+            "expectedSourceRef": "s:archExpected"
+          }
+        ],
+        "operations": [
+          {
+            "id": "o:arch",
+            "kind": "OBSERVER_ARCH_RESULT",
+            "targetRef": "t:observer",
+            "expected": [
+              {
+                "key": "nativeMachine",
+                "type": "U16",
+                "value": 34404,
+                "sourceRef": "s:archExpected",
+                "requirement": "REQUIRED_FACT"
+              }
+            ],
+            "requiredKeys": [
+              "processMachine",
+              "nativeMachine",
+              "wow64Interpretation"
+            ],
+            "sourceRef": "s:observed",
+            "dependencyIds": []
+          }
+        ],
+        "bindingSubjects": [],
+        "bindingRecords": [],
+        "gaps": [],
+        "scenario": {
+          "fixtureId": "O01-O05",
+          "events": [],
+          "results": []
+        }
+      },
+      "suppliedOperationResult": {
+        "operationId": "o:arch",
+        "kind": "OBSERVER_ARCH_RESULT",
+        "targetRef": "t:observer",
+        "mode": "SYNTHETIC_FIXTURE",
+        "execution": "ENTRY_OBSERVED",
+        "expected": [
+          {
+            "key": "nativeMachine",
+            "type": "U16",
+            "value": 34404,
+            "sourceRef": "s:archExpected",
+            "requirement": "REQUIRED_FACT"
+          }
+        ],
+        "provenance": [
+          {
+            "id": "s:archExpected",
+            "mode": "SYNTHETIC_FIXTURE",
+            "sourceKind": "DECLARATION",
+            "issuer": "fixture-expectation",
+            "documentRef": "doc:archExpected",
+            "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+            "subjectRef": "t:observer",
+            "coverageKeys": [
+              "nativeMachine"
+            ],
+            "versionRef": "ver:fixture-1",
+            "observedAt": "2026-10-05T00:00:00Z",
+            "validUntil": "2026-10-06T00:00:00Z",
+            "validity": "QUALIFIED",
+            "fixtureId": "O01-O05"
+          },
+          {
+            "id": "s:observed",
+            "mode": "SYNTHETIC_FIXTURE",
+            "sourceKind": "API_OBSERVATION",
+            "issuer": "fixture-observation",
+            "documentRef": "doc:observed",
+            "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "subjectRef": "t:observer",
+            "coverageKeys": [
+              "processMachine",
+              "nativeMachine",
+              "wow64Interpretation",
+              "error.code",
+              "error.category"
+            ],
+            "versionRef": "ver:fixture-1",
+            "observedAt": "2026-10-05T00:00:01Z",
+            "validUntil": "2026-10-06T00:00:00Z",
+            "validity": "QUALIFIED",
+            "fixtureId": "O01-O05"
+          }
+        ],
+        "facts": [
+          {
+            "key": "processMachine",
+            "type": "U16",
+            "status": "OBSERVED",
+            "valueOrNull": 0,
+            "sourceRef": "s:observed"
+          },
+          {
+            "key": "nativeMachine",
+            "type": "U16",
+            "status": "OBSERVED",
+            "valueOrNull": 34404,
+            "sourceRef": "s:observed"
+          },
+          {
+            "key": "wow64Interpretation",
+            "type": "WOW64",
+            "status": "OBSERVED",
+            "valueOrNull": "NOT_WOW64",
+            "sourceRef": "s:observed"
+          }
+        ],
+        "comparisons": [],
+        "primaryError": null,
+        "secondaryErrors": [],
+        "reasonCodes": []
+      },
+      "expectedCaseResult": {
+        "operationId": "o:arch",
+        "kind": "OBSERVER_ARCH_RESULT",
+        "targetRef": "t:observer",
+        "mode": "SYNTHETIC_FIXTURE",
+        "execution": "ENTRY_OBSERVED",
+        "expected": [
+          {
+            "key": "nativeMachine",
+            "type": "U16",
+            "value": 34404,
+            "sourceRef": "s:archExpected",
+            "requirement": "REQUIRED_FACT"
+          }
+        ],
+        "provenance": [
+          {
+            "id": "s:archExpected",
+            "mode": "SYNTHETIC_FIXTURE",
+            "sourceKind": "DECLARATION",
+            "issuer": "fixture-expectation",
+            "documentRef": "doc:archExpected",
+            "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+            "subjectRef": "t:observer",
+            "coverageKeys": [
+              "nativeMachine"
+            ],
+            "versionRef": "ver:fixture-1",
+            "observedAt": "2026-10-05T00:00:00Z",
+            "validUntil": "2026-10-06T00:00:00Z",
+            "validity": "QUALIFIED",
+            "fixtureId": "O01-O05"
+          },
+          {
+            "id": "s:observed",
+            "mode": "SYNTHETIC_FIXTURE",
+            "sourceKind": "API_OBSERVATION",
+            "issuer": "fixture-observation",
+            "documentRef": "doc:observed",
+            "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "subjectRef": "t:observer",
+            "coverageKeys": [
+              "processMachine",
+              "nativeMachine",
+              "wow64Interpretation",
+              "error.code",
+              "error.category"
+            ],
+            "versionRef": "ver:fixture-1",
+            "observedAt": "2026-10-05T00:00:01Z",
+            "validUntil": "2026-10-06T00:00:00Z",
+            "validity": "QUALIFIED",
+            "fixtureId": "O01-O05"
+          }
+        ],
+        "facts": [
+          {
+            "key": "processMachine",
+            "type": "U16",
+            "status": "OBSERVED",
+            "valueOrNull": 0,
+            "sourceRef": "s:observed"
+          },
+          {
+            "key": "nativeMachine",
+            "type": "U16",
+            "status": "OBSERVED",
+            "valueOrNull": 34404,
+            "sourceRef": "s:observed"
+          },
+          {
+            "key": "wow64Interpretation",
+            "type": "WOW64",
+            "status": "OBSERVED",
+            "valueOrNull": "NOT_WOW64",
+            "sourceRef": "s:observed"
+          }
+        ],
+        "comparisons": [
+          {
+            "key": "nativeMachine",
+            "outcome": "MATCH"
+          }
+        ],
+        "primaryError": null,
+        "secondaryErrors": [],
+        "reasonCodes": []
+      },
+      "derivation": "Saved O01O05.O01 fixture rows directly; canonical helper not called; comparisons=[] is named runner stimulus,expectedCaseResult is independent saved expectedOutputs.O01"
+    },
+    {
+      "caseId": "r2-O05-complete-output",
+      "retainedInput": {
+        "schema": "q0-management-input/3",
+        "taskId": "ARCH-DESKTOP-Q0-SPEC-001",
+        "revision": "management-admission-20261005-02",
+        "mode": "SYNTHETIC_FIXTURE",
+        "authority": {
+          "preparationActivationSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "baseSpecSha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "amendmentSha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+          "reviewSha256": null,
+          "executionGrantSha256": null
+        },
+        "host": null,
+        "environment": null,
+        "guest": null,
+        "image": null,
+        "roots": null,
+        "binding": null,
+        "sources": [
+          {
+            "id": "s:archExpected",
+            "mode": "SYNTHETIC_FIXTURE",
+            "sourceKind": "DECLARATION",
+            "issuer": "fixture-expectation",
+            "documentRef": "doc:archExpected",
+            "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+            "subjectRef": "t:observer",
+            "coverageKeys": [
+              "nativeMachine"
+            ],
+            "versionRef": "ver:fixture-1",
+            "observedAt": "2026-10-05T00:00:00Z",
+            "validUntil": "2026-10-06T00:00:00Z",
+            "validity": "QUALIFIED",
+            "fixtureId": "O01-O05"
+          },
+          {
+            "id": "s:observed",
+            "mode": "SYNTHETIC_FIXTURE",
+            "sourceKind": "API_OBSERVATION",
+            "issuer": "fixture-observation",
+            "documentRef": "doc:observed",
+            "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "subjectRef": "t:observer",
+            "coverageKeys": [
+              "processMachine",
+              "nativeMachine",
+              "wow64Interpretation",
+              "error.code",
+              "error.category"
+            ],
+            "versionRef": "ver:fixture-1",
+            "observedAt": "2026-10-05T00:00:01Z",
+            "validUntil": "2026-10-06T00:00:00Z",
+            "validity": "QUALIFIED",
+            "fixtureId": "O01-O05"
+          }
+        ],
+        "targets": [
+          {
+            "id": "t:observer",
+            "mode": "SYNTHETIC_FIXTURE",
+            "kind": "OBSERVER",
+            "identity": "fixture-observer",
+            "expectedSourceRef": "s:archExpected"
+          }
+        ],
+        "operations": [
+          {
+            "id": "o:arch",
+            "kind": "OBSERVER_ARCH_RESULT",
+            "targetRef": "t:observer",
+            "expected": [
+              {
+                "key": "nativeMachine",
+                "type": "U16",
+                "value": 34404,
+                "sourceRef": "s:archExpected",
+                "requirement": "REQUIRED_FACT"
+              }
+            ],
+            "requiredKeys": [
+              "processMachine",
+              "nativeMachine",
+              "wow64Interpretation"
+            ],
+            "sourceRef": "s:observed",
+            "dependencyIds": []
+          }
+        ],
+        "bindingSubjects": [],
+        "bindingRecords": [],
+        "gaps": [],
+        "scenario": {
+          "fixtureId": "O01-O05",
+          "events": [],
+          "results": []
+        }
+      },
+      "suppliedOperationResult": {
+        "operationId": "o:arch",
+        "kind": "OBSERVER_ARCH_RESULT",
+        "targetRef": "t:observer",
+        "mode": "SYNTHETIC_FIXTURE",
+        "execution": "ENTRY_OBSERVED",
+        "expected": [
+          {
+            "key": "nativeMachine",
+            "type": "U16",
+            "value": 34404,
+            "sourceRef": "s:archExpected",
+            "requirement": "REQUIRED_FACT"
+          }
+        ],
+        "provenance": [
+          {
+            "id": "s:archExpected",
+            "mode": "SYNTHETIC_FIXTURE",
+            "sourceKind": "DECLARATION",
+            "issuer": "fixture-expectation",
+            "documentRef": "doc:archExpected",
+            "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+            "subjectRef": "t:observer",
+            "coverageKeys": [
+              "nativeMachine"
+            ],
+            "versionRef": "ver:fixture-1",
+            "observedAt": "2026-10-05T00:00:00Z",
+            "validUntil": "2026-10-06T00:00:00Z",
+            "validity": "QUALIFIED",
+            "fixtureId": "O01-O05"
+          },
+          {
+            "id": "s:observed",
+            "mode": "SYNTHETIC_FIXTURE",
+            "sourceKind": "API_OBSERVATION",
+            "issuer": "fixture-observation",
+            "documentRef": "doc:observed",
+            "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "subjectRef": "t:observer",
+            "coverageKeys": [
+              "processMachine",
+              "nativeMachine",
+              "wow64Interpretation",
+              "error.code",
+              "error.category"
+            ],
+            "versionRef": "ver:fixture-1",
+            "observedAt": "2026-10-05T00:00:01Z",
+            "validUntil": "2026-10-06T00:00:00Z",
+            "validity": "QUALIFIED",
+            "fixtureId": "O01-O05"
+          }
+        ],
+        "facts": [
+          {
+            "key": "processMachine",
+            "type": "U16",
+            "status": "ACCESS_DENIED",
+            "valueOrNull": null,
+            "sourceRef": "s:observed"
+          },
+          {
+            "key": "nativeMachine",
+            "type": "U16",
+            "status": "ACCESS_DENIED",
+            "valueOrNull": null,
+            "sourceRef": "s:observed"
+          },
+          {
+            "key": "wow64Interpretation",
+            "type": "WOW64",
+            "status": "ACCESS_DENIED",
+            "valueOrNull": null,
+            "sourceRef": "s:observed"
+          }
+        ],
+        "comparisons": [],
+        "primaryError": {
+          "domain": "PROVIDER",
+          "operationId": "o:arch",
+          "codeKind": "HRESULT",
+          "codeOrNull": -2147024891,
+          "categoryOrNull": "PermissionDenied",
+          "messagePrefix": "Access denied.",
+          "messageComplete": true,
+          "sourceRef": "s:observed"
+        },
+        "secondaryErrors": [],
+        "reasonCodes": [
+          "ACCESS_DENIED"
+        ]
+      },
+      "expectedCaseResult": {
+        "operationId": "o:arch",
+        "kind": "OBSERVER_ARCH_RESULT",
+        "targetRef": "t:observer",
+        "mode": "SYNTHETIC_FIXTURE",
+        "execution": "ENTRY_OBSERVED",
+        "expected": [
+          {
+            "key": "nativeMachine",
+            "type": "U16",
+            "value": 34404,
+            "sourceRef": "s:archExpected",
+            "requirement": "REQUIRED_FACT"
+          }
+        ],
+        "provenance": [
+          {
+            "id": "s:archExpected",
+            "mode": "SYNTHETIC_FIXTURE",
+            "sourceKind": "DECLARATION",
+            "issuer": "fixture-expectation",
+            "documentRef": "doc:archExpected",
+            "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+            "subjectRef": "t:observer",
+            "coverageKeys": [
+              "nativeMachine"
+            ],
+            "versionRef": "ver:fixture-1",
+            "observedAt": "2026-10-05T00:00:00Z",
+            "validUntil": "2026-10-06T00:00:00Z",
+            "validity": "QUALIFIED",
+            "fixtureId": "O01-O05"
+          },
+          {
+            "id": "s:observed",
+            "mode": "SYNTHETIC_FIXTURE",
+            "sourceKind": "API_OBSERVATION",
+            "issuer": "fixture-observation",
+            "documentRef": "doc:observed",
+            "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "subjectRef": "t:observer",
+            "coverageKeys": [
+              "processMachine",
+              "nativeMachine",
+              "wow64Interpretation",
+              "error.code",
+              "error.category"
+            ],
+            "versionRef": "ver:fixture-1",
+            "observedAt": "2026-10-05T00:00:01Z",
+            "validUntil": "2026-10-06T00:00:00Z",
+            "validity": "QUALIFIED",
+            "fixtureId": "O01-O05"
+          }
+        ],
+        "facts": [
+          {
+            "key": "processMachine",
+            "type": "U16",
+            "status": "ACCESS_DENIED",
+            "valueOrNull": null,
+            "sourceRef": "s:observed"
+          },
+          {
+            "key": "nativeMachine",
+            "type": "U16",
+            "status": "ACCESS_DENIED",
+            "valueOrNull": null,
+            "sourceRef": "s:observed"
+          },
+          {
+            "key": "wow64Interpretation",
+            "type": "WOW64",
+            "status": "ACCESS_DENIED",
+            "valueOrNull": null,
+            "sourceRef": "s:observed"
+          }
+        ],
+        "comparisons": [
+          {
+            "key": "nativeMachine",
+            "outcome": "UNESTABLISHED"
+          }
+        ],
+        "primaryError": {
+          "domain": "PROVIDER",
+          "operationId": "o:arch",
+          "codeKind": "HRESULT",
+          "codeOrNull": -2147024891,
+          "categoryOrNull": "PermissionDenied",
+          "messagePrefix": "Access denied.",
+          "messageComplete": true,
+          "sourceRef": "s:observed"
+        },
+        "secondaryErrors": [],
+        "reasonCodes": [
+          "ACCESS_DENIED"
+        ]
+      },
+      "derivation": "Saved O01O05.O05 fixture rows directly; canonical helper not called; comparisons=[] is named runner stimulus,expectedCaseResult is independent saved expectedOutputs.O05"
+    }
+  ],
+  "behavior": {
+    "actual": null,
+    "status": "NOT_RUN",
+    "attempts": 0
+  }
+}

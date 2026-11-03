@@ -1,0 +1,51 @@
+{
+  "operations": [
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_health_preparation",
+        "status"
+      ],
+      "value": "SOURCE_PURE_RESUME_DISPATCHED",
+      "expected": "SOURCE_PREPARATION_DISPATCHED"
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_health_preparation",
+        "actual_start"
+      ],
+      "value": "PRIOR_TURN_OBSERVED_INTERRUPTED_PARTIAL_SOURCE_PRESERVED",
+      "expected": "NOT_CONFIRMED"
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_health_preparation",
+        "resume_20261020"
+      ],
+      "value": {
+        "sentinel_clarification": "No real credential/DPAPI; process-only fallback suppression and pre-import DB fuse; any DB attempt contract violation",
+        "observed_test_commands_in_prior_turn": 0,
+        "runtime_activated": false,
+        "cause": "UNKNOWN",
+        "partial_files": 5,
+        "prior_turn": "01a14e07-1b08-7092-a963-504439588c19",
+        "requested_reasoning": "high",
+        "scope": "Remaining source/pure only; preserve existing files and reuse prior helper",
+        "prior_status": "interrupted",
+        "requested_model": "gpt-6.1-sol",
+        "observed_read_commands": 8,
+        "actual_resume_start": "NOT_CONFIRMED",
+        "actual_model": "unverified",
+        "test_count_caveat": "Owner must reconcile saved evidence before any test; not a global nonexecution claim",
+        "delivery": "SEND_SUCCEEDED",
+        "last_change": "README.md completed"
+      },
+      "expected": null
+    }
+  ]
+}

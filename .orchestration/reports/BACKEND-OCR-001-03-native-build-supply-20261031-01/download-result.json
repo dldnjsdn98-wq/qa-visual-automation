@@ -1,0 +1,17 @@
+{
+  "status": "EXACT_BYTES_COLLECTED_NOT_QUALIFICATION",
+  "url": "https://api.nuget.org/v3-flatcontainer/python/3.12.10/python.3.12.10.nupkg",
+  "http_status": 200,
+  "exit_code": 0,
+  "bytes_read": 14515433,
+  "body_eof": true,
+  "file_length": 14515433,
+  "sha512": "bbda4dcf688a94211b62d50968a91b38f305d0b8d1ecd90269f74a86f8a0a4fcebb7ca162a0753a47691eb3df0c964009bd3d8194c6fd19afae8d5fd01e1cc0f",
+  "sha256": "0eb85c2dfccccf1b17352de4c397f69194035b7d37149eacc16f1147d93de3b8",
+  "error": null,
+  "pid": 9880,
+  "completed_utc": "2026-10-31T09:58:16.7067749+00:00",
+  "attempts": 1,
+  "signature_publisher": "UNKNOWN",
+  "install_extract_execute": 0
+}

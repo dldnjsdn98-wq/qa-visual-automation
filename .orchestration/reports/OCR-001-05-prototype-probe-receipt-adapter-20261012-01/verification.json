@@ -1,0 +1,374 @@
+{
+  "status": "PASS_ARTIFACT_CHECKS_ONLY",
+  "checked_utc": "2026-10-12T14:11:07.5969075Z",
+  "test_invocations": 1,
+  "maximum": 2,
+  "additional_execution": false,
+  "completion": "EXIT_OBSERVED",
+  "exit_code": 0,
+  "runner_pid": 14748,
+  "tests": 183,
+  "passed": 183,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "pytest_seconds": 2.35,
+  "contract_cases": [
+    {
+      "contract_case": "01",
+      "executed": 1,
+      "pass": 1
+    },
+    {
+      "contract_case": "02",
+      "executed": 8,
+      "pass": 8
+    },
+    {
+      "contract_case": "03",
+      "executed": 1,
+      "pass": 1
+    },
+    {
+      "contract_case": "04",
+      "executed": 3,
+      "pass": 3
+    },
+    {
+      "contract_case": "05",
+      "executed": 1,
+      "pass": 1
+    },
+    {
+      "contract_case": "06",
+      "executed": 1,
+      "pass": 1
+    },
+    {
+      "contract_case": "07",
+      "executed": 8,
+      "pass": 8
+    },
+    {
+      "contract_case": "08",
+      "executed": 1,
+      "pass": 1
+    },
+    {
+      "contract_case": "09",
+      "executed": 1,
+      "pass": 1
+    },
+    {
+      "contract_case": "10",
+      "executed": 1,
+      "pass": 1
+    },
+    {
+      "contract_case": "11",
+      "executed": 1,
+      "pass": 1
+    },
+    {
+      "contract_case": "12",
+      "executed": 1,
+      "pass": 1
+    },
+    {
+      "contract_case": "13",
+      "executed": 1,
+      "pass": 1
+    },
+    {
+      "contract_case": "14",
+      "executed": 2,
+      "pass": 2
+    },
+    {
+      "contract_case": "15",
+      "executed": 5,
+      "pass": 5
+    },
+    {
+      "contract_case": "16",
+      "executed": 1,
+      "pass": 1
+    },
+    {
+      "contract_case": "17",
+      "executed": 1,
+      "pass": 1
+    },
+    {
+      "contract_case": "18",
+      "executed": 4,
+      "pass": 4
+    },
+    {
+      "contract_case": "19",
+      "executed": 1,
+      "pass": 1
+    },
+    {
+      "contract_case": "20",
+      "executed": 1,
+      "pass": 1
+    },
+    {
+      "contract_case": "21",
+      "executed": 1,
+      "pass": 1
+    },
+    {
+      "contract_case": "22",
+      "executed": 1,
+      "pass": 1
+    }
+  ],
+  "test_groups": [
+    {
+      "test_function": "test_accepted_maximum_poll_cap_does_not_require_extra_work",
+      "executed": 1,
+      "pass": 1
+    },
+    {
+      "test_function": "test_bounded_list_upper_edges_and_last_nonzero_error_are_retained",
+      "executed": 1,
+      "pass": 1
+    },
+    {
+      "test_function": "test_bounded_shapes_precede_binding_session_and_semantics",
+      "executed": 55,
+      "pass": 55
+    },
+    {
+      "test_function": "test_bridge_exception_consumes_latch_and_has_no_retry",
+      "executed": 2,
+      "pass": 2
+    },
+    {
+      "test_function": "test_completed_converter_cannot_adopt_a_later_frame",
+      "executed": 1,
+      "pass": 1
+    },
+    {
+      "test_function": "test_contract_01_disabled_precedes_parameter_inspection",
+      "executed": 1,
+      "pass": 1
+    },
+    {
+      "test_function": "test_contract_02_enabled_invalid_input_never_drives",
+      "executed": 8,
+      "pass": 8
+    },
+    {
+      "test_function": "test_contract_03_exact_success_receipt_and_fake_outer",
+      "executed": 1,
+      "pass": 1
+    },
+    {
+      "test_function": "test_contract_04_request_binding_precedes_session",
+      "executed": 3,
+      "pass": 3
+    },
+    {
+      "test_function": "test_contract_05_equal_looking_token_is_not_same_session",
+      "executed": 1,
+      "pass": 1
+    },
+    {
+      "test_function": "test_contract_06_no_captured_token_stops_after_begin",
+      "executed": 1,
+      "pass": 1
+    },
+    {
+      "test_function": "test_contract_07_freshness_rejects_relabel_and_regression",
+      "executed": 8,
+      "pass": 8
+    },
+    {
+      "test_function": "test_contract_08_partial_at_cap_keeps_state_without_reader",
+      "executed": 1,
+      "pass": 1
+    },
+    {
+      "test_function": "test_contract_09_cumulative_partial_then_suffix_is_exact_json",
+      "executed": 1,
+      "pass": 1
+    },
+    {
+      "test_function": "test_contract_10_timeout_exact_5000_does_not_cancel",
+      "executed": 1,
+      "pass": 1
+    },
+    {
+      "test_function": "test_contract_11_cancelled_even_with_confirmed_fake_termination",
+      "executed": 1,
+      "pass": 1
+    },
+    {
+      "test_function": "test_contract_12_unknown_observation_does_not_reuse_confirmation",
+      "executed": 1,
+      "pass": 1
+    },
+    {
+      "test_function": "test_contract_13_root_exit_with_active_job_stays_running_partial",
+      "executed": 1,
+      "pass": 1
+    },
+    {
+      "test_function": "test_contract_14_close_refusal_is_issue_not_stage",
+      "executed": 2,
+      "pass": 2
+    },
+    {
+      "test_function": "test_contract_15_provenance_loss_precedes_shape_and_binding",
+      "executed": 5,
+      "pass": 5
+    },
+    {
+      "test_function": "test_contract_16_lifecycle_complete_invalid_json_is_tagged_unknown",
+      "executed": 1,
+      "pass": 1
+    },
+    {
+      "test_function": "test_contract_17_mismatch_observed_only_in_tagged_fake_result",
+      "executed": 1,
+      "pass": 1
+    },
+    {
+      "test_function": "test_contract_18_reader_provenance_loss_discards_result",
+      "executed": 4,
+      "pass": 4
+    },
+    {
+      "test_function": "test_contract_19_consumed_bridge_cannot_restart_through_another_adapter",
+      "executed": 1,
+      "pass": 1
+    },
+    {
+      "test_function": "test_contract_20_fresh_close_cancel_timeout_composite_closure_wins",
+      "executed": 1,
+      "pass": 1
+    },
+    {
+      "test_function": "test_contract_21_success_on_last_permitted_poll_and_no_eof_progression",
+      "executed": 1,
+      "pass": 1
+    },
+    {
+      "test_function": "test_contract_22_setup_unknown_with_present_token_stops",
+      "executed": 1,
+      "pass": 1
+    },
+    {
+      "test_function": "test_conversion_detaches_nested_input_result_and_witness",
+      "executed": 1,
+      "pass": 1
+    },
+    {
+      "test_function": "test_conversion_invalidation_cannot_be_followed_by_valid_complete",
+      "executed": 4,
+      "pass": 4
+    },
+    {
+      "test_function": "test_each_cancel_marker_independently_stops",
+      "executed": 5,
+      "pass": 5
+    },
+    {
+      "test_function": "test_each_timeout_marker_stops_without_an_extra_millisecond",
+      "executed": 3,
+      "pass": 3
+    },
+    {
+      "test_function": "test_earlier_gates_precede_composite_closure_cancel_time",
+      "executed": 4,
+      "pass": 4
+    },
+    {
+      "test_function": "test_inconsistent_success_never_reaches_reader",
+      "executed": 10,
+      "pass": 10
+    },
+    {
+      "test_function": "test_observed_nonzero_exit_is_not_running_or_success",
+      "executed": 3,
+      "pass": 3
+    },
+    {
+      "test_function": "test_outer_validator_rejects_envelope_loss_and_corruption",
+      "executed": 25,
+      "pass": 25
+    },
+    {
+      "test_function": "test_primitive_tokens_cannot_establish_owned_session",
+      "executed": 7,
+      "pass": 7
+    },
+    {
+      "test_function": "test_public_and_private_fake_diagnostics_are_detached",
+      "executed": 1,
+      "pass": 1
+    },
+    {
+      "test_function": "test_reader_cannot_replace_consumption_with_a_bare_success",
+      "executed": 1,
+      "pass": 1
+    },
+    {
+      "test_function": "test_reader_exact_int_pointer_mismatch_is_preserved",
+      "executed": 2,
+      "pass": 2
+    },
+    {
+      "test_function": "test_retained_4096_observed_4097_sentinel_is_output_limit",
+      "executed": 1,
+      "pass": 1
+    },
+    {
+      "test_function": "test_sealed_runner_exact_request_detached_one_use",
+      "executed": 1,
+      "pass": 1
+    },
+    {
+      "test_function": "test_semantic_priority_after_binding_and_freshness",
+      "executed": 5,
+      "pass": 5
+    },
+    {
+      "test_function": "test_services_must_be_exact_fake_types_before_any_driving",
+      "executed": 4,
+      "pass": 4
+    }
+  ],
+  "inputs": [
+    {
+      "path": "worker/ocr/preparation_probe_adapter.py",
+      "bytes": 26202,
+      "sha256": "1edf51b8c3904d345bb8de3b70cbaaed3a72e2a92f1d1f2a703682264f8fa0a2",
+      "before_after_live_snapshot_match": true
+    },
+    {
+      "path": "tests/ocr/test_preparation_probe_adapter.py",
+      "bytes": 64158,
+      "sha256": "415d9f886c73928e0f53b0e480eba678db2405bc1e6c674cff50922842276211",
+      "before_after_live_snapshot_match": true
+    }
+  ],
+  "fixed_inputs_count": 10,
+  "fixed_inputs_unchanged": true,
+  "runner_unchanged": true,
+  "agents_snapshot_matches": true,
+  "support_snapshot_matches": true,
+  "stderr_empty": true,
+  "real_probe_processes": 0,
+  "real_job_api_calls": 0,
+  "live_authorized": false,
+  "current_runtime": "UNKNOWN",
+  "current_quiescence": "UNKNOWN",
+  "current_child_termination": "UNKNOWN",
+  "native": "NOT_RUN",
+  "fullQ0": "NO_GO",
+  "product_12AC": "NOT_RUN"
+}

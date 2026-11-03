@@ -1,0 +1,23 @@
+{
+  "source_binding_sha256": "15f10860f990a0722ad6038241509849a4661f9eb75215988efd4a1fd8e38bfd",
+  "pin_count": 14,
+  "pre_hash_calls": 14,
+  "pre_hash_bytes": 1427310,
+  "command": "& 'C:/Dev/qa-visual-automation/.venv/Scripts/python.exe' -I -S -B 'C:/Dev/qa-visual-automation/desktop/bootstrap/build_bootstrap.py' --prepare-compile-only-declarations",
+  "executable": "C:/Dev/qa-visual-automation/.venv/Scripts/python.exe",
+  "argv": [
+    "-I",
+    "-S",
+    "-B",
+    "C:/Dev/qa-visual-automation/desktop/bootstrap/build_bootstrap.py",
+    "--prepare-compile-only-declarations"
+  ],
+  "cwd": "C:/Dev/qa-visual-automation",
+  "wrapper_pid": 33660,
+  "wrapper_start_utc": "2026-11-01T13:20:06.0351266Z",
+  "known_owned_conflict": false,
+  "output_and_capture_absent_before_start": true,
+  "attempt": 2,
+  "authorized_invocations": 1,
+  "no_retry": true
+}

@@ -1,0 +1,30 @@
+{
+  "operations": [
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_health_preparation",
+        "runtime_gate_preparation_20261023",
+        "status"
+      ],
+      "expected": "READY_SOURCE_DATA_ONLY",
+      "value": "DISPATCH_DELIVERED_PENDING_PACKET"
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_health_preparation",
+        "runtime_gate_preparation_20261023",
+        "dispatch"
+      ],
+      "expected": null,
+      "value": {
+        "utc": "2026-10-22T15:04:12.1151156+00:00",
+        "thread": "01a06f50-21ad-7d41-9c55-676bf7d3d4fd",
+        "delivered": true
+      }
+    }
+  ]
+}

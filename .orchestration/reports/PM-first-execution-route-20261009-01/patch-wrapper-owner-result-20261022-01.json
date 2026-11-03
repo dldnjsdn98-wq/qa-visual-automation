@@ -1,0 +1,49 @@
+{
+  "operations": [
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_health_preparation",
+        "status"
+      ],
+      "value": "CORRECTED_WRAPPER_OWNER_PASS_PENDING_INDEPENDENT_REVIEW",
+      "expected": "CORRECTED_WRAPPER_EXACT_ONE_AUTHORIZED_PENDING_OWNER"
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_health_preparation",
+        "corrected_wrapper_exact_one",
+        "status"
+      ],
+      "value": "EXECUTED_OWNER_PASS_PENDING_INDEPENDENT_REVIEW",
+      "expected": "DISPATCH_DELIVERED_PENDING_OWNER_RESULT"
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_health_preparation",
+        "corrected_wrapper_exact_one",
+        "owner_result"
+      ],
+      "value": {
+        "test_invocations": 1,
+        "turn": "01a1640c-c785-7eb0-b8c6-8ca552f49963",
+        "independent_review": "PENDING",
+        "HLT01": "OPEN",
+        "passed": 227,
+        "receipt_sha256": "b6906c42de537b804a381064842d560da7531a5531d97ef09a88efc103291839",
+        "runtime_activated": false,
+        "wrapper_exit": 0,
+        "receipt": ".orchestration/reports/BACKEND-OCR-001-03-api-health-wrapper-validation-20261022-01/wrapper-result.json",
+        "failed": 0,
+        "grant_consumed": true,
+        "wrapper_invocations": 1
+      },
+      "expected": null
+    }
+  ]
+}

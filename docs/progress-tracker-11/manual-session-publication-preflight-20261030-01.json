@@ -1,0 +1,146 @@
+{
+  "at": "2026-10-30T14:46:33.253Z",
+  "command": "node docs/progress-tracker-11/publish-tracker.cjs",
+  "cwd": "C:/Dev/qa-visual-automation",
+  "maxInvocations": 1,
+  "requestedModel": "gpt-6.1-sol/medium",
+  "actualModel": "unverified",
+  "reviewReportSha256": "0c6ed943a1abe689c0399e4cb04eab8113642c99e8d262f43e3aeb08ee5727dd",
+  "reviewHandoffSha256": "815d4b349a5434af0306f079e3b220e249f10aca52f82bf5bb9de003a4df19a8",
+  "manifestSha256": "b3ad07ca31b53218eb79b2121308e463292ccb975d70ead8aa4c05a636cfcee5",
+  "matchedReferences": [
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/tracker-input.json",
+      "bytes": 32222,
+      "sha256": "5df70859e6c596fb0f1639e414092d95b2de95a7ccfe285cb93e15fdcda3385a"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/tracker-template.html",
+      "bytes": 76620,
+      "sha256": "558d9b1b84afeac3a0ac5eea4009909b3e3ded29df2a9e4a82da1865db6e59c6"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/manual-session-refresh-evidence-20261030-01.json",
+      "bytes": 22479,
+      "sha256": "512fdfd44e0aa5230b2af8d87ed983bdb41823f8f53004d05e7198dc1d70270a"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/MANUAL_SESSION_REFRESH_HANDOFF-20261030-01.md",
+      "bytes": 3891,
+      "sha256": "c446b2182a20ee18147364587c2eef716eba3b28777277c45b8ce858173a3c31"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/history/manual-session-refresh-20261030-01/index.html",
+      "bytes": 94112,
+      "sha256": "ae963fa44f5ef7cda58a51cf158e9f2b1abf954b42accff0c32366d929fbc757"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/history/manual-session-refresh-20261030-01/tracker-state.json",
+      "bytes": 27056,
+      "sha256": "84839a675984c3b0c965e07cd1784af758afbc3174b31386189b827720d6f435"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/history/manual-session-refresh-20261030-01/tracker-input.json",
+      "bytes": 26771,
+      "sha256": "a9cfbc3dc0a0acbac88a3b56380f7f3eeff0b5fed1edd87e9f14d1b4441ed1a4"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/history/manual-session-refresh-20261030-01/tracker-template.html",
+      "bytes": 74128,
+      "sha256": "1cacc79017fa23a656ce738bbdd664f1e2eedac38d2a6b42e7908b25aa6fa03d"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/history/manual-session-refresh-20261030-01/submission-pins-session-progress-publication-20261030-01.json",
+      "bytes": 1890,
+      "sha256": "2a67f97ec669b5aa6a399559a227290ee23d1ff0093d32a1a98c47a1c7fafc88"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/session-progress.cjs",
+      "bytes": 4714,
+      "sha256": "b6002516d18a92a6e57ed4e769b8637b296d0b036fc577610b5a6435b8ba0268"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/tracker-model.cjs",
+      "bytes": 11610,
+      "sha256": "b482cafcebd40333ba3e88362e6f0babad1062928b608b532a3a17bbd1b8f5ea"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/publish-tracker.cjs",
+      "bytes": 3802,
+      "sha256": "71aa013e6b5f526bfdd3fc086f89740afc58e831f6caf6b51f1054e708a322d4"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/tracker-input.schema.json",
+      "bytes": 12444,
+      "sha256": "026a4069534eb2adbaa2a59102d3f6b94bf5a020918e30317fc76cade08cd469"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/tracker-state.schema.json",
+      "bytes": 13588,
+      "sha256": "ce073ff22bdcc1e5cf65a91912a2e97ce7a05f833c09d5aa5e7adc060bf64966"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/history/manual-session-refresh-20261030-01/evidence/01-AGENTS.md",
+      "bytes": 35926,
+      "sha256": "01209977bbbaa5bf2ad4e9b0f1890695b9d1e384e593be996aa46fe5794ae0a4"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/history/manual-session-refresh-20261030-01/evidence/02-record.json",
+      "bytes": 617887,
+      "sha256": "e87a46ad12bc7fed5c56b65f25d6ce1b590228e5c2e203bc5862a3faa5161663"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/history/manual-session-refresh-20261030-01/evidence/03-REVIEW-DESKTOP-QUEUE-001-checkpoint-stop-20261030-01.md",
+      "bytes": 3089,
+      "sha256": "1b0f72ecc94aa2f7dfca813cb295cee407fb06ac2759936a3a6b80c5916cfe0f"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/history/manual-session-refresh-20261030-01/evidence/04-REVIEW-DESKTOP-QUEUE-001-producer-lease-20261030-01.md",
+      "bytes": 3081,
+      "sha256": "499d2283f7209923d5ba36232ea95b1b65a3b41534722e13d6674dc4c34d6cad"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/history/manual-session-refresh-20261030-01/evidence/05-REVIEW-FRONTEND-OCR-001-desktop-ipc-preflight-20261030-01.md",
+      "bytes": 2614,
+      "sha256": "6af1cf7d6018cf6169ef7bb6a54b00d0dac75588b43c93b9457938035afc0785"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/history/manual-session-refresh-20261030-01/evidence/06-REVIEW-FRONTEND-OCR-001-desktop-control-error-20261030-01.md",
+      "bytes": 2833,
+      "sha256": "218324089eed75e99c22ffb3d1d9417f21d669e290cacd6b89ef99bbe3a1cb71"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/history/manual-session-refresh-20261030-01/evidence/07-REVIEW-FRONTEND-OCR-001-request-id-binding-result-20261030-01.md",
+      "bytes": 3041,
+      "sha256": "17209018f48ca9f4f56d10bc68960751b3bc6e705b2182d6ef464864df4eefe6"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/history/manual-session-refresh-20261030-01/evidence/08-REVIEW-DESKTOP-sender-integrated-preparation-20261030-01.md",
+      "bytes": 4726,
+      "sha256": "bab350ef2185ee9df2b9acfb558b7506f8ad56a465ce8eca63e631b94e902223"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/history/manual-session-refresh-20261030-01/evidence/09-REVIEW-DESKTOP-D1-invoke-evidence-20261030-01.md",
+      "bytes": 4797,
+      "sha256": "a67e09278a23d90d3c2e0e0fe392720db00ba8d7ceaf5a26f0e843518524596b"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/history/manual-session-refresh-20261030-01/evidence/10-SESSION_PROGRESS_PUBLICATION_RESULT-20261030-01.md",
+      "bytes": 2550,
+      "sha256": "833fb0033d6b16d3f0b7ebca2106c2709f2b4cc0c039add5cc94c9cd8b400caf"
+    }
+  ],
+  "snapshotAt": "2026-10-30T14:33:06.605Z",
+  "draftContentRevision": 6,
+  "baselinePublication": {
+    "revision": 4,
+    "lastSuccessfulContentUpdateAt": "2026-10-30T11:37:01.252Z",
+    "artifactSha256": "ae963fa44f5ef7cda58a51cf158e9f2b1abf954b42accff0c32366d929fbc757",
+    "sourceDigest": "8feee14b37efd18da51a4cb09570be8e0d4e677d7be54b72eb1c5c917a2ab0dd"
+  },
+  "baselineBinding": "MATCH",
+  "ownedPublisherActive": false,
+  "ownedBasis": "No owned publisher started since last observed exit0; no host process probe",
+  "appRunningObserved": "UNKNOWN",
+  "scheduledHold": true
+}

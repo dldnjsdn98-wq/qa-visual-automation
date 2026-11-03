@@ -1,0 +1,88 @@
+{
+  "operations": [
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_health_preparation",
+        "status"
+      ],
+      "expected": "CORRECTED_WRAPPER_OWNER_PASS_PENDING_INDEPENDENT_REVIEW",
+      "value": "CORRECTED_WRAPPER_PURE_VALIDATION_ACCEPTED_RUNTIME_NOT_ACTIVATED"
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_health_preparation",
+        "corrected_wrapper_exact_one",
+        "status"
+      ],
+      "expected": "EXECUTED_OWNER_PASS_PENDING_INDEPENDENT_REVIEW",
+      "value": "ACCEPTED_EXACT_ONE_WRAPPER_PURE_VALIDATION_ONLY"
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_health_preparation",
+        "corrected_wrapper_exact_one",
+        "HLT01"
+      ],
+      "expected": "OPEN",
+      "value": "CLOSED_FOR_EXACT_CORRECTED_FULL_PURE_EVIDENCE_ONLY"
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_health_preparation",
+        "corrected_wrapper_exact_one",
+        "owner_result",
+        "independent_review"
+      ],
+      "expected": "PENDING",
+      "value": "ACCEPTED_EXACT_ONE_WRAPPER_PURE_VALIDATION_ONLY"
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_health_preparation",
+        "corrected_wrapper_exact_one",
+        "review_dispatch",
+        "status"
+      ],
+      "expected": "RESUME_DELIVERED_AFTER_CONTEXT_DRIFT_PENDING_VERDICT",
+      "value": "COMPLETED_ACCEPTED_PM_ADOPTED"
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_health_preparation",
+        "corrected_wrapper_exact_one",
+        "PM_independent_adoption"
+      ],
+      "expected": null,
+      "value": {
+        "HLT01": "CLOSED_FOR_EXACT_CORRECTED_FULL_PURE_EVIDENCE_ONLY",
+        "handoff": ".orchestration/handoffs/REVIEW-OCR-001-08-api-health-wrapper-validation-20261022-01.md",
+        "no_retry": true,
+        "report_sha256": "d9e91ace52a85e1ed610cce88d991f1a4dde9bb7c1dcb104e7908f373fafc4e0",
+        "report": ".orchestration/reports/REVIEW-OCR-001-08-api-health-wrapper-validation-20261022-01.md",
+        "next": "Prepare separate exact API-health gate from saved reviewed prerequisites; no launch or DB probe authorized by this adoption",
+        "prior_history_preserved": true,
+        "pins_match": true,
+        "grant_consumed": true,
+        "PM_new_target_tests": 0,
+        "utc": "2026-10-22T14:58:13.1859527+00:00",
+        "runtime_activated": false,
+        "handoff_sha256": "90a2df199894a15db4ce9a8864007faab47ef28e81663f941001bdef3ccbf417",
+        "whole_read_pair": true,
+        "original_full_stdout_independently_verified": true,
+        "verdict": "ACCEPTED_EXACT_ONE_WRAPPER_PURE_VALIDATION_ONLY"
+      }
+    }
+  ]
+}

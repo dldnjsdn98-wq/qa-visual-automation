@@ -1,0 +1,565 @@
+{
+  "status": "COFF_MEMORYSTREAM_FIXTURES_RECORDED_REQUIRE_ACTUAL_CALLER_EXIT",
+  "success": true,
+  "cases_planned": 35,
+  "cases_attempted": 35,
+  "fixture_bytes_processed": 3973,
+  "observer_sha256": "72411cdff3e3a4067a785eed28af0aa4a76d79d9c4ded02df55bd5137058defb",
+  "case_results": [
+    {
+      "id": "F1_exact_token",
+      "length": 111,
+      "sha256": "6127a7ad7e684fdbbd9eba1d3da0df48e1db1166d5fa925e08df2c6a26bf253e",
+      "expected": {
+        "kind": "SCOPED_RESULT",
+        "result": {
+          "scope": "ORDINARY_COFF_AMD64_AND_DIAGNOSTIC_DIRECTIVE_ONLY",
+          "machine": "AMD64",
+          "length": 111,
+          "sections": 1,
+          "optional_header_size": 0,
+          "directive_section_count": 1,
+          "sentinel_directives": 1,
+          "bounded_static_bytes_read": 111,
+          "linker_enforcement": "NOT_RUN",
+          "complete_COFF_validation": "NOT_ESTABLISHED",
+          "native_product_acceptance": "NOT_ESTABLISHED"
+        }
+      },
+      "actual_result": {
+        "scope": "ORDINARY_COFF_AMD64_AND_DIAGNOSTIC_DIRECTIVE_ONLY",
+        "machine": "AMD64",
+        "length": 111,
+        "sections": 1,
+        "optional_header_size": 0,
+        "directive_section_count": 1,
+        "sentinel_directives": 1,
+        "bounded_static_bytes_read": 111,
+        "linker_enforcement": "NOT_RUN",
+        "complete_COFF_validation": "NOT_ESTABLISHED",
+        "native_product_acceptance": "NOT_ESTABLISHED"
+      },
+      "actual_failure": null,
+      "readonly_memory_stream_disposed": true,
+      "passed": true
+    },
+    {
+      "id": "F2_mz",
+      "length": 111,
+      "sha256": "7a27701f57a725840c872bad27847c29caf31400902de61d00b61e67755a6d6d",
+      "expected": {
+        "kind": "FAILURE",
+        "code": "COFF_NOT_PE"
+      },
+      "actual_result": null,
+      "actual_failure": "COFF_NOT_PE",
+      "readonly_memory_stream_disposed": true,
+      "passed": true
+    },
+    {
+      "id": "F2_anonymous_bigobj_signature",
+      "length": 111,
+      "sha256": "2dc86c06d6b5ba86bf71a32588a316eda6d0f8d145e4511527071fa0765e86cd",
+      "expected": {
+        "kind": "FAILURE",
+        "code": "COFF_AMD64_ORDINARY_ONLY"
+      },
+      "actual_result": null,
+      "actual_failure": "COFF_AMD64_ORDINARY_ONLY",
+      "readonly_memory_stream_disposed": true,
+      "passed": true
+    },
+    {
+      "id": "F2_i386",
+      "length": 111,
+      "sha256": "052d58d6948358858f054cd3a4880c1a339cf22a6da886c0c2ced30668f546d6",
+      "expected": {
+        "kind": "FAILURE",
+        "code": "COFF_AMD64_ORDINARY_ONLY"
+      },
+      "actual_result": null,
+      "actual_failure": "COFF_AMD64_ORDINARY_ONLY",
+      "readonly_memory_stream_disposed": true,
+      "passed": true
+    },
+    {
+      "id": "F2_optional_header",
+      "length": 111,
+      "sha256": "279c02e7d3c94e59ca52e4ee8db80b5a06e36c64b383b7e33c687fbb9b2c2a9b",
+      "expected": {
+        "kind": "FAILURE",
+        "code": "COFF_OPTIONAL_HEADER"
+      },
+      "actual_result": null,
+      "actual_failure": "COFF_OPTIONAL_HEADER",
+      "readonly_memory_stream_disposed": true,
+      "passed": true
+    },
+    {
+      "id": "F2_executable_flag",
+      "length": 111,
+      "sha256": "4773d264871741dda0e4439d4cd26bac645f35498cc411c8d3adbc2501aea668",
+      "expected": {
+        "kind": "FAILURE",
+        "code": "COFF_EXECUTABLE_OR_DLL"
+      },
+      "actual_result": null,
+      "actual_failure": "COFF_EXECUTABLE_OR_DLL",
+      "readonly_memory_stream_disposed": true,
+      "passed": true
+    },
+    {
+      "id": "F2_dll_flag",
+      "length": 111,
+      "sha256": "f481316ed195721927cc3f64d56a18319e2926a982a0cd66b797a26cca4f373b",
+      "expected": {
+        "kind": "FAILURE",
+        "code": "COFF_EXECUTABLE_OR_DLL"
+      },
+      "actual_result": null,
+      "actual_failure": "COFF_EXECUTABLE_OR_DLL",
+      "readonly_memory_stream_disposed": true,
+      "passed": true
+    },
+    {
+      "id": "F3_zero_sections",
+      "length": 111,
+      "sha256": "b1f8fc28f7932ffb8c497aba43d46123b5ba1b2e048d657df657791e14b9c4c2",
+      "expected": {
+        "kind": "FAILURE",
+        "code": "COFF_SECTION_COUNT"
+      },
+      "actual_result": null,
+      "actual_failure": "COFF_SECTION_COUNT",
+      "readonly_memory_stream_disposed": true,
+      "passed": true
+    },
+    {
+      "id": "F3_sections_4097",
+      "length": 111,
+      "sha256": "b28ccde3e97e526e1c1012b3add627b51f4e552c9a54e09887060d0dd650804b",
+      "expected": {
+        "kind": "FAILURE",
+        "code": "COFF_SECTION_COUNT"
+      },
+      "actual_result": null,
+      "actual_failure": "COFF_SECTION_COUNT",
+      "readonly_memory_stream_disposed": true,
+      "passed": true
+    },
+    {
+      "id": "F3_header_19_bytes",
+      "length": 19,
+      "sha256": "25061f6b0e4c588fba3d217e8032037ec7dfd2aaa48113086224ce6f957f5386",
+      "expected": {
+        "kind": "FAILURE",
+        "code": "COFF_FILE_BOUND"
+      },
+      "actual_result": null,
+      "actual_failure": "COFF_FILE_BOUND",
+      "readonly_memory_stream_disposed": true,
+      "passed": true
+    },
+    {
+      "id": "F3_section_table_39_bytes",
+      "length": 59,
+      "sha256": "02beae980a78d3ab31929f887cd0745a549ba035c9ecd0d83512c1697acd4198",
+      "expected": {
+        "kind": "FAILURE",
+        "code": "COFF_SECTION_TABLE_BOUND"
+      },
+      "actual_result": null,
+      "actual_failure": "COFF_SECTION_TABLE_BOUND",
+      "readonly_memory_stream_disposed": true,
+      "passed": true
+    },
+    {
+      "id": "F4_raw_size_zero",
+      "length": 111,
+      "sha256": "e2f6f83b4968eafddb338bc87e78b4997634ac7338c4b5f42007a8bdbe1aad15",
+      "expected": {
+        "kind": "FAILURE",
+        "code": "COFF_DIRECTIVE_RANGE"
+      },
+      "actual_result": null,
+      "actual_failure": "COFF_DIRECTIVE_RANGE",
+      "readonly_memory_stream_disposed": true,
+      "passed": true
+    },
+    {
+      "id": "F4_raw_size_1MiB_plus_1",
+      "length": 111,
+      "sha256": "2c359a33026b54c794549dfd0c0691db33111d7b220a67979634e351832a2517",
+      "expected": {
+        "kind": "FAILURE",
+        "code": "COFF_DIRECTIVE_RANGE"
+      },
+      "actual_result": null,
+      "actual_failure": "COFF_DIRECTIVE_RANGE",
+      "readonly_memory_stream_disposed": true,
+      "passed": true
+    },
+    {
+      "id": "F4_raw_offset_before_table",
+      "length": 111,
+      "sha256": "b526f2aefceec522b722673166bd156dacb99ff15ab1b4e7435d75f5f920c565",
+      "expected": {
+        "kind": "FAILURE",
+        "code": "COFF_DIRECTIVE_RANGE"
+      },
+      "actual_result": null,
+      "actual_failure": "COFF_DIRECTIVE_RANGE",
+      "readonly_memory_stream_disposed": true,
+      "passed": true
+    },
+    {
+      "id": "F4_raw_offset_uint32_max",
+      "length": 111,
+      "sha256": "0de49b8138f9e4fef6f67dc0a2b67119a538a35f775b6253a18d4cade92b86da",
+      "expected": {
+        "kind": "FAILURE",
+        "code": "COFF_DIRECTIVE_RANGE"
+      },
+      "actual_result": null,
+      "actual_failure": "COFF_DIRECTIVE_RANGE",
+      "readonly_memory_stream_disposed": true,
+      "passed": true
+    },
+    {
+      "id": "F4_payload_one_byte_short",
+      "length": 110,
+      "sha256": "07fefed8c7f8bf2af6bdae4eae5955c000d100899a40f165e784eaf1c0a4d6c2",
+      "expected": {
+        "kind": "FAILURE",
+        "code": "COFF_DIRECTIVE_RANGE"
+      },
+      "actual_result": null,
+      "actual_failure": "COFF_DIRECTIVE_RANGE",
+      "readonly_memory_stream_disposed": true,
+      "passed": true
+    },
+    {
+      "id": "F5_missing_drectve",
+      "length": 111,
+      "sha256": "b0e8ddd15e19ac284ed1139858300b56600aa4673a6a0b0ca8dcca604c4f88eb",
+      "expected": {
+        "kind": "FAILURE",
+        "code": "COFF_DIRECTIVE_SECTION_COUNT"
+      },
+      "actual_result": null,
+      "actual_failure": "COFF_DIRECTIVE_SECTION_COUNT",
+      "readonly_memory_stream_disposed": true,
+      "passed": true
+    },
+    {
+      "id": "F5_duplicate_drectve",
+      "length": 151,
+      "sha256": "08abcda3690e0cccf5fc1d0ecea46513abe3b401cb387e62fd916c5acae68fc6",
+      "expected": {
+        "kind": "FAILURE",
+        "code": "COFF_DIRECTIVE_SECTION_COUNT"
+      },
+      "actual_result": null,
+      "actual_failure": "COFF_DIRECTIVE_SECTION_COUNT",
+      "readonly_memory_stream_disposed": true,
+      "passed": true
+    },
+    {
+      "id": "F5_nonASCII_payload",
+      "length": 112,
+      "sha256": "0590a7d62dff4959788903c7291d76f2c4df8406b1ff88ee84d8cd8d73f176c9",
+      "expected": {
+        "kind": "FAILURE",
+        "code": "COFF_DIRECTIVE_ASCII"
+      },
+      "actual_result": null,
+      "actual_failure": "COFF_DIRECTIVE_ASCII",
+      "readonly_memory_stream_disposed": true,
+      "passed": true
+    },
+    {
+      "id": "F6_missing_sentinel",
+      "length": 80,
+      "sha256": "84f456c250c7b3440f4e3ab019690ed6e76cb8344d6bea96e7fa7e1ef1c08ed7",
+      "expected": {
+        "kind": "FAILURE",
+        "code": "COFF_DIAGNOSTIC_SENTINEL_DIRECTIVE"
+      },
+      "actual_result": null,
+      "actual_failure": "COFF_DIAGNOSTIC_SENTINEL_DIRECTIVE",
+      "readonly_memory_stream_disposed": true,
+      "passed": true
+    },
+    {
+      "id": "F6_duplicate_sentinel",
+      "length": 163,
+      "sha256": "f3516e5ce2c537be909a1f062e3ffc4f9196fec499346bfcf134c0f7fcc94474",
+      "expected": {
+        "kind": "FAILURE",
+        "code": "COFF_DIAGNOSTIC_SENTINEL_DIRECTIVE"
+      },
+      "actual_result": null,
+      "actual_failure": "COFF_DIAGNOSTIC_SENTINEL_DIRECTIVE",
+      "readonly_memory_stream_disposed": true,
+      "passed": true
+    },
+    {
+      "id": "F6_symbol_prefix_impostor",
+      "length": 118,
+      "sha256": "167cf9dfb8dc3ab14599f55743e1049fe66ca7e0890aa8c67b526ebfb69d2ed8",
+      "expected": {
+        "kind": "FAILURE",
+        "code": "COFF_DIAGNOSTIC_SENTINEL_DIRECTIVE"
+      },
+      "actual_result": null,
+      "actual_failure": "COFF_DIAGNOSTIC_SENTINEL_DIRECTIVE",
+      "readonly_memory_stream_disposed": true,
+      "passed": true
+    },
+    {
+      "id": "F6_symbol_suffix_impostor",
+      "length": 118,
+      "sha256": "bdc4ff03ab303cf9f975879655e1c8f2aaac9ce979ad337756c8cb2d19ff8427",
+      "expected": {
+        "kind": "FAILURE",
+        "code": "COFF_DIAGNOSTIC_SENTINEL_DIRECTIVE"
+      },
+      "actual_result": null,
+      "actual_failure": "COFF_DIAGNOSTIC_SENTINEL_DIRECTIVE",
+      "readonly_memory_stream_disposed": true,
+      "passed": true
+    },
+    {
+      "id": "F6_option_prefix_impostor",
+      "length": 112,
+      "sha256": "c444200a717e6ad0c8a3e380da1e5706c10e6c6cedbe6272a9f42e24b19d58eb",
+      "expected": {
+        "kind": "FAILURE",
+        "code": "COFF_DIAGNOSTIC_SENTINEL_DIRECTIVE"
+      },
+      "actual_result": null,
+      "actual_failure": "COFF_DIAGNOSTIC_SENTINEL_DIRECTIVE",
+      "readonly_memory_stream_disposed": true,
+      "passed": true
+    },
+    {
+      "id": "F6_valid_quoted_case_variant",
+      "length": 113,
+      "sha256": "d067fcb9a0db7cfdcc1ef0003176deb968e554e884264080554c411300ffba32",
+      "expected": {
+        "kind": "SCOPED_RESULT",
+        "result": {
+          "scope": "ORDINARY_COFF_AMD64_AND_DIAGNOSTIC_DIRECTIVE_ONLY",
+          "machine": "AMD64",
+          "length": 113,
+          "sections": 1,
+          "optional_header_size": 0,
+          "directive_section_count": 1,
+          "sentinel_directives": 1,
+          "bounded_static_bytes_read": 113,
+          "linker_enforcement": "NOT_RUN",
+          "complete_COFF_validation": "NOT_ESTABLISHED",
+          "native_product_acceptance": "NOT_ESTABLISHED"
+        }
+      },
+      "actual_result": {
+        "scope": "ORDINARY_COFF_AMD64_AND_DIAGNOSTIC_DIRECTIVE_ONLY",
+        "machine": "AMD64",
+        "length": 113,
+        "sections": 1,
+        "optional_header_size": 0,
+        "directive_section_count": 1,
+        "sentinel_directives": 1,
+        "bounded_static_bytes_read": 113,
+        "linker_enforcement": "NOT_RUN",
+        "complete_COFF_validation": "NOT_ESTABLISHED",
+        "native_product_acceptance": "NOT_ESTABLISHED"
+      },
+      "actual_failure": null,
+      "readonly_memory_stream_disposed": true,
+      "passed": true
+    },
+    {
+      "id": "F6_nested_other_option_value_regression",
+      "length": 125,
+      "sha256": "e6d37fa6ce66dae7087230b9e675e54f9a7f42374530e0e468e7dc1b2e2fc674",
+      "expected": {
+        "kind": "FAILURE",
+        "code": "COFF_DIAGNOSTIC_SENTINEL_DIRECTIVE"
+      },
+      "actual_result": null,
+      "actual_failure": "COFF_DIAGNOSTIC_SENTINEL_DIRECTIVE",
+      "readonly_memory_stream_disposed": true,
+      "passed": true
+    },
+    {
+      "id": "F6_opaque_value_space_sentinel",
+      "length": 130,
+      "sha256": "fb6f8bd2d1021f40aa06b35b96532dada5f89cb03ee588d01c1f0b3048ed8571",
+      "expected": {
+        "kind": "FAILURE",
+        "code": "COFF_DIAGNOSTIC_SENTINEL_DIRECTIVE"
+      },
+      "actual_result": null,
+      "actual_failure": "COFF_DIAGNOSTIC_SENTINEL_DIRECTIVE",
+      "readonly_memory_stream_disposed": true,
+      "passed": true
+    },
+    {
+      "id": "F6_unbalanced_whole_quote",
+      "length": 112,
+      "sha256": "fc842db3f3d3780f1eb3a4cf2cedeb4a2265d461d488c12580d475ca2151f5e9",
+      "expected": {
+        "kind": "FAILURE",
+        "code": "COFF_DIAGNOSTIC_SENTINEL_DIRECTIVE"
+      },
+      "actual_result": null,
+      "actual_failure": "COFF_DIAGNOSTIC_SENTINEL_DIRECTIVE",
+      "readonly_memory_stream_disposed": true,
+      "passed": true
+    },
+    {
+      "id": "F6_mixed_prefix_quotes",
+      "length": 116,
+      "sha256": "e2116e2e8c06872f7a04ed276108e8d6d8fd1a6f4c6040fbce0259a87a559f56",
+      "expected": {
+        "kind": "FAILURE",
+        "code": "COFF_DIAGNOSTIC_SENTINEL_DIRECTIVE"
+      },
+      "actual_result": null,
+      "actual_failure": "COFF_DIAGNOSTIC_SENTINEL_DIRECTIVE",
+      "readonly_memory_stream_disposed": true,
+      "passed": true
+    },
+    {
+      "id": "F6_quoted_suffix_tail",
+      "length": 117,
+      "sha256": "5f8a75cf515bd7c4cc78bb0e4938a2724b959886a6c61e03f6c43c2e9de77e83",
+      "expected": {
+        "kind": "FAILURE",
+        "code": "COFF_DIAGNOSTIC_SENTINEL_DIRECTIVE"
+      },
+      "actual_result": null,
+      "actual_failure": "COFF_DIAGNOSTIC_SENTINEL_DIRECTIVE",
+      "readonly_memory_stream_disposed": true,
+      "passed": true
+    },
+    {
+      "id": "F6_adjacent_double_quoted_tokens",
+      "length": 121,
+      "sha256": "4eafa1759e93f6fd2e2fb4ae0312618434b58a81da67002ec1424d3a98167757",
+      "expected": {
+        "kind": "FAILURE",
+        "code": "COFF_DIAGNOSTIC_SENTINEL_DIRECTIVE"
+      },
+      "actual_result": null,
+      "actual_failure": "COFF_DIAGNOSTIC_SENTINEL_DIRECTIVE",
+      "readonly_memory_stream_disposed": true,
+      "passed": true
+    },
+    {
+      "id": "F6_include_quoted_value_not_supported",
+      "length": 113,
+      "sha256": "c64949368e108777a880bc72160b791c2046f148b4ba9a42571a11a5b7d7f233",
+      "expected": {
+        "kind": "FAILURE",
+        "code": "COFF_DIAGNOSTIC_SENTINEL_DIRECTIVE"
+      },
+      "actual_result": null,
+      "actual_failure": "COFF_DIAGNOSTIC_SENTINEL_DIRECTIVE",
+      "readonly_memory_stream_disposed": true,
+      "passed": true
+    },
+    {
+      "id": "F6_backslash_adjacent_closing_quote",
+      "length": 114,
+      "sha256": "57ff9e09ddc459d37d21fa44756ea97ac1ba3856bb2c28a38cd60b6b010efc4d",
+      "expected": {
+        "kind": "FAILURE",
+        "code": "COFF_DIAGNOSTIC_SENTINEL_DIRECTIVE"
+      },
+      "actual_result": null,
+      "actual_failure": "COFF_DIAGNOSTIC_SENTINEL_DIRECTIVE",
+      "readonly_memory_stream_disposed": true,
+      "passed": true
+    },
+    {
+      "id": "F6_opaque_defaultlib_plus_real_token",
+      "length": 132,
+      "sha256": "980952e0809f9f64df7c98f1354fce073e0fa6be072edd8c9cdc75bd649681f9",
+      "expected": {
+        "kind": "SCOPED_RESULT",
+        "result": {
+          "scope": "ORDINARY_COFF_AMD64_AND_DIAGNOSTIC_DIRECTIVE_ONLY",
+          "machine": "AMD64",
+          "length": 132,
+          "sections": 1,
+          "optional_header_size": 0,
+          "directive_section_count": 1,
+          "sentinel_directives": 1,
+          "bounded_static_bytes_read": 132,
+          "linker_enforcement": "NOT_RUN",
+          "complete_COFF_validation": "NOT_ESTABLISHED",
+          "native_product_acceptance": "NOT_ESTABLISHED"
+        }
+      },
+      "actual_result": {
+        "scope": "ORDINARY_COFF_AMD64_AND_DIAGNOSTIC_DIRECTIVE_ONLY",
+        "machine": "AMD64",
+        "length": 132,
+        "sections": 1,
+        "optional_header_size": 0,
+        "directive_section_count": 1,
+        "sentinel_directives": 1,
+        "bounded_static_bytes_read": 132,
+        "linker_enforcement": "NOT_RUN",
+        "complete_COFF_validation": "NOT_ESTABLISHED",
+        "native_product_acceptance": "NOT_ESTABLISHED"
+      },
+      "actual_failure": null,
+      "readonly_memory_stream_disposed": true,
+      "passed": true
+    },
+    {
+      "id": "F6_opaque_inner_token_plus_real_quoted_token",
+      "length": 184,
+      "sha256": "8623dc35415be9ad4555d4e38b8ac9ead6d2da58603579470a2da0c907d7d410",
+      "expected": {
+        "kind": "SCOPED_RESULT",
+        "result": {
+          "scope": "ORDINARY_COFF_AMD64_AND_DIAGNOSTIC_DIRECTIVE_ONLY",
+          "machine": "AMD64",
+          "length": 184,
+          "sections": 1,
+          "optional_header_size": 0,
+          "directive_section_count": 1,
+          "sentinel_directives": 1,
+          "bounded_static_bytes_read": 184,
+          "linker_enforcement": "NOT_RUN",
+          "complete_COFF_validation": "NOT_ESTABLISHED",
+          "native_product_acceptance": "NOT_ESTABLISHED"
+        }
+      },
+      "actual_result": {
+        "scope": "ORDINARY_COFF_AMD64_AND_DIAGNOSTIC_DIRECTIVE_ONLY",
+        "machine": "AMD64",
+        "length": 184,
+        "sections": 1,
+        "optional_header_size": 0,
+        "directive_section_count": 1,
+        "sentinel_directives": 1,
+        "bounded_static_bytes_read": 184,
+        "linker_enforcement": "NOT_RUN",
+        "complete_COFF_validation": "NOT_ESTABLISHED",
+        "native_product_acceptance": "NOT_ESTABLISHED"
+      },
+      "actual_failure": null,
+      "readonly_memory_stream_disposed": true,
+      "passed": true
+    }
+  ],
+  "failure": null,
+  "generic_stream_partial_or_early_EOF": "UNEXERCISED",
+  "realOBJ_compiler_SDK_link_native": 0,
+  "qualification": "NOT_ESTABLISHED"
+}

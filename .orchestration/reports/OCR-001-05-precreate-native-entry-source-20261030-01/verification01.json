@@ -1,0 +1,132 @@
+{
+  "status": "PASS_RECORDED_FIXED_FAKE_ONLY",
+  "purpose": "PRECREATE_NATIVE_ENTRY_FIXED_FAKE_01",
+  "invocations": 1,
+  "authorized_this_dispatch": 1,
+  "grant": "CONSUMED_NO_AUTOMATIC_SECOND",
+  "source_edits": 0,
+  "completion": "EXIT_OBSERVED",
+  "exit_code": 0,
+  "owned_pid": 51192,
+  "started_utc": "2026-10-30T05:20:26.1472833Z",
+  "observed_utc": "2026-10-30T05:20:28.3334479Z",
+  "xml_recorded_cases": 60,
+  "passed": 60,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "pytest_seconds": 1.52,
+  "groups": [
+    {
+      "name": "test_actual_ffi_buffer_corruption_is_checked_before_createprocess",
+      "recorded_cases": 2,
+      "passed": 2
+    },
+    {
+      "name": "test_bad_packet_is_rejected_before_claim_and_all_kernel_effects",
+      "recorded_cases": 14,
+      "passed": 14
+    },
+    {
+      "name": "test_claim_is_fully_flushed_and_closed_before_the_first_observation_effect",
+      "recorded_cases": 1,
+      "passed": 1
+    },
+    {
+      "name": "test_claim_uncertainty_never_retries_or_observes",
+      "recorded_cases": 4,
+      "passed": 4
+    },
+    {
+      "name": "test_content_and_namespace_failure_cannot_launch_or_manufacture_absence",
+      "recorded_cases": 10,
+      "passed": 10
+    },
+    {
+      "name": "test_exact_5000ms_after_observation_preserves_effects_and_blocks_final_observation",
+      "recorded_cases": 1,
+      "passed": 1
+    },
+    {
+      "name": "test_expected_pins_and_fake_name_replacement_do_not_replace_current_bytes_identity_or_holds",
+      "recorded_cases": 3,
+      "passed": 3
+    },
+    {
+      "name": "test_foreign_session_and_one_use_seal_fail_without_second_process_attempt",
+      "recorded_cases": 1,
+      "passed": 1
+    },
+    {
+      "name": "test_four_ceiling_files_use_exact_content_budget_and_separate_pipe_reads",
+      "recorded_cases": 1,
+      "passed": 1
+    },
+    {
+      "name": "test_full_fake_drives_actual_override_arguments_and_separates_current_facts",
+      "recorded_cases": 1,
+      "passed": 1
+    },
+    {
+      "name": "test_lease_close_failure_consumed_once_and_never_publishes_observed_runtime",
+      "recorded_cases": 2,
+      "passed": 2
+    },
+    {
+      "name": "test_native_default_cannot_be_enabled_by_packet_bool_or_fake_services",
+      "recorded_cases": 1,
+      "passed": 1
+    },
+    {
+      "name": "test_native_looking_runtime_ref_and_actionable_guard_return_are_rejected",
+      "recorded_cases": 1,
+      "passed": 1
+    },
+    {
+      "name": "test_ordinary_fake_sharing_model_denies_replacement_while_handles_are_held",
+      "recorded_cases": 2,
+      "passed": 2
+    },
+    {
+      "name": "test_partial_child_effects_are_not_rewritten_as_zero_and_leases_remain_owned",
+      "recorded_cases": 5,
+      "passed": 5
+    },
+    {
+      "name": "test_poll_cap_and_packet_cancel_are_not_termination_or_new_attempt_authority",
+      "recorded_cases": 2,
+      "passed": 2
+    },
+    {
+      "name": "test_runtime9_needs_direct_eight_fields_cfg_and_owned_completion",
+      "recorded_cases": 7,
+      "passed": 7
+    },
+    {
+      "name": "test_separate_fake_comparison_and_operation_coverage_can_only_make_a_nonexecuting_plan",
+      "recorded_cases": 1,
+      "passed": 1
+    },
+    {
+      "name": "test_startup_actual_prefix_mismatch_remains_a_guard_blocker",
+      "recorded_cases": 1,
+      "passed": 1
+    }
+  ],
+  "fixed_inputs": 8,
+  "before_after_live_pins_match": true,
+  "invocation_snapshots_match": true,
+  "artifacts_match": true,
+  "stderr_bytes": 0,
+  "interpreter_current_binary_pin": "UNKNOWN_NOT_READ",
+  "actual_entry_win32_provider_calls": 0,
+  "actual_probe_processes": 0,
+  "actual_test_runner_processes": 1,
+  "additional_behavior_executions": 0,
+  "native_ready": false,
+  "current_runtime": "UNKNOWN",
+  "current_quiescence": "UNKNOWN",
+  "current_child_termination": "UNKNOWN",
+  "independent_source_result_acceptance": "PENDING",
+  "checked_utc": "2026-10-30T05:21:41.8469851Z"
+}

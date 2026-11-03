@@ -1,0 +1,32 @@
+{
+  "schema": "management-static-nonexecution/1",
+  "revision": "management-implementation-20261006-02",
+  "scope": "STATIC_CORRECTION_ONLY",
+  "attempts": 0,
+  "launches": 0,
+  "behaviorTests": 0,
+  "passed": 0,
+  "failed": 0,
+  "actual": null,
+  "status": "NOT_RUN",
+  "reason": "Activation permits source/test authoring and named static publication checks only; source evaluation and runtime are forbidden.",
+  "historicalAttempt": {
+    "artifact": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261005-01/raw-run-01.json",
+    "sha256": "e155283b179a55e5ef91998c2c911073607dc1a2d5d17f22d4591a86ffec66c5",
+    "bytes": 707,
+    "receipt": "395970",
+    "launches": 1,
+    "exit": 1,
+    "behaviorTests": 0,
+    "underlyingCause": "UNKNOWN",
+    "automaticApprovalReviewRejectionObserved": false,
+    "immutableHistoricalReferenceOnly": true,
+    "retry": false
+  },
+  "actualQ0": "NO_GO_NOT_RUN",
+  "realDispatch": 0,
+  "realCancel": 0,
+  "executionGo": false,
+  "grants": "CONSUMED_NO_RESET_NO_RETRY",
+  "gitCycles": 0
+}

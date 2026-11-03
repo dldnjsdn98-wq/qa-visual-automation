@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "task": "BACKEND-OCR-001",
+  "requested_model": "gpt-6.1-sol/high",
+  "actual_model": "unverified",
+  "status": "MINIMAL_ABI_COMPILE_LINK_AND_STATIC_PE_PASS_ONLY_AWAIT_INDEPENDENT_08_REVIEW",
+  "source_edits": 0,
+  "original_cycle_attempts_used": 2,
+  "original_cycle_limit": 2,
+  "additional_exception_invocations_used": 1,
+  "integrated_invocation_ordinal": 3,
+  "no_retry": true,
+  "no_reset": true,
+  "authority": {
+    "pm_thread": "01a06f36-8c18-7e01-8783-34f726415b9b",
+    "human_thread": "01a0d49d-f040-7e93-954c-25fcebdae0a8",
+    "human_message": "01a19674-7ec5-7260-b262-672f4e0d939f",
+    "human_text": "ㄱㄱ",
+    "review_turn": "01a1966e-f513-7602-8489-fcc22a06a02e",
+    "authentication": "PM directly verified actual App sources; gate/file pins check bindings only",
+    "extra_consumed": "PM exact dispatch, even preflight failure; no refund"
+  },
+  "exact_command": "& 'C:/Users/dldnj/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/powershell/pwsh.exe' -NoProfile -NonInteractive -File 'C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/minimal-abi-extra-one-candidate.ps1' -PlanSha256 'd46ef235933e5050f760e49e1c0b819d10238af257232a159bd816a2aecd953c' -DecisionSha256 '5dd2ae2156a3b0a774d04a354880be07636cfa2ec95b62eaf2987d1578afed59'",
+  "actual_caller": {
+    "launch_chunk": "0c0c08",
+    "process_session_id": 41611,
+    "completion_chunk": "078549",
+    "exit_code": 0,
+    "session_completed": true,
+    "pending_tool_promise": false,
+    "combined_output": "",
+    "wrapper_pid": 11924,
+    "wrapper_start_utc": "2026-11-01T09:34:39.4370221Z",
+    "same_session_polling": true,
+    "kill_cancel_duplicate_commands": 0
+  },
+  "prior_no_overlap": {
+    "stored_exit_evidence_read_chunks": [
+      "c8faab",
+      "4613e1",
+      "c44eca"
+    ],
+    "attempt1": "b9c0cd/session99998 exit1; saved NO_PENDING_OWNED_LIFETIME; no compiler children",
+    "attempt2": "0fb499/session32295 exit1; saved NO_PENDING_OWNED_LIFETIME; no compiler children",
+    "other_scopes": "pure868a3c exit0; smallIO0ab41b exit0 with11non-result owners closed; exactUCRT04843b exit0 with4non-result owners closed; existing actual exit evidence preserved",
+    "known_unresolved_conflicting_owner": false,
+    "global_census": false,
+    "historical_unknown": "UNCHANGED; no unrelated UNKNOWN cleared"
+  },
+  "output_directory": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/compile-link-14-51-extra-one-exception-1",
+  "controls": {
+    "plan": {
+      "bytes": 26586,
+      "sha256": "d46ef235933e5050f760e49e1c0b819d10238af257232a159bd816a2aecd953c"
+    },
+    "runner": {
+      "bytes": 37133,
+      "sha256": "83aca8f181741470cc393a32e5a9a56b49ab2d889d699b99ef7b437606cd2d57"
+    },
+    "decision": {
+      "bytes": 1002,
+      "sha256": "5dd2ae2156a3b0a774d04a354880be07636cfa2ec95b62eaf2987d1578afed59"
+    }
+  },
+  "observed": {
+    "preflight_files": 3251,
+    "preflight_trees": 5,
+    "staged_headers": 214,
+    "staged_import_libraries": 1,
+    "ucrt": {
+      "length": 43370172,
+      "sha256": "c3a20426b5142bfd0848468a3b95c47440759f0391ef2764e5020672811803cb"
+    },
+    "compile": {
+      "invocations": 1,
+      "pid": 33112,
+      "exit_code": 0,
+      "owned_exit": true,
+      "copy_flush_dispose_completed": true,
+      "termination_requests": 0
+    },
+    "link": {
+      "invocations": 1,
+      "pid": 12380,
+      "exit_code": 0,
+      "owned_exit": true,
+      "copy_flush_dispose_completed": true,
+      "termination_requests": 0
+    },
+    "static_pe": {
+      "machine": "AMD64",
+      "format": "PE32+",
+      "normal_imports": [
+        "kernel32.dll"
+      ],
+      "delay_imports": [
+        "python312.dll"
+      ],
+      "required_python_symbols": [
+        "PyConfig_InitIsolatedConfig",
+        "Py_InitializeFromConfig",
+        "PyConfig_Clear",
+        "PyStatus_Exception"
+      ],
+      "dynamic_crt_import_policy": "VC_UCRT_AND_LEGACY_MSVCRT_DYNAMIC_IMPORTS_REJECTED",
+      "loader_resolution": "UNKNOWN"
+    },
+    "produced_image_executions": 0
+  },
+  "artifacts": [
+    {
+      "name": "preflight.json",
+      "length": 774708,
+      "sha256": "da9c52303adaaa003046dc53c7faea68ca737c4aa51e4e49f97e3211f4aaa7f2"
+    },
+    {
+      "name": "compile-terminal.json",
+      "length": 518,
+      "sha256": "03d7d4ae1b80ff6b4fb3ad9e61487e9421fbda0737940fb4eed76fe69c4e7c03"
+    },
+    {
+      "name": "link-terminal.json",
+      "length": 518,
+      "sha256": "2a966b5bc5f1d7d22525624dd9b0f732a4ace661cebd2ada644f47a332cbe641"
+    },
+    {
+      "name": "compile-stdout.bin",
+      "length": 47422,
+      "sha256": "a93ffa5682692677e9b22285add0b0c82cd86756db0010b34cc00c60e1f3c414"
+    },
+    {
+      "name": "compile-stderr.bin",
+      "length": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "link-stdout.bin",
+      "length": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "link-stderr.bin",
+      "length": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "minimal-abi.obj",
+      "length": 84544,
+      "sha256": "1554075e06a163f4cb1f335511c45ec575710369e5c27f7af3d37ba04ce3722b"
+    },
+    {
+      "name": "minimal-abi.exe",
+      "length": 111616,
+      "sha256": "5c1fbd3d0bc7fdbfa9ae184df0a7756d237f31402f0c0e0f9e79d7bd2ca7794a"
+    },
+    {
+      "name": "pe-static.json",
+      "length": 8390,
+      "sha256": "67096a963b9d14b29e5520f8fe98ecc7cebdb777a310d7788d704aac1ef42b55"
+    },
+    {
+      "name": "result.json",
+      "length": 554,
+      "sha256": "29a424017ad2dfeea954c6b72c70bc256c3c03843109c9fa64c06b66a45d696b"
+    }
+  ],
+  "post_source_pins": {
+    "tool_chunk": "2f31c7",
+    "actual_exit": 0,
+    "count": 37,
+    "mismatches": [],
+    "plan_runner_decision_unchanged": true,
+    "sdk_reread": 0
+  },
+  "capture_and_artifact_inspection": {
+    "tool_chunk": "6123e2",
+    "actual_exit": 0,
+    "raw_captures_preserved": true,
+    "compile_stdout": "Original binary preserved; UTF8 display showed replacement characters in localized include text; display decoding is not raw evidence or full diagnostic qualification"
+  },
+  "owned_closure": {
+    "known_direct_children": "Both original owned Process associations report exit0 and COPY/FLUSH/DISPOSE complete; outer caller completed exit0",
+    "input_control_streams": "Reviewed finally disposal path returned normally before outer exit0; no separate per-stream closure telemetry",
+    "descendant_quiescence": "NOT_GLOBALLY_OBSERVED",
+    "unknown_entered": false
+  },
+  "not_run": [
+    "Produced EXE execution",
+    "python312.dll/addon loading or execution",
+    "Full b_host compile/runtime",
+    "Loader/ABI/native qualification",
+    "Desktop/product/Phase3 acceptance",
+    "DB actual02",
+    "Install/reboot/ACL/security changes",
+    "Push/deploy/delete"
+  ],
+  "next_owner": "PM routes independent08 result review; no further compile/link invocation authorized",
+  "completed_utc": "2026-11-01T09:36:33.5687066+00:00"
+}

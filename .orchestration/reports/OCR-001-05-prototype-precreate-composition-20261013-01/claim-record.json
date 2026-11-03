@@ -1,0 +1,15 @@
+{
+  "scope": "OCR-001-05-prototype-precreate-composition-20261013-01",
+  "source_path": "worker/ocr/preparation_composition.py",
+  "test_path": "tests/ocr/test_preparation_composition.py",
+  "both_absent_before_claim": true,
+  "absence_observed_by": "Two exact Test-Path checks before claim",
+  "accepted_source_edits": 0,
+  "shared_edits": 0,
+  "pm_shared_sync": "PENDING_PER_EXPLICIT_ACTIVATION_HANDOFF",
+  "activation": "EXPLICIT_PM_HANDOFF",
+  "support_agent": "01a13569-9314-7e81-b360-0140907cb438",
+  "requested_model": "gpt-6.1-sol",
+  "requested_reasoning": "high",
+  "actual_model": "unverified"
+}

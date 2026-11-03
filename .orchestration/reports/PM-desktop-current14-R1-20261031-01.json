@@ -1,0 +1,30 @@
+{
+  "operations": [
+    {
+      "keys": [
+        "desktop_B_boundary_preparation_20261031",
+        "producer_current14_review",
+        "status"
+      ],
+      "expected": "REVIEW_RUNNING",
+      "value": "R1_CORRECTION_RUNNING"
+    },
+    {
+      "keys": [
+        "desktop_B_boundary_preparation_20261031",
+        "producer_R1"
+      ],
+      "expected": null,
+      "value": {
+        "count": 1,
+        "requested_model": "gpt-6.1-sol/high",
+        "path": ".orchestration/handoffs/REVIEW-03-desktop-current14-source-20261031-01.md",
+        "turn": "01a18fda-bd10-7371-b44b-e0012cecc259",
+        "sha256": "2b46f5b73e3cbba572354e5a99cf10e413c2860aee2abb68b48f608c4b84b858",
+        "native": "NOT_RUN",
+        "actual": "unverified",
+        "start_observed": true
+      }
+    }
+  ]
+}

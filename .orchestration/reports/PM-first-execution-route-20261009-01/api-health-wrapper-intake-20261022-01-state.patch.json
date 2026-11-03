@@ -1,0 +1,40 @@
+{
+  "operations": [
+    {
+      "value": "WRAPPER_SOURCE_SUBMITTED_INDEPENDENT_DELTA_REVIEW_DISPATCHED",
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_health_preparation",
+        "status"
+      ],
+      "expected": "STOPPED_EVIDENCE_ACCEPTED_PM_ADOPTED_WRAPPER_SOURCE_PREPARATION_PENDING"
+    },
+    {
+      "value": {
+        "runtime_activated": false,
+        "handoff_sha256": "d0aa6bfa6365c6c28a0e067bafbdaf07d91fb05a8ae23e59c1af1dd70e555824",
+        "wrapper_sha256": "42ff1f09158a481063393277703d3d7e394b8c785ae0c03537c1dd8054d5b99d",
+        "next": "08 wrapper delta review then PM exact user exception request before renewed execution",
+        "owner_scope": "SOURCE_ONLY",
+        "seal_sha256": "b03a03b30f4ec6a0c2edf1f2edeba59ac49a6ecaa66ac09e4bb7dc95341d10b8",
+        "review_actual_model": "unverified",
+        "review_delivery": "SEND_SUCCEEDED",
+        "report_sha256": "c82654b04ad97ddaabaa0e808c540b8dcae4a5f81d19bd7cb73e9aa7c8636341",
+        "review_requested_model": "gpt-6.1-sol/medium",
+        "PM_new_tests": 0,
+        "execution_authorized": false,
+        "tests": "NOT_RUN",
+        "PM_whole_read_pair": true,
+        "PM_four_pins_match": true
+      },
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_health_preparation",
+        "wrapper_submission_20261022"
+      ],
+      "expected": null
+    }
+  ]
+}

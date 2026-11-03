@@ -1,0 +1,13 @@
+# Vitest EPERM: exact pending execution decision
+
+PM requested Astra/medium, actual unverified. Existing FRONTEND-OCR-001/04; reviewer08. PM whole-read/hash adopted REVIEW-OCR-001-08-vitest-spawn-diagnosis-20261030-01.md (6737 bytes, e24a7d0ffa875bd4a89ba793aa82c656d13473e1a47136939a4a62fe8fea950a): ACCEPTED_BOUNDED_STATIC_DIAGNOSIS_ONLY. No justified project correction; exact enforcer UNKNOWN. No automatic approval-review rejection was observed.
+
+Pending human decision: permit one fresh attempt of `npm.cmd test -- tests/image-recovery.test.tsx`, cwd `C:/Dev/qa-visual-automation/frontend`, command-process `QA_API_BASE_URL=''`, using the unchanged inputs in `.orchestration/reports/FRONTEND-OCR-001-04-vitest-spawn-diagnosis-20261030-01/pins.json`. This is not an activation or a reset of the prior failed attempt.
+
+Disclosed effects: npm/Node/Vitest workers; dependency shell invocation `net use` with no arguments to read mapped connections (no mapping modification, no collection/disclosure of its listing); project-local cache and temporary bundled config creation and the dependency's automatic unlink of its own newly generated config, normally `frontend/node_modules/.vite-temp/vitest.config.mts.timestamp-*.mjs`, with its source-described config-directory fallback. The requested exception covers only that generated temporary-file lifecycle, not deletion of existing source, user files, or evidence. No install/admin/security/ACL change or alternate runtime/config/pool.
+
+Why an explicit decision is needed: live AGENTS requires exact authorization after an actual permission failure and preserves the recycle-bin/no-permanent-deletion policy. The original failure is `Error: spawn EPERM` at Vite's `exec("net use", { windowsHide: true }, callback)`, before test cases. General error-fixing authority does not decide this same-command attempt and temporary-file cleanup exception. Product/tool enforcement remains binding even if the user authorizes it; no escalation setting is available in this session and none will be simulated.
+
+If authorized and applicable tool policy permits: PM activates existing04 once with current pins, exact command, UTC start/end, raw result, exit/session and post-pins. Stop on permission denial or terminal outcome; no retry, bypass, repair, second runtime or overlapping unknown execution. If authorization or execution remains unavailable, retain NOT_RUN. Existing failure/counters/UNKNOWN remain unchanged. Current status NOT_ACTIVATED; browser/DB/native/host probe not included.
+
+Send one consolidated user action request through coordinator 01a0d49d-f040-7e93-954c-25fcebdae0a8. No duplicate user request in other chats.05 existing work is not re-dispatched or cancelled.

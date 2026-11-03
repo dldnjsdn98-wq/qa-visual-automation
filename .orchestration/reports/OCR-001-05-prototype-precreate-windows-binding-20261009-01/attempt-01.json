@@ -1,0 +1,92 @@
+{
+  "revision": "prototype-precreate-windows-binding-20261009-01",
+  "purpose": "Concrete Windows observation binding source through fake-only metadata/process seams",
+  "attempt": 1,
+  "maximum_attempts": 2,
+  "owner": "OCR-001/05",
+  "owner_shell_pid": 50416,
+  "started_at": "2026-10-10T00:02:15.3400668+09:00",
+  "finished_at": "2026-10-10T00:02:17.0567291+09:00",
+  "cwd": "C:\\Dev\\qa-visual-automation",
+  "requested_model": "gpt-6.1-sol",
+  "reasoning": "high",
+  "actual_model": "unverified",
+  "command": "$env:PYTEST_DISABLE_PLUGIN_AUTOLOAD='1'; & '.\\.venv\\Scripts\\python.exe' -B -m pytest -q -rs -p no:cacheprovider tests/ocr/test_preparation_windows_binding.py --junitxml=.orchestration/reports/OCR-001-05-prototype-precreate-windows-binding-20261009-01/pytest-01.xml",
+  "environment": {
+    "bytecode": "disabled (-B)",
+    "pytest_cacheprovider": "disabled",
+    "PYTEST_DISABLE_PLUGIN_AUTOLOAD": "1"
+  },
+  "inputs": [
+    {
+      "path": "worker/ocr/preparation_windows_binding.py",
+      "bytes": 27063,
+      "sha256": "9338f17a131131448faa6971c980d3dc6195fdc891dd4a0d9c6b05a91b7ba3be",
+      "snapshot": "preparation_windows_binding-attempt01.py"
+    },
+    {
+      "path": "worker/ocr/preparation_guard.py",
+      "bytes": 20910,
+      "sha256": "18bd7a2496a9122dd04e516cdb30dbbe7c2c981262804253949a2931e781a294",
+      "snapshot": "preparation_guard.py"
+    },
+    {
+      "path": "worker/ocr/preparation_collector.py",
+      "bytes": 10828,
+      "sha256": "2d5827037738657c9699491b09d61e2bead910e4e3cbd793aa2cd6b9687195e2",
+      "snapshot": "preparation_collector.py"
+    },
+    {
+      "path": "docs/architecture/ocr31210-candidate-preparation-20261009-01.md",
+      "bytes": 30357,
+      "sha256": "3dd2f191eed9288decfee9cf5975afc69bbb9287e998a7d677053ec7f37f1d0f",
+      "snapshot": "contract.md"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 15721,
+      "sha256": "99145b016db5b87c3f37bddd9bda2d8118d57ec0a626b433773bc4b4c38e89be",
+      "snapshot": "AGENTS.md"
+    },
+    {
+      "path": ".orchestration/handoffs/PM-precreate-windows-binding-activation-20261009-01.md",
+      "bytes": 6368,
+      "sha256": "ce9f44560e4bddf1c9904c15ed53522b2d1f6dbd83ef5198395382e816725c3a",
+      "snapshot": "activation.md"
+    },
+    {
+      "path": "docs/prompts/05_ocr_verification.md",
+      "bytes": 2682,
+      "sha256": "564238023e5c7ae3de5c4f1fe76ee107394516d4a58b36540ee3e493ebfe8e17",
+      "snapshot": "role05.md"
+    },
+    {
+      "path": "pyproject.toml",
+      "bytes": 1064,
+      "sha256": "55aff766409ac914d161f7c42ddfda7e8a8f8d80213791af6b23fe595423ce57",
+      "snapshot": "pyproject.toml"
+    },
+    {
+      "path": "worker/ocr/__init__.py",
+      "bytes": 697,
+      "sha256": "4c407a0ab19db1821c7327aed0b206c3d6e36adca896d4fa3af2b844f008ce91",
+      "snapshot": "ocr-init.py"
+    },
+    {
+      "bytes": 46462,
+      "path": "tests/ocr/test_preparation_windows_binding.py",
+      "snapshot": "test_preparation_windows_binding.py",
+      "sha256": "fd764fff146aa4171ab5dc19a77a56b517131707d63993209b5c722ff6b040d8"
+    }
+  ],
+  "optional_fixture": "NOT_CREATED",
+  "pretest_correction": "Native ABI/sentinel/EOF/owned-session static refinements; recheck current facts becomeUNKNOWN, prior/new observations retained in diagnostics, exact uncertainty reasons preserved. Before-source/test snapshots retained. No prior test invocation.",
+  "support": "Copernicus01a12117-531f-76e3-866e-524c4bcfd195 COMPLETED_CLOSED; Python/pytest/native0",
+  "support_discovery_deviation": "one broad filename lookup denied on13 evidence folders; no retry/bypass; see support-result.json",
+  "old_cycles_reopened": false,
+  "live_authority": 0,
+  "real_binding_or_probe_invocations": 0,
+  "status": "PASS",
+  "exit_code": 0,
+  "synchronous_completion": true
+}

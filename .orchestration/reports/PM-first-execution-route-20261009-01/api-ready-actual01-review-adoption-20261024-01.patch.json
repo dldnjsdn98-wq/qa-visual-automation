@@ -1,0 +1,185 @@
+{
+  "operations": [
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_ready_preparation_20261023",
+        "status"
+      ],
+      "value": "ACTUAL_01_FAILED_EVIDENCE_ACCEPTED_SOURCE_DIAGNOSIS_READY",
+      "expected": "ACTUAL_01_FAILED_INDEPENDENT_RESULT_REVIEW_DISPATCHED"
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_ready_preparation_20261023",
+        "actual_01",
+        "status"
+      ],
+      "value": "CONSUMED_STOP_READY_PARTIAL_EVIDENCE_ACCEPTED",
+      "expected": "CONSUMED_STOP_READY_PARTIAL_PENDING_INDEPENDENT_REVIEW"
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_ready_preparation_20261023",
+        "actual_01",
+        "independent_review",
+        "status"
+      ],
+      "value": "COMPLETED_PM_ADOPTED_SCOPE_ONLY",
+      "expected": "IN_PROGRESS"
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_ready_preparation_20261023",
+        "actual_01",
+        "independent_review",
+        "verdict"
+      ],
+      "value": "ACCEPTED_FAILED_ACTUAL01_EVIDENCE_AND_PUBLICATION_ONLY",
+      "expected": "PENDING"
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_ready_preparation_20261023",
+        "actual_01",
+        "observed_result",
+        "independent_verdict"
+      ],
+      "value": "ACCEPTED_FAILED_EVIDENCE_ONLY_READINESS_FAIL",
+      "expected": "PENDING"
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_ready_preparation_20261023",
+        "actual_01",
+        "observed_result",
+        "tool_exit_independently_verified"
+      ],
+      "value": true,
+      "expected": false
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_ready_preparation_20261023",
+        "actual_01",
+        "PM_next"
+      ],
+      "value": "03 source/data-only diagnosis and minimal sanitized observability/exit proposal; no retry/probe/02, no guard weakening",
+      "expected": "08 independent actual failure/publication review -> PM scoped disposition; no retry/probe/02 while DB completion UNKNOWN"
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_ready_preparation_20261023",
+        "actual_01",
+        "review_adoption"
+      ],
+      "value": {
+        "handoff": ".orchestration/handoffs/REVIEW-OCR-001-08-api-ready-actual-01-20261024-01.md",
+        "handoff_bytes": 6347,
+        "report_sha256": "f991570cb2c6ccec5d468275e3089cbde84bfad430f8445ba27054ca6118a157",
+        "report_bytes": 15678,
+        "readiness": "FAIL",
+        "DB_completion": "UNKNOWN",
+        "scope": "FAILED_ACTUAL01_EVIDENCE_AND_PUBLICATION_ONLY",
+        "PM_whole_read_pair": true,
+        "actual02_authorized": false,
+        "handoff_sha256": "a87514d576a7fdce80ae3fff066f2a32f7dac365b2d62a01a4d86a7e3b0a3279",
+        "existing_actual02_safe_predecessor_guard": "FAIL_CONNECT_ATTEMPT_GT0_CONNECTION_CLOSED_FALSE",
+        "PM_target_runtime_runs": 0,
+        "pins_match": true,
+        "report": ".orchestration/reports/REVIEW-OCR-001-08-api-ready-actual-01-20261024-01.md",
+        "exit_mismatch": "UNRESOLVED_OUTER1_WRAPPER2_CHILD2"
+      },
+      "expected": null
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_ready_preparation_20261023",
+        "source_diagnosis_20261024"
+      ],
+      "value": {
+        "verification": "Read existing public source and preserved execution evidence; no new target runtime or credential access",
+        "actual02_authorized": false,
+        "reason": "Cross-layer connection lifecycle and secret-safe diagnostics/exit handling require careful design without overstating cleanup",
+        "owner": "03",
+        "requested_reasoning": "high",
+        "implementation_authorized": false,
+        "difficulty": "high",
+        "runtime_authorized": false,
+        "status": "READY",
+        "task": "BACKEND-OCR-001",
+        "scope": "Source/data-only connection-stage observability diagnosis and outer exit propagation proposal",
+        "dispatch_delivered": false,
+        "requested_model": "gpt-6-astra",
+        "actual_model": "unverified",
+        "dependency": "PM adoption of independent actual01 failure evidence",
+        "completion": "Supported vs unknown causes, minimal sanitized stage/exit delta proposal, preserved predecessor safety and consumption, focused future test plan without execution",
+        "model_policy": "Temporary design policy before 2026-10-23T16:00:00Z; PM coordination remains Astra/medium"
+      },
+      "expected": null
+    },
+    {
+      "keys": [
+        "project_state_updates",
+        "current_milestone"
+      ],
+      "value": "PROTOTYPE_API_READY_SOURCE_DIAGNOSIS_AFTER_FAILED_01",
+      "expected": "PROTOTYPE_API_READY_ACTUAL_01_FAILURE_EVIDENCE_REVIEW"
+    },
+    {
+      "keys": [
+        "project_state_updates",
+        "active_roles"
+      ],
+      "value": [
+        "01",
+        "03"
+      ],
+      "expected": [
+        "01",
+        "08"
+      ]
+    },
+    {
+      "keys": [
+        "project_state_updates",
+        "waiting_roles"
+      ],
+      "value": [
+        "02",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09"
+      ],
+      "expected": [
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "09"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "revision": "prototype-probe-supervisor-20261011-01",
+  "purpose": "NEW_SOURCE_FAKE_JOB_SUPERVISOR",
+  "attempt": 2,
+  "maximum": 2,
+  "root": "C:/Dev/qa-visual-automation",
+  "runner": "C:/Dev/qa-visual-automation/.venv/Scripts/python.exe",
+  "arguments": [
+    "-B",
+    "-m",
+    "pytest",
+    "-q",
+    "-rs",
+    "-p",
+    "no:cacheprovider",
+    "--noconftest",
+    "tests/ocr/test_preparation_probe_supervisor.py",
+    "--junitxml=.orchestration/reports/OCR-001-05-prototype-probe-supervisor-20261011-01/pytest-02.xml"
+  ],
+  "environment": {
+    "PYTEST_PLUGINS": "",
+    "PYTEST_DISABLE_PLUGIN_AUTOLOAD": "1",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "PYTEST_ADDOPTS": ""
+  },
+  "started_utc": "2026-10-11T14:18:02.1180543Z",
+  "ended_utc": "2026-10-11T14:18:03.2991855Z",
+  "runner_pid": 36604,
+  "started": true,
+  "completion": "EXIT_OBSERVED",
+  "exit_code": 0,
+  "error": null,
+  "real_probe_processes": 0,
+  "real_job_api_calls": 0,
+  "inputs": [
+    {
+      "path": "worker/ocr/preparation_probe_supervisor.py",
+      "bytes": 31356,
+      "sha256": "06d742e281e59697950d337411053c3d5c872bd37ad5e53e864bf71b7b44b728"
+    },
+    {
+      "path": "tests/ocr/test_preparation_probe_supervisor.py",
+      "bytes": 49974,
+      "sha256": "8420d66607362e0752af857d20b5b807feb3f1016a51f827a52599e032c8ccbd"
+    }
+  ],
+  "owned_runner_handle_obtained": true
+}

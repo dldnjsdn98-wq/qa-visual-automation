@@ -1,0 +1,141 @@
+{
+  "schema_version": 1,
+  "task": "BACKEND-OCR-001",
+  "status": "RESOURCE_WIDE_SOURCE_FIX_BUNDLE_SUBMITTED_NO_EXECUTION_AUTHORITY",
+  "requested_model": "gpt-6.1-sol/medium",
+  "actual_model": "unverified",
+  "source_files": [
+    {
+      "path": "desktop/bootstrap/b_host_win.cc",
+      "length": 120124,
+      "sha256": "374104cdb616e647d92cc04cbab71a3894b99cd2302695bd09d6d6941311a138",
+      "delta": "OneFindResourceW arg3 RT_RCDATA ->MAKEINTRESOURCEW(10)+integer10/UNICODEcomment;C4018unchanged"
+    },
+    {
+      "path": "desktop/bootstrap/build_bootstrap.py",
+      "length": 71493,
+      "sha256": "cba41eed85632c1ac7ab4284ed170bd2d630f8beac80e4b85465ca849aef7b01",
+      "delta": "LiteralCOMPILE_ONLY_B_PIN newB120124/374104... plusPM-exact LOCK andCOMPILE_ONLY_RELATIVE fixed resource-wide-fix-1 selectors only;OUTPUTexpression/guards unchanged"
+    },
+    {
+      "path": "tests/backend/test_desktop_builder_binding.py",
+      "length": 59000,
+      "sha256": "8d603e6d79d5bcbc8d536d8425eaca422e49b1471eb97b4502ec9f24d62c78b2",
+      "delta": "FIXED_LOCK exactnewcandidatepath only;no newtests/expectedresultrelaxation"
+    }
+  ],
+  "candidate": {
+    "path": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/resource-wide-fix-1/candidate-verification-lock.json",
+    "length": 421353,
+    "sha256": "559ddfa78d6775b2c3be3ffc975799cb39177cd655fa03cd394d64f4df5205aa",
+    "basis": {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/candidate-verification-lock.json",
+      "length": 421353,
+      "sha256": "c432f191dd4455cab8f9c120e4c57824e683274dd511f3ffc5ded4edd4bdc98a"
+    },
+    "delta": "Onlynative_build.source_files[B,builder] exactlength/hash rows replaced. Canonicaldata-only roundtripfromimmutablebasis;no otherqualification/trust/content field changed.",
+    "preparation_tool": "d2d9c2 exit0;no builder import/functions orwheel reobservation",
+    "future_existing_validator": "Existingexpected_build_lock/load_build_lock computes source/provenance and compares canonicalcandidate duringapprovedfocusedtest;not yetrun onthissource."
+  },
+  "source_comparison": {
+    "tool": "cf10b5 exit0",
+    "builder_before_sha256": "5c41dc4ab84929e94ac6e72370959df7ac2277bdb30cf703e8c828fad950a870",
+    "test_before_sha256": "6265c7719317e890f97ecf6185e71838ff8c969abec383a42c764f81d0aa4863",
+    "proof": "Reversing onlyauthorizedpinandfixedpathstrings reproduces exactbeforebyteSHA;all productionbody/guard/testlogic unchanged.",
+    "git_context": "Sourcefilesuntracked;gitdiff aloneempty,exactlocalbytes comparison used",
+    "no_test_result_claim": true
+  },
+  "test_proposal": {
+    "command": "& 'C:/Dev/qa-visual-automation/.venv/Scripts/python.exe' -B -m pytest -q -p no:cacheprovider --noconftest tests/backend/test_desktop_builder_binding.py -k compile_only_slice --basetemp=C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/resource-wide-fix-1/pytest-1 --tb=short",
+    "cwd": "C:/Dev/qa-visual-automation",
+    "selector": "compile_only_slice",
+    "existing_cases": 26,
+    "new_tests": 0,
+    "expected_scope": "CurrentnewB+builder exactcandidate/canonicalintake/realUNCONFIGURED normalmain/isolation andfixedwriter existingchecks;not C++ compileproof",
+    "child_env": {
+      "set": {
+        "PYTEST_DISABLE_PLUGIN_AUTOLOAD": "1",
+        "PYTHONDONTWRITEBYTECODE": "1"
+      },
+      "unset": [
+        "PYTEST_ADDOPTS",
+        "PYTEST_PLUGINS",
+        "PYTHONOPTIMIZE",
+        "PYTHONPATH",
+        "PYTHONHOME",
+        "PYTHONSTARTUP"
+      ]
+    },
+    "dependencies": "ReuseknownPython3.12.10/pytest9.1.1+existingbase modules/7wheel andCPythonZIP data;no newdependency/cryptooverlay/installation. No currentruntimeimportqualification asserted.",
+    "capture_directory": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/resource-wide-fix-1/focused-execution-1",
+    "basetemp": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/resource-wide-fix-1/pytest-1",
+    "all_new_absent_required": true,
+    "activation": "PM exactone decision after08 bundle review;notrun now,no reusedoldconsumedrunner/output."
+  },
+  "declaration_proposal": {
+    "command": "& 'C:/Dev/qa-visual-automation/.venv/Scripts/python.exe' -I -S -B 'C:/Dev/qa-visual-automation/desktop/bootstrap/build_bootstrap.py' --prepare-compile-only-declarations",
+    "cwd": "C:/Dev/qa-visual-automation",
+    "existing_functions": "prepare_compile_only_declarations withnewfixedLOCK/relative;pureextern emitterbodyunchanged",
+    "candidate_pin": "559ddfa78d6775b2c3be3ffc975799cb39177cd655fa03cd394d64f4df5205aa",
+    "output": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/resource-wide-fix-1/declarations-1",
+    "capture_directory": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/resource-wide-fix-1/generation-execution-1",
+    "outputs": [
+      {
+        "name": "qa_b_compile_contract.hpp",
+        "cap": 65536,
+        "actual_length": null,
+        "actual_sha256": null
+      },
+      {
+        "name": "diagnostic-receipt.json",
+        "cap": 32768,
+        "actual_length": null,
+        "actual_sha256": null
+      }
+    ],
+    "child_env": {
+      "unset": [
+        "PYTHONHOME",
+        "PYTHONPATH",
+        "PYTHONSTARTUP",
+        "PYTHONOPTIMIZE",
+        "PYTHONINSPECT"
+      ],
+      "set": {
+        "PYTHONDONTWRITEBYTECODE": "1"
+      }
+    },
+    "activation": "Afterrelatedsource/candidate test+08/PM exactdecision;allnew outputpaths absentincludingpartial/dangling/nonreparse/CreateNew. Do notcopy/promote oldreceipt orclaim predictedheaderbytes asactual."
+  },
+  "compile_revalidation_minimum": {
+    "basis": {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/stage2-compile-packet.json",
+      "sha256": "90289f5a5ecf1450a531df679af9cebd918010c81b6ae06f1b23713917aa0bd0"
+    },
+    "fixed_output": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/resource-wide-fix-1/object-compile-1",
+    "fixed_object": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/resource-wide-fix-1/object-compile-1/b-host-compile-only.obj",
+    "only_necessary_future_command_deltas": [
+      "/Fo ->newfixedobjectpath",
+      "diagnostic /I ->newactuallygenerateddeclarations-1",
+      "childTEMP/TMP ->newobject-compile-1/temp"
+    ],
+    "unchanged": "Samecl /c /O2 /MT /EHsc /std:c++17 /W4 /Z7 /GL- /Brepro /showIncludes /DQA_B_COMPILE_ONLY=1 andother5 /I/source/cwd/envclear;no/DUNICODE/link/library/RC/image.",
+    "connection": "Afteractualnewgeneration andreview,smallnewsource/generation/controlbinding references existing3180historicalrows andcorrectedobserver72411/pure35proof withoutcopy/retest. Mustfreshlycheckandhold atactualcompilerpoint;prioradmissionhandlesclosed. Existingfailedoutput/oneusedinvocation preserved;no reset/retry grantinthisbundle."
+  },
+  "history_preserved": {
+    "old_candidate": "c432f191dd4455cab8f9c120e4c57824e683274dd511f3ffc5ded4edd4bdc98a",
+    "old_receipt": "9dea29dcf8866c625862a3e25c625b54c1a6c158522643bcffb049041a8bfcd7",
+    "failed_compile_result": "ebc836084d799d5eb39e4be9ce45f2728ec5dd0b09d08cbc8fe299bf448af363",
+    "old_source_bindings_final_packets": "unchangedhistoricalbytes;notrepinnedtochangedsource",
+    "unchanged_gates": "Productiontrust/prepare/pin_host/qualification guards unchanged;providerUNKNOWN/namespaceHOLD/installUSER_REPORTED only/globalquietnotestablished."
+  },
+  "NOT_RUN": [
+    "pytest",
+    "builderexpected_build_lock/moduleimport/materializerfunctions",
+    "declarationemitter/writer",
+    "currentSDK/hostquery",
+    "compiler/link/COFF",
+    "install/DB/security/delete/push/deploy"
+  ],
+  "next": "One08 source+candidate+fixedcommands bundle review ->PM preciseexistingfocusedtest ->actualresultreview ->newdeclaration generation/observedpins ->separatecompilebinding and exactdecision. No extrahelper/framework/taskchain."
+}

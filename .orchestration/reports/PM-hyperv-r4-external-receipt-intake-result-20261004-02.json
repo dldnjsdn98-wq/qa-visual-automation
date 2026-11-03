@@ -1,0 +1,43 @@
+{
+  "result": "PASS_DATA_INTAKE_OF_FAILED_EXTERNAL_PRELAUNCH_RECEIPT",
+  "receipt": ".orchestration/reports/PM-hyperv-r4-pure-verification-20261004-01/run-20261004T132442584Z-3f8bd994dc2648208eb059406fd3945c/receipt.json",
+  "receipt_sha256": "da9d9fa47bc2215344b40b1eb3d99ad04b31e636c265cf137791cfac2069075f",
+  "receipt_bytes": 21684,
+  "receipt_status": "FAILED_OR_INCOMPLETE_NO_RETRY_NO_ACCEPTANCE",
+  "external_wrapper_invocations_observed": 1,
+  "python_start_attempts": 0,
+  "process_started": false,
+  "collected": null,
+  "passed": null,
+  "failed": null,
+  "start_utc": null,
+  "receipt_end_utc": "2026-10-04T13:24:42.7395447Z",
+  "exit_code": null,
+  "owner_tests": "NOT_RUN",
+  "management_reads": 0,
+  "grant": "UNCONSUMED",
+  "independent_findings": "OPEN",
+  "source_binding": "CURRENT_POST_RECEIPT_HASH_SIZE_ONLY_NOT_EXECUTION_PINS",
+  "frozen_candidate_sha256": "b4dae85f12d6440c0c6c4a2f90e1c3b49395d47114aa5ee5860d6d2f03215720",
+  "candidate_inputs_matched": 47,
+  "candidate_strict_utf8_json": "VALID_UNCHANGED_KOREAN_VALUES_PRESERVED",
+  "candidate_difficulty": "\ucd5c\uc0c1",
+  "support_difficulties": [
+    "\uc0c1",
+    "\uc0c1",
+    "\uc0c1"
+  ],
+  "original_wrapper_sha256": "4b7503d97869d36fda8f6d66699f42ac07aa05210eb88d56414813d533133e14",
+  "decoder": "ORIGINAL_CANDIDATE_GET_CONTENT_RAW_WITHOUT_ENCODING",
+  "diagnosis": "Receipt garbling and valid frozen UTF8 candidate support default-decoding failure; actual PowerShell version/codepage UNKNOWN",
+  "error_text_sha256": "f384b8075f89dcdc703dfc7bcbb60a119c711346cc0d7de6c5df70a0074cfa50",
+  "unique_files_read": 53,
+  "read_bytes": 828817,
+  "runner_evaluated": false,
+  "retry_performed": false,
+  "limitations": [
+    "Human-generated receipt is evidence, not independent acceptance",
+    "Prelaunch failure supplies no argv/runtime versions or before/after execution pins",
+    "Current hash observations are sequential and occur after the external attempt"
+  ]
+}

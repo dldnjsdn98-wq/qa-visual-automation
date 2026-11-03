@@ -1,0 +1,70 @@
+{
+  "operations": [
+    {
+      "expected": "ACTUAL_COMMITTED_PRECOMMIT_VERIFIED_PENDING_08_RESULT_REVIEW",
+      "value": "ACCEPTED_ACTUAL_COMMITTED_PRECOMMIT_VERIFIED_SCHEMA_APPLY_ONLY_PM_ADOPTED",
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "isolated_db_config",
+        "schema_apply",
+        "status"
+      ]
+    },
+    {
+      "expected": "PENDING_INDEPENDENT_REVIEW",
+      "value": "ACCEPTED_BY_08_PM_ADOPTED_SCOPED_RESULT_ONLY",
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "isolated_db_config",
+        "schema_apply",
+        "actual_result_rev03",
+        "result_acceptance"
+      ]
+    },
+    {
+      "expected": "08 actual result verdict then PM adoption",
+      "value": "Scoped schema apply complete; subsequent integration needs its own scoped preparation and activation; no replay",
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "isolated_db_config",
+        "schema_apply",
+        "actual_result_rev03",
+        "next"
+      ]
+    },
+    {
+      "expected": null,
+      "value": {
+        "blocking": [],
+        "verification": "MINIMAL_PRECOMMIT_ONLY_THEN_CONFIRMED_ROOT_COMMIT_AND_CLOSE",
+        "system_integrity": "UNVERIFIED",
+        "report_sha256": "b0382d24b9cc68bd151c494acdd87f49ae5f3cc906c7a1c51c4eda9dd73928a2",
+        "postcommit_reread": "NOT_RUN",
+        "actual_runs": 1,
+        "grant": "CONSUMED_NO_RETRY_NO_RESET",
+        "full_ORM_API_OCR_product": "NOT_ACCEPTED",
+        "review_actual_model": "unverified",
+        "verdict": "ACCEPTED_ACTUAL_COMMITTED_PRECOMMIT_VERIFIED_SCHEMA_APPLY_ONLY",
+        "baseline_verified": false,
+        "PM_new_runtime_or_test_runs": 0,
+        "handoff_sha256": "c68f8cce6a2f18a459c8d9235be6a902e5a3821bb2aa6c9aecbcf9b95bdaa947",
+        "PM_pair_pins_match": true,
+        "execution_activated": false,
+        "real_recovery": "NOT_RUN",
+        "PM_whole_read_pair": true,
+        "review_requested_model": "gpt-6.1-sol/high",
+        "report": ".orchestration/reports/REVIEW-OCR-001-08-schema-apply-actual-result-20261018-01.md"
+      },
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "isolated_db_config",
+        "schema_apply",
+        "actual_result_review_adoption"
+      ]
+    }
+  ]
+}

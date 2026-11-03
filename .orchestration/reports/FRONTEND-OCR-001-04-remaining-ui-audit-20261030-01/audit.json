@@ -1,0 +1,17 @@
+{
+  "date": "2026-10-30",
+  "owner": "04",
+  "task": "FRONTEND-OCR-001",
+  "authority_source_thread": "01a06f36-8c18-7e01-8783-34f726415b9b",
+  "status": "NO_CHANGE_AUDIT_AND_PLAN_ONLY",
+  "new_defect_established": false,
+  "frontend_edits": 0,
+  "test_invocations": 0,
+  "typecheck_invocations": 0,
+  "planned_file": "C:/Dev/qa-visual-automation/frontend/tests/image-recovery.test.tsx",
+  "planned_cwd": "C:/Dev/qa-visual-automation/frontend",
+  "planned_command": "npm.cmd test -- tests/image-recovery.test.tsx",
+  "planned_typecheck": "npm.cmd run typecheck -- --incremental false",
+  "execution_status": "NOT_RUN",
+  "old_grants_reused": false
+}

@@ -1,0 +1,1756 @@
+{
+  "schema_version": 4,
+  "candidate_id": "PREP-HYPERV-READINESS-001/03/r4-01",
+  "task_id": "PREP-HYPERV-READINESS-001",
+  "stage": "STATIC_CORRECTION_ONLY_SOURCE_CANDIDATE_SUBMITTED",
+  "actual_execution": "NOT_RUN",
+  "root_target": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/test_readiness_policy.py",
+  "future_command": ".venv/Scripts/python.exe -m pytest .orchestration/reports/PREP-HYPERV-READINESS-001-03/test_readiness_policy.py -q",
+  "integration": "Unchanged explicit-file target registers three named pytest plugins, marks assertion rewriting before import, and exposes their callable test_ exports under distinct r4 aliases. New modules are self-contained and define no custom fixtures. Imports, collection and execution are NOT_RUN.",
+  "findings": [
+    {
+      "id": "HYI08-001",
+      "module": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/test_payload_stream_regression.py",
+      "scope": "Separate scalar admission state from emitted success stream; actual post-writer expiry/backward/error gate and operative caller determine modeled dispatch. Historical mixed-output counterexample retained.",
+      "source": [
+        ".orchestration/reports/PREP-HYPERV-READINESS-001-03/readiness.ps1",
+        ".orchestration/reports/PREP-HYPERV-READINESS-001-03/payload_source_fake.py"
+      ],
+      "status": "CORRECTION_PROPOSED_INDEPENDENT_OPEN",
+      "authored_test_refs": [
+        "P001",
+        "P002",
+        "P003",
+        "P004",
+        "P005",
+        "P006",
+        "P007"
+      ]
+    },
+    {
+      "id": "HYI08-002",
+      "module": [
+        ".orchestration/reports/PREP-HYPERV-READINESS-001-03/test_payload_stream_regression.py",
+        ".orchestration/reports/PREP-HYPERV-READINESS-001-03/test_agent_source_regression.py"
+      ],
+      "scope": "Strict complete supported PS predicate/admission/support/caller body recognition plus finite grammar of four complete JS programs, lowered operative branches and mutation cases; unsupported syntax/scenarios reject. No runtime certificate.",
+      "source": [
+        ".orchestration/reports/PREP-HYPERV-READINESS-001-03/payload_source_fake.py",
+        ".orchestration/reports/PREP-HYPERV-READINESS-001-03/agent_source_fake.py"
+      ],
+      "status": "CORRECTION_PROPOSED_INDEPENDENT_OPEN",
+      "authored_test_refs": [
+        "P006",
+        "P007",
+        "P008",
+        "P009",
+        "P011",
+        "P016",
+        "P017",
+        "P018",
+        "P019",
+        "P020",
+        "P021",
+        "P022",
+        "P023",
+        "A007",
+        "A008",
+        "A009",
+        "A010"
+      ]
+    },
+    {
+      "id": "HYI08-003",
+      "module": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/test_evidence_regression.py",
+      "scope": "Number safe-integer edge ±(2**53-1); unsafe/boolean/fractional/nonfinite inputs reject, finite integral floats normalize. Tool-error/explicit-exit/session precedence preserved.",
+      "status": "CORRECTION_PROPOSED_INDEPENDENT_OPEN",
+      "authored_test_refs": [
+        "E001",
+        "E002",
+        "E003",
+        "E004",
+        "E016"
+      ]
+    },
+    {
+      "id": "HYI08-004",
+      "module": [
+        ".orchestration/reports/PREP-HYPERV-READINESS-001-03/test_evidence_regression.py",
+        ".orchestration/reports/PREP-HYPERV-READINESS-001-03/test_agent_source_regression.py"
+      ],
+      "scope": "Exact selected keys/cardinality, malformed/missing values cannot supply OBSERVED; actual entry and UNKNOWN remain separate; visible ERROR has precedence.",
+      "status": "CORRECTION_PROPOSED_INDEPENDENT_OPEN",
+      "authored_test_refs": [
+        "E005",
+        "E006",
+        "E007",
+        "A023",
+        "A024",
+        "A025",
+        "A026",
+        "A031"
+      ]
+    },
+    {
+      "id": "HYI08-005",
+      "module": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/test_evidence_regression.py",
+      "scope": "Generated accounting/omission included in common64 event budget; clipping cannot promote evidence completeness or erase already-visible entry/primary ERROR.",
+      "status": "CORRECTION_PROPOSED_INDEPENDENT_OPEN",
+      "authored_test_refs": [
+        "E008",
+        "E009",
+        "E010"
+      ]
+    },
+    {
+      "id": "HYI08-006",
+      "module": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/test_evidence_regression.py",
+      "scope": "Prior/cumulative/current returned-prefix omission scopes; known100+current1→101, no-prior loss1, unknown prior/source total stays null; escaped UTF8/UTF16 and final JSON allocation bounded.",
+      "status": "CORRECTION_PROPOSED_INDEPENDENT_OPEN",
+      "authored_test_refs": [
+        "E011",
+        "E012",
+        "E013",
+        "E014",
+        "E015",
+        "E016",
+        "E017"
+      ]
+    },
+    {
+      "id": "HYI08-007",
+      "scope": "NEW candidate.json binds current9 source/test/adapter pins, fixed invocation, this map, NOT_RUN provenance, notes and exact5 before snapshots. UNKNOWN executed predecessor attribution preserved.",
+      "status": "CORRECTION_PROPOSED_INDEPENDENT_OPEN",
+      "authored_test_refs": []
+    }
+  ],
+  "requirements": {
+    "F01": {
+      "status": "NOT_RUN_CURRENT_CANDIDATE",
+      "authored_test_refs": [
+        "M022",
+        "M024",
+        "M027",
+        "M028",
+        "P015",
+        "A001",
+        "A002",
+        "A003",
+        "A004",
+        "A005"
+      ]
+    },
+    "F02": {
+      "status": "NOT_RUN_CURRENT_CANDIDATE",
+      "authored_test_refs": [
+        "M011",
+        "M029",
+        "M054",
+        "A011"
+      ]
+    },
+    "F03": {
+      "status": "NOT_RUN_CURRENT_CANDIDATE",
+      "authored_test_refs": [
+        "M030",
+        "M054",
+        "A007",
+        "A021"
+      ]
+    },
+    "F04": {
+      "status": "NOT_RUN_CURRENT_CANDIDATE",
+      "authored_test_refs": [
+        "M015",
+        "M016",
+        "M031",
+        "M056"
+      ]
+    },
+    "F05": {
+      "status": "NOT_RUN_CURRENT_CANDIDATE",
+      "authored_test_refs": [
+        "M032",
+        "E001",
+        "A013"
+      ]
+    },
+    "F06": {
+      "status": "NOT_RUN_CURRENT_CANDIDATE",
+      "authored_test_refs": [
+        "M033",
+        "A018",
+        "A020"
+      ]
+    },
+    "F07": {
+      "status": "NOT_RUN_CURRENT_CANDIDATE",
+      "authored_test_refs": [
+        "M034",
+        "M054",
+        "M061",
+        "M064",
+        "E002",
+        "E003",
+        "E004",
+        "A012",
+        "A015",
+        "A016",
+        "A017",
+        "A018",
+        "A020"
+      ]
+    },
+    "F08": {
+      "status": "NOT_RUN_CURRENT_CANDIDATE",
+      "authored_test_refs": [
+        "M012",
+        "M013",
+        "M022",
+        "M026",
+        "P015"
+      ]
+    },
+    "F09": {
+      "status": "NOT_RUN_CURRENT_CANDIDATE",
+      "authored_test_refs": [
+        "M014",
+        "M026",
+        "E005",
+        "E006",
+        "E007",
+        "A023",
+        "A024",
+        "A025",
+        "A026",
+        "A031"
+      ]
+    },
+    "F10": {
+      "status": "NOT_RUN_CURRENT_CANDIDATE",
+      "authored_test_refs": [
+        "M005",
+        "M006",
+        "M007",
+        "M008",
+        "M009",
+        "M020",
+        "M023",
+        "M026",
+        "M040",
+        "M041",
+        "M042",
+        "M043",
+        "M044",
+        "M045",
+        "M047",
+        "M049",
+        "M058",
+        "M062",
+        "M064",
+        "P012",
+        "P013",
+        "E008",
+        "E009",
+        "E010",
+        "E011",
+        "E012",
+        "E013",
+        "E014",
+        "E015",
+        "E016",
+        "E017",
+        "A031",
+        "A032"
+      ]
+    },
+    "F11": {
+      "status": "NOT_RUN_CURRENT_CANDIDATE",
+      "authored_test_refs": [
+        "M019",
+        "M020",
+        "M036",
+        "M046",
+        "M048",
+        "M057",
+        "M059",
+        "P012",
+        "P014",
+        "A021",
+        "A022",
+        "A028",
+        "A030"
+      ]
+    },
+    "F12": {
+      "status": "NOT_RUN_CURRENT_CANDIDATE",
+      "authored_test_refs": [
+        "M001",
+        "M002",
+        "M003",
+        "M004",
+        "M017",
+        "M018",
+        "M025",
+        "M050",
+        "M051",
+        "M055",
+        "P001",
+        "P002",
+        "P003"
+      ]
+    },
+    "F13": {
+      "status": "NOT_RUN_CURRENT_CANDIDATE",
+      "authored_test_refs": [
+        "M021",
+        "M022",
+        "M026",
+        "M035",
+        "M037",
+        "M038",
+        "M039",
+        "M052",
+        "M053",
+        "M054",
+        "M057",
+        "M060",
+        "M063",
+        "P002",
+        "P010",
+        "P015",
+        "E001",
+        "E007",
+        "E009",
+        "E010",
+        "A008",
+        "A014",
+        "A019",
+        "A027"
+      ]
+    },
+    "T1": {
+      "status": "NOT_RUN_CURRENT_CANDIDATE",
+      "authored_test_refs": [
+        "M024",
+        "M027",
+        "A006"
+      ]
+    },
+    "T2": {
+      "status": "NOT_RUN_CURRENT_CANDIDATE",
+      "authored_test_refs": [
+        "M015",
+        "M031",
+        "M056"
+      ]
+    },
+    "T3": {
+      "status": "NOT_RUN_CURRENT_CANDIDATE",
+      "authored_test_refs": [
+        "M036"
+      ]
+    },
+    "T4": {
+      "status": "NOT_RUN_CURRENT_CANDIDATE",
+      "authored_test_refs": [
+        "M016",
+        "M037",
+        "P001",
+        "A029"
+      ]
+    },
+    "T5": {
+      "status": "NOT_RUN_CURRENT_CANDIDATE",
+      "authored_test_refs": [
+        "M019",
+        "M029",
+        "M038",
+        "P012",
+        "A011",
+        "A028"
+      ]
+    }
+  },
+  "source_coupling_limits": "Bounded pure adapters only. Unsupported syntax/semantics must reject. Source mutation sensitivity is authored, not executed, and neither source literals nor fake callbacks prove native/tool routing.",
+  "execution_attribution": {
+    "current_run_sha256": null,
+    "exit_code": null,
+    "raw_receipt": null,
+    "execution_time": null,
+    "previous_186": "USER_REPORTED_PREDECESSOR_CONTEXT_ONLY"
+  },
+  "requested_model": "gpt-6.1-sol",
+  "requested_reasoning": "xhigh",
+  "actual_model": "unverified",
+  "source_pins": [
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/readiness.ps1",
+      "sha256": "165d01e64a931ae874ee4892aeda2cc7ac1343075a07b83846364f5c40e87670",
+      "bytes": 12167
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/readiness_policy.py",
+      "sha256": "5b8fd3043a4bdd6fc40afb3824ba08b5d6c7c2bcc8fb074897df7bd593a1c2d5",
+      "bytes": 44600
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/payload_source_fake.py",
+      "sha256": "509af3b8a875682274dd5870bf252770bcd58daa071432bc4aea886be912a332",
+      "bytes": 36983
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/test_readiness_policy.py",
+      "sha256": "dcfc59ed2360a37509bad4acc6cb510d67ce48fb9149d5dc956efd7e9fb9f91c",
+      "bytes": 44824
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/agent-binding.js.txt",
+      "sha256": "a08c2045a52ea8b39e4e6ea8a357527f033f03c48033c13fd669fc6e531e9260",
+      "bytes": 20347
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/test_payload_stream_regression.py",
+      "sha256": "53e705e5e1cb067792981f8d01ad9a031320fdbfe2f96f0e9302a94d1036424e",
+      "bytes": 17482
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/test_evidence_regression.py",
+      "sha256": "f0b159bc8bc2073c1ff4bb5c24aebd844b78151f715ba06b751d9a26df4f2a94",
+      "bytes": 19075
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/agent_source_fake.py",
+      "sha256": "377cb018969d34b2698b8e1cfb41becfce28edb06342bb67f8748d6a9d3debfb",
+      "bytes": 31973
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/test_agent_source_regression.py",
+      "sha256": "d008bc55310f63d2e3bc450784494808090cb5c08d187c909eb01305e910c77c",
+      "bytes": 26134
+    }
+  ],
+  "before_reference_pins": [
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/before/readiness.ps1.txt",
+      "sha256": "3dea0d9e74810df766f4e089773471d4b15225ba2a8c6f7dcb0bab0f84ff5ca4",
+      "bytes": 12034,
+      "source_path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/readiness.ps1",
+      "role": "HISTORICAL_ADMISSION_COUNTEREXAMPLE"
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/before/readiness_policy.py.txt",
+      "sha256": "3b849f0add477cb4dcb7156f943dfc38727ea2dcd845f99a8ba7b69759b518a8",
+      "bytes": 36307,
+      "source_path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/readiness_policy.py",
+      "role": "EXACT_PRE_EDIT_PRESERVATION"
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/before/payload_source_fake.py.txt",
+      "sha256": "a10e2e5d4fc48343e86146c54f691d24315e04a55190216a0f887eca9f6095e1",
+      "bytes": 10086,
+      "source_path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/payload_source_fake.py",
+      "role": "EXACT_PRE_EDIT_PRESERVATION"
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/before/test_readiness_policy.py.txt",
+      "sha256": "0cee1488acb9a50f8163c504e973a51d9ee99439c8b43a820a8bc2e59dab56bf",
+      "bytes": 44209,
+      "source_path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/test_readiness_policy.py",
+      "role": "EXACT_PRE_EDIT_PRESERVATION"
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/before/agent-binding.js.txt.txt",
+      "sha256": "4be8eb83f481f127538d429cd9c5873c775b5314719f1258c6067f62207c08de",
+      "bytes": 20347,
+      "source_path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/agent-binding.js.txt",
+      "role": "IMMUTABLE_REVIEWED_REFERENCE_FOR_FINITE_JS_GRAMMAR"
+    }
+  ],
+  "test_inventory": [
+    {
+      "module": "test_readiness_policy",
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/test_readiness_policy.py",
+      "definitions": [
+        {
+          "ref": "M001",
+          "name": "test_F12_saved_clock_conditions_independently_match_model",
+          "root_alias": "test_F12_saved_clock_conditions_independently_match_model",
+          "requirement_labels": [
+            "F12"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "M002",
+          "name": "test_F12_source_boundary_mutation_is_detected",
+          "root_alias": "test_F12_source_boundary_mutation_is_detected",
+          "requirement_labels": [
+            "F12"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "M003",
+          "name": "test_F12_invalid_initial_clock_never_substitutes",
+          "root_alias": "test_F12_invalid_initial_clock_never_substitutes",
+          "requirement_labels": [
+            "F12"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "M004",
+          "name": "test_F12_deadline_last_safe_long_boundary",
+          "root_alias": "test_F12_deadline_last_safe_long_boundary",
+          "requirement_labels": [
+            "F12"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "M005",
+          "name": "test_F10_scalar_utf16_json_semantics_and_ASCII_normalization",
+          "root_alias": "test_F10_scalar_utf16_json_semantics_and_ASCII_normalization",
+          "requirement_labels": [
+            "F10"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "M006",
+          "name": "test_F10_required_scalar_257_or_nonstring_is_rejected_never_clipped",
+          "root_alias": "test_F10_required_scalar_257_or_nonstring_is_rejected_never_clipped",
+          "requirement_labels": [
+            "F10"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "M007",
+          "name": "test_F10_label_64_65_ASCII_boundaries",
+          "root_alias": "test_F10_label_64_65_ASCII_boundaries",
+          "requirement_labels": [
+            "F10"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "M008",
+          "name": "test_F10_all_application_row_classes_share_64_cap",
+          "root_alias": "test_F10_all_application_row_classes_share_64_cap",
+          "requirement_labels": [
+            "F10"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "M009",
+          "name": "test_F10_64_rows_size_includes_JSON_escapes_and_line_endings",
+          "root_alias": "test_F10_64_rows_size_includes_JSON_escapes_and_line_endings",
+          "requirement_labels": [
+            "F10"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "M010",
+          "name": "test_source_adapter_rejects_code_outside_narrow_predicate_language",
+          "root_alias": "test_source_adapter_rejects_code_outside_narrow_predicate_language",
+          "requirement_labels": [],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "M011",
+          "name": "test_F02_three_actual_modeled_callbacks_once_in_order",
+          "root_alias": "test_F02_three_actual_modeled_callbacks_once_in_order",
+          "requirement_labels": [
+            "F02"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "M012",
+          "name": "test_F08_R1_nonrunning_stops_before_R2_without_reread",
+          "root_alias": "test_F08_R1_nonrunning_stops_before_R2_without_reread",
+          "requirement_labels": [
+            "F08"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "M013",
+          "name": "test_F08_exact_error_identity_retained_no_fallback",
+          "root_alias": "test_F08_exact_error_identity_retained_no_fallback",
+          "requirement_labels": [
+            "F08"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "M014",
+          "name": "test_F09_cardinality_schema_selected_fields_no_followup",
+          "root_alias": "test_F09_cardinality_schema_selected_fields_no_followup",
+          "requirement_labels": [
+            "F09"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "M015",
+          "name": "test_F04_T2_delayed_payload_origin_continues_after_external_target",
+          "root_alias": "test_F04_T2_delayed_payload_origin_continues_after_external_target",
+          "requirement_labels": [
+            "F04",
+            "T2"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "M016",
+          "name": "test_F04_T4_ordinary_origin_late_R1_denies_R2_at_local_clock_gate",
+          "root_alias": "test_F04_T4_ordinary_origin_late_R1_denies_R2_at_local_clock_gate",
+          "requirement_labels": [
+            "F04",
+            "T4"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "M017",
+          "name": "test_F12_clock_failure_before_first_query_no_probe",
+          "root_alias": "test_F12_clock_failure_before_first_query_no_probe",
+          "requirement_labels": [
+            "F12"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "M018",
+          "name": "test_F12_post_admission_writer_clock_recheck_denies_dispatch",
+          "root_alias": "test_F12_post_admission_writer_clock_recheck_denies_dispatch",
+          "requirement_labels": [
+            "F12"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "M019",
+          "name": "test_F11_T5_local_writer_failure_with_time_remaining_denies_next_read",
+          "root_alias": "test_F11_T5_local_writer_failure_with_time_remaining_denies_next_read",
+          "requirement_labels": [
+            "F11",
+            "T5"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "M020",
+          "name": "test_F10_F11_primary_read_error_survives_secondary_writer_fault",
+          "root_alias": "test_F10_F11_primary_read_error_survives_secondary_writer_fault",
+          "requirement_labels": [
+            "F10",
+            "F11"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "M021",
+          "name": "test_F13_intent_increment_before_dispatch_failure_is_not_native_entry",
+          "root_alias": "test_F13_intent_increment_before_dispatch_failure_is_not_native_entry",
+          "requirement_labels": [
+            "F13"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "M022",
+          "name": "test_F01_F08_F13_saved_read_admission_state_predicates",
+          "root_alias": "test_F01_F08_F13_saved_read_admission_state_predicates",
+          "requirement_labels": [
+            "F01",
+            "F08",
+            "F13"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "M023",
+          "name": "test_F10_row_count_type_and_range_match_saved_source",
+          "root_alias": "test_F10_row_count_type_and_range_match_saved_source",
+          "requirement_labels": [
+            "F10"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "M024",
+          "name": "test_F01_T1_wrong_payload_identity_never_dispatches",
+          "root_alias": "test_F01_T1_wrong_payload_identity_never_dispatches",
+          "requirement_labels": [
+            "F01",
+            "T1"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "M025",
+          "name": "test_F12_source_admission_callbacks_compare_model_gate",
+          "root_alias": "test_F12_source_admission_callbacks_compare_model_gate",
+          "requirement_labels": [
+            "F12"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "M026",
+          "name": "test_F08_F09_F10_F13_saved_payload_order_writer_and_error_branch_anchors",
+          "root_alias": "test_F08_F09_F10_F13_saved_payload_order_writer_and_error_branch_anchors",
+          "requirement_labels": [
+            "F08",
+            "F09",
+            "F10",
+            "F13"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "M027",
+          "name": "test_F01_T1_missing_actual_requirement_rejects_before_controller_launch",
+          "root_alias": "test_F01_T1_missing_actual_requirement_rejects_before_controller_launch",
+          "requirement_labels": [
+            "F01",
+            "T1"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "M028",
+          "name": "test_F01_cross_boundary_latch_absence_is_not_rejection",
+          "root_alias": "test_F01_cross_boundary_latch_absence_is_not_rejection",
+          "requirement_labels": [
+            "F01"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "M029",
+          "name": "test_F02_T5_explicit_exit_zero_disarms_settles_no_input_even_late",
+          "root_alias": "test_F02_T5_explicit_exit_zero_disarms_settles_no_input_even_late",
+          "requirement_labels": [
+            "F02",
+            "T5"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "M030",
+          "name": "test_F03_timer_29999_then_30000_single_owned_input_exit_observed_separately",
+          "root_alias": "test_F03_timer_29999_then_30000_single_owned_input_exit_observed_separately",
+          "requirement_labels": [
+            "F03"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "M031",
+          "name": "test_F04_T2_timer_latches_before_delayed_owned_response_no_guessed_session",
+          "root_alias": "test_F04_T2_timer_latches_before_delayed_owned_response_no_guessed_session",
+          "requirement_labels": [
+            "F04",
+            "T2"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "M032",
+          "name": "test_F05_no_session_missing_exit_terminal_text_never_stops_provider",
+          "root_alias": "test_F05_no_session_missing_exit_terminal_text_never_stops_provider",
+          "requirement_labels": [
+            "F05"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "M033",
+          "name": "test_F06_input_failure_or_missing_exit_consumes_attempt_no_later_calls",
+          "root_alias": "test_F06_input_failure_or_missing_exit_consumes_attempt_no_later_calls",
+          "requirement_labels": [
+            "F06"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "M034",
+          "name": "test_F07_tool_error_disarms_no_input_no_absence_inference",
+          "root_alias": "test_F07_tool_error_disarms_no_input_no_absence_inference",
+          "requirement_labels": [
+            "F07"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "M035",
+          "name": "test_F13_early_overflow_timer_share_reservation_before_reentrant_dispatch",
+          "root_alias": "test_F13_early_overflow_timer_share_reservation_before_reentrant_dispatch",
+          "requirement_labels": [
+            "F13"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "M036",
+          "name": "test_F11_T3_receiver_loss_is_not_local_writer_failure_and_hidden_events_stay_unknown",
+          "root_alias": "test_F11_T3_receiver_loss_is_not_local_writer_failure_and_hidden_events_stay_unknown",
+          "requirement_labels": [
+            "F11",
+            "T3"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "M037",
+          "name": "test_F13_T4_complete_local_denial_proves_model_no_start_dropping_evidence_does_not",
+          "root_alias": "test_F13_T4_complete_local_denial_proves_model_no_start_dropping_evidence_does_not",
+          "requirement_labels": [
+            "F13",
+            "T4"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "M038",
+          "name": "test_F13_T5_lost_writer_fault_terminal_does_not_fill_receiver_error_or_no_start",
+          "root_alias": "test_F13_T5_lost_writer_fault_terminal_does_not_fill_receiver_error_or_no_start",
+          "requirement_labels": [
+            "F13",
+            "T5"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "M039",
+          "name": "test_F13_dispatch_error_completion_intent_alone_retains_error_but_entry_unknown",
+          "root_alias": "test_F13_dispatch_error_completion_intent_alone_retains_error_but_entry_unknown",
+          "requirement_labels": [
+            "F13"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "M040",
+          "name": "test_F10_exact_1MiB_final_valid_JSON_plus_summary_and_each_plus_one_boundary",
+          "root_alias": "test_F10_exact_1MiB_final_valid_JSON_plus_summary_and_each_plus_one_boundary",
+          "requirement_labels": [
+            "F10"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "M041",
+          "name": "test_F10_serialized_JSON_escape_UTF8_overflow_marked_not_complete",
+          "root_alias": "test_F10_serialized_JSON_escape_UTF8_overflow_marked_not_complete",
+          "requirement_labels": [
+            "F10"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "M042",
+          "name": "test_F10_evidence_raw_envelope_exact_and_one_more_includes_JSON_not_char_count",
+          "root_alias": "test_F10_evidence_raw_envelope_exact_and_one_more_includes_JSON_not_char_count",
+          "requirement_labels": [
+            "F10"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "M043",
+          "name": "test_F10_primary_error_survives_large_raw_omission_and_terminal_success",
+          "root_alias": "test_F10_primary_error_survives_large_raw_omission_and_terminal_success",
+          "requirement_labels": [
+            "F10"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "M044",
+          "name": "test_F10_selected_error_prefix_marker_fits_UTF16_even_split_surrogate",
+          "root_alias": "test_F10_selected_error_prefix_marker_fits_UTF16_even_split_surrogate",
+          "requirement_labels": [
+            "F10"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "M045",
+          "name": "test_F10_serializer_metadata_normalizer_and_provenance_faults_fail_closed",
+          "root_alias": "test_F10_serializer_metadata_normalizer_and_provenance_faults_fail_closed",
+          "requirement_labels": [
+            "F10"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "M046",
+          "name": "test_F11_receiver_incomplete_prefix_cannot_restore_complete_or_hidden_history",
+          "root_alias": "test_F11_receiver_incomplete_prefix_cannot_restore_complete_or_hidden_history",
+          "requirement_labels": [
+            "F11"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "M047",
+          "name": "test_F10_invalid_UTF8_raw_bytes_preserve_reversible_byte_map",
+          "root_alias": "test_F10_invalid_UTF8_raw_bytes_preserve_reversible_byte_map",
+          "requirement_labels": [
+            "F10"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "M048",
+          "name": "test_F11_writer_callback_fault_phase_has_no_successors",
+          "root_alias": "test_F11_writer_callback_fault_phase_has_no_successors",
+          "requirement_labels": [
+            "F11"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "M049",
+          "name": "test_F10_65th_total_model_row_fails_before_first_query",
+          "root_alias": "test_F10_65th_total_model_row_fails_before_first_query",
+          "requirement_labels": [
+            "F10"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "M050",
+          "name": "test_F12_clock_check_dispatch_gap_is_unmeasured_no_retroactive_denial",
+          "root_alias": "test_F12_clock_check_dispatch_gap_is_unmeasured_no_retroactive_denial",
+          "requirement_labels": [
+            "F12"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "M051",
+          "name": "test_F12_forward_jump_denies_next_read_despite_short_controller_elapsed",
+          "root_alias": "test_F12_forward_jump_denies_next_read_despite_short_controller_elapsed",
+          "requirement_labels": [
+            "F12"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "M052",
+          "name": "test_F13_actor_spoof_and_hidden_entry_are_not_projected",
+          "root_alias": "test_F13_actor_spoof_and_hidden_entry_are_not_projected",
+          "requirement_labels": [
+            "F13"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "M053",
+          "name": "test_F13_conflicting_entry_and_no_start_fail_closed",
+          "root_alias": "test_F13_conflicting_entry_and_no_start_fail_closed",
+          "requirement_labels": [
+            "F13"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "M054",
+          "name": "test_F02_F03_F07_F13_JS_timer_lifetime_and_input_reservation_static_anchors",
+          "root_alias": "test_F02_F03_F07_F13_JS_timer_lifetime_and_input_reservation_static_anchors",
+          "requirement_labels": [
+            "F02",
+            "F03",
+            "F07",
+            "F13"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "M055",
+          "name": "test_F12_source_initial_deadline_range_uses_signed_Int64_not_new_clock_domain",
+          "root_alias": "test_F12_source_initial_deadline_range_uses_signed_Int64_not_new_clock_domain",
+          "requirement_labels": [
+            "F12"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "M056",
+          "name": "test_F04_T2_delayed_continuation_R2_allowed_R3_requires_its_own_gate",
+          "root_alias": "test_F04_T2_delayed_continuation_R2_allowed_R3_requires_its_own_gate",
+          "requirement_labels": [
+            "F04",
+            "T2"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "M057",
+          "name": "test_F11_F13_overflow_before_session_latches_without_unowned_dispatch",
+          "root_alias": "test_F11_F13_overflow_before_session_latches_without_unowned_dispatch",
+          "requirement_labels": [
+            "F11",
+            "F13"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "M058",
+          "name": "test_F10_required_returned_observation_257_fails_writer_never_becomes_success",
+          "root_alias": "test_F10_required_returned_observation_257_fails_writer_never_becomes_success",
+          "requirement_labels": [
+            "F10"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "M059",
+          "name": "test_F11_serializer_normalizer_output_throwing_callbacks_fail_closed",
+          "root_alias": "test_F11_serializer_normalizer_output_throwing_callbacks_fail_closed",
+          "requirement_labels": [
+            "F11"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "M060",
+          "name": "test_F13_serialization_ignores_hidden_model_counts_results_and_errors",
+          "root_alias": "test_F13_serialization_ignores_hidden_model_counts_results_and_errors",
+          "requirement_labels": [
+            "F13"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "M061",
+          "name": "test_F07_explicit_error_or_invalid_exit_cannot_admit_input",
+          "root_alias": "test_F07_explicit_error_or_invalid_exit_cannot_admit_input",
+          "requirement_labels": [
+            "F07"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "M062",
+          "name": "test_F10_oversized_selected_error_is_marked_prefix_with_ERROR_precedence",
+          "root_alias": "test_F10_oversized_selected_error_is_marked_prefix_with_ERROR_precedence",
+          "requirement_labels": [
+            "F10"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "M063",
+          "name": "test_F13_conflicting_entry_does_not_erase_visible_ERROR",
+          "root_alias": "test_F13_conflicting_entry_does_not_erase_visible_ERROR",
+          "requirement_labels": [
+            "F13"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "M064",
+          "name": "test_F07_F10_agent_error_and_omission_guards_static_only",
+          "root_alias": "test_F07_F10_agent_error_and_omission_guards_static_only",
+          "requirement_labels": [
+            "F07",
+            "F10"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        }
+      ]
+    },
+    {
+      "module": "test_payload_stream_regression",
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/test_payload_stream_regression.py",
+      "definitions": [
+        {
+          "ref": "P001",
+          "name": "test_F12_T4_post_writer_denial_controls_actual_caller",
+          "root_alias": "test_r4_payload_stream_regression_F12_T4_post_writer_denial_controls_actual_caller",
+          "requirement_labels": [
+            "F12",
+            "T4"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "P002",
+          "name": "test_F12_F13_admitted_output_is_independent_of_scalar_control",
+          "root_alias": "test_r4_payload_stream_regression_F12_F13_admitted_output_is_independent_of_scalar_control",
+          "requirement_labels": [
+            "F12",
+            "F13"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "P003",
+          "name": "test_F12_writer_callback_advances_clock_at_operative_gate",
+          "root_alias": "test_r4_payload_stream_regression_F12_writer_callback_advances_clock_at_operative_gate",
+          "requirement_labels": [
+            "F12"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "P004",
+          "name": "test_HYI08_001_historical_mixed_output_static_counterexample",
+          "root_alias": "test_r4_payload_stream_regression_HYI08_001_historical_mixed_output_static_counterexample",
+          "requirement_labels": [],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "P005",
+          "name": "test_HYI08_001_bounded_success_stream_truth",
+          "root_alias": "test_r4_payload_stream_regression_HYI08_001_bounded_success_stream_truth",
+          "requirement_labels": [],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "P006",
+          "name": "test_HYI08_002_post_writer_gate_removal_is_rejected_with_comment_retained",
+          "root_alias": "test_r4_payload_stream_regression_HYI08_002_post_writer_gate_removal_is_rejected_with_comment_retained",
+          "requirement_labels": [],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "P007",
+          "name": "test_HYI08_002_post_writer_gate_inversion_changes_dispatch",
+          "root_alias": "test_r4_payload_stream_regression_HYI08_002_post_writer_gate_inversion_changes_dispatch",
+          "requirement_labels": [],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "P008",
+          "name": "test_HYI08_002_caller_gate_inversion_changes_dispatch_independently_of_output",
+          "root_alias": "test_r4_payload_stream_regression_HYI08_002_caller_gate_inversion_changes_dispatch_independently_of_output",
+          "requirement_labels": [],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "P009",
+          "name": "test_HYI08_002_output_capture_or_discard_is_rejected",
+          "root_alias": "test_r4_payload_stream_regression_HYI08_002_output_capture_or_discard_is_rejected",
+          "requirement_labels": [],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "P010",
+          "name": "test_F13_caller_reset_prevents_stale_true_on_next_denial",
+          "root_alias": "test_r4_payload_stream_regression_F13_caller_reset_prevents_stale_true_on_next_denial",
+          "requirement_labels": [
+            "F13"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "P011",
+          "name": "test_HYI08_002_missing_or_reordered_reset_is_rejected",
+          "root_alias": "test_r4_payload_stream_regression_HYI08_002_missing_or_reordered_reset_is_rejected",
+          "requirement_labels": [],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "P012",
+          "name": "test_F10_F11_T5_local_writer_fault_denies_without_retry_or_second_clock",
+          "root_alias": "test_r4_payload_stream_regression_F10_F11_T5_local_writer_fault_denies_without_retry_or_second_clock",
+          "requirement_labels": [
+            "F10",
+            "F11",
+            "T5"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "P013",
+          "name": "test_F10_row63_admission_is_final_budgeted_row",
+          "root_alias": "test_r4_payload_stream_regression_F10_row63_admission_is_final_budgeted_row",
+          "requirement_labels": [
+            "F10"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "P014",
+          "name": "test_F11_local_writer_fault_retains_existing_primary_error",
+          "root_alias": "test_r4_payload_stream_regression_F11_local_writer_fault_retains_existing_primary_error",
+          "requirement_labels": [
+            "F11"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "P015",
+          "name": "test_F01_F08_F13_local_state_denies_before_clock_and_output",
+          "root_alias": "test_r4_payload_stream_regression_F01_F08_F13_local_state_denies_before_clock_and_output",
+          "requirement_labels": [
+            "F01",
+            "F08",
+            "F13"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "P016",
+          "name": "test_HYI08_002_extra_admission_statements_fail_closed",
+          "root_alias": "test_r4_payload_stream_regression_HYI08_002_extra_admission_statements_fail_closed",
+          "requirement_labels": [],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "P017",
+          "name": "test_HYI08_002_extra_predicate_statements_fail_closed",
+          "root_alias": "test_r4_payload_stream_regression_HYI08_002_extra_predicate_statements_fail_closed",
+          "requirement_labels": [],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "P018",
+          "name": "test_HYI08_002_unsupported_support_body_fails_closed",
+          "root_alias": "test_r4_payload_stream_regression_HYI08_002_unsupported_support_body_fails_closed",
+          "requirement_labels": [],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "P019",
+          "name": "test_HYI08_002_dispatch_before_admission_or_extra_caller_return_fails_closed",
+          "root_alias": "test_r4_payload_stream_regression_HYI08_002_dispatch_before_admission_or_extra_caller_return_fails_closed",
+          "requirement_labels": [],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "P020",
+          "name": "test_HYI08_002_unreachable_unsupported_predicate_condition_is_rejected",
+          "root_alias": "test_r4_payload_stream_regression_HYI08_002_unreachable_unsupported_predicate_condition_is_rejected",
+          "requirement_labels": [],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "P021",
+          "name": "test_HYI08_002_writer_gate_inversion_changes_fault_control",
+          "root_alias": "test_r4_payload_stream_regression_HYI08_002_writer_gate_inversion_changes_fault_control",
+          "requirement_labels": [],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "P022",
+          "name": "test_HYI08_002_unsupported_statement_or_comparison_semantics_fail_closed",
+          "root_alias": "test_r4_payload_stream_regression_HYI08_002_unsupported_statement_or_comparison_semantics_fail_closed",
+          "requirement_labels": [],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "P023",
+          "name": "test_HYI08_002_callback_state_mutation_or_reentry_fails_closed",
+          "root_alias": "test_r4_payload_stream_regression_HYI08_002_callback_state_mutation_or_reentry_fails_closed",
+          "requirement_labels": [],
+          "status": "AUTHORED_NOT_RUN"
+        }
+      ]
+    },
+    {
+      "module": "test_evidence_regression",
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/test_evidence_regression.py",
+      "definitions": [
+        {
+          "ref": "E001",
+          "name": "test_F05_F13_session_Number_safe_integer_domain",
+          "root_alias": "test_r4_evidence_regression_F05_F13_session_Number_safe_integer_domain",
+          "requirement_labels": [
+            "F05",
+            "F13"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "E002",
+          "name": "test_F07_exit_Number_safe_integer_domain_and_missing_exit",
+          "root_alias": "test_r4_evidence_regression_F07_exit_Number_safe_integer_domain_and_missing_exit",
+          "requirement_labels": [
+            "F07"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "E003",
+          "name": "test_F07_explicit_tool_error_precedes_exit_and_session_validation",
+          "root_alias": "test_r4_evidence_regression_F07_explicit_tool_error_precedes_exit_and_session_validation",
+          "requirement_labels": [
+            "F07"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "E004",
+          "name": "test_F07_explicit_safe_exit_precedes_invalid_session_and_null_error_is_not_failure",
+          "root_alias": "test_r4_evidence_regression_F07_explicit_safe_exit_precedes_invalid_session_and_null_error_is_not_failure",
+          "requirement_labels": [
+            "F07"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "E005",
+          "name": "test_F09_missing_malformed_selected_values_preserve_entry_and_deny_OBSERVED",
+          "root_alias": "test_r4_evidence_regression_F09_missing_malformed_selected_values_preserve_entry_and_deny_OBSERVED",
+          "requirement_labels": [
+            "F09"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "E006",
+          "name": "test_F09_missing_value_key_valid_values_and_nonrunning_R1_terminal",
+          "root_alias": "test_r4_evidence_regression_F09_missing_value_key_valid_values_and_nonrunning_R1_terminal",
+          "requirement_labels": [
+            "F09"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "E007",
+          "name": "test_F09_F13_visible_ERROR_survives_malformed_value_denial_and_conflict",
+          "root_alias": "test_r4_evidence_regression_F09_F13_visible_ERROR_survives_malformed_value_denial_and_conflict",
+          "requirement_labels": [
+            "F09",
+            "F13"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "E008",
+          "name": "test_F10_common64_event_cap_counts_generated_publication_and_omission",
+          "root_alias": "test_r4_evidence_regression_F10_common64_event_cap_counts_generated_publication_and_omission",
+          "requirement_labels": [
+            "F10"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "E009",
+          "name": "test_F10_F13_dropped_visible_primary_ERROR_and_entry_are_preserved_outside_event_prefix",
+          "root_alias": "test_r4_evidence_regression_F10_F13_dropped_visible_primary_ERROR_and_entry_are_preserved_outside_event_prefix",
+          "requirement_labels": [
+            "F10",
+            "F13"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "E010",
+          "name": "test_F10_F13_hidden_ERROR_is_not_imported_and_visible_overall_ERROR_is_not_downgraded",
+          "root_alias": "test_r4_evidence_regression_F10_F13_hidden_ERROR_is_not_imported_and_visible_overall_ERROR_is_not_downgraded",
+          "requirement_labels": [
+            "F10",
+            "F13"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "E011",
+          "name": "test_F10_known_prior100_plus_current1_has_separate_cumulative_and_prefix_scopes",
+          "root_alias": "test_r4_evidence_regression_F10_known_prior100_plus_current1_has_separate_cumulative_and_prefix_scopes",
+          "requirement_labels": [
+            "F10"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "E012",
+          "name": "test_F10_known_returned_domain_no_prior_omission_still_reports_one_byte",
+          "root_alias": "test_r4_evidence_regression_F10_known_returned_domain_no_prior_omission_still_reports_one_byte",
+          "requirement_labels": [
+            "F10"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "E013",
+          "name": "test_F10_unknown_source_total_and_prior_loss_remain_null_with_current_prefix_known",
+          "root_alias": "test_r4_evidence_regression_F10_unknown_source_total_and_prior_loss_remain_null_with_current_prefix_known",
+          "requirement_labels": [
+            "F10"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "E014",
+          "name": "test_F10_malformed_or_contradictory_omission_accounting_fails_closed",
+          "root_alias": "test_r4_evidence_regression_F10_malformed_or_contradictory_omission_accounting_fails_closed",
+          "requirement_labels": [
+            "F10"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "E015",
+          "name": "test_F10_escaping_UTF8_surrogate_clipping_counts_source_bytes_and_final_JSON",
+          "root_alias": "test_r4_evidence_regression_F10_escaping_UTF8_surrogate_clipping_counts_source_bytes_and_final_JSON",
+          "requirement_labels": [
+            "F10"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "E016",
+          "name": "test_F10_explicit_surrogate_pair_not_split_and_invalid_UTF8_bytes_reversible",
+          "root_alias": "test_r4_evidence_regression_F10_explicit_surrogate_pair_not_split_and_invalid_UTF8_bytes_reversible",
+          "requirement_labels": [
+            "F10"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "E017",
+          "name": "test_F10_summary_budget_and_metadata_errors_fail_closed_without_sidefiles",
+          "root_alias": "test_r4_evidence_regression_F10_summary_budget_and_metadata_errors_fail_closed_without_sidefiles",
+          "requirement_labels": [
+            "F10"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        }
+      ]
+    },
+    {
+      "module": "test_agent_source_regression",
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/test_agent_source_regression.py",
+      "definitions": [
+        {
+          "ref": "A001",
+          "name": "test_F01_agent_lane_reference_is_exact_not_current_source_authority",
+          "root_alias": "test_r4_agent_source_regression_F01_agent_lane_reference_is_exact_not_current_source_authority",
+          "requirement_labels": [
+            "F01"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "A002",
+          "name": "test_F01_agent_lane_parent_payload_pin_only_change_is_supported_and_gated",
+          "root_alias": "test_r4_agent_source_regression_F01_agent_lane_parent_payload_pin_only_change_is_supported_and_gated",
+          "requirement_labels": [
+            "F01"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "A003",
+          "name": "test_F01_agent_lane_pin_declaration_must_be_valid64hex",
+          "root_alias": "test_r4_agent_source_regression_F01_agent_lane_pin_declaration_must_be_valid64hex",
+          "requirement_labels": [
+            "F01"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "A004",
+          "name": "test_F01_agent_lane_uppercase_payload_pin_preserves_exact_payload_guard",
+          "root_alias": "test_r4_agent_source_regression_F01_agent_lane_uppercase_payload_pin_preserves_exact_payload_guard",
+          "requirement_labels": [
+            "F01"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "A005",
+          "name": "test_F01_agent_lane_admission_rejects_before_attempt_reservation",
+          "root_alias": "test_r4_agent_source_regression_F01_agent_lane_admission_rejects_before_attempt_reservation",
+          "requirement_labels": [
+            "F01"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "A006",
+          "name": "test_T1_agent_lane_missing_route_or_existing_reservation_denies",
+          "root_alias": "test_r4_agent_source_regression_T1_agent_lane_missing_route_or_existing_reservation_denies",
+          "requirement_labels": [
+            "T1"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "A007",
+          "name": "test_F03_agent_lane_actual_timer_branch_mutation_changes_call_trace",
+          "root_alias": "test_r4_agent_source_regression_F03_agent_lane_actual_timer_branch_mutation_changes_call_trace",
+          "requirement_labels": [
+            "F03"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "A008",
+          "name": "test_F13_agent_lane_guard_deletion_differs_at_false_continuation_state",
+          "root_alias": "test_r4_agent_source_regression_F13_agent_lane_guard_deletion_differs_at_false_continuation_state",
+          "requirement_labels": [
+            "F13"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "A009",
+          "name": "test_HYI08_002_agent_lane_unknown_control_mutations_fail_closed",
+          "root_alias": "test_r4_agent_source_regression_HYI08_002_agent_lane_unknown_control_mutations_fail_closed",
+          "requirement_labels": [],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "A010",
+          "name": "test_HYI08_002_agent_lane_reordering_reservation_not_just_anchor_presence_is_rejected",
+          "root_alias": "test_r4_agent_source_regression_HYI08_002_agent_lane_reordering_reservation_not_just_anchor_presence_is_rejected",
+          "requirement_labels": [],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "A011",
+          "name": "test_F02_T5_agent_lane_explicit_exit_precedes_owned_session_even_late",
+          "root_alias": "test_r4_agent_source_regression_F02_T5_agent_lane_explicit_exit_precedes_owned_session_even_late",
+          "requirement_labels": [
+            "F02",
+            "T5"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "A012",
+          "name": "test_F07_agent_lane_invalid_explicit_exit_is_error_before_any_input",
+          "root_alias": "test_r4_agent_source_regression_F07_agent_lane_invalid_explicit_exit_is_error_before_any_input",
+          "requirement_labels": [
+            "F07"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "A013",
+          "name": "test_F05_agent_lane_no_owned_safe_positive_initial_session_means_no_input",
+          "root_alias": "test_r4_agent_source_regression_F05_agent_lane_no_owned_safe_positive_initial_session_means_no_input",
+          "requirement_labels": [
+            "F05"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "A014",
+          "name": "test_F13_agent_lane_only_owned_initial_session_used_reservation_before_dispatch",
+          "root_alias": "test_r4_agent_source_regression_F13_agent_lane_only_owned_initial_session_used_reservation_before_dispatch",
+          "requirement_labels": [
+            "F13"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "A015",
+          "name": "test_F07_agent_lane_initial_tool_errors_have_precedence_and_no_successors",
+          "root_alias": "test_r4_agent_source_regression_F07_agent_lane_initial_tool_errors_have_precedence_and_no_successors",
+          "requirement_labels": [
+            "F07"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "A016",
+          "name": "test_F07_agent_lane_error_response_beats_exit_zero_session_and_apparent_rows",
+          "root_alias": "test_r4_agent_source_regression_F07_agent_lane_error_response_beats_exit_zero_session_and_apparent_rows",
+          "requirement_labels": [
+            "F07"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "A017",
+          "name": "test_F07_agent_lane_input_error_response_consumes_reservation_without_capture",
+          "root_alias": "test_r4_agent_source_regression_F07_agent_lane_input_error_response_consumes_reservation_without_capture",
+          "requirement_labels": [
+            "F07"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "A018",
+          "name": "test_F06_F07_agent_lane_rejected_promises_are_consumed_and_lifetime_awaited",
+          "root_alias": "test_r4_agent_source_regression_F06_F07_agent_lane_rejected_promises_are_consumed_and_lifetime_awaited",
+          "requirement_labels": [
+            "F06",
+            "F07"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "A019",
+          "name": "test_F13_agent_lane_disarm_throw_still_settles_gate_without_claiming_timer_clear",
+          "root_alias": "test_r4_agent_source_regression_F13_agent_lane_disarm_throw_still_settles_gate_without_claiming_timer_clear",
+          "requirement_labels": [
+            "F13"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "A020",
+          "name": "test_F06_F07_agent_lane_input_exit_response_preserves_transport_and_error",
+          "root_alias": "test_r4_agent_source_regression_F06_F07_agent_lane_input_exit_response_preserves_transport_and_error",
+          "requirement_labels": [
+            "F06",
+            "F07"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "A021",
+          "name": "test_F03_F11_agent_lane_early_overflow_uses_same_reservation_and_awaits_input",
+          "root_alias": "test_r4_agent_source_regression_F03_F11_agent_lane_early_overflow_uses_same_reservation_and_awaits_input",
+          "requirement_labels": [
+            "F03",
+            "F11"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "A022",
+          "name": "test_F11_agent_lane_payload_error_suppresses_overflow_input_and_preserves_primary",
+          "root_alias": "test_r4_agent_source_regression_F11_agent_lane_payload_error_suppresses_overflow_input_and_preserves_primary",
+          "requirement_labels": [
+            "F11"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "A023",
+          "name": "test_F09_agent_lane_complete_selected_records_project_without_readiness_claim",
+          "root_alias": "test_r4_agent_source_regression_F09_agent_lane_complete_selected_records_project_without_readiness_claim",
+          "requirement_labels": [
+            "F09"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "A024",
+          "name": "test_F09_agent_lane_missing_selected_row_preserves_entry_but_downgrades_outcome",
+          "root_alias": "test_r4_agent_source_regression_F09_agent_lane_missing_selected_row_preserves_entry_but_downgrades_outcome",
+          "requirement_labels": [
+            "F09"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "A025",
+          "name": "test_F09_agent_lane_inconsistent_selected_values_cannot_support_observed_terminal",
+          "root_alias": "test_r4_agent_source_regression_F09_agent_lane_inconsistent_selected_values_cannot_support_observed_terminal",
+          "requirement_labels": [
+            "F09"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "A026",
+          "name": "test_F09_agent_lane_missing_bound_or_terminal_rows_fail_evidence_projection",
+          "root_alias": "test_r4_agent_source_regression_F09_agent_lane_missing_bound_or_terminal_rows_fail_evidence_projection",
+          "requirement_labels": [
+            "F09"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "A027",
+          "name": "test_F13_agent_lane_admission_intent_and_exit_do_not_supply_actual_entry",
+          "root_alias": "test_r4_agent_source_regression_F13_agent_lane_admission_intent_and_exit_do_not_supply_actual_entry",
+          "requirement_labels": [
+            "F13"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "A028",
+          "name": "test_T5_F11_agent_lane_local_writer_omission_does_not_invent_hidden_no_start",
+          "root_alias": "test_r4_agent_source_regression_T5_F11_agent_lane_local_writer_omission_does_not_invent_hidden_no_start",
+          "requirement_labels": [
+            "T5",
+            "F11"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "A029",
+          "name": "test_T4_agent_lane_not_run_requires_returned_denial_fields",
+          "root_alias": "test_r4_agent_source_regression_T4_agent_lane_not_run_requires_returned_denial_fields",
+          "requirement_labels": [
+            "T4"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "A030",
+          "name": "test_F11_agent_lane_visible_primary_error_survives_missing_rows_and_event_loss",
+          "root_alias": "test_r4_agent_source_regression_F11_agent_lane_visible_primary_error_survives_missing_rows_and_event_loss",
+          "requirement_labels": [
+            "F11"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "A031",
+          "name": "test_F09_F10_agent_lane_invalid_selected_scalar_remains_unknown",
+          "root_alias": "test_r4_agent_source_regression_F09_F10_agent_lane_invalid_selected_scalar_remains_unknown",
+          "requirement_labels": [
+            "F09",
+            "F10"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "A032",
+          "name": "test_F10_agent_lane_duplicate_and_row65_do_not_restore_evidence_complete",
+          "root_alias": "test_r4_agent_source_regression_F10_agent_lane_duplicate_and_row65_do_not_restore_evidence_complete",
+          "requirement_labels": [
+            "F10"
+          ],
+          "status": "AUTHORED_NOT_RUN"
+        },
+        {
+          "ref": "A033",
+          "name": "test_agent_lane_unsupported_scenario_values_fail_closed",
+          "root_alias": "test_r4_agent_source_regression_agent_lane_unsupported_scenario_values_fail_closed",
+          "requirement_labels": [],
+          "status": "AUTHORED_NOT_RUN"
+        }
+      ]
+    }
+  ],
+  "inventory_accounting": {
+    "main_top_level_definitions": 64,
+    "new_top_level_definitions": 73,
+    "new_module_definitions": {
+      "test_payload_stream_regression": 23,
+      "test_evidence_regression": 17,
+      "test_agent_source_regression": 33
+    },
+    "method": "Literal source definition names only; not imports, collection, parametrized case count, executed count or PASS."
+  },
+  "adapter_domains": {
+    "PS": "SavedAdmission consumes complete supported bodies and models admission-to-dispatch intent/output only with injected state/clock/writer. Selected query body validated as opaque fixed text. No native entry, live PS success-stream semantics, parser/runtime/partial-output qualification.",
+    "JS": "Finite whole-source grammar accepts reviewed original, timerReady guard inversion, deletion or unconditional branch, plus a valid64hex payload pin. Other whole-program differences reject. Bounded ASCII plain values/outputs, integer scheduler offsets only; no Unicode, fractional metadata, getters, custom promise/microtask/ANSI semantics.",
+    "evidence": "Pure Python projection/serialization of returned visible evidence with selected-schema and loss-accounting checks; not JS runtime/native routing certification.",
+    "legacy_anchors": "Retained main-source literal/order diagnostics are not operative-behavior proof and do not independently close HYI08-002."
+  },
+  "command_binding": {
+    "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/invocation-r4.json",
+    "candidate_id": "PREP-HYPERV-READINESS-001/03/r4-01",
+    "status": "PROSPECTIVE_DATA_NOT_RUN"
+  },
+  "evidence_binding": {
+    "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/fake-results-r4.json",
+    "candidate_id": "PREP-HYPERV-READINESS-001/03/r4-01",
+    "status": "NOT_RUN_NO_NEW_RECEIPT"
+  },
+  "requirement_mapping_scope": "All F01-F13/T1-T5 test refs indicate named intended coverage only; they are not behavioral evidence. Independent source-coupled verification and closure are required for every requirement."
+}

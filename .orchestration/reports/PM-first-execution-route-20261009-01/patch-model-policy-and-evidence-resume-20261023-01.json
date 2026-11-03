@@ -1,0 +1,44 @@
+{
+  "operations": [
+    {
+      "expected": null,
+      "keys": [
+        "temporary_model_policy_20261023"
+      ],
+      "value": {
+        "expires_kst": "2026-10-24T01:00:00+09:00",
+        "PM_direct_read": true,
+        "human_message": "01a1691e-5c8b-7ef0-b393-7950ee51092e",
+        "other_work": "Existing difficulty policy",
+        "design": "gpt-6-astra/high",
+        "actual": "unverified",
+        "AGENTS_before_sha256": "e06f3d00ec511ab8952fe11a8056b1aed89eebae594734feb84610eeab69e4d3",
+        "implementation": "gpt-6.1-sol/xhigh",
+        "no_restart": true,
+        "expires_utc": "2026-10-23T16:00:00Z"
+      }
+    },
+    {
+      "expected": null,
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_health_preparation",
+        "exact_runtime_one_20261023",
+        "evidence_resume_20261023"
+      ],
+      "value": {
+        "turn": "01a1691e-c045-7522-8f9e-a260d8d22834",
+        "delivered": true,
+        "actual_model": "unverified",
+        "receipt_unchanged": true,
+        "requested_reasoning": "high",
+        "grant_consumed": true,
+        "thread": "01a06f50-21ad-7d41-9c55-676bf7d3d4fd",
+        "scope": "Evidence finalization only; NO execution",
+        "actual_start_confirmed": true,
+        "requested_model": "gpt-6.1-sol"
+      }
+    }
+  ]
+}

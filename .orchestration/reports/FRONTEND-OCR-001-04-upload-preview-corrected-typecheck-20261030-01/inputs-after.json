@@ -1,0 +1,12 @@
+[
+  {
+    "path": "frontend/components/screenshots.tsx",
+    "bytes": 31601,
+    "sha256": "852687d077235444b61d00d7596eee2026b83fc701484907a43e700c71462684"
+  },
+  {
+    "path": "frontend/tests/upload-preview.test.tsx",
+    "bytes": 6951,
+    "sha256": "3b695d89ac478f7047bd0eb2605627704cf136c9c87b6fe142f94eebd8d15be4"
+  }
+]

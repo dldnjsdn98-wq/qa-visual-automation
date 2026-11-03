@@ -1,0 +1,13 @@
+# Handoff
+- Task / owner: BACKEND-OCR-001 /03; revision prototype-container-identity-20261009-01; difficulty 중, requested gpt-6.1-sol/medium, actual unverified.
+- Status / activation evidence: READY_FOR_REVIEW preparation only. PM preparation activation3910/979b23f462373ef7774a3b16b3cfd10e35741e60b464134aa67f85890504ed33; direct human yes confirmed by PM; live execution NOT authorized.
+- Changed files: own container-identity.ps1, matching own report and this handoff only.
+- Packet: C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-prototype-container-identity-20261009-01/container-identity.ps1 =5000 bytes / SHA256 e38950df36530258eaec0c7cac07eed160a1d2374eced12fcc4e0b2b905e447c.
+- Report: C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-prototype-container-identity-20261009-01.md.
+- Contract changes: none. One future fixed local named-pipe inspect of qa-visual-automation-postgres-1; format only Name/Compose workingdir/5432tcp bindings. No full inspect/env/secret output; context overrides STOP before launch, no context query. Metadata match is not listener/DB/ownership proof.
+- Branch / commit: null/null.
+- Commands and PASS / FAIL / NOT_RUN: b4346d/exit0 one final static Parser.ParseFile engine7.6.5 errors0 plus one extracted pure reducer synthetic cycle10/10 PASS (correct, name/path/port mismatch, nonloopback, missinglabel/port, extrabinding, malformed, deniedCLI simulation). Packet main/provider/Process.Start not invoked. PS5.1/native/Docker/context/provider/host/network/DB/SQL NOT_RUN, target invocations0. Named readback/hash matched initial creation; final named readback pinned on submission. rg wildcard syntax error123 recorded, not permission denial.
+- Acceptance IDs and evidence: preparation submitted; no runtime ACCEPTED/PASS. Existing source/DBpacket and Phase1/2 ACCEPTED preserved; Phase3 IN_PROGRESS/fullQ0 NO_GO/product12AC NOT_RUN. User-reported prior DB script1/STOP_NO_QUERY5/DBquery0, ownershipUNKNOWN and additionalDBactivationfalse preserved.
+- Blockers / risks: review and PM concrete live scope pending. No hard total timeout/memorycap/automatic childtermination. Failure, denial, missing/mismatch/malformed or uncertain residual means STOP; one proposed live invocation, no retry/alternative runtime.
+- Review requested / result: PM intake then existing08 independent narrow packet review; pending, not dispatched early.
+- Next owner / next action: PM →08 →PM live-scope presentation; no automatic query activation. No shared4/product/config/old artifacts writes, install/start/accounts/ACL/create/delete/CommitPush. No deletion needed; root/Recycle Bin policy preserved.

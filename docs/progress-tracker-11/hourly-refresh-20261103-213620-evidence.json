@@ -1,0 +1,71 @@
+{
+  "cutoffAt": "2026-11-03T12:36:51.764Z",
+  "savedBoardUpdatedAt": "2026-11-02T23:59:53.2966768+09:00",
+  "before": [
+    {
+      "path": "docs/progress-tracker-11/tracker-input.json",
+      "bytes": 51398,
+      "sha256": "3f0dddf991863b74f06bc9151379d6ab83c145722258fa940342cecbc66138a2",
+      "stored": "docs/progress-tracker-11/history/hourly-refresh-20261103-213620/tracker-input.json"
+    },
+    {
+      "path": "docs/progress-tracker-11/tracker-template.html",
+      "bytes": 78056,
+      "sha256": "07e70187aa4bf1900fa54b495f3a0cf95198b86fe8e8088e35a1e8fabe1a28f8",
+      "stored": "docs/progress-tracker-11/history/hourly-refresh-20261103-213620/tracker-template.html"
+    },
+    {
+      "path": "docs/progress-tracker-11/tracker-state.json",
+      "bytes": 51684,
+      "sha256": "c3d9c6de5cd875353cafc7d720412903781e6ae72c33b3a2bd3f7164e9caff5a",
+      "stored": "docs/progress-tracker-11/history/hourly-refresh-20261103-213620/tracker-state.json"
+    },
+    {
+      "path": "docs/progress-tracker-11/index.html",
+      "bytes": 121220,
+      "sha256": "628144a03899aa56066ddeb4fcb853a8cc071ab655de1eda9953b0fe105881aa",
+      "stored": "docs/progress-tracker-11/history/hourly-refresh-20261103-213620/index.html"
+    }
+  ],
+  "sources": [
+    {
+      "path": ".orchestration/EXECUTION_BOARD.json",
+      "bytes": 194550,
+      "sha256": "19b22db4f804d44e6f6c0305b6477826bde25dd0718c9000936c086604df18c9",
+      "stored": "docs/progress-tracker-11/history/hourly-refresh-20261103-213620/EXECUTION_BOARD.json"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 43462,
+      "sha256": "5afc4b237e5b57b0736bf7559db8dab0397e97db38099935cf8cfd78f13bd749",
+      "stored": "docs/progress-tracker-11/history/hourly-refresh-20261103-213620/AGENTS.md"
+    }
+  ],
+  "baselinePublication": 29,
+  "scope": "01/03/08/11 currentTask/blocker/verifiedAt/sources and SNAPSHOT only;events/06/10/denominators preserved;one refresh no catchup",
+  "observation": {
+    "thread": "01a0d49d-f040-7e93-954c-25fcebdae0a8",
+    "message": "msg_03ece60d181c59b4016ae9d54ca7948191a776f33330d6f0f0",
+    "text": "설치 완료 보고 대기 유지;새 완료 증거 없음;재시작·컴파일·중복 지시 없음"
+  },
+  "draft": [
+    {
+      "path": "docs/progress-tracker-11/tracker-input.json",
+      "bytes": 51323,
+      "sha256": "93d9d8b9c6173424bd1ec32f3056ea26dafa93acbd9f90692209fa4bc8de43df"
+    },
+    {
+      "path": "docs/progress-tracker-11/tracker-template.html",
+      "bytes": 78046,
+      "sha256": "8f5f48bb3a6156fae34018ef6d2a3cbd918ea46f45f863be2bf8c4a567e76b52"
+    }
+  ],
+  "validation": "validateInput/baselineBinding PASS;tests/browser/publication NOT_RUN",
+  "pendingApprovals": 0,
+  "preserved": {
+    "phase3": "BLOCKED",
+    "E7": "UNKNOWN",
+    "actual02": "NOT_AUTHORIZED",
+    "historical_grants": "UNCHANGED"
+  }
+}

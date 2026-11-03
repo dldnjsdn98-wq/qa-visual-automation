@@ -1,0 +1,243 @@
+{
+  "schema_version": 1,
+  "kind": "ACTUAL_FIXED_INITIAL_RESULT_FAILED_STOP",
+  "task": "BACKEND-OCR-001",
+  "owner": "03",
+  "requested_model": "gpt-6.1-sol/high",
+  "actual_model": "unverified",
+  "activation_id": "PM-CRYPTO-INITIAL-20261031-01",
+  "caller_correlation_tag": "PM03-CRYPTO-INITIAL-20261031-01",
+  "approval_file": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\PM-fixed-crypto-initial-activation-20261031-01.json",
+  "approval_sha256": "a34178192d3629e9480fc66d8dc2be93183976941525d4551506e530118d0398",
+  "manifest_sha256": "f9b894276da1e50eef6e0c6e0dd708344dfc1b1a61aafb7051373cdb9a5b856d",
+  "review_path": "C:/Dev/qa-visual-automation/.orchestration/handoffs/REVIEW-03-fixed-crypto-execution-20261031-01.md",
+  "review_sha256": "1b2dfefda0b44414e91f410c970878a30e56f868d924de0e2f9064eb5f73483e",
+  "tool": {
+    "session_id": 84176,
+    "launch_chunk": "6d045e",
+    "terminal_chunk": "c9ca68",
+    "wrapper_exit_code": 1,
+    "wrapper_pid": 23204,
+    "actual_session_terminal_confirmed": true,
+    "unknown_owned_session": false
+  },
+  "exact_launch": {
+    "executable": "C:/Users/dldnj/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/powershell/pwsh.exe",
+    "cwd": "C:/Dev/qa-visual-automation",
+    "argv": [
+      "-NoLogo",
+      "-NoProfile",
+      "-NonInteractive",
+      "-File",
+      "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01/run-fixed-crypto-test.ps1",
+      "-Mode",
+      "Initial",
+      "-ManifestSha256",
+      "f9b894276da1e50eef6e0c6e0dd708344dfc1b1a61aafb7051373cdb9a5b856d",
+      "-ActivationId",
+      "PM-CRYPTO-INITIAL-20261031-01",
+      "-ReviewEvidencePath",
+      "C:/Dev/qa-visual-automation/.orchestration/handoffs/REVIEW-03-fixed-crypto-execution-20261031-01.md",
+      "-ReviewSha256",
+      "1b2dfefda0b44414e91f410c970878a30e56f868d924de0e2f9064eb5f73483e",
+      "-CallerCorrelationTag",
+      "PM03-CRYPTO-INITIAL-20261031-01"
+    ]
+  },
+  "started_utc": "2026-10-31T13:34:53.6147492+09:00",
+  "completed_utc": "2026-10-31T13:35:53.0334277+09:00",
+  "completed_kst": "2026-10-31T13:35:53.0000000+09:00",
+  "stages": [
+    {
+      "stage": "interpreter-1",
+      "exit_code": 0,
+      "child_pid": 60572,
+      "completed_at": "2026-10-31T13:35:20.1606033+09:00",
+      "terminal_path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01\\run-evidence\\interpreter-1\\terminal.json",
+      "terminal_sha256": "b0eb3f0c7d5a4bf32195847617cae69f3c04a6fb9a3800f6036d7473bef9b51e",
+      "stdout": {
+        "path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01\\run-evidence\\interpreter-1\\stdout.bin",
+        "length": 209,
+        "sha256": "a183d822ba3b7f49959c45cec3552a5d765b97cb7fe11924a2af152707cd2aa9"
+      },
+      "stderr": {
+        "path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01\\run-evidence\\interpreter-1\\stderr.bin",
+        "length": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "stage": "download-1",
+      "exit_code": 0,
+      "child_pid": 61652,
+      "completed_at": "2026-10-31T13:35:23.7693071+09:00",
+      "terminal_path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01\\run-evidence\\download-1\\terminal.json",
+      "terminal_sha256": "73468b91cb90f26c64d82327876b46b540fcc765cddb39b7c12d263c8a50963b",
+      "stdout": {
+        "path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01\\run-evidence\\download-1\\stdout.bin",
+        "length": 2926,
+        "sha256": "ca1e7a467f2823b3d81f4e1303bbe7735b0b5b07f645c6ffacd37c212f7cf6e0"
+      },
+      "stderr": {
+        "path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01\\run-evidence\\download-1\\stderr.bin",
+        "length": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "stage": "wheel-audit-1",
+      "exit_code": 0,
+      "child_pid": 57920,
+      "completed_at": "2026-10-31T13:35:24.7274426+09:00",
+      "terminal_path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01\\run-evidence\\wheel-audit-1\\terminal.json",
+      "terminal_sha256": "1a90e42e09183c40379ba7de0710b9ee1053361bdd11ee1d72005e189ba16068",
+      "stdout": {
+        "path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01\\run-evidence\\wheel-audit-1\\stdout.bin",
+        "length": 29,
+        "sha256": "1139238a9e7e96ff53472e94711d5044d4b2c9d70a9037b36cb157710cccdbbe"
+      },
+      "stderr": {
+        "path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01\\run-evidence\\wheel-audit-1\\stderr.bin",
+        "length": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "stage": "offline-install-1",
+      "exit_code": 0,
+      "child_pid": 55856,
+      "completed_at": "2026-10-31T13:35:26.9041806+09:00",
+      "terminal_path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01\\run-evidence\\offline-install-1\\terminal.json",
+      "terminal_sha256": "ed1921fbe6ca237be50aef27a28499364997a76a602ceff592c700ded194d8e4",
+      "stdout": {
+        "path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01\\run-evidence\\offline-install-1\\stdout.bin",
+        "length": 2484,
+        "sha256": "8a1763833270afb33c33edd194d0526323bfa35372748f6424d525b55cf5932f"
+      },
+      "stderr": {
+        "path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01\\run-evidence\\offline-install-1\\stderr.bin",
+        "length": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "stage": "overlay-metadata-1",
+      "exit_code": 0,
+      "child_pid": 26028,
+      "completed_at": "2026-10-31T13:35:38.8694911+09:00",
+      "terminal_path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01\\run-evidence\\overlay-metadata-1\\terminal.json",
+      "terminal_sha256": "2f54edaab6d89f8c3144659b760d8e586ccdac36bfcb585f7133a19b3e3c4167",
+      "stdout": {
+        "path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01\\run-evidence\\overlay-metadata-1\\stdout.bin",
+        "length": 63,
+        "sha256": "5bd577656d7691bbbcc0269884dde2ea10301aeb5e42008dc3f0552610fa031e"
+      },
+      "stderr": {
+        "path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01\\run-evidence\\overlay-metadata-1\\stderr.bin",
+        "length": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "stage": "pytest-1",
+      "exit_code": 1,
+      "child_pid": 40240,
+      "completed_at": "2026-10-31T13:35:53.0078608+09:00",
+      "terminal_path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01\\run-evidence\\pytest-1\\terminal.json",
+      "terminal_sha256": "78353b43c68bed3e4bc0416f271bccbb40b1aa31adf628da999217e6b7c3009c",
+      "stdout": {
+        "path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01\\run-evidence\\pytest-1\\stdout.bin",
+        "length": 2404,
+        "sha256": "84431201fc9967803cf5a0acb54772bc2ddcf9e2ab5056cced7b4e29fcbf4a3a"
+      },
+      "stderr": {
+        "path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01\\run-evidence\\pytest-1\\stderr.bin",
+        "length": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  ],
+  "pytest": {
+    "passed": 66,
+    "failed": 1,
+    "skipped": 0,
+    "reported_duration_seconds": 0.49,
+    "exit_code": 1,
+    "attempt": 1,
+    "second_authorized": false,
+    "exact_executable": "C:\\Dev\\qa-visual-automation\\.venv\\Scripts\\python.exe",
+    "exact_argv": [
+      "-B",
+      "-m",
+      "pytest",
+      "-q",
+      "-p",
+      "no:cacheprovider",
+      "--noconftest",
+      "tests/backend/test_desktop_bootstrap_entry.py",
+      "--tb=short"
+    ],
+    "cwd": "C:\\Dev\\qa-visual-automation",
+    "environment_overrides": {
+      "PYTHONNOUSERSITE": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "PYTHONPYCACHEPREFIX": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01\\unused-pycache",
+      "PYTEST_DISABLE_PLUGIN_AUTOLOAD": "1",
+      "PYTEST_ADDOPTS": "",
+      "PYTEST_PLUGINS": "",
+      "PYTHONHOME": null,
+      "PYTHONOPTIMIZE": null,
+      "PYTHONINSPECT": null,
+      "PYTHONPATH": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01\\crypto-target;C:\\Dev\\qa-visual-automation",
+      "TMP": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01\\pip-tmp",
+      "TEMP": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01\\pip-tmp"
+    },
+    "intent_path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01\\run-evidence\\pytest-1\\intent.json",
+    "intent_sha256": "970f20ce46376619b60c7ef2fb2b143edd8070b9ab25848fca2f7bb42e5a52da",
+    "failed_test": "test_same_real_verifier_accepts_valid_signed_fixture_and_rejects_tamper"
+  },
+  "first_failure": {
+    "error": "TypeError: function() argument 'code' must be code, not str",
+    "observed_path": "test line506 -> _load_tuf -> urllib3 -> http.client -> ssl.py943 class SSLSocket(socket)",
+    "cause": "Autouse no-real-effects fixture replaces socket.socket with forbidden function at test line41. Lazy TUF/urllib3 import reaches stdlib ssl after that replacement, so SSLSocket tries to subclass a function.",
+    "classification": "TEST_FIXTURE_IMPORT_INTERACTION",
+    "limits": "This failure occurs before signed-current acceptance assertions; actual fixture verification acceptance is NOT established. No repair, retry, or extra test performed."
+  },
+  "overall": {
+    "status": "FAILED_STOP",
+    "terminal_path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01\\run-evidence\\activation-first-terminal.json",
+    "terminal_sha256": "05bec9208281b594358facda5ece411a1e6c80796bf088dfbbc78660dfa223bd",
+    "target_snapshot_sha256": "4869b2a558a1c7f2990e679a20e86562d00144714c44046dc81498667eae0b3d",
+    "audit_sha256": "b6fd2ab622077db05bc19a4d6cedd729896db218c60897d63ed9472189cab22e"
+  },
+  "preservation": {
+    "final_artifacts_checked": 10,
+    "source_extra_pins_checked": 21,
+    "drift": [],
+    "unused_pycache_present": false,
+    "second_activation_present": false,
+    "second_pytest_present": false,
+    "environment": "Child-only recorded overrides; wrapper finally disposes/restores; previous environment values not logged",
+    "partial_payload_and_evidence": "PRESERVED_NO_CLEANUP"
+  },
+  "actual_operations": {
+    "initial_wrapper": 1,
+    "interpreter_guard": 1,
+    "download": 1,
+    "wheel_audit": 1,
+    "offline_new_target_install": 1,
+    "metadata_preflight": 1,
+    "pytest": 1,
+    "HTTP_request_count": "UNKNOWN; pip download network occurred, no product HTTP test",
+    "retry": 0,
+    "repair": 0,
+    "native_product": 0,
+    "build": 0,
+    "DB": 0,
+    "ACL": 0,
+    "delete": 0
+  },
+  "next": "STOPPED. PM result intake/required independent review; no SecondPytest authorization, no source/input changes.",
+  "product_readiness": "HOLD",
+  "phase3": "BLOCKED"
+}

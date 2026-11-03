@@ -1,0 +1,154 @@
+[
+  {
+    "path": ".orchestration/PROJECT_STATE.yaml",
+    "status": "IMPLEMENTATION_IN_PROGRESS",
+    "live_authorized": false,
+    "implementation": {
+      "task": "OCR-001",
+      "owner": "05",
+      "status": "IN_PROGRESS",
+      "handoff": ".orchestration/handoffs/PM-probe-adapter-implementation-20261012-01.md",
+      "claims": [
+        "worker/ocr/preparation_probe_adapter.py",
+        "tests/ocr/test_preparation_probe_adapter.py"
+      ],
+      "dependency": "PM adopted independently accepted pinned adapter contract",
+      "goal": "Separate default-disabled fake adapter with exact receipt and provenance",
+      "completion": "Pinned source/tests and ownpair READY_FOR_REVIEW then independent08 review",
+      "verification": "New isolated fake purpose necessary1/max2; contract22 cases plus boundary variants",
+      "difficulty": "high",
+      "reason": "Session/freshness/termination and synthetic evidence isolation",
+      "requested_model": "gpt-6.1-sol",
+      "requested_reasoning": "high",
+      "actual_model": "unverified",
+      "delivery": "SEND_SUCCEEDED",
+      "execution": "ACTIVE_TURN_OBSERVED",
+      "turn": "01a13055-e96c-7d42-8f9d-81b0eabfb1b1",
+      "start_receipt": {
+        "path": ".orchestration/reports/PM-first-execution-route-20261009-01/prototype-adapter-implementation-start-20261012-01-receipt.json",
+        "bytes": 484,
+        "sha256": "2a2054ff1163631bdbe46ede1bc90d9ab9b17aa91e44d0172bc34bd6201b1e19"
+      }
+    },
+    "review_status": "CONTRACT_ACCEPTED_SOURCE_FAKE_ONLY",
+    "contract_adoption": {
+      "path": ".orchestration/reports/PM-first-execution-route-20261009-01/prototype-adapter-adoption-activation-20261012-01-receipt.json",
+      "bytes": 937,
+      "sha256": "4effefd8779604d5a8c178d3658017cc3564e1faad4beff8ad57c2910556326b"
+    }
+  },
+  {
+    "path": ".orchestration/TASKS.yaml",
+    "status": "IMPLEMENTATION_IN_PROGRESS",
+    "live_authorized": false,
+    "implementation": {
+      "task": "OCR-001",
+      "owner": "05",
+      "status": "IN_PROGRESS",
+      "handoff": ".orchestration/handoffs/PM-probe-adapter-implementation-20261012-01.md",
+      "claims": [
+        "worker/ocr/preparation_probe_adapter.py",
+        "tests/ocr/test_preparation_probe_adapter.py"
+      ],
+      "dependency": "PM adopted independently accepted pinned adapter contract",
+      "goal": "Separate default-disabled fake adapter with exact receipt and provenance",
+      "completion": "Pinned source/tests and ownpair READY_FOR_REVIEW then independent08 review",
+      "verification": "New isolated fake purpose necessary1/max2; contract22 cases plus boundary variants",
+      "difficulty": "high",
+      "reason": "Session/freshness/termination and synthetic evidence isolation",
+      "requested_model": "gpt-6.1-sol",
+      "requested_reasoning": "high",
+      "actual_model": "unverified",
+      "delivery": "SEND_SUCCEEDED",
+      "execution": "ACTIVE_TURN_OBSERVED",
+      "turn": "01a13055-e96c-7d42-8f9d-81b0eabfb1b1",
+      "start_receipt": {
+        "path": ".orchestration/reports/PM-first-execution-route-20261009-01/prototype-adapter-implementation-start-20261012-01-receipt.json",
+        "bytes": 484,
+        "sha256": "2a2054ff1163631bdbe46ede1bc90d9ab9b17aa91e44d0172bc34bd6201b1e19"
+      }
+    },
+    "review_status": "CONTRACT_ACCEPTED_SOURCE_FAKE_ONLY",
+    "contract_adoption": {
+      "path": ".orchestration/reports/PM-first-execution-route-20261009-01/prototype-adapter-adoption-activation-20261012-01-receipt.json",
+      "bytes": 937,
+      "sha256": "4effefd8779604d5a8c178d3658017cc3564e1faad4beff8ad57c2910556326b"
+    }
+  },
+  {
+    "path": ".orchestration/ACCEPTANCE.yaml",
+    "status": "IMPLEMENTATION_IN_PROGRESS",
+    "live_authorized": false,
+    "implementation": {
+      "task": "OCR-001",
+      "owner": "05",
+      "status": "IN_PROGRESS",
+      "handoff": ".orchestration/handoffs/PM-probe-adapter-implementation-20261012-01.md",
+      "claims": [
+        "worker/ocr/preparation_probe_adapter.py",
+        "tests/ocr/test_preparation_probe_adapter.py"
+      ],
+      "dependency": "PM adopted independently accepted pinned adapter contract",
+      "goal": "Separate default-disabled fake adapter with exact receipt and provenance",
+      "completion": "Pinned source/tests and ownpair READY_FOR_REVIEW then independent08 review",
+      "verification": "New isolated fake purpose necessary1/max2; contract22 cases plus boundary variants",
+      "difficulty": "high",
+      "reason": "Session/freshness/termination and synthetic evidence isolation",
+      "requested_model": "gpt-6.1-sol",
+      "requested_reasoning": "high",
+      "actual_model": "unverified",
+      "delivery": "SEND_SUCCEEDED",
+      "execution": "ACTIVE_TURN_OBSERVED",
+      "turn": "01a13055-e96c-7d42-8f9d-81b0eabfb1b1",
+      "start_receipt": {
+        "path": ".orchestration/reports/PM-first-execution-route-20261009-01/prototype-adapter-implementation-start-20261012-01-receipt.json",
+        "bytes": 484,
+        "sha256": "2a2054ff1163631bdbe46ede1bc90d9ab9b17aa91e44d0172bc34bd6201b1e19"
+      }
+    },
+    "review_status": "CONTRACT_ACCEPTED_SOURCE_FAKE_ONLY",
+    "contract_adoption": {
+      "path": ".orchestration/reports/PM-first-execution-route-20261009-01/prototype-adapter-adoption-activation-20261012-01-receipt.json",
+      "bytes": 937,
+      "sha256": "4effefd8779604d5a8c178d3658017cc3564e1faad4beff8ad57c2910556326b"
+    }
+  },
+  {
+    "path": ".orchestration/DECISIONS.md",
+    "status": "IMPLEMENTATION_IN_PROGRESS",
+    "live_authorized": false,
+    "implementation": {
+      "task": "OCR-001",
+      "owner": "05",
+      "status": "IN_PROGRESS",
+      "handoff": ".orchestration/handoffs/PM-probe-adapter-implementation-20261012-01.md",
+      "claims": [
+        "worker/ocr/preparation_probe_adapter.py",
+        "tests/ocr/test_preparation_probe_adapter.py"
+      ],
+      "dependency": "PM adopted independently accepted pinned adapter contract",
+      "goal": "Separate default-disabled fake adapter with exact receipt and provenance",
+      "completion": "Pinned source/tests and ownpair READY_FOR_REVIEW then independent08 review",
+      "verification": "New isolated fake purpose necessary1/max2; contract22 cases plus boundary variants",
+      "difficulty": "high",
+      "reason": "Session/freshness/termination and synthetic evidence isolation",
+      "requested_model": "gpt-6.1-sol",
+      "requested_reasoning": "high",
+      "actual_model": "unverified",
+      "delivery": "SEND_SUCCEEDED",
+      "execution": "ACTIVE_TURN_OBSERVED",
+      "turn": "01a13055-e96c-7d42-8f9d-81b0eabfb1b1",
+      "start_receipt": {
+        "path": ".orchestration/reports/PM-first-execution-route-20261009-01/prototype-adapter-implementation-start-20261012-01-receipt.json",
+        "bytes": 484,
+        "sha256": "2a2054ff1163631bdbe46ede1bc90d9ab9b17aa91e44d0172bc34bd6201b1e19"
+      }
+    },
+    "review_status": "CONTRACT_ACCEPTED_SOURCE_FAKE_ONLY",
+    "contract_adoption": {
+      "path": ".orchestration/reports/PM-first-execution-route-20261009-01/prototype-adapter-adoption-activation-20261012-01-receipt.json",
+      "bytes": 937,
+      "sha256": "4effefd8779604d5a8c178d3658017cc3564e1faad4beff8ad57c2910556326b"
+    }
+  }
+]

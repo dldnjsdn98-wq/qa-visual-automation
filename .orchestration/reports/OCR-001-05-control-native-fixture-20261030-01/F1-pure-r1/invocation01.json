@@ -1,0 +1,106 @@
+{
+  "purpose": "F1-r1 new injected PowerShell supervisor checks only",
+  "attempt": 1,
+  "maximum_attempts": 2,
+  "executable": "C:\\Users\\dldnj\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell\\pwsh.exe",
+  "executable_hash": "UNKNOWN_NOT_READ",
+  "arguments": [
+    "-NoProfile",
+    "-NonInteractive",
+    "-File",
+    "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-control-native-fixture-20261030-01/check-supervisor-r1.ps1"
+  ],
+  "cwd": "C:/Dev/qa-visual-automation",
+  "environment_changes": {},
+  "runtime": "Same PowerShell runtime as invoking tool via PSHOME; no fallback or failed-runtime substitution",
+  "inputs": [
+    {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-control-native-fixture-20261030-01/owned-supervisor-r1.ps1",
+      "bytes": 7462,
+      "sha256": "bf866d245f5fb775da610e4fbf37083c30b73bed61fbbbbaf4dfa023e148bb33",
+      "snapshot": "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-control-native-fixture-20261030-01/F1-pure-r1/input-00.snapshot"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-control-native-fixture-20261030-01/run-native-r1.ps1",
+      "bytes": 8074,
+      "sha256": "122e5d7b78b040292699cc5a16b202476c70c05c9a01501fa8af80baf06dcfe8",
+      "snapshot": "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-control-native-fixture-20261030-01/F1-pure-r1/input-01.snapshot"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-control-native-fixture-20261030-01/native-candidate-r1.json",
+      "bytes": 8815,
+      "sha256": "894a6ff577fcf9d0813c932384ea29752edbd9ea45abe6aa48dd8a7c29ea1dd1",
+      "snapshot": "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-control-native-fixture-20261030-01/F1-pure-r1/input-02.snapshot"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-control-native-fixture-20261030-01/check-supervisor-r1.ps1",
+      "bytes": 11713,
+      "sha256": "b84dee2c64583cdafb4096112d1850651f0ae4ac58a62730a2a6468abef3df4d",
+      "snapshot": "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-control-native-fixture-20261030-01/F1-pure-r1/input-03.snapshot"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-control-native-fixture-20261030-01/run-check-r1.ps1",
+      "bytes": 5669,
+      "sha256": "3492bccade6b8e4816712e8562425896d46d10f6d5feb57121fee6d3d9fe6244",
+      "snapshot": "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-control-native-fixture-20261030-01/F1-pure-r1/input-04.snapshot"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/worker/ocr/preparation_control_native_fixture.py",
+      "bytes": 12538,
+      "sha256": "4299a408ad31b386a69b5704993a7e5806b5214ae2419682129345ddbfeb1d0c",
+      "snapshot": "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-control-native-fixture-20261030-01/F1-pure-r1/input-05.snapshot"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/worker/ocr/preparation_native_entry.py",
+      "bytes": 48646,
+      "sha256": "f6b842381ade66e2140560f6e7358fc69ee24ad1fe5e333d5e899f4a23ef986e",
+      "snapshot": "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-control-native-fixture-20261030-01/F1-pure-r1/input-06.snapshot"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/worker/ocr/preparation_windows_binding.py",
+      "bytes": 27063,
+      "sha256": "9338f17a131131448faa6971c980d3dc6195fdc891dd4a0d9c6b05a91b7ba3be",
+      "snapshot": "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-control-native-fixture-20261030-01/F1-pure-r1/input-07.snapshot"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/worker/ocr/preparation_control_os_provider.py",
+      "bytes": 13475,
+      "sha256": "8f017ad596acbb77080594b386ff1cc0549290ce8e03e69a9e98b6e793ba1ea8",
+      "snapshot": "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-control-native-fixture-20261030-01/F1-pure-r1/input-08.snapshot"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-control-native-fixture-20261030-01/run-native01.ps1",
+      "bytes": 7577,
+      "sha256": "556bb66c84cb53f4178bb4cb1c76d708e6bcfa67e816eb9e13f9406f0acdf84f",
+      "snapshot": "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-control-native-fixture-20261030-01/F1-pure-r1/input-09.snapshot"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-control-native-fixture-20261030-01/native-candidate01.json",
+      "bytes": 5893,
+      "sha256": "52745fa6ab05e71e78a8c9e3ae93832867addc496e4da793919cdb1f17e579d6",
+      "snapshot": "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-control-native-fixture-20261030-01/F1-pure-r1/input-10.snapshot"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/handoffs/PM-native-fixture-F1-correction-20261030-01.md",
+      "bytes": 2712,
+      "sha256": "c34cd6eb4234534fca0614100f65171957f0030d3d35a5da216db05265f3ece5",
+      "snapshot": "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-control-native-fixture-20261030-01/F1-pure-r1/input-11.snapshot"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/handoffs/REVIEW-OCR-001-08-control-native-fixture-preparation-20261030-01.md",
+      "bytes": 4174,
+      "sha256": "9df6d7040f37f68229ca902a246f3a81c6fb573781c7b138fa28034d9f5e2023",
+      "snapshot": "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-control-native-fixture-20261030-01/F1-pure-r1/input-12.snapshot"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/AGENTS.md",
+      "bytes": 31192,
+      "sha256": "15ddc765757fd28b7a0436747cb31b6b47cd706a3b635d5649881161597ad057",
+      "snapshot": "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-control-native-fixture-20261030-01/F1-pure-r1/input-13.snapshot"
+    }
+  ],
+  "scope": "Fake process/wait/evidence ports plus named parser/static/source hashes; native wrapper/default and Python/native fixture never executed",
+  "initial_wait_ms": 20000,
+  "owned_poll_ms": 1000,
+  "timeout": "UNKNOWN owner retained, no overlap/retry/kill/input"
+}

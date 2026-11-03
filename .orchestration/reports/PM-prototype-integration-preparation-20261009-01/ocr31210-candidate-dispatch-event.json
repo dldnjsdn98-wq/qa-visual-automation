@@ -1,0 +1,126 @@
+{
+  "operations": [
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "ocr31210_candidate"
+      ],
+      "value": {
+        "live_authorized": false,
+        "expected_runtime": "CPython3.12.10 WindowsAMD64_NOT_RUNTIME_VERIFIED",
+        "registered31214": "IMMUTABLE",
+        "status": "ARCH_READY_DISPATCHED",
+        "authority": {
+          "message": "01a12096-a6f6-7150-a22c-464483f63470",
+          "scope": "PREPARATION_CODE_PURE_TESTS_INDEPENDENT_REVIEW_ONLY",
+          "text": "넹"
+        },
+        "tasks": {
+          "ARCH-OCR-001": {
+            "dependency": "Direct choice and accepted preparation",
+            "verification": "Saved source/contract consistency only",
+            "delivery": "SEND_SUCCEEDED",
+            "actual_model": "unverified",
+            "requested_model": "gpt-6.1-sol",
+            "execution": "NOT_YET_OBSERVED",
+            "status": "READY",
+            "completion": "Exact candidate and guard oracle/pins handoff",
+            "owner": "02",
+            "goal": "Narrow candidate identity and pure guard contract",
+            "reason": "Prevent candidate/qualified identity and unsafe preparation confusion",
+            "difficulty": "high",
+            "requested_reasoning_effort": "high",
+            "scope": "New named architecture doc and ownpair"
+          },
+          "OCR-001": {
+            "requested_model": "gpt-6.1-sol",
+            "requested_reasoning_effort": "high",
+            "difficulty": "high",
+            "actual_model": "unverified",
+            "status": "WAITING_CONTRACT_ACCEPTANCE",
+            "scope": "Pure preparation guard and synthetic tests",
+            "owner": "05"
+          },
+          "REVIEW-ARCH-OCR-001": {
+            "requested_model": "gpt-6.1-sol",
+            "requested_reasoning_effort": "medium",
+            "difficulty": "medium",
+            "actual_model": "unverified",
+            "status": "WAITING_ARCH_SUBMISSION",
+            "owner": "08"
+          },
+          "REVIEW-OCR-001": {
+            "requested_model": "gpt-6.1-sol",
+            "requested_reasoning_effort": "medium",
+            "difficulty": "medium",
+            "actual_model": "unverified",
+            "status": "WAITING_IMPLEMENTATION",
+            "owner": "08"
+          }
+        },
+        "handoff": {
+          "path": ".orchestration/handoffs/PM-ocr31210-candidate-activation-20261009-01.md",
+          "sha256": "01f831e5904e7d2f756eb3110d2aaba11b02c3459054331067fc5268db632d88",
+          "bytes": 5300
+        },
+        "revision": "prototype-ocr31210-candidate-20261009-01",
+        "PM_receipt": "$EVENT_RECEIPT_PIN"
+      }
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "next_user_choice",
+        "status"
+      ],
+      "value": "OCR31210_PREPARATION_SELECTED"
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "user_action_wait",
+        "status"
+      ],
+      "value": "SOURCE_PURE_WORK_RESUMED_PAUSE_ON_NEXT_USER_ACTION"
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "user_action_wait",
+        "automation_pause_actual"
+      ],
+      "value": "COORDINATOR_REPORTED_RESUMED_NOT_CHANGED_BY_PM"
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "next"
+      ],
+      "value": "02 narrow OCR31210 candidate/guard contract dispatched;08 narrow contract review then05 pure implementation then08 evidence review. No install/native/host/modelread/DBquery authority."
+    },
+    {
+      "keys": [
+        "project_state_updates",
+        "current_milestone"
+      ],
+      "value": "PROTOTYPE_OCR31210_CANDIDATE_CONTRACT_PREPARATION"
+    }
+  ],
+  "receipt": {
+    "status": "PASS_DIRECT_CHOICE_AND_ARCH_DISPATCH",
+    "source_message": "01a12096-a6f6-7150-a22c-464483f63470",
+    "question_message": "msg_0e88c6c68cc94110016ac8d92512248191978d205bafacacec",
+    "delivery": "SEND_SUCCEEDED",
+    "live_authorized": false
+  },
+  "name": "prototype-ocr31210-candidate-selected-dispatch",
+  "checks": [
+    {
+      "path": ".orchestration/handoffs/PM-ocr31210-candidate-activation-20261009-01.md",
+      "sha256": "01f831e5904e7d2f756eb3110d2aaba11b02c3459054331067fc5268db632d88",
+      "bytes": 5300
+    }
+  ]
+}

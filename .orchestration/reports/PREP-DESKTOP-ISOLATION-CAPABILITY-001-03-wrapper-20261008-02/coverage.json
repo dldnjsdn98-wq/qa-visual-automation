@@ -1,0 +1,465 @@
+{
+  "schema": "management-wrapper-correction-coverage/2",
+  "revision": "management-wrapper-preparation-20261008-02",
+  "owner_source_status": "CORRECTED_PENDING_INDEPENDENT08",
+  "requiredFindings": [
+    {
+      "id": "R08-WRAP-001",
+      "ownerDisposition": "CORRECTED_PENDING_INDEPENDENT08",
+      "reviewDisposition": "OPEN_PENDING08"
+    },
+    {
+      "id": "R08-WRAP-002",
+      "ownerDisposition": "CORRECTED_PENDING_INDEPENDENT08",
+      "reviewDisposition": "OPEN_PENDING08"
+    }
+  ],
+  "behavior": {
+    "attempts": 0,
+    "tests": 0,
+    "passed": 0,
+    "failed": 0,
+    "actual": null,
+    "status": "NOT_RUN"
+  },
+  "historicalCases": [
+    {
+      "id": "W01",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "W02",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "W03",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "W04",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "W05",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "W06",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "W07",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "W08",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "W09",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "W10",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "W11",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "W12",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "W13",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "W14",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "W15",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "W16",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "W17",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "W18",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "W19",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "W20",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "W21",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "W22",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "W23",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "W24",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "W25",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "W26",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "W27",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "W28",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "W29",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "W30",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "W31",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "W32",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "W33",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "W34",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "W35",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "W36",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "W37",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "W38",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "W39",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "W40",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "W41",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "W42",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "W43",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "W44",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "W45",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "W46",
+      "actual": null,
+      "status": "NOT_RUN"
+    }
+  ],
+  "correctionCases": [
+    {
+      "id": "R2-I01",
+      "finding": "R08-WRAP-001",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "R2-I02",
+      "finding": "R08-WRAP-001",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "R2-I03",
+      "finding": "R08-WRAP-001",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "R2-I04",
+      "finding": "R08-WRAP-001",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "R2-I05",
+      "finding": "R08-WRAP-001",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "R2-I06",
+      "finding": "R08-WRAP-001",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "R2-I07",
+      "finding": "R08-WRAP-001",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "R2-I08",
+      "finding": "R08-WRAP-001",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "R2-I09",
+      "finding": "R08-WRAP-001",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "R2-I10",
+      "finding": "R08-WRAP-001",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "R2-I11",
+      "finding": "R08-WRAP-001",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "R2-I12",
+      "finding": "R08-WRAP-001",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "R2-I13",
+      "finding": "R08-WRAP-001",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "R2-I14",
+      "finding": "R08-WRAP-001",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "R2-I15",
+      "finding": "R08-WRAP-001",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "R2-I16",
+      "finding": "R08-WRAP-001",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "R2-I17",
+      "finding": "R08-WRAP-001",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "R2-P01",
+      "finding": "R08-WRAP-002",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "R2-P02",
+      "finding": "R08-WRAP-002",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "R2-P03",
+      "finding": "R08-WRAP-002",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "R2-P04",
+      "finding": "R08-WRAP-002",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "R2-P05",
+      "finding": "R08-WRAP-002",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "R2-P06",
+      "finding": "R08-WRAP-002",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "R2-P07",
+      "finding": "R08-WRAP-002",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "R2-P08",
+      "finding": "R08-WRAP-002",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "R2-P09",
+      "finding": "R08-WRAP-002",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "R2-P10",
+      "finding": "R08-WRAP-002",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "R2-P11",
+      "finding": "R08-WRAP-002",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "R2-P12",
+      "finding": "R08-WRAP-002",
+      "actual": null,
+      "status": "NOT_RUN"
+    }
+  ],
+  "history": {
+    "R3": "ACCEPTED_STATIC_SOURCE_ONLY_WITH_BEHAVIOR_NOT_RUN",
+    "residual003AndPrior9C01": "CLOSED_SOURCE_ONLY",
+    "Hubble": "REUSED_NO_NEW_SUPPORT",
+    "R1": "CHANGES_REQUESTED_IMMUTABLE",
+    "historicalPrimary330": "AUTHORED_NOT_RUN",
+    "residual9Sites12IDs": "AUTHORED_NOT_RUN"
+  },
+  "bindings": {
+    "artifacts": 21,
+    "packageLeaves": 23,
+    "integrityNonselfPlusPair": 24,
+    "authorityCount": 4,
+    "authorityBytes": 29579,
+    "coreCount": 60,
+    "coreBytes": 1021613,
+    "goldenInputCap": 131072,
+    "authorityPacketCap": 65536,
+    "sourcePackagePairCap": 1048576,
+    "pairCap": 32768,
+    "resultPlusLF": 196608,
+    "producedEvidenceOneAggregate": 1048576
+  },
+  "remaining": [
+    "Independent08sourceverdict",
+    "Source syntax/imports/actual runtime/controller closure",
+    "Literal canonical encoder equality/complete JSON fit/completeness",
+    "Exact future executedcase set",
+    "Behavior/mutations/timing/stop/publication"
+  ],
+  "q0": "NO_GO_NOT_RUN",
+  "executionGo": false
+}

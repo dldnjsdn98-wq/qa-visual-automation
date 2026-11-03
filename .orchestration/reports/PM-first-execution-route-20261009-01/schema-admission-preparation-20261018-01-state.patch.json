@@ -1,0 +1,57 @@
+{
+  "operations": [
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "isolated_db_config",
+        "schema_gap",
+        "status"
+      ],
+      "expected": "IN_PROGRESS_REPOSITORY_READ_ONLY_AUDIT",
+      "value": "AUDIT_COMPLETE_PM_INTAKEN"
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "isolated_db_config",
+        "schema_gap",
+        "submission"
+      ],
+      "expected": null,
+      "value": {
+        "report": ".orchestration/reports/BACKEND-OCR-001-03-schema-gap-audit-20261018-01.md",
+        "report_sha256": "740b6eee2cb30adb92d435b363564dfbb1339e7e98b76987f7601c020262f9a1",
+        "handoff_sha256": "ad14c0145e15cb8eb23d2ae2044a693c9784e000c734f694e978b3239b99f0c2",
+        "PM_whole_read_pair_pins_match": true,
+        "runtime_tests": "NOT_RUN",
+        "schema": "UNKNOWN"
+      }
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "isolated_db_config",
+        "schema_admission"
+      ],
+      "expected": null,
+      "value": {
+        "task": "BACKEND-OCR-001",
+        "status": "READY_SOURCE_PURE_PREPARATION",
+        "owner": "03",
+        "handoff": ".orchestration/handoffs/PM-schema-admission-preparation-20261018-01.md",
+        "difficulty": "high",
+        "reason": "Catalog completeness/default-object ambiguity and safe DDL admission/privacy",
+        "requested_model": "gpt-6.1-sol",
+        "requested_reasoning": "high",
+        "actual_model": "unverified",
+        "execution_activated": false,
+        "actual_runs": 0,
+        "delivery": "NOT_YET_SENT",
+        "review": "WAIT_OWNER_SUBMISSION"
+      }
+    }
+  ]
+}

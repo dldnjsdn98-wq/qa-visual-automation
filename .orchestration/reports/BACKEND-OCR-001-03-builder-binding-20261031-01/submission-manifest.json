@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "task": "BACKEND-OCR-001",
+  "scope": "Fixed derivative intake source and actual17 pure tests",
+  "requested_model": "gpt-6.1-sol/high",
+  "actual_model": "unverified",
+  "created_at": "2026-10-31T14:08:28.9510258+09:00",
+  "artifacts": [
+    {
+      "path": "desktop/bootstrap/build_bootstrap.py",
+      "length": 36267,
+      "sha256": "10b2a4d0cf0ab62a616a21c028831d152ecfbb20fc7c043ede8a2bb8435357e3"
+    },
+    {
+      "path": "tests/backend/test_desktop_builder_binding.py",
+      "length": 6516,
+      "sha256": "a6dd425f353f86798ba3047d63ec3dde71278324fed1e15b685eb6676dab65b4"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-builder-binding-20261031-01/build_bootstrap-before.py",
+      "length": 34298,
+      "sha256": "e89e825b2b49e314d1144521480da8afcf655b3430d72d32fe3c85a0d34a333c"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-builder-binding-20261031-01/candidate-verification-lock.json",
+      "length": 9999,
+      "sha256": "ad3554cbde910d1df56512754f976bf65d2a0786c242b7ff01e1f7ae3fa67450"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-builder-binding-20261031-01/handoff.md",
+      "length": 4574,
+      "sha256": "8ff58a1135cf4d4e8ecb9dc0650a48c5030a9c8228c1c777766b56ffc0b5cdbb"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-builder-binding-20261031-01/result.json",
+      "length": 5085,
+      "sha256": "ee55461971fcda1f683c2a5c51d18fc8ac50e59f4a8054ffcf08f3481f7007d9"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-builder-binding-20261031-01/run-pure-binding-tests.ps1",
+      "length": 7095,
+      "sha256": "4644d9d7e4c45dd303bb526cd257e8923b5b2ec46214f16bf456d4c55f08ff96"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-builder-binding-20261031-01/source-binding.json",
+      "length": 2817,
+      "sha256": "921ebda50800c191655dd7577f1e2c7dc1d270b39fbf3c6560ac2e2e55ab28be"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-builder-binding-20261031-01/test-plan.json",
+      "length": 7278,
+      "sha256": "8cc00ea274ea38936eae17e6d2585f5124eaf96d3383ce26b775736cca69a5e4"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-builder-binding-20261031-01/execution-1/intent.json",
+      "length": 1581,
+      "sha256": "d038c60c5247b3ed430ed70dd4aa5b33fef7610fcf8632a95a5682d6cbd08ebf"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-builder-binding-20261031-01/execution-1/post-check.json",
+      "length": 311,
+      "sha256": "8b9c6ab8494303f4f1104290bc499c01af6188af6ec38fe3f84bb9c34f9544f1"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-builder-binding-20261031-01/execution-1/process.json",
+      "length": 108,
+      "sha256": "2fdf1e58aa24df5c25e430a3d0b0768aa87077a21cdd9f673f4082dbffa4cac3"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-builder-binding-20261031-01/execution-1/stderr.bin",
+      "length": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-builder-binding-20261031-01/execution-1/stdout.bin",
+      "length": 101,
+      "sha256": "14355a7dd6c8f5d5baa6e42a7ef094cdc0b5ad6f81bd3501c3d6286a3c4d7434"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-builder-binding-20261031-01/execution-1/terminal.json",
+      "length": 745,
+      "sha256": "2326d33ff6a58172cf2fef4ec431b07c3b0e67de87e9d4f84642049e0571ca0e"
+    }
+  ],
+  "result": "17PASS/0FAIL/0SKIP,first1attempt,wrapper+child exit0,actualsession88360",
+  "current_candidate_consumption_supported": true,
+  "product_readiness": "HOLD",
+  "native_build_runtime": "NOT_RUN",
+  "independent08_review": "PENDING",
+  "self_hash": "Excluded to avoid cycle; PM receives exact manifest SHA externally"
+}

@@ -1,0 +1,290 @@
+{
+  "status": "PASS_STATIC_PUBLICATION_ONLY",
+  "finding": "R08-ISOLATION-PREP-003",
+  "closure": "PENDING_INDEPENDENT_REVIEW",
+  "oldLeafCount": 26,
+  "oldInputCount": 25,
+  "oldPhaseBytes": 59463939,
+  "oldIndexSha256": "42b97a5ebb72ce936b8123af3d73a07cc5845783b034583ad61ad730985d34c2",
+  "unchangedManifestSections": [
+    "root",
+    "caps",
+    "physical",
+    "aliases",
+    "files",
+    "uiInputs",
+    "copyOnlyDeltas",
+    "negativeWitnesses",
+    "snapshotSkips",
+    "categories",
+    "blockers",
+    "totals",
+    "enforcement",
+    "attribution"
+  ],
+  "manifestDifference": "Only inputPins frozenUI path rebound toNEWr2 own directory; declarations unchanged, validator stronger",
+  "schemaDifference": "Only categories.items oneOf constraints and$id; rest unchanged",
+  "anchors": [
+    {
+      "file": "generate.mjs",
+      "oldLine": 126,
+      "oldExcerpt": " {category:'UI_CONFIG_INPUT',policy:'21 explicit tracked files; copied deltas not applied; no .env or existing caches',maxUtf16:Math.max(...uiInputs.map(i=>(root+'/'+i.destinationSuffix).length)),certificate:'BOUNDED_CURRENT_TEXT_METADATA_ONLY'},\n ...[['GENERATED_OUTPUT','.next'],['EXPORT_OUTPUT','out'],['CACHE','.proof-cache'],['TEMP','.proof-temp'],['JOURNAL','.proof-journal'],['LOG','.proof-log']].map(([category,prefix])=>({category,prefix,maxAdditionalSuffixUtf16:CAPS.path-root.length-prefix.length-2,certificate:'UNKNOWN_NOT_ENUMERATED',policy:'Future exact generated-file whitelist and immutable-namespace separation required; no prefix grants arbitrary reads/writes'})),\n {category:'NATIVE_PAYLOAD',policy:'Six saved .node/DLL payloads keep package suffixes; DLL/import/load certificate UNKNOWN',count:payload.filter(f=>f.category==='NATIVE_PAYLOAD').length,certificate:'UNKNOWN_NATIVE_ABI_LOADER_AND_HOST_EXCEPTIONS'}];\nconst blockers=[",
+      "newLine": 127,
+      "newExcerpt": " {category:'UI_CONFIG_INPUT',policy:'21 explicit tracked files; copied deltas not applied; no .env or existing caches',maxUtf16:Math.max(...uiInputs.map(i=>(root+'/'+i.destinationSuffix).length)),certificate:'BOUNDED_CURRENT_TEXT_METADATA_ONLY'},\n ...generatedDeclarations(root),\n {category:'NATIVE_PAYLOAD',policy:'Six saved .node/DLL payloads keep package suffixes; DLL/import/load certificate UNKNOWN',count:payload.filter(f=>f.category==='NATIVE_PAYLOAD').length,certificate:'UNKNOWN_NATIVE_ABI_LOADER_AND_HOST_EXCEPTIONS'}];\nconst blockers=[\n ['CURRENT_NO_LINK','Proposed172 aliases are unadopted; current no-link/no-shared-write policy unchanged'],",
+      "oldSha256": "10dec399e1a05c589afd075034ca66f7127170d7f64e9daac6ed7d8410b61eea",
+      "newSha256": "2e31ea267123c4791350507c3544bebfa16080cec6ed68d8a1d589307e2d8454"
+    },
+    {
+      "file": "model.mjs",
+      "oldLine": 149,
+      "oldExcerpt": "}\nexport function budgetPath(root,suffix) {\n  const p=absolute(root,suffix); requireThat(p.length<=CAPS.path, 'PATH_CAP');\n  requireThat(suffix.split('/').length<=CAPS.depth, 'DEPTH_CAP'); return p.length;",
+      "newLine": 155,
+      "newExcerpt": "// R2 finding003: declared prefixes are known; generated file enumeration remains UNKNOWN.\nexport const GENERATED_PREFIXES=Object.freeze({\n  GENERATED_OUTPUT:'.next', EXPORT_OUTPUT:'out', CACHE:'.proof-cache',\n  TEMP:'.proof-temp', JOURNAL:'.proof-journal', LOG:'.proof-log'\n});",
+      "oldSha256": "06dc17beb22e24fc8334e92570cecc9df6199f8db839f771a621a135d01dbbc9",
+      "newSha256": "86596f5b3fa914fd7695a873e9f5138dc4175a3c8b28d065173259f0e238793e"
+    },
+    {
+      "file": "validate.mjs",
+      "oldLine": 89,
+      "oldExcerpt": " check(c.get('UI_CONFIG_INPUT').maxUtf16===Math.max(...v.uiInputs.map(i=>(v.root.exact+'/'+i.destinationSuffix).length)),'UI_MAX');\n for(const name of ['GENERATED_OUTPUT','EXPORT_OUTPUT','CACHE','TEMP','JOURNAL','LOG']){const category=c.get(name);relative(category.prefix);check(category.maxAdditionalSuffixUtf16===CAPS.path-v.root.exact.length-category.prefix.length-2&&category.certificate==='UNKNOWN_NOT_ENUMERATED','GENERATED_UNKNOWN_CAP');}\n check(c.get('NATIVE_PAYLOAD').count===v.files.filter(f=>f.category==='NATIVE_PAYLOAD').length,'NATIVE_SAVED_COUNT');\n check(new Set(v.blockers.map(b=>b.code)).size===10,'BLOCKER_SET');",
+      "newLine": 92,
+      "newExcerpt": " check(c.get('UI_CONFIG_INPUT').maxUtf16===Math.max(...v.uiInputs.map(i=>(v.root.exact+'/'+i.destinationSuffix).length)),'UI_MAX');\n certifyGeneratedCategories(v.root.exact,v.categories);\n check(c.get('NATIVE_PAYLOAD').count===v.files.filter(f=>f.category==='NATIVE_PAYLOAD').length,'NATIVE_SAVED_COUNT');\n check(new Set(v.blockers.map(b=>b.code)).size===10,'BLOCKER_SET');\n check(sums.files+sums.uiFiles<=CAPS.files&&sums.bytes+sums.uiBytes<=CAPS.bytes,'AGGREGATE_BUDGET');",
+      "oldSha256": "e42fd9b737c1ed7d1cdae667c7875977ca3f9998d53684ea0dfc8e7d21d12614",
+      "newSha256": "b716b8ddd00ba84918879ca422afe6441fa06f89764011ecd98ee324c81439a0"
+    },
+    {
+      "file": "validate.mjs",
+      "oldLine": 18,
+      "oldExcerpt": "const same=(a,b)=>JSON.stringify(a)===JSON.stringify(b);\nfunction shape(value,s,label='$'){\n if(s.$ref){check(s.$ref.startsWith('#/$defs/'),'SCHEMA_REF');return shape(value,schema.$defs[s.$ref.slice(8)],label);}\n if('const'in s)check(same(value,s.const),'SCHEMA_CONST:'+label);",
+      "newLine": 21,
+      "newExcerpt": " if(s.$ref){check(s.$ref.startsWith('#/$defs/'),'SCHEMA_REF');return shape(value,schema.$defs[s.$ref.slice(8)],label);}\n if(s.oneOf){let matches=0;for(const branch of s.oneOf){try{shape(value,branch,label);matches++;}catch{}}check(matches===1,'SCHEMA_ONEOF:'+label);}\n if(typeof value==='string'&&'maxLength'in s)check([...value].length<=s.maxLength,'SCHEMA_STRING_MAX:'+label);\n if('const'in s)check(same(value,s.const),'SCHEMA_CONST:'+label);\n if(s.enum)check(s.enum.some(v=>same(v,value)),'SCHEMA_ENUM:'+label);",
+      "oldSha256": "e42fd9b737c1ed7d1cdae667c7875977ca3f9998d53684ea0dfc8e7d21d12614",
+      "newSha256": "b716b8ddd00ba84918879ca422afe6441fa06f89764011ecd98ee324c81439a0"
+    },
+    {
+      "file": "validate.mjs",
+      "oldLine": 152,
+      "oldExcerpt": "for(const[a,b]of [['n014','n067'],['n047','n100'],['n040','n080']])check(m.canonical.get(a)!==m.canonical.get(b),'DISTINCT_INSTANCES');\nconst result={status:'PASS_STATIC_ONLY',manifestSha256:hash(read(own+'/manifest.json')),schemaSha256:hash(read(own+'/schema.json')),\n counts:totals,cases,sourceAndInputPins:'PRESERVED_SAVED_BYTES_ONLY',schemaValidation:'Built-in-only interpreter of the schema keywords used here; no external validator or package imported',\n runtime:'NOT_RUN',materialization:'NOT_RUN',independentReview:'PENDING',executionGo:false,elapsedMs:Math.ceil(performance.now()-start)};",
+      "newLine": 157,
+      "newExcerpt": "// Fresh r2 bounded finding003 cases. No generated files or branches are created.\nconst newGeneratedCases=[];\nfor(const declaration of generatedDeclarations(manifest.root.exact)){\n  shape(declaration,schema.properties.categories.items);certifyGeneratedCategories(manifest.root.exact,generatedDeclarations(manifest.root.exact));\n  const record={name:'normal generated prefix '+declaration.category,result:'PASS_NORMAL_DECLARATION',prefix:declaration.prefix,",
+      "oldSha256": "e42fd9b737c1ed7d1cdae667c7875977ca3f9998d53684ea0dfc8e7d21d12614",
+      "newSha256": "b716b8ddd00ba84918879ca422afe6441fa06f89764011ecd98ee324c81439a0"
+    }
+  ],
+  "finalSchemaBranches": [
+    {
+      "type": "object",
+      "required": [
+        "category",
+        "policy",
+        "certificate",
+        "prefix",
+        "maxAdditionalSuffixUtf16"
+      ],
+      "properties": {
+        "category": {
+          "const": "GENERATED_OUTPUT"
+        },
+        "policy": {
+          "type": "string"
+        },
+        "certificate": {
+          "const": "UNKNOWN_NOT_ENUMERATED"
+        },
+        "prefix": {
+          "type": "string",
+          "const": ".next",
+          "maxLength": 5
+        },
+        "maxAdditionalSuffixUtf16": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 158,
+          "const": 153
+        }
+      }
+    },
+    {
+      "type": "object",
+      "required": [
+        "category",
+        "policy",
+        "certificate",
+        "prefix",
+        "maxAdditionalSuffixUtf16"
+      ],
+      "properties": {
+        "category": {
+          "const": "EXPORT_OUTPUT"
+        },
+        "policy": {
+          "type": "string"
+        },
+        "certificate": {
+          "const": "UNKNOWN_NOT_ENUMERATED"
+        },
+        "prefix": {
+          "type": "string",
+          "const": "out",
+          "maxLength": 3
+        },
+        "maxAdditionalSuffixUtf16": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 158,
+          "const": 155
+        }
+      }
+    },
+    {
+      "type": "object",
+      "required": [
+        "category",
+        "policy",
+        "certificate",
+        "prefix",
+        "maxAdditionalSuffixUtf16"
+      ],
+      "properties": {
+        "category": {
+          "const": "CACHE"
+        },
+        "policy": {
+          "type": "string"
+        },
+        "certificate": {
+          "const": "UNKNOWN_NOT_ENUMERATED"
+        },
+        "prefix": {
+          "type": "string",
+          "const": ".proof-cache",
+          "maxLength": 12
+        },
+        "maxAdditionalSuffixUtf16": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 158,
+          "const": 146
+        }
+      }
+    },
+    {
+      "type": "object",
+      "required": [
+        "category",
+        "policy",
+        "certificate",
+        "prefix",
+        "maxAdditionalSuffixUtf16"
+      ],
+      "properties": {
+        "category": {
+          "const": "TEMP"
+        },
+        "policy": {
+          "type": "string"
+        },
+        "certificate": {
+          "const": "UNKNOWN_NOT_ENUMERATED"
+        },
+        "prefix": {
+          "type": "string",
+          "const": ".proof-temp",
+          "maxLength": 11
+        },
+        "maxAdditionalSuffixUtf16": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 158,
+          "const": 147
+        }
+      }
+    },
+    {
+      "type": "object",
+      "required": [
+        "category",
+        "policy",
+        "certificate",
+        "prefix",
+        "maxAdditionalSuffixUtf16"
+      ],
+      "properties": {
+        "category": {
+          "const": "JOURNAL"
+        },
+        "policy": {
+          "type": "string"
+        },
+        "certificate": {
+          "const": "UNKNOWN_NOT_ENUMERATED"
+        },
+        "prefix": {
+          "type": "string",
+          "const": ".proof-journal",
+          "maxLength": 14
+        },
+        "maxAdditionalSuffixUtf16": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 158,
+          "const": 144
+        }
+      }
+    },
+    {
+      "type": "object",
+      "required": [
+        "category",
+        "policy",
+        "certificate",
+        "prefix",
+        "maxAdditionalSuffixUtf16"
+      ],
+      "properties": {
+        "category": {
+          "const": "LOG"
+        },
+        "policy": {
+          "type": "string"
+        },
+        "certificate": {
+          "const": "UNKNOWN_NOT_ENUMERATED"
+        },
+        "prefix": {
+          "type": "string",
+          "const": ".proof-log",
+          "maxLength": 10
+        },
+        "maxAdditionalSuffixUtf16": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 158,
+          "const": 148
+        }
+      }
+    }
+  ],
+  "authority": {
+    "status": "NOT_MATERIALIZED",
+    "task": "PREP-DESKTOP-ISOLATION-MANIFEST-001",
+    "finding": "R08-ISOLATION-PREP-003",
+    "authority": {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/handoffs/REVIEW-DESKTOP-ISOLATION-PREPARATION-001-rework-r2-01.md",
+      "sha256": "4bc92bf1507d2fa2781a2288b374130436634ce94b37b868bd56cb766d6d2d02"
+    },
+    "review": {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/reports/REVIEW-DESKTOP-ISOLATION-PREPARATION-001-08.md",
+      "sha256": "44ce670ef9db5f61221d1f7704d3e2a3746b01dd4d677ab81a4eb841cabb7478"
+    },
+    "outputRoot": "C:/Dev/qa-visual-automation/.orchestration/reports/PREP-DESKTOP-ISOLATION-MANIFEST-001-04-r2",
+    "difficulty": "medium",
+    "requested": "gpt-6.1-sol/medium",
+    "actual": "unverified",
+    "closure": "PENDING_INDEPENDENT_REVIEW",
+    "executionGo": false
+  },
+  "generatedWhitelist": "UNKNOWN_NOT_ENUMERATED",
+  "runtime": "NOT_RUN",
+  "executionGo": false
+}

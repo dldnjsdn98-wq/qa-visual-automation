@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "task": "BACKEND-OCR-001",
+  "scope": "Builder fixed derivative intake implementation and pure tests",
+  "requested_model": "gpt-6.1-sol/high",
+  "actual_model": "unverified",
+  "plan_sha256": "8cc00ea274ea38936eae17e6d2585f5124eaf96d3383ce26b775736cca69a5e4",
+  "implementation": "Current candidate consumption supported at one fixed path. Old basis/lock preserved; no CLI/env path or qualification promotion.",
+  "changed_sources": [
+    {
+      "path": "desktop/bootstrap/build_bootstrap.py",
+      "length": 36267,
+      "sha256": "10b2a4d0cf0ab62a616a21c028831d152ecfbb20fc7c043ede8a2bb8435357e3"
+    },
+    {
+      "path": "tests/backend/test_desktop_builder_binding.py",
+      "length": 6516,
+      "sha256": "a6dd425f353f86798ba3047d63ec3dde71278324fed1e15b685eb6676dab65b4"
+    }
+  ],
+  "candidate_sha256": "ad3554cbde910d1df56512754f976bf65d2a0786c242b7ff01e1f7ae3fa67450",
+  "tool": {
+    "actual_session_id": 88360,
+    "launch_chunk": "ab5c2d",
+    "terminal_chunk": "0018ca",
+    "wrapper_exit_code": 0,
+    "wrapper_pid": 32052,
+    "child_pid": 48092,
+    "unknown_owned_session": false
+  },
+  "pytest": {
+    "passed": 17,
+    "failed": 0,
+    "skipped": 0,
+    "reported_duration_seconds": 1.95,
+    "attempt": 1,
+    "maximum": 2,
+    "first_sufficient_PASS_stops": true,
+    "executable": "C:\\Dev\\qa-visual-automation\\.venv\\Scripts\\python.exe",
+    "argv": [
+      "-B",
+      "-m",
+      "pytest",
+      "-q",
+      "-p",
+      "no:cacheprovider",
+      "--noconftest",
+      "tests/backend/test_desktop_builder_binding.py",
+      "--tb=short"
+    ],
+    "cwd": "C:\\Dev\\qa-visual-automation",
+    "environment": {
+      "PYTHONNOUSERSITE": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "PYTHONPYCACHEPREFIX": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-builder-binding-20261031-01\\unused-pycache",
+      "PYTEST_DISABLE_PLUGIN_AUTOLOAD": "1",
+      "PYTEST_ADDOPTS": "",
+      "PYTEST_PLUGINS": "",
+      "PYTHONHOME": null,
+      "PYTHONOPTIMIZE": null,
+      "PYTHONINSPECT": null,
+      "PYTHONPATH": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01\\crypto-target;C:\\Dev\\qa-visual-automation",
+      "TMP": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-builder-binding-20261031-01\\execution-1\\tmp",
+      "TEMP": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-builder-binding-20261031-01\\execution-1\\tmp"
+    },
+    "started_utc": "2026-10-31T14:06:18.8356905+09:00",
+    "completed_utc": "2026-10-31T14:06:22.6037543+09:00",
+    "post_check_completed_utc": "2026-10-31T14:06:29.0667452+09:00",
+    "completed_kst": "2026-10-31T14:06:29.0000000+09:00",
+    "stdout": {
+      "path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-builder-binding-20261031-01\\execution-1\\stdout.bin",
+      "length": 101,
+      "sha256": "14355a7dd6c8f5d5baa6e42a7ef094cdc0b5ad6f81bd3501c3d6286a3c4d7434"
+    },
+    "stderr": {
+      "path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-builder-binding-20261031-01\\execution-1\\stderr.bin",
+      "length": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "terminal_path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-builder-binding-20261031-01\\execution-1\\terminal.json",
+    "terminal_sha256": "2326d33ff6a58172cf2fef4ec431b07c3b0e67de87e9d4f84642049e0571ca0e",
+    "post_check_path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-builder-binding-20261031-01\\execution-1\\post-check.json",
+    "post_check_sha256": "8b9c6ab8494303f4f1104290bc499c01af6188af6ec38fe3f84bb9c34f9544f1"
+  },
+  "post_pins": {
+    "artifacts_matched": 15,
+    "source_pins_matched": 12,
+    "target_files_unchanged": 297,
+    "drift": []
+  },
+  "readonly_support": {
+    "agent": "01a18fbc-15db-7871-b3ce-72a5e7b9b358",
+    "status": "COMPLETED_CLOSED",
+    "major_findings": 0,
+    "scope": "Only new fixed-path/source-rebase/hash-cycle/UNKNOWN boundary; no source re-audit or execution"
+  },
+  "NOT_RUN": [
+    "prepare/build/compiler",
+    "pin-host/Authenticode/native runtime",
+    "full supply/runtime/toolchain/namespace qualification",
+    "old67 crypto suite rerun"
+  ],
+  "operations": {
+    "new_pure_pytest": 1,
+    "additional_retry": 0,
+    "old67_rerun": 0,
+    "download": 0,
+    "install": 0,
+    "product_build": 0,
+    "native_product": 0,
+    "DB": 0,
+    "ACL": 0,
+    "delete": 0
+  },
+  "remaining": "Product readiness HOLD: unchanged UNCONFIGURED trust policy/anchors/custodian and unresolved import closure/toolchain/namespace qualifications. Source binding completion does not satisfy those gates.",
+  "next": "PM routes bounded changed sources + actual pure results to08 review; first sufficient PASS ends this test cycle."
+}

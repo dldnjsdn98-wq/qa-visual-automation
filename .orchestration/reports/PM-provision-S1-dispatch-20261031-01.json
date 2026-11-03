@@ -1,0 +1,30 @@
+{
+  "operations": [
+    {
+      "expected": "REVIEW_RUNNING",
+      "keys": [
+        "desktop_B_boundary_preparation_20261031",
+        "seed_contract_review",
+        "status"
+      ],
+      "value": "S1_CORRECTION_RUNNING"
+    },
+    {
+      "expected": null,
+      "keys": [
+        "desktop_B_boundary_preparation_20261031",
+        "seed_S1"
+      ],
+      "value": {
+        "turn": "01a18fc6-fbf8-7e92-bfd3-6137637d802a",
+        "sha256": "be9287a6199ed3f92c5094dd5670673a23812460bda1e7da67c1886c098d5029",
+        "actual": "unverified",
+        "count": 1,
+        "start_observed": true,
+        "provision_authorized": false,
+        "requested_model": "gpt-6.1-sol/high",
+        "path": ".orchestration/handoffs/REVIEW-provision-seed-contract-20261031-01.md"
+      }
+    }
+  ]
+}

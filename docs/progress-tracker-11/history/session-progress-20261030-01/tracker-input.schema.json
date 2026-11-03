@@ -1,0 +1,277 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:qa-visual:progress11:tracker-input:v1",
+  "title": "Role11 draft content, never a publication success marker",
+  "description": "Writer11 edits this draft and tracker-template.html. The publisher validates the existing published HTML/state first; the draft cannot supply publication metadata.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "contentRevision",
+    "projectSnapshotAt",
+    "approvalEvidenceCutoffAt",
+    "policy",
+    "events",
+    "refresh"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "contentRevision": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "projectSnapshotAt": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}\\.\\d{3}Z$"
+    },
+    "approvalEvidenceCutoffAt": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}\\.\\d{3}Z$"
+    },
+    "policy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "dueAfterMinutes",
+        "heartbeatMinutes",
+        "mechanism",
+        "schedulerOwner",
+        "appRunningDetection",
+        "instantApprovalSubscription",
+        "noCatchupSupport",
+        "evidence"
+      ],
+      "properties": {
+        "dueAfterMinutes": {
+          "const": 120
+        },
+        "heartbeatMinutes": {
+          "const": 5
+        },
+        "mechanism": {
+          "const": "coordinator_observed_heartbeat"
+        },
+        "schedulerOwner": {
+          "const": "coordinator"
+        },
+        "appRunningDetection": {
+          "const": "UNVERIFIED"
+        },
+        "instantApprovalSubscription": {
+          "const": "UNVERIFIED"
+        },
+        "noCatchupSupport": {
+          "const": "UNVERIFIED"
+        },
+        "evidence": {
+          "type": "string"
+        }
+      }
+    },
+    "events": {
+      "type": "array",
+      "maxItems": 500,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "revision",
+          "kind",
+          "status",
+          "observedAt",
+          "action",
+          "target",
+          "command",
+          "reason",
+          "risk",
+          "sourceThread",
+          "responsePath",
+          "sourceVerified",
+          "evidence"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{2,119}$"
+          },
+          "revision": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "kind": {
+            "enum": [
+              "user_approval",
+              "internal_review"
+            ]
+          },
+          "status": {
+            "enum": [
+              "awaiting",
+              "resolved",
+              "superseded",
+              "unknown"
+            ]
+          },
+          "observedAt": {
+            "type": "string",
+            "format": "date-time",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}\\.\\d{3}Z$"
+          },
+          "action": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 2000
+          },
+          "target": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 2000
+          },
+          "command": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 2000
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 2000
+          },
+          "risk": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 2000
+          },
+          "sourceThread": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 2000
+          },
+          "responsePath": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 2000
+          },
+          "sourceVerified": {
+            "type": "boolean"
+          },
+          "evidence": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 2000
+          }
+        }
+      }
+    },
+    "refresh": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "pending",
+        "completed"
+      ],
+      "properties": {
+        "pending": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "request",
+                "coalescedIds"
+              ],
+              "properties": {
+                "request": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "id",
+                    "observedAt",
+                    "reason",
+                    "appRunningObserved",
+                    "approvalKey"
+                  ],
+                  "properties": {
+                    "id": {
+                      "type": "string",
+                      "pattern": "^[a-zA-Z0-9_.-]{3,120}$"
+                    },
+                    "observedAt": {
+                      "type": "string",
+                      "format": "date-time",
+                      "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}\\.\\d{3}Z$"
+                    },
+                    "reason": {
+                      "enum": [
+                        "interval_observation",
+                        "approval_event"
+                      ]
+                    },
+                    "appRunningObserved": {
+                      "type": [
+                        "boolean",
+                        "null"
+                      ]
+                    },
+                    "approvalKey": {
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    }
+                  }
+                },
+                "coalescedIds": {
+                  "type": "array",
+                  "maxItems": 500,
+                  "uniqueItems": true,
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "completed": {
+          "type": "array",
+          "maxItems": 500,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "requestIds",
+              "completedAt",
+              "publicationRevision"
+            ],
+            "properties": {
+              "requestIds": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "completedAt": {
+                "type": "string",
+                "format": "date-time",
+                "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}\\.\\d{3}Z$"
+              },
+              "publicationRevision": {
+                "type": "integer",
+                "minimum": 1
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "schema_version": 1,
+  "task": "BACKEND-OCR-001",
+  "role": "03",
+  "branch": null,
+  "commit": null,
+  "status": "SOURCE_AND_RECORDED26PASS_SUBMITTED_FOR08",
+  "difficulty": "HIGH",
+  "reason": "Security-sensitive runtime selection with prior trust/closure gates preserved",
+  "requested_model": "gpt-6.1-sol/high",
+  "actual_model": "unverified",
+  "decision_handoff": {
+    "path": ".orchestration/handoffs/ARCH-OCR-001-02-runtime-next-slice-20261031-01.md",
+    "length": 6716,
+    "sha256": "ef020eba2bcde10ba67bc9d6cda9ea55a030956797d0ee65885608e8624fd3e4"
+  },
+  "changes": [
+    "Immutable native-import basis -> current builder pin -> fresh fixed runtime33 derivative",
+    "CPython31 plus wheel native2; exactly31 native digest bindings with signed-host-resource-manifest/pubnull choice",
+    "Three existing binding functions connected to same selection in expected_build_lock; collect path retained, never called",
+    "Selected schema/casefoldpath-prefix/module/DLL-basename collision and fakepublisher/signature rejection; no new product helper/parser/task"
+  ],
+  "sources": [
+    {
+      "path": "desktop/bootstrap/build_bootstrap.py",
+      "length": 63277,
+      "sha256": "2ec95bf63761b907a89fac029abff512b1213322893a94a9182f2eb75d6290f6"
+    },
+    {
+      "path": "tests/backend/test_desktop_builder_binding.py",
+      "length": 38557,
+      "sha256": "459c5af2c1acb1fd8e02308f0a7fb31735c953e8ed6f9c580cfae2e9ae1a0ad9"
+    }
+  ],
+  "candidate": {
+    "path": ".orchestration/reports/BACKEND-OCR-001-03-runtime-selection-20261031-01/candidate-verification-lock.json",
+    "length": 381960,
+    "sha256": "b43edd2ef130b89ed8c32925043b86b417ce583ba77b6bdab7766c6979b5f905"
+  },
+  "basis": {
+    "path": ".orchestration/reports/BACKEND-OCR-001-03-native-imports-20261031-01/candidate-verification-lock.json",
+    "length": 369630,
+    "sha256": "8ae5bdb23e5af5c3e5a6fe90cb01fe6063f46e7ce0e6ea9865de3d555aae6b5d"
+  },
+  "materialization": {
+    "tool_chunk": "645252",
+    "exit_code": 0,
+    "runtime33": true,
+    "native31": true,
+    "stdlib599": true,
+    "structural_selection_only": true,
+    "record": {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-runtime-selection-20261031-01/materialize-result.json",
+      "length": 517,
+      "sha256": "40fca477daaa25724564607e3c510c620b238d1922f36c3a86fa0dd4e1bc0a2f"
+    }
+  },
+  "test": {
+    "command": ".venv/Scripts/python.exe -B -m pytest -q -p no:cacheprovider --noconftest tests/backend/test_desktop_builder_binding.py -k \"runtime_selection_slice or unknown_inputs_still_block_before_supply_or_output or unconfigured_real_policy_is_not_promoted_by_binding\" --tb=short",
+    "attempt": 1,
+    "cycle_maximum": 2,
+    "passed": 26,
+    "new_cases": 22,
+    "retained_negative_policy_closure_cases": 4,
+    "deselected": 115,
+    "failed": 0,
+    "duration_seconds": 23.54,
+    "child_pid": 47024,
+    "exec_session": 22598,
+    "start_tool_chunk": "8bafc8",
+    "completion_tool_chunk": "ede56f",
+    "wrapper_exit_code": 0,
+    "child_exit_code": 0,
+    "stderr_bytes": 0,
+    "plan": {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-runtime-selection-20261031-01/test-plan.json",
+      "length": 11584,
+      "sha256": "eeba170970d41f61e81210834ae15b30fe3aef78563ff2676958b3f90e0e7a06"
+    },
+    "tested_test_source": {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-runtime-selection-20261031-01/test_desktop_builder_binding-tested.py",
+      "length": 38540,
+      "sha256": "63d80de64b089af5b2a43750b3fec5e77a2948fd6b8c2b3de058cd6371ee8738"
+    },
+    "terminal": {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-runtime-selection-20261031-01/execution-1/terminal.json",
+      "length": 749,
+      "sha256": "e646df496ee3229a6b164a20c245ee11f678f431293726130e6dd7256c00e947"
+    },
+    "stdout": {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-runtime-selection-20261031-01/execution-1/stdout.bin",
+      "length": 118,
+      "sha256": "3338b1de48301f267c4b4148668d294cbfc8c653ede11e06c920b8c61476960f"
+    },
+    "stderr": {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-runtime-selection-20261031-01/execution-1/stderr.bin",
+      "length": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "post_check": {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-runtime-selection-20261031-01/execution-1/post-check.json",
+      "length": 311,
+      "sha256": "68ebf8bb19cc15f160a362617f80a987c978f8802b342a394d77f297e4676b3c"
+    },
+    "first_sufficient_pass_stop": true,
+    "old67_44_9_48": "NO_FULL_SUITE_RERUN",
+    "test_vs_final_source": "After terminal/post-pin: single expected-reason correction in DESELECTED old PE negative test; all26 selected cases and builder unchanged; no extra execution",
+    "final_expectation_delta": {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-runtime-selection-20261031-01/post-test-expectation-correction.json",
+      "length": 821,
+      "sha256": "c423eba80f19f0bca0cfdfe59a344510935295f58355a72fbe6685670f5b264e"
+    }
+  },
+  "review": {
+    "subagent": {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-runtime-selection-20261031-01/subagent-review.json",
+      "length": 592,
+      "sha256": "a60daf1c5ac7310550364b16ba8cc45aa27a9de11eecae41d7cbf0d47eb594ee"
+    },
+    "finding": "Deselected old negative expected-reason drift corrected; duplicate before run, extra_alias after run; exact1string final delta verified",
+    "other_major_findings": "NONE_ON_READONLY_INSPECTION",
+    "independent08": "PENDING_PM_DISPATCH"
+  },
+  "preserved": {
+    "policy": "UNCONFIGURED",
+    "closure": "UNKNOWN_UNREVIEWED",
+    "namespace": "UNKNOWN_NULL",
+    "os_api_set_dynamic_forwarded_exports": "UNKNOWN",
+    "host_signer": "UNSELECTED",
+    "operational": "HOLD",
+    "historical_lock": {
+      "path": "desktop/bootstrap/verification-lock.json",
+      "length": 10152,
+      "sha256": "73021aaa1dbed8a68ea1c4836965bb7abcdfd3236e666e72bf77fff8e42f4e4d"
+    },
+    "historical_authority": "UNCHANGED_NO_RESET"
+  },
+  "not_run": [
+    "Native/vendor import/LoadLibrary/collect/staging/prepare/compiler/signature verification/build",
+    "Downloads/install/host environment probes/DB/HTTP",
+    "ACL/security/delete/push/deploy",
+    "Post-test single deselected expected-reason correction execution"
+  ],
+  "next_action": "PM single08 delta review of final source plus recorded26PASS and explicit post-test test-only delta; no native activation",
+  "shared_writes": "NONE_PM_ONLY",
+  "shared_sync": "WINERROR5_NOT_RETRIED",
+  "completed_utc": "2026-10-31T09:41:04.3517776+00:00"
+}

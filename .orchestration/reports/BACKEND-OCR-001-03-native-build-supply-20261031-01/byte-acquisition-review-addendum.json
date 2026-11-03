@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "status": "REVIEW_REQUIRED_STARTUP_ISOLATION_UNVERIFIED",
+  "agent_id": "01a18fbc-15db-7871-b3ce-72a5e7b9b358",
+  "requested_model": "gpt-6.1-sol/high",
+  "actual_model": "unverified",
+  "finding_priority": "P2",
+  "finding": "Observed Python started with -B and inherited environment; site startup/PYTHONPATH/PYTHONHOME can apply before script guards. Exit0 does not establish isolated startup.",
+  "actual_vendor_code_execution": "NOT_ESTABLISHED; no such execution was observed",
+  "known_observed_facts": "Exact GET1/SHA512/SHA256/length, static member receipt and real exits/drain/postpins retained",
+  "guard_scope": "Reader explicitly blocks socket/ctypes/subprocess/collect/build after startup; no guarantee claimed for earlier interpreter hooks",
+  "prior_result_scope": "byte-acquisition-result.json not_run fields describe operation calls and requested scope; whole-process startup absence of effects is UNVERIFIED",
+  "no_changes_to_fixed_executed_inputs": true,
+  "additional_invocations": 0,
+  "download_grant": "CONSUMED_NO_RETRY_NO_RESET",
+  "future_option": {
+    "requires": "PM exact activation and08 required review; not activated here",
+    "reuse_existing_package": "python.3.12.10.nupkg exact0eb85c…; no GET",
+    "executable": "C:/Dev/qa-visual-automation/.venv/Scripts/python.exe",
+    "argv_prefix": [
+      "-I",
+      "-S",
+      "-B"
+    ],
+    "scope": "Only minimal corrected static observation/capture using fresh evidence names, no product/source/native/build or package import",
+    "reason": "Ignore Python env/path and site hooks for standard-library-only observer; keep bounded ZIP/effect guards"
+  },
+  "next_owner": "PM with08",
+  "created_utc": "2026-10-31T10:02:58.2800614+00:00"
+}

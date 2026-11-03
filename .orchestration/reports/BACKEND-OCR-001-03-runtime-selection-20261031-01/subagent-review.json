@@ -1,0 +1,12 @@
+{
+  "duplicate": "Corrected before fixed test plan",
+  "independent08": "PENDING_PM_REVIEW",
+  "scope": "Runtime33 selection source delta; no PE parser re-review",
+  "native_execution": "NOT_RUN",
+  "actual_model": "unverified",
+  "finding": "Old PE-only deselected extra_alias and duplicate cases reject via earlier RUNTIME_SELECTION_COLLISION; expected reason needs update",
+  "requested_model": "gpt-6.1-sol/high",
+  "agent_id": "01a18fbc-15db-7871-b3ce-72a5e7b9b358",
+  "other_major_findings": "NONE",
+  "extra_alias": "Pending test terminal to avoid modifying pinned inputs"
+}

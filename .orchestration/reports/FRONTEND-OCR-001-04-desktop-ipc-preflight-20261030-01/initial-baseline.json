@@ -1,0 +1,71 @@
+{
+  "rawChunk": "b5e509",
+  "note": "Before source creation; two claimed paths observed absent in fb0d79. PM later updated AGENTS, observed/read in eadf3c. No Owner04 AGENTS writes.",
+  "paths": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 33615,
+      "sha256": "FEC37ABA3C94B8A4CB2F25B961160907FFA7470935FD5B2695290062468FDE00"
+    },
+    {
+      "path": ".orchestration/handoffs/ARCH-OCR-001-02-desktop-ipc-preflight-slice-20261030-01.md",
+      "bytes": 9426,
+      "sha256": "2430F6BFF442434DF0C638F9D8483058014CEDEEC9C668F42A44F6B2D9394E5B"
+    },
+    {
+      "path": "docs/architecture/desktop-local-contract-r3.md",
+      "bytes": 84523,
+      "sha256": "2B4EE1F81FC877D074903CCBFEA05AFEF164EA6E2E007031EF2023A78BE2E0E3"
+    },
+    {
+      "path": "frontend/lib/api.ts",
+      "bytes": 11838,
+      "sha256": "D6EF85996AF23B93736D4FBFD09117EF24A6E3F2011EDFBE17A80D65B0D356E5"
+    },
+    {
+      "path": "frontend/lib/types.ts",
+      "bytes": 9859,
+      "sha256": "9B2168F035A08EDAACB82DD6C47B1127EADAC565249B4CBC08735B5BCC052757"
+    },
+    {
+      "path": "frontend/lib/pending-ocr-request.ts",
+      "bytes": 3473,
+      "sha256": "12589295FC1FD19AE6A9473AFDBD1F1A0EDB71AF259CBF4B0C5654E37B9F0975"
+    },
+    {
+      "path": "frontend/components/screenshots.tsx",
+      "bytes": 31601,
+      "sha256": "852687D077235444B61D00D7596EEE2026B83FC701484907A43E700C71462684"
+    },
+    {
+      "path": "frontend/package.json",
+      "bytes": 793,
+      "sha256": "D0FC3711F372C21581A66757133F2171F34C05D5F6331F1B39DB0A17956198BD"
+    },
+    {
+      "path": "frontend/package-lock.json",
+      "bytes": 98458,
+      "sha256": "052FF56EE2FDF803215CB0B7D347D76535F44C71B9A57AAD509ED6EE70EB6D77"
+    },
+    {
+      "path": "frontend/vitest.config.mts",
+      "bytes": 265,
+      "sha256": "BF3D742A3447FDB1CB11D3864801A52BB0BB1BB95F2257E020EC414D10F8E6B9"
+    },
+    {
+      "path": "frontend/tsconfig.json",
+      "bytes": 640,
+      "sha256": "3314E0E726CB680F36A137B20587A1CA2AD6F9B194F85126E6B4FA390BE2265A"
+    },
+    {
+      "path": "frontend/tests/setup.ts",
+      "bytes": 241,
+      "sha256": "1CF89837AD34176D1B92154F69BE7CDCBDC2B9CB12E5B1480F4FBF9C18FC5513"
+    },
+    {
+      "path": "frontend/scripts/trace-vitest-net-use.cjs",
+      "bytes": 2463,
+      "sha256": "01C84964E9D5269E4D61E692B3B692A8E37F0EA98384FB294E86E287B11E79EC"
+    }
+  ]
+}

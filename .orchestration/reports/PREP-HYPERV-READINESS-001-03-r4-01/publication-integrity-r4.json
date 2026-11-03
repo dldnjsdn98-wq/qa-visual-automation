@@ -1,0 +1,254 @@
+{
+  "schema_version": 4,
+  "candidate_id": "PREP-HYPERV-READINESS-001/03/r4-01",
+  "scope": "STATIC_PUBLICATION_INTEGRITY_ONLY",
+  "status": "MATCH_NAMED_DATA_BINDINGS_NOT_BEHAVIORAL_PASS",
+  "candidate_pin": {
+    "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/candidate.json",
+    "sha256": "b4dae85f12d6440c0c6c4a2f90e1c3b49395d47114aa5ee5860d6d2f03215720",
+    "bytes": 19276
+  },
+  "published_file_pins": [
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/readiness.ps1",
+      "sha256": "165d01e64a931ae874ee4892aeda2cc7ac1343075a07b83846364f5c40e87670",
+      "bytes": 12167,
+      "change": "MODIFIED_OWN_REVIEWED_SOURCE"
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/readiness_policy.py",
+      "sha256": "5b8fd3043a4bdd6fc40afb3824ba08b5d6c7c2bcc8fb074897df7bd593a1c2d5",
+      "bytes": 44600,
+      "change": "MODIFIED_OWN_REVIEWED_SOURCE"
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/payload_source_fake.py",
+      "sha256": "509af3b8a875682274dd5870bf252770bcd58daa071432bc4aea886be912a332",
+      "bytes": 36983,
+      "change": "MODIFIED_OWN_REVIEWED_SOURCE"
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/test_readiness_policy.py",
+      "sha256": "dcfc59ed2360a37509bad4acc6cb510d67ce48fb9149d5dc956efd7e9fb9f91c",
+      "bytes": 44824,
+      "change": "MODIFIED_OWN_REVIEWED_SOURCE"
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/agent-binding.js.txt",
+      "sha256": "a08c2045a52ea8b39e4e6ea8a357527f033f03c48033c13fd669fc6e531e9260",
+      "bytes": 20347,
+      "change": "MODIFIED_OWN_REVIEWED_SOURCE"
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/test_payload_stream_regression.py",
+      "sha256": "53e705e5e1cb067792981f8d01ad9a031320fdbfe2f96f0e9302a94d1036424e",
+      "bytes": 17482,
+      "change": "CREATED_R4_PUBLICATION"
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/test_evidence_regression.py",
+      "sha256": "f0b159bc8bc2073c1ff4bb5c24aebd844b78151f715ba06b751d9a26df4f2a94",
+      "bytes": 19075,
+      "change": "CREATED_R4_PUBLICATION"
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/agent_source_fake.py",
+      "sha256": "377cb018969d34b2698b8e1cfb41becfce28edb06342bb67f8748d6a9d3debfb",
+      "bytes": 31973,
+      "change": "CREATED_R4_PUBLICATION"
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/test_agent_source_regression.py",
+      "sha256": "d008bc55310f63d2e3bc450784494808090cb5c08d187c909eb01305e910c77c",
+      "bytes": 26134,
+      "change": "CREATED_R4_PUBLICATION"
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/before/readiness.ps1.txt",
+      "sha256": "3dea0d9e74810df766f4e089773471d4b15225ba2a8c6f7dcb0bab0f84ff5ca4",
+      "bytes": 12034,
+      "change": "CREATED_R4_PUBLICATION"
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/before/readiness_policy.py.txt",
+      "sha256": "3b849f0add477cb4dcb7156f943dfc38727ea2dcd845f99a8ba7b69759b518a8",
+      "bytes": 36307,
+      "change": "CREATED_R4_PUBLICATION"
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/before/payload_source_fake.py.txt",
+      "sha256": "a10e2e5d4fc48343e86146c54f691d24315e04a55190216a0f887eca9f6095e1",
+      "bytes": 10086,
+      "change": "CREATED_R4_PUBLICATION"
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/before/test_readiness_policy.py.txt",
+      "sha256": "0cee1488acb9a50f8163c504e973a51d9ee99439c8b43a820a8bc2e59dab56bf",
+      "bytes": 44209,
+      "change": "CREATED_R4_PUBLICATION"
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/before/agent-binding.js.txt.txt",
+      "sha256": "4be8eb83f481f127538d429cd9c5873c775b5314719f1258c6067f62207c08de",
+      "bytes": 20347,
+      "change": "CREATED_R4_PUBLICATION"
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/test-case-map-r4.json",
+      "sha256": "f00c7d44cbc36b6c2fd5bed1cda7264134bb32a842f1637fe7a0bc21e9dcf89f",
+      "bytes": 64211,
+      "change": "CREATED_R4_PUBLICATION"
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/source-diff-summary.json",
+      "sha256": "bea215162a37345526b362362a7d6033877057eab72f2297a040ea6a4a01c324",
+      "bytes": 6580,
+      "change": "CREATED_R4_PUBLICATION"
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/invocation-r4.json",
+      "sha256": "0cc559b2a9322e688e8eca22a214a9cd80b0738d7ffb5c63d555200eb3a95f6a",
+      "bytes": 13822,
+      "change": "CREATED_R4_PUBLICATION"
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/fake-results-r4.json",
+      "sha256": "299aff420d0472037bc0c60f46db2b882e4b8f2fb99a1e1814e59460d09ec377",
+      "bytes": 5829,
+      "change": "CREATED_R4_PUBLICATION"
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/integration-notes.md",
+      "sha256": "d9cf6b2e2ff42f70c8c0797e854989a1370142bd3344709b6cdfef8f1a30a467",
+      "bytes": 6406,
+      "change": "CREATED_R4_PUBLICATION"
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/lane-a-notes.md",
+      "sha256": "4339e26da76158fbd61fb1f3359f0edf76e41091db6278b49b7e7f040b861958",
+      "bytes": 7827,
+      "change": "CREATED_R4_PUBLICATION"
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/lane-b-notes.md",
+      "sha256": "45b66ec7427412a07347aaa68aaf1f3e83f1bfa60e82ea5dbee1de0416290d24",
+      "bytes": 6583,
+      "change": "CREATED_R4_PUBLICATION"
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/lane-c-notes.md",
+      "sha256": "29d77f4442f7ebb928a9c9e3e57939314ebcbea7901380f0b1395fb8e89b79b3",
+      "bytes": 7381,
+      "change": "CREATED_R4_PUBLICATION"
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/candidate.json",
+      "sha256": "b4dae85f12d6440c0c6c4a2f90e1c3b49395d47114aa5ee5860d6d2f03215720",
+      "bytes": 19276,
+      "change": "CREATED_R4_PUBLICATION"
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01.md",
+      "sha256": "d0d0daa141798ea7897d23a033b365b38686b4036478b56b9f829a18f0471003",
+      "bytes": 14910,
+      "change": "CREATED_R4_PUBLICATION"
+    },
+    {
+      "path": ".orchestration/handoffs/PREP-HYPERV-READINESS-001-03-r4-01.md",
+      "sha256": "a51f232eac8b1f6f6d7e66c2d701679b905bb7a7006a2e9c4d7cf4391106d1e3",
+      "bytes": 8042,
+      "change": "CREATED_R4_PUBLICATION"
+    }
+  ],
+  "self": {
+    "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/publication-integrity-r4.json",
+    "change": "CREATED_R4_PUBLICATION",
+    "bytes": 10460,
+    "sha256": "EXTERNAL_FINAL_PM_MESSAGE_AND_INTAKE_ONLY_NO_SELF_HASH"
+  },
+  "accounting": {
+    "published_files_excluding_self": 25,
+    "published_files_including_self": 26,
+    "modified_files": 5,
+    "created_files_including_self": 21,
+    "publication_bytes_excluding_self": 537435,
+    "pair_bytes_excluding_self": 22952,
+    "publication_bytes_including_self": 547895,
+    "pair_integrity_bytes": 33412,
+    "current_revision_limit_bytes": 1048576,
+    "pair_integrity_limit_bytes": 65536,
+    "within_both_limits": true,
+    "method": "Conservative sum of exact all9 current source/test files,5 before snapshots,8 metadata/notes,candidate,paired report/handoff and this UTF8 JSON. Referenced historical/authority files are not republished. Self byte length solved from exact ASCII JSON+LF serialization then checked by data readback. Raw execution sidefiles absent."
+  },
+  "static_data_checks": {
+    "receipt": "6edd9b",
+    "bound_candidate_inputs": 47,
+    "all_pins_match": true,
+    "immutable_predecessor_entries": 17,
+    "exact_before_snapshots": 5,
+    "current_code_test_adapter_pins": 9,
+    "source_literal_names_match_map": true,
+    "main_definitions": 64,
+    "new_definitions": 73,
+    "new_modules": {
+      "test_payload_stream_regression": 23,
+      "test_evidence_regression": 17,
+      "test_agent_source_regression": 33
+    },
+    "root_aliases": 137,
+    "unique_root_aliases": 137,
+    "all18_requirements_not_run": true,
+    "all7_findings_proposed_independent_open": true,
+    "candidate_ids_equal": true,
+    "fixed_future_test_command_matches": true,
+    "fake_not_run_unknown_counters": true,
+    "original_js_exact_bytes_restored_by_reversing_single_payload_pin": {
+      "receipt": "ab4d4a",
+      "match": true,
+      "pin_occurrences": 1
+    },
+    "fixed_future_launch_input_data": {
+      "receipt": "ab4d4a",
+      "match": true
+    },
+    "scope": "File hashes/bytes,JSON metadata,textual function definition names only; no owner code/parser/runtime/import/collection/test/native execution."
+  },
+  "behavioral_verification": {
+    "status": "NOT_RUN_STATIC_CORRECTION_ONLY",
+    "suite_started": false,
+    "collected": null,
+    "passed": null,
+    "failed": null,
+    "executed_source_sha256": null,
+    "executed_candidate_sha256": null,
+    "exit_code": null,
+    "raw_receipt": null,
+    "execution_time": null,
+    "historical_user_186": "USER_REPORTED_PREDECESSOR_CONTEXT_ONLY_EXECUTION_ATTRIBUTION_UNKNOWN"
+  },
+  "review": {
+    "owner": "CORRECTION_PROPOSED_SOURCE_SUBMITTED",
+    "independent_08": "HYI08-001..007 OPEN_CHANGES_REQUESTED_NOT_EXECUTABLE",
+    "full_prep_done": false,
+    "ready_for_review_promotion": false,
+    "execution_activation": false
+  },
+  "management": {
+    "launch": 0,
+    "R1": 0,
+    "R2": 0,
+    "R3": 0,
+    "input": 0,
+    "poll": 0,
+    "payload": "NOT_RUN",
+    "agent": "NOT_RUN",
+    "grant": "UNCONSUMED"
+  },
+  "delivery": {
+    "state_at_publication": "PENDING_NATIVE_PM_MESSAGE",
+    "receipt_source": "Native authorized send_message_to_thread tool result, not this immutable publication.",
+    "pm_intake_start": "NOT_CLAIMED",
+    "independent_acceptance": "NOT_CLAIMED"
+  },
+  "next_gate": "PM exact bounded intake then separately supported current-candidate pure verification authority/evidence; independently activated08 closure/executable review; PM separate exact one-attempt activation. No human rerun request or pending-step promotion."
+}

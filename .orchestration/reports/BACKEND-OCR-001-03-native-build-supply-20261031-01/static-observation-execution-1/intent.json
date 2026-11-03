@@ -1,0 +1,12 @@
+{
+  "plan_sha256": "edad9e3fc656b50e7b4bec740910e7fc2f535bfa00112ecb1902d3cc7bd42d3f",
+  "wrapper_pid": 56576,
+  "executable": "C:/Dev/qa-visual-automation/.venv/Scripts/python.exe",
+  "argv": [
+    "-B",
+    "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-native-build-supply-20261031-01\\observe-package.py"
+  ],
+  "attempt": 1,
+  "maximum_attempts": 1,
+  "started_utc": "2026-10-31T09:59:56.1339768+00:00"
+}

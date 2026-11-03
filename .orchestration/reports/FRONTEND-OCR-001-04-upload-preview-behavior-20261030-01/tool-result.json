@@ -1,0 +1,7 @@
+{
+  "chunk_id": "2cfa2f",
+  "wall_time_seconds": 2.8089599,
+  "exit_code": 0,
+  "original_token_count": 136,
+  "output": "START_UTC=2026-10-30T09:54:55.7369740Z\r\n\n> qa-visual-automation-web@0.1.0 test\n> vitest run tests/upload-preview.test.tsx\n\nSPAWN_DIAGNOSTIC {\"event\":\"spawn-attempt\",\"pid\":15304,\"call\":1,\"executableClass\":\"WINDOWS_SYSTEM32_CMD\",\"commandSignature\":\"NET_USE_TOKEN_PRESENT\",\"argc\":5}\n\n RUN  v5.0.1 C:/Dev/qa-visual-automation/frontend\n\n\n Test Files  1 passed (1)\n      Tests  5 passed (5)\n   Start at  18:54:56\n   Duration  1.81s (environment 57%, tests 20%, setup 17%, transform 5%, import 1%)\n\nEND_UTC=2026-10-30T09:54:58.4100236Z\r\nEXIT_CODE=0\r\n"
+}

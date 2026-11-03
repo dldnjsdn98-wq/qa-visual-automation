@@ -1,0 +1,12 @@
+{
+  "scope": "R2_TRANSPORT_WIRE_SOURCE_FAKE_DELIVERY_ONLY",
+  "destination_thread_id": "01a06f36-8c18-7e01-8783-34f726415b9b",
+  "tool_isError": false,
+  "state": "DELIVERED_ONLY",
+  "report_sha256": "d0d494541b2c3b488e96e6b7cc0bbcc79d85f686798e00eeed432362837a5ceb",
+  "handoff_sha256": "81daa7aeb4362b5c31eade05c966ce5b8e986192bc9869c0fbcf6c09a15e432c",
+  "independent_review": "PENDING",
+  "review_start": "NOT_CONFIRMED",
+  "actual02_authorized": false,
+  "additional_test_invocations": 0
+}

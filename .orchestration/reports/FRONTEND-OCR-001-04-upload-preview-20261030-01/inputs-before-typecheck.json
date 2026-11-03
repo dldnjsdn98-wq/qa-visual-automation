@@ -1,0 +1,47 @@
+[
+  {
+    "path": "frontend/components/screenshots.tsx",
+    "bytes": 31601,
+    "sha256": "852687d077235444b61d00d7596eee2026b83fc701484907a43e700c71462684"
+  },
+  {
+    "path": "frontend/tests/upload-preview.test.tsx",
+    "bytes": 6869,
+    "sha256": "9e60489f603e427ad76319ed1a9c0dae978c59c76ca1822e8f0ef05045ad46b2"
+  },
+  {
+    "path": "frontend/tests/image-recovery.test.tsx",
+    "bytes": 8229,
+    "sha256": "69d332bdbb780cb2b6f7167db5dd1f58658fa7597c3532018998313b5d82fda6"
+  },
+  {
+    "path": "frontend/components/common.tsx",
+    "bytes": 6098,
+    "sha256": "c92d73a68150297da8e74b10358f6887eb00bc839a44178d911d3aa1c4de4d16"
+  },
+  {
+    "path": "frontend/lib/api.ts",
+    "bytes": 11838,
+    "sha256": "d6ef85996af23b93736d4fbfd09117ef24a6e3f2011edfbe17a80d65b0d356e5"
+  },
+  {
+    "path": "frontend/app/globals.css",
+    "bytes": 8027,
+    "sha256": "4a9f5dc22b65a12f8a8465cce9818032c2b98ee63f6099f9359a76a21211fad8"
+  },
+  {
+    "path": "frontend/package.json",
+    "bytes": 793,
+    "sha256": "d0fc3711f372c21581a66757133f2171f34c05d5f6331f1b39db0a17956198bd"
+  },
+  {
+    "path": "frontend/vitest.config.mts",
+    "bytes": 265,
+    "sha256": "bf3d742a3447fdb1cb11d3864801a52bb0bb1bb95f2257e020ec414d10f8e6b9"
+  },
+  {
+    "path": "AGENTS.md",
+    "bytes": 29346,
+    "sha256": "4ef46366c50c315319ec19c73a54951bc04db326f416f8531631ceedeb6f1e80"
+  }
+]

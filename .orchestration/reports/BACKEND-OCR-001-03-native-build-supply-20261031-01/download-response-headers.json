@@ -1,0 +1,9 @@
+{
+  "url": "https://api.nuget.org/v3-flatcontainer/python/3.12.10/python.3.12.10.nupkg",
+  "status": 200,
+  "reason": "OK",
+  "http_version": "1.1",
+  "response_headers": "ETag: 0x8DD76A5F662F0DD\r\nx-ms-request-id: 470b9118-901e-002f-6dfa-5bb03c000000\r\nx-ms-version: 2009-09-19\r\nx-ms-meta-da7b2905_0f3c_4262_921c_b1593d1336f1_ESRP_RequestId: 133341cc-971d-4426-b484-25d6e70c99e1\r\nx-ms-meta-SHA512: u9pNz2iKlCEbYtUJaKkbOPMF0LjR7NkCafdKhvigpPzrt8oWKgdTpHaR6z3wyWQAm9PYGUxv0Zr66NX9AeHMDw==\r\nx-ms-lease-status: unlocked\r\nx-ms-blob-type: BlockBlob\r\nAccess-Control-Expose-Headers: x-ms-request-id,Server,x-ms-version,x-ms-meta-da7b2905_0f3c_4262_921c_b1593d1336f1_ESRP_RequestId,x-ms-meta-SHA512,Content-Type,Cache-Control,ETag,Last-Modified,Content-MD5,x-ms-lease-status,x-ms-blob-type,Content-Length,Date,Transfer-Encoding\r\nAccess-Control-Allow-Origin: *\r\nCache-Control: max-age=86400\r\nDate: Sat, 31 Oct 2026 09:58:15 GMT\r\nConnection: keep-alive\r\nX-Content-Type-Options: nosniff\r\nStrict-Transport-Security: max-age=31536000; includeSubDomains\r\nX-CDN-Rewrite: Lowercase blobs in v3-flatcontainer\r\nAkamai-GRN: 0.57042017.1793440695.fb28e10\r\n",
+  "content_headers": "Content-Length: 14515433\r\nContent-Type: application/octet-stream\r\nContent-MD5: QG0POGRIsOQ1omBeX2dV4A==\r\nLast-Modified: Tue, 08 Apr 2025 14:02:13 GMT\r\nExpires: Sun, 01 Nov 2026 09:58:15 GMT\r\n",
+  "observed_utc": "2026-10-31T09:58:16.2973554+00:00"
+}

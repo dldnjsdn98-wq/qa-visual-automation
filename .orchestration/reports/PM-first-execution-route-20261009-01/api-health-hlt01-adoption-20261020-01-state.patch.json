@@ -1,0 +1,47 @@
+{
+  "operations": [
+    {
+      "expected": "SOURCE_PREPARED_VALIDATION_INCOMPLETE_REVIEW_DISPATCHED",
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_health_preparation",
+        "status"
+      ],
+      "value": "CHANGES_REQUESTED_HLT01_VALIDATION_CAP_EXHAUSTED"
+    },
+    {
+      "expected": "08_SOURCE_AND_TEST_DELTA_SEND_SUCCEEDED_PENDING",
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_health_preparation",
+        "review"
+      ],
+      "value": "CHANGES_REQUESTED_HLT01_PM_ADOPTED"
+    },
+    {
+      "expected": null,
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_health_preparation",
+        "review_disposition_20261020"
+      ],
+      "value": {
+        "final_test_sha256": "30ba1207ffac846fb244f3db16cbd8b77c60795c2d74a798396a73f409eb5da4",
+        "handoff_sha256": "c474cf7d1fc3aefa07c10da94645db02fc61290c85283c66bdf67a13691f8bdb",
+        "runtime_activated": false,
+        "PM_pins_match": true,
+        "additional_test_authorized": false,
+        "PM_new_tests": 0,
+        "policy_decision": "Same-purpose2/max2 exhausted; autonomous development does not itself override explicit cap",
+        "PM_whole_read_pair": true,
+        "finding": "HLT-01_OPEN",
+        "report_sha256": "7f1a01c6a54a77b3e6f023385ac25382201ef6c2997a95269fcc9e6e2df3158e",
+        "next": "Request narrow human exception for ONE fixed corrected pure suite; preserve failures and require08 result review",
+        "classification": "Two test-logic failures; material oracle correction NOT_RUN; no permission/environment failure"
+      }
+    }
+  ]
+}

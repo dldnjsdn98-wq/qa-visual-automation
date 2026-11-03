@@ -1,0 +1,26 @@
+{
+  "all25InputsUnchanged": true,
+  "measuredUtc": "2026-10-30T00:41:17.5501919Z",
+  "evidence": [
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\refresh-layout-preflight.json",
+      "bytes": 1118,
+      "sha256": "e5a4200af0fc118b16dc8bb53a9b4141fa99f61e0d5d9565dd6a930195928693"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\refresh-layout-ui.json",
+      "bytes": 2725,
+      "sha256": "1f726f25503779d3d40f868ae77e26c7b0053500ca564e04634c4a96b2f6180c"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\refresh-layout-capture.jpg",
+      "bytes": 585986,
+      "sha256": "952f2bdc04d4455454b0a4469925327bb707b57c2455b1c034c9790830a21e6b"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\refresh-layout-result.json",
+      "bytes": 1175,
+      "sha256": "9cee0c9aa63d450f5039fdae6d35b73fdd9ad67586c8fc6cf5a362243944bbdb"
+    }
+  ]
+}

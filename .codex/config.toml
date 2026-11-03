@@ -13,7 +13,7 @@ service_tier = "default"
 # 샌드박스 밖 작업은 자동 허용되지 않으며 실패할 수 있습니다.
 approval_policy = "on-request"
 approvals_reviewer = "auto_review"
-sandbox_mode = "workspace-write"
+sandbox_mode = "danger-full-access"
 
 # 최상위 설정은 첫 번째 [섹션]보다 위에 둡니다.
 # 이 지침은 작업 방식이며, 보안 제한을 강제하는 장치는 아닙니다.
@@ -84,7 +84,7 @@ network_access = true
 
 [windows]
 # Windows 네이티브 샌드박스 방식입니다. Full access가 아닙니다.
-sandbox = "elevated"
+sandbox = "unelevated"
 
 [mcp_servers.node_repl]
 # 공통 설정에 기존 node_repl의 command와 env 등이 남아 있어야 합니다.

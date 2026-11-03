@@ -21,3 +21,4 @@ storage/local/*
 !captures/**/.gitkeep
 !storage/local/.gitkeep
 
+/storage/prototype-isolated-20261014/

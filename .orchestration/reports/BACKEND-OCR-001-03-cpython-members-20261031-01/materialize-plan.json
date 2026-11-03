@@ -1,0 +1,15 @@
+{
+  "purpose": "Observed member facts only; no build/runtime/downloaded-code execution",
+  "builder_sha256": "909312e5f4bf6bb6888f7730367cb5424b95c49fa5f5467b5713bc2a2b1367dd",
+  "test_sha256": "814d1b5dd2abdbc8fbbf069a217b498511c94f748911803fff2617eeba924045",
+  "script_sha256": "bf0b91631cc059b2897c99b96e917328caa9d7707e7acfc36022f1be0d355bb3",
+  "archive_sha256": "4acbed6dd1c744b0376e3b1cf57ce906f9dc9e95e68824584c8099a63025a3c3",
+  "executable": "C:/Dev/qa-visual-automation/.venv/Scripts/python.exe",
+  "argv": [
+    "-B",
+    "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-cpython-members-20261031-01\\materialize-input.py"
+  ],
+  "maximum_invocations": 1,
+  "scope": "Pure source import plus bounded ZIP byte observations into exact owned new candidate file",
+  "provider_qualification": "NOT_VERIFIED"
+}

@@ -1,0 +1,284 @@
+{
+  "status": "NOT_MATERIALIZED",
+  "staticResult": "READY_FOR_REVIEW_NOT_RUNTIME_GO",
+  "executionGo": false,
+  "packageRoot": "C:/Dev/qa-visual-automation/.orchestration/reports/PREP-DESKTOP-ISOLATION-MANIFEST-001-04",
+  "entries": [
+    {
+      "file": "README.md",
+      "size": 3961,
+      "sha256": "d8a9022f7c1062f000a15c266b44b0b32953b0244a80c089d861236cf548f145"
+    },
+    {
+      "file": "commands.md",
+      "size": 9069,
+      "sha256": "70694695e8b1a7a51364172bc671678ce2cea638f60da66600e9ccf1581c985a"
+    },
+    {
+      "file": "constraints.json",
+      "size": 7388,
+      "sha256": "cd8f292b7f110d8eb31fcb9405294c758d5d22d058e85dabf0a10886aebd4eac"
+    },
+    {
+      "file": "generate-command-output-02.txt",
+      "size": 3008,
+      "sha256": "120c5ccdb207e18b4b576ae5376cdd893679cda2e5f86d5fe53e2099d8dd94e4"
+    },
+    {
+      "file": "generate-command-output-03.txt",
+      "size": 3008,
+      "sha256": "4a2487a332c2e0477b66414e1c19ca78bfc5c30fce7cfb86cf80d8f28e3237ae"
+    },
+    {
+      "file": "generate-command-output.txt",
+      "size": 3008,
+      "sha256": "7b3d5107afcfabe8f10b22f70910b2f03a5a16a16b28636915d4ed35baf0305a"
+    },
+    {
+      "file": "generate.mjs",
+      "size": 16687,
+      "sha256": "10dec399e1a05c589afd075034ca66f7127170d7f64e9daac6ed7d8410b61eea"
+    },
+    {
+      "file": "inventory-ui-executed-01.mjs",
+      "size": 3623,
+      "sha256": "eab9650348caec503fdc4c985fb521402cfddd5dc61267d3f96d72968e5c4a10"
+    },
+    {
+      "file": "io.mjs",
+      "size": 901,
+      "sha256": "5458b9908ce114a4bb4d4c1d63bb9404d108b0573dd8fb8539eccb6774f1d791"
+    },
+    {
+      "file": "manifest-initial-01.json",
+      "size": 15172017,
+      "sha256": "305f08e125cdc5c34b7867ed9f3309713bb37c4cc1f75ff0b1c184cbebbd5f33"
+    },
+    {
+      "file": "manifest-intermediate-02.json",
+      "size": 15172017,
+      "sha256": "305f08e125cdc5c34b7867ed9f3309713bb37c4cc1f75ff0b1c184cbebbd5f33"
+    },
+    {
+      "file": "manifest.json",
+      "size": 15172017,
+      "sha256": "305f08e125cdc5c34b7867ed9f3309713bb37c4cc1f75ff0b1c184cbebbd5f33"
+    },
+    {
+      "file": "model.mjs",
+      "size": 9998,
+      "sha256": "06dc17beb22e24fc8334e92570cecc9df6199f8db839f771a621a135d01dbbc9"
+    },
+    {
+      "file": "pin-package.mjs",
+      "size": 6876,
+      "sha256": "28937f2d504a1810fd1438d14a484a6a29f9c562f7d9f2abb85aec568392a100"
+    },
+    {
+      "file": "schema.json",
+      "size": 9220,
+      "sha256": "f67115a434563a15325fcab757ccc0f933658df7ded5c89c84a288e52810ac76"
+    },
+    {
+      "file": "support-inputs.md",
+      "size": 2452,
+      "sha256": "3fb9f47a357c034029e8ddaa73df621d97ce7e51923cb337ab4f9225b956122f"
+    },
+    {
+      "file": "ui-command-output.txt",
+      "size": 64,
+      "sha256": "c0ba1e7953e9692aaab2337df1e4ffc034fb9ad625a517bb44e75880709dcc2f"
+    },
+    {
+      "file": "ui-inputs.json",
+      "size": 16176,
+      "sha256": "18ff4baaa14deba25f11c102bab9ab1b6464bb9b95fe20d13ce0cfdd464a230d"
+    },
+    {
+      "file": "validate-command-output-01.txt",
+      "size": 757,
+      "sha256": "c267cfa68c62759cf7a8f82c42760c00f173a58ea62bbf4d27440a7ba1ad91ce"
+    },
+    {
+      "file": "validate-command-output-02.txt",
+      "size": 376,
+      "sha256": "bdcf027f8217388e8a43598402ceda102d2cd3ff039a8737e7b9fa6b6a3ea258"
+    },
+    {
+      "file": "validate-command-output-03.txt",
+      "size": 376,
+      "sha256": "c684e7b8b4984322df777a83abedfabc6e7c8b4352795a58d05316c128963764"
+    },
+    {
+      "file": "validate-command-output-04.txt",
+      "size": 376,
+      "sha256": "522ceb5fd4510232fdfd80dcffc16af011637227989365f770334ed0ee5c0918"
+    },
+    {
+      "file": "validate.mjs",
+      "size": 16982,
+      "sha256": "e42fd9b737c1ed7d1cdae667c7875977ca3f9998d53684ea0dfc8e7d21d12614"
+    },
+    {
+      "file": "validation-initial-02.json",
+      "size": 5076,
+      "sha256": "0db71d3e42e88af86ef65669dee8b71893a866f75731879108c6c92cf10796c1"
+    },
+    {
+      "file": "validation-intermediate-03.json",
+      "size": 6071,
+      "sha256": "2ebf46048f92f01e26c28ccad19d3611ce09bd8c2996ebf9c946828cd6d2f2e1"
+    },
+    {
+      "file": "validation.json",
+      "size": 6432,
+      "sha256": "25199e4a5d19b372a5c11d17994d53557e02cdc9401539076354b487df4b88df"
+    }
+  ],
+  "totalBytes": 45647936,
+  "primaryManifest": "manifest.json",
+  "schema": "schema.json",
+  "validation": "validation.json",
+  "constraints": "constraints.json",
+  "preservedOwnPreliminary": [
+    "manifest-initial-01.json",
+    "manifest-intermediate-02.json",
+    "validation-initial-02.json",
+    "validation-intermediate-03.json",
+    "validate-command-output-01.txt",
+    "generate-command-output.txt",
+    "inventory-ui-executed-01.mjs"
+  ],
+  "inputPins": [
+    {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/reports/ARCH-DESKTOP-PROOF-ISOLATION-001-02.md",
+      "size": 25098,
+      "sha256": "4f620219fe35295b9be471ad272fc925c0e5ec943828505fe68dc1b56f5cb702"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/handoffs/ARCH-DESKTOP-PROOF-ISOLATION-001-02.md",
+      "size": 10885,
+      "sha256": "3e5ce545c4f2c86e3b1f0139e5618b25884c3187da4d520032eb0aba7e2b7afe"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/reports/REVIEW-DESKTOP-PROOF-ISOLATION-001-08.md",
+      "size": 17277,
+      "sha256": "442cbbf79f3f2d9548f22e3bad36a9225b14f9c3025b0b40e680c3cfe1187105"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/handoffs/REVIEW-DESKTOP-PROOF-ISOLATION-001-08.md",
+      "size": 8583,
+      "sha256": "04be7676e05380bcf27135568bf241fe52a8067bdb7bd9840048ee12c6f76611"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/reports/REVIEW-DESKTOP-DEPENDENCY-COPY-001-08-r2.md",
+      "size": 12012,
+      "sha256": "a4afafd84278f2b8f9729f96f7601e4a485ae7d6e186873c7e7380b54609d2b1"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/handoffs/REVIEW-DESKTOP-DEPENDENCY-COPY-001-08-r2.md",
+      "size": 6952,
+      "sha256": "b4a934f11e6221770b2cc44abdbb50d268e5e923c9848b7f4d8ca617834c9cc3"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/architecture/desktop-local-contract-r3.md",
+      "size": 84523,
+      "sha256": "2b4ee1f81fc877d074903ccbfea05afef164ea6e2e007031ef2023a78be2e0e3"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/reports/PLAN-DESKTOP-DEPENDENCY-COPY-001-04/evidence-manifest.json",
+      "size": 2438,
+      "sha256": "62af2ef98e8dc800250891fdd1662e30f5aca994a4c51bcc88c1b953c1dca976"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/reports/PLAN-DESKTOP-DEPENDENCY-COPY-001-04/bind-lock.mjs",
+      "size": 4114,
+      "sha256": "f7904bdc7ef89389270f296835c6e9180a1560ac088c79b0bb960a25a58855f5"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/reports/PLAN-DESKTOP-DEPENDENCY-COPY-001-04/collect.mjs",
+      "size": 10315,
+      "sha256": "7ea8ed0d73087b1d296123f03c9f0206a0448513fccdb30395dc49e7a71bfad7"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/reports/PLAN-DESKTOP-DEPENDENCY-COPY-001-04/commands.md",
+      "size": 4703,
+      "sha256": "f4127b1d88714ea98bb07c148b0f4dcc13c8099cda4702c0b5192de7bceadea5"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/reports/PLAN-DESKTOP-DEPENDENCY-COPY-001-04/empty.txt",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/reports/PLAN-DESKTOP-DEPENDENCY-COPY-001-04/files.json",
+      "size": 6935572,
+      "sha256": "03bccebc8bba5a9ea6742190bb99cf514701a8c65d720fc795802af2b5c80473"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/reports/PLAN-DESKTOP-DEPENDENCY-COPY-001-04/git-check.txt",
+      "size": 251,
+      "sha256": "029a51880b19c6993de3ca50876da41743bd12d0ba97914f10a341d631f7c229"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/reports/PLAN-DESKTOP-DEPENDENCY-COPY-001-04/graph.json",
+      "size": 447944,
+      "sha256": "12f2941ced2d561c57bf8c8c2c770a71d76c4345b54d3b72268128ea1361d543"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/reports/PLAN-DESKTOP-DEPENDENCY-COPY-001-04/lock-binding-initial.json",
+      "size": 23162,
+      "sha256": "2d32a379e44e3a2be5cd5a4985b86d18442b6d9c6d80fcac4b7ab455a5b74545"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/reports/PLAN-DESKTOP-DEPENDENCY-COPY-001-04/lock-binding.json",
+      "size": 62020,
+      "sha256": "040205835b919da693858ca758e087bcf34bace47c45ba3de9bf8f099f82a8f4"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/reports/PLAN-DESKTOP-DEPENDENCY-COPY-001-04/project.mjs",
+      "size": 5539,
+      "sha256": "f146f36364faa4b7f0ad504602cc1f1062fc52f86018086ba9641bedb09c3ad6"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/reports/PLAN-DESKTOP-DEPENDENCY-COPY-001-04/projection.json",
+      "size": 215510,
+      "sha256": "f6431c06efdd77dee9711ba5bd25ff3146917f55bfd2b9eb0aef0d55bf4163a0"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/reports/PLAN-DESKTOP-DEPENDENCY-COPY-001-04/proposed-files.json",
+      "size": 5910003,
+      "sha256": "01036801beafb55cf42ff3b65b4cc9efeb445748e799a41801d116bb5e1f5646"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/reports/PLAN-DESKTOP-DEPENDENCY-COPY-001-04/sidecar-inputs.md",
+      "size": 3370,
+      "sha256": "7cb80097525721b62d9bffa14610baff0363f93159d658d482065033730fde7d"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/reports/PLAN-DESKTOP-DEPENDENCY-COPY-001-04/summary.json",
+      "size": 4097,
+      "sha256": "7cad7ded997df6d30a464b1393c5431b53f5bbc991078ef6601d6f04fb228be5"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/reports/PLAN-DESKTOP-DEPENDENCY-COPY-001-04/validation.json",
+      "size": 487,
+      "sha256": "42bc4eaca1bb81d0a616779be41e9608fe71cb845a3acc7e81276b0923b8568d"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/reports/PLAN-DESKTOP-DEPENDENCY-COPY-001-04/verify.mjs",
+      "size": 4972,
+      "sha256": "f487aba20994ce7a78f0dc8b6e7a89043510e7349a2d169dc933a9e9bb164039"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\PREP-DESKTOP-ISOLATION-MANIFEST-001-04/ui-inputs.json",
+      "size": 16176,
+      "sha256": "18ff4baaa14deba25f11c102bab9ab1b6464bb9b95fe20d13ce0cfdd464a230d"
+    }
+  ],
+  "authority": {
+    "path": "C:/Dev/qa-visual-automation/.orchestration/handoffs/PM-desktop-isolation-preparation-disposition-20261001-01.md",
+    "sha256": "bb3794d1f69750c5963e5ec90a9cc229e66dcb3c6c9427f6906d5a299c1e5d74"
+  },
+  "outputIndexSelfHash": "Computed externally; not embedded"
+}

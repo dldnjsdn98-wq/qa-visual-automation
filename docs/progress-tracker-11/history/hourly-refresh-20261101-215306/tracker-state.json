@@ -1,0 +1,981 @@
+{
+  "schemaVersion": 1,
+  "contentRevision": 28,
+  "projectSnapshotAt": "2026-11-01T11:48:47.974Z",
+  "approvalEvidenceCutoffAt": "2026-11-01T11:48:47.974Z",
+  "policy": {
+    "dueAfterMinutes": 60,
+    "heartbeatMinutes": 5,
+    "mechanism": "coordinator_observed_heartbeat",
+    "schedulerOwner": "coordinator",
+    "appRunningDetection": "UNVERIFIED",
+    "instantApprovalSubscription": "UNVERIFIED",
+    "noCatchupSupport": "UNVERIFIED",
+    "evidence": ".orchestration/handoffs/PM-progress11-refresh-approval-policy-20261030-01.md; PM direct follow-up: existing 5m heartbeat prompt updated only, separate 2h detector/subscription absent.; Latest direct user request:60-minute updates with5-minute approval polling. External heartbeat automation active; legacy model remains120 minutes pending narrow code alignment/review. App running detector and instant subscription remain unverified.; Current60-minute policy aligned by interval-policy-20261031-01; legacy120 remains readable. Direct user message01a1915b-29b6-7cd1-8f82-3dbdd1bd3131; actual app detection UNKNOWN, instant subscription UNVERIFIED."
+  },
+  "events": [
+    {
+      "id": "review-progress11-r1",
+      "revision": 1,
+      "kind": "internal_review",
+      "status": "resolved",
+      "observedAt": "2026-10-29T23:55:01.000Z",
+      "action": "역할11 JSON·저장 직렬화 두 지적의 독립 재검토",
+      "target": "docs/progress-tracker-11/index.html r1",
+      "command": "UNKNOWN",
+      "reason": "두 지적은 소스·기록 대역 범위에서 CLOSED_SOURCE_AND_RECORDED_DOUBLES로 PM 채택",
+      "risk": "실제 native Web Locks 저장·다중 탭·file origin 수락이 아님",
+      "sourceThread": "01a06f36-8c18-7e01-8783-34f726415b9b",
+      "responsePath": "PM 내부 검토 기록; 사용자 승인 불필요",
+      "sourceVerified": true,
+      "evidence": ".orchestration/handoffs/PM-progress11-r1-native-smoke-20261030-01.md"
+    },
+    {
+      "id": "review-progress11-native-stop",
+      "revision": 1,
+      "kind": "internal_review",
+      "status": "unknown",
+      "observedAt": "2026-10-29T23:58:07.000Z",
+      "action": "native smoke 사전 확인 중단·소유 종료의 최소 결과 intake",
+      "target": "docs/progress-tracker-11/r1-native-smoke-*",
+      "command": "UNKNOWN",
+      "reason": "PM은 owner 중단 증거를 접수하고 독립 intake를 전달. 이후 verdict는 이 데이터 기준 미확인",
+      "risk": "reload0/save0, native 저장 NOT_RUN; 실행 횟수 재사용·리셋 금지",
+      "sourceThread": "01a06f36-8c18-7e01-8783-34f726415b9b",
+      "responsePath": "PM/Reviewer 내부 조율; 사용자 승인 불필요",
+      "sourceVerified": true,
+      "evidence": "PM direct checkpoint; r1-native-smoke-result.json"
+    },
+    {
+      "id": "review-progress11-native-stop",
+      "revision": 2,
+      "kind": "internal_review",
+      "status": "resolved",
+      "observedAt": "2026-10-30T02:27:01.277Z",
+      "action": "native smoke 중단·소유 종료 증거 한정 수락",
+      "target": "docs/progress-tracker-11/r1-native-smoke-*",
+      "command": "UNKNOWN",
+      "reason": "PM saved adoption: ACCEPTED_STOPPED_ATTEMPT_EVIDENCE_ONLY; 소유 종료 독립 확인",
+      "risk": "native NOT_RUN / start1 CONSUMED / retry 불가; 저장 수락 아님",
+      "sourceThread": "01a06f36-8c18-7e01-8783-34f726415b9b",
+      "responsePath": "PM 내부 조율 기록; 새 사용자 승인 요청 아님",
+      "sourceVerified": true,
+      "evidence": "maintenance-evidence-20261030-01.json → nativeStopAdoption"
+    },
+    {
+      "id": "review-binding-r2-focused-fake",
+      "revision": 1,
+      "kind": "internal_review",
+      "status": "resolved",
+      "observedAt": "2026-10-30T02:27:01.277Z",
+      "action": "r2 focused fake 독립 수락·PM 채택",
+      "target": "BACKEND-OCR-001 r2 focused fake",
+      "command": "UNKNOWN",
+      "reason": "ACCEPTED_PINNED_R2_FOCUSED_FAKE_EXECUTION_AND_RECEIPTS_ONLY; PS25·pytest37은 저장된 기존 결과",
+      "risk": "실제 app/driver/caller/threaded concurrency·DB closure 수락 아님; grant 소진",
+      "sourceThread": "01a06f36-8c18-7e01-8783-34f726415b9b",
+      "responsePath": "PM 내부 조율 기록; 새 사용자 승인 요청 아님",
+      "sourceVerified": true,
+      "evidence": ".orchestration/handoffs/REVIEW-OCR-001-08-api-ready-binding-r2-fake-01-20261030-01.md; maintenance-evidence-20261030-01.json"
+    },
+    {
+      "id": "gate-real-integration-entry",
+      "revision": 1,
+      "kind": "internal_review",
+      "status": "unknown",
+      "observedAt": "2026-10-30T02:27:01.277Z",
+      "action": "실제 통합 차단 유지 · DB 종료 UNKNOWN",
+      "target": "actual01 / actual02 real integration route",
+      "command": "UNKNOWN",
+      "reason": "HELD_EXISTING_PREDECESSOR_GUARD; historical DB closure UNKNOWN_UNSATISFIED / real caller NO_REAL_ENTRY_UNQUALIFIED",
+      "risk": "actual02 미승인; 별도 정확한 역사 UNKNOWN 정책 처분 필요. 이 route 차단을 독립 개발 전체로 확대하지 않음",
+      "sourceThread": "01a06f36-8c18-7e01-8783-34f726415b9b",
+      "responsePath": "PM 내부 조율 기록; 새 사용자 승인 요청 아님",
+      "sourceVerified": true,
+      "evidence": ".orchestration/handoffs/PM-real-integration-entry-decision-20261030-01.md"
+    },
+    {
+      "id": "policy-day-autonomy-20261030",
+      "revision": 1,
+      "kind": "internal_review",
+      "status": "resolved",
+      "observedAt": "2026-10-30T02:27:01.277Z",
+      "action": "2026-10-30 통상 개발 자율 진행 정책 반영",
+      "target": "기존 프로젝트 개발·관련 시험·가역적 선택·내부 조율",
+      "command": "UNKNOWN",
+      "reason": "PM 직접 원문 확인 기록: 01a18a93-533a-7491-b36c-5fe3eaba45d9; 2026-10-31 00:00 KST 미만",
+      "risk": "독립 리뷰·단일 writer·실행 횟수·종료 증거 유지; push/배포/삭제/DB파괴/범위 밖 보안/권한 우회 불가; actual02 승인 아님",
+      "sourceThread": "01a06f36-8c18-7e01-8783-34f726415b9b",
+      "responsePath": "PM 내부 조율 기록; 새 사용자 승인 요청 아님",
+      "sourceVerified": true,
+      "evidence": "AGENTS.md; maintenance-evidence-20261030-01.json → dayAutonomy"
+    },
+    {
+      "id": "review-upload-preview-source-type",
+      "revision": 1,
+      "kind": "internal_review",
+      "status": "resolved",
+      "observedAt": "2026-10-30T04:46:24.641Z",
+      "action": "업로드 전 로컬 미리보기 소스·타입 검사 한정 수락",
+      "target": "FRONTEND-OCR-001 / Upload preview",
+      "command": "UNKNOWN",
+      "reason": "ACCEPTED_SOURCE_AND_TYPECHECK_ONLY; 독립 검토·PM 채택, 새 finding0",
+      "risk": "동작 사례5건 NOT_RUN / VALIDATION_INCOMPLETE; Vitest spawn EPERM 재시도·우회 없음; 타입검사2/2 소진",
+      "sourceThread": "01a06f36-8c18-7e01-8783-34f726415b9b",
+      "responsePath": "PM 내부 검토·채택 기록; 사용자 대기 승인 요청 아님",
+      "sourceVerified": true,
+      "evidence": ".orchestration/handoffs/REVIEW-OCR-001-08-upload-preview-20261030-01.md"
+    },
+    {
+      "id": "review-precreate-mapping-r1",
+      "revision": 1,
+      "kind": "internal_review",
+      "status": "resolved",
+      "observedAt": "2026-10-30T04:46:24.641Z",
+      "action": "OCR native entry mapping r1 한정 수락·05 소스 준비 착수",
+      "target": "OCR-001 / PRE_CREATE mapping r1",
+      "command": "UNKNOWN",
+      "reason": "001/002 CLOSED_MAPPING_SCOPE; source/fake 준비용 mapping만 수락. PM 저장 관측 05 inProgress / 완료 미확인",
+      "risk": "fake 실행 미승인·native 미승인; SystemRoot literal/content-freeze enforcement/external packet 미확정",
+      "sourceThread": "01a06f36-8c18-7e01-8783-34f726415b9b",
+      "responsePath": "PM 내부 검토·채택 기록; 사용자 대기 승인 요청 아님",
+      "sourceVerified": true,
+      "evidence": ".orchestration/handoffs/REVIEW-OCR-001-08-precreate-native-entry-mapping-r1-20261030-01.md"
+    },
+    {
+      "id": "review-maintenance-draft-r2",
+      "revision": 1,
+      "kind": "internal_review",
+      "status": "resolved",
+      "observedAt": "2026-10-30T04:46:24.641Z",
+      "action": "진행 페이지 revision2 초안·핀 근거 한정 수락",
+      "target": "역할11 maintenance draft revision2",
+      "command": "UNKNOWN",
+      "reason": "ACCEPTED_MAINTENANCE_DRAFT_AND_PINNED_EVIDENCE_ONLY; PM 채택",
+      "risk": "이 수락은 발행 승인 아님. 현재 revision3은 별도 변경분 검토 대상",
+      "sourceThread": "01a06f36-8c18-7e01-8783-34f726415b9b",
+      "responsePath": "PM 내부 검토·채택 기록; 사용자 대기 승인 요청 아님",
+      "sourceVerified": true,
+      "evidence": ".orchestration/handoffs/REVIEW-PROGRESS-11-maintenance-draft-20261030-01.md"
+    },
+    {
+      "id": "review-ocr-preparation-slices",
+      "revision": 1,
+      "kind": "internal_review",
+      "status": "resolved",
+      "observedAt": "2026-10-30T08:26:43.568Z",
+      "action": "OCR 준비 구현과 기록된 대역 결과 한정 수락",
+      "target": "OCR-001 / FRONTEND-OCR-001 저장 근거",
+      "command": "UNKNOWN",
+      "reason": "native-entry60 / control-reader43 / OS-provider70 / collection38의 각각 새 결과 독립수락·PM채택",
+      "risk": "실제 Windows/native/issuer authority/product readiness 수락 아님. 기존 suite 재실행0",
+      "sourceThread": "01a06f36-8c18-7e01-8783-34f726415b9b",
+      "responsePath": "PM 내부 채택/진행 기록; 새 사용자 승인 대기 아님",
+      "sourceVerified": true,
+      "evidence": "manual-refresh-evidence-20261030-03.json → selections.nativeEntry/reader/provider/collection"
+    },
+    {
+      "id": "review-vitest-startup-failure",
+      "revision": 1,
+      "kind": "internal_review",
+      "status": "resolved",
+      "observedAt": "2026-10-30T08:26:43.568Z",
+      "action": "Frontend 새 단일 시작 실패 증거 한정 수락",
+      "target": "OCR-001 / FRONTEND-OCR-001 저장 근거",
+      "command": "UNKNOWN",
+      "reason": "승인된1회가 spawn EPERM/exit1로 종료. 동작 NOT_RUN_STARTUP_BLOCKED, enforcer UNKNOWN",
+      "risk": "1/1 소진·추가실행미승인, 실패수락은 동작 PASS가 아님",
+      "sourceThread": "01a06f36-8c18-7e01-8783-34f726415b9b",
+      "responsePath": "PM 내부 채택/진행 기록; 새 사용자 승인 대기 아님",
+      "sourceVerified": true,
+      "evidence": "manual-refresh-evidence-20261030-03.json → selections.frontendFailure"
+    },
+    {
+      "id": "review-native-fixture-preparation",
+      "revision": 1,
+      "kind": "internal_review",
+      "status": "unknown",
+      "observedAt": "2026-10-30T08:26:43.568Z",
+      "action": "benign native fixture 준비 제출 · 독립 검토 중",
+      "target": "OCR-001 / FRONTEND-OCR-001 저장 근거",
+      "command": "UNKNOWN",
+      "reason": "owner pure18 PASS/exit0 보고를 PM이 접수, 08 검토 중·아직 수락 전",
+      "risk": "native candidate PREPARED_NOT_AUTHORIZED, 실제 native0 / Phase3BLOCKED / actual02미승인",
+      "sourceThread": "01a06f36-8c18-7e01-8783-34f726415b9b",
+      "responsePath": "PM 내부 채택/진행 기록; 새 사용자 승인 대기 아님",
+      "sourceVerified": true,
+      "evidence": ".orchestration/handoffs/OCR-001-05-control-native-fixture-preparation-result-20261030-01.md"
+    },
+    {
+      "id": "review-desktop-queue-memory-slices",
+      "revision": 1,
+      "kind": "internal_review",
+      "status": "resolved",
+      "observedAt": "2026-10-30T14:33:06.605Z",
+      "action": "checkpoint stop·producer lease 소스·메모리 결과 한정 수락",
+      "target": "이번 Desktop 진행 저장 근거",
+      "command": "UNKNOWN",
+      "reason": "15PASS·61PASS 기록 및 PM 채택을 새 snapshot에 반영",
+      "risk": "실제135초·프로세스 종료·OS lock·IPC·DB·Desktop 수락으로 승격하지 않음",
+      "sourceThread": "01a06f36-8c18-7e01-8783-34f726415b9b",
+      "responsePath": "PM 내부 채택 기록; 새 사용자 승인 요청 아님",
+      "sourceVerified": true,
+      "evidence": ".orchestration/handoffs/REVIEW-DESKTOP-QUEUE-001-checkpoint-stop-20261030-01.md; .orchestration/handoffs/REVIEW-DESKTOP-QUEUE-001-producer-lease-20261030-01.md"
+    },
+    {
+      "id": "review-desktop-ipc-three-slices",
+      "revision": 1,
+      "kind": "internal_review",
+      "status": "resolved",
+      "observedAt": "2026-10-30T14:33:06.605Z",
+      "action": "Desktop pure IPC 3묶음 소스·기록 결과 한정 수락",
+      "target": "이번 Desktop 진행 저장 근거",
+      "command": "UNKNOWN",
+      "reason": "preflight129·control-error144·request-ID선택83 및 타입 한정 수락",
+      "risk": "선택제외238NOT_RUN/fullsuite아님·dispatchfalse/sender-admission-domain미완료",
+      "sourceThread": "01a06f36-8c18-7e01-8783-34f726415b9b",
+      "responsePath": "PM 내부 채택 기록; 새 사용자 승인 요청 아님",
+      "sourceVerified": true,
+      "evidence": ".orchestration/handoffs/REVIEW-FRONTEND-OCR-001-desktop-ipc-preflight-20261030-01.md; .orchestration/handoffs/REVIEW-FRONTEND-OCR-001-desktop-control-error-20261030-01.md; .orchestration/handoffs/REVIEW-FRONTEND-OCR-001-request-id-binding-result-20261030-01.md"
+    },
+    {
+      "id": "gate-desktop-sender-d1-terminal",
+      "revision": 1,
+      "kind": "internal_review",
+      "status": "unknown",
+      "observedAt": "2026-10-30T14:33:06.605Z",
+      "action": "D1 조사 종료 · 연결 구현 NOT_READY 유지",
+      "target": "이번 Desktop 진행 저장 근거",
+      "command": "UNKNOWN",
+      "reason": "준비·증거delta만 수락, M1미충족/D1UNKNOWN·새근거없으면반복안함",
+      "risk": "사용자 승인 대기·실행완료·환경원인 해소로 추정하지 않음",
+      "sourceThread": "01a06f36-8c18-7e01-8783-34f726415b9b",
+      "responsePath": "PM 내부 채택 기록; 새 사용자 승인 요청 아님",
+      "sourceVerified": true,
+      "evidence": ".orchestration/handoffs/REVIEW-DESKTOP-sender-integrated-preparation-20261030-01.md; .orchestration/handoffs/REVIEW-DESKTOP-D1-invoke-evidence-20261030-01.md"
+    },
+    {
+      "id": "review-session-progress-prior-publication",
+      "revision": 1,
+      "kind": "internal_review",
+      "status": "resolved",
+      "observedAt": "2026-10-30T14:33:06.605Z",
+      "action": "기존 세션 진행률 기능 실제 발행 성공 확인",
+      "target": "이번 Desktop 진행 저장 근거",
+      "command": "UNKNOWN",
+      "reason": "publication4/content5/sessions11/20:37:01.252KST 저장 결과·PM채택",
+      "risk": "이번 새 수동 갱신의 성공으로 재사용하지 않음",
+      "sourceThread": "01a06f36-8c18-7e01-8783-34f726415b9b",
+      "responsePath": "PM 내부 채택 기록; 새 사용자 승인 요청 아님",
+      "sourceVerified": true,
+      "evidence": "docs/progress-tracker-11/SESSION_PROGRESS_PUBLICATION_RESULT-20261030-01.md"
+    },
+    {
+      "id": "board-e7-preparation-closed",
+      "revision": 1,
+      "kind": "internal_review",
+      "status": "resolved",
+      "observedAt": "2026-10-31T04:04:15.491Z",
+      "action": "E7 F1/F2 문서·후보 처분 준비 한정 종료",
+      "target": "실행 보드 기반 진행 스냅샷",
+      "command": "UNKNOWN",
+      "reason": "보드 E7 준비3항목 DONE, B는 조건부 후보/NO_WRITER",
+      "risk": "E7해결·정책채택·자원생성·실제분리·writer권한 아님",
+      "sourceThread": "01a06f36-8c18-7e01-8783-34f726415b9b",
+      "responsePath": "PM 내부 채택·조율 기록; 새 사용자 승인 대기 아님",
+      "sourceVerified": true,
+      "evidence": ".orchestration/handoffs/REVIEW-E7-F1-F2-correction-20261031-01.md"
+    },
+    {
+      "id": "board-desktop-fresh-derivative",
+      "revision": 1,
+      "kind": "internal_review",
+      "status": "resolved",
+      "observedAt": "2026-10-31T04:04:15.491Z",
+      "action": "Fresh8 source·AST 한정 채택과 derivative 준비 실제 착수",
+      "target": "실행 보드 기반 진행 스냅샷",
+      "command": "UNKNOWN",
+      "reason": "DESKTOP-ENTRY RUNNING, turn01a19012-e174-7ab0-b1be-87af607abaf8 start_observed=true",
+      "risk": "운영HOLD/pytest-native-build-provision미실행. source완료≠제품readiness",
+      "sourceThread": "01a06f36-8c18-7e01-8783-34f726415b9b",
+      "responsePath": "PM 내부 채택·조율 기록; 새 사용자 승인 대기 아님",
+      "sourceVerified": true,
+      "evidence": ".orchestration/EXECUTION_BOARD.json; .orchestration/handoffs/REVIEW-03-fresh-commit-source-20261031-01.md"
+    },
+    {
+      "id": "board-situation-position-adoption",
+      "revision": 1,
+      "kind": "internal_review",
+      "status": "resolved",
+      "observedAt": "2026-10-31T04:04:15.491Z",
+      "action": "Situation·expected-position 한정 보정 수락",
+      "target": "실행 보드 기반 진행 스냅샷",
+      "command": "UNKNOWN",
+      "reason": "저장2건·타입 및pure13 수락, 보드해당범위DONE",
+      "risk": "실제HTTP/DB/native/OCR/전체제품수락 아님",
+      "sourceThread": "01a06f36-8c18-7e01-8783-34f726415b9b",
+      "responsePath": "PM 내부 채택·조율 기록; 새 사용자 승인 대기 아님",
+      "sourceVerified": true,
+      "evidence": ".orchestration/reports/PM-situation-edit-adoption-20261031-01.json; .orchestration/reports/PM-expected-position-adoption-20261031-01.json"
+    },
+    {
+      "id": "board-live-internal-blocker",
+      "revision": 1,
+      "kind": "internal_review",
+      "status": "unknown",
+      "observedAt": "2026-10-31T04:04:15.491Z",
+      "action": "P3 실제 진입 BLOCKED_INTERNAL 유지",
+      "target": "실행 보드 기반 진행 스냅샷",
+      "command": "UNKNOWN",
+      "reason": "PM with03/05/04가새검증가능resource/owner/authority/method·유한준비근거를평가",
+      "risk": "완성되지않은대안·내부승인을WAIT_USER/외부대기로바꾸지않음; actual02미승인",
+      "sourceThread": "01a06f36-8c18-7e01-8783-34f726415b9b",
+      "responsePath": "PM 내부 채택·조율 기록; 새 사용자 승인 대기 아님",
+      "sourceVerified": true,
+      "evidence": ".orchestration/EXECUTION_BOARD.json"
+    },
+    {
+      "id": "hourly-refresh-policy-20261031",
+      "revision": 1,
+      "kind": "internal_review",
+      "status": "resolved",
+      "observedAt": "2026-10-31T09:54:23.165Z",
+      "action": "사용자 매시간 갱신·권한 요청 발견 시 즉시 반영 지시",
+      "target": "역할11 진행 페이지와 automation heartbeat",
+      "command": "5분 점검·마지막 성공 발행 후60분 경과 시 갱신 절차",
+      "reason": "직접 사용자 지시로 heartbeat ACTIVE 생성; 이번 점검에서 확인한 범위에 새 WAIT_USER 없음",
+      "risk": "즉시 이벤트 구독·앱 실행 관측은 미검증; legacy model120분은 별도 정합 전",
+      "sourceThread": "01a189f4-f527-7280-b1c6-ced6e8798be1",
+      "responsePath": "기존 PM·독립 리뷰·발행 절차; 사용자 재확인 불필요",
+      "sourceVerified": true,
+      "evidence": "docs/progress-tracker-11/hourly-refresh-20261031-095316-evidence.json"
+    },
+    {
+      "id": "toolchain-layout-scope-20261031",
+      "revision": 1,
+      "kind": "user_approval",
+      "status": "awaiting",
+      "observedAt": "2026-10-31T12:34:19.031Z",
+      "action": "현 개발PC에서 MSVC/SDK layout1회·한정사전확인 범위 승인",
+      "target": "C:/DevTools/VS2022-17.14.44-layout 및 필요한 상위폴더",
+      "command": "고정 실행inline 미완성;제품설치 제외",
+      "reason": "프로젝트 밖 경로·관리자/sharedInstaller/cache/TEMP/network 영향의 구체 범위 질문",
+      "risk": "총량UNKNOWN·강제용량상한불가·60분관찰후자동kill없음;제품설치 제외",
+      "sourceThread": "01a0d49d-f040-7e93-954c-25fcebdae0a8",
+      "responsePath": "조율 채팅의 기존 요청에 응답",
+      "sourceVerified": true,
+      "evidence": "docs/progress-tracker-11/approval-refresh-20261031-123318-evidence.json"
+    },
+    {
+      "id": "toolchain-layout-scope-20261031",
+      "revision": 2,
+      "kind": "user_approval",
+      "status": "resolved",
+      "observedAt": "2026-10-31T12:34:19.031Z",
+      "action": "현 개발PC에서 MSVC/SDK layout1회·한정사전확인 범위 승인",
+      "target": "C:/DevTools/VS2022-17.14.44-layout 및 필요한 상위폴더",
+      "command": "고정 실행inline 미완성;제품설치 제외",
+      "reason": "직접 사용자 답변 ㄱㄱ 진행해도 괜찮아 확인. 범위 동의만 반영;수치예산/사용권확정으로 확대하지 않음",
+      "risk": "총량UNKNOWN·강제용량상한불가·60분관찰후자동kill없음;제품설치 제외",
+      "sourceThread": "01a0d49d-f040-7e93-954c-25fcebdae0a8",
+      "responsePath": "회신확인 완료;03고정inline→08검토→PM정확판단 대기",
+      "sourceVerified": true,
+      "evidence": "docs/progress-tracker-11/approval-refresh-20261031-123318-evidence.json"
+    },
+    {
+      "id": "toolchain-user-readonly-preflight-20261031",
+      "revision": 1,
+      "kind": "user_approval",
+      "status": "awaiting",
+      "observedAt": "2026-10-31T13:29:45.173Z",
+      "action": "관리자 PowerShell에서 조율채팅 검토블록1회 실행 후 정제결과 회신",
+      "target": "현개발PC .orchestration/reports/BACKEND-OCR-001-03-layout-20261031-01.ps1의 readonly preflight",
+      "command": "조율채팅 msg_0f837d436364ed1f016ae5ec6222ec8191ace62eecf15193c1 원문블록;sourceSHA32159ac75b2aec2df8eaf3d385cb2b3c0eb98ce6f5d07329749f345d3f5dba35",
+      "reason": "현재Codex프로세스 관리자권한 부재로 사용자콘솔의 직접실행·결과전달 필요",
+      "risk": "읽기전용만;폴더생성/다운로드/설치0.권한·사용권UNKNOWN/보안정책변경·재시도·우회금지.미반환시강제종료없이마지막JSON회신",
+      "sourceThread": "01a0d49d-f040-7e93-954c-25fcebdae0a8",
+      "responsePath": "조율채팅 지시에서 D_TERMINAL+USER_PREFLIGHT_RETURNED 또는HOLD줄 회신",
+      "sourceVerified": true,
+      "evidence": "docs/progress-tracker-11/approval-refresh-20261031-132845-evidence.json"
+    },
+    {
+      "id": "toolchain-user-readonly-preflight-20261031",
+      "revision": 2,
+      "kind": "user_approval",
+      "status": "resolved",
+      "observedAt": "2026-10-31T13:32:14.493Z",
+      "action": "관리자 PowerShell에서 조율채팅 검토블록1회 실행 후 정제결과 회신",
+      "target": "현개발PC .orchestration/reports/BACKEND-OCR-001-03-layout-20261031-01.ps1의 readonly preflight",
+      "command": "조율채팅 msg_0f837d436364ed1f016ae5ec6222ec8191ace62eecf15193c1 원문블록;sourceSHA32159ac75b2aec2df8eaf3d385cb2b3c0eb98ce6f5d07329749f345d3f5dba35",
+      "reason": "사용자 USER_PREFLIGHT_HOLD/REQUIRED_RUNTIME_API_UNAVAILABLE 회신수신;invocationAttempted=false/source호출0.어느API인지UNKNOWN.실행성공·권한거부·설치실패아님",
+      "risk": "읽기전용만;폴더생성/다운로드/설치0.권한·사용권UNKNOWN/보안정책변경·재시도·우회금지.미반환시강제종료없이마지막JSON회신",
+      "sourceThread": "01a0d49d-f040-7e93-954c-25fcebdae0a8",
+      "responsePath": "회신수신완료;03 STATIC compatibility준비→08검토→PM판단.사용자재실행요청없음",
+      "sourceVerified": true,
+      "evidence": "docs/progress-tracker-11/approval-response-20261031-133318-evidence.json"
+    },
+    {
+      "id": "toolchain-user-api-diagnostic-20261031",
+      "revision": 1,
+      "kind": "user_approval",
+      "status": "awaiting",
+      "observedAt": "2026-10-31T13:40:22.055Z",
+      "action": "같은PowerShell에서API존재여부만진단하고JSON회신",
+      "target": "RuntimeInformation.OSArchitecture 및 DateTimeOffset 메타데이터",
+      "command": "조율채팅 msg_06837f98fe1dcf1e016ae5ef343b108191ab0a4e1631444e42 원문진단블록1회",
+      "reason": "이전 REQUIRED_RUNTIME_API_UNAVAILABLE의어느API인지구분",
+      "risk": "설치·설정변경·대상source실행0;실패·미반환시재실행금지",
+      "sourceThread": "01a0d49d-f040-7e93-954c-25fcebdae0a8",
+      "responsePath": "조율채팅에USER_RUNTIME_DIAGNOSTIC_ONLY JSON회신",
+      "sourceVerified": true,
+      "evidence": "docs/progress-tracker-11/approval-response-20261031-133945-evidence.json"
+    },
+    {
+      "id": "toolchain-user-api-diagnostic-20261031",
+      "revision": 2,
+      "kind": "user_approval",
+      "status": "resolved",
+      "observedAt": "2026-10-31T13:40:22.055Z",
+      "action": "같은PowerShell에서API존재여부만진단하고JSON회신",
+      "target": "RuntimeInformation.OSArchitecture 및 DateTimeOffset 메타데이터",
+      "command": "조율채팅 msg_06837f98fe1dcf1e016ae5ef343b108191ab0a4e1631444e42 원문진단블록1회",
+      "reason": "사용자진단회신수신:PS5.1/RuntimeInformation RESOLVED이나OSArchitecture MISSING,두Unixmethod lookup FOUND.값읽기/메서드호출/source실행false",
+      "risk": "설치·설정변경·대상source실행0;실패·미반환시재실행금지",
+      "sourceThread": "01a0d49d-f040-7e93-954c-25fcebdae0a8",
+      "responsePath": "응답수신완료;03/PM호환성판단대기.재실행요청없음",
+      "sourceVerified": true,
+      "evidence": "docs/progress-tracker-11/approval-response-20261031-133945-evidence.json"
+    },
+    {
+      "id": "toolchain-user-arch-evidence-20261031",
+      "revision": 1,
+      "kind": "user_approval",
+      "status": "awaiting",
+      "observedAt": "2026-10-31T13:55:34.271Z",
+      "action": "같은PS5.1창에서검토된아키텍처검증블록1회실행·JSON및프롬프트복귀회신",
+      "target": "PowerShell5.1.26100.9711의CSharp컴파일·자기프로세스WindowsAPI조회",
+      "command": "조율채팅 msg_0ed704ed69675e7e016ae5f27f8f648191949508eb634fd5f8 원문블록1회",
+      "reason": "OSArchitecture누락환경에서동등amd64판정근거를한정수집",
+      "risk": "임시파일·컴파일러프로세스발생가능.설치/다운로드/제품source실행0.60초관찰/미반환시kill·재실행금지",
+      "sourceThread": "01a0d49d-f040-7e93-954c-25fcebdae0a8",
+      "responsePath": "조율채팅에ARCH_EVIDENCE_BUDGET/RETURNED 두줄+프롬프트복귀여부회신",
+      "sourceVerified": true,
+      "evidence": "docs/progress-tracker-11/approval-refresh-20261031-135446-evidence.json"
+    },
+    {
+      "id": "toolchain-user-arch-evidence-20261031",
+      "revision": 2,
+      "kind": "user_approval",
+      "status": "resolved",
+      "observedAt": "2026-10-31T14:10:24.012Z",
+      "action": "같은PS5.1창에서검토된아키텍처검증블록1회실행·JSON및프롬프트복귀회신",
+      "target": "PowerShell5.1.26100.9711의CSharp컴파일·자기프로세스WindowsAPI조회",
+      "command": "조율채팅 msg_0ed704ed69675e7e016ae5f27f8f648191949508eb634fd5f8 원문블록1회",
+      "reason": "사용자결과수신:compiled/querySucceeded true/nativeMachine34404/134ms/프롬프트복귀;sourceInvokedfalse.08·PM은AMD64판정·대화형반환만한정수락",
+      "risk": "임시파일·컴파일러프로세스발생가능.설치/다운로드/제품source실행0.60초관찰/미반환시kill·재실행금지",
+      "sourceThread": "01a0d49d-f040-7e93-954c-25fcebdae0a8",
+      "responsePath": "회신수신완료;03호환후보작성→08검토→PM판단.검증재실행요청없음",
+      "sourceVerified": true,
+      "evidence": "docs/progress-tracker-11/approval-response-20261031-140946-evidence.json"
+    },
+    {
+      "id": "toolchain-user-ps51-preflight-20261031",
+      "revision": 1,
+      "kind": "user_approval",
+      "status": "awaiting",
+      "observedAt": "2026-10-31T14:20:37.771Z",
+      "action": "관리자PowerShell에서호환후보preflight블록1회실행·정제결과회신",
+      "target": ".orchestration/reports/BACKEND-OCR-001-03-layout-ps51-candidate-20261031-01.ps1",
+      "command": "조율채팅 msg_09ddbc4900bc0529016ae5f80651dc81918a3002ddf9bd6977 원문블록/DUseRightsDecision UNKNOWN",
+      "reason": "호환수정본의한정사전확인",
+      "risk": "컴파일·임시파일부수효과가능/다운로드복사layout설치0/noRetry/noFallback/noKill",
+      "sourceThread": "01a0d49d-f040-7e93-954c-25fcebdae0a8",
+      "responsePath": "조율채팅에D_NATIVE_ARCHITECTURE_EVIDENCE/D_TERMINAL/USER_PREFLIGHT_RETURNED·복귀여부회신",
+      "sourceVerified": true,
+      "evidence": "docs/progress-tracker-11/approval-response-20261031-141946-evidence.json"
+    },
+    {
+      "id": "toolchain-user-ps51-preflight-20261031",
+      "revision": 2,
+      "kind": "user_approval",
+      "status": "resolved",
+      "observedAt": "2026-10-31T14:20:37.771Z",
+      "action": "관리자PowerShell에서호환후보preflight블록1회실행·정제결과회신",
+      "target": ".orchestration/reports/BACKEND-OCR-001-03-layout-ps51-candidate-20261031-01.ps1",
+      "command": "조율채팅 msg_09ddbc4900bc0529016ae5f80651dc81918a3002ddf9bd6977 원문블록/DUseRightsDecision UNKNOWN",
+      "reason": "사용자결과수신:D_USE_RIGHTS_UNKNOWN_HOLD/source반환exit1/childStartedfalse/launchNOT_ATTEMPTED.관리자·AMD64·자원근거보고만/사용권판단미해결",
+      "risk": "컴파일·임시파일부수효과가능/다운로드복사layout설치0/noRetry/noFallback/noKill",
+      "sourceThread": "01a0d49d-f040-7e93-954c-25fcebdae0a8",
+      "responsePath": "결과수신완료;02판단→08검토→PM결정.사용자재실행요청없음",
+      "sourceVerified": true,
+      "evidence": "docs/progress-tracker-11/approval-response-20261031-141946-evidence.json"
+    },
+    {
+      "id": "toolchain-license-device-facts-20261031",
+      "revision": 1,
+      "kind": "user_approval",
+      "status": "awaiting",
+      "observedAt": "2026-10-31T14:35:31.251Z",
+      "action": "적용가능VS라이선스제품·사용조건근거와PC소유/전용여부회신",
+      "target": "현재D-only작업의VisualStudio약관·장치조건",
+      "command": "없음;사실확인질문이며실행·구매·설치요청아님",
+      "reason": "기존자료로확인불가능한라이선스·장치사실2개",
+      "risk": "키·계정·개인회사명·영수증불필요.없음/모름회신가능;Community무료다운로드를사용권충족으로간주하지않음",
+      "sourceThread": "01a0d49d-f040-7e93-954c-25fcebdae0a8",
+      "responsePath": "조율채팅 지시의기존질문에제품/조건근거·PC소유전용여부회신",
+      "sourceVerified": true,
+      "evidence": "docs/progress-tracker-11/approval-refresh-20261031-143446-evidence.json"
+    },
+    {
+      "id": "toolchain-license-device-facts-20261031",
+      "revision": 2,
+      "kind": "user_approval",
+      "status": "resolved",
+      "observedAt": "2026-10-31T14:37:25.690Z",
+      "action": "적용가능VS라이선스제품·사용조건근거와PC소유/전용여부회신",
+      "target": "현재D-only작업의VisualStudio약관·장치조건",
+      "command": "없음;사실확인질문이며실행·구매·설치요청아님",
+      "reason": "사용자모름회신·개인프로젝트목적직접보고수신.PC소유전용·라이선스적용UNKNOWN/약관동의·설치승인아님",
+      "risk": "키·계정·개인회사명·영수증불필요.없음/모름회신가능;Community무료다운로드를사용권충족으로간주하지않음",
+      "sourceThread": "01a0d49d-f040-7e93-954c-25fcebdae0a8",
+      "responsePath": "회신수신완료;02Community최소경로준비→08검토→PM판단.같은질문·설치요청없음",
+      "sourceVerified": true,
+      "evidence": "docs/progress-tracker-11/approval-response-20261031-143846-evidence.json"
+    },
+    {
+      "id": "compile-extra-one-exception-20261101",
+      "revision": 1,
+      "kind": "user_approval",
+      "status": "awaiting",
+      "observedAt": "2026-11-01T09:28:53.393Z",
+      "action": "기존compile2/2소진보존·추가정확1회예외승인여부결정",
+      "target": "검토된수정runner·고정compile/link계획",
+      "command": "로컬preflight→시험파일복사→compile1/link1→정적검사;PM고정계획만",
+      "reason": "기존2회소진·noReset조건상별도명시예외필요",
+      "risk": "preflight실패도1회소진/noRetry.종료불명시후속STOP/강제종료보장없음.생성프로그램실행0",
+      "sourceThread": "01a06f36-8c18-7e01-8783-34f726415b9b",
+      "responsePath": "PM채팅의 msg_06edbfa1d7c10dc4016ae70623bd788191987fb25594be578b 승인질문에회신",
+      "sourceVerified": true,
+      "evidence": "docs/progress-tracker-11/approval-refresh-20261101-182803-evidence.json"
+    },
+    {
+      "id": "compile-extra-one-exception-20261101",
+      "revision": 2,
+      "kind": "user_approval",
+      "status": "resolved",
+      "observedAt": "2026-11-01T09:38:50.658Z",
+      "action": "기존compile2/2소진보존·추가정확1회예외승인여부결정",
+      "target": "검토된수정runner·고정compile/link계획",
+      "command": "로컬preflight→시험파일복사→compile1/link1→정적검사;PM고정계획만",
+      "reason": "직접사용자 ㄱㄱ 회신으로검토된추가1회예외승인수신.기존2of2보존/자동재시도·설치·제품수락아님",
+      "risk": "preflight실패도1회소진/noRetry.종료불명시후속STOP/강제종료보장없음.생성프로그램실행0",
+      "sourceThread": "01a06f36-8c18-7e01-8783-34f726415b9b",
+      "responsePath": "회신수신완료;담당실행결과독립검토·PM판단.같은질문반복없음",
+      "sourceVerified": true,
+      "evidence": "docs/progress-tracker-11/approval-response-20261101-183803-evidence.json"
+    }
+  ],
+  "refresh": {
+    "pending": null,
+    "completed": []
+  },
+  "sessions": [
+    {
+      "id": "01",
+      "name": "PM · 조율",
+      "scope": "이번정기현황갱신조율",
+      "denominatorKnown": false,
+      "items": [],
+      "workflow": "active",
+      "activity": "idle",
+      "currentTask": "컴파일 전용 소스·합성26건·실제 선언 생성 한정 채택 후 다음 준비 조율",
+      "blocker": "COFF 순수 fixture 준비와 후속 정확 시험 판단 필요",
+      "nextStep": "03 기존 준비 → 관련 검토 → PM 정확 실행 결정",
+      "nextOwner": "03 / 08 / PM",
+      "verifiedAt": "2026-11-01T11:48:47.974Z",
+      "dimensions": {
+        "code": "이번 데이터·문구 갱신",
+        "execution": "새 제품 시험 없음",
+        "acceptance": "이번 초안 독립 검토 전"
+      },
+      "sources": [
+        {
+          "path": "docs/progress-tracker-11/hourly-refresh-20261101-204805-evidence.json",
+          "label": "이번 고정 snapshot·원본 pins",
+          "kind": "saved_file"
+        },
+        {
+          "path": ".orchestration/EXECUTION_BOARD.json",
+          "label": "PM 저장 보드·한정 채택과 다음 준비",
+          "kind": "saved_file"
+        }
+      ],
+      "approvalEventKey": null
+    },
+    {
+      "id": "02",
+      "name": "Software · 설계",
+      "scope": "컴파일 전용 최소 분리안과 양쪽 소스 binding 보정",
+      "denominatorKnown": false,
+      "items": [],
+      "workflow": "dependency_wait",
+      "activity": "completed",
+      "currentTask": "최소 분리안의 F1 보정이 03 소스 구현·독립 검토에서 한정 채택됨",
+      "blocker": "앞선 승인 대기 표시는 해소; fullhost 생산 trust/closure 자격은 별도 미충족",
+      "nextStep": "기존 03 COFF 준비와 후속 검토 연결; 완료 설계 반복 없음",
+      "nextOwner": "03 / 08 / PM",
+      "verifiedAt": "2026-11-01T11:48:47.974Z",
+      "dimensions": {
+        "code": "B·builder 양쪽 pins 보정 포함 컴파일 전용 소스 한정 채택",
+        "execution": "설계 수락은 실제 C++ 컴파일 성공 증거 아님",
+        "acceptance": "생산 게이트·UNKNOWN 유지; 미확인 카드 승인 요청 없음"
+      },
+      "sources": [
+        {
+          "path": "docs/progress-tracker-11/hourly-refresh-20261101-204805-evidence.json",
+          "label": "이번 고정 snapshot·원본 pins",
+          "kind": "saved_file"
+        },
+        {
+          "path": ".orchestration/EXECUTION_BOARD.json",
+          "label": "PM 저장 보드·한정 채택과 다음 준비",
+          "kind": "saved_file"
+        }
+      ],
+      "approvalEventKey": null
+    },
+    {
+      "id": "03",
+      "name": "Backend",
+      "scope": "COFF 검사 순수 fixture 최소 준비",
+      "denominatorKnown": false,
+      "items": [],
+      "workflow": "active",
+      "activity": "active",
+      "currentTask": "합성26 PASS·실제 선언 생성 한정 채택 후 six-family MemoryStream fixture 준비 착수",
+      "blocker": "COFF_PURE_FIXTURE_PREPARATION; 실제 cl 및 현재 입력 조회 미승인",
+      "nextStep": "fixture·pins·정확 순수 시험 명령 제출 → 검토·PM 판단",
+      "nextOwner": "03 → 08 / PM",
+      "verifiedAt": "2026-11-01T11:48:47.974Z",
+      "dimensions": {
+        "code": "컴파일 전용 소스와 F1 binding 보정 한정 채택",
+        "execution": "저장 독립 검토 기록: 합성26passed/161deselected·exit0, 선언 생성1회 exit0/소유 종료 확인;11 재실행 없음",
+        "acceptance": "선언 생성만 수락; 실제 C++/COFF/link/runtime/product 미확립. 역사2/2+추가1회 소진 보존"
+      },
+      "sources": [
+        {
+          "path": "docs/progress-tracker-11/hourly-refresh-20261101-204805-evidence.json",
+          "label": "이번 고정 snapshot·원본 pins",
+          "kind": "saved_file"
+        },
+        {
+          "path": ".orchestration/EXECUTION_BOARD.json",
+          "label": "PM 저장 보드·한정 채택과 다음 준비",
+          "kind": "saved_file"
+        }
+      ],
+      "approvalEventKey": null
+    },
+    {
+      "id": "04",
+      "name": "Frontend",
+      "scope": "명시된 최근 Frontend 2묶음: closed-startup consumer·Situation 복구",
+      "denominatorKnown": true,
+      "items": [
+        {
+          "id": "closed-startup",
+          "label": "M consumer9파일·native-double53·타입 한정 수락",
+          "done": true,
+          "evidence": ".orchestration/handoffs/REVIEW-04-closed-startup-source-20261031-01.md"
+        },
+        {
+          "id": "situation",
+          "label": "Situation 편집·복구 소스·기록2건·타입 한정 수락",
+          "done": true,
+          "evidence": ".orchestration/reports/PM-situation-edit-adoption-20261031-01.json"
+        }
+      ],
+      "workflow": "dependency_wait",
+      "activity": "submitted",
+      "currentTask": "수락된 consumer·Situation 범위 보존; Desktop 전체 운영 자격은 HOLD",
+      "blocker": "실제 verifier/native factory·ABI/build/load·B finalizer·실제 M exit/설치 자격 미검증. 03 derivative·의존성 준비와 정확 후속 검토 필요",
+      "nextStep": "보드의 03 준비 결과 후 PM이 연결된 실제 후속 범위를 판단; 완료 consumer 재실행 없음",
+      "nextOwner": "03 / 08 / 01",
+      "verifiedAt": "2026-10-31T04:04:15.491Z",
+      "dimensions": {
+        "code": "consumer M 진입·등록/해제 및 Situation 한정 소스 수락",
+        "execution": "저장 native-double53 + Situation2·관련 타입 PASS. 실제 native 자격 아님",
+        "acceptance": "2묶음 한정 수락, 전체 B/A/M PARTIAL·Desktop 제품 미수락"
+      },
+      "sources": [
+        {
+          "path": ".orchestration/EXECUTION_BOARD.json",
+          "label": "PM 실행 보드 — 현재 조율 projection",
+          "kind": "saved_file"
+        },
+        {
+          "path": ".orchestration/handoffs/REVIEW-04-closed-startup-source-20261031-01.md",
+          "label": "closed-startup consumer source/result 수락",
+          "kind": "saved_file"
+        },
+        {
+          "path": ".orchestration/reports/PM-situation-edit-adoption-20261031-01.json",
+          "label": "Situation 소스·기록 결과 PM 채택",
+          "kind": "saved_file"
+        }
+      ],
+      "approvalEventKey": null
+    },
+    {
+      "id": "05",
+      "name": "OCR",
+      "scope": "expected-position 최대999 상한 제거 한정 보정 1묶음",
+      "denominatorKnown": true,
+      "items": [
+        {
+          "id": "position-limit",
+          "label": "소스·기록 pure13·독립 검토·PM 한정 채택",
+          "done": true,
+          "evidence": ".orchestration/reports/PM-expected-position-adoption-20261031-01.json"
+        }
+      ],
+      "workflow": "complete",
+      "activity": "completed",
+      "currentTask": "보드 EXPECTED-POSITION-DELTA DONE — 명시 보정 범위 완료",
+      "blocker": "이 보정 범위 필수 지적 없음. 실제 OCR runtime/model/containment·API/DB lifecycle 자격은 별도 미충족",
+      "nextStep": "수락 소스·기록 보존; PM이 P3-LIVE-ENTRY 내부 해소 준비를 연결",
+      "nextOwner": "PM with 03 / 05 / 04",
+      "verifiedAt": "2026-10-31T04:04:15.491Z",
+      "dimensions": {
+        "code": "상한999만 제거, itemcount1000·타입·중복·정렬·할당 조건 유지",
+        "execution": "기록 pure13 PASS만 수락. downstream 실제 실행 NOT_RUN",
+        "acceptance": "명시1묶음 100%; 실제 OCR/Phase3 제품 수락 아님"
+      },
+      "sources": [
+        {
+          "path": ".orchestration/EXECUTION_BOARD.json",
+          "label": "PM 실행 보드 — 현재 조율 projection",
+          "kind": "saved_file"
+        },
+        {
+          "path": ".orchestration/reports/PM-expected-position-adoption-20261031-01.json",
+          "label": "expected-position 소스·pure13 PM 채택",
+          "kind": "saved_file"
+        }
+      ],
+      "approvalEventKey": null
+    },
+    {
+      "id": "06",
+      "name": "Screenshot · Desktop queue",
+      "scope": "cooperative checkpoint stop 기능 1개: source+test → review → PM 채택",
+      "denominatorKnown": true,
+      "items": [
+        {
+          "id": "implementation",
+          "label": "worker/runtime 구현 + 새 checkpoint 순수 시험",
+          "done": true,
+          "evidence": ".orchestration/handoffs/REVIEW-DESKTOP-QUEUE-001-checkpoint-stop-20261030-01.md; PM master desktop_checkpoint_stop_20261030"
+        },
+        {
+          "id": "review",
+          "label": "08 독립 검토",
+          "done": true,
+          "evidence": ".orchestration/handoffs/REVIEW-DESKTOP-QUEUE-001-checkpoint-stop-20261030-01.md; PM master desktop_checkpoint_stop_20261030"
+        },
+        {
+          "id": "adoption",
+          "label": "PM 한정 채택",
+          "done": true,
+          "evidence": ".orchestration/handoffs/REVIEW-DESKTOP-QUEUE-001-checkpoint-stop-20261030-01.md; PM master desktop_checkpoint_stop_20261030"
+        }
+      ],
+      "workflow": "complete",
+      "activity": "completed",
+      "currentTask": "cooperative checkpoint stop 기능 3단계 완료 제출·한정 수락",
+      "blocker": "명시 checkpoint 범위 필수 지적 없음. 실제 135초 종료·프로세스 종료·OS spool lock·IPC/DB 자격은 별도",
+      "nextStep": "checkpoint·producer lease 기존 수락 보존; 정확한 후속 통합 범위가 배정되면 진행",
+      "nextOwner": "01 / 06",
+      "verifiedAt": "2026-10-30T14:33:06.605Z",
+      "dimensions": {
+        "code": "checkpoint stop 및 별도 producer lease 소스 한정 수락",
+        "execution": "checkpoint15·producer lease61 메모리 시험 기록 수락. 실제 OS 종료·lock 수락 아님",
+        "acceptance": "checkpoint 3단계 완료와 lease 한정 수락; Phase2 기존 수락 유지 / Desktop 전체 수락 아님"
+      },
+      "sources": [
+        {
+          "path": ".orchestration/handoffs/REVIEW-DESKTOP-QUEUE-001-checkpoint-stop-20261030-01.md",
+          "label": "checkpoint stop15 독립 수락",
+          "kind": "saved_file"
+        },
+        {
+          "path": ".orchestration/handoffs/REVIEW-DESKTOP-QUEUE-001-producer-lease-20261030-01.md",
+          "label": "producer lease61 독립 수락",
+          "kind": "saved_file"
+        }
+      ],
+      "approvalEventKey": null
+    },
+    {
+      "id": "07",
+      "name": "게임 시각 자동화",
+      "scope": "후속 AUTO / RECORD / GRAPH",
+      "denominatorKnown": false,
+      "items": [],
+      "workflow": "dependency_wait",
+      "activity": "idle",
+      "currentTask": "보드 LATER-PHASES BLOCKED_INTERNAL — 순서 있는 단계 의존성 유지",
+      "blocker": "Phase3 실제 수락 미충족. source/preparation DONE을 후속 제품 단계 수락으로 바꾸지 않음",
+      "nextStep": "Phase3 수락 후 AUTO, 이후 RECORD/GRAPH의 각 선행 수락에 맞춰 PM 배정",
+      "nextOwner": "PM → 07",
+      "verifiedAt": "2026-10-31T04:04:15.491Z",
+      "dimensions": {
+        "code": "현행 활성 구현 없음",
+        "execution": "새 검증 NOT_RUN",
+        "acceptance": "후속 Phase 미수락"
+      },
+      "sources": [
+        {
+          "path": ".orchestration/EXECUTION_BOARD.json",
+          "label": "PM 실행 보드 — 현재 조율 projection",
+          "kind": "saved_file"
+        },
+        {
+          "path": ".orchestration/handoffs/PM-remaining-requirements-disposition-20261031-01.md",
+          "label": "남은 등록 요구와 제품 진입 조건",
+          "kind": "saved_file"
+        }
+      ],
+      "approvalEventKey": null
+    },
+    {
+      "id": "08",
+      "name": "독립 Review",
+      "scope": "이번정기페이지변경분검토",
+      "denominatorKnown": false,
+      "items": [],
+      "workflow": "dependency_wait",
+      "activity": "completed",
+      "currentTask": "합성26 PASS와 실제 선언 생성 결과 독립 검토·PM 한정 채택 완료",
+      "blocker": "다음 COFF 순수 fixture 준비 및 이번 페이지 최소 변경분 검토 전",
+      "nextStep": "기존 담당 제출 후 필요한 범위만 검토",
+      "nextOwner": "03 / 11 → PM → 08",
+      "verifiedAt": "2026-11-01T11:48:47.974Z",
+      "dimensions": {
+        "code": "이번 기능 코드 변경 없음",
+        "execution": "새 suite 재실행 없음",
+        "acceptance": "이번 페이지 변경분 수락 전"
+      },
+      "sources": [
+        {
+          "path": "docs/progress-tracker-11/hourly-refresh-20261101-204805-evidence.json",
+          "label": "이번 고정 snapshot·원본 pins",
+          "kind": "saved_file"
+        },
+        {
+          "path": ".orchestration/EXECUTION_BOARD.json",
+          "label": "PM 저장 보드·한정 채택과 다음 준비",
+          "kind": "saved_file"
+        }
+      ],
+      "approvalEventKey": null
+    },
+    {
+      "id": "09",
+      "name": "Integration",
+      "scope": "Phase 7 통합",
+      "denominatorKnown": false,
+      "items": [],
+      "workflow": "dependency_wait",
+      "activity": "idle",
+      "currentTask": "보드 LATER-PHASES BLOCKED_INTERNAL — 순서 있는 단계 의존성 유지",
+      "blocker": "Phase3 실제 수락 미충족. source/preparation DONE을 후속 제품 단계 수락으로 바꾸지 않음",
+      "nextStep": "기존 Phase1~6 필수 수락 후 PM이 실제 통합 범위 활성화",
+      "nextOwner": "PM → 09",
+      "verifiedAt": "2026-10-31T04:04:15.491Z",
+      "dimensions": {
+        "code": "현재 배정된 구현 없음",
+        "execution": "새 통합 시험 NOT_RUN",
+        "acceptance": "Phase7 미수락"
+      },
+      "sources": [
+        {
+          "path": ".orchestration/EXECUTION_BOARD.json",
+          "label": "PM 실행 보드 — 현재 조율 projection",
+          "kind": "saved_file"
+        },
+        {
+          "path": ".orchestration/handoffs/PM-remaining-requirements-disposition-20261031-01.md",
+          "label": "남은 등록 요구와 제품 진입 조건",
+          "kind": "saved_file"
+        }
+      ],
+      "approvalEventKey": null
+    },
+    {
+      "id": "10",
+      "name": "Git · Repository",
+      "scope": "사용자 요청 시 repository 작업",
+      "denominatorKnown": false,
+      "items": [],
+      "workflow": "idle",
+      "activity": "idle",
+      "currentTask": "별도 요청 없음",
+      "blocker": "배정된 작업·분모 없음",
+      "nextStep": "사용자 명시 요청이 있을 때 정확 범위 확인",
+      "nextOwner": "사용자 → 10",
+      "verifiedAt": "2026-10-30T11:18:05.093Z",
+      "dimensions": {
+        "code": "배정 없음",
+        "execution": "검증 대상 없음",
+        "acceptance": "push·배포 활성화 없음"
+      },
+      "sources": [
+        {
+          "path": "docs/progress-tracker-11/session-progress-evidence-20261030-01.json",
+          "label": "PM 배정·담당 착수 관측 기록",
+          "kind": "pm_assignment"
+        }
+      ],
+      "approvalEventKey": null
+    },
+    {
+      "id": "11",
+      "name": "진행 기록 페이지",
+      "scope": "이번 60분 정기 현황 데이터·문구 갱신",
+      "denominatorKnown": false,
+      "items": [],
+      "workflow": "active",
+      "activity": "active",
+      "currentTask": "선언 생성 한정 채택·다음 COFF 준비 및 앞선 미확인 대기 해소 반영",
+      "blocker": "이번 고정 draft 최소 검토·정확 발행 활성화 전",
+      "nextStep": "고정 pins 제출 → 08 검토 → PM 정확 발행 판단",
+      "nextOwner": "11 → PM / 08",
+      "verifiedAt": "2026-11-01T11:48:47.974Z",
+      "dimensions": {
+        "code": "데이터·문구만 변경; 기존 event와 06/10 보존",
+        "execution": "read-only 검증만; 시험/browser/발행 NOT_RUN",
+        "acceptance": "pending0; 내부 준비·검토를 사용자 승인 요청으로 표시하지 않음"
+      },
+      "sources": [
+        {
+          "path": "docs/progress-tracker-11/hourly-refresh-20261101-204805-evidence.json",
+          "label": "이번 고정 snapshot·원본 pins",
+          "kind": "saved_file"
+        },
+        {
+          "path": ".orchestration/EXECUTION_BOARD.json",
+          "label": "PM 저장 보드·한정 채택과 다음 준비",
+          "kind": "saved_file"
+        }
+      ],
+      "approvalEventKey": null
+    }
+  ],
+  "publication": {
+    "revision": 25,
+    "lastSuccessfulContentUpdateAt": "2026-11-01T11:50:59.849Z",
+    "artifactSha256": "02297ac2f86ef9113f47d6b08d5a97c6ec280e3bd95d3b81745560cfaad1da24",
+    "sourceDigest": "33a6577d270107cad90aee124ab353bda0475960ac4bafaebc628ed444095e2c"
+  }
+}

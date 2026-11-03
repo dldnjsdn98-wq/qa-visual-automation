@@ -1,0 +1,22 @@
+{
+  "operations": [
+    {
+      "value": {
+        "turn": "01a18fbc-7b8f-7c62-9694-5728d0349b6b",
+        "producer": "PARTIAL_IN_PROGRESS",
+        "tests": "Recorded53PASS and typePASS;raw exit0 read byPM;no rerun",
+        "status": "04_SOURCE_RESULTS_UNDER_REVIEW",
+        "requested_model": "gpt-6.1-sol/high",
+        "start_observed": true,
+        "native": "NOT_RUN",
+        "path": ".orchestration/handoffs/FRONTEND-OCR-001-04-closed-startup-source-20261031-01.md",
+        "actual": "unverified"
+      },
+      "keys": [
+        "desktop_B_boundary_preparation_20261031",
+        "consumer_review"
+      ],
+      "expected": null
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "schema_version": 2,
+  "task": "PREP-DESKTOP-ISOLATION-CAPABILITY-001",
+  "preparation_status": "DECLARATIVE_NOT_RUN",
+  "current_policy": "NO_LINK_NO_SECURITY_CHANGE_NO_NATIVE_EXECUTION",
+  "probe_allowlist": [
+    "readonly_handle_probe.py (its own exact regular file only)"
+  ],
+  "candidate_scope": "ONE_READONLY_SAMPLE_NOT_NAMESPACE_OR_CHILD_QUALIFICATION",
+  "caps": {
+    "live_file_handles": 1,
+    "sample_seconds": 10,
+    "file_bytes": 134217728,
+    "raw_reparse_bytes": 16384,
+    "path_utf16": 240,
+    "descriptor_accepted_copied_bytes": 65536,
+    "descriptor_native_allocation_bound": "UNQUALIFIED"
+  },
+  "cases": [
+    {
+      "id": "P01",
+      "phase": "FUTURE_READONLY_SAMPLE",
+      "input": "self script with exact published SHA256",
+      "expect": "same-handle size/hash/volume-fileID/nlink/owner-DACL snapshot match, handle closed",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "P02",
+      "phase": "FUTURE_READONLY_SAMPLE",
+      "input": "wrong expected digest for self file",
+      "expect": "STOP PIN_CHANGED; no write/retry, no qualification",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "P03",
+      "phase": "FUTURE_READONLY_SAMPLE",
+      "input": "missing READ_CONTROL or existing sharing conflict",
+      "expect": "STOP original Win32 error; no privilege enable/share relaxation",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "P04",
+      "phase": "FUTURE_READONLY_SAMPLE",
+      "input": "unexpected reparse attribute or malformed returned metadata",
+      "expect": "STOP; never follow unknown target",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "D01",
+      "phase": "FUTURE_PURE_DATA",
+      "input": "mount record wrong tag/length/odd offsets/out-of-bounds/invalid UTF16/NUL",
+      "expect": "parse_mount_point rejects; decoded target never authority",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "N01",
+      "phase": "BLOCKED_NAMESPACE_QUALIFICATION",
+      "input": "rename or replace alias after inspection",
+      "expect": "mutation prevented throughout use or candidate rejected; posthash insufficient",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "N02",
+      "phase": "BLOCKED_NAMESPACE_QUALIFICATION",
+      "input": "FSCTL retarget held alias, including preexisting writer",
+      "expect": "mutation prevented or fail admission, not silently follow changed target",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "N03",
+      "phase": "BLOCKED_NAMESPACE_QUALIFICATION",
+      "input": "172 aliases plus root/ancestors/physical targets with32live handles",
+      "expect": "prove complete concurrent protection under32 or NO_ADMISSIBLE_ROUTE; no batched-release weakening",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "N04",
+      "phase": "BLOCKED_NAMESPACE_QUALIFICATION",
+      "input": "inside-text-prefix but external volume/object/chain target",
+      "expect": "reject by raw object/followed target/root identity and components",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "S01",
+      "phase": "BLOCKED_MATERIALIZER_QUALIFICATION",
+      "input": "source nlink/owner/DACL/identity differs from each exact saved baseline",
+      "expect": "STOP even if nlink remains>=2; missing baseline is not success",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "S02",
+      "phase": "BLOCKED_MATERIALIZER_QUALIFICATION",
+      "input": "dest CREATE_NEW/copy/flush/reopen identity mismatch or nlink!=1",
+      "expect": "STOP INCOMPLETE no cleanup/source mutation",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "C01",
+      "phase": "BLOCKED_CHILD_QUALIFICATION",
+      "input": "child absolute read/write outside clone or pinned finite host exceptions",
+      "expect": "OS enforcement denies before access; Job/TEMP/cwd/posthash is not pass",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "C02",
+      "phase": "BLOCKED_CHILD_QUALIFICATION",
+      "input": "grandchild/native DLL/helper outside allowed set or writes payload/alias",
+      "expect": "same enforcement and positive child ownership, no breakaway/inherited capability escape",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "C03",
+      "phase": "BLOCKED_CHILD_QUALIFICATION",
+      "input": "handle32,4GiB,depth24,path240,600s or cancellation breach",
+      "expect": "stop positively retain INCOMPLETE, no weaker protection/automatic cleanup",
+      "status": "NOT_RUN"
+    }
+  ],
+  "forbidden_now": [
+    "candidate import/execution",
+    "Win32/native calls",
+    "fixture creation/copy/junction",
+    "child launch",
+    "ACL/security/token/account setting changes",
+    "compiler/build/export",
+    "source rescan",
+    "historical collector rerun"
+  ],
+  "revision": "r2",
+  "descriptor_allocation_note": "GetSecurityInfo allocates before length admission; no caller ceiling is supplied. Hard native allocation qualification remains BLOCKED.",
+  "cleanup_policy": "obtained resources release attempted/succeeded tracked, at most once; primary and cleanup errors separately preserved; cleanup-only STOP/NOT_ESTABLISHED",
+  "fake_cleanup_simulations": "SEPARATE_POLICY_ONLY_RESULTS_NOT_NATIVE_CASE_RESULTS"
+}

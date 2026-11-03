@@ -1,0 +1,48 @@
+{
+  "operations": [
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "isolated_db_config",
+        "creation_start",
+        "actual_result",
+        "independent_result_review"
+      ],
+      "expected": "08_SEND_SUCCEEDED_PENDING",
+      "value": "08_RESUMED_INCOMPLETE_RESULT_REVIEW_SEND_SUCCEEDED"
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "isolated_db_config",
+        "creation_start",
+        "actual_result",
+        "requested_review_model"
+      ],
+      "expected": "gpt-6.1-sol/high",
+      "value": "gpt-6.1-sol/medium"
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "isolated_db_config",
+        "creation_start",
+        "actual_result",
+        "review_resume"
+      ],
+      "expected": null,
+      "value": {
+        "reason": "Previous08turn completed with unrelated historical MCP error diagnosis; no new result review pair found",
+        "prior_turn": "01a14d7c-facb-7260-9eb9-b0c2b08b229b",
+        "prior_request_model": "gpt-6.1-sol/high",
+        "difficulty": "medium",
+        "basis": "Fixed execution evidence comparison; no new source/runtime",
+        "runtime_reexecution_authorized": false,
+        "past_error_current_blocker": false
+      }
+    }
+  ]
+}

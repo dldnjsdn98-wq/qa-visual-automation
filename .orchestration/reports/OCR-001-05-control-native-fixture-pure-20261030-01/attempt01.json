@@ -1,0 +1,14 @@
+{
+  "attempt": 1,
+  "started_utc": "2026-10-30T08:21:00.6975573Z",
+  "observed_utc": "2026-10-30T08:21:01.4933300Z",
+  "pid": 28940,
+  "handle": 2336,
+  "returned_process": true,
+  "exit_observed": true,
+  "exit_code": 0,
+  "error": null,
+  "termination": "EXIT_OBSERVED",
+  "stdout": "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-control-native-fixture-pure-20261030-01/stdout-01.txt",
+  "stderr": "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-control-native-fixture-pure-20261030-01/stderr-01.txt"
+}

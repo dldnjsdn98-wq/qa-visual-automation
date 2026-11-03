@@ -1,0 +1,7 @@
+{
+  "chunk_id": "cbb460",
+  "wall_time_seconds": 3.5389938,
+  "exit_code": 0,
+  "original_token_count": 138,
+  "output": "START_UTC=2026-10-30T10:05:49.8076285Z\r\n\n> qa-visual-automation-web@0.1.0 test\n> vitest run tests/run-child-page-recovery.test.tsx\n\nSPAWN_DIAGNOSTIC {\"event\":\"spawn-attempt\",\"pid\":13492,\"call\":1,\"executableClass\":\"WINDOWS_SYSTEM32_CMD\",\"commandSignature\":\"NET_USE_TOKEN_PRESENT\",\"argc\":5}\n\n RUN  v5.0.1 C:/Dev/qa-visual-automation/frontend\n\n\n Test Files  1 passed (1)\n      Tests  1 passed (1)\n   Start at  19:05:50\n   Duration  2.31s (environment 52%, tests 25%, setup 17%, transform 5%, import 1%)\n\nEND_UTC=2026-10-30T10:05:53.1132763Z\r\nEXIT_CODE=0\r\n"
+}

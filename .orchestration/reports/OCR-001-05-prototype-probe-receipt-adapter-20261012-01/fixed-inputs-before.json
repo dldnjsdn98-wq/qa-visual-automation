@@ -1,0 +1,52 @@
+[
+  {
+    "path": "AGENTS.md",
+    "bytes": 15721,
+    "sha256": "99145b016db5b87c3f37bddd9bda2d8118d57ec0a626b433773bc4b4c38e89be"
+  },
+  {
+    "path": "docs/prompts/05_ocr_verification.md",
+    "bytes": 2682,
+    "sha256": "564238023e5c7ae3de5c4f1fe76ee107394516d4a58b36540ee3e493ebfe8e17"
+  },
+  {
+    "path": "docs/architecture/probe-receipt-adapter-20261011-01.md",
+    "bytes": 20647,
+    "sha256": "d87b2e2c4d7cb467106d9eb95fa6b0eb645a295f7af24600dd82abea621226c2"
+  },
+  {
+    "path": ".orchestration/handoffs/PM-probe-adapter-implementation-20261012-01.md",
+    "bytes": 4901,
+    "sha256": "67f2833bf609334a1120d06007ac03658bb1f8348edea77f32814cdf85636496"
+  },
+  {
+    "path": ".orchestration/reports/REVIEW-OCR-001-08-prototype-probe-receipt-adapter-contract-20261012-01.md",
+    "bytes": 17906,
+    "sha256": "d9d717b725fe0b8f72cf2dd718aae7f22371d0d905302ef128d94402314e2abc"
+  },
+  {
+    "path": ".orchestration/handoffs/REVIEW-OCR-001-08-prototype-probe-receipt-adapter-contract-20261012-01.md",
+    "bytes": 8180,
+    "sha256": "b025d74bd224e9066959f231314c0e0e35d8f1d2b9c41d5d101dcbfe66bda2f1"
+  },
+  {
+    "path": "worker/ocr/preparation_windows_binding.py",
+    "bytes": 27063,
+    "sha256": "9338f17a131131448faa6971c980d3dc6195fdc891dd4a0d9c6b05a91b7ba3be"
+  },
+  {
+    "path": "worker/ocr/preparation_probe_supervisor.py",
+    "bytes": 31356,
+    "sha256": "06d742e281e59697950d337411053c3d5c872bd37ad5e53e864bf71b7b44b728"
+  },
+  {
+    "path": "pyproject.toml",
+    "bytes": 1064,
+    "sha256": "55aff766409ac914d161f7c42ddfda7e8a8f8d80213791af6b23fe595423ce57"
+  },
+  {
+    "path": ".orchestration/handoffs/TEMPLATE.md",
+    "bytes": 261,
+    "sha256": "c96c6986488e95cc0ef5042fdaa6f6568cfa37fafce4bc2de75ad595876d3b8f"
+  }
+]

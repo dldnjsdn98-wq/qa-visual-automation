@@ -2,6 +2,8 @@
 import { useEffect, useRef, useState, type FormEvent, type ReactNode } from "react";
 import { api, ApiError } from "../lib/api";
 import { navigationUrl, type Navigation } from "../lib/navigation";
+import { parsePendingOcrRequest } from "../lib/pending-ocr-request";
+import { pollDelay } from "../lib/poll-delay";
 import type { CreateVerificationRun, ExpectedItem, Json, OcrRegion, Page, Run, RunSummary, Screenshot, VerificationItem, VerificationStatus } from "../lib/types";
 import type { Options } from "./catalog";
 import { Empty, ErrorBox, ExpectedTable, Field, Loading, Pager, useRequest } from "./common";
@@ -13,8 +15,25 @@ function sortJson(value: Json): Json {
 }
 function formatMetadata(metadata: Screenshot["metadata"]): string { return JSON.stringify(sortJson(metadata as Json), null, 2); }
 
+function UploadPreview({ file }: { file: File }) {
+  const [preview, setPreview] = useState<{ file: File; url: string; failed: boolean }>();
+  useEffect(() => {
+    if (!["image/png", "image/jpeg"].includes(file.type)) return;
+    let url: string;
+    try { url = URL.createObjectURL(file); }
+    catch { setPreview({ file, url: "", failed: true }); return; }
+    setPreview({ file, url, failed: false });
+    return () => URL.revokeObjectURL(url);
+  }, [file]);
+  const current = preview?.file === file ? preview : undefined;
+  return <section className="image-panel" aria-label="업로드 전 미리보기"><h3>업로드 전 미리보기</h3><p className="muted">아직 업로드하지 않은 이미지입니다.</p>
+    {!["image/png", "image/jpeg"].includes(file.type) ? <p role="alert">미리보기에는 PNG 또는 JPEG 파일을 선택해 주세요.</p> : current?.failed ? <p role="alert">미리보기를 표시할 수 없습니다. 다른 PNG 또는 JPEG 파일을 선택해 주세요. 원본 파일은 변경되지 않았습니다.</p> : current?.url && <img className="screenshot" src={current.url} alt={`${file.name} 업로드 전 미리보기`} onError={() => setPreview(value => value?.file === file ? { ...value, failed: true } : value)} />}
+  </section>;
+}
+
 export function Upload({ state, go, changed }: { state: Navigation; go: (state: Navigation) => void; changed: () => void }) {
   const [file, setFile] = useState<File>(); const [error, setError] = useState<unknown>(); const [busy, setBusy] = useState(false); const [ambiguous, setAmbiguous] = useState(false);
+  const fileInput = useRef<HTMLInputElement>(null);
   const mounted = useRef(true); useEffect(() => { mounted.current = true; return () => { mounted.current = false; }; }, []);
   async function submit(event: FormEvent) {
     event.preventDefault(); setError(undefined); setAmbiguous(false);
@@ -29,8 +48,9 @@ export function Upload({ state, go, changed }: { state: Navigation; go: (state: 
   return <section><p>상단에서 Build, Locale, Category, Situation을 선택한 후 PNG 또는 JPEG 원본 한 장을 업로드하세요.</p>
     <form onSubmit={submit} className="editor" aria-label="Screenshot Upload"><ErrorBox error={error} />
       {ambiguous && <div role="alert" className="notice">서버에 저장되었을 수 있습니다. 먼저 Screenshot List에서 파일명과 시간을 확인하세요. 자동 재시도하지 않습니다. <a href={navigationUrl({ ...state, view: "screenshots", id: "" })}>Screenshot List 확인</a></div>}
-      <fieldset disabled={busy}><Field label="Screenshot 파일" name="file" error={error}>{props => <input {...props} type="file" accept="image/png,image/jpeg" required onChange={e => { setFile(e.target.files?.[0]); setError(undefined); setAmbiguous(false); }} />}</Field>
+      <fieldset disabled={busy}><Field label="Screenshot 파일" name="file" error={error}>{props => <input {...props} ref={fileInput} type="file" accept="image/png,image/jpeg" required onChange={e => { setFile(e.target.files?.[0]); setError(undefined); setAmbiguous(false); }} />}</Field>
         <p className="muted">PNG / JPEG · 최대 20 MiB · Source: manual</p>{file && <p>{file.name} · {file.size.toLocaleString()} bytes</p>}
+        {file && <><UploadPreview file={file} /><button type="button" onClick={() => { setFile(undefined); if (fileInput.current) fileInput.current.value = ""; }}>파일 선택 해제</button></>}
         <button className="primary" type="submit" disabled={ambiguous}>{busy ? "업로드 중…" : "업로드"}</button>
         {ambiguous && <button type="button" onClick={() => setAmbiguous(false)}>목록 확인 완료 — 수동 재시도 허용</button>}
       </fieldset>
@@ -94,6 +114,7 @@ function SuccessfulRunResults({ project, screenshot, run }: { project: string; s
   return <div className="run-results"><section><h3>OCR Summary</h3><ErrorBox error={ocr.error} retry={ocr.reload} />{ocr.loading && <Loading />}{ocr.data && <dl className="metadata"><div><dt>Coordinate space</dt><dd>{known(ocr.data.coordinate_space, new Set(["original-raster-v1"]))}</dd></div><div><dt>Raster</dt><dd>{ocr.data.width} × {ocr.data.height}</dd></div><div><dt>Regions</dt><dd>{ocr.data.region_count}</dd></div><div><dt>No text</dt><dd>{ocr.data.no_text ? "Yes" : "No"}</dd></div><div><dt>Engine</dt><dd>{ocr.data.engine_name} {ocr.data.engine_version}</dd></div></dl>}</section>
     <section><h3>Verification Summary</h3><ErrorBox error={verification.error} retry={verification.reload} />{verification.loading && <Loading />}{verification.data && <><StatusBadge value={verification.data.verification_status} kind="quality" /><dl className="metadata"><div><dt>Evaluation reason</dt><dd>{known(verification.data.evaluation_reason, new Set(["EVALUATED", "PARTIAL_UNVERIFIED", "NO_EVALUABLE_EXPECTATIONS", "NO_EXPECTATIONS"]))}</dd></div><div><dt>Evaluated</dt><dd>{verification.data.evaluated_count} / {verification.data.total_count}</dd></div><div><dt>PASS / REVIEW / FAIL</dt><dd>{verification.data.pass_count} / {verification.data.review_count} / {verification.data.fail_count}</dd></div><div><dt>Unverified</dt><dd>{verification.data.unverified_count}</dd></div><div><dt>Unmatched regions</dt><dd>{verification.data.unmatched_region_count}</dd></div></dl></>}</section>
     <div className="notice">OCR 좌표는 EXIF 방향을 적용하지 않은 original-raster-v1 기준입니다. 브라우저의 원본 방향 매핑을 보장할 수 없어 오버레이는 표시하지 않습니다. 아래 좌표표가 기준입니다.</div>
+    <div className="notice"><strong>OCR 정확도 지원 범위:</strong> 0°/180° 텍스트는 선택한 프로필의 실제 적격성 검증(qualification)이 전제입니다. 90°/270° 회전 텍스트와 일본어 세로쓰기는 기능 탐색(capability probe) 대상이며, 선언된 v1 정확도 지원 범위에 포함되지 않습니다. 이 안내는 이미지 방향의 자동 검출이나 현재 선택한 프로필의 적격성 검증 완료를 의미하지 않습니다.</div>
     <PagedResult<ExpectedItem> title="Run Expected Snapshot" load={(offset, signal) => api.verificationExpected(project, screenshot, run.id, { offset, limit: 50 }, signal)} render={items => <div className="table-wrap"><table><thead><tr><th>Position</th><th>String ID</th><th>Expected raw text</th><th>Translation</th></tr></thead><tbody>{items.map(item => <tr key={`${item.position}/${item.string_key_id}`}><td>{item.position}</td><td>{item.string_id}</td><td><RawText value={item.expected_text} /></td><td>{known(item.translation_status, new Set(["present", "missing"]))}</td></tr>)}</tbody></table></div>} />
     <PagedResult<OcrRegion> title="OCR Regions · Raw Raster Coordinates" load={(offset, signal) => api.ocrRegions(project, screenshot, run.id, { offset, limit: 50 }, signal)} render={items => <div className="table-wrap"><table><thead><tr><th>Index</th><th>Raw text</th><th>Confidence</th><th>Detection</th><th>BBox x, y, width, height</th><th>Polygon</th><th>Clipped</th></tr></thead><tbody>{items.map(region => <tr key={region.region_index}><td>{region.region_index}</td><td><RawText value={region.text} /></td><td>{region.confidence}</td><td>{region.detection_confidence === null ? "Not exposed" : region.detection_confidence}</td><td>{region.bbox.x}, {region.bbox.y}, {region.bbox.width}, {region.bbox.height}</td><td><code>{region.polygon.map(([x, y]) => `(${x}, ${y})`).join(" ")}</code></td><td>{region.clipped ? "Yes" : "No"}</td></tr>)}</tbody></table></div>} />
     <PagedResult<VerificationItem> title="Verification Items" load={(offset, signal) => api.verificationItems(project, screenshot, run.id, { offset, limit: 50 }, signal)} render={items => <div className="table-wrap"><table><thead><tr><th>Position</th><th>String ID</th><th>Expected raw</th><th>Observed raw</th><th>Region</th><th>Method</th><th>Score</th><th>Quality</th><th>Reason</th></tr></thead><tbody>{items.map(item => <tr key={`${item.expected_position}/${item.string_key_id}`}><td>{item.expected_position}</td><td>{item.string_id}</td><td><RawText value={item.expected_text} /></td><td><RawText value={item.observed_text} /></td><td>{item.region_index === null ? "Unassigned" : item.region_index}</td><td>{known(item.match_method, matchMethods)}</td><td>{item.match_score === null ? "Not scored" : item.match_score}</td><td><StatusBadge value={item.verification_status} kind="quality" /></td><td>{known(item.reason, itemReasons)}</td></tr>)}</tbody></table></div>} />
@@ -113,14 +134,12 @@ function RunDetail({ project, screenshot, runId }: { project: string; screenshot
       try {
         const result = await api.verificationRunResult(project, screenshot, runId, current.signal);
         const next = result.run;
-        if (stopped) return; setRun(next); setError(undefined); setLoading(false); failures = 0; done = terminalStates.has(next.status);
-        const retrySeconds = Number(result.retryAfter);
-        const delay = Number.isFinite(retrySeconds) && retrySeconds >= 0 ? retrySeconds * 1000 : 2000;
+        if (stopped || current.signal.aborted || controller !== current) return; setRun(next); setError(undefined); setLoading(false); failures = 0; done = terminalStates.has(next.status);
+        const delay = pollDelay(result.retryAfter, 2000);
         if (!terminalStates.has(next.status) && document.visibilityState !== "hidden") timer = setTimeout(load, delay);
       } catch (issue) {
-        if (stopped || current.signal.aborted) return; setError(issue); setLoading(false); failures += 1;
-        const retrySeconds = issue instanceof ApiError ? Number(issue.retryAfter) : Number.NaN;
-        const delay = Number.isFinite(retrySeconds) && retrySeconds >= 0 ? retrySeconds * 1000 : [5000, 10000, 20000, 30000][Math.min(failures - 1, 3)];
+        if (stopped || current.signal.aborted || controller !== current) return; setError(issue); setLoading(false); failures += 1;
+        const delay = pollDelay(issue instanceof ApiError ? issue.retryAfter : null, [5000, 10000, 20000, 30000][Math.min(failures - 1, 3)]);
         if (document.visibilityState !== "hidden") timer = setTimeout(load, delay);
       }
     };
@@ -146,31 +165,42 @@ function VerificationRuns({ state, selectedRunId }: { state: Navigation; selecte
   const completed = useRequest(`verification-runs-completed/${state.project}/${state.id}`, signal => api.verificationRuns(state.project, state.id, { selection: "succeeded", limit: 1, offset: 0 }, signal));
   const [profileId, setProfileId] = useState(""); const [passThreshold, setPassThreshold] = useState(""); const [reviewThreshold, setReviewThreshold] = useState("");
   const [createError, setCreateError] = useState<unknown>(); const [creating, setCreating] = useState(false); const [pending, setPending] = useState<CreateVerificationRun>();
+  const [storageReady, setStorageReady] = useState(false);
   const storageKey = `ocr-run-request/${state.project}/${state.id}`;
-  useEffect(() => { try { const raw = sessionStorage.getItem(storageKey); if (raw) setPending(JSON.parse(raw) as CreateVerificationRun); } catch { sessionStorage.removeItem(storageKey); } }, [storageKey]);
+  useEffect(() => { setStorageReady(false); setPending(undefined); try { const raw = sessionStorage.getItem(storageKey); if (raw !== null) setPending(parsePendingOcrRequest(raw)); setStorageReady(true); } catch { setCreateError(new Error("저장된 OCR 요청을 읽지 못했습니다. 원본 저장값은 보존됐으며 실행과 재시도가 차단됩니다. 브라우저 저장소를 확인한 뒤 다시 불러오세요.")); } }, [storageKey]);
   useEffect(() => { if (!profileId) { const available = profiles.data?.items.find(item => item.availability === "AVAILABLE"); if (available) setProfileId(available.profile_id); } }, [profiles.data, profileId]);
   useEffect(() => { if (!selectedRunId && history.data?.items[0] && state.view === "detail") window.location.hash = navigationUrl({ ...state, run: history.data.items[0].id }).slice(1); }, [history.data, selectedRunId, state]);
   const selected = selectedRunId || history.data?.items[0]?.id || "";
   const availableProfiles = profiles.data?.items.filter(item => item.availability === "AVAILABLE") || [];
+  function clearPending() {
+    try { sessionStorage.removeItem(storageKey); setPending(undefined); }
+    catch { setCreateError(new Error("OCR 요청 기록을 지우지 못했습니다. 새 요청 대신 같은 Client Run ID를 유지합니다.")); }
+  }
   async function submit(event: FormEvent, retry = false) {
-    event.preventDefault(); setCreateError(undefined);
+    event.preventDefault();
+    if (creating || !storageReady || (pending && !retry)) return;
+    setCreateError(undefined);
+    if (!retry && !availableProfiles.some(profile => profile.profile_id === profileId)) { setCreateError(new Error("사용 가능한 OCR profile을 선택하세요.")); return; }
     const request = retry && pending ? pending : { protocol_version: 1 as const, client_run_id: crypto.randomUUID(), profile_id: profileId, ...(passThreshold || reviewThreshold ? { verification: { ...(passThreshold ? { pass_threshold: Number(passThreshold) } : {}), ...(reviewThreshold ? { review_threshold: Number(reviewThreshold) } : {}) } } : {}) };
     if (!request.profile_id) { setCreateError(new Error("사용 가능한 OCR profile을 선택하세요.")); return; }
-    setPending(request); sessionStorage.setItem(storageKey, JSON.stringify(request)); setCreating(true);
+    try { if (!retry) sessionStorage.setItem(storageKey, JSON.stringify(request)); }
+    catch { setCreateError(new Error("요청을 브라우저에 저장하지 못했습니다. 중복 실행을 방지하기 위해 OCR 요청을 보내지 않았습니다.")); return; }
+    setPending(request); setCreating(true);
     try {
       const result = await api.createVerificationRun(state.project, state.id, request);
-      sessionStorage.removeItem(storageKey); setPending(undefined); history.reload(); completed.reload();
+      clearPending(); history.reload(); completed.reload();
       window.location.hash = navigationUrl({ ...state, view: "detail", run: result.run.id }).slice(1);
     } catch (issue) {
       setCreateError(issue);
-      if (!(issue instanceof ApiError) || (issue.status > 0 && issue.status < 500 && issue.code !== "CONTRACT_ERROR")) { sessionStorage.removeItem(storageKey); setPending(undefined); }
+      if (!(issue instanceof ApiError) || (issue.status > 0 && issue.status < 500 && issue.code !== "CONTRACT_ERROR")) clearPending();
     } finally { setCreating(false); }
   }
-  return <section className="verification-panel" aria-labelledby="verification-heading"><h2 id="verification-heading">OCR &amp; Verification Runs</h2><p className="muted">실행할 때 현재 Expected Strings를 immutable snapshot으로 캡처합니다. 실행 이력은 이전 결과를 유지합니다.</p>
-    <form className="editor run-form" aria-label="Create OCR verification run" onSubmit={event => submit(event)}><ErrorBox error={createError} /><fieldset disabled={creating || !!pending}><Field label="OCR profile" name="profile_id" error={createError}>{props => <select {...props} value={profileId} onChange={event => setProfileId(event.target.value)} required><option value="">선택</option>{profiles.data?.items.map(profile => <option key={profile.profile_id} value={profile.profile_id} disabled={profile.availability !== "AVAILABLE"}>{profile.profile_id} · {profile.availability === "AVAILABLE" ? profile.engine_name : `Unavailable (${profile.unavailable_code || "unknown"})`}</option>)}</select>}</Field><div className="threshold-grid"><Field label="Pass threshold (optional)" name="pass_threshold" error={createError}>{props => <input {...props} type="number" min="0" max="100" step="0.01" value={passThreshold} onChange={event => setPassThreshold(event.target.value)} placeholder="95" />}</Field><Field label="Review threshold (optional)" name="review_threshold" error={createError}>{props => <input {...props} type="number" min="0" max="100" step="0.01" value={reviewThreshold} onChange={event => setReviewThreshold(event.target.value)} placeholder="85" />}</Field></div><button className="primary" type="submit" disabled={!availableProfiles.length}>{creating ? "요청 중…" : "새 OCR 실행"}</button></fieldset>
-      {pending && <div className="notice" role="alert"><p>결과가 확정되지 않은 요청이 저장되어 있습니다. 같은 Client Run ID로만 재시도합니다.</p><code>{pending.client_run_id}</code><button type="button" disabled={creating} onClick={event => submit(event as unknown as FormEvent, true)}>같은 요청 재시도</button></div>}
+  return <section className="verification-panel" aria-labelledby="verification-heading"><h2 id="verification-heading">OCR &amp; Verification Runs</h2><p className="muted">실행할 때 현재 Expected Strings를 immutable snapshot으로 캡처합니다. 실행 이력은 이전 결과를 유지합니다. 프로필 목록의 AVAILABLE은 실행 요청 가능 상태이며 실제 OCR 동작이나 정확도 검증 완료를 의미하지 않습니다. 실행 실패는 처리 오류로 확인하세요.</p>
+    <form className="editor run-form" aria-label="Create OCR verification run" onSubmit={event => submit(event)}><ErrorBox error={createError} /><fieldset disabled={creating || !storageReady || !!pending}><Field label="OCR profile" name="profile_id" error={createError}>{props => <select {...props} value={profileId} onChange={event => setProfileId(event.target.value)} required><option value="">선택</option>{profiles.data?.items.map(profile => <option key={profile.profile_id} value={profile.profile_id} disabled={profile.availability !== "AVAILABLE"}>{profile.profile_id} · {profile.availability === "AVAILABLE" ? profile.engine_name : `Unavailable (${profile.unavailable_code || "unknown"})`}</option>)}</select>}</Field><div className="threshold-grid"><Field label="Pass threshold (optional)" name="pass_threshold" error={createError}>{props => <input {...props} type="number" min="0" max="100" step="0.01" value={passThreshold} onChange={event => setPassThreshold(event.target.value)} placeholder="95" />}</Field><Field label="Review threshold (optional)" name="review_threshold" error={createError}>{props => <input {...props} type="number" min="0" max="100" step="0.01" value={reviewThreshold} onChange={event => setReviewThreshold(event.target.value)} placeholder="85" />}</Field></div><button className="primary" type="submit" disabled={!availableProfiles.length}>{creating ? "요청 중…" : "새 OCR 실행"}</button></fieldset>
+      {pending && <div className="notice" role="alert"><p>결과가 확정되지 않은 요청이 저장되어 있습니다. 같은 Client Run ID로만 재시도합니다.</p><code>{pending.client_run_id}</code><button type="button" disabled={creating || !storageReady} onClick={event => submit(event as unknown as FormEvent, true)}>같은 요청 재시도</button></div>}
     </form>
     <ErrorBox error={profiles.error} retry={profiles.reload} />{profiles.loading && <Loading />}{profiles.data && !profiles.data.items.length && <Empty>등록된 OCR profile이 없습니다.</Empty>}
+    {profiles.data && !availableProfiles.length && <div className="notice" role="status"><strong>현재 사용할 수 있는 OCR profile이 없습니다.</strong><p>이미지와 Expected Strings는 확인할 수 있습니다. OCR 실행은 프로필이 준비된 뒤 요청하세요.</p>{profiles.data.items.map(profile => <p key={profile.profile_id}>{profile.profile_id}: {profile.unavailable_code || "준비 상태 미확인"}</p>)}<button type="button" onClick={profiles.reload}>프로필 준비 상태 새로고침</button></div>}
     <section><h3>Latest Completed Run</h3><ErrorBox error={completed.error} retry={completed.reload} />{completed.loading && <Loading />}{completed.data && (completed.data.items[0] ? <LatestCompleted state={state} run={completed.data.items[0]} /> : <Empty>완료된 실행이 없습니다.</Empty>)}</section>
     <section><h3>Run History</h3><ErrorBox error={history.error} retry={history.reload} />{history.loading && <Loading />}{history.data && <>{history.data.items.length ? <div className="table-wrap"><table><thead><tr><th>Requested</th><th>Run</th><th>Processing</th><th>Stage</th><th>Quality</th><th>Profile</th></tr></thead><tbody>{history.data.items.map((run: RunSummary) => <tr key={run.id} aria-current={run.id === selected ? "true" : undefined}><td>{run.created_at}</td><td><a href={navigationUrl({ ...state, view: "detail", run: run.id })}>{run.id}</a></td><td><StatusBadge value={run.status} kind="processing" /></td><td>{known(run.stage, stages)}</td><td><StatusBadge value={run.verification_status} kind="quality" /></td><td>{run.profile_id}</td></tr>)}</tbody></table></div> : <Empty>요청된 실행이 없습니다.</Empty>}<PageControls page={history.data} offset={historyOffset} setOffset={setHistoryOffset} /></>}</section>
     {selected && <RunDetail key={selected} project={state.project} screenshot={state.id} runId={selected} />}

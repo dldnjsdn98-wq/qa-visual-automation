@@ -1,0 +1,58 @@
+{
+  "owner": "11",
+  "status": "READY_FOR_DELTA_REVIEW_AND_MANUAL_PUBLICATION_DECISION",
+  "requestedModel": "gpt-6.1-sol/medium",
+  "actualModel": "unverified",
+  "cutoff": "2026-10-30T04:46:24.641Z",
+  "files": [
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/tracker-input.json",
+      "bytes": 8507,
+      "sha256": "48a7991339f21e381479a0fe0fa71792080d5e3fbe2ba646a79940511af631a5"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/tracker-template.html",
+      "bytes": 61765,
+      "sha256": "46598c7777900ad076aced12ee42cf7dd98b93a5accfea4f58cc69bf5f66a4e1"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/manual-refresh-evidence-20261030-02.json",
+      "bytes": 8246,
+      "sha256": "f8d79cc5d8b0280b9e57c7ecf900b036b6d31a7080aa50b5e8e8590646a53184"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/MANUAL_REFRESH_HANDOFF-20261030-02.md",
+      "bytes": 2841,
+      "sha256": "80889253df5f5ea5aa7f52544351c8743b34205e54f6e8e67157de3f8dace4a8"
+    }
+  ],
+  "history": [
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/history/manual-refresh-20261030-02/tracker-input.json",
+      "bytes": 5896,
+      "sha256": "dfc5f682f2601d7bbe7232583ea9823295d270ef4d35726f0badb37679b760b1"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/history/manual-refresh-20261030-02/tracker-template.html",
+      "bytes": 59638,
+      "sha256": "3b7d9f1967af7827b9ecbde2c5837395cdd1789692fe36aa79d8839f479d09a1"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/history/manual-refresh-20261030-02/index.html",
+      "bytes": 57914,
+      "sha256": "1284adf3c0790d0bd5758d42c734cb5e2afb81e175fd18238e0018e07eb7ec48"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/history/manual-refresh-20261030-02/tracker-state.json",
+      "bytes": 2664,
+      "sha256": "f2ef9ad8e5a9d0006b6a47b6eef08b806b6c41687c24be820886310e74cdfa9e"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/history/manual-refresh-20261030-02/submission-pins-maintenance-draft-20261030-01.json",
+      "bytes": 2353,
+      "sha256": "73c136ede438b235c7328fef210c685f2e5d2d21542a4d1e1f522244f837b7f6"
+    }
+  ],
+  "tests": "NOT_RUN",
+  "publish": "NOT_RUN"
+}

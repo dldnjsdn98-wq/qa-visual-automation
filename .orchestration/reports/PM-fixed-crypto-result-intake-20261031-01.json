@@ -1,0 +1,17 @@
+{
+  "result_sha256": "5184e45ad54d1a20ea53c61dcfa19296588b854de46d833905a0b4c802e1668f",
+  "dependencies": "Five prerequisite stages exit0 recorded",
+  "fix_owner": "03",
+  "phase3": "BLOCKED",
+  "terminal_confirmed": true,
+  "failed": 1,
+  "additional_test_authorized": false,
+  "status": "FAILED_STOP_FIXTURE_IMPORT",
+  "next": "Minimal network-guard compatible fixture correction; preserve initial evidence and target; review before one corrected test run",
+  "cause": "socket.socket replaced with function before lazy ssl.SSLSocket subclass import",
+  "native": "NOT_RUN",
+  "passed": 66,
+  "exit_code": 1,
+  "skipped": 0,
+  "shared_sync": "WINERROR5_NOT_RETRIED"
+}

@@ -1,0 +1,22 @@
+{
+  "crypto_status": "PM_ADOPTED_67PASS_RESULT_ONLY",
+  "review_sha256": "311ee61ca9404a326518659b85ce8ff7d92a8fb2f814055b54b5294950c838a4",
+  "cycle_attempts": 2,
+  "crypto_rerun_authorized": false,
+  "next_task": "BACKEND-OCR-001",
+  "scope": "Fixed derivative builder input binding plus bounded pure test",
+  "owner": "03",
+  "turn": "01a19052-86ab-7233-8583-7d17050dafce",
+  "status": "RUNNING",
+  "start_observed": true,
+  "requested_model": "gpt-6.1-sol/high",
+  "actual": "unverified",
+  "allowed_product_paths": [
+    "desktop/bootstrap/build_bootstrap.py",
+    "tests/backend/test_desktop_builder_binding.py"
+  ],
+  "tests": "New change related pure test1/max2, first PASS stop; exact pins/command/exit evidence; no build/native/network",
+  "native": "NOT_AUTHORIZED",
+  "phase3": "BLOCKED",
+  "shared_sync": "WINERROR5_NOT_RETRIED"
+}

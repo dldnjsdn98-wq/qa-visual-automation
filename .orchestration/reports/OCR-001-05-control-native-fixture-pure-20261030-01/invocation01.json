@@ -1,0 +1,118 @@
+{
+  "purpose": "OCR-001/05 new exact benign fixture harness fake FFI/kernel suite",
+  "cycle": "control-native-fixture-pure-20261030-01",
+  "attempt": 1,
+  "maximum_attempts": 2,
+  "activation": "C:/Dev/qa-visual-automation/.orchestration/handoffs/PM-control-native-fixture-preparation-20261030-01.md",
+  "root": "C:/Dev/qa-visual-automation",
+  "executable": "C:/Dev/qa-visual-automation/.venv/Scripts/python.exe",
+  "arguments": [
+    "-B",
+    "-m",
+    "pytest",
+    "-q",
+    "-rs",
+    "-p",
+    "no:cacheprovider",
+    "--noconftest",
+    "--maxfail=1",
+    "tests/ocr/test_preparation_control_native_fixture.py",
+    "--junitxml=C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-control-native-fixture-pure-20261030-01/pytest-01.xml"
+  ],
+  "environment": {
+    "PYTEST_DISABLE_PLUGIN_AUTOLOAD": "1",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "PYTEST_ADDOPTS": "",
+    "PYTEST_PLUGINS": ""
+  },
+  "interpreter_sha256": "UNKNOWN_NOT_READ",
+  "inputs": [
+    {
+      "path": "C:/Dev/qa-visual-automation/worker/ocr/preparation_control_native_fixture.py",
+      "bytes": 12538,
+      "sha256": "4299a408ad31b386a69b5704993a7e5806b5214ae2419682129345ddbfeb1d0c",
+      "snapshot": "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-control-native-fixture-pure-20261030-01/input-00.snapshot"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/tests/ocr/test_preparation_control_native_fixture.py",
+      "bytes": 13528,
+      "sha256": "3091a84942460ab1e0c432a734a3c261ba8f98d2b276c17cb7e1029535d27942",
+      "snapshot": "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-control-native-fixture-pure-20261030-01/input-01.snapshot"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/worker/ocr/preparation_native_entry.py",
+      "bytes": 48646,
+      "sha256": "f6b842381ade66e2140560f6e7358fc69ee24ad1fe5e333d5e899f4a23ef986e",
+      "snapshot": "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-control-native-fixture-pure-20261030-01/input-02.snapshot"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/worker/ocr/preparation_windows_binding.py",
+      "bytes": 27063,
+      "sha256": "9338f17a131131448faa6971c980d3dc6195fdc891dd4a0d9c6b05a91b7ba3be",
+      "snapshot": "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-control-native-fixture-pure-20261030-01/input-03.snapshot"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/worker/ocr/preparation_control_os_provider.py",
+      "bytes": 13475,
+      "sha256": "8f017ad596acbb77080594b386ff1cc0549290ce8e03e69a9e98b6e793ba1ea8",
+      "snapshot": "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-control-native-fixture-pure-20261030-01/input-04.snapshot"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/tests/ocr/test_preparation_control_os_provider.py",
+      "bytes": 28262,
+      "sha256": "bf54a1eb809037cf90e41d7fe3a018c877dd2072235068fdb556635b31491064",
+      "snapshot": "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-control-native-fixture-pure-20261030-01/input-05.snapshot"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-control-native-fixture-20261030-01/run-native01.ps1",
+      "bytes": 7577,
+      "sha256": "556bb66c84cb53f4178bb4cb1c76d708e6bcfa67e816eb9e13f9406f0acdf84f",
+      "snapshot": "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-control-native-fixture-pure-20261030-01/input-06.snapshot"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-control-native-fixture-20261030-01/native-candidate01.json",
+      "bytes": 5893,
+      "sha256": "52745fa6ab05e71e78a8c9e3ae93832867addc496e4da793919cdb1f17e579d6",
+      "snapshot": "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-control-native-fixture-pure-20261030-01/input-07.snapshot"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/handoffs/PM-control-native-fixture-preparation-20261030-01.md",
+      "bytes": 4789,
+      "sha256": "8653c75e8218dd7ff56c556d93debf46920748b3b935e21f477b5e59700f09a3",
+      "snapshot": "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-control-native-fixture-pure-20261030-01/input-08.snapshot"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/handoffs/REVIEW-OCR-001-08-control-os-provider-20261030-01.md",
+      "bytes": 3799,
+      "sha256": "52b04fe7ea3a9ebe0c5cf5250afb8911267ca118dbb5a631feb425171e532a82",
+      "snapshot": "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-control-native-fixture-pure-20261030-01/input-09.snapshot"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/AGENTS.md",
+      "bytes": 31192,
+      "sha256": "15ddc765757fd28b7a0436747cb31b6b47cd706a3b635d5649881161597ad057",
+      "snapshot": "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-control-native-fixture-pure-20261030-01/input-10.snapshot"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/pyproject.toml",
+      "bytes": 1064,
+      "sha256": "55aff766409ac914d161f7c42ddfda7e8a8f8d80213791af6b23fe595423ce57",
+      "snapshot": "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-control-native-fixture-pure-20261030-01/input-11.snapshot"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/prompts/05_ocr_verification.md",
+      "bytes": 2682,
+      "sha256": "564238023e5c7ae3de5c4f1fe76ee107394516d4a58b36540ee3e493ebfe8e17",
+      "snapshot": "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-control-native-fixture-pure-20261030-01/input-12.snapshot"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-control-native-fixture-pure-20261030-01/run01.ps1",
+      "bytes": 6613,
+      "sha256": "44ededac0974bcf102214c5052b77a1f23d61e175262cec2fd3741d4fe3ccbf3",
+      "snapshot": "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-control-native-fixture-pure-20261030-01/input-13.snapshot"
+    }
+  ],
+  "scope": "Four named production sources and pinned utility-only AST; virtual benign fixture+negative API; native default disabled; wrapper+manifest static data only; no real fixture/native/DLL/currentpacket/launcher/payload",
+  "timeout_ms": 20000,
+  "termination_policy": "Retain returned process/handle on uncertainty; no retry, adoption or kill"
+}

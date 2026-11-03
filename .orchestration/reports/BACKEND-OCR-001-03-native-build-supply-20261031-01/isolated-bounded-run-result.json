@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "task": "BACKEND-OCR-001",
+  "status": "NEW_ISOLATED_NORMAL_OBSERVATIONS_RECORDED_PENDING08_RESULT_REVIEW",
+  "authority": "PM exact1 bounded caller activation in current delegation",
+  "requested_model": "gpt-6.1-sol/high",
+  "actual_model": "unverified",
+  "review": {
+    "path": ".orchestration/handoffs/REVIEW-03-isolated-bounded-preparation-20261031-01.md",
+    "length": 8061,
+    "sha256": "7bb420399e63d168979e50fee066c311f10a9a898472c632fb095e8652678784"
+  },
+  "plan": {
+    "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/isolated-bounded-observation-plan.json",
+    "length": 11369,
+    "sha256": "62c5f540bbbb42869a8f4704936701f637c22accaef29a3bdd19dad3ffb003a6"
+  },
+  "preflight": {
+    "tool_chunk": "654442",
+    "plan23_and_submission_pins": "MATCH",
+    "fresh_capture_receipt_cache": "ABSENT_BEFORE_START",
+    "prior_owned_runs": "Historical stored real EXITED0/io_drained; previous unexecuted isolated dirs absent; no broad process lookup"
+  },
+  "execution": {
+    "exact_caller": "Pinned run-static-observation-isolated-bounded.ps1 -PlanSha25662c5f540bbbb42869a8f4704936701f637c22accaef29a3bdd19dad3ffb003a6",
+    "attempts": 1,
+    "maximum_attempts": 1,
+    "tool_chunk": "9a7ddf",
+    "wrapper_pid": 45172,
+    "child_pid": 59396,
+    "wrapper_exit_code": 0,
+    "child_exit_code": 0,
+    "child_exit_confirmed": true,
+    "COPY_out_completed": true,
+    "COPY_err_completed": true,
+    "FLUSH_phase": "Successful prerequisite of completed async DISPOSE/io_drained in unchanged reviewed source; not independently timed/logged",
+    "async_DISPOSE_completed": true,
+    "io_drained": true,
+    "timed_out": false,
+    "termination_requests": 0,
+    "error": null,
+    "termination_error": null,
+    "cleanup_error": null,
+    "managed_deadlines_ms": {
+      "child": 60000,
+      "common_CAPTURE_FLUSH_DISPOSE": 10000,
+      "owned_termination_confirm": 5000
+    },
+    "terminal": {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/static-observation-isolated-bounded-execution-1/terminal.json",
+      "length": 959,
+      "sha256": "4ffe6e5841914f35587cffb973f9aa472e052e0655c3ddcd3e211886c2ac3e38"
+    },
+    "stdout": {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/static-observation-isolated-bounded-execution-1/stdout.bin",
+      "length": 361,
+      "sha256": "75ad6b58467d29bb02b9a365c77fd723b753ab0405b250890553673891fde144"
+    },
+    "stderr": {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/static-observation-isolated-bounded-execution-1/stderr.bin",
+      "length": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "postpins": {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/static-observation-isolated-bounded-execution-1/post-check.json",
+      "length": 195,
+      "sha256": "1d2fa524e7f9b11560b55bf3e3f8c4e533adb1e8bae78214cb89d1c2b01f94c3"
+    },
+    "post23_pins": "UNCHANGED"
+  },
+  "receipt": {
+    "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/static-member-observations-isolated-bounded.json",
+    "length": 185199,
+    "sha256": "929de180dd8d208d04d61751d79c6d0d66b9a6bf42fcca0bcd7f31cf88aadb0c"
+  },
+  "startup_flags": {
+    "dont_write_bytecode": 1,
+    "ignore_environment": 1,
+    "isolated": 1,
+    "no_site": 1,
+    "safe_path": true
+  },
+  "observations": {
+    "members": 1329,
+    "headers": 214,
+    "import_library_members": 1,
+    "expanded_metadata_bytes": 39200793,
+    "selected_actual_bytes": 8613030,
+    "header_version": "3.12.10",
+    "ar_magic": true,
+    "python312_dll_ascii": true,
+    "optional_DLL_same_as_pinned_embed": true,
+    "runtime_selection_changed": false,
+    "receipt_comparison": "All original observation fields equal old receipt, except new startup_flags; in-memory JSON comparison only"
+  },
+  "verification": {
+    "tool_chunk": "8af034",
+    "terminal_raw_hashes": "MATCH",
+    "startup_flags": "ALL5_TRUE",
+    "old32_evidence": "UNCHANGED",
+    "old_isolated_caller": "NOT_RUN_DIR_RECEIPT_ABSENT",
+    "unused_pycache": "ABSENT"
+  },
+  "sources_unchanged": [
+    {
+      "path": "desktop/bootstrap/build_bootstrap.py",
+      "length": 63277,
+      "sha256": "2ec95bf63761b907a89fac029abff512b1213322893a94a9182f2eb75d6290f6"
+    },
+    {
+      "path": "tests/backend/test_desktop_builder_binding.py",
+      "length": 38557,
+      "sha256": "459c5af2c1acb1fd8e02308f0a7fb31735c953e8ed6f9c580cfae2e9ae1a0ad9"
+    },
+    {
+      "path": "desktop/bootstrap/trust-policy.json",
+      "length": 457,
+      "sha256": "511f76c8b7b3dbe605791589e0c1662f6724c3b4df421479778d0fb1fd2b1bdf"
+    }
+  ],
+  "not_run": [
+    "additional GET, pytest, install/native/collect/build/staging, ACL/delete/push",
+    "Timeout/task-fault/identity-rejection/Kill/failure paths not exercised by this normal run"
+  ],
+  "historical_startup": "OLD_-B_RUN_UNVERIFIED_UNCHANGED",
+  "qualification": "COFF/ABI/compilerSDK/CRT boundary/signer/publisher/closure/namespace/OS UNKNOWN; policy UNCONFIGURED; operational HOLD",
+  "next": "PM08 result review for this new isolated normal observation scope only",
+  "completed_utc": "2026-10-31T10:32:15.9433633+00:00"
+}

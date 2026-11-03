@@ -1,0 +1,42 @@
+[
+  {
+    "path": "agent/screenshot_upload/producer_lease_state.py",
+    "sha256": "de9c263b8e1f1825316b013e1678da08e1b5c1a251c244bd85f4f25a89301c63"
+  },
+  {
+    "path": "tests/upload/test_producer_lease_state.py",
+    "sha256": "211356cb0572dc0c6772ea9d38eca6d9ae8a60bf1adb3f2ac90fdf04eb3924f4"
+  },
+  {
+    "path": "agent/screenshot_upload/producer.py",
+    "sha256": "a10789d1cf040fc4c9369638d0acf6855b64d9208e59acffbec26320e1d8fda1"
+  },
+  {
+    "path": "agent/screenshot_upload/worker.py",
+    "sha256": "581031fc6d59370f9a6e95eaa9c301e6522300ccd58f43d0f142ad1650abb9c6"
+  },
+  {
+    "path": "agent/screenshot_upload/runtime.py",
+    "sha256": "252bd5c5b7d32212f879c69431e832400e6122914a7726ccac00770ac2889b3c"
+  },
+  {
+    "path": "tests/upload/test_checkpoint_stop.py",
+    "sha256": "6e4c6217c063fd522c4e3600315aca62df17ca29075a95927b75515e76c87b72"
+  },
+  {
+    "path": "pyproject.toml",
+    "sha256": "55aff766409ac914d161f7c42ddfda7e8a8f8d80213791af6b23fe595423ce57"
+  },
+  {
+    "path": "docs/prompts/06_screenshot_agent.md",
+    "sha256": "b0feaeb89891f6162b4137515ceeb5114cde9d061a99340295ba3263ad37420d"
+  },
+  {
+    "path": "docs/architecture/desktop-local-contract-r3.md",
+    "sha256": "2b4ee1f81fc877d074903ccbfea05afef164ea6e2e007031ef2023a78be2e0e3"
+  },
+  {
+    "path": ".orchestration/handoffs/ARCH-OCR-001-02-desktop-producer-lease-slice-20261030-01.md",
+    "sha256": "cafb2e1c691dfbc473bf660c425fd881b38dc44c368a4682878742ec3b7a9355"
+  }
+]

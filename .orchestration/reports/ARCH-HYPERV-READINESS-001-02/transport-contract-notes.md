@@ -1,0 +1,23 @@
+# Transport contract inspection — ARCH-HYPERV-READINESS-001
+
+2026-10-03, Architect02. Static inspection of tool declarations exposed in this session; no process/management launch experiment. Requested gpt-6.1-sol/high; actual unverified.
+
+## Exposed contracts
+
+`exec_command` accepts `cmd`, `workdir`, `shell`, `login`, `tty`, `yield_time_ms`, `max_output_tokens`, and approval arguments. Windows `yield_time_ms` has an effective range of 10000–30000 ms. It returns `output` (possibly truncated), `exit_code` when finished, `session_id` when still running, `wall_time_seconds`, optional `original_token_count` and `chunk_id`. Its declaration says maximum time to wait **before returning a session ID**; it does not say command timeout or cancellation. No cancellation/deadline argument is exposed.
+
+`write_stdin` accepts `session_id`, `chars`, `yield_time_ms`, `max_output_tokens`. Empty writes poll; nonempty writes send bytes. Return fields follow the execution contract. It exposes neither a typed cancellation operation nor an acknowledgement that a control character cancels the exact process/interaction. PTY allocation alone does not provide that missing documented binding. There is no documented guarantee that a cancel response contains terminal state without another poll.
+
+`functions.exec` provides `setTimeout`, `clearTimeout`, early yield and tool orchestration. Its timer is not documented as a monotonic clock with a same-interaction cancellation binding. Discarding unawaited promises on isolate exit is not documented process cancellation. `functions.wait(terminate:true)` terminates a yielded orchestration cell; its contract does not establish termination/cancellation of an underlying process or external provider. `clock.curr_time` returns UTC wall-clock text, not a monotonic attempt clock.
+
+## Finite decision
+
+**Revised after PM clarification: supported same-session input-request protocol; actual executability awaits03 implementation and08 review; management launch count0.** PM explicitly clarified that dedicated cancellation APIs, cancellation success and whole-domain termination guarantees are not requirements of this exception. The initial draft's negative conclusion incorrectly demanded those waived assurances and is superseded here before submission. Do not qualify the protocol through Ctrl-C experiments, invented timeout flags, confirmation polls, Job/PID kills or another runtime.
+
+Reuse the request semantics independently accepted in `.orchestration/reports/REVIEW-INITIAL-HOST-FACTS-001-08.md` (SHA2568cc05d4994e2075f5b5d5191f1e5e677d7527c5e2c044c786156420e0d5b2f74), not its exhausted read authorization. Launch the frozen03 payload once using existing configured PowerShell, `tty:true`, `yield_time_ms:10000`. Only its returned session may receive one `write_stdin` with a single U+0003, `yield_time_ms:250`. A successful write response is `CANCEL_INPUT_SENT`, not cancellation acknowledgement. Record explicit exit separately; no session/no explicit exit is `STOP_UNCONFIRMED`. The new narrower protocol has no empty polls, including after cancellation. A denial/error ends tool interaction without retry or cleanup calls.
+
+`functions.exec` relative `setTimeout(...,30000)` scheduling is available to target30s without UTC arithmetic.03 must keep the orchestration alive until the launch/timer/at-most-one input request resolves; cancellation of the cell is not cancellation of its command. Relative timer scheduling is not a certified monotonic measurement or latency guarantee: real monotonic elapsed/overshoot is UNKNOWN if no supported source is bound.03 fake policy uses an injected monotonic clock; it may not label its fake result a verified live deadline. If03 cannot bind the relative timer, retain the returned session and issue the supported request through the same live orchestration, return `NOT_EXECUTABLE` before management launch. Do not invent a tool method or stronger stop contract.08 must assess this exact target-only timing limitation explicitly.
+
+The future fake adapter event names describe test events, not exposed tool methods. Fake success does not establish a live adapter. Unsupported routing or missing required transport binding must be rejected before launch; any materially different transport needs independent review and PM disposition.
+
+`max_output_tokens` limits returned text and can truncate it; it does not bound underlying stdout/stderr, preserve exact source bytes, or prove evidence completeness. `wall_time_seconds` is an observed tool elapsed field, not the monotonic 30s cancellation clock. A returned command `exit_code` proves only the tool-reported local command end, not external provider quiescence.

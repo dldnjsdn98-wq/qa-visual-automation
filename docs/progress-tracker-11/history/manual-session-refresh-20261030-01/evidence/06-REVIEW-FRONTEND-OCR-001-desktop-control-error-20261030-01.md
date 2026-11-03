@@ -1,0 +1,23 @@
+# Desktop CONTROL ERROR inspector 독립08 인계
+
+2026-10-30 / ACCEPTED_PARTIAL_PURE_CONTROL_ERROR_AND_RECORDED_RESULTS / 필수수정0.
+상requestedgpt-6.1-sol/high actualunverified/branchcommitnull/rootC:/Dev/qa-visual-automation.
+Original08 01a06d9e-1f60-74e0-b8f2-c5af626c0f32 → PM01a06f36-8c18-7e01-8783-34f726415b9b.
+Report C:/Dev/qa-visual-automation/.orchestration/reports/REVIEW-FRONTEND-OCR-001-desktop-control-error-20261030-01.md.
+
+ownerfinalpairwhole-read/hash report6482/1bdda983f580e78ee028ee1d6f17a63f4e2874388a8b308a6f2558a27516ce81,handoff3039/48e66450ac42f9b7ae851ae25b2b4c8089a74490f2b5772e075a9be6ed9415fc.02mapping6975/1f261ef6...+r3확정negativeenvelope/limits17codes대조/source2full-read.
+NEWsource5714/2993e3610a834dd343cbe6b44c8011911e91981f27a0db8782ce45f9d3254b4a;test14249/b9726cafbc8c4ae585c5fcb1e31bd6b0df05bf13972f26f44fc6c93f6c3f4193.
+
+8192predecoderaw/fatalUTF8BOM/decodedduplicateallobjects/depth12/closedroot4+error4/v1okfalse/exactnonemptyUnicodeIDcorrelation/17CONTROLcodes/bool/3outcomes/message1024decodedUTF8/freshdeepfrozenDTO적정. UNKNOWNretryable보존/unusable에는outcome·response없음/NOT_SENTsuccessnewIDretry합성0. shape≠senderauth/redaction/outcomeproof/dispatch.
+depthduplicate비공허검사확인: spy전체JSON.parse도달여부로duplicate·depth13/300는preparse거부,depth12probe는wholeparse도달후closedshape거부를구분.8193TextDecoder생성trap미호출. freezeReflect.set/rawmutation/newcallnoalias/글로벌effectsrestore후assertion실효성있음.
+
+원04turn01a18ce2-7a38-78e1-b5ef-35a7bcb4d454 두itemraw각savedoutputEXACT/truncatedfalse/completed0/no session:
+test exec-42a1e3cb-795c-402f-beb5-7fcaf9edeaeb 2a9614 UTC13:00:57.1717874→58.5457995Z/144PASS1file/Vitest562ms;
+type exec-74da7e25-6123-46f4-b2fd-5ff26d313c52 b504a1 UTC13:01:05.2042551→07.8294502Z/firstPASS.
+cwdfrontend/QAempty/privateinheritedNODE_OPTIONS+approvedtrace/finallyrestore/재실행0.17protected+2newprepostcurrentMATCH/evidence8nonreparse/fullSHAreporttable.
+
+broad발견중7BackendtempAccessDenied는saved기록보존/재접근0/source시험차단아님. sharedprojectionPARTIAL/prepParserError는시험전정정/실행실패와구분. sessiondangerfullaccessnever≠repo workspacewritenever/관성sandbox_permissions·escalation0/config변경hotreload주장0.
+ownNEWpair외제품test/sharedmaster/06·07/설치ACL삭제commitpush0/reviewer시험typebrowserruntimeDBHTTPnative0/기존preflightleasecheckpoint페이지DB정책전송감사재개0.
+mainpreloadrendererauth/redaction/IDcodec/domain-success/retryintegration/ledgeradmission/ElectronnativeOSbuildACsNOT_RUN. E7/DBclosureUNKNOWN·실패소진·actual02미승인Phase3BLOCKED유지.
+PMexactlimited채택용/다음구체scope별도판단/새feature·권한·chat활성화0/전달채택실제착수구분.
+

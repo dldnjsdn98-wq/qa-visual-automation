@@ -1,0 +1,43 @@
+{
+  "operations": [
+    {
+      "value": "WRP01_CHANGES_REQUESTED_SOURCE_CORRECTION_DISPATCHED",
+      "expected": "WRAPPER_SOURCE_SUBMITTED_INDEPENDENT_DELTA_REVIEW_DISPATCHED",
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_health_preparation",
+        "status"
+      ]
+    },
+    {
+      "value": {
+        "HLT01": "OPEN",
+        "STP01": "SOURCE_ADDRESSED_BEHAVIOR_NOT_RUN",
+        "runtime_activated": false,
+        "actual_model": "unverified",
+        "fix_scope": "All three numeric fields explicit int-or-long plus existing value constraints; owned wrapper source only",
+        "owner": "03",
+        "PM_whole_read_pair": true,
+        "delivery": "SEND_SUCCEEDED",
+        "requested_model": "gpt-6.1-sol",
+        "verdict": "CHANGES_REQUESTED",
+        "requested_reasoning": "medium",
+        "actual_start": "NOT_CONFIRMED",
+        "test_authorized": false,
+        "report_sha256": "fb4ee357387122945f75ddcdd21abc6a0a3f7d638ec36513327856a0b4732da6",
+        "finding": "JSON integer Int32-only checks reject Int64 activation and result",
+        "handoff_sha256": "2b3788174f2b605a562d93e00b4b32cd1a1a281337cc6eb0fbcc5d6bd0bbb8c2",
+        "PM_pair_pins_match": true,
+        "next": "03 source correction then08 delta review before exact user exception request"
+      },
+      "expected": null,
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_health_preparation",
+        "wrp01_20261022"
+      ]
+    }
+  ]
+}

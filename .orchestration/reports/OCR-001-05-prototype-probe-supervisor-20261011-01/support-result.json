@@ -1,0 +1,20 @@
+{
+  "revision": "prototype-probe-supervisor-20261011-01",
+  "agent_id": "01a12b41-f179-7681-be18-b757fe1faf19",
+  "nickname": "Newton",
+  "difficulty": "HIGH",
+  "requested_model": "gpt-6.1-sol",
+  "requested_reasoning": "high",
+  "actual_model": "unverified",
+  "write_scope": ["tests/ocr/test_preparation_probe_supervisor.py"],
+  "optional_fixture_created": false,
+  "result": "READY_FOR_PARENT_INTEGRATION_REVIEW",
+  "closed": true,
+  "closed_previous_status": "completed",
+  "author_execution": "NOT_RUN",
+  "author_report": "Stabilized test file. Request/import gates, ordering and receipt identity, failure retention, clock/output limits, cancellation versus termination, EOF-independent safe release, stale-proof invalidation, mutation isolation, lock uncertainty/reentrancy and bounded fake FFI assign/resume/query/cancel/close cases. No imports, compilation, AST evaluation, pytest, Python or native calls performed. Only authorized test file changed.",
+  "remaining_limitations": "Native constructor, ABI/layout/signatures, creation plumbing and real Windows behavior unverified.",
+  "parent_review": "Whole named test source read statically before parent-only invocation. No support test run. Final pinned source evaluation/AST and fake API method tests happen only inside authorized focused parent cycle.",
+  "historical_supports": "Closed old supports not reopened; historical access denials not retried or bypassed. No broad inventory authorized.",
+  "deletion": "NONE"
+}

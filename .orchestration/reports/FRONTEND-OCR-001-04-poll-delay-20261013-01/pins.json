@@ -1,0 +1,92 @@
+[
+  {
+    "path": "C:\\Dev\\qa-visual-automation\\AGENTS.md",
+    "bytes": 15721,
+    "sha256": "99145b016db5b87c3f37bddd9bda2d8118d57ec0a626b433773bc4b4c38e89be"
+  },
+  {
+    "path": "C:\\Dev\\qa-visual-automation\\.orchestration\\handoffs\\PM-frontend-poll-delay-activation-20261013-01.md",
+    "bytes": 3120,
+    "sha256": "ee72262deeefa33cacdbeb8d99ae25fb0b60ed21fd4a868930487f43d38c6be0"
+  },
+  {
+    "path": "C:\\Dev\\qa-visual-automation\\docs\\architecture\\phase-3-ocr-contract.md",
+    "bytes": 56878,
+    "sha256": "478fafdcf7d3876f9437137e382d41872f100dad40206a280da7551283e8dd44"
+  },
+  {
+    "path": "C:\\Dev\\qa-visual-automation\\frontend\\lib\\api.ts",
+    "bytes": 11838,
+    "sha256": "d6ef85996af23b93736d4fbfd09117ef24a6e3f2011edfbe17a80d65b0d356e5"
+  },
+  {
+    "path": "C:\\Dev\\qa-visual-automation\\frontend\\lib\\types.ts",
+    "bytes": 9859,
+    "sha256": "9b2168f035a08edaacb82dd6c47b1127eadac565249b4cbc08735b5bcc052757"
+  },
+  {
+    "path": "C:\\Dev\\qa-visual-automation\\frontend\\components\\screenshots.tsx",
+    "bytes": 29984,
+    "sha256": "5adae026232c386f5bd248cefb59036435239fd3ec595607a2465df150aa04e7"
+  },
+  {
+    "path": "C:\\Dev\\qa-visual-automation\\frontend\\lib\\poll-delay.ts",
+    "bytes": 346,
+    "sha256": "ca796c429b1879ca996e315cd2f32edf35925283dd807625676b346b32d96258"
+  },
+  {
+    "path": "C:\\Dev\\qa-visual-automation\\frontend\\tests\\poll-delay.test.tsx",
+    "bytes": 9305,
+    "sha256": "62c51034e2ed95587f771a0fecf07899f56ebb5e65000d2f9bc7bea791d7bc3b"
+  },
+  {
+    "path": "C:\\Dev\\qa-visual-automation\\frontend\\lib\\pending-ocr-request.ts",
+    "bytes": 3473,
+    "sha256": "12589295fc1fd19ae6a9473afdbd1f1a0edb71af259cbf4b0c5654e37b9f0975"
+  },
+  {
+    "path": "C:\\Dev\\qa-visual-automation\\frontend\\tests\\pending-ocr-request.test.tsx",
+    "bytes": 17387,
+    "sha256": "9d5263e142820a4e575cf6d294b28377b33a56c39b487325fe212b1ba47ce49a"
+  },
+  {
+    "path": "C:\\Dev\\qa-visual-automation\\frontend\\tests\\prototype.test.tsx",
+    "bytes": 13884,
+    "sha256": "8a77e18bf50ffaf12bade08d37f2708b1d314a3e88fac09a632217a7c65cbca9"
+  },
+  {
+    "path": "C:\\Dev\\qa-visual-automation\\frontend\\vitest.config.mts",
+    "bytes": 265,
+    "sha256": "bf3d742a3447fdb1cb11d3864801a52bb0bb1bb95f2257e020ec414d10f8e6b9"
+  },
+  {
+    "path": "C:\\Dev\\qa-visual-automation\\frontend\\package.json",
+    "bytes": 793,
+    "sha256": "d0fc3711f372c21581a66757133f2171f34c05d5f6331f1b39db0a17956198bd"
+  },
+  {
+    "path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\FRONTEND-OCR-001-04-poll-delay-20261013-01\\screenshots.before.tsx",
+    "bytes": 30145,
+    "sha256": "26e0818ff54c87f5395a7e4ba950cf63aa83bf95d6242f9facaa55ed3c18cd29"
+  },
+  {
+    "path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\FRONTEND-OCR-001-04-poll-delay-20261013-01\\typecheck-attempt1.json",
+    "bytes": 295,
+    "sha256": "45bea982f11e3f3ecc1e6f8eb2f34b07286a6c9c74f53782d7bb975fd11ff8fa"
+  },
+  {
+    "path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\FRONTEND-OCR-001-04-poll-delay-20261013-01\\typecheck-attempt2.json",
+    "bytes": 209,
+    "sha256": "41abeab12a9b621f29e44c7668db928e6a521da0c0398754457c1df9288942e2"
+  },
+  {
+    "path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\FRONTEND-OCR-001-04-poll-delay-20261013-01\\vitest-approved-attempt2.json",
+    "bytes": 431,
+    "sha256": "e1681b5a67cc61676d0e61e00fa2f664e65d4704435c116680ef18d142225233"
+  },
+  {
+    "path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\FRONTEND-OCR-001-04-poll-delay-20261013-01\\vitest-attempt1.json",
+    "bytes": 3614,
+    "sha256": "ef6cdc73814e543693f3a1b766b8e19176446601ab664e7e80bffd0d4977627f"
+  }
+]

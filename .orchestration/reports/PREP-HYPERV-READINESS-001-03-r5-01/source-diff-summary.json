@@ -1,0 +1,137 @@
+{
+  "schema_version": 5,
+  "candidate_id": "PREP-HYPERV-READINESS-001/03/r5-01",
+  "scope": "STATIC_SOURCE_DIFF_SUMMARY_NOT_BEHAVIORAL_PASS",
+  "modified": [
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/payload_source_fake.py",
+      "before": {
+        "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r5-01/before/payload_source_fake.py.txt",
+        "sha256": "509af3b8a875682274dd5870bf252770bcd58daa071432bc4aea886be912a332",
+        "bytes": 36983
+      },
+      "current": {
+        "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/payload_source_fake.py",
+        "sha256": "d4b31f82db274b9c5f7a6549fb564fe49c478af4f6bd3ca8837d73fdc8ab27e5",
+        "bytes": 37595
+      },
+      "parent_diff_receipt": "621704",
+      "diff_exit": 1,
+      "diff_exit_meaning": "Expected textual differences; not execution/test FAIL"
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/test_payload_stream_regression.py",
+      "before": {
+        "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r5-01/before/test_payload_stream_regression.py.txt",
+        "sha256": "53e705e5e1cb067792981f8d01ad9a031320fdbfe2f96f0e9302a94d1036424e",
+        "bytes": 17482
+      },
+      "current": {
+        "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/test_payload_stream_regression.py",
+        "sha256": "7b401f7127d579cec7834ebbc897b703bd8859c4b4a3a0709c881a4253d37082",
+        "bytes": 20621
+      },
+      "parent_diff_receipt": "fc9808",
+      "diff_exit": 1,
+      "diff_exit_meaning": "Expected textual differences; not execution/test FAIL"
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/readiness_policy.py",
+      "before": {
+        "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r5-01/before/readiness_policy.py.txt",
+        "sha256": "5b8fd3043a4bdd6fc40afb3824ba08b5d6c7c2bcc8fb074897df7bd593a1c2d5",
+        "bytes": 44600
+      },
+      "current": {
+        "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/readiness_policy.py",
+        "sha256": "e595ccaa1cdd981e3adde46945488c54736e034808bdbec51760af088cba54e2",
+        "bytes": 46544
+      },
+      "parent_diff_receipt": "b73aa7",
+      "diff_exit": 1,
+      "diff_exit_meaning": "Expected textual differences; not execution/test FAIL"
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/test_evidence_regression.py",
+      "before": {
+        "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r5-01/before/test_evidence_regression.py.txt",
+        "sha256": "f0b159bc8bc2073c1ff4bb5c24aebd844b78151f715ba06b751d9a26df4f2a94",
+        "bytes": 19075
+      },
+      "current": {
+        "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/test_evidence_regression.py",
+        "sha256": "a60e7ed0185b4811e6e841056a4fde5ff533eaa14148d1550e3513b038b664be",
+        "bytes": 21505
+      },
+      "parent_diff_receipt": "078b98",
+      "diff_exit": 1,
+      "diff_exit_meaning": "Expected textual differences; not execution/test FAIL"
+    }
+  ],
+  "unchanged_source_pins": [
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/readiness.ps1",
+      "sha256": "165d01e64a931ae874ee4892aeda2cc7ac1343075a07b83846364f5c40e87670",
+      "bytes": 12167
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/test_readiness_policy.py",
+      "sha256": "dcfc59ed2360a37509bad4acc6cb510d67ce48fb9149d5dc956efd7e9fb9f91c",
+      "bytes": 44824
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/agent-binding.js.txt",
+      "sha256": "a08c2045a52ea8b39e4e6ea8a357527f033f03c48033c13fd669fc6e531e9260",
+      "bytes": 20347
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/agent_source_fake.py",
+      "sha256": "377cb018969d34b2698b8e1cfb41becfce28edb06342bb67f8748d6a9d3debfb",
+      "bytes": 31973
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/test_agent_source_regression.py",
+      "sha256": "d008bc55310f63d2e3bc450784494808090cb5c08d187c909eb01305e910c77c",
+      "bytes": 26134
+    }
+  ],
+  "unchanged_main_registration": "Dynamic callable export loader already exposes new standalone tests from existing fixed plugins; main source and test_r4_ prefix preserved exactly.",
+  "added_test_definitions": [
+    {
+      "ref": "P024",
+      "name": "test_HYI08_002_exact_mixed_writer_clause_fails_closed_before_lowering",
+      "root_alias": "test_r4_payload_stream_regression_HYI08_002_exact_mixed_writer_clause_fails_closed_before_lowering",
+      "revision_scope": "ADDED_R5"
+    },
+    {
+      "ref": "P025",
+      "name": "test_HYI08_002_mixed_logical_family_is_rejected_in_every_group",
+      "root_alias": "test_r4_payload_stream_regression_HYI08_002_mixed_logical_family_is_rejected_in_every_group",
+      "revision_scope": "ADDED_R5"
+    },
+    {
+      "ref": "P026",
+      "name": "test_HYI08_002_single_logical_family_nested_writer_conditions_preserved",
+      "root_alias": "test_r4_payload_stream_regression_HYI08_002_single_logical_family_nested_writer_conditions_preserved",
+      "revision_scope": "ADDED_R5"
+    },
+    {
+      "ref": "E018",
+      "name": "test_F10_r5_isolated_prior_event_loss_cannot_become_complete_without_new_loss",
+      "root_alias": "test_r4_evidence_regression_F10_r5_isolated_prior_event_loss_cannot_become_complete_without_new_loss",
+      "revision_scope": "ADDED_R5"
+    },
+    {
+      "ref": "E019",
+      "name": "test_F10_r5_isolated_raw_prefix_with_zero_source_loss_fails_closed",
+      "root_alias": "test_r4_evidence_regression_F10_r5_isolated_raw_prefix_with_zero_source_loss_fails_closed",
+      "revision_scope": "ADDED_R5"
+    }
+  ],
+  "static_note": "Full named diffs show translator guard plus imported private translator and append-only PS tests; policy helper/incompleteness/prior-field changes plus append-only isolated evidence tests. No old assertion removed; no PS/JS/numeric/schema/control-contract rework.",
+  "before_gate": "7611a4",
+  "final_source_freeze": "c59f51",
+  "git_line_ending_notice": "LF-to-CRLF notice only; git diff --no-index did not rewrite or normalize bytes.",
+  "behavior": "NOT_RUN",
+  "no_runtime_certificate": true
+}

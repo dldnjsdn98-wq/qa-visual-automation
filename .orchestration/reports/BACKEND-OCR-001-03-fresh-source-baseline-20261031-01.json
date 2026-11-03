@@ -1,0 +1,143 @@
+{
+  "purpose": "Before-source-delta pins for adopted fresh seed and S1 commit/reader body; no runtime authority",
+  "requested_model": "gpt-6.1-sol/xhigh",
+  "actual_model": "unverified",
+  "affected": [
+    {
+      "path": "desktop/bootstrap/b_host_win.cc",
+      "exists": true,
+      "sha256": "a13b8dbfc8788b788f44a28e62e7ee99c077b4ec82ffc228eddc7bd249799ce9",
+      "length": 62009
+    },
+    {
+      "path": "desktop/bootstrap/build_bootstrap.py",
+      "exists": true,
+      "sha256": "ccb7069d11978ddd6037a4e17c6f4423dbf1a9f033258c62dee09f0db9d3456e",
+      "length": 27722
+    },
+    {
+      "path": "backend/desktop/installed_verifier.py",
+      "exists": true,
+      "sha256": "0459733a34912fc1489a3908f4873d354496d303c33d21c0878128e1eeda6dd7",
+      "length": 35384
+    },
+    {
+      "path": "backend/desktop/provision_control.py",
+      "exists": false,
+      "sha256": null,
+      "length": null
+    },
+    {
+      "path": "backend/desktop/windows_owner.py",
+      "exists": true,
+      "sha256": "a36ac400991985eb10d764c6bba60a1b9d36dac51aa158903fc108f5986a7d27",
+      "length": 70750
+    },
+    {
+      "path": "backend/desktop/bootstrap.py",
+      "exists": true,
+      "sha256": "92c6a79dc8ce5916a7d7e7dcd2398e8231cfbfd3bb548b41067e31c68c76bff9",
+      "length": 2592
+    },
+    {
+      "path": "backend/desktop/coordinator.py",
+      "exists": true,
+      "sha256": "c5613a4f2303e5573d14c5788b15cd3bced0b6cd1e51919176b2d224f70ac87b",
+      "length": 6494
+    },
+    {
+      "path": "tests/backend/test_desktop_bootstrap_entry.py",
+      "exists": true,
+      "sha256": "d512ba0fa6e818a79f01e5417ce9035589e148f208a0abce319697df61578812",
+      "length": 23221
+    }
+  ],
+  "protected": [
+    {
+      "path": "desktop/native/b_startup_peer_win.cc",
+      "exists": true,
+      "sha256": "25e48eb42db2fb7985168a21e01febe850f13238f845fc0ee889b75493a8d5fc",
+      "length": 49094
+    },
+    {
+      "path": "desktop/native/binding.gyp",
+      "exists": true,
+      "sha256": "4919cd7d2c67cb68e7c36d6cdb9e8079ceb835f36867c39854bf97e1236067f4",
+      "length": 884
+    },
+    {
+      "path": "desktop/bootstrap/verification-lock.json",
+      "exists": true,
+      "sha256": "73021aaa1dbed8a68ea1c4836965bb7abcdfd3236e666e72bf77fff8e42f4e4d",
+      "length": 10152
+    },
+    {
+      "path": "desktop/bootstrap/trust-policy.json",
+      "exists": true,
+      "sha256": "511f76c8b7b3dbe605791589e0c1662f6724c3b4df421479778d0fb1fd2b1bdf",
+      "length": 457
+    },
+    {
+      "path": "desktop/package.json",
+      "exists": true,
+      "sha256": "b19ab98b7277f01c1ac515580515e8172782d31eef2baa21be0e776101b088c4",
+      "length": 593
+    },
+    {
+      "path": "desktop/package-lock.json",
+      "exists": true,
+      "sha256": "ec828c66f4308024f187281a714f58bfa6a884b3f1a890842fdf767fa1924a01",
+      "length": 213
+    },
+    {
+      "path": "desktop/tsconfig.json",
+      "exists": true,
+      "sha256": "98a1d80896ba3d45bc40fccdcd12fdebe095a4ac89fc76651559116fb2e3c108",
+      "length": 354
+    },
+    {
+      "path": "desktop/scripts/build.mjs",
+      "exists": true,
+      "sha256": "575a2e22ec73cc5aba6b74c1d1ee7b0aaa281d379d54be6edfef3f4be388327b",
+      "length": 2468
+    },
+    {
+      "path": "desktop/main/index.ts",
+      "exists": true,
+      "sha256": "0ac964b4a75330740b628260afa48ce6c5430b91eba44a06a000b693dfef4fa2",
+      "length": 8041
+    },
+    {
+      "path": "desktop/main/control-request-boundary.ts",
+      "exists": true,
+      "sha256": "57de90da2dcddaa96f0004ecd11265d0dd0c58cfe5df2ab97197962c52fd918a",
+      "length": 6567
+    },
+    {
+      "path": "desktop/preload/index.ts",
+      "exists": true,
+      "sha256": "68823b9696d1f8d7e13ee8acab4d1286627c8937cb4e92fc3308198c65178eaf",
+      "length": 227
+    },
+    {
+      "path": "desktop/preload/control-request-bridge.ts",
+      "exists": true,
+      "sha256": "370b9f526d98da643f98ec737fe227b11449fcf575ec9b116208378736882b61",
+      "length": 222
+    },
+    {
+      "path": "frontend/tests/desktop-sender-binding.test.ts",
+      "exists": true,
+      "sha256": "104e724f99d381e97aa5fdf5ab3ebb4b216e00da4413f065287ef0689e3a2ce3",
+      "length": 13501
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-desktop-source-parse-20261031-01.json",
+      "exists": true,
+      "sha256": "5d5a30fe4cb911da9841d4bc80501c583bb64f272b597ef54f58066ac8480343",
+      "length": 4526
+    }
+  ],
+  "pytest_status": "NOT_RUN",
+  "runtime_native_build_load_provision_install_acl_delete": 0
+}

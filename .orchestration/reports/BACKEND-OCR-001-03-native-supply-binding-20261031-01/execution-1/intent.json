@@ -1,0 +1,42 @@
+{
+  "plan_sha256": "fafc56828481a1923a405f9effebb60861f168166b5c8f5360a30b548fbee978",
+  "wrapper": {
+    "pid": 46636,
+    "start_utc": "2026-10-31T10:44:51.8817449Z",
+    "invocation": "8a37510a-087f-434d-a732-698c57e46088"
+  },
+  "executable": "C:/Dev/qa-visual-automation/.venv/Scripts/python.exe",
+  "argv": [
+    "-B",
+    "-m",
+    "pytest",
+    "-q",
+    "-p",
+    "no:cacheprovider",
+    "--noconftest",
+    "tests/backend/test_desktop_builder_binding.py",
+    "-k",
+    "native_supply_binding_slice or unknown_inputs_still_block_before_supply_or_output or unconfigured_real_policy_is_not_promoted_by_binding",
+    "--tb=short"
+  ],
+  "child_wait_ms": 60000,
+  "common_drain_ms": 10000,
+  "termination_confirm_ms": 5000,
+  "attempt": 1,
+  "maximum_attempts": 1,
+  "cycle_maximum": 2,
+  "environment": {
+    "PYTHONNOUSERSITE": "1",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "PYTHONPYCACHEPREFIX": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-native-supply-binding-20261031-01\\unused-pycache",
+    "PYTEST_DISABLE_PLUGIN_AUTOLOAD": "1",
+    "PYTEST_ADDOPTS": "",
+    "PYTEST_PLUGINS": "",
+    "PYTHONHOME": null,
+    "PYTHONOPTIMIZE": null,
+    "PYTHONINSPECT": null,
+    "PYTHONPATH": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01\\crypto-target;C:\\Dev\\qa-visual-automation",
+    "TMP": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-native-supply-binding-20261031-01\\execution-1\\tmp",
+    "TEMP": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-native-supply-binding-20261031-01\\execution-1\\tmp"
+  }
+}

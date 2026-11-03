@@ -1,0 +1,57 @@
+[
+  {
+    "path": "frontend/tests/image-recovery.test.tsx",
+    "bytes": 8229,
+    "sha256": "69d332bdbb780cb2b6f7167db5dd1f58658fa7597c3532018998313b5d82fda6"
+  },
+  {
+    "path": "frontend/components/screenshots.tsx",
+    "bytes": 30062,
+    "sha256": "2e60f2acf3fec9278296435f606f1befcf0ab9113c818217f75f0126f9a7d079"
+  },
+  {
+    "path": "frontend/components/common.tsx",
+    "bytes": 6098,
+    "sha256": "c92d73a68150297da8e74b10358f6887eb00bc839a44178d911d3aa1c4de4d16"
+  },
+  {
+    "path": "frontend/lib/api.ts",
+    "bytes": 11838,
+    "sha256": "d6ef85996af23b93736d4fbfd09117ef24a6e3f2011edfbe17a80d65b0d356e5"
+  },
+  {
+    "path": "frontend/lib/types.ts",
+    "bytes": 9859,
+    "sha256": "9b2168f035a08edaacb82dd6c47b1127eadac565249b4cbc08735b5bcc052757"
+  },
+  {
+    "path": "frontend/vitest.config.mts",
+    "bytes": 265,
+    "sha256": "bf3d742a3447fdb1cb11d3864801a52bb0bb1bb95f2257e020ec414d10f8e6b9"
+  },
+  {
+    "path": "frontend/tests/setup.ts",
+    "bytes": 241,
+    "sha256": "1cf89837ad34176d1b92154f69be7cdcbdc2b9cb12e5b1480f4fbf9c18fc5513"
+  },
+  {
+    "path": "frontend/package.json",
+    "bytes": 793,
+    "sha256": "d0fc3711f372c21581a66757133f2171f34c05d5f6331f1b39db0a17956198bd"
+  },
+  {
+    "path": "AGENTS.md",
+    "bytes": 28005,
+    "sha256": "eaf4e7dac8c8517a87c58433c9722176a6cde8081822d4794050599a92506f34"
+  },
+  {
+    "path": ".orchestration/reports/REVIEW-OCR-001-08-image-recovery-source-failure-20261030-01.md",
+    "bytes": 10558,
+    "sha256": "e038e09e302eeedd34fa379e04d05816bb167a47a9d464f5583b3f68c6210a3e"
+  },
+  {
+    "path": ".orchestration/handoffs/REVIEW-OCR-001-08-image-recovery-source-failure-20261030-01.md",
+    "bytes": 3710,
+    "sha256": "fa1837c74dca4f7055781db389a74bd676f12f1f3d9999b18d73e04fb8e672c9"
+  }
+]

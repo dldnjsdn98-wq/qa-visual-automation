@@ -1,0 +1,7 @@
+{
+  "chunk_id": "9bafd3",
+  "wall_time_seconds": 1.9324427,
+  "exit_code": 0,
+  "original_token_count": 74,
+  "output": "\n> qa-visual-automation-web@0.1.0 test\n> vitest run tests/poll-response.test.tsx\n\n\n RUN  v5.0.1 C:/Dev/qa-visual-automation/frontend\n\n\n Test Files  1 passed (1)\n      Tests  8 passed (8)\n   Start at  00:13:27\n   Duration  1.27s (environment 57%, setup 19%, tests 16%, transform 6%, import 1%)\n\n"
+}

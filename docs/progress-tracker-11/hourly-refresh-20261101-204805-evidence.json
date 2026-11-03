@@ -1,0 +1,67 @@
+{
+  "cutoffAt": "2026-11-01T11:48:47.974Z",
+  "savedBoardUpdatedAt": "2026-11-01T20:47:03.4488041+09:00",
+  "reason": "60-minute data/text refresh",
+  "before": [
+    {
+      "path": "docs/progress-tracker-11/tracker-input.json",
+      "bytes": 50693,
+      "sha256": "2389c6dc7b1949b99b7f6771f7503f2e2897a7a260cbcef02830064be34aaf4c",
+      "stored": "docs/progress-tracker-11/history/hourly-refresh-20261101-204805/tracker-input.json"
+    },
+    {
+      "path": "docs/progress-tracker-11/tracker-template.html",
+      "bytes": 78024,
+      "sha256": "4f74520396a6fe947a5b5dad3c9b9aa3371e560b1cfcbd67aa1832b0d8ec1050",
+      "stored": "docs/progress-tracker-11/history/hourly-refresh-20261101-204805/tracker-template.html"
+    },
+    {
+      "path": "docs/progress-tracker-11/tracker-state.json",
+      "bytes": 50979,
+      "sha256": "3ceccc0324dc25f3ea26467cca2cedf95477b63034490020dd2f32a45a682265",
+      "stored": "docs/progress-tracker-11/history/hourly-refresh-20261101-204805/tracker-state.json"
+    },
+    {
+      "path": "docs/progress-tracker-11/index.html",
+      "bytes": 120352,
+      "sha256": "3804032e0b332c3238f3ef5801c277853153a9dc15e5790bfe001c0e36db235a",
+      "stored": "docs/progress-tracker-11/history/hourly-refresh-20261101-204805/index.html"
+    }
+  ],
+  "sources": [
+    {
+      "path": ".orchestration/EXECUTION_BOARD.json",
+      "bytes": 157268,
+      "sha256": "4240f1e8813a52080c4e5984fc178f8248e7836bf35c2b4882d875e204833da6",
+      "stored": "docs/progress-tracker-11/history/hourly-refresh-20261101-204805/EXECUTION_BOARD.json"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 43462,
+      "sha256": "5afc4b237e5b57b0736bf7559db8dab0397e97db38099935cf8cfd78f13bd749",
+      "stored": "docs/progress-tracker-11/history/hourly-refresh-20261101-204805/AGENTS.md"
+    }
+  ],
+  "baselinePublication": 24,
+  "scope": "sessions01/02/03/08/11 and SNAPSHOT only;events/06/10/denominators unchanged",
+  "approval": "pending0;previous unconfirmed UI wait resolved;no new verified approval request",
+  "preserved": {
+    "phase3": "BLOCKED",
+    "E7": "UNKNOWN",
+    "actual02": "NOT_AUTHORIZED",
+    "historical_grants": "UNCHANGED"
+  },
+  "draft": [
+    {
+      "path": "docs/progress-tracker-11/tracker-input.json",
+      "bytes": 50668,
+      "sha256": "d2c33971c2111e6384561ae9d2c155ac22760682aaaaf48dd6186bed9f9e6f24"
+    },
+    {
+      "path": "docs/progress-tracker-11/tracker-template.html",
+      "bytes": 78037,
+      "sha256": "af4520c8d679cb225a9ff59026f6da7f5076d63efce4b62a0d2ad5c83680af16"
+    }
+  ],
+  "validation": "validateInput/baseline publicationBinding PASS;tests/browser/publication NOT_RUN"
+}

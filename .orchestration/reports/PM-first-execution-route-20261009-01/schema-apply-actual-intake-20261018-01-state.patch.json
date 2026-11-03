@@ -1,0 +1,83 @@
+{
+  "operations": [
+    {
+      "expected": "REV03_SOURCE_ACCEPTED_PM_EXACT_EXECUTION_ACTIVATED",
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "isolated_db_config",
+        "schema_apply",
+        "status"
+      ],
+      "value": "ACTUAL_COMMITTED_PRECOMMIT_VERIFIED_PENDING_08_RESULT_REVIEW"
+    },
+    {
+      "expected": true,
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "isolated_db_config",
+        "schema_apply",
+        "execution_activated"
+      ],
+      "value": false
+    },
+    {
+      "expected": 0,
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "isolated_db_config",
+        "schema_apply",
+        "actual_runs"
+      ],
+      "value": 1
+    },
+    {
+      "expected": "NOT_CONFIRMED",
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "isolated_db_config",
+        "schema_apply",
+        "exact_activation_rev03",
+        "actual_execution"
+      ],
+      "value": "OWNER_COMPLETE_ONE_CONSUMED_NO_REPLAY"
+    },
+    {
+      "expected": null,
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "isolated_db_config",
+        "schema_apply",
+        "actual_result_rev03"
+      ],
+      "value": {
+        "status": "COMMIT_CONFIRMED_PRECOMMIT_SCHEMA_VERIFIED",
+        "claim_sha256": "c51a566647c58c6f43697b671fd13ebac87b6609f4bd977fb6baec05fbcaa5c6",
+        "postcommit_query": "NOT_RUN",
+        "report": ".orchestration/reports/BACKEND-OCR-001-03-schema-apply-execution-20261018-01.md",
+        "connection_closed": true,
+        "no_retry": true,
+        "next": "08 actual result verdict then PM adoption",
+        "handoff_sha256": "7e8bc8b228ac8cfc2304f7ea4a3d0f5a09d4f3c50a088bd556a84a8a9cf4bdba",
+        "review_delivery": "SEND_SUCCEEDED",
+        "review_actual_model": "unverified",
+        "result_acceptance": "PENDING_INDEPENDENT_REVIEW",
+        "review_requested_model": "gpt-6.1-sol/high",
+        "receipt_sha256": "d541b061c936c05b1d5e41dd6f7a7f8114979d0479e1ee90e4e4164858d5d67f",
+        "PM_runtime_runs": 0,
+        "owner_runs": 1,
+        "wrapper_exit": 0,
+        "report_sha256": "7c2e3675f3507602b5816cef1dab790e7f6b4366d28eeb06a29bbab4a496601c",
+        "database_outcome": "COMMITTED",
+        "PM_whole_read_pair_and_receipt": true,
+        "PM_four_pins_match": true,
+        "apply_run": "c9e2416d56084c0e9fb2428c7d67eeac",
+        "verification_scope": "PRECOMMIT_ONLY"
+      }
+    }
+  ]
+}

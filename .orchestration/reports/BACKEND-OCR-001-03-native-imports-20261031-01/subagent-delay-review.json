@@ -1,0 +1,16 @@
+{
+  "agent_id": "01a18fbc-15db-7871-b3ce-72a5e7b9b358",
+  "requested_model": "gpt-6.1-sol/high",
+  "actual_model": "unverified",
+  "scope": "Read-only source correction review; all-zero bound delay table only with stamp0; unload alias remains strict",
+  "status": "NO_ACTIONABLE_FINDING",
+  "tests": "NOT_RUN_BY_REVIEWER",
+  "completed_utc": "2026-10-31T07:33:22.4632175+00:00",
+  "independent08": "PENDING_PM_SINGLE_DELTA_REVIEW",
+  "findings": [
+    "Exception limited to entirely zero bound table at stamp0.",
+    "Unload remains strict even if aliasing bound RVA.",
+    "File backing/count and primary IAT terminator checks retained.",
+    "Four added cases align with branches."
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "task": "FRONTEND-OCR-001",
+  "owner": "04",
+  "requested_model": "gpt-6.1-sol",
+  "requested_reasoning": "high",
+  "actual_model": "unverified",
+  "purpose": "F1 safe bounded projection and F2 synchronous sink corrections; VM mocks only",
+  "cwd": "C:/Dev/qa-visual-automation/frontend",
+  "exact_command": "$traceR1Start = [DateTime]::UtcNow.ToString('o')\nWrite-Output \"START_UTC=$traceR1Start\"\nnode scripts/trace-vitest-net-use.mock.cjs\n$traceR1Exit = $LASTEXITCODE\nWrite-Output \"END_UTC=$([DateTime]::UtcNow.ToString('o'))\"\nWrite-Output \"EXIT_CODE=$traceR1Exit\"\nexit $traceR1Exit",
+  "start_utc": "2026-10-30T09:29:45.6266187Z",
+  "end_utc": "2026-10-30T09:29:46.0454131Z",
+  "exit_code": 0,
+  "session_id": null,
+  "chunk": "9098c9",
+  "attempts": 1,
+  "max_attempts": 2,
+  "first_pass_stopped": true,
+  "checks_passed": 11,
+  "pins_pre_post_all_match": true,
+  "npm_vite_net_use_real_child_spawn": 0
+}

@@ -1,0 +1,30 @@
+{
+  "status": "EXITED",
+  "child": {
+    "pid": 59396,
+    "start_utc": "2026-10-31T10:30:23.3978878Z",
+    "retained_handle": "8c8"
+  },
+  "wrapper": {
+    "pid": 45172,
+    "start_utc": "2026-10-31T10:30:22.9619834Z",
+    "invocation": "c495891b-61a4-4193-ac81-a9ccc27aecfc"
+  },
+  "plan_sha256": "62c5f540bbbb42869a8f4704936701f637c22accaef29a3bdd19dad3ffb003a6",
+  "exit_code": 0,
+  "child_exit_confirmed": true,
+  "io_drained": true,
+  "copy_out_completed": true,
+  "copy_err_completed": true,
+  "async_dispose_completed": true,
+  "timed_out": false,
+  "termination_requests": 0,
+  "error": null,
+  "termination_error": null,
+  "cleanup_error": null,
+  "completed_utc": "2026-10-31T10:30:23.7007607+00:00",
+  "no_retry": true,
+  "no_overlap": true,
+  "stdout_sha256": "75ad6b58467d29bb02b9a365c77fd723b753ab0405b250890553673891fde144",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

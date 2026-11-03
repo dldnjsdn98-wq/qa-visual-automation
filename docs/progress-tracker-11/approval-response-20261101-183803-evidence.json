@@ -1,0 +1,64 @@
+{
+  "cutoffAt": "2026-11-01T09:38:50.658Z",
+  "reason": "Direct user extra-one exception approval received",
+  "before": [
+    {
+      "path": "docs/progress-tracker-11/tracker-input.json",
+      "stored": "docs/progress-tracker-11/history/approval-response-20261101-183803/tracker-input.json",
+      "bytes": 49071,
+      "sha256": "85649cc642c20f910e329bde0a2c5b163b90b018a5a642e182b1429eccc606dd"
+    },
+    {
+      "path": "docs/progress-tracker-11/tracker-template.html",
+      "stored": "docs/progress-tracker-11/history/approval-response-20261101-183803/tracker-template.html",
+      "bytes": 77948,
+      "sha256": "d67bba2d8a11919b8573dbb87c8ccd4c6b5471ac1c369459f590b2ca026970a0"
+    },
+    {
+      "path": "docs/progress-tracker-11/tracker-state.json",
+      "stored": "docs/progress-tracker-11/history/approval-response-20261101-183803/tracker-state.json",
+      "bytes": 49357,
+      "sha256": "5fd72a1b6b6273d1191ba2a39791bbb2e1fe109b891a9ab1bcdbae920723f8d1"
+    },
+    {
+      "path": "docs/progress-tracker-11/index.html",
+      "stored": "docs/progress-tracker-11/history/approval-response-20261101-183803/index.html",
+      "bytes": 118691,
+      "sha256": "7d886c32678a15c60f9e54cc43f7134fd1cb3b696a54949a80a315f937960c02"
+    }
+  ],
+  "sources": [
+    {
+      "path": ".orchestration/EXECUTION_BOARD.json",
+      "stored": "docs/progress-tracker-11/history/approval-response-20261101-183803/EXECUTION_BOARD.json",
+      "bytes": 142788,
+      "sha256": "6fb41171f994d0d300a2bfafef92e7919e631a6d9b1472eac868935d0e6f81ab"
+    },
+    {
+      "path": "AGENTS.md",
+      "stored": "docs/progress-tracker-11/history/approval-response-20261101-183803/AGENTS.md",
+      "bytes": 43462,
+      "sha256": "5afc4b237e5b57b0736bf7559db8dab0397e97db38099935cf8cfd78f13bd749"
+    }
+  ],
+  "response": {
+    "thread": "01a0d49d-f040-7e93-954c-25fcebdae0a8",
+    "message": "01a19674-7ec5-7260-b262-672f4e0d939f",
+    "text": "ㄱㄱ",
+    "scope": "One reviewed additional compile/link exception only;historical2of2 preserved;not automatic retry/install/product acceptance",
+    "qa": "Coordinator reports resumed;role11 did not inspect/change scheduler"
+  },
+  "draft": [
+    {
+      "path": "docs/progress-tracker-11/tracker-input.json",
+      "bytes": 50080,
+      "sha256": "c06197533edefd5c1e52eeda63f6bbbaffcc4ef3b02cc063140829fcb3aff397"
+    },
+    {
+      "path": "docs/progress-tracker-11/tracker-template.html",
+      "bytes": 77984,
+      "sha256": "c30b674a9346c4ce3f997f12c88d9eebec228767b8b71198b81c1617fba6ccdd"
+    }
+  ],
+  "validation": "validateInput/baseline22 bindingPASS;pending0;tests/browser/publishNOT_RUN"
+}

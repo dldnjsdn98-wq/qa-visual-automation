@@ -1,0 +1,130 @@
+{
+  "at": "2026-10-30T08:44:30.996Z",
+  "command": "node docs/progress-tracker-11/publish-tracker.cjs",
+  "cwd": "C:/Dev/qa-visual-automation",
+  "maxInvocations": 1,
+  "reviewPins": [
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/tracker-input.json",
+      "bytes": 11092,
+      "sha256": "7ac55022aa82d4490f5c14132b55f02b6d5c5882cc7040b676ea84b3676a2e57"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/tracker-template.html",
+      "bytes": 63760,
+      "sha256": "32897481363e44cc9d446db5e5414532547b475de9433775bd23b1396a6cbd67"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/manual-refresh-evidence-20261030-03.json",
+      "bytes": 14244,
+      "sha256": "aba9604a3e99d90d20718f41a200ba746446e7b891ab251b2309ff2d2f21cce0"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/MANUAL_REFRESH_HANDOFF-20261030-03.md",
+      "bytes": 2444,
+      "sha256": "5d5321d9c70cc03ddbdccb418dc8319d0542b72cc97539add6b127dba1d3565b"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/submission-pins-manual-refresh-20261030-03.json",
+      "bytes": 2967,
+      "sha256": "61454af42ab0516d6fc74fd8680d921782d253b7549ae5ef84663e054fbcd72b"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/tracker-model.cjs",
+      "bytes": 11337,
+      "sha256": "375fcf290eed6f2ed32b1ff7d944a4575403f65d89cd2a3b4d49e489f15a0738"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/publish-tracker.cjs",
+      "bytes": 3802,
+      "sha256": "71aa013e6b5f526bfdd3fc086f89740afc58e831f6caf6b51f1054e708a322d4"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/index.html",
+      "bytes": 67259,
+      "sha256": "d076857331dffce09ff79a1df1b8bb5306725597c166a235e5096a56fcc0a15b"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/tracker-state.json",
+      "bytes": 8792,
+      "sha256": "c401beae5afcb25210ea85e9083765908757a39731308bded7d1b1ad1036e8e8"
+    }
+  ],
+  "historyAndSavedSources": [
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/history/manual-refresh-20261030-03/index.html",
+      "bytes": 67259,
+      "sha256": "d076857331dffce09ff79a1df1b8bb5306725597c166a235e5096a56fcc0a15b"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/history/manual-refresh-20261030-03/tracker-state.json",
+      "bytes": 8792,
+      "sha256": "c401beae5afcb25210ea85e9083765908757a39731308bded7d1b1ad1036e8e8"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/history/manual-refresh-20261030-03/tracker-input.json",
+      "bytes": 8507,
+      "sha256": "48a7991339f21e381479a0fe0fa71792080d5e3fbe2ba646a79940511af631a5"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/history/manual-refresh-20261030-03/tracker-template.html",
+      "bytes": 61765,
+      "sha256": "46598c7777900ad076aced12ee42cf7dd98b93a5accfea4f58cc69bf5f66a4e1"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/history/manual-refresh-20261030-03/submission-pins-manual-publication-20261030-02.json",
+      "bytes": 1860,
+      "sha256": "8ba30730823355cfca27b86f4d718fee54c64a1c34fcedf53ef010de34e0bffb"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/history/manual-refresh-20261030-03/evidence/01-AGENTS.md",
+      "bytes": 31192,
+      "sha256": "15ddc765757fd28b7a0436747cb31b6b47cd706a3b635d5649881161597ad057"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/history/manual-refresh-20261030-03/evidence/02-record.json",
+      "bytes": 584038,
+      "sha256": "f5b75d53f11c4e6d79d1b292efb8ba1b5048f3dd10ddfb931be2d0768577fd73"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/history/manual-refresh-20261030-03/evidence/03-REVIEW-OCR-001-08-precreate-native-entry-source-result-20261030-01.md",
+      "bytes": 8344,
+      "sha256": "fe31cc9e45cf826ed8121c00c1a4df4301a0cfe101c0fb2c32ab8bf49d776148"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/history/manual-refresh-20261030-03/evidence/04-REVIEW-OCR-001-08-preparation-control-reader-20261030-01.md",
+      "bytes": 9141,
+      "sha256": "4fd155f92a71a2a97b3ea1ff6132a03761e6ccc86b5515c8d17155a8024ec651"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/history/manual-refresh-20261030-03/evidence/05-REVIEW-OCR-001-08-control-os-provider-20261030-01.md",
+      "bytes": 14517,
+      "sha256": "69aee63b1bfa72e75335f68d825c224de6cb46b1da85f875b3e25e3559efa2a6"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/history/manual-refresh-20261030-03/evidence/06-REVIEW-OCR-001-08-control-collection-20261030-01.md",
+      "bytes": 17412,
+      "sha256": "c459efa4d5d576b33548e4d9b72bfe54bebdfdb8f47ecddc52f2c9fba8792609"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/history/manual-refresh-20261030-03/evidence/07-PM-vitest-fresh-failure-adoption-20261030-01.json",
+      "bytes": 1129,
+      "sha256": "63b90cb57f0c920667cfa06ed9b1dc4a5549e541df388c2e588f6c39a67fe947"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/history/manual-refresh-20261030-03/evidence/08-PM-control-native-fixture-preparation-20261030-01.md",
+      "bytes": 4789,
+      "sha256": "8653c75e8218dd7ff56c556d93debf46920748b3b935e21f477b5e59700f09a3"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/history/manual-refresh-20261030-03/evidence/09-OCR-001-05-control-native-fixture-preparation-result-20261030-01.md",
+      "bytes": 11648,
+      "sha256": "720218befb18c76870ff5da16ca0ba3ed0bbd246c8a5622d31a058f8c3946101"
+    }
+  ],
+  "status": "MATCH",
+  "ownedPublisherRunning": false,
+  "ownedPublisherBasis": "No active tool session or owned publisher has been started by this writer since previous observed terminated invocation; no host probe",
+  "requestedModel": "gpt-6.1-sol/low",
+  "actualModel": "unverified"
+}

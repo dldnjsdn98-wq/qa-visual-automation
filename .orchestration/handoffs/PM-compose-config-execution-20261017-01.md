@@ -1,0 +1,11 @@
+# BACKEND-OCR-001 /03 exact config --quiet activation
+
+2026-10-17 Asia/Seoul. Human approval01a14573-e94a-7681-a2c0-30db22fff729 already PM-verified; no repeated question. PMd81dcd whole-read08 corrected approvalpair7874/97a2b4f7145843257af3f77887ba8d87c0af2b538cd7e805119bf2077804e029 and3050/dcc5f5ac5e3b23303fd7c9f6585599fc47068333f9ced928219043977983a668, matched all12 inputs, claim/receipt absent. PMd8c64f whole-read corrected script. CC01/02 CLOSED, APPROVED_FOR_EXACT_CONFIG_ONCE adopted.
+
+READY existing03, request gpt-6.1-sol/medium actual unverified (execution of fixed reviewed script, no implementation choices). Root C:/Dev/qa-visual-automation. Immediately verify exact script8096/SHA2566369439df78392d20c41ba4332db1df6e24b5dbda94d0cdf9ededcbfd58c46ae unchanged and claim/result absent; changed input/existing artifact means stop/preserve. Then use existing PowerShell7 normal authorized tool context once:
+
+& 'C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compose-config-20261017-01/compose-config.ps1'
+
+Exactly one wrapper invocation; embedded persistent claim before Docker start guards maximum1. No changes to script, flags, executable/input pins or child environment beyond reviewed script. No installation/fallback/version/status/daemon query, DB/container/volume start/create/pull/build/migration, host/native/security/ACL/delete/push. Scope is local config parsing only. Do not rerun after any failure or uncertain termination; preserve partial evidence/marker. If tool returns an ongoing session, observe that same session only, do not launch again or add global termination. Script owns its one cancellation policy. Report unconfirmed session/child termination precisely.
+
+Read saved sanitized result.json only if produced, compare actual tool exit/status/startcount/nativeexit/parent exit/drains/timeout/outputlimit/cancel/cleanup flags, record source/result pins in own execution report/handoff. No raw stdout/stderr/user env secrets. No requirement for broad follow-up probe or product tests. PM then independent result review/adoption, no automatic next runtime. No commit. Existing source/ignore/pure acceptances and historical failures remain unchanged.

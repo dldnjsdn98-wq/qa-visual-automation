@@ -1,0 +1,14 @@
+{
+  "attempt": 1,
+  "started_utc": "2026-10-30T07:45:54.7189722Z",
+  "observed_utc": "2026-10-30T07:45:56.0470700Z",
+  "pid": 37184,
+  "handle": 2372,
+  "returned_process": true,
+  "exit_observed": true,
+  "exit_code": 0,
+  "error": null,
+  "termination": "EXIT_OBSERVED",
+  "stdout": "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-control-collection-20261030-01/stdout-01.txt",
+  "stderr": "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-control-collection-20261030-01/stderr-01.txt"
+}

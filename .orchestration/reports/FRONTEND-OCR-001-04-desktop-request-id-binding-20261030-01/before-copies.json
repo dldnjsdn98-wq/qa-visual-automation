@@ -1,0 +1,7 @@
+{
+  "chunk_id": "fa7a8f",
+  "wall_time_seconds": 0.2815736,
+  "exit_code": 0,
+  "original_token_count": 170,
+  "output": "[\r\n  {\r\n    \"name\": \"before-desktop-ipc-preflight.ts.txt\",\r\n    \"bytes\": 5506,\r\n    \"sha256\": \"57193D96C53DDFA4EB2BA8B889604F0242F2C8F8E57593DBDF248E99D9E4E4EC\"\r\n  },\r\n  {\r\n    \"name\": \"before-desktop-control-error.ts.txt\",\r\n    \"bytes\": 5714,\r\n    \"sha256\": \"2993E3610A834DD343CBE6B44C8011911E91981F27A0DB8782CE45F9D3254B4A\"\r\n  },\r\n  {\r\n    \"name\": \"before-desktop-ipc-preflight.test.ts.txt\",\r\n    \"bytes\": 10212,\r\n    \"sha256\": \"A9E42043E11E3AA74ECC8F5F23D3956D406752D4BF1EAE07F5F2625967CC2B5A\"\r\n  },\r\n  {\r\n    \"name\": \"before-desktop-control-error.test.ts.txt\",\r\n    \"bytes\": 14249,\r\n    \"sha256\": \"B9726CAFBC8C4AE585C5FCB1E31BD6B0DF05BF13972F26F44FC6C93F6C3F4193\"\r\n  }\r\n]\r\n"
+}

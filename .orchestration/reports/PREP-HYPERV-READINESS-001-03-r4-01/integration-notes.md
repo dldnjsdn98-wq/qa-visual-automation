@@ -1,0 +1,32 @@
+# r4 integration / preservation notes
+
+Same PREP-HYPERV-READINESS-001, root C:/Dev/qa-visual-automation. Accepted r3 policy/identity/commands are unchanged. Static correction only; actual payload/agent/pytest/collection/Python start/import/owner parser/runtime/native/host/PTY execution NOT_RUN. No grant/admission store is populated.
+
+Integration request gpt-6.1-sol/xhigh, actual unverified. Lane A Tesla01a106bd-02c1-7b30-8c03-d517f3d2a639, lane B Lagrange01a106bd-03c6-7d50-a8d9-7cd76934c063, lane C Archimedes01a106bd-0504-70e3-96b7-d1c1515abf6f each requested gpt-6.1-sol/high, actual unverified. Each lane has an exclusive write set. Prior completed/missing supports and completed08 review are not reassigned. Parent alone owns main test, metadata/maps/paired submission and necessary JS pin rebinding.
+
+Authority: corrections handoffb063ddd1f54f00d7f6eac093549cf5dbfbeace67827eccbb37d34e41f7e4d703/8260;08review8afd93b7a77e4c825d37b483ccc6f95dee9cd09aa922d5d8fb9b6cecc46deb50/24848 and handoff9bcd36bf3fefe69c16ac9e30cedef6a7ce83253ffa4b887e301b4c52a4680cc8/7454 fully read. Exact predecessor22manifest62d72866cceeafb1afe84efccc217bbe07c4e1248b2904fea8364ab3f999cf74/4520 is historical;17 immutable peer pins checkedMATCH3115d2. Live instructions and current required-finding state read. Broad state text was truncated and followed by bounded HYI08 context; no full historical-state audit claimed.
+
+Before gate: snapshot author shell commandb9d109 had a pipeline syntax error before execution/writes. Its corrected data-only form0b78aa then checked every reviewed hash/size, created the new before directory and copied exact own-source bytes. This is author-shell syntax repair, not invoking readiness.ps1, source parser, failed project Python launcher or a fallback runtime. All snapshot hashes/sizes match reviewed source.
+
+| Current source leaf | Exact NEW before snapshot leaf | SHA256 | Bytes |
+|---|---|---|---:|
+| readiness.ps1 | before/readiness.ps1.txt | 3dea0d9e74810df766f4e089773471d4b15225ba2a8c6f7dcb0bab0f84ff5ca4 | 12034 |
+| readiness_policy.py | before/readiness_policy.py.txt | 3b849f0add477cb4dcb7156f943dfc38727ea2dcd845f99a8ba7b69759b518a8 | 36307 |
+| payload_source_fake.py | before/payload_source_fake.py.txt | a10e2e5d4fc48343e86146c54f691d24315e04a55190216a0f887eca9f6095e1 | 10086 |
+| test_readiness_policy.py | before/test_readiness_policy.py.txt | 0cee1488acb9a50f8163c504e973a51d9ee99439c8b43a820a8bc2e59dab56bf | 44209 |
+| agent-binding.js.txt | before/agent-binding.js.txt.txt | 4be8eb83f481f127538d429cd9c5873c775b5314719f1258c6067f62207c08de | 20347 |
+
+The JS control/source is not assigned a behavioral correction by08. Its existing PAYLOAD_SHA256 guard pins the predecessor PS source. Once the corrected PS freezes, parent must change exactly that64hex constant to bind the new candidate (HYI08-007); retaining the old constant would reject a truthful new payload attestation. Its before bytes are preserved above; fixed launch path/options/identity and all control code must remain byte-identical after removing that one replacement. This conditional edit follows the PM correction packet and does not invent a JS control defect.
+
+Main test continues to be the sole fixed prospective pytest target. It registers the three r4 regression modules as pytest plugins and exposes their test callables under distinct r4 aliases; those modules are self-contained and define no custom fixtures. Their tests are authored/imported only by a separately authorized future test run; no import/collection is executed now. The older manually reconstructed clock comparison now consumes SavedAdmission's operative caller/control result with injected clock/writer callbacks; comment ordering is removed as operative evidence. New source regressions test branch deletion/inversion, unsupported statements and output/control separation. Prior seven short IDs remain; raw values/assertions are retained.
+
+Execution attribution: human186/0.53s is USER_REPORTED for predecessor context, with executionhash/exit/time/raw UNKNOWN. It is not evidence for this corrected candidate. No fresh human run/traceback is requested. New fake-results must bind current candidate identity with tests NOT_RUN/unknown counters, separate historical receipts and verification gate. Source/hashes/manual semantic review are publication evidence, not behavioral PASS.
+
+All seven responses remain owner proposed changes pending08 independent closure; no PREPDONE/RFR/EXECUTABLE, Phase/AC promotion or management activation follows. Future meaningful source-coupled pure verification requires separate authority and exact candidate attribution, then independent08 review and PM exact one-attempt activation. Actualread0/grantUNCONSUMED/fullQ0NO_GO/12ACNOT_RUN/PROOFBLOCKED/Phase3IN_PROGRESS retained.
+
+Final PS frozen165d01e64a931ae874ee4892aeda2cc7ac1343075a07b83846364f5c40e87670/12167. JS updated only that pin: reconstructed complete original bytes by replacing it with the predecessor pin, equality true and one occurrence7668ca. JS control bytes otherwise identical; current JS a08c2045a52ea8b39e4e6ea8a357527f033f03c48033c13fd669fc6e531e9260/20347. A/B/C submitted and closed; all behavior NOT_RUN. Lane notes contain adapter limits and actual author operations, including unrelated historical-directory access-denied broad searches that were not retried or bypassed. Parent verification used explicit paths. New main post-writer case consumes SavedAdmission; current conflicting-error test also asserts preserved ERROR.
+
+Final resumed data-only pin check7ed1a8 matched all9 frozen code/test pins, all17 immutable predecessor entries and all5 reviewed before snapshots. Literal source names identify64 top-level main test definitions and23/17/33 new module definitions (73 new functions); these are not collected or executed case counts. The versioned map binds the exact definitions/aliases and18 intended F/T labels, each NOT_RUN. Retained literal source/order diagnostics alone do not prove operative behavior.
+
+One metadata-author apply_patch was rejected before writes because Delete+Add targeted the same map path in a single patch. After exact-text readback408523, the author used one Update operation. This was a patch-format repair, not a source parser/runtime/test or denied launcher retry. Integration notes changed only to document these author operations and accurate plugin inventory.
+

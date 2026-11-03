@@ -1,0 +1,62 @@
+[
+  {
+    "path": "C:\\Dev\\qa-visual-automation\\AGENTS.md",
+    "bytes": 15721,
+    "sha256": "99145b016db5b87c3f37bddd9bda2d8118d57ec0a626b433773bc4b4c38e89be"
+  },
+  {
+    "path": "C:\\Dev\\qa-visual-automation\\.orchestration\\handoffs\\PM-pending-request-PRV01-correction-20261013-01.md",
+    "bytes": 3170,
+    "sha256": "6308a016422a25b3b37d1c41a42e1920e80c6f0f8c91f837553aa9ba6eb6bd51"
+  },
+  {
+    "path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\REVIEW-OCR-001-08-pending-request-validation-20261013-01.md",
+    "bytes": 15520,
+    "sha256": "7ab1522a6c4b1098439c75e305f7d3a49e0627d5dc6cdc53d7a47b588b121284"
+  },
+  {
+    "path": "C:\\Dev\\qa-visual-automation\\frontend\\components\\screenshots.tsx",
+    "bytes": 30145,
+    "sha256": "26e0818ff54c87f5395a7e4ba950cf63aa83bf95d6242f9facaa55ed3c18cd29"
+  },
+  {
+    "path": "C:\\Dev\\qa-visual-automation\\frontend\\lib\\pending-ocr-request.ts",
+    "bytes": 3473,
+    "sha256": "12589295fc1fd19ae6a9473afdbd1f1a0edb71af259cbf4b0c5654e37b9f0975"
+  },
+  {
+    "path": "C:\\Dev\\qa-visual-automation\\frontend\\tests\\pending-ocr-request.test.tsx",
+    "bytes": 17387,
+    "sha256": "9d5263e142820a4e575cf6d294b28377b33a56c39b487325fe212b1ba47ce49a"
+  },
+  {
+    "path": "C:\\Dev\\qa-visual-automation\\frontend\\tests\\prototype.test.tsx",
+    "bytes": 13884,
+    "sha256": "8a77e18bf50ffaf12bade08d37f2708b1d314a3e88fac09a632217a7c65cbca9"
+  },
+  {
+    "path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\FRONTEND-OCR-001-04-pending-request-validation-20261013-01-r1\\pending-ocr-request.before.test.tsx",
+    "bytes": 13936,
+    "sha256": "376d0a87363be61f4d8d9b2c3c097ab2d850424739c6e5f3e16729db1079b375"
+  },
+  {
+    "path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\FRONTEND-OCR-001-04-pending-request-validation-20261013-01-r1\\pending-ocr-request.before.ts",
+    "bytes": 2170,
+    "sha256": "dd1171237c4e77143ffa14abd4a418df71aac40bdf80d154a4e5cc21fe80f175"
+  },
+  {
+    "path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\FRONTEND-OCR-001-04-pending-request-validation-20261013-01-r1\\typecheck-attempt1.json",
+    "bytes": 208,
+    "sha256": "4efb2b86224dffc46bfa154755203e7d43e277c82a11869d8de9d32e1426c3c0"
+  },
+  {
+    "path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\FRONTEND-OCR-001-04-pending-request-validation-20261013-01-r1\\vitest-approved-attempt2.json",
+    "bytes": 467,
+    "sha256": "643e6bc5b35232c140d635ee2df85473cfe0e07275b495d4a69498131ce2c482"
+  },
+  {
+    "path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\FRONTEND-OCR-001-04-pending-request-validation-20261013-01-r1\\vitest-attempt1.json",
+    "bytes": 3649,
+    "sha256": "0fcb39392eb0ad0628de2184bdcd803fea609f3ffe42bff8185ab19dc83f6fca"
+  }
+]

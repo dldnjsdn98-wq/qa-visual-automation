@@ -1,0 +1,89 @@
+{
+  "operations": [
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "isolated_db_config",
+        "host_auth",
+        "status"
+      ],
+      "expected": "EXECUTED_SUCCESS_OBSERVED_PENDING_INDEPENDENT_RESULT_REVIEW",
+      "value": "ACCEPTED_ACTUAL_HOST_AUTH_SELECT1_PM_ADOPTED"
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "isolated_db_config",
+        "host_auth",
+        "actual_result",
+        "independent_review"
+      ],
+      "expected": "08_SEND_SUCCEEDED_PENDING",
+      "value": "ACCEPTED_ACTUAL_HOST_AUTH_SELECT1_RESULT_ONLY"
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "isolated_db_config",
+        "host_auth",
+        "actual_result",
+        "PM_adopted"
+      ],
+      "expected": false,
+      "value": true
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "isolated_db_config",
+        "host_auth",
+        "actual_result",
+        "adoption"
+      ],
+      "expected": null,
+      "value": {
+        "handoff": ".orchestration/handoffs/PM-host-auth-adoption-schema-gap-20261018-01.md",
+        "review_report_sha256": "1b99327f9ed24a1e20c7197f18ebf228e015853ff5fb9c64ce0c00f37a1fbd99",
+        "review_handoff_sha256": "ef6631cf458804bd31caa9232cb8126b7275edc75f0cd5ae07dffaff535ab0ef",
+        "PM_whole_read": true,
+        "PM_pins_match": 52,
+        "blocking": []
+      }
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "isolated_db_config",
+        "current_readiness"
+      ],
+      "expected": null,
+      "value": "Scoped DB creation/start and host authenticated read-only SELECT accepted and PM adopted; current liveness/schema/API/OCR not qualified. Earlier UNKNOWN block fields preserved as historical observations."
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "isolated_db_config",
+        "schema_gap"
+      ],
+      "expected": null,
+      "value": {
+        "task": "BACKEND-OCR-001",
+        "status": "READY_REPOSITORY_READ_ONLY_AUDIT",
+        "owner": "03",
+        "handoff": ".orchestration/handoffs/PM-host-auth-adoption-schema-gap-20261018-01.md",
+        "difficulty": "medium",
+        "requested_model": "gpt-6.1-sol",
+        "requested_reasoning": "medium",
+        "actual_model": "unverified",
+        "execution_activated": false,
+        "delivery": "NOT_YET_SENT"
+      }
+    }
+  ]
+}

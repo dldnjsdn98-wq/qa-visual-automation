@@ -1,0 +1,15 @@
+{
+  "identity": {
+    "pid": 33836,
+    "start_utc": "2026-11-01T13:09:15.0269626Z",
+    "handle": "8b8"
+  },
+  "exit_code": 0,
+  "owned_exit": true,
+  "copy_flush_dispose_completed": true,
+  "termination_requests": 0,
+  "stdout_sha256": "11463c195940828c5fb70cf929d2e18653c284a012222dadc7d9375cb20a0f18",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "descendant_quiescence": "NOT_GLOBALLY_OBSERVED",
+  "completed_utc": "2026-11-01T13:09:22.3366946+00:00"
+}

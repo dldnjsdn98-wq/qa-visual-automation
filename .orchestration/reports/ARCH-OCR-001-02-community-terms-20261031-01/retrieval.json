@@ -1,0 +1,11 @@
+{
+  "requested_url": "https://visualstudio.microsoft.com/wp-content/uploads/2021/11/Visual-Studio-2022-Community-License-EN.docx",
+  "final_url": "https://visualstudio.microsoft.com/wp-content/uploads/2021/11/Visual-Studio-2022-Community-License-EN.docx",
+  "retrieved_utc": "2026-10-31T14:37:39.305224+00:00",
+  "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+  "length": 62859,
+  "sha256": "41a207b10c8ab91d0d2f10a854715f73dca54509581692d2fe179aa3ffcb8540",
+  "archive_members": 28,
+  "active_parts": [],
+  "read_method": "Bounded in-memory ZIP and document.xml text only; no extraction, Office, macro, embedded code or external relationship execution"
+}

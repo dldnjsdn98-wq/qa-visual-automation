@@ -1,0 +1,15 @@
+{
+  "pm_check": "Whole result and raw stdout read; result hash matched",
+  "total_attempts": 2,
+  "result_sha256": "b94818c2caa8ad2b316cbfec79013941c39410b1efcb694e159b260fc7043bb1",
+  "failed": 0,
+  "additional_test_authorized": false,
+  "phase3": "BLOCKED",
+  "product": "HOLD",
+  "passed": 67,
+  "skipped": 0,
+  "pytest_exit": 0,
+  "wrapper_exit": 0,
+  "time_note": "Fields named utc carry explicit+09:00 offset; use terminal offset for exact instant",
+  "status": "ACTUAL_67PASS_PENDING_BOUNDED_RESULT_REVIEW"
+}

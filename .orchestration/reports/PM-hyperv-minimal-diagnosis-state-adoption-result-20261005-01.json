@@ -1,0 +1,50 @@
+{
+  "result": "PASS_SAVED_DIAGNOSIS_AND_CONDITIONAL_GIT_METADATA_ONLY",
+  "task_ids": 66,
+  "tasks_history_unchanged": true,
+  "phase_statuses": [
+    "ACCEPTED",
+    "ACCEPTED",
+    "IN_PROGRESS"
+  ],
+  "ac_not_run": 12,
+  "full_q0": "NO_GO",
+  "proof": "BLOCKED",
+  "native_grant": "CONSUMED_NO_RESET_NO_RETRY",
+  "new_host_queries": "NOT_RUN",
+  "runtime_tests": "NOT_RUN",
+  "commit_push": "NOT_RUN_FUTURE_CONDITION_NOT_MET",
+  "source_originals_verified": true,
+  "publication_pins": [
+    {
+      "path": ".orchestration/reports/PM-hyperv-minimal-diagnosis-authority-20261005-01.json",
+      "bytes": 5871,
+      "sha256": "d2e7abc447cb756ca684c44877dff8ed2a7486f05e2515940083cdf9c70766b1"
+    },
+    {
+      "path": ".orchestration/reports/PM-hyperv-minimal-diagnosis-20261005-01.md",
+      "bytes": 11999,
+      "sha256": "540f1c44c9e82bb1b4da79d9a0e308f35e09fbd758cf68487ed22fe3f99451c3"
+    },
+    {
+      "path": ".orchestration/handoffs/PM-hyperv-minimal-diagnosis-20261005-01.md",
+      "bytes": 3482,
+      "sha256": "e88c8d6efe24e67bfdf116b2d5b4ef7203289a4f3b8a8f88001964b2279aadb4"
+    },
+    {
+      "path": ".orchestration/handoffs/PM-phase3-conditional-git-authority-20261005-01.md",
+      "bytes": 2913,
+      "sha256": "b6887cf7fb2c2582ca51b325938ec6066fe63de9bbf6d3803d9d3e9e47c24ac3"
+    },
+    {
+      "path": ".orchestration/reports/PM-hyperv-minimal-diagnosis-support-20261005-01.md",
+      "bytes": 11324,
+      "sha256": "3469c92d1c17ed97e2c0113e0e53a8569af0250b05af7a40c54faa9522cb2875"
+    },
+    {
+      "path": ".orchestration/reports/PM-hyperv-minimal-diagnosis-current-context-20261005-01.json",
+      "bytes": 1955,
+      "sha256": "c897b396795f6538bea8657dd67cba96edff1c516919521284235b2fc65897f5"
+    }
+  ]
+}

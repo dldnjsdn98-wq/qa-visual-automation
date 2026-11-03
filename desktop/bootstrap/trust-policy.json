@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "profile": "closed-startup/1",
+  "status": "UNCONFIGURED_NOT_FOR_DISTRIBUTION",
+  "diagnostic_target": {"os": "windows", "version": "11", "architecture": "x64", "filesystem": "NTFS"},
+  "product_platform_policy_selected": false,
+  "tuf_root_anchor": null,
+  "publisher_constraints": null,
+  "custodian": null,
+  "root_location_policy": null,
+  "provisioning_authorized": false,
+  "production_build_and_launch_authorized": false
+}

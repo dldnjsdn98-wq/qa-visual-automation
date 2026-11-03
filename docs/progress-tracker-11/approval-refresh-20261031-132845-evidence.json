@@ -1,0 +1,67 @@
+{
+  "cutoffAt": "2026-10-31T13:29:45.173Z",
+  "reason": "New delivered user action request;before60minute interval",
+  "before": [
+    {
+      "path": "docs/progress-tracker-11/tracker-input.json",
+      "stored": "docs/progress-tracker-11/history/approval-refresh-20261031-132845/tracker-input.json",
+      "bytes": 37586,
+      "sha256": "19f70a9d48a7a3f164f61ce03386b5db19667abaecf33cfa803a86497b158a55"
+    },
+    {
+      "path": "docs/progress-tracker-11/tracker-template.html",
+      "stored": "docs/progress-tracker-11/history/approval-refresh-20261031-132845/tracker-template.html",
+      "bytes": 78010,
+      "sha256": "fd3c85fcaa3c670eb950b5b54cd50d4cff3476b7ab95d6204228010e9297a1c1"
+    },
+    {
+      "path": "docs/progress-tracker-11/tracker-state.json",
+      "stored": "docs/progress-tracker-11/history/approval-refresh-20261031-132845/tracker-state.json",
+      "bytes": 37872,
+      "sha256": "253423a9db154edb6fd5533d94613451ac940c4bb56678b3b9fc1019c2efbe16"
+    },
+    {
+      "path": "docs/progress-tracker-11/index.html",
+      "stored": "docs/progress-tracker-11/history/approval-refresh-20261031-132845/index.html",
+      "bytes": 108200,
+      "sha256": "8d1219323c548e5b5dcec98cf10d45033734fa99a8fb87dda4652cfc4199eb62"
+    }
+  ],
+  "sources": [
+    {
+      "path": ".orchestration/EXECUTION_BOARD.json",
+      "stored": "docs/progress-tracker-11/history/approval-refresh-20261031-132845/EXECUTION_BOARD.json",
+      "bytes": 84588,
+      "sha256": "679630fce1e3aef576c884883687ebdfe5bc84956eed58c522fca84b612ea39c"
+    },
+    {
+      "path": "AGENTS.md",
+      "stored": "docs/progress-tracker-11/history/approval-refresh-20261031-132845/AGENTS.md",
+      "bytes": 41799,
+      "sha256": "a628402ec1550d7526e38929342842b93f160e4fa28da77d60d5eaf5e7a17696"
+    }
+  ],
+  "request": {
+    "thread": "01a0d49d-f040-7e93-954c-25fcebdae0a8",
+    "turn": "01a19223-1e44-7472-89a2-8c2909ddae44",
+    "message": "msg_0f837d436364ed1f016ae5ec6222ec8191ace62eecf15193c1",
+    "action": "Use already opened administrator PowerShell to run coordinator exact reviewed block once;return D_TERMINAL+USER_PREFLIGHT_RETURNED,or USER_PREFLIGHT_HOLD only",
+    "reason": "Current Codex process lacks administrator privileges;user-owned console required",
+    "limits": "Read-only preflight only;no directory creation/download/install;rightsUNKNOWN;no retry/fallback/policy change. If cutoffKst passes without return report last JSON and nonreturn;no kill",
+    "expectedSourceSha256": "32159ac75b2aec2df8eaf3d385cb2b3c0eb98ce6f5d07329749f345d3f5dba35",
+    "response": "No response observed at capture;QA paused by coordinator"
+  },
+  "draft": [
+    {
+      "path": "docs/progress-tracker-11/tracker-input.json",
+      "bytes": 38657,
+      "sha256": "47636811ceefef87889f5e64801bc69cc264d13f99309dfbc929027935cb9573"
+    },
+    {
+      "path": "docs/progress-tracker-11/tracker-template.html",
+      "bytes": 77957,
+      "sha256": "54024c6e6592685ebb41a0ee1ea3a922d9cae34016133a788b829c7b70c3713b"
+    }
+  ],
+  "validation": "validateInput/baseline11 bindingPASS;pending1;tests/browser/publishNOT_RUN"
+}

@@ -1,0 +1,107 @@
+{
+  "status": "SMALL_WORKSPACE_CASES_RECORDED_AWAIT_FINAL_CALLER_EXIT0",
+  "purpose": "SMALL_OWN_WORKSPACE_FRESH_OPEN_HASH_CACHE_STABILITY",
+  "case_names": [
+    "fresh-open-digest-two-known-vectors",
+    "actual-cache-single-registration-same-stream-hash",
+    "actual-held-and-named-stability",
+    "original-read-handles-normal-release",
+    "reacquired-same-length-hash-drift",
+    "reacquired-length-drift"
+  ],
+  "fixture_initial_bytes": 59,
+  "fixture_final_bytes": 60,
+  "fixture_total_written_bytes": 66,
+  "unique_control_plus_fixture_bytes": 58954,
+  "custody_gap_negatives": true,
+  "continuous_held_mutation": "NOT_TESTED",
+  "named_replacement_or_mutation": "NOT_TESTED",
+  "sdk_host_compile_native": "NOT_RUN",
+  "plan_sha256": "5f8d524bb709ce2e2be88f52c8ef2041c73cb7b285a790d2f05ea10a5e5b8b1a",
+  "owned_pid": 26768,
+  "original_compile_cycle": "2_OF_2_EXHAUSTED_NO_ATTEMPT3",
+  "elapsed_ms": 413.8562,
+  "known_non_result_handles_released": true,
+  "known_dispose_error": false,
+  "test_directory_created": true,
+  "known_owner_states_before_result_close": [
+    {
+      "label": "control-size-policy-file-integration-plan.json",
+      "path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-native-build-supply-20261031-01\\size-policy-file-integration-plan.json",
+      "dispose_attempted": true,
+      "handle_closed_confirmed": true,
+      "error": null
+    },
+    {
+      "label": "control-run-size-policy-file-integration.ps1",
+      "path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-native-build-supply-20261031-01\\run-size-policy-file-integration.ps1",
+      "dispose_attempted": true,
+      "handle_closed_confirmed": true,
+      "error": null
+    },
+    {
+      "label": "control-minimal-abi-size-policy-source.ps1",
+      "path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-native-build-supply-20261031-01\\minimal-abi-size-policy-source.ps1",
+      "dispose_attempted": true,
+      "handle_closed_confirmed": true,
+      "error": null
+    },
+    {
+      "label": "write-abc.bin",
+      "path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-native-build-supply-20261031-01\\size-policy-file-integration-1\\abc.bin",
+      "dispose_attempted": true,
+      "handle_closed_confirmed": true,
+      "error": null
+    },
+    {
+      "label": "write-nist56.bin",
+      "path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-native-build-supply-20261031-01\\size-policy-file-integration-1\\nist56.bin",
+      "dispose_attempted": true,
+      "handle_closed_confirmed": true,
+      "error": null
+    },
+    {
+      "label": "held-abc-original",
+      "path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-native-build-supply-20261031-01\\size-policy-file-integration-1\\abc.bin",
+      "dispose_attempted": true,
+      "handle_closed_confirmed": true,
+      "error": null
+    },
+    {
+      "label": "held-nist-original",
+      "path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-native-build-supply-20261031-01\\size-policy-file-integration-1\\nist56.bin",
+      "dispose_attempted": true,
+      "handle_closed_confirmed": true,
+      "error": null
+    },
+    {
+      "label": "write-abc.bin",
+      "path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-native-build-supply-20261031-01\\size-policy-file-integration-1\\abc.bin",
+      "dispose_attempted": true,
+      "handle_closed_confirmed": true,
+      "error": null
+    },
+    {
+      "label": "reacquired-hash-drift",
+      "path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-native-build-supply-20261031-01\\size-policy-file-integration-1\\abc.bin",
+      "dispose_attempted": true,
+      "handle_closed_confirmed": true,
+      "error": null
+    },
+    {
+      "label": "write-abc.bin",
+      "path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-native-build-supply-20261031-01\\size-policy-file-integration-1\\abc.bin",
+      "dispose_attempted": true,
+      "handle_closed_confirmed": true,
+      "error": null
+    },
+    {
+      "label": "reacquired-length-drift",
+      "path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-native-build-supply-20261031-01\\size-policy-file-integration-1\\abc.bin",
+      "dispose_attempted": true,
+      "handle_closed_confirmed": true,
+      "error": null
+    }
+  ],
+  "final_result_handle_release": "REQUIRES_OUTER_CALLER_EXIT0_NO_PASS_FROM_JSON_ALONE"
+}

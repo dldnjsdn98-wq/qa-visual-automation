@@ -1,0 +1,21 @@
+{
+  "caller_tag": "PM03-CRYPTO-CORRECTION-20261031-01",
+  "session": "03 retains and waits actual returned exec session",
+  "download_install_authorized": false,
+  "review_sha256": "f6eb2730ec452da74d99b9a8afb9333ae7c7ccc4b22b9866ef46fcc47363ca58",
+  "status": "AUTHORIZED_NOT_EXECUTED",
+  "third_run_authorized": false,
+  "scope": "One corrected pytest only, initial failure plus correction total2; reuse unchanged target",
+  "cwd": "C:/Dev/qa-visual-automation",
+  "actual": "unverified",
+  "executable": "C:/Users/dldnj/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/powershell/pwsh.exe",
+  "stop": "Any guard/nonzero/UNKNOWN/denial STOP no retry/reset/repair",
+  "activation_id": "PM-CRYPTO-CORRECTION-20261031-01",
+  "requested_model": "gpt-6.1-sol/high",
+  "maximum_invocations": 1,
+  "owner": "03",
+  "script": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01/run-socket-guard-correction.ps1",
+  "product_native": "HOLD",
+  "binding_sha256": "003161d0ba22673ff09c651e664ce7c74fad0abbbd4b9165db2924acd7753834",
+  "review": "C:/Dev/qa-visual-automation/.orchestration/handoffs/REVIEW-03-socket-guard-correction-20261031-01.md"
+}

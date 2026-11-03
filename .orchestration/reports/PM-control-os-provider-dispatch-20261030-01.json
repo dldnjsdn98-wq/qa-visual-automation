@@ -1,0 +1,1 @@
+{"operations":[{"keys":["ocr_control_os_provider_slice_20261030","status"],"expected":"READY","value":"DISPATCHED_ROLE_TURN_IN_PROGRESS"},{"keys":["ocr_control_os_provider_slice_20261030","delivery"],"expected":"PENDING","value":"SUCCESS_05_TURN_01a18ba8-638e-7553-844c-599704b78cad_IN_PROGRESS_RESULTS_PENDING"}]}

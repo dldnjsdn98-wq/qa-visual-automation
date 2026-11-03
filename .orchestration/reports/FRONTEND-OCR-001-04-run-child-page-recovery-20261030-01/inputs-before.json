@@ -1,0 +1,82 @@
+[
+  {
+    "path": "frontend/scripts/trace-vitest-net-use.cjs",
+    "bytes": 2463,
+    "sha256": "01c84964e9d5269e4d61e692b3b692a8e37f0ea98384fb294e86e287b11e79ec"
+  },
+  {
+    "path": "frontend/scripts/trace-vitest-net-use.mock.cjs",
+    "bytes": 7318,
+    "sha256": "653d14cfd764a401cbc84f17f9ebb646390f3b2835bdf4b382a85ec74fdab4ad"
+  },
+  {
+    "path": "frontend/package.json",
+    "bytes": 793,
+    "sha256": "d0fc3711f372c21581a66757133f2171f34c05d5f6331f1b39db0a17956198bd"
+  },
+  {
+    "path": "frontend/package-lock.json",
+    "bytes": 98458,
+    "sha256": "052ff56ee2fdf803215cb0b7d347d76535f44c71b9a57aad509ed6ee70eb6d77"
+  },
+  {
+    "path": "frontend/vitest.config.mts",
+    "bytes": 265,
+    "sha256": "bf3d742a3447fdb1cb11d3864801a52bb0bb1bb95f2257e020ec414d10f8e6b9"
+  },
+  {
+    "path": "frontend/node_modules/.bin/vitest.CMD",
+    "bytes": 974,
+    "sha256": "724bda78d11d9906d9106eaf9cce6f4028d0022017cf533533b9514d1bf99d09"
+  },
+  {
+    "path": "frontend/node_modules/.pnpm/vitest@5.0.1_@types+node@24_71598b4cda438733dd5a407c61ed089c/node_modules/vitest/package.json",
+    "bytes": 5445,
+    "sha256": "bb27a3b3f172321701a7b1f1d90a59e5c9596673176f553a91c1e93b9667abfa"
+  },
+  {
+    "path": "frontend/node_modules/.pnpm/vite@8.3.0_@types+node@24.13.6/node_modules/vite/package.json",
+    "bytes": 5082,
+    "sha256": "0a75f2254630e11aa4fde386a2f883e2acc8430acc3fb5a833f25da264c62a16"
+  },
+  {
+    "path": "frontend/node_modules/.pnpm/vite@8.3.0_@types+node@24.13.6/node_modules/vite/dist/node/chunks/node.js",
+    "bytes": 1369132,
+    "sha256": "2d7a6a7a48f06baada8f6ceec415505c2426aa308fd23b8ace5da443bc7a9673"
+  },
+  {
+    "path": "frontend/node_modules/.pnpm/rolldown@1.2.10/node_modules/rolldown/package.json",
+    "bytes": 6219,
+    "sha256": "30fbabc98982429b8512a9fc02c454d0e3ebda83eddb295aa55b22194dad82cf"
+  },
+  {
+    "path": "frontend/node_modules/.pnpm/rolldown@1.2.10/node_modules/rolldown/dist/shared/rolldown-BCho_JNF.mjs",
+    "bytes": 5393,
+    "sha256": "5c11f9b0eb869f7830b298ee2240928f5170c2596e04d6ae323418a43d3a9076"
+  },
+  {
+    "path": ".orchestration/reports/FRONTEND-OCR-001-04-image-recovery-20261030-01/vitest-attempt1.json",
+    "bytes": 3619,
+    "sha256": "434447ef6030484730bc04f37ac0fd8a5d71461c6ca17c51ce1bb1c58d6322fa"
+  },
+  {
+    "path": "frontend/components/screenshots.tsx",
+    "bytes": 31601,
+    "sha256": "852687d077235444b61d00d7596eee2026b83fc701484907a43e700c71462684"
+  },
+  {
+    "path": "frontend/tests/image-recovery.test.tsx",
+    "bytes": 8229,
+    "sha256": "69d332bdbb780cb2b6f7167db5dd1f58658fa7597c3532018998313b5d82fda6"
+  },
+  {
+    "path": "frontend/tests/upload-preview.test.tsx",
+    "bytes": 6951,
+    "sha256": "3b695d89ac478f7047bd0eb2605627704cf136c9c87b6fe142f94eebd8d15be4"
+  },
+  {
+    "path": "frontend/tests/run-child-page-recovery.test.tsx",
+    "bytes": 11468,
+    "sha256": "e9450764436f7a6662edb277b7961b914a6d434a181a598941c4f8d9c6d4e777"
+  }
+]

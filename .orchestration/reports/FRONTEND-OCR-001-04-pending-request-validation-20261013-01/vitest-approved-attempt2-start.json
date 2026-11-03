@@ -1,0 +1,7 @@
+{
+  "chunk_id": "c2320e",
+  "wall_time_seconds": 10.0068318,
+  "session_id": 3062,
+  "original_token_count": 42,
+  "output": "\n> qa-visual-automation-web@0.1.0 test\n> vitest run tests/pending-ocr-request.test.tsx tests/prototype.test.tsx\n\n\n RUN  v5.0.1 C:/Dev/qa-visual-automation/frontend\n\n"
+}

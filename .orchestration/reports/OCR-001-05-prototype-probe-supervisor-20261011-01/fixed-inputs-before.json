@@ -1,0 +1,62 @@
+[
+  {
+    "path": "AGENTS.md",
+    "bytes": 15721,
+    "sha256": "99145b016db5b87c3f37bddd9bda2d8118d57ec0a626b433773bc4b4c38e89be"
+  },
+  {
+    "path": "docs/prompts/05_ocr_verification.md",
+    "bytes": 2682,
+    "sha256": "564238023e5c7ae3de5c4f1fe76ee107394516d4a58b36540ee3e493ebfe8e17"
+  },
+  {
+    "path": "pyproject.toml",
+    "bytes": 1064,
+    "sha256": "55aff766409ac914d161f7c42ddfda7e8a8f8d80213791af6b23fe595423ce57"
+  },
+  {
+    "path": "worker/ocr/__init__.py",
+    "bytes": 697,
+    "sha256": "4c407a0ab19db1821c7327aed0b206c3d6e36adca896d4fa3af2b844f008ce91"
+  },
+  {
+    "path": ".orchestration/handoffs/TEMPLATE.md",
+    "bytes": 261,
+    "sha256": "c96c6986488e95cc0ef5042fdaa6f6568cfa37fafce4bc2de75ad595876d3b8f"
+  },
+  {
+    "path": ".orchestration/handoffs/PM-probe-supervisor-activation-20261011-01.md",
+    "bytes": 6781,
+    "sha256": "80df350171ed03bd086b3374dd93c63243ef7c514e033660730d2e9fc49d831a"
+  },
+  {
+    "path": ".orchestration/handoffs/PM-next-owned-probe-source-choice-20261010-01.md",
+    "bytes": 5120,
+    "sha256": "20da663f9736a9dff06b61e24210a388757062e6b325d36682de774662093a7d"
+  },
+  {
+    "path": ".orchestration/reports/REVIEW-OCR-001-08-prototype-precreate-windows-binding-20261009-01.md",
+    "bytes": 16098,
+    "sha256": "007ea5990ca758cdda5d99a81c822d17c6806fe0f13ca5d66849e613296b880b"
+  },
+  {
+    "path": "worker/ocr/preparation_windows_binding.py",
+    "bytes": 27063,
+    "sha256": "9338f17a131131448faa6971c980d3dc6195fdc891dd4a0d9c6b05a91b7ba3be"
+  },
+  {
+    "path": "worker/ocr/preparation_guard.py",
+    "bytes": 20910,
+    "sha256": "18bd7a2496a9122dd04e516cdb30dbbe7c2c981262804253949a2931e781a294"
+  },
+  {
+    "path": "worker/ocr/preparation_collector.py",
+    "bytes": 10828,
+    "sha256": "2d5827037738657c9699491b09d61e2bead910e4e3cbd793aa2cd6b9687195e2"
+  },
+  {
+    "path": "docs/architecture/ocr31210-candidate-preparation-20261009-01.md",
+    "bytes": 30357,
+    "sha256": "3dd2f191eed9288decfee9cf5975afc69bbb9287e998a7d677053ec7f37f1d0f"
+  }
+]

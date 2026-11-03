@@ -1,0 +1,372 @@
+{
+  "reader_profile": "minimal-abi-amd64-pe32plus-static/v1",
+  "path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-native-build-supply-20261031-01\\compile-link-14-51-extra-one-exception-1\\minimal-abi.exe",
+  "length": 111616,
+  "sha256": "5c1fbd3d0bc7fdbfa9ae184df0a7756d237f31402f0c0e0f9e79d7bd2ca7794a",
+  "machine": 34404,
+  "machine_name": "AMD64",
+  "optional_header_magic": 523,
+  "image_base": 5368709120,
+  "normal_import_names": [
+    "kernel32.dll"
+  ],
+  "delay_import_names": [
+    "python312.dll"
+  ],
+  "normal_imports": [
+    {
+      "dll": "kernel32.dll",
+      "original_dll_name": "KERNEL32.dll",
+      "symbols": [
+        {
+          "name": "QueryPerformanceCounter",
+          "hint": 1158
+        },
+        {
+          "name": "GetCurrentProcessId",
+          "hint": 583
+        },
+        {
+          "name": "GetCurrentThreadId",
+          "hint": 587
+        },
+        {
+          "name": "GetSystemTimeAsFileTime",
+          "hint": 799
+        },
+        {
+          "name": "InitializeSListHead",
+          "hint": 927
+        },
+        {
+          "name": "SetUnhandledExceptionFilter",
+          "hint": 1469
+        },
+        {
+          "name": "GetStartupInfoW",
+          "hint": 774
+        },
+        {
+          "name": "GetModuleHandleW",
+          "hint": 682
+        },
+        {
+          "name": "RtlUnwindEx",
+          "hint": 1308
+        },
+        {
+          "name": "GetLastError",
+          "hint": 658
+        },
+        {
+          "name": "SetLastError",
+          "hint": 1405
+        },
+        {
+          "name": "FlsAlloc",
+          "hint": 455
+        },
+        {
+          "name": "FlsGetValue",
+          "hint": 457
+        },
+        {
+          "name": "FlsSetValue",
+          "hint": 459
+        },
+        {
+          "name": "FlsFree",
+          "hint": 456
+        },
+        {
+          "name": "EnterCriticalSection",
+          "hint": 348
+        },
+        {
+          "name": "LeaveCriticalSection",
+          "hint": 1013
+        },
+        {
+          "name": "InitializeCriticalSectionEx",
+          "hint": 924
+        },
+        {
+          "name": "DeleteCriticalSection",
+          "hint": 308
+        },
+        {
+          "name": "RtlLookupFunctionEntry",
+          "hint": 1302
+        },
+        {
+          "name": "EncodePointer",
+          "hint": 344
+        },
+        {
+          "name": "RaiseException",
+          "hint": 1181
+        },
+        {
+          "name": "RtlPcToFileHeader",
+          "hint": 1304
+        },
+        {
+          "name": "GetSystemInfo",
+          "hint": 793
+        },
+        {
+          "name": "VirtualProtect",
+          "hint": 1567
+        },
+        {
+          "name": "VirtualQuery",
+          "hint": 1569
+        },
+        {
+          "name": "FreeLibrary",
+          "hint": 473
+        },
+        {
+          "name": "GetProcAddress",
+          "hint": 738
+        },
+        {
+          "name": "LoadLibraryExA",
+          "hint": 1018
+        },
+        {
+          "name": "GetStdHandle",
+          "hint": 776
+        },
+        {
+          "name": "WriteFile",
+          "hint": 1637
+        },
+        {
+          "name": "GetModuleFileNameW",
+          "hint": 678
+        },
+        {
+          "name": "GetCurrentProcess",
+          "hint": 582
+        },
+        {
+          "name": "ExitProcess",
+          "hint": 395
+        },
+        {
+          "name": "TerminateProcess",
+          "hint": 1501
+        },
+        {
+          "name": "GetModuleHandleExW",
+          "hint": 681
+        },
+        {
+          "name": "GetCommandLineA",
+          "hint": 516
+        },
+        {
+          "name": "GetCommandLineW",
+          "hint": 517
+        },
+        {
+          "name": "IsProcessorFeaturePresent",
+          "hint": 957
+        },
+        {
+          "name": "RtlCaptureContext",
+          "hint": 1294
+        },
+        {
+          "name": "RtlVirtualUnwind",
+          "hint": 1309
+        },
+        {
+          "name": "IsDebuggerPresent",
+          "hint": 949
+        },
+        {
+          "name": "UnhandledExceptionFilter",
+          "hint": 1536
+        },
+        {
+          "name": "HeapAlloc",
+          "hint": 897
+        },
+        {
+          "name": "HeapFree",
+          "hint": 901
+        },
+        {
+          "name": "FindClose",
+          "hint": 418
+        },
+        {
+          "name": "FindFirstFileExW",
+          "hint": 424
+        },
+        {
+          "name": "FindNextFileW",
+          "hint": 441
+        },
+        {
+          "name": "IsValidCodePage",
+          "hint": 963
+        },
+        {
+          "name": "GetACP",
+          "hint": 480
+        },
+        {
+          "name": "GetOEMCP",
+          "hint": 715
+        },
+        {
+          "name": "GetCPInfo",
+          "hint": 495
+        },
+        {
+          "name": "MultiByteToWideChar",
+          "hint": 1064
+        },
+        {
+          "name": "WideCharToMultiByte",
+          "hint": 1617
+        },
+        {
+          "name": "GetEnvironmentStringsW",
+          "hint": 615
+        },
+        {
+          "name": "FreeEnvironmentStringsW",
+          "hint": 472
+        },
+        {
+          "name": "SetEnvironmentVariableW",
+          "hint": 1375
+        },
+        {
+          "name": "SetStdHandle",
+          "hint": 1432
+        },
+        {
+          "name": "GetFileType",
+          "hint": 639
+        },
+        {
+          "name": "GetStringTypeW",
+          "hint": 781
+        },
+        {
+          "name": "LoadLibraryExW",
+          "hint": 1019
+        },
+        {
+          "name": "CompareStringW",
+          "hint": 184
+        },
+        {
+          "name": "LCMapStringW",
+          "hint": 1001
+        },
+        {
+          "name": "GetProcessHeap",
+          "hint": 745
+        },
+        {
+          "name": "HeapSize",
+          "hint": 906
+        },
+        {
+          "name": "HeapReAlloc",
+          "hint": 904
+        },
+        {
+          "name": "FlushFileBuffers",
+          "hint": 461
+        },
+        {
+          "name": "GetConsoleOutputCP",
+          "hint": 558
+        },
+        {
+          "name": "GetConsoleMode",
+          "hint": 554
+        },
+        {
+          "name": "SetFilePointerEx",
+          "hint": 1390
+        },
+        {
+          "name": "CreateFileW",
+          "hint": 235
+        },
+        {
+          "name": "CloseHandle",
+          "hint": 162
+        },
+        {
+          "name": "WriteConsoleW",
+          "hint": 1636
+        }
+      ],
+      "lookup_rva": 103664,
+      "iat_rva": 65536,
+      "resolution": "UNKNOWN"
+    }
+  ],
+  "delay_imports": [
+    {
+      "dll": "python312.dll",
+      "original_dll_name": "python312.dll",
+      "symbols": [
+        {
+          "name": "Py_InitializeFromConfig",
+          "hint": 1063
+        },
+        {
+          "name": "PyConfig_InitIsolatedConfig",
+          "hint": 113
+        },
+        {
+          "name": "PyConfig_Clear",
+          "hint": 112
+        },
+        {
+          "name": "PyStatus_Exception",
+          "hint": 761
+        }
+      ],
+      "lookup_rva": 103184,
+      "iat_rva": 109264,
+      "resolution": "UNKNOWN"
+    }
+  ],
+  "required_python_symbols": [
+    "PyConfig_InitIsolatedConfig",
+    "Py_InitializeFromConfig",
+    "PyConfig_Clear",
+    "PyStatus_Exception"
+  ],
+  "limits": {
+    "file_bytes": 33554432,
+    "pe_header_offset": 1048576,
+    "sections": 96,
+    "directory_bytes": 1048576,
+    "dlls_per_kind": 512,
+    "symbols_per_dll": 8192,
+    "symbols_total": 65536,
+    "dll_name_bytes": 240,
+    "symbol_name_bytes": 4096,
+    "image_bytes": 1073741824
+  },
+  "evidence_scope": "EXACT_FILE_BYTES_STATIC_IMPORT_POLICY_ONLY",
+  "dynamic_crt_policy": "VC_UCRT_AND_LEGACY_MSVCRT_DYNAMIC_IMPORTS_REJECTED",
+  "compiler_mt_flag": "UNKNOWN",
+  "dynamic_load_library": "UNKNOWN",
+  "api_set_mapping": "UNKNOWN",
+  "forwarded_exports": "UNKNOWN",
+  "loader_or_abi_qualification": "NOT_RUN",
+  "host_qualification": "NOT_RUN"
+}

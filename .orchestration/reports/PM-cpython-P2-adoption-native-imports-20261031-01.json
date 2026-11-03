@@ -1,0 +1,14 @@
+{
+  "previous": "P2_CLOSED_SOURCE_AND_RECORDED_9PASS_ADOPTED",
+  "scope": "Bounded static PE import observations from existing fixed bytes plus builder connection and focused pure tests",
+  "status": "RUNNING",
+  "start_observed": true,
+  "turn": "01a190cc-3b71-7270-a480-7e1d57e70878",
+  "full_closure": "UNKNOWN",
+  "review_sha256": "aed0ed3f93048b9ab145833633d5b17742c36de5d1e0a24a599737c057eb3bdb",
+  "runtime": "NOT_AUTHORIZED",
+  "shared_sync": "WINERROR5_NOT_RETRIED",
+  "owner": "03",
+  "requested_model": "gpt-6.1-sol/high",
+  "actual": "unverified"
+}

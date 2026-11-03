@@ -1,0 +1,24 @@
+{
+  "status": "FAILED_STOP",
+  "reason": "FILE_SIZE_BOUND",
+  "file_size_bound": {
+    "code": "FILE_SIZE_BOUND",
+    "path": "C:\\Program Files (x86)\\Windows Kits\\10\\Lib\\10.0.26100.0\\ucrt\\x64\\libucrt.lib",
+    "path_recorded_exactly": true,
+    "path_chars": 76,
+    "path_chars_max": 4096,
+    "path_omission": null,
+    "measured_length": 43370172,
+    "minimum_exclusive": 0,
+    "maximum_inclusive": 33554432,
+    "cause": "oversize",
+    "measurement": "SAME_OPEN_READ_ONLY_FILE_HANDLE_LENGTH",
+    "extra_path_queries": 0,
+    "file_content_dumped": false
+  },
+  "no_retry": true,
+  "no_overlap": true,
+  "termination_requests": 0,
+  "preserve_outputs": true,
+  "observation": "NO_PENDING_OWNED_LIFETIME"
+}

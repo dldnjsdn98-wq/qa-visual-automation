@@ -1,0 +1,29 @@
+{
+  "operations": [
+    {
+      "expected": "INTEGRATED_POLICY_UNDER_INDEPENDENT_08_REVIEW",
+      "keys": [
+        "e7_future_writer_boundary_preparation_20261031",
+        "status"
+      ],
+      "value": "CHANGES_REQUESTED_F1_F2_CORRECTION_RUNNING"
+    },
+    {
+      "expected": null,
+      "keys": [
+        "e7_future_writer_boundary_preparation_20261031",
+        "review_findings"
+      ],
+      "value": {
+        "start_observed": true,
+        "correction_turn": "01a18f8e-549f-7750-b9c0-3dca40fe74de",
+        "actual": "unverified",
+        "sha256": "fb752610d9da3bbcea236a0724c2ee893342a5c6c8cf8359e9fcb086e3b6988b",
+        "requested_model": "gpt-6.1-sol/high",
+        "path": ".orchestration/handoffs/REVIEW-E7-domain-policy-20261031-01.md",
+        "count": 2,
+        "execution_authorized": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "status": "PASS_ARTIFACT_CHECKS_ONLY",
+  "checked_utc": "2026-10-13T13:32:41.7682752Z",
+  "test_invocations": 1,
+  "maximum": 2,
+  "additional_execution": false,
+  "completion": "EXIT_OBSERVED",
+  "exit_code": 0,
+  "runner_pid": 19272,
+  "tests": 59,
+  "passed": 59,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "pytest_seconds": "1.47",
+  "test_groups": [
+    {
+      "test_function": "test_corrupt_collector_keeps_only_valid_probe",
+      "executed": 7,
+      "pass": 7
+    },
+    {
+      "test_function": "test_corrupt_probe_is_not_retained_and_builtin_bounds_precede_validator",
+      "executed": 14,
+      "pass": 14
+    },
+    {
+      "test_function": "test_current_guard_rejects_malicious_or_invalid_plan",
+      "executed": 4,
+      "pass": 4
+    },
+    {
+      "test_function": "test_disabled_is_zero_call_without_argument_inspection",
+      "executed": 1,
+      "pass": 1
+    },
+    {
+      "test_function": "test_disabled_probe_retained_before_cycle_binding",
+      "executed": 1,
+      "pass": 1
+    },
+    {
+      "test_function": "test_exact_service_types_reject_before_any_driving",
+      "executed": 5,
+      "pass": 5
+    },
+    {
+      "test_function": "test_exception_consumes_composition_and_shared_services_without_retry",
+      "executed": 4,
+      "pass": 4
+    },
+    {
+      "test_function": "test_explicit_unknown_replay_stays_unknown_with_prefix_preserved",
+      "executed": 4,
+      "pass": 4
+    },
+    {
+      "test_function": "test_facts_none_still_requires_synthetic_plan_check",
+      "executed": 1,
+      "pass": 1
+    },
+    {
+      "test_function": "test_invalid_inputs_make_no_calls_or_consume_grant",
+      "executed": 11,
+      "pass": 11
+    },
+    {
+      "test_function": "test_real_fake_join_retains_diagnostics_but_current_is_unknown",
+      "executed": 2,
+      "pass": 2
+    },
+    {
+      "test_function": "test_real_fake_probe_stop_preserves_full_envelope_without_later_calls",
+      "executed": 2,
+      "pass": 2
+    },
+    {
+      "test_function": "test_success_consumes_before_probe_and_detaches_every_nested_boundary",
+      "executed": 1,
+      "pass": 1
+    },
+    {
+      "test_function": "test_synthetic_fact_ref_without_suffix_is_kept_only_in_diagnostics",
+      "executed": 1,
+      "pass": 1
+    },
+    {
+      "test_function": "test_valid_wrong_cycle_probe_is_discarded",
+      "executed": 1,
+      "pass": 1
+    }
+  ],
+  "inputs": [
+    {
+      "path": "worker/ocr/preparation_composition.py",
+      "bytes": 13345,
+      "sha256": "9c123a7c37bc36a48c99794508cb82f790a6590904db5e4b5e94ad9813d32dbd",
+      "before_after_live_snapshot_match": true
+    },
+    {
+      "path": "tests/ocr/test_preparation_composition.py",
+      "bytes": 35594,
+      "sha256": "0df2e8e29cd6cfa6e9cf68d8b23be16f97913f7aab1fc2f3f12650e683eeac54",
+      "before_after_live_snapshot_match": true
+    }
+  ],
+  "fixed_inputs_count": 17,
+  "fixed_inputs_unchanged": true,
+  "runner_unchanged": true,
+  "agents_snapshot_matches": true,
+  "support_snapshot_matches": true,
+  "stderr_empty": true,
+  "real_probe_processes": 0,
+  "real_job_api_calls": 0,
+  "live_authorized": false,
+  "current_runtime": "UNKNOWN",
+  "current_quiescence": "UNKNOWN",
+  "current_child_termination": "UNKNOWN",
+  "native": "NOT_RUN",
+  "fullQ0": "NO_GO",
+  "product_12AC": "NOT_RUN"
+}

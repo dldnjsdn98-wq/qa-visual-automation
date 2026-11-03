@@ -1,0 +1,17 @@
+# PM activation — independent container identity packet review
+
+Root C:/Dev/qa-visual-automation. Existing REVIEW-OCR-001 owner08; revision prototype-container-identity-20261009-01. READY independent preparation review only. Existing completed reviews stay preserved. PM read complete source/report/handoff and checked submitted sizes/hashes. Owner03 preparation complete, Docker/DB target execution0. Reviewer idle observed before dispatch.
+
+Inputs:
+- .orchestration/reports/BACKEND-OCR-001-03-prototype-container-identity-20261009-01/container-identity.ps1: 5000 bytes / e38950df36530258eaec0c7cac07eed160a1d2374eced12fcc4e0b2b905e447c
+- .orchestration/reports/BACKEND-OCR-001-03-prototype-container-identity-20261009-01.md: 8867 / 7b37a12d5554877cb45860747ef9569cc4e9ddf8d417b672f649d601697fa59e
+- .orchestration/handoffs/BACKEND-OCR-001-03-prototype-container-identity-20261009-01.md: 2671 / 01daf715278fcfff06da348521d704dd790d5062e8d024e38f69cdf93775ba74
+- live AGENTS, docs/prompts/08_reviewer.md, PM-prototype-container-identity-preparation-20261009-01.md and PM-prototype-db-ownership-unknown-20261009-01.md in handoffs.
+
+Goal: independently review exact fixed local target, native Windows quoting/Go template, minimal output/privacy, parse and error cases, override handling, metadata interpretation and truthful limitations. One named-container formatted inspect only; no all-container listing/full inspect output/env/secrets/context endpoint collection. Check whether local named pipe and label evidence establish only declared metadata, not listener/DB ownership. Review Windows PowerShell5.1 compatibility by source; don't call newer-parser results PS5.1 execution proof.
+
+Owner claims parser7.6.5 errors0 + extracted reducer10 synthetic cases PASS, main/provider process section NOT_RUN. Inspect available evidence attribution; use narrow pure source/reducer checks only if necessary. No actual Docker/host/service/process/network/provider/DB queries, executable-resolution probes, install/start/config/security/ACL/create/delete; no full script invocation. No target grants activated. No arbitrary hard32/64MiB/30s requirements imported from old Q0. Evaluate explicitly disclosed unbounded WaitForExit and ReadToEndAsync collection before 4096 check; never imply timeout/memory enforcement or Dispose kills child. Identify real required corrections versus disclosed limits needing concrete user execution consent.
+
+Write only own .orchestration/reports/REVIEW-OCR-001-08-prototype-container-identity-20261009-01.md and matching handoff (plus narrow own evidence if needed). PM owns shared4; do not fix owner script. Return ACCEPTED_PREPARATION_ONLY or CHANGES_REQUESTED with exact source pins, commands/results/NOT_RUN, blocker severity and safe next scope. Independent approval does not activate live execution. User chose preparation only; PM will present concrete reviewed scope before any future execution. Prior DB call1 user-reported/STOP_NO_QUERY5/query0/ownershipUNKNOWN/additionalDBactivationfalse unchanged.
+
+Difficulty medium / requested gpt-6.1-sol medium / actual unverified: narrow local readonly target/output/Windows compatibility boundaries. Use one focused support agent if useful/available, no duplicate work or new chats. Completed past review/support not reopened. No commit/push/deploy/deletion. Live deletion policy remains exact approved project paths to Recycle Bin only; no need to delete. PM astra/medium requested, actual unverified. Phase and fullQ0/product AC remain unchanged.

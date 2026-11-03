@@ -1,0 +1,12 @@
+{
+  "status": "FOCUSED_PYTEST_RECORDED_REQUIRES_ACTUAL_OUTER_CALLER_EXIT",
+  "child_succeeded": true,
+  "failure": null,
+  "attempt": 1,
+  "authorized_invocations": 1,
+  "post_pins": 23,
+  "post_mismatches": [],
+  "diagnostic_output_absent": true,
+  "product_compiler_image_execution": 0,
+  "qualification": "NOT_ESTABLISHED"
+}

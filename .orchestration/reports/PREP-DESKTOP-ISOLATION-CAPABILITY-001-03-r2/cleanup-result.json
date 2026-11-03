@@ -1,0 +1,23 @@
+{
+  "record_kind": "ACTUAL_PARENT_COMMAND_RESULT_WITH_FULL_DECODED_OUTPUT_LOG",
+  "command": "& .pytest_cache/agent-clean-win/Scripts/python.exe -I -S -B .orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-r2/test_cleanup_policy.py",
+  "exit_code": 0,
+  "wall_time_seconds": 0.3674883,
+  "status": "PASS",
+  "scope": "FAKE_CALLBACK_POLICY_ONLY",
+  "raw_output": "raw-cleanup-output.txt",
+  "log_encoding": "UTF8_TEXT_LINE_ENDINGS_NORMALIZED_FROM_TOOL_OUTPUT",
+  "candidate_import": "NOT_RUN",
+  "native_execution": "NOT_RUN",
+  "summary": {
+    "failed": 0,
+    "failed_cases": [],
+    "kind": "summary",
+    "native_calls": "NOT_RUN",
+    "native_candidate_imported": false,
+    "passed": 21,
+    "scope": "FAKE_CALLBACK_POLICY_ONLY",
+    "status": "PASS",
+    "total": 21
+  }
+}

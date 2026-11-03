@@ -1,0 +1,12 @@
+{
+  "command": "& '.venv/Scripts/python.exe' -I -S -B '.orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261005-01/run_fake.py'",
+  "cwd": "C:\\Dev\\qa-visual-automation",
+  "sourcePinReceipt": "84afba",
+  "interpreterLauncherSha256": "0b471133e110cfb53a061cad528ce8e517d7b9ac41a0a396c39ad795a487fc14",
+  "savedCfgVersion": "3.12.10",
+  "chunk_id": "395970",
+  "wall_time_seconds": 1.2190987,
+  "exit_code": 1,
+  "original_token_count": 53,
+  "output": "Unable to create process using '\"C:\\Users\\dldnj\\AppData\\Local\\Programs\\Python\\Python312\\python.exe\" -I -S -B .orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261005-01/run_fake.py'\r\n"
+}

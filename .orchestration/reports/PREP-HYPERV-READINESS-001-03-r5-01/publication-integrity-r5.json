@@ -1,0 +1,254 @@
+{
+  "schema_version": 5,
+  "candidate_id": "PREP-HYPERV-READINESS-001/03/r5-01",
+  "scope": "STATIC_PUBLICATION_INTEGRITY_ONLY",
+  "status": "MATCH_DATA_ONLY_NOT_BEHAVIORAL_PASS",
+  "candidate_pin": {
+    "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r5-01/candidate.json",
+    "sha256": "4ceba39e880fd8b6ed0f82af1f91788ad4b35c16110fd0a20c9723e82c82930f",
+    "bytes": 19345
+  },
+  "published_file_pins": [
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/readiness.ps1",
+      "sha256": "165d01e64a931ae874ee4892aeda2cc7ac1343075a07b83846364f5c40e87670",
+      "bytes": 12167,
+      "change": "UNCHANGED_CURRENT_SOURCE_CONSERVATIVELY_ACCOUNTED"
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/readiness_policy.py",
+      "sha256": "e595ccaa1cdd981e3adde46945488c54736e034808bdbec51760af088cba54e2",
+      "bytes": 46544,
+      "change": "MODIFIED_APPROVED_OWN_SOURCE"
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/payload_source_fake.py",
+      "sha256": "d4b31f82db274b9c5f7a6549fb564fe49c478af4f6bd3ca8837d73fdc8ab27e5",
+      "bytes": 37595,
+      "change": "MODIFIED_APPROVED_OWN_SOURCE"
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/test_readiness_policy.py",
+      "sha256": "dcfc59ed2360a37509bad4acc6cb510d67ce48fb9149d5dc956efd7e9fb9f91c",
+      "bytes": 44824,
+      "change": "UNCHANGED_CURRENT_SOURCE_CONSERVATIVELY_ACCOUNTED"
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/agent-binding.js.txt",
+      "sha256": "a08c2045a52ea8b39e4e6ea8a357527f033f03c48033c13fd669fc6e531e9260",
+      "bytes": 20347,
+      "change": "UNCHANGED_CURRENT_SOURCE_CONSERVATIVELY_ACCOUNTED"
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/test_payload_stream_regression.py",
+      "sha256": "7b401f7127d579cec7834ebbc897b703bd8859c4b4a3a0709c881a4253d37082",
+      "bytes": 20621,
+      "change": "MODIFIED_APPROVED_OWN_SOURCE"
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/test_evidence_regression.py",
+      "sha256": "a60e7ed0185b4811e6e841056a4fde5ff533eaa14148d1550e3513b038b664be",
+      "bytes": 21505,
+      "change": "MODIFIED_APPROVED_OWN_SOURCE"
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/agent_source_fake.py",
+      "sha256": "377cb018969d34b2698b8e1cfb41becfce28edb06342bb67f8748d6a9d3debfb",
+      "bytes": 31973,
+      "change": "UNCHANGED_CURRENT_SOURCE_CONSERVATIVELY_ACCOUNTED"
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/test_agent_source_regression.py",
+      "sha256": "d008bc55310f63d2e3bc450784494808090cb5c08d187c909eb01305e910c77c",
+      "bytes": 26134,
+      "change": "UNCHANGED_CURRENT_SOURCE_CONSERVATIVELY_ACCOUNTED"
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r5-01/before/payload_source_fake.py.txt",
+      "sha256": "509af3b8a875682274dd5870bf252770bcd58daa071432bc4aea886be912a332",
+      "bytes": 36983,
+      "change": "NEW_R5_PUBLICATION"
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r5-01/before/test_payload_stream_regression.py.txt",
+      "sha256": "53e705e5e1cb067792981f8d01ad9a031320fdbfe2f96f0e9302a94d1036424e",
+      "bytes": 17482,
+      "change": "NEW_R5_PUBLICATION"
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r5-01/before/readiness_policy.py.txt",
+      "sha256": "5b8fd3043a4bdd6fc40afb3824ba08b5d6c7c2bcc8fb074897df7bd593a1c2d5",
+      "bytes": 44600,
+      "change": "NEW_R5_PUBLICATION"
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r5-01/before/test_evidence_regression.py.txt",
+      "sha256": "f0b159bc8bc2073c1ff4bb5c24aebd844b78151f715ba06b751d9a26df4f2a94",
+      "bytes": 19075,
+      "change": "NEW_R5_PUBLICATION"
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r5-01/invocation-r5.json",
+      "sha256": "d8777d49ac381a6e29057df316faf4d9062a47682b7248231623feb8fa7096d6",
+      "bytes": 15166,
+      "change": "NEW_R5_PUBLICATION"
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r5-01/test-case-map-r5.json",
+      "sha256": "c0a7d5e6ca53bc5130bf0fef6eaed628bdad7ab7df867e7f974fc6407717030e",
+      "bytes": 56495,
+      "change": "NEW_R5_PUBLICATION"
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r5-01/fake-results-r5.json",
+      "sha256": "80c1bd020a59feb704f5cc308964822d00d67aa10509ab5e2e2eb170e3d4116e",
+      "bytes": 3496,
+      "change": "NEW_R5_PUBLICATION"
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r5-01/source-diff-summary.json",
+      "sha256": "43b4898109aefad561ebc5a7d98b041187cda6caf1d58af145a21f29d4512560",
+      "bytes": 6303,
+      "change": "NEW_R5_PUBLICATION"
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r5-01/integration-notes.md",
+      "sha256": "38fcccf9c983d5c5ee67da9e838d1d13978b2add0e208fa313589280bded155b",
+      "bytes": 6299,
+      "change": "NEW_R5_PUBLICATION"
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r5-01/lane-a-notes.md",
+      "sha256": "3faf1ad7318c6e10f7007ec63316c8cdcb009cff99f0cb24a0866595db1053e4",
+      "bytes": 3040,
+      "change": "NEW_R5_PUBLICATION"
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r5-01/lane-b-notes.md",
+      "sha256": "ca5a39005c2f6e629f49fdc719ba8671c1bc63674ece8fefc823ecaeb8326468",
+      "bytes": 2842,
+      "change": "NEW_R5_PUBLICATION"
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r5-01/candidate.json",
+      "sha256": "4ceba39e880fd8b6ed0f82af1f91788ad4b35c16110fd0a20c9723e82c82930f",
+      "bytes": 19345,
+      "change": "NEW_R5_PUBLICATION"
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r5-01.md",
+      "sha256": "cc647830849520e927681b3e8d959a1e3b19c7128667f49e5545f770c40c17c7",
+      "bytes": 16079,
+      "change": "NEW_R5_PUBLICATION"
+    },
+    {
+      "path": ".orchestration/handoffs/PREP-HYPERV-READINESS-001-03-r5-01.md",
+      "sha256": "0cb5e8bb78824d4de24400318e6039ababe247902cdfdd8ed1c320721c594b6f",
+      "bytes": 8574,
+      "change": "NEW_R5_PUBLICATION"
+    }
+  ],
+  "self": {
+    "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r5-01/publication-integrity-r5.json",
+    "bytes": 10439,
+    "sha256": "EXTERNAL_PM_DELIVERY_AND_INTAKE_ONLY_NO_SELF_HASH",
+    "change": "NEW_R5_PUBLICATION"
+  },
+  "accounting": {
+    "files_excluding_self": 23,
+    "files_including_self": 24,
+    "modified_source_files": 4,
+    "unchanged_source_inputs": 5,
+    "new_files_including_self": 15,
+    "publication_bytes_excluding_self": 517489,
+    "pair_bytes_excluding_self": 24653,
+    "publication_bytes_including_self": 527928,
+    "pair_integrity_bytes": 35092,
+    "current_revision_limit_bytes": 1048576,
+    "pair_integrity_limit_bytes": 65536,
+    "within_both_limits": true,
+    "method": "Conservative exact9current sources/tests/adapters,4before snapshots,all7metadata/notes,candidate,pair and this UTF8 JSON. Historical inputs/receipts referenced not copied. Self exact ASCII JSON+LF byte length solved then checked by readback."
+  },
+  "static_checks": {
+    "candidate_input_receipt": "88cca5",
+    "named_candidate_input_pins": 45,
+    "all_match": true,
+    "before4_match": true,
+    "unchanged5_match": true,
+    "historical17_plus_external_receipt_match": true,
+    "source_definition_names_match": true,
+    "definition_count": 142,
+    "unique_root_aliases": 142,
+    "new_r5_definitions": 5,
+    "all18_requirement_statuses": "NOT_RUN_R5_CANDIDATE",
+    "candidate_ids_equal": true,
+    "fixed_future_launch_input_base_command_equal": true,
+    "fake_suite_not_started_and_run_counters_unknown": true,
+    "published_pin_receipt": "f9c7b7",
+    "scope": "Named data reads/hash-size/manualdiff/JSON/literal names only; no owner evaluator/import/parser/runtime/collection/test/native/host/network execution."
+  },
+  "author_orchestration_error": "One parent functions.exec data-orchestration call was rejected at JS syntax parsing because numeric-leading status labels were unquoted. No nested tool, shell command or file write ran. Quoted labels repaired this author call; not an owner evaluator, failed launcher/support command or runtime retry.",
+  "diff_records": {
+    "A": [
+      "621704",
+      "fc9808"
+    ],
+    "B": [
+      "b73aa7",
+      "078b98"
+    ],
+    "exit1": "Expected source differences,not behavioral test failure.",
+    "line_ending_notice": "Informational only,no normalization/write."
+  },
+  "review": {
+    "r4_closed": [
+      "HYI08-001",
+      "HYI08-003",
+      "HYI08-004",
+      "HYI08-007"
+    ],
+    "remaining": [
+      "HYI08-002_PS_ONLY",
+      "HYI08-005",
+      "HYI08-006"
+    ],
+    "owner_r5": "CORRECTION_PROPOSED_SOURCE_SUBMITTED",
+    "independent": "OPEN_P2_CHANGES_REQUESTED_NOT_EXECUTABLE",
+    "full_prep_done": false,
+    "ready_for_review": false,
+    "native_activation": false,
+    "phase_acceptance": false
+  },
+  "behavior": {
+    "status": "NOT_RUN_STATIC_R5_CORRECTION_ONLY",
+    "suite_started": false,
+    "runs": [],
+    "collected": null,
+    "passed": null,
+    "failed": null,
+    "executed_source_sha256": null,
+    "executed_candidate_sha256": null,
+    "exit_code": null,
+    "raw_receipt": null,
+    "execution_time": null,
+    "r4_external480": "Preserved separate r4 bound history,not r5PASS. Closed007/historicalNOT_RUNsnapshots not relabelled."
+  },
+  "management": {
+    "launch": 0,
+    "R1": 0,
+    "R2": 0,
+    "R3": 0,
+    "input": 0,
+    "poll": 0,
+    "payload": "NOT_RUN",
+    "agent": "NOT_RUN",
+    "grant": "UNCONSUMED"
+  },
+  "delivery": {
+    "at_publication": "PENDING_NATIVE_PM_MESSAGE",
+    "evidence": "Authorized send_message_to_thread receipt supplies delivery,not intake/start/acceptance/execution.",
+    "pm_intake_start": "NOT_CLAIMED",
+    "independent_acceptance": "NOT_CLAIMED"
+  },
+  "next_gate": "PM bounded intake,separately admitted exactr5meaningful verification,explicit existing08rereview,then requiredcurrentexecutable and exactPMinformation-only native activation. Necessaryquery userpermission alreadygranted; no repeated human permission or rerun request in this delivery."
+}

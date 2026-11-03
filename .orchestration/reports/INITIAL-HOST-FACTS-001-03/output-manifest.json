@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "task": "INITIAL-HOST-FACTS-001",
+  "owner": "03",
+  "classification": "INFORMATION_ONLY",
+  "qualification": "NOT_ESTABLISHED",
+  "launch_count": 1,
+  "self_excluded": true,
+  "files": [
+    {
+      "path": ".orchestration/reports/INITIAL-HOST-FACTS-001-03.md",
+      "bytes": 6614,
+      "sha256": "7cc076f415f5f7148b18292ad25eb5530676d95f38dc7cc8610138a0ebaadadb"
+    },
+    {
+      "path": ".orchestration/handoffs/INITIAL-HOST-FACTS-001-03.md",
+      "bytes": 3754,
+      "sha256": "82083f5c5323491301ffb2b8d0a17ba7dbf7693dc53905d15f7c1b880dcec582"
+    },
+    {
+      "path": ".orchestration/reports/INITIAL-HOST-FACTS-001-03/evidence.json",
+      "bytes": 5274,
+      "sha256": "110170891dfcf7ad1dad6383bd6a27c888f29195dd4457f3121c2e4197bcd605"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "operations": [
+    {
+      "keys": [
+        "desktop_request_id_contract_20261030"
+      ],
+      "expected": null,
+      "value": {
+        "required_fixes": 0,
+        "proposal": ".orchestration/handoffs/ARCH-OCR-001-02-desktop-request-id-binding-20261030-01.md",
+        "constraints": "one shared predicate in existing preflight imported by error;no new production helper;dispatchAllowedfalse/sender/admission/domain gates;UNKNOWN preserved",
+        "proposal_sha256": "8da565a5688fe1389cd5fff2b7aae55121cb96ef0de93a8aa8acda25454affd6",
+        "preserved": "E7/DBclosureUNKNOWN/consumed grants/actual02NOT_AUTHORIZED/Phase3BLOCKED",
+        "owner": "04",
+        "test_status": "NOT_RUN_NEW_BINDING",
+        "pm_requested_model": "gpt-6-astra/medium",
+        "claims": [
+          "frontend/lib/desktop-ipc-preflight.ts",
+          "frontend/lib/desktop-control-error.ts",
+          "frontend/tests/desktop-ipc-preflight.test.ts",
+          "frontend/tests/desktop-control-error.test.ts",
+          "frontend/tests/desktop-request-id-binding.test.ts"
+        ],
+        "review": ".orchestration/handoffs/REVIEW-DESKTOP-request-id-binding-supplement-20261030-01.md",
+        "review_sha256": "50632eee151a263942f671ecaf74e1b083e82bf4a8431053e652a31ce8c7b164",
+        "actual_model": "unverified",
+        "scope": "Private unreleased interface supplement, not historical r3 grammar; old partial source acceptances preserved",
+        "compatibility": "Concrete external/persisted CONTROL consumer discovery requires separate disposition;no automatic ID migration",
+        "status": "ADOPTED_NARROW_CONTRACT_SUPPLEMENT",
+        "requested_model": "gpt-6.1-sol/high",
+        "implementation_status": "READY_FOR_OWNER_DISPATCH",
+        "decision": "PM selects exact36 ASCII lowercase hyphenated UUIDv4 RFCvariant for CONTROL IPC request IDs; exact decoded correlation; no normalization/generation/migration"
+      }
+    }
+  ]
+}

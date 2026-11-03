@@ -1,0 +1,37 @@
+[
+  {
+    "path": "frontend/tests/image-recovery.test.tsx",
+    "bytes": 8229,
+    "sha256": "69d332bdbb780cb2b6f7167db5dd1f58658fa7597c3532018998313b5d82fda6"
+  },
+  {
+    "path": "frontend/components/screenshots.tsx",
+    "bytes": 30062,
+    "sha256": "2e60f2acf3fec9278296435f606f1befcf0ab9113c818217f75f0126f9a7d079"
+  },
+  {
+    "path": "frontend/components/common.tsx",
+    "bytes": 6098,
+    "sha256": "c92d73a68150297da8e74b10358f6887eb00bc839a44178d911d3aa1c4de4d16"
+  },
+  {
+    "path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\FRONTEND-OCR-001-04-image-recovery-20261030-01\\image-recovery.before-type-correction.test.tsx",
+    "bytes": 8240,
+    "sha256": "cb4c87f44e271bc71e416dece58fa9d3f3c8cabea7e9c4582491e7c9b40e5273"
+  },
+  {
+    "path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\FRONTEND-OCR-001-04-image-recovery-20261030-01\\inputs-before.json",
+    "bytes": 1948,
+    "sha256": "6abc200641d513c00f18032813eeab5ed1256270189d2c2830b7f3af16fb9554"
+  },
+  {
+    "path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\FRONTEND-OCR-001-04-image-recovery-20261030-01\\typecheck-attempt1.json",
+    "bytes": 760,
+    "sha256": "44d0135c4d1e79f74d4c4ed95e311355e5da60eebddc36de14e9f22342b15eeb"
+  },
+  {
+    "path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\FRONTEND-OCR-001-04-image-recovery-20261030-01\\vitest-attempt1.json",
+    "bytes": 3619,
+    "sha256": "434447ef6030484730bc04f37ac0fd8a5d71461c6ca17c51ce1bb1c58d6322fa"
+  }
+]

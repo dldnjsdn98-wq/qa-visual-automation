@@ -1,0 +1,37 @@
+{
+  "operations": [
+    {
+      "value": {
+        "source_limit": "Pinned Chromium156.0.8078.49 RFH source unavailable via tool;no account/ACL/approval diagnosis",
+        "other_prerequisites": [
+          "B authenticated startup",
+          "verified assets/resolver/MIME/CSP/renderer adapter",
+          "exact build dependency lock"
+        ],
+        "required_document_fixes": 0,
+        "requested_model": "gpt-6.1-sol/high",
+        "pm_requested_model": "gpt-6-astra/medium",
+        "review_handoff": ".orchestration/handoffs/REVIEW-DESKTOP-D1-invoke-evidence-20261030-01.md",
+        "tests": "NOT_RUN evidence only",
+        "implementation": "NOT_READY",
+        "stop_rule": "No same investigation repeat absent new verifiable version-pinned evidence;no failed URL retry/mirror/runtime workaround",
+        "missing_M1": "Old queued invoke originating-document attribution/rejection across context-release receiver-disconnect enqueued-dispatch RFH delivery and same-origin trusted rearm",
+        "D1": "UNKNOWN",
+        "owner_handoff": ".orchestration/handoffs/ARCH-OCR-001-02-D1-invoke-evidence-20261030-01.md",
+        "owner": "02",
+        "review_sha256": "a67e09278a23d90d3c2e0e0fe392720db00ba8d7ceaf5a26f0e843518524596b",
+        "positive_evidence": "Current context associated remote;RFH binder;context release reset;post-reset guard;invoke serialization/deserialization",
+        "reviewer": "08",
+        "actual_model": "unverified",
+        "preserved": "sender/admission/domain pending;dispatchfalse;E7DBclosureUNKNOWN;actual02NOT_AUTHORIZED;Phase3BLOCKED;consumed grants",
+        "investigation_status": "TERMINAL_MISSING_LINK_AND_PINNED_SOURCE_UNAVAILABLE",
+        "status": "ACCEPTED_EVIDENCE_DELTA_ONLY",
+        "raw_bytes": "Typed-array subview/offset/backing ownership unqualified;transport envelope size is not application JSON byteLength"
+      },
+      "expected": null,
+      "keys": [
+        "desktop_D1_invoke_terminal_20261030"
+      ]
+    }
+  ]
+}

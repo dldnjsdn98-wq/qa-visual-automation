@@ -1,0 +1,15 @@
+# Exact role11 r1 browser smoke activation
+
+2026-10-30 Asia/Seoul. PM adopts REVIEW-PROGRESS-11-20261030-01-r1: report SHA256 7ed0f37adbdb3fa0751baa0adb60ccbe1c61acd74946b92c2d23946a8d1e527e; handoff a3c798a4b587eb3e0bb894d7bacced172cef2850c5ad1bdfcdf99c64ca1538a7. Whole-read/hash matched. Both findings CLOSED_SOURCE_AND_RECORDED_DOUBLES only.
+
+Owner existing11 thread01a189f4-f527-7280-b1c6-ced6e8798be1. Difficulty medium (bounded native async integration and honest fallback); requested gpt-6.1-sol/medium, actual unverified. Cwd C:/Dev/qa-visual-automation. This activates one new native smoke, not any old consumed test.
+
+Inputs frozen: docs/progress-tracker-11/index.html SHA256 cd756f218793446d6df5ce868c840b0437f26bdfaa062b75891c77c7af94046d; preview.cjs SHA256 266cc6db3e1dc7c2f6a6b832e881fb738865e17c07ea186d715947f64f02672e; submission-pins-r1.json eb327547e0a0b1a37ec4e335467edfca0bee899c3d9643ddc5ebc9eb057d9d25. Recheck exact pins before execution. Preserve all17 inputs; write only NEW r1-native-smoke-* evidence in owned folder, not existing HANDOFF/manifest during this check.
+
+One owned process start: `node docs/progress-tracker-11/preview.cjs` from root, existing Node; no install/child/alternative runtime. Only127.0.0.1:8761, existing owner CUA HTTP tab. Bind its observed ID/origin and owned Node session in evidence. One reload. Do not open new tabs or use file: or another browser. If port/start/tab/input differs, stop; no host/port/process search.
+
+Verify existing test note ID note-fbfc4cfa-3553-4290-8a70-c33985604434 and exact original verification title from preserved browser-backup-fixture.json before changing. If absent/mismatched stop without add/import/reset/other-note edits. Preserve before contents as new evidence. Append a short r1-smoke marker to that test note body, one save only. Observe native Web Locks availability and action settlement for maximum30seconds after save, using bounded UI observations; no second submit, lock release, reset or retries. Check unchanged note count, stored-vs-memory-only status and page errors; capture new r1 screenshot. Native success, expected unsupported/denied fallback, pending/error are separate outcomes. Fallback is not native PASS; one tab is not native multi-tab proof.
+
+End preview by Ctrl+C once to exact owned session. Observe terminal result for at most30seconds; if not confirmed record UNKNOWN and prohibit overlapping/restarted execution. Do not inspect/kill other processes, close browser, discard unsaved memory or delete files. No repeat on failure/denial. No source changes during smoke. No product API/DB/host/credential operations, security/ACL/install/commit/push. Two-hour refresh/approval-inbox work stays queued until this checkpoint ends.
+
+Submit new evidence JSON/report with command/pins/times/counts/tab-session IDs/before-after note identity/outcome/capture/console/termination and NOT_RUN limits. Then minimum independent result intake before scope acceptance or next UI slice. Existing Phase3 and actual02 blocks remain.

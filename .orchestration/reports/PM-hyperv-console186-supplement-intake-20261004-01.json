@@ -1,0 +1,19 @@
+{
+  "files": [
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-console186-01/user-console-receipt.json",
+      "sha256": "ccaf3a641853ad6bebd5e26f6cd6228fb2ad56ebab0a60c197f0cbd4486f3489",
+      "bytes": 1708
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-console186-01.md",
+      "sha256": "7d6416bfc90a9c842d0399e6c3e4e68109393c0ac40f43fdc556e837698e9aa6",
+      "bytes": 422
+    },
+    {
+      "path": ".orchestration/handoffs/PREP-HYPERV-READINESS-001-03-console186-01.md",
+      "sha256": "53f33b5ef58887ebbd57b22ad991d2f407be4cc01600425d6a8edbdd97092bd0",
+      "bytes": 465
+    }
+  ]
+}

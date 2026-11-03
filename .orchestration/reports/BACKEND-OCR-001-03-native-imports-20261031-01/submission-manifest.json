@@ -1,0 +1,153 @@
+{
+  "schema_version": 1,
+  "task": "BACKEND-OCR-001",
+  "submission": "03-native-imports-20261031-01",
+  "status": "READY_FOR_PM_AND08_DELTA_REVIEW",
+  "sources": [
+    {
+      "path": "desktop/bootstrap/build_bootstrap.py",
+      "length": 59796,
+      "sha256": "8d23576c8317204a674c542945a4c2480ba97ed73ea1af087894caaf11cb942d"
+    },
+    {
+      "path": "tests/backend/test_desktop_builder_binding.py",
+      "length": 31146,
+      "sha256": "e238e4350a599d739aea6ff2296a3f50501ff6e533cf8483b586d87a0718f7bc"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-imports-20261031-01/build_bootstrap-before-delay-correction.py",
+      "length": 59331,
+      "sha256": "a84146013257f7c21cc8e7229daa2218070fbd0b96b88320ea51e46dc12a7e59"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-imports-20261031-01/build_bootstrap-before.py",
+      "length": 48341,
+      "sha256": "e089761fcb4a00a0a218b486867477632ba00fbc6d9ec6036b10a27071a4578e"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-imports-20261031-01/candidate-verification-lock.json",
+      "length": 369630,
+      "sha256": "8ae5bdb23e5af5c3e5a6fe90cb01fe6063f46e7ce0e6ea9865de3d555aae6b5d"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-imports-20261031-01/execution-1/intent.json",
+      "length": 1623,
+      "sha256": "0e9c8391be933cb65fae9d3baa57acb044f61a1640be43747cd68b34515fa4a6"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-imports-20261031-01/execution-1/post-check.json",
+      "length": 311,
+      "sha256": "ff8e78a579c7a3769af41aa4f69d7eb844bdbafde92fc667a86ecacecb381e81"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-imports-20261031-01/execution-1/process.json",
+      "length": 108,
+      "sha256": "9cff6ad0ee62561cca6b1599d56a3b1a6ab11efbf896026028ad0d1e143ee36d"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-imports-20261031-01/execution-1/stderr.bin",
+      "length": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-imports-20261031-01/execution-1/stdout.bin",
+      "length": 117,
+      "sha256": "83dbf47e2150c89100f27b6663e5f32446f48434e502647a366a9b0ecd02b105"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-imports-20261031-01/execution-1/terminal.json",
+      "length": 743,
+      "sha256": "7b3474376708ef6af83e9f5db0b4f3b3cb5c645667dd3082b2380bb9bc4a2abb"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-imports-20261031-01/handoff.md",
+      "length": 3465,
+      "sha256": "f6ec25b1ec9bc0dc34edc7f37dae309faa4b2f4c8ef7734b0c0027edb60d7abe"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-imports-20261031-01/header-observations.json",
+      "length": 9544,
+      "sha256": "f6e86bb0d80145eeb9e5ec07ac48a74d7d09c32064876d1a2d472874be2cb551"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-imports-20261031-01/materialize-delay-correction-input.py",
+      "length": 1823,
+      "sha256": "4af81acc7aa98ac59af9dd5dd3f31912147ac6b0f671f295e1430b76d5f635d4"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-imports-20261031-01/materialize-delay-correction-plan.json",
+      "length": 995,
+      "sha256": "b43ba0e9744b7c886ec40cfb3d8933c2a768d8d3a9f554d4ab70f8b3d3c7117f"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-imports-20261031-01/materialize-delay-correction-result.json",
+      "length": 741,
+      "sha256": "d2d870cb04c6bc8c08f212d116f34957978becf4543e9fc922daa6e7415879f3"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-imports-20261031-01/materialize-failure-1.json",
+      "length": 244,
+      "sha256": "40903769dbf93dace2d75f9adab176cd591abcf8fada4cfd183e6ed832be8019"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-imports-20261031-01/materialize-input.py",
+      "length": 1806,
+      "sha256": "aed31b5cf1ee8080161af6c4ef23683de2e7ca9ec1f97bb81aefcb470ba9c55b"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-imports-20261031-01/materialize-plan.json",
+      "length": 846,
+      "sha256": "4cdcf16877db291b815687a2df4325f049520049aa92d86a24dca8e7d7c82847"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-imports-20261031-01/result.json",
+      "length": 5240,
+      "sha256": "f27a67ac601f27dc832473d3b04fece7eb70b899abd0461a8c18760d6abff483"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-imports-20261031-01/run-pure-native-import-tests.ps1",
+      "length": 7127,
+      "sha256": "2d6d93e177db4ef3927142d9649992690563b1e73304a62057fddb5e5c85903a"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-imports-20261031-01/source-binding.json",
+      "length": 2561,
+      "sha256": "846d76874e43a5e76f1df95a421da2547d13044e9acedee7b27389a93c3626ca"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-imports-20261031-01/subagent-delay-review.json",
+      "length": 704,
+      "sha256": "2fa06172f3247af05ffddfb6078b329cc315f1819a2e50ce1546efc160a7dc36"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-imports-20261031-01/test_desktop_builder_binding-before-delay-correction.py",
+      "length": 30159,
+      "sha256": "3e40696188597237c9ccba0d4cd6b7715e5c254a429392e01bad163c7f000989"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-imports-20261031-01/test_desktop_builder_binding-before.py",
+      "length": 21008,
+      "sha256": "5dc570cf74a86e27389b777c302cfe71933328cdee0351567b09332c80e270bd"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-imports-20261031-01/test-plan.json",
+      "length": 12376,
+      "sha256": "a0d2dd971ef2f3c76f1235beba47123764f1dad91c73c451b0d34a28381c1b53"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-imports-20261031-01/wmi-delay-observations.json",
+      "length": 1409,
+      "sha256": "3a4d70e2a3e357fec8915708186275f183e7614929c19510fbfb6a5ca9aecbef"
+    }
+  ],
+  "passed": 48,
+  "deselected": 71,
+  "native": "NOT_RUN",
+  "qualification": "UNKNOWN",
+  "historical_authority": "UNCHANGED",
+  "requested_model": "gpt-6.1-sol/high",
+  "actual_model": "unverified",
+  "owner_thread": "01a06f50-21ad-7d41-9c55-676bf7d3d4fd"
+}

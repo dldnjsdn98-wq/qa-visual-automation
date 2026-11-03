@@ -1,0 +1,6 @@
+{
+  "status": "FAILED_STOP",
+  "error": "PYTEST_FAILED_STOP exit=1",
+  "completed_utc": "2026-10-31T05:23:28.3238430+00:00",
+  "next": "No duplicate, reset, fallback or automatic retry"
+}

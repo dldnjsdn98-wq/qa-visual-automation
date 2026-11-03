@@ -1,0 +1,7 @@
+{
+  "chunk_id": "e73a30",
+  "wall_time_seconds": 2.9787705,
+  "exit_code": 0,
+  "original_token_count": 76,
+  "output": "START_UTC=2026-10-30T13:39:20.4928341Z\r\nCOMMAND=npm.cmd run typecheck -- --incremental false; QA_API_BASE_URL=empty; NODE_OPTIONS=inherited-private + approved trace-r1 require\r\n\n> qa-visual-automation-web@0.1.0 typecheck\n> tsc --noEmit --incremental false\n\nEND_UTC=2026-10-30T13:39:23.3421060Z\r\nEXIT=0\r\n"
+}

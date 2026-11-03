@@ -1,0 +1,8 @@
+{
+  "status": {
+    "01a13059-5e1f-7db0-b543-234b3ac95d5c": {
+      "completed": "Finalized; exclusive test-file ownership returns to parent.\n\n[test_preparation_probe_adapter.py](C:/Dev/qa-visual-automation/tests/ocr/test_preparation_probe_adapter.py) — **64,158 bytes**\n\nSHA256: `415d9f886c73928e0f53b0e480eba678db2405bc1e6c674cff50922842276211`\n\nStatic-only review completed. Execution/import/AST/pytest: **NOT_RUN/0**. No specific blocker identified; no writes outside the test file."
+    }
+  },
+  "timed_out": false
+}

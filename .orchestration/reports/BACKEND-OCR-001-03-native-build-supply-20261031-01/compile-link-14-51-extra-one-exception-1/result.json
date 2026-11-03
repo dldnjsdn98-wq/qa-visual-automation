@@ -1,0 +1,13 @@
+{
+  "status": "MINIMAL_ABI_COMPILE_LINK_AND_STATIC_PE_PASS_ONLY",
+  "original_cycle_attempts_used": 2,
+  "additional_exception_invocation": 1,
+  "integrated_invocation_ordinal": 3,
+  "decision_sha256": "5dd2ae2156a3b0a774d04a354880be07636cfa2ec95b62eaf2987d1578afed59",
+  "child_invocations": 2,
+  "produced_image_executions": 0,
+  "qualification": "NOT_ESTABLISHED",
+  "full_host": "NOT_COMPILED",
+  "plan_sha256": "d46ef235933e5050f760e49e1c0b819d10238af257232a159bd816a2aecd953c",
+  "completed_utc": "2026-11-01T09:36:33.5687066+00:00"
+}

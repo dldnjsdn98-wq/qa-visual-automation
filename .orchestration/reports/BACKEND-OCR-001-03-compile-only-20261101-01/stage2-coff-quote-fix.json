@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "task": "BACKEND-OCR-001",
+  "status": "SOURCE_CORRECTION_AND_PURE_FIXTURE_PREPARATION_ONLY_NOT_EXECUTION_AUTHORITY",
+  "requested_model": "gpt-6.1-sol/high",
+  "actual_model": "unverified",
+  "basis": {
+    "path": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/stage2-compile-packet.json",
+    "length": 723066,
+    "sha256": "90289f5a5ecf1450a531df679af9cebd918010c81b6ae06f1b23713917aa0bd0",
+    "observer_utf8_sha256": "6cbc779661fd4b4f2fb076eea20b04394a0074914444e9c76318f81c0a5da5f8",
+    "observer_utf8_length": 2727,
+    "preserved_byte_exact": true
+  },
+  "observer": {
+    "implementation": "# PREPARATION TEXT ONLY. Future input is the same held read-only OBJ stream.\n# No file open, command, native load, linker or output mutation in this block.\nparam([IO.Stream]$Stream)\nif($null -eq $Stream -or -not $Stream.CanRead -or -not $Stream.CanSeek){throw 'COFF_STREAM'}\n$length=$Stream.Length\nif($length -lt 20 -or $length -gt 33554432){throw 'COFF_FILE_BOUND'}\n$head=[byte[]]::new(20);$Stream.Position=0;$done=0\nwhile($done -lt 20){$n=$Stream.Read($head,$done,20-$done);if($n -le 0){throw 'COFF_TRUNCATED_HEADER'};$done+=$n}\nif($head[0] -eq 0x4d -and $head[1] -eq 0x5a){throw 'COFF_NOT_PE'}\nif([BitConverter]::ToUInt16($head,0) -ne 0x8664){throw 'COFF_AMD64_ORDINARY_ONLY'}\n$sections=[BitConverter]::ToUInt16($head,2)\nif($sections -lt 1 -or $sections -gt 4096){throw 'COFF_SECTION_COUNT'}\nif([BitConverter]::ToUInt16($head,16) -ne 0){throw 'COFF_OPTIONAL_HEADER'}\nif(([BitConverter]::ToUInt16($head,18) -band 0x2002) -ne 0){throw 'COFF_EXECUTABLE_OR_DLL'}\n$tableBytes=40L*$sections\n$tableEnd=20L+$tableBytes\nif($tableEnd -gt $length){throw 'COFF_SECTION_TABLE_BOUND'}\n$table=[byte[]]::new([int]$tableBytes);$done=0\nwhile($done -lt $table.Length){$n=$Stream.Read($table,$done,$table.Length-$done);if($n -le 0){throw 'COFF_TRUNCATED_TABLE'};$done+=$n}\n$matches=0;$rawLength=0L;$rawOffset=0L\nfor($i=0;$i -lt $sections;$i++){\n    $offset=40*$i\n    $name=[Text.Encoding]::ASCII.GetString($table,$offset,8).TrimEnd([char]0)\n    if($name -ceq '.drectve'){\n        $matches++\n        $rawLength=[long][BitConverter]::ToUInt32($table,$offset+16)\n        $rawOffset=[long][BitConverter]::ToUInt32($table,$offset+20)\n    }\n}\nif($matches -ne 1){throw 'COFF_DIRECTIVE_SECTION_COUNT'}\nif($rawLength -le 0 -or $rawLength -gt 1048576 -or $rawOffset -lt $tableEnd -or $rawOffset -gt $length-$rawLength){throw 'COFF_DIRECTIVE_RANGE'}\n$directive=[byte[]]::new([int]$rawLength);$Stream.Position=$rawOffset;$done=0\nwhile($done -lt $directive.Length){$n=$Stream.Read($directive,$done,$directive.Length-$done);if($n -le 0){throw 'COFF_TRUNCATED_DIRECTIVE'};$done+=$n}\nforeach($byte in $directive){if($byte -gt 127){throw 'COFF_DIRECTIVE_ASCII'}}\n$text=[Text.Encoding]::ASCII.GetString($directive)\n# Limited diagnostic token grammar, not the MSVC/link.exe command-line parser.\n# Bare tokens, whole quoted tokens, and opaque /option:\"value\" are supported.\n# Mixed/suffixed quotes, include:\"value\", backslash-adjacent quotes and\n# unbalanced quotes fail closed. Opaque quoted values never count as /include.\n$sentinels=0;$cursor=0\nwhile($cursor -lt $text.Length){\n    while($cursor -lt $text.Length -and [char]::IsWhiteSpace($text[$cursor])){$cursor++}\n    if($cursor -ge $text.Length){break}\n    $start=$cursor;$wholeQuoted=$text[$cursor] -eq '\"';$opaque=$false\n    if($wholeQuoted){$cursor++}\n    $valueStart=$cursor;$quoted=$wholeQuoted\n    if(-not $wholeQuoted){\n        while($cursor -lt $text.Length -and -not [char]::IsWhiteSpace($text[$cursor]) -and $text[$cursor] -ne '\"'){$cursor++}\n        if($cursor -lt $text.Length -and $text[$cursor] -eq '\"'){\n            $prefix=$text.Substring($start,$cursor-$start)\n            if($prefix.Length -lt 3 -or $prefix[0] -ne '/' -or $prefix[$prefix.Length-1] -ne ':'){throw 'COFF_DIAGNOSTIC_SENTINEL_DIRECTIVE'}\n            for($j=1;$j -lt $prefix.Length-1;$j++){\n                $c=[int]$prefix[$j]\n                if(-not (($c -ge 65 -and $c -le 90) -or ($c -ge 97 -and $c -le 122) -or\n                    ($j -gt 1 -and (($c -ge 48 -and $c -le 57) -or $c -eq 95 -or $c -eq 45)))){throw 'COFF_DIAGNOSTIC_SENTINEL_DIRECTIVE'}\n            }\n            if($prefix.Substring(1,$prefix.Length-2).Equals('include',[StringComparison]::OrdinalIgnoreCase)){throw 'COFF_DIAGNOSTIC_SENTINEL_DIRECTIVE'}\n            $opaque=$true;$quoted=$true;$cursor++;$valueStart=$cursor\n        }\n    }\n    if($quoted){\n        while($cursor -lt $text.Length -and $text[$cursor] -ne '\"'){$cursor++}\n        if($cursor -ge $text.Length -or ($cursor -gt $valueStart -and $text[$cursor-1] -eq '\\')){throw 'COFF_DIAGNOSTIC_SENTINEL_DIRECTIVE'}\n        $token=$text.Substring($valueStart,$cursor-$valueStart)\n        $cursor++\n        if($cursor -lt $text.Length -and -not [char]::IsWhiteSpace($text[$cursor])){throw 'COFF_DIAGNOSTIC_SENTINEL_DIRECTIVE'}\n    }else{$token=$text.Substring($start,$cursor-$start)}\n    if(-not $opaque -and $token.Equals('/include:qa_b_compile_only_unresolved_link_sentinel',[StringComparison]::OrdinalIgnoreCase)){$sentinels++}\n}\nif($sentinels -ne 1){throw 'COFF_DIAGNOSTIC_SENTINEL_DIRECTIVE'}\n[ordered]@{scope='ORDINARY_COFF_AMD64_AND_DIAGNOSTIC_DIRECTIVE_ONLY';machine='AMD64';length=$length;sections=$sections;optional_header_size=0;directive_section_count=1;sentinel_directives=1;bounded_static_bytes_read=(20+$tableBytes+$rawLength);linker_enforcement='NOT_RUN';complete_COFF_validation='NOT_ESTABLISHED';native_product_acceptance='NOT_ESTABLISHED'}\n",
+    "utf8_length": 4888,
+    "utf8_sha256": "72411cdff3e3a4067a785eed28af0aa4a76d79d9c4ded02df55bd5137058defb",
+    "changed_region": "Only prior regex+count boundary region replaced by bounded quote-aware whole-token scan. File/section/raw-range/ASCII checks and return scope unchanged.",
+    "accepted_quote_grammar": [
+      "ASCII whitespace separates tokens only outside quotes",
+      "Bare token contains no doublequote;only exactcase-insensitive /include:qa_b_compile_only_unresolved_link_sentinel counts",
+      "A token wholly enclosed by one pair of doublequotes is compared as a whole;closequote must be followed bywhitespace/EOF",
+      "Opaque /option:\"value\" form:optionname firstASCIIletter thenASCIIletters/digits/underscore/hyphen;include is excluded. One finalquotedvalue may contain whitespace or apparent/include text,butNEVERcounts as/include",
+      "Quote escapes are unsupported;backslashadjacentclosingquote rejected. Missingclose,adjacent/doubled/mixed/suffixedquotes or include:\"value\" reject withCOFF_DIAGNOSTIC_SENTINEL_DIRECTIVE",
+      "Duplicate true sentinel tokens reject;raw text occurrence inside otheroptionvalue or symbol/option prefix/suffix is not a sentinel"
+    ],
+    "not_claimed": "This is a deliberately limited diagnostic grammar,not fullMSVC/link.exe token parsing. It mayreject unsupported actualdirective syntax;no actualobject acceptance claimed.",
+    "static_parse": {
+      "tool_chunk": "3bad46",
+      "exit_code": 0,
+      "errors": 0,
+      "observer_invocations": 0
+    }
+  },
+  "static_problem": {
+    "original_counterexample": "/defaultlib:\"/include:qa_b_compile_only_unresolved_link_sentinel\"",
+    "original_predicted_behavior": "SCOPED_RESULT from interiorquote regex boundaries;STATIC_REASONING_ONLY_NOT_RUNTIMEFAIL",
+    "semantic_expected_failure": "COFF_DIAGNOSTIC_SENTINEL_DIRECTIVE",
+    "correction_expected_behavior": "Opaqueotheroptionvalue doesnotcount;zerosentinel ->failure",
+    "no_expected_result_relaxation": true
+  },
+  "binding_rule": "Fixed derived source delta to the pinned90289 basis,not a general patch/planloader. Future pure harness reads only this exact observer property and verifies its hash plus the basis. Original command/3180inputs/20controls/processcaps/production gates stay unchanged. Later compileractivation needs the exactcorrection and pure-result bindings separately;no actualcl grant.",
+  "read_budget_revision_proposal": {
+    "common_selected_and_20_control_hash_bytes": 1725277694,
+    "common_unique_bytes": 246468242,
+    "hash_passes": 7,
+    "old_packet_becomes_pinned_basis_length": 723066,
+    "new_correction_self_cap": 65536,
+    "pure_fixture_packet_cap": 131072,
+    "future_actual_pure_result_cap": 65536,
+    "added_control_and_packet_hash_upper": 6896470,
+    "OBJ_hash_upper": 100663296,
+    "COFF_static_read_upper": 1212436,
+    "total_listed_hash_and_static_upper": 1834049896,
+    "formula": "1725277694+7*(723066+65536+131072+65536)+100663296+1212436=1834049896. Oldselfaccounting replaced,notdoublecounted. Futurepureresultactualhash UNKNOWN;allcaps/sourcebytes require08/PM review,notruntimebudgetPASS.",
+    "scope": "Explicit pinned/hash/staticreads only;implicitPowerShell/compiler/OSloaderIO/RSS/diskwrites/nativetime not hardbounded. No currentSDK/3180 input observation performed."
+  },
+  "pure_preparation": {
+    "families": 6,
+    "cases": 35,
+    "raw_fixture_bytes": 3973,
+    "max_fixture_bytes": 184,
+    "case1_to25_preserved": true,
+    "counterexample_case26_expected_rejection_preserved": true,
+    "extra_cases_27_to35": "Necessaryquote/opaquevalue/malformed/legitimate token variants only",
+    "stream": "[IO.MemoryStream]::new([byte[]]$bytes,$false);finallyDispose percase",
+    "not_exercised": [
+      "COFF_STREAM null/unreadable/nonseekable inputs",
+      "GenericStream partialRead/earlyEOF andCOFF_TRUNCATED_HEADER/TABLE/DIRECTIVE branches",
+      "Actual >32MiB filelength guard",
+      "RealOBJ/compiler/link/sentinel enforcement/completeCOFF/nativeproduct"
+    ],
+    "no_fake_stream_or_AddType": true
+  },
+  "sidecar": "Herschel01a196f2-7d8f-7633-9ab1-38e8e0784b8b readonlyreasoning found originalfalsepositive;reviewednewscanner no concreteproblem withinlimitedgrammar. Parent confirms originalquotedpositive quotesentiretoken;no08substitution,no tests.",
+  "preserved": "Frozenbasis/observer6cbc;source26PASS/stage1oneclosed;productsource/candidate unchanged;native2of2+extra1 exhausted;puregrant0/actualcompiler-currentSDKadmissionNOT_AUTHORIZED/installationUNKNOWN/providerUNKNOWN/productionUNCONFIGURED/namespaceHOLD."
+}

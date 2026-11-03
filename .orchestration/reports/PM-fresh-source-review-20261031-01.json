@@ -1,0 +1,33 @@
+{
+  "operations": [
+    {
+      "expected": "DESIGN_ADOPTED_FRESH_SOURCE_RUNNING",
+      "keys": [
+        "desktop_B_boundary_preparation_20261031",
+        "seed_contract_review",
+        "status"
+      ],
+      "value": "FRESH_SOURCE_UNDER_INDEPENDENT_REVIEW"
+    },
+    {
+      "expected": null,
+      "keys": [
+        "desktop_B_boundary_preparation_20261031",
+        "fresh_source_review"
+      ],
+      "value": {
+        "native": "NOT_RUN",
+        "operational": "HOLD",
+        "syntax": "ChangedPython7 AST PASS exit0",
+        "requested_model": "gpt-6.1-sol/xhigh",
+        "pytest": "NOT_RUN",
+        "path": ".orchestration/handoffs/BACKEND-OCR-001-03-fresh-commit-source-20261031-01.md",
+        "inspection_sha256": "03a43e10021685a7b7ed27c61647d269e910a461bbad8607ed8bf3c37b20d43d",
+        "turn": "01a19006-64fd-7551-bf29-13fcb360a798",
+        "actual": "unverified",
+        "sha256": "224d9952f7402c4eb26bd3034c628f148e5a5018c777de09c13ea2efbe968b76",
+        "start_observed": true
+      }
+    }
+  ]
+}

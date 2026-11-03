@@ -1,0 +1,50 @@
+{
+  "operations": [
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "isolated_db_config",
+        "schema_apply",
+        "status"
+      ],
+      "expected": "SOURCE_PURE_REV02_SUBMITTED_INDEPENDENT_REVIEW_DISPATCHED",
+      "value": "CHANGES_REQUESTED_APL_01_CORRECTION_DISPATCHED"
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "isolated_db_config",
+        "schema_apply",
+        "review"
+      ],
+      "expected": "08_SEND_SUCCEEDED_PENDING",
+      "value": "CHANGES_REQUESTED_APL_01_PM_ADOPTED"
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "isolated_db_config",
+        "schema_apply",
+        "apl01_correction"
+      ],
+      "expected": null,
+      "value": {
+        "actual_model": "unverified",
+        "execution": "NOT_CONFIRMED",
+        "requested_reasoning": "high",
+        "review_handoff_sha256": "3e0df07ce2f5dcd9f26b8c115742f5878206a7925eccf9f870d300eb92b7d6e6",
+        "completion": "PENDING",
+        "next": "03 corrected source/pure evidence then08 independent delta review then PM exact activation",
+        "delivery": "SEND_SUCCEEDED",
+        "review_report_sha256": "759b766892ef053c782ea35436e060e2a0b6d2dd01d469651161808c43aa8d7e",
+        "PM_review_pins_match": true,
+        "handoff": ".orchestration/handoffs/PM-schema-apply-APL01-correction-20261018-01.md",
+        "requested_model": "gpt-6.1-sol",
+        "runtime_activated": false
+      }
+    }
+  ]
+}

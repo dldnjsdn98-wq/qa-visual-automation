@@ -1,0 +1,66 @@
+{
+  "scope": "Role11 isolated HTML script with DOM/storage doubles; not browser or product runtime proof",
+  "time": "2026-10-29T23:25:55.055Z",
+  "node": "v24.19.0",
+  "sourceSha256": "6608606ae0de3c62991b3263ce44791a7e3fec7b3e6ed1780f5604d0d67d56e3",
+  "checks": [
+    {
+      "name": "HTML script syntax and offline boundary",
+      "result": "PASS"
+    },
+    {
+      "name": "Snapshot evidence boundaries and all eleven roles",
+      "result": "PASS"
+    },
+    {
+      "name": "Add, persist, reload and edit a user note",
+      "result": "PASS"
+    },
+    {
+      "name": "User HTML-like input is rendered as literal text",
+      "result": "PASS"
+    },
+    {
+      "name": "Search, AND filters, empty result and chronological ordering",
+      "result": "PASS"
+    },
+    {
+      "name": "JSON actual Blob export and round-trip import",
+      "result": "PASS"
+    },
+    {
+      "name": "Import merges without deletion; identical IDs skip and conflicts copy",
+      "result": "PASS"
+    },
+    {
+      "name": "Malformed JSON, schema, types, dates, duplicate IDs and limits reject atomically",
+      "result": "PASS"
+    },
+    {
+      "name": "Quota/storage errors retain memory and original persisted data",
+      "result": "PASS"
+    },
+    {
+      "name": "Corrupt existing storage is never silently overwritten",
+      "result": "PASS"
+    },
+    {
+      "name": "Concurrent-tab changes stop overwrites, including storage.clear event",
+      "result": "PASS"
+    },
+    {
+      "name": "MD includes user notes, constraints, safe-boundary handoff and no file overwrite",
+      "result": "PASS"
+    },
+    {
+      "name": "Clipboard success and readable manual fallback",
+      "result": "PASS"
+    },
+    {
+      "name": "500-entry aggregate limit and export file remains importable",
+      "result": "PASS"
+    }
+  ],
+  "passed": 14,
+  "failed": 0
+}

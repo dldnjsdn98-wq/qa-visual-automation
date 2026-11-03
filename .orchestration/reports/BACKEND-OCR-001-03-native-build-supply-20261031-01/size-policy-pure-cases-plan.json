@@ -1,0 +1,197 @@
+{
+  "schema_version": 1,
+  "task": "BACKEND-OCR-001",
+  "purpose": "PURE_SYNTHETIC_ROLE_PATH_CAP_CACHE_BEHAVIOR",
+  "status": "ENTRY_PREPARATION_ONLY_PENDING08_REVIEW_THEN_PM_EXACT_ACTIVATION",
+  "requested_model": "gpt-6.1-sol/medium",
+  "actual_model": "unverified",
+  "accepted_source_review": "01a192ca-41a0-7122-b400-68afe1ebe821",
+  "maximum_invocations": 1,
+  "original_compile_cycle": "2_OF_2_EXHAUSTED;NO_ATTEMPT3_NO_RESET_OR_NEW_NATIVE_OUTPUT",
+  "pins": [
+    {
+      "name": "run-size-policy-pure-cases.ps1",
+      "length": 9029,
+      "sha256": "6a97f6aafcbbd009f7c84b09608986740f0761a273bfa6d13b95b94e967a4234"
+    },
+    {
+      "name": "minimal-abi-size-policy-source.ps1",
+      "length": 29396,
+      "sha256": "4a06bfec5c6de451df8eaef234a07ef3e1246829f68c0fbc280576b5ba9e36e6"
+    },
+    {
+      "name": "minimal-abi-size-policy-cases.ps1",
+      "length": 7880,
+      "sha256": "d4f0f6f4e45f666c2dcb8047644c2b358fc5a0834a7bd40f9bf8d4a2665cdc5e"
+    },
+    {
+      "name": "minimal-abi-size-policy-preparation.json",
+      "length": 17834,
+      "sha256": "2a26445bc80e110d8b1ace4e5ea3116d21e27c1cf6cbb7cf6bdf8b8cac29c840"
+    }
+  ],
+  "allowed_case_definition": "Invoke-PreparedSizePolicyCases",
+  "allowed_source_definitions": [
+    "Local-ToolRoot",
+    "Release-LibraryRoles",
+    "Resolve-FileSizePolicy",
+    "Assert-HeldFilePolicy",
+    "Hold-File"
+  ],
+  "additional_case": {
+    "name": "general-cached-length-drift",
+    "scope": "GENERAL cached row recorded4/currentmock3 within cap8,expectednull,requires CACHED_HELD_FILE_LENGTH_DRIFT,uniqueCount1,same stream,cap8",
+    "source_subset": [
+      "Resolve-FileSizePolicy",
+      "Assert-HeldFilePolicy",
+      "Hold-File"
+    ]
+  },
+  "expected_case_names": [
+    "exact-role-path-expected-length",
+    "expected-reject-0",
+    "expected-reject-43370171",
+    "expected-reject-43370173",
+    "same-basename-other-path",
+    "same-path-general-no-special-promotion",
+    "other-release-role",
+    "unknown-role",
+    "caller-max-no-ucrt-expansion",
+    "other-lib-cap-RELEASE_MSVC_LIBCMT",
+    "other-lib-cap-RELEASE_MSVC_LIBVCRUNTIME",
+    "other-lib-cap-RELEASE_MSVC_OLDNAMES",
+    "other-lib-cap-RELEASE_MSVC_DELAYIMP",
+    "other-lib-cap-RELEASE_SDK_KERNEL32",
+    "general-bound-33554432",
+    "general-bound-8388608",
+    "caller-max-no-general-expansion",
+    "nonpositive-request-cap",
+    "cache-single-unique-owner-hash-reuse",
+    "cached-smaller-cap",
+    "cached-special-to-general",
+    "cached-expected-mismatch",
+    "cached-current-length-rechecked",
+    "cached-general-to-special-no-promotion",
+    "cached-second-smaller-cap",
+    "cached-lower-cap-not-reexpanded",
+    "general-cached-length-drift"
+  ],
+  "expected_case_count": 27,
+  "invocation_candidate": {
+    "authorization": "NOT_ACTIVATED",
+    "cwd": "C:/Dev/qa-visual-automation",
+    "executable": "C:/Users/dldnj/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/powershell/pwsh.exe",
+    "arguments_before_plan_sha": [
+      "-NoProfile",
+      "-NonInteractive",
+      "-File",
+      "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/run-size-policy-pure-cases.ps1",
+      "-PlanSha256"
+    ],
+    "final_plan_sha": "FINAL_SERIALIZED_PLAN_SHA256_REPORTED_IN_PM_HANDOFF_NOT_SELF_PINNED",
+    "exec_yield_time_ms": 1000,
+    "if_running": "Preserve actualprocesssession_id;observe same session up to30-60s intervals;do not confuse functions.cell_id;await all promises;no automatic cancel/kill/close"
+  },
+  "output": {
+    "path": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/size-policy-pure-cases-result-1.json",
+    "mode": "Reserve CreateNew stream after all input pins/before cases;write finalJSON once to same stream;existing evenempty means consumed/UNKNOWN,no retry/overwrite/delete",
+    "maximum_bytes": 16384,
+    "failure": "After reservation,write bounded failure JSON when possible;interruption may leave empty/partial file and remainsUNKNOWN;prepin/location/result-exists failures may have outerstderr only",
+    "temporary_files": 0,
+    "new_directory": 0
+  },
+  "boundary": {
+    "definition_loading": "Only unique whitelisted FunctionDefinitionAst.Extent.Text is evaluated,never full source/case script or guard removal. Original accepted three files remain immutable.",
+    "source_inner_read": "Frozen case definition rereads ONLY constant pinned workspace source path and checks source SHA before its fixed five AST definitions.",
+    "target_file_open": "Hold-File's only target File.Open follows Get-Item;both case scopes define fail-fast Get-Item stubs. Cached inputs are synthetic metadata and are already registered;unexpected fresh path fails before actual File.Open.",
+    "target_digest": "Digest is not loaded;fresh open/hash/registration not admitted or qualified",
+    "safe_path": "Case Safe-Path only IO.Path.GetFullPath strings;not filesystem/reparse qualification",
+    "registry_process_compiler": "No registry/Process.Start/compiler/main/build functions are loaded or called. No full runner entry is invoked;cannot constitute nativecompile attempt3 within these fixed definitions.",
+    "workspace_io": "Only exact five names:manifest+four pinned inputs;read-share locked streams;known workspace ancestor no-reparse checks;case source reread same pinned path;one CreateNew result. This is not an OS sandbox or atomic directory namespace seal.",
+    "large_allocations": "Synthetic Length numbers only,no43MB fixture allocation or targetSDK library read",
+    "denied_routes": "No alternate runtime,hostGetItem lookup,SDK/VS discovery,install,delete,security or remote changes"
+  },
+  "termination": {
+    "work_observation_ms": 60000,
+    "soft_only": true,
+    "no_children_or_async_pumps": true,
+    "no_hardkill_or_timeout_authority": true,
+    "normal": "case list exactly matches all27 expected names;bounded result persisted;entry exits0;actual outer caller completion/exit0 must also be observed",
+    "failure": "Assertion/unexpected IO stub/shape/names/budget/pin failure -> exit1,retain output,no auto retry",
+    "unexpected_running": "Keep existing caller session;report pending state;do not infer exit,replace invocation or start compiler"
+  },
+  "evidence_required": [
+    "pre-run fixed plan+four pins and output absence",
+    "real caller/session completion and exit",
+    "raw outerstdout/stderr tool observation",
+    "bounded resultJSON exact27names or failure reason",
+    "post four input pins and unchanged accepted guards;no separate behavioral claim for freshopen/hash/stability/native"
+  ],
+  "not_run": [
+    "this entry and case function",
+    "all target functions/purecase behaviors",
+    "new general cached length-drift behavior",
+    "fresh open/hash/initialregistration/stability",
+    "host/nativecompile/preflight/image execution"
+  ],
+  "static_validation": {
+    "purpose": "FINAL_PURE_ENTRY_SOURCE_PREPARATION_ONLY",
+    "exact_command": "$qaOwn='C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01'; $qaEntry=Join-Path $qaOwn 'run-size-policy-pure-cases.ps1';$qaTokens=$null;$qaErrors=$null;$qaAst=[Management.Automation.Language.Parser]::ParseFile($qaEntry,[ref]$qaTokens,[ref]$qaErrors);$qaPlanPath=Join-Path $qaOwn 'size-policy-pure-cases-plan.json';$qaPlan=Get-Content -LiteralPath $qaPlanPath -Raw|ConvertFrom-Json;$qaBad=@(foreach($qaPin in $qaPlan.pins){$qaPath=Join-Path $qaOwn $qaPin.name;if((Get-Item -LiteralPath $qaPath).Length -ne $qaPin.length -or (Get-FileHash -LiteralPath $qaPath).Hash.ToLowerInvariant() -cne $qaPin.sha256){$qaPin.name}});$qaSource=[IO.File]::ReadAllText((Join-Path $qaOwn 'minimal-abi-size-policy-source.ps1'));$qaCases=[IO.File]::ReadAllText((Join-Path $qaOwn 'minimal-abi-size-policy-cases.ps1'));$qaGuards=$qaSource.StartsWith(\"throw 'SOURCE_ONLY_SIZE_POLICY_PREPARATION_CYCLE_2_OF_2_EXHAUSTED_NO_EXECUTION'\") -and $qaCases.StartsWith(\"throw 'PREPARED_CASE_SOURCE_ONLY_NOT_AUTHORIZED_FOR_EXECUTION'\");$qaResultExists=Test-Path -LiteralPath (Join-Path $qaOwn 'size-policy-pure-cases-result-1.json');[ordered]@{purpose='PURE_CASE_ENTRY_PREPARATION_STATIC_ONLY';command_invocations=2;parse_errors=$qaErrors.Count;errors=@($qaErrors|ForEach-Object{$_.Message});pins_checked=$qaPlan.pins.Count;pin_mismatches=$qaBad;accepted_original_guards_unchanged=$qaGuards;case_name_count=$qaPlan.expected_case_names.Count;expected_case_count=$qaPlan.expected_case_count;allowed_target_definitions=$qaPlan.allowed_source_definitions;result_exists=$qaResultExists;project_functions_cases_or_entry_executed=$false}|ConvertTo-Json -Depth 4 -Compress;if($qaErrors.Count -or $qaBad.Count -or -not $qaGuards -or $qaResultExists -or $qaPlan.expected_case_names.Count -ne 27 -or $qaPlan.pins.Count -ne 4){exit 1}",
+    "tool_chunk": "05cf9e",
+    "caller_exit": 0,
+    "source_revision_invocation": 2,
+    "total_static_invocations": 2,
+    "meaningful_delta": "Pre-case CreateNew output reservation;no case/target execution",
+    "observed": {
+      "purpose": "PURE_CASE_ENTRY_PREPARATION_STATIC_ONLY",
+      "command_invocations": 2,
+      "parse_errors": 0,
+      "errors": [],
+      "pins_checked": 4,
+      "pin_mismatches": [],
+      "accepted_original_guards_unchanged": true,
+      "case_name_count": 27,
+      "expected_case_count": 27,
+      "allowed_target_definitions": [
+        "Local-ToolRoot",
+        "Release-LibraryRoles",
+        "Resolve-FileSizePolicy",
+        "Assert-HeldFilePolicy",
+        "Hold-File"
+      ],
+      "result_exists": false,
+      "project_functions_cases_or_entry_executed": false
+    },
+    "prior_static": "8b7e01 exit0 on pre-reservation source;retained in prior_static_validation",
+    "scope": "ParseFile/staticpin/guard/count/output-existence only;no behavior PASS"
+  },
+  "support": "Read-only sol/low case-label count support21+N;source6roles impliesN5 and26existing+1new. actualunverified;closed;not08 finalreview",
+  "prior_static_validation": {
+    "purpose": "ENTRY_PREPARATION_ONLY_NO_BEHAVIOR_EXECUTION",
+    "exact_command": "$qaOwn='C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01'; $qaEntry=Join-Path $qaOwn 'run-size-policy-pure-cases.ps1';$qaTokens=$null;$qaErrors=$null;$qaAst=[Management.Automation.Language.Parser]::ParseFile($qaEntry,[ref]$qaTokens,[ref]$qaErrors);$qaPlanPath=Join-Path $qaOwn 'size-policy-pure-cases-plan.json';$qaPlan=Get-Content -LiteralPath $qaPlanPath -Raw|ConvertFrom-Json;$qaBad=@(foreach($qaPin in $qaPlan.pins){$qaPath=Join-Path $qaOwn $qaPin.name;if((Get-Item -LiteralPath $qaPath).Length -ne $qaPin.length -or (Get-FileHash -LiteralPath $qaPath).Hash.ToLowerInvariant() -cne $qaPin.sha256){$qaPin.name}});$qaSource=[IO.File]::ReadAllText((Join-Path $qaOwn 'minimal-abi-size-policy-source.ps1'));$qaCases=[IO.File]::ReadAllText((Join-Path $qaOwn 'minimal-abi-size-policy-cases.ps1'));$qaGuards=$qaSource.StartsWith(\"throw 'SOURCE_ONLY_SIZE_POLICY_PREPARATION_CYCLE_2_OF_2_EXHAUSTED_NO_EXECUTION'\") -and $qaCases.StartsWith(\"throw 'PREPARED_CASE_SOURCE_ONLY_NOT_AUTHORIZED_FOR_EXECUTION'\");$qaResultExists=Test-Path -LiteralPath (Join-Path $qaOwn 'size-policy-pure-cases-result-1.json');[ordered]@{purpose='PURE_CASE_ENTRY_PREPARATION_STATIC_ONLY';command_invocations=1;parse_errors=$qaErrors.Count;errors=@($qaErrors|ForEach-Object{$_.Message});pins_checked=$qaPlan.pins.Count;pin_mismatches=$qaBad;accepted_original_guards_unchanged=$qaGuards;case_name_count=$qaPlan.expected_case_names.Count;expected_case_count=$qaPlan.expected_case_count;allowed_target_definitions=$qaPlan.allowed_source_definitions;result_exists=$qaResultExists;project_functions_cases_or_entry_executed=$false}|ConvertTo-Json -Depth 4 -Compress;if($qaErrors.Count -or $qaBad.Count -or -not $qaGuards -or $qaResultExists -or $qaPlan.expected_case_names.Count -ne 27 -or $qaPlan.pins.Count -ne 4){exit 1}",
+    "command_invocations": 1,
+    "tool_chunk": "8b7e01",
+    "caller_exit": 0,
+    "observed": {
+      "purpose": "PURE_CASE_ENTRY_PREPARATION_STATIC_ONLY",
+      "command_invocations": 1,
+      "parse_errors": 0,
+      "errors": [],
+      "pins_checked": 4,
+      "pin_mismatches": [],
+      "accepted_original_guards_unchanged": true,
+      "case_name_count": 27,
+      "expected_case_count": 27,
+      "allowed_target_definitions": [
+        "Local-ToolRoot",
+        "Release-LibraryRoles",
+        "Resolve-FileSizePolicy",
+        "Assert-HeldFilePolicy",
+        "Hold-File"
+      ],
+      "result_exists": false,
+      "project_functions_cases_or_entry_executed": false
+    },
+    "scope": "ParseFile/staticpin/guard/count/output-existence only. Original accepted three files unchanged;no new helper/case/entry has been invoked."
+  }
+}

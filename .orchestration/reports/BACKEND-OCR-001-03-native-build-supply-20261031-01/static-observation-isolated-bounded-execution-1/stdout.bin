@@ -1,0 +1,1 @@
+{"status": "BOUNDED_STATIC_OBSERVATIONS_ONLY", "members": 1329, "headers": 214, "actual_selected_bytes_read": 8613030, "dll_same_bytes": true, "import_library": {"member": "tools/libs/python312.lib", "path": "build/lib/python312.lib", "length": 380202, "sha256": "f55daa479f2d82a073efbe6315c2164eb6c955cb1cc722ce03705afa8c93544f"}, "qualification": "UNKNOWN"}

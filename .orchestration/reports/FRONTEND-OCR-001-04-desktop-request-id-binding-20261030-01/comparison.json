@@ -1,0 +1,90 @@
+{
+  "protected": [
+    {
+      "path": "AGENTS.md",
+      "identical": true
+    },
+    {
+      "path": "docs/prompts/04_frontend.md",
+      "identical": true
+    },
+    {
+      "path": ".codex/config.toml",
+      "identical": true
+    },
+    {
+      "path": ".orchestration/handoffs/ARCH-OCR-001-02-desktop-request-id-binding-20261030-01.md",
+      "identical": true
+    },
+    {
+      "path": ".orchestration/handoffs/REVIEW-DESKTOP-request-id-binding-supplement-20261030-01.md",
+      "identical": true
+    },
+    {
+      "path": "docs/architecture/desktop-local-contract-r3.md",
+      "identical": true
+    },
+    {
+      "path": "frontend/lib/api.ts",
+      "identical": true
+    },
+    {
+      "path": "frontend/lib/types.ts",
+      "identical": true
+    },
+    {
+      "path": "frontend/lib/pending-ocr-request.ts",
+      "identical": true
+    },
+    {
+      "path": "frontend/components/screenshots.tsx",
+      "identical": true
+    },
+    {
+      "path": "frontend/package.json",
+      "identical": true
+    },
+    {
+      "path": "frontend/package-lock.json",
+      "identical": true
+    },
+    {
+      "path": "frontend/vitest.config.mts",
+      "identical": true
+    },
+    {
+      "path": "frontend/tsconfig.json",
+      "identical": true
+    },
+    {
+      "path": "frontend/tests/setup.ts",
+      "identical": true
+    },
+    {
+      "path": "frontend/scripts/trace-vitest-net-use.cjs",
+      "identical": true
+    }
+  ],
+  "executedSources": [
+    {
+      "path": "frontend/lib/desktop-ipc-preflight.ts",
+      "identical": true
+    },
+    {
+      "path": "frontend/lib/desktop-control-error.ts",
+      "identical": true
+    },
+    {
+      "path": "frontend/tests/desktop-ipc-preflight.test.ts",
+      "identical": true
+    },
+    {
+      "path": "frontend/tests/desktop-control-error.test.ts",
+      "identical": true
+    },
+    {
+      "path": "frontend/tests/desktop-request-id-binding.test.ts",
+      "identical": true
+    }
+  ]
+}

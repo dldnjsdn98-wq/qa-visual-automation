@@ -1,0 +1,7 @@
+{
+  "chunk_id": "f1fed6",
+  "wall_time_seconds": 0.2251308,
+  "exit_code": 0,
+  "original_token_count": 45,
+  "output": "[\r\n  {\r\n    \"file\": \"desktop-ipc-preflight.ts\",\r\n    \"scannerTextIdentical\": true\r\n  },\r\n  {\r\n    \"file\": \"desktop-control-error.ts\",\r\n    \"scannerTextIdentical\": true\r\n  }\r\n]\r\n"
+}

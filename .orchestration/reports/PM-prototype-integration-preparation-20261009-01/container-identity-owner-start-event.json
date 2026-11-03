@@ -1,0 +1,36 @@
+{
+  "checks": [],
+  "operations": [
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "container_identity",
+        "status"
+      ],
+      "value": "IN_PROGRESS_PREPARATION_ONLY"
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "container_identity",
+        "execution"
+      ],
+      "value": {
+        "PM_receipt": "$EVENT_RECEIPT_PIN",
+        "error": null,
+        "turn": "01a12022-7b3b-7211-93b6-780eb80b2949",
+        "status": "inProgress",
+        "completion": "NOT_OBSERVED"
+      }
+    }
+  ],
+  "receipt": {
+    "turn": "01a12022-7b3b-7211-93b6-780eb80b2949",
+    "thread": "01a06f50-21ad-7d41-9c55-676bf7d3d4fd",
+    "status": "OBSERVED_OWNER_IN_PROGRESS",
+    "actual_model": "unverified"
+  },
+  "name": "prototype-container-identity-owner-start"
+}

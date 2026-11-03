@@ -1,0 +1,159 @@
+{
+  "schema_version": 1,
+  "kind": "CHANGED_FIXTURE_CORRECTION_ONE_REMAINING_EXECUTION",
+  "task": "BACKEND-OCR-001",
+  "owner": "03",
+  "requested_model": "gpt-6.1-sol/high",
+  "actual_model": "unverified",
+  "created_at": "2026-10-31T13:46:42.9610373+09:00",
+  "execution_authorized": false,
+  "original_manifest_sha256": "f9b894276da1e50eef6e0c6e0dd708344dfc1b1a61aafb7051373cdb9a5b856d",
+  "original_test_sha256": "179a13daae1d6836f54c9289ea77024d96a5781670467b6a0300b371a08b339d",
+  "corrected_test": {
+    "path": "tests/backend/test_desktop_bootstrap_entry.py",
+    "length": 46030,
+    "sha256": "572f5b6ec5c36db88fe01f57bc473a437f98345a72dbc6101500feeb6216473b"
+  },
+  "artifacts": [
+    {
+      "path": "tests/backend/test_desktop_bootstrap_entry.py",
+      "length": 46030,
+      "sha256": "572f5b6ec5c36db88fe01f57bc473a437f98345a72dbc6101500feeb6216473b"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01/socket-guard-before.py",
+      "length": 44875,
+      "sha256": "179a13daae1d6836f54c9289ea77024d96a5781670467b6a0300b371a08b339d"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01/run-socket-guard-correction.ps1",
+      "length": 8215,
+      "sha256": "495bed482532da132845387a03f91999ace6fd6f7473380b417feb49a1ab83c4"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01/socket-guard-correction-handoff.md",
+      "length": 4161,
+      "sha256": "0ec57bc03d75a322109b6d98c669d295d84b51ee4fff2d2f850faa20c1497802"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01/execution-manifest.json",
+      "length": 5634,
+      "sha256": "f9b894276da1e50eef6e0c6e0dd708344dfc1b1a61aafb7051373cdb9a5b856d"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01/run-fixed-crypto-test.ps1",
+      "length": 22049,
+      "sha256": "d53806d0fe8c6c1c53ebd1d360e991623c36e73320c2ce82b93d15c77a3f1740"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01/initial-result.json",
+      "length": 12774,
+      "sha256": "5184e45ad54d1a20ea53c61dcfa19296588b854de46d833905a0b4c802e1668f"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01/run-evidence/activation-first-terminal.json",
+      "length": 562,
+      "sha256": "05bec9208281b594358facda5ece411a1e6c80796bf088dfbbc78660dfa223bd"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01/run-evidence/target-snapshot.json",
+      "length": 52678,
+      "sha256": "4869b2a558a1c7f2990e679a20e86562d00144714c44046dc81498667eae0b3d"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01/wheel-metadata-audit.json",
+      "length": 6569,
+      "sha256": "b6fd2ab622077db05bc19a4d6cedd729896db218c60897d63ed9472189cab22e"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01/run-evidence/interpreter-1/terminal.json",
+      "length": 892,
+      "sha256": "b0eb3f0c7d5a4bf32195847617cae69f3c04a6fb9a3800f6036d7473bef9b51e"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01/run-evidence/download-1/terminal.json",
+      "length": 884,
+      "sha256": "73468b91cb90f26c64d82327876b46b540fcc765cddb39b7c12d263c8a50963b"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01/run-evidence/wheel-audit-1/terminal.json",
+      "length": 978,
+      "sha256": "1a90e42e09183c40379ba7de0710b9ee1053361bdd11ee1d72005e189ba16068"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01/run-evidence/offline-install-1/terminal.json",
+      "length": 992,
+      "sha256": "ed1921fbe6ca237be50aef27a28499364997a76a602ceff592c700ded194d8e4"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01/run-evidence/overlay-metadata-1/terminal.json",
+      "length": 993,
+      "sha256": "2f54edaab6d89f8c3144659b760d8e586ccdac36bfcb585f7133a19b3e3c4167"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01/run-evidence/pytest-1/terminal.json",
+      "length": 965,
+      "sha256": "78353b43c68bed3e4bc0416f271bccbb40b1aa31adf628da999217e6b7c3009c"
+    }
+  ],
+  "target_snapshot_sha256": "4869b2a558a1c7f2990e679a20e86562d00144714c44046dc81498667eae0b3d",
+  "audit_sha256": "b6fd2ab622077db05bc19a4d6cedd729896db218c60897d63ed9472189cab22e",
+  "source_delta": "Only socket guard and in-test regression assertions; exact test/decorator/parameterization declarations unchanged. Existing source-binding file remains old immutable evidence; correction runner explicitly substitutes one test pin in memory under this new binding.",
+  "capture_reuse": "Only13 immutable top-level function declarations are imported from pinned reviewed old runner; old initializer/main/Initial/SecondPytest never run. No full wrapper redesign.",
+  "exact_executable": "C:/Users/dldnj/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/powershell/pwsh.exe",
+  "exact_script": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01/run-socket-guard-correction.ps1",
+  "required_arguments": [
+    "-NoLogo",
+    "-NoProfile",
+    "-NonInteractive",
+    "-File",
+    "<exact_script>",
+    "-BindingSha256",
+    "<submitted correction binding hash>",
+    "-ActivationId",
+    "<new PM correction activation>",
+    "-ReviewEvidencePath",
+    "<actual08 failure+delta review absolute handoff>",
+    "-ReviewSha256",
+    "<exact review hash>",
+    "-CallerCorrelationTag",
+    "<new caller tag>"
+  ],
+  "cwd": "C:/Dev/qa-visual-automation",
+  "exact_pytest_argv": [
+    "-B",
+    "-m",
+    "pytest",
+    "-q",
+    "-p",
+    "no:cacheprovider",
+    "--noconftest",
+    "tests/backend/test_desktop_bootstrap_entry.py",
+    "--tb=short"
+  ],
+  "environment": "Exact child-only environment from reviewed Invoke-FixedStage Overlay=true; same crypto-target, no global mutations",
+  "budget": {
+    "original_failed_executions": 1,
+    "corrected_executions_allowed_after_review_activation": 1,
+    "maximum_total_for_this_issue": 2,
+    "expected_test_count": 67,
+    "old_same_source_SecondPytest_authorized": false,
+    "retries": 0,
+    "reset": false
+  },
+  "static_checks": {
+    "command": "1378eb exit0",
+    "powershell_parse_errors": 0,
+    "test_declarations_parameterization_unchanged": true,
+    "target_file_paths_sizes_hashes_matched": 297,
+    "old_manifest_artifacts_matched": 10,
+    "Python_execution": 0,
+    "additional_pytest_execution": 0,
+    "new_runner_execution": 0
+  },
+  "actual_current_state": "Only original pytest1 executed; no corrected process/session started, no unconfirmed owned runtime. New code NOT_RUN until08 review and exact PM activation.",
+  "preserved": "All original manifests/runner/results/target/history remain byte-identical; original test bytes preserved in socket-guard-before.py. No source verifier change, install/download/native/build/DB/ACL/delete.",
+  "stop": "Any pin/target/RECORD/history/guard failure/nonzero/unknown STOP. Fresh correction-evidence consumed once. No retry, third execution, cleanup or silent pin replacement.",
+  "next": "08 one minimal review: actual failure + guard correction + this separate fixed execution path; then PM precise correction activation.",
+  "self_hash": "Externally supplied BindingSha256; exclude this file to avoid circular hash"
+}

@@ -1,0 +1,157 @@
+{
+  "schema_version": 1,
+  "task": "BACKEND-OCR-001",
+  "status": "STAGE1_ACTUAL_DECLARATIONS_GENERATED_AND_OBSERVED_AWAIT_INDEPENDENT08_REVIEW",
+  "requested_model": "gpt-6.1-sol/high",
+  "actual_model": "unverified",
+  "actual_command": "& 'C:/Dev/qa-visual-automation/.venv/Scripts/python.exe' -I -S -B 'C:/Dev/qa-visual-automation/desktop/bootstrap/build_bootstrap.py' --prepare-compile-only-declarations",
+  "cwd": "C:/Dev/qa-visual-automation",
+  "packet": {
+    "path": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/next-actions.json",
+    "length": 19597,
+    "sha256": "00dc63268c87c27cddf19ed3089ca047697afb88a1d279f821cfdcfa4c62b4a9",
+    "unchanged": true
+  },
+  "actual_caller": {
+    "tool_chunk": "f7e839",
+    "exit_code": 0,
+    "wall_time_seconds": 0.6047612,
+    "completed_inline": true,
+    "process_session_id": null,
+    "pending_tool_promise": false,
+    "wrapper_pid": 2028,
+    "wrapper_start_utc": "2026-11-01T11:30:21.0315788Z"
+  },
+  "child": {
+    "pid": 45104,
+    "start_utc": "2026-11-01T11:30:21.4688461Z",
+    "retained_handle": "898",
+    "exit_code": 0,
+    "owned_exit": true,
+    "copy_flush_dispose_completed": true,
+    "termination_requests": 0,
+    "unknown_entered": false,
+    "descendant_quiescence": "NOT_GLOBALLY_OBSERVED"
+  },
+  "environment": {
+    "child_only": true,
+    "unset": [
+      "PYTHONHOME",
+      "PYTHONPATH",
+      "PYTHONSTARTUP",
+      "PYTHONOPTIMIZE",
+      "PYTHONINSPECT"
+    ],
+    "set": {
+      "PYTHONDONTWRITEBYTECODE": "1"
+    },
+    "parent_environment_mutations": 0,
+    "inherited_secret_values_logged": false
+  },
+  "outputs": [
+    {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/declarations-1/qa_b_compile_contract.hpp",
+      "length": 1536,
+      "sha256": "42936a5df811267fe07c9c0d7bfb84cc926d81e961cac50ab81212c135d586f0"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/declarations-1/diagnostic-receipt.json",
+      "length": 589,
+      "sha256": "9dea29dcf8866c625862a3e25c625b54c1a6c158522643bcffb049041a8bfcd7"
+    }
+  ],
+  "observed_content": {
+    "new_exclusive_fixed_directory": true,
+    "exact_allowlist_files": 2,
+    "regular_nonreparse": true,
+    "header_extern_symbols": 25,
+    "shared_struct_layouts": 3,
+    "synthetic_extent1_range_arrays": 5,
+    "pointer_constness": "extern const char* const host_publishers[1] and dll_directories[1]",
+    "header_macro_guard": "!defined(QA_B_COMPILE_ONLY) || QA_B_COMPILE_ONLY != 1",
+    "header_noncomment_lines_exact_allowlist": true,
+    "variable_definitions_or_initializers": 0,
+    "trust_or_permission_values": 0,
+    "receipt_keys": 8,
+    "receipt_canonical": true,
+    "receipt_schema_version": 1,
+    "receipt_scope": "SYNTHETIC_DECLARATIONS_ONLY",
+    "receipt_definitions": 0,
+    "receipt_production_inputs": false,
+    "receipt_qualification": "NOT_ESTABLISHED",
+    "receipt_header_and_both_source_pins_match": true
+  },
+  "source_pins": [
+    {
+      "path": "desktop/bootstrap/b_host_win.cc",
+      "length": 120056,
+      "sha256": "0035562eeb8b1525109f87cce348603eb12ad1c092d838775304aa088447e86b"
+    },
+    {
+      "path": "desktop/bootstrap/build_bootstrap.py",
+      "length": 71453,
+      "sha256": "5c41dc4ab84929e94ac6e72370959df7ac2277bdb30cf703e8c828fad950a870"
+    }
+  ],
+  "post_check": {
+    "listed_pins": 11,
+    "mismatches": [],
+    "packet_unchanged": true,
+    "source_edits": 0
+  },
+  "capture_directory": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/generation-execution-1",
+  "capture_artifacts": [
+    {
+      "name": "generation-stdout.bin",
+      "length": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "generation-stderr.bin",
+      "length": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "generation-terminal.json",
+      "length": 517,
+      "sha256": "93d3fb1b999dc15b34af2fed1fbc5d2bc76f4d39cd650927bfe158ab869612c8"
+    },
+    {
+      "name": "post-check.json",
+      "length": 93,
+      "sha256": "81cdaed1015314d407d45d73e5610426fe4677ede5d79a5186cbb53e21b3c030"
+    },
+    {
+      "name": "result.json",
+      "length": 345,
+      "sha256": "5f0a261230755c70e573cf4af8a19ba5b43aafbfc033f27244f5d73023c364b8"
+    }
+  ],
+  "output_observation": {
+    "initial_tool": "b395b8 exit1 AFTER header allowlist/count/regular/size/canonicalreceipt checks;RECEIPT_KEYS came from observer expression error,not generated data",
+    "cause": "$receipt.PSObject.Properties.Count enumerated eight 1 values;correct scalar count is @($receipt.PSObject.Properties).Count",
+    "diagnostic_tool": "2b4fc0 exit0 showed exact8expected keys and prior expression eight1s",
+    "corrected_observation_tool": "dcf315 exit0 checked remaining receipt schema/header+source bindings and actualhashes",
+    "emitter_invocations": 1,
+    "emitter_reruns": 0,
+    "observer_only_correction": true,
+    "outputs_not_modified": true,
+    "observed_output_content_read_bytes": 5428,
+    "read_accounting": "Header2*1536 +receipt4*589=5428 <=196608 plannedaggregateoutputreadupper;observation correction addedreceiptreads,no newproduction/native effects"
+  },
+  "limits": [
+    "Actual declaration-generation only,not a C++/COFF/link/sentinel enforcement test",
+    "Fixed writer lstat/path checks do not qualify atomic Windows namespace lifetime",
+    "Ordinary runtime/OS loader activity not a qualified complete interpreter closure",
+    "No diagnostic data promoted to production;production UNCONFIGURED/providerUNKNOWN/namespaceHOLD"
+  ],
+  "stage2": "NOT_AUTHORIZED;packet unknowngenerated fields left unchanged,actualpins provided here only for08 review and later exactbinding",
+  "grant": "Stage1 exactone consumed;no retry. Nativeoriginal2of2+extra1 exhausted unchanged;historicalUNKNOWN preserved.",
+  "not_run": [
+    "tests rerun",
+    "compiler/link/rc/SDK/host/library queries",
+    "OBJ/EXE/DLL/addon execution or generation",
+    "install/key/account/DB/ACL/delete/push/deploy"
+  ],
+  "next_owner": "08 independent actual stage1 result review;PM then may separately authorize stage2 packet finalization,not compilation by this report"
+}

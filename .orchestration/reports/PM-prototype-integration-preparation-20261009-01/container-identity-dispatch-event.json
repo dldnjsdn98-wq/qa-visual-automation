@@ -1,0 +1,82 @@
+{
+  "name": "prototype-container-identity-preparation-dispatch",
+  "operations": [
+    {
+      "value": {
+        "actual_model": "unverified",
+        "revision": "prototype-container-identity-20261009-01",
+        "review": {
+          "requested_reasoning_effort": "medium",
+          "actual_model": "unverified",
+          "owner": "08",
+          "requested_model": "gpt-6.1-sol",
+          "status": "WAITING_OWNER_SUBMISSION",
+          "task": "REVIEW-OCR-001"
+        },
+        "PM_receipt": "$EVENT_RECEIPT_PIN",
+        "task": "BACKEND-OCR-001",
+        "completion": "PENDING",
+        "delivery": "SEND_SUCCEEDED",
+        "handoff": {
+          "sha256": "979b23f462373ef7774a3b16b3cfd10e35741e60b464134aa67f85890504ed33",
+          "bytes": 3910,
+          "path": ".orchestration/handoffs/PM-prototype-container-identity-preparation-20261009-01.md"
+        },
+        "target_query_attempts": 0,
+        "difficulty": "medium",
+        "requested_model": "gpt-6.1-sol",
+        "owner": "03",
+        "requested_reasoning_effort": "medium",
+        "source_text": "넹",
+        "difficulty_reason": "Narrow readonly metadata with local target and secret-output boundaries",
+        "authority": "PREPARATION_ONLY",
+        "execution": "NOT_YET_OBSERVED",
+        "status": "READY_PREPARATION_DISPATCHED",
+        "target_query_authorized": false,
+        "source_message": "01a12021-1250-7f42-a91e-ba1c5d35a8b1"
+      },
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "container_identity"
+      ]
+    },
+    {
+      "value": "CONTAINER_IDENTITY_PREPARATION_CHOSEN_NO_LIVE_QUERY",
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "next_user_choice",
+        "status"
+      ]
+    },
+    {
+      "value": "03 preparing exact narrow readonly named-container metadata packet;08 waits for owner submission. User chose preparation only; no Docker/DB query activation. Existing completed evidence preserved.",
+      "keys": [
+        "prototype_first_cut_20261009",
+        "next"
+      ]
+    },
+    {
+      "value": "PROTOTYPE_CONTAINER_IDENTITY_PACKET_PREPARATION",
+      "keys": [
+        "project_state_updates",
+        "current_milestone"
+      ]
+    }
+  ],
+  "receipt": {
+    "source_message": "01a12021-1250-7f42-a91e-ba1c5d35a8b1",
+    "live_query_authorized": false,
+    "status": "PASS_DIRECT_PREPARATION_CHOICE_AND_DISPATCH",
+    "execution": "NOT_YET_OBSERVED",
+    "delivery": "SEND_SUCCEEDED"
+  },
+  "checks": [
+    {
+      "sha256": "979b23f462373ef7774a3b16b3cfd10e35741e60b464134aa67f85890504ed33",
+      "bytes": 3910,
+      "path": ".orchestration/handoffs/PM-prototype-container-identity-preparation-20261009-01.md"
+    }
+  ]
+}

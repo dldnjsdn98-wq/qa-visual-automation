@@ -1,0 +1,619 @@
+"""Pure intake boundary only: never prepare/build/sign/load a product image."""
+from __future__ import annotations
+
+import copy
+import ctypes
+import hashlib
+import importlib.util
+import io
+import os
+from pathlib import Path
+import socket
+import subprocess
+import struct
+import sys
+import zipfile
+
+import pytest
+
+
+ROOT = Path(__file__).resolve().parents[2]
+SOURCE = ROOT / "desktop/bootstrap/build_bootstrap.py"
+FIXED_LOCK = ROOT / ".orchestration/reports/BACKEND-OCR-001-03-native-imports-20261031-01/candidate-verification-lock.json"
+
+
+@pytest.fixture
+def builder(monkeypatch):
+    active = True
+
+    def forbidden(*args, **kwargs):
+        raise AssertionError("BUILDER_TEST_REAL_EFFECT")
+
+    def deny_socket(event, args):
+        if active and event.startswith("socket."):
+            forbidden()
+
+    sys.addaudithook(deny_socket)
+    for owner, names in ((subprocess, ("Popen", "run")), (os, ("system",)),
+                         (ctypes, ("WinDLL", "CDLL"))):
+        for name in names:
+            monkeypatch.setattr(owner, name, forbidden, raising=False)
+    monkeypatch.setattr(socket.socket, "__new__", staticmethod(forbidden))
+    try:
+        spec = importlib.util.spec_from_file_location("_qa_builder_binding_test", SOURCE)
+        module = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(module)
+        for name in ("prepare", "pin_host", "output_file", "collect", "native_build_inputs", "authenticode"):
+            monkeypatch.setattr(module, name, forbidden)
+        yield module
+    finally:
+        active = False
+
+
+def test_actual_fixed_derivative_loads_current_builder_pin_and_preserves_history(builder):
+    historical = builder.HISTORICAL_LOCK.read_bytes()
+    lock, raw = builder.load_build_lock()
+    assert builder.LOCK == FIXED_LOCK and builder.LOCK != builder.HISTORICAL_LOCK
+    assert raw == builder.canonical(lock) + b"\n"
+    pin = next(p for p in lock["native_build"]["source_files"] if p["path"] == "desktop/bootstrap/build_bootstrap.py")
+    assert builder.pinned_bytes(SOURCE, pin) == SOURCE.read_bytes()
+    assert hashlib.sha256(historical).hexdigest() == "73021aaa1dbed8a68ea1c4836965bb7abcdfd3236e666e72bf77fff8e42f4e4d"
+    assert builder.HISTORICAL_LOCK.read_bytes() == historical
+    assert lock["preparation_binding"]["derivative_basis_sha256"] == builder.DERIVATIVE_BASIS_SHA256
+
+
+@pytest.mark.parametrize("key", ["QA_BOOTSTRAP_LOCK", "VERIFICATION_LOCK"])
+def test_environment_cannot_select_a_lock(builder, monkeypatch, key):
+    monkeypatch.setenv(key, str(builder.HISTORICAL_LOCK))
+    _, raw = builder.load_build_lock()
+    assert raw == FIXED_LOCK.read_bytes()
+
+
+@pytest.mark.parametrize("option", ["--lock", "--verification-lock"])
+def test_cli_lock_override_is_rejected_before_any_action(builder, monkeypatch, option):
+    monkeypatch.setattr(sys, "argv", [str(SOURCE), "--prepare", option, str(builder.HISTORICAL_LOCK)])
+    with pytest.raises(SystemExit) as error:
+        builder.main()
+    assert error.value.code == 2
+
+
+@pytest.mark.parametrize("field", ["closure", "source", "selector", "qualification"])
+def test_candidate_tampering_cannot_promote_or_rebind_inputs(builder, monkeypatch, field):
+    lock, _ = builder.load_build_lock()
+    altered = copy.deepcopy(lock)
+    if field == "closure":
+        altered["closure_review_status"] = "PINNED_REVIEWED"
+    elif field == "source":
+        altered["native_build"]["source_files"][1]["sha256"] = "0" * 64
+    elif field == "selector":
+        altered["fresh_provision"]["seed_target"] = "unreviewed/seed.json"
+    else:
+        altered["namespace_durability_qualification"] = {"qualification_status": "REVIEWED_QUALIFIED"}
+    original = builder.read_local
+    monkeypatch.setattr(builder, "read_local", lambda path, limit=builder.MAX_FILE:
+                        builder.canonical(altered) + b"\n" if path == builder.LOCK else original(path, limit))
+    with pytest.raises(builder.BuildBlocked, match="^DERIVATIVE_LOCK_BINDING$"):
+        builder.load_build_lock()
+
+
+@pytest.mark.parametrize("target,reason", [("basis", "DERIVATIVE_BASIS_PIN"),
+                                         ("builder", "DERIVATIVE_LOCK_BINDING"),
+                                         ("candidate", "DERIVATIVE_LOCK_BINDING")])
+def test_changed_basis_builder_or_noncanonical_candidate_is_rejected(builder, monkeypatch, target, reason):
+    selected = {"basis": builder.DERIVATIVE_BASIS, "builder": SOURCE, "candidate": builder.LOCK}[target]
+    original = builder.read_local
+    monkeypatch.setattr(builder, "read_local", lambda path, limit=builder.MAX_FILE:
+                        original(path, limit) + b" " if path == selected else original(path, limit))
+    with pytest.raises(builder.BuildBlocked, match="^" + reason + "$"):
+        builder.load_build_lock()
+
+
+def test_missing_derivative_never_falls_back_to_historical_lock(builder, monkeypatch):
+    original = builder.read_local
+    observed = []
+
+    def read(path, limit=builder.MAX_FILE):
+        observed.append(path)
+        if path == builder.LOCK:
+            raise builder.BuildBlocked("INPUT_FILE_MISSING")
+        return original(path, limit)
+
+    monkeypatch.setattr(builder, "read_local", read)
+    with pytest.raises(builder.BuildBlocked, match="^INPUT_FILE_MISSING$"):
+        builder.load_build_lock()
+    assert builder.HISTORICAL_LOCK not in observed
+
+
+@pytest.mark.parametrize("stage,reason", [("closure", "CLOSURE_UNREVIEWED"),
+                                        ("toolchain", "NATIVE_TOOLCHAIN_UNRESOLVED"),
+                                        ("headers", "NATIVE_BUILD_INPUT_UNRESOLVED")])
+def test_unknown_inputs_still_block_before_supply_or_output(builder, monkeypatch, stage, reason):
+    lock, _ = builder.load_build_lock()
+    assert lock["runtime_files"] is None and lock["namespace_durability_qualification"] is None
+    if stage != "closure":
+        lock["closure_review_status"] = "PINNED_REVIEWED"  # Validation-only negative fixture.
+    if stage == "headers":
+        lock["native_build"]["review_status"] = "PINNED_REVIEWED"
+    monkeypatch.setattr(builder, "pinned_bytes", lambda *args: pytest.fail("UNEXPECTED_SUPPLY_READ"))
+    with pytest.raises(builder.BuildBlocked, match="^" + reason + "$"):
+        builder.explicit_lock(lock)
+
+
+def test_unconfigured_real_policy_is_not_promoted_by_binding(builder):
+    lock, _ = builder.load_build_lock()
+    policy, _ = builder.read_json(builder.POLICY)
+    with pytest.raises(builder.BuildBlocked, match="^TRUST_POLICY_UNCONFIGURED$"):
+        builder.configured_policy(policy, lock)
+
+
+def wheel_payloads(builder, packages):
+    return {p["filename"]: (builder.WHEELHOUSE / p["filename"]).read_bytes() for p in packages}
+
+
+@pytest.mark.parametrize("distribution", ["tuf", "securesystemslib", "cryptography", "cffi",
+                                        "pycparser", "urllib3", "rfc8785"])
+def test_real_pinned_wheel_complete_member_mapping(builder, distribution):
+    lock, _ = builder.load_build_lock()
+    package = next(p for p in lock["packages"] if p["distribution"] == distribution)
+    payloads = wheel_payloads(builder, [package])
+    mapping, = builder.package_members([package], payloads, verify_declared=True)
+    with builder.checked_zip(payloads[package["filename"]]) as archive:
+        assert {p["member"] for group in mapping.values() for p in group} == set(archive.namelist())
+        for row in mapping["archive_members"] + mapping["native_members"]:
+            assert builder.member_bytes(archive, row) == archive.read(row["member"])
+    assert all(p["archive_path"] == p["member"] and not p["member"].endswith(".pyd")
+               for p in mapping["archive_members"])
+    assert any(p["member"].endswith(".dist-info/METADATA") for p in mapping["archive_members"])
+    assert all(p["signature_binding"] is None and p["publisher_sha256"] is None
+               and p["path"] == "runtime/" + p["member"] for p in mapping["native_members"])
+
+
+@pytest.mark.parametrize("alteration", ["pure_missing", "native_missing", "path", "digest", "signature"])
+def test_declared_mapping_missing_tampered_or_promoted_is_rejected(builder, alteration):
+    lock, _ = builder.load_build_lock()
+    package = copy.deepcopy(next(p for p in lock["packages"] if p["distribution"] == "cffi"))
+    if alteration == "pure_missing":
+        package["archive_members"].pop()
+    elif alteration == "native_missing":
+        package["native_members"].clear()
+    elif alteration == "path":
+        package["archive_members"][0]["archive_path"] = "backend/__init__.py"
+    elif alteration == "digest":
+        package["archive_members"][0]["sha256"] = "0" * 64
+    else:
+        package["native_members"][0]["signature_binding"] = "signed-host-resource-manifest"
+    with pytest.raises(builder.BuildBlocked, match="^PACKAGE_MAPPING_BINDING$"):
+        builder.package_members([package], wheel_payloads(builder, [package]), verify_declared=True)
+
+
+def synthetic_wheel(filename, members):
+    stream = io.BytesIO()
+    with zipfile.ZipFile(stream, "w") as archive:
+        for name, data in members:
+            info = zipfile.ZipInfo(name)
+            info.filename = name  # Write raw adversarial names, including Windows backslashes.
+            archive.writestr(info, data)
+    data = stream.getvalue()
+    return {"filename": filename, "sha256": hashlib.sha256(data).hexdigest(), "length": len(data)}, data
+
+
+@pytest.mark.parametrize("name,reason", [("../escape.py", "RELATIVE_PATH"),
+                                        ("/escape.py", "RELATIVE_PATH"),
+                                        ("pkg\\escape.py", "RELATIVE_PATH"),
+                                        ("CON.py", "RELATIVE_PATH"),
+                                        ("startup.pth", "PACKAGE_MEMBER_KIND"),
+                                        ("cached.pyc", "PACKAGE_MEMBER_KIND"),
+                                        ("foreign.so", "PACKAGE_MEMBER_KIND"),
+                                        ("wheel.data/purelib/pkg.py", "WHEEL_RELOCATION_UNRESOLVED")])
+def test_unsafe_zip_paths_or_loader_effects_are_rejected(builder, name, reason):
+    pin, data = synthetic_wheel("unsafe.whl", [(name, b"content")])
+    with pytest.raises(builder.BuildBlocked, match="^" + reason + "$"):
+        builder.package_members([pin], {pin["filename"]: data})
+
+
+@pytest.mark.parametrize("members", [[("pkg.py", b"a"), ("PKG.py", b"b")],
+                                    [("pkg", b"a"), ("pkg/a.py", b"b")],
+                                    [("backend/__init__.py", b"collision")]])
+def test_case_prefix_or_source_collisions_are_rejected(builder, members):
+    pin, data = synthetic_wheel("collision.whl", members)
+    with pytest.raises(builder.BuildBlocked, match="^PACKAGE_MEMBER_COLLISION$"):
+        builder.package_members([pin], {pin["filename"]: data})
+
+
+def test_cross_package_collision_and_payload_omission_are_rejected(builder):
+    first, a = synthetic_wheel("first.whl", [("shared.py", b"a")])
+    second, b = synthetic_wheel("second.whl", [("shared.py", b"b")])
+    with pytest.raises(builder.BuildBlocked, match="^PACKAGE_MEMBER_COLLISION$"):
+        builder.package_members([first, second], {"first.whl": a, "second.whl": b})
+    with pytest.raises(builder.BuildBlocked, match="^PACKAGE_SUPPLY_SET$"):
+        builder.package_members([first, second], {"first.whl": a})
+
+
+def test_whole_wheel_tamper_is_rejected_before_member_observation(builder):
+    pin, data = synthetic_wheel("changed.whl", [("pkg.py", b"content")])
+    with pytest.raises(builder.BuildBlocked, match="^INPUT_HASH_OR_LENGTH$"):
+        builder.package_members([pin], {pin["filename"]: data + b"tampered"})
+
+
+def test_empty_member_is_valid_but_native_bytes_cannot_enter_pure_archive(builder):
+    pin, data = synthetic_wheel("empty.whl", [("pkg/__init__.py", b"")])
+    mapping, = builder.package_members([pin], {pin["filename"]: data})
+    with builder.checked_zip(data) as archive:
+        assert builder.member_bytes(archive, mapping["archive_members"][0]) == b""
+    binary, raw = synthetic_wheel("binary.whl", [("disguised.bin", b"MZpayload")])
+    with pytest.raises(builder.BuildBlocked, match="^PACKAGE_NATIVE_MEMBER_KIND$"):
+        builder.package_members([binary], {binary["filename"]: raw})
+
+
+def test_observed_native_members_do_not_satisfy_runtime_signature_gate(builder):
+    lock, _ = builder.load_build_lock()
+    assert sum(len(p["native_members"]) for p in lock["packages"]) == 2
+    assert lock["runtime_files"] is None
+    with pytest.raises(builder.BuildBlocked, match="^PACKAGE_NATIVE_RUNTIME_UNRESOLVED$"):
+        builder.package_runtime_bindings(lock["packages"], lock["runtime_files"])
+    unsigned = [row for p in lock["packages"] for row in p["native_members"]]
+    with pytest.raises(builder.BuildBlocked, match="^PACKAGE_NATIVE_RUNTIME_UNRESOLVED$"):
+        builder.package_runtime_bindings(lock["packages"], unsigned)
+
+
+def cpython_fixture(outer_extra=(), inner_members=(("encodings/__init__.pyc", b"bytes-not-executed"),)):
+    _, stdlib = synthetic_wheel("stdlib.zip", inner_members)
+    pin, data = synthetic_wheel("python-embed.zip", [("python312.dll", b"MZobservation"),
+                                                    ("python312.zip", stdlib), *outer_extra])
+    return {"distribution_artifact": pin, "dll_path": "runtime/python312.dll",
+            "stdlib_zip_path": "runtime/python312.zip"}, data
+
+
+def test_cpython_real_exact_supply_and_both_member_levels_are_observed(builder):
+    lock, _ = builder.load_build_lock()
+    config = lock["cpython"]
+    mapping = builder.cpython_members(config, builder.CPYTHON_ARCHIVE.read_bytes(), verify_declared=True)
+    assert len(mapping["runtime_members"]) == 31 and len(mapping["excluded_members"]) == 4
+    assert len(mapping["stdlib_members"]) == 599 and mapping["archive_members"] == []
+    assert sum(p["kind"] == "DLL" for p in mapping["runtime_members"]) == 8
+    assert sum(p["kind"] == "PYD" for p in mapping["runtime_members"]) == 21
+    assert all(p["signature_binding"] is None and p["publisher_sha256"] is None
+               and p["module"] is None for p in mapping["runtime_members"])
+    assert {p["member"] for p in mapping["excluded_members"]} == {
+        "python.exe", "pythonw.exe", "python312._pth", "python.cat"}
+    assert all(p["path"] is None and p["allowed_use"] == "OBSERVATION_ONLY"
+               for p in mapping["excluded_members"])
+    with builder.checked_zip(builder.CPYTHON_ARCHIVE.read_bytes()) as archive:
+        assert {p["member"] for p in mapping["runtime_members"] + mapping["excluded_members"]} == set(archive.namelist())
+        std = next(p for p in mapping["runtime_members"] if p["kind"] == "STDLIB_ZIP")
+        with builder.checked_zip(builder.member_bytes(archive, std)) as inner:
+            assert {p["member"] for p in mapping["stdlib_members"]} == set(inner.namelist())
+            for p in mapping["stdlib_members"]:
+                assert builder.member_bytes(inner, p) == inner.read(p["member"])
+    assert lock["runtime_files"] is None
+
+
+@pytest.mark.parametrize("field", ["runtime_members", "excluded_members", "stdlib_members"])
+def test_cpython_declared_member_omission_is_rejected(builder, field):
+    lock, _ = builder.load_build_lock()
+    config = copy.deepcopy(lock["cpython"])
+    config["distribution_artifact"][field].pop()
+    with pytest.raises(builder.BuildBlocked, match="^CPYTHON_MEMBER_BINDING$"):
+        builder.cpython_members(config, builder.CPYTHON_ARCHIVE.read_bytes(), verify_declared=True)
+
+
+def test_cpython_archive_tamper_is_rejected_before_mapping(builder):
+    config, data = cpython_fixture()
+    with pytest.raises(builder.BuildBlocked, match="^INPUT_HASH_OR_LENGTH$"):
+        builder.cpython_members(config, data + b"tampered")
+
+
+@pytest.mark.parametrize("name,reason", [("../escape.pyc", "RELATIVE_PATH"),
+                                        ("pkg\\escape.pyc", "RELATIVE_PATH"),
+                                        ("module.pyd", "CPYTHON_STDLIB_KIND"),
+                                        ("startup.pth", "CPYTHON_STDLIB_KIND"),
+                                        ("sitecustomize.pyc", "CPYTHON_STDLIB_KIND")])
+def test_cpython_nested_stdlib_paths_native_and_startup_effects_are_rejected(builder, name, reason):
+    config, data = cpython_fixture(inner_members=[(name, b"observation")])
+    with pytest.raises(builder.BuildBlocked, match="^" + reason + "$"):
+        builder.cpython_members(config, data)
+
+
+def test_cpython_nested_case_collision_is_rejected(builder):
+    config, data = cpython_fixture(inner_members=[("a.pyc", b"a"), ("A.pyc", b"b")])
+    with pytest.raises(builder.BuildBlocked, match="^CPYTHON_STDLIB_COLLISION$"):
+        builder.cpython_members(config, data)
+
+
+@pytest.mark.parametrize("missing", ["python312.dll", "python312.zip"])
+def test_cpython_missing_required_runtime_observation_is_rejected(builder, missing):
+    config, data = cpython_fixture()
+    with builder.checked_zip(data) as archive:
+        rows = [(name, archive.read(name)) for name in archive.namelist() if name != missing]
+    pin, data = synthetic_wheel("python-embed.zip", rows)
+    config["distribution_artifact"] = pin
+    with pytest.raises(builder.BuildBlocked, match="^CPYTHON_REQUIRED_MEMBER_MISSING$"):
+        builder.cpython_members(config, data)
+
+
+@pytest.mark.parametrize("member", ["python.exe", "pythonw.exe", "python312._pth", "python.cat"])
+def test_cpython_executable_startup_and_catalog_observations_cannot_be_selected(builder, member):
+    lock, _ = builder.load_build_lock()
+    pin = lock["cpython"]["distribution_artifact"]
+    selected = [p for p in pin["excluded_members"] if p["member"] == member]
+    with pytest.raises(builder.BuildBlocked, match="^CPYTHON_EXCLUDED_MEMBER_SELECTION$"):
+        builder.cpython_runtime_bindings(lock["cpython"], selected)
+
+
+def test_cpython_observation_is_not_signature_or_import_closure_qualification(builder):
+    lock, _ = builder.load_build_lock()
+    config = lock["cpython"]
+    with pytest.raises(builder.BuildBlocked, match="^CPYTHON_RUNTIME_SELECTION_UNRESOLVED$"):
+        builder.cpython_runtime_bindings(config, lock["runtime_files"])
+    with pytest.raises(builder.BuildBlocked, match="^CPYTHON_NATIVE_RUNTIME_UNRESOLVED$"):
+        builder.cpython_runtime_bindings(config, config["distribution_artifact"]["runtime_members"])
+    nested = config["distribution_artifact"]["stdlib_members"][-1]
+    with pytest.raises(builder.BuildBlocked, match="^CPYTHON_UNOBSERVED_RUNTIME_SELECTION$"):
+        builder.cpython_runtime_bindings(config, [{"artifact": config["distribution_artifact"]["filename"],
+                                                  "member": nested["member"]}])
+
+
+def cpython_selection_fixture(builder):
+    """Structural validation-only selections: no actual signer/runtime grant."""
+    lock, _ = builder.load_build_lock()
+    config = lock["cpython"]
+    selected = copy.deepcopy(config["distribution_artifact"]["runtime_members"])
+    for row in selected:
+        if row["kind"] in {"DLL", "PYD"}:
+            row["signature_binding"] = "signed-host-resource-manifest"
+        if row["kind"] == "PYD":
+            row["module"] = row["module_basename"]
+    return config, selected
+
+
+@pytest.mark.parametrize("foreign", [False, True])
+def test_cpython_selection_correction_exact31_structural_rows_pass(builder, foreign):
+    config, selected = cpython_selection_fixture(builder)
+    assert len(selected) == 31
+    if foreign:
+        selected.append({"artifact": "other-artifact.whl", "member": "unrelated"})
+    builder.cpython_runtime_bindings(config, selected)
+    assert config["distribution_artifact"]["runtime_members"][0]["signature_binding"] is None
+
+
+@pytest.mark.parametrize("edit", ["extra_alias", "extra_duplicate", "replace_alias", "module",
+                                 "digest", "missing", "duplicate_after_omission"])
+def test_cpython_selection_correction_unconsumed_alias_duplicate_or_mismatch_rejected(builder, edit):
+    config, selected = cpython_selection_fixture(builder)
+    ssl = next(row for row in selected if row["member"] == "_ssl.pyd")
+    if edit == "extra_alias":
+        alias = dict(ssl, path="runtime/alias.pyd", module="alias")
+        selected.append(alias)  # Review counterexample: keep all31 normal rows.
+    elif edit == "extra_duplicate":
+        selected.append(copy.deepcopy(ssl))
+    elif edit == "replace_alias":
+        ssl.update(path="runtime/alias.pyd", module="alias")
+    elif edit == "module":
+        ssl["module"] = "alias"
+    elif edit == "digest":
+        ssl["sha256"] = "0" * 64
+    elif edit == "missing":
+        selected.remove(ssl)
+    else:
+        selected.remove(next(row for row in selected if row["member"] == "_socket.pyd"))
+        selected.append(copy.deepcopy(ssl))
+    reason = "CPYTHON_IMPORT_SELECTION_UNRESOLVED" if edit == "module" else "CPYTHON_RUNTIME_SELECTION_UNRESOLVED"
+    with pytest.raises(builder.BuildBlocked, match="^" + reason + "$"):
+        builder.cpython_runtime_bindings(config, selected)
+
+
+def pe_imports_fixture(*, normal=True, delayed=False):
+    """Synthetic byte layout for static parsing only, never a loadable fixture."""
+    data = bytearray(0x1200)
+    data[:2] = b"MZ"
+    struct.pack_into("<I", data, 60, 0x80)
+    data[0x80:0x84] = b"PE\0\0"
+    struct.pack_into("<HHIIIHH", data, 0x84, 0x8664, 1, 0, 0, 0, 240, 0x2022)
+    struct.pack_into("<H", data, 0x98, 0x20B)
+    struct.pack_into("<Q", data, 0x98 + 24, 0x180000000)
+    struct.pack_into("<IIII", data, 0x98 + 32, 0x1000, 0x200, 0, 0)
+    struct.pack_into("<II", data, 0x98 + 56, 0x2000, 0x200)
+    struct.pack_into("<I", data, 0x98 + 108, 16)
+    data[0x188:0x190] = b".rdata\0\0"
+    struct.pack_into("<IIII", data, 0x190, 0x1000, 0x1000, 0x1000, 0x200)
+    struct.pack_into("<I", data, 0x188 + 36, 0x40000040)
+
+    def put(rva, raw):
+        offset = 0x200 + rva - 0x1000
+        data[offset:offset + len(raw)] = raw
+
+    if normal:
+        struct.pack_into("<II", data, 0x98 + 120, 0x1000, 40)
+        put(0x1000, struct.pack("<IIIII", 0x1200, 0, 0, 0x1280, 0x1240))
+        put(0x1200, struct.pack("<QQQ", 0x12C0, (1 << 63) | 7, 0))
+        put(0x1240, struct.pack("<QQQ", 0x12C0, (1 << 63) | 7, 0))
+        put(0x1280, b"KERNEL32.dll\0")
+        put(0x12C0, b"\0\0CreateFileW\0")
+    if delayed:
+        struct.pack_into("<II", data, 0x98 + 216, 0x1100, 64)
+        put(0x1100, struct.pack("<IIIIIIII", 1, 0x1380, 0x13C0, 0x1300, 0x1340, 0, 0, 0))
+        put(0x1300, struct.pack("<QQ", 0x180001500, 0))
+        put(0x1340, struct.pack("<QQ", 0x1400, 0))
+        put(0x1380, b"DELAY.dll\0")
+        put(0x1400, b"\1\0DelayedCall\0")
+    return data
+
+
+def test_pe_imports_named_ordinal_and_rva_delay_are_observed_without_resolution(builder):
+    value = builder.pe_imports(bytes(pe_imports_fixture(delayed=True)))
+    assert value["normal_imports"] == [{"dll": "KERNEL32.dll", "symbols": [
+        {"name": "CreateFileW", "hint": 0}, {"ordinal": 7}],
+        "api_set_name": False, "resolution": "UNKNOWN"}]
+    assert value["delay_imports"][0]["symbols"] == [{"name": "DelayedCall", "hint": 1}]
+    assert value["dynamic_load_library"] == value["api_set_mapping"] == value["os_target"] == "UNKNOWN"
+
+
+def test_pe_imports_absent_static_directories_do_not_qualify_closure(builder):
+    value = builder.pe_imports(bytes(pe_imports_fixture(normal=False)))
+    assert value["normal_imports"] == value["delay_imports"] == []
+    assert value["closure_qualification"] == "UNKNOWN"
+
+
+@pytest.mark.parametrize("kind", ["reserved_zero", "bound", "bad_end", "unbound_partial"])
+def test_pe_imports_delay_bound_table_reserved_zero_and_termination(builder, kind):
+    data = pe_imports_fixture(delayed=True)
+    struct.pack_into("<I", data, 0x300 + 20, 0x1500)
+    if kind != "reserved_zero":
+        struct.pack_into("<Q", data, 0x700, 0x180001700)
+    if kind in {"bound", "bad_end"}:
+        struct.pack_into("<I", data, 0x300 + 28, 1)
+    if kind == "bad_end":
+        struct.pack_into("<Q", data, 0x708, 1)
+    if kind in {"bad_end", "unbound_partial"}:
+        reason = "PE_IAT_TERMINATOR" if kind == "bad_end" else "PE_DELAY_BOUND_TABLE"
+        with pytest.raises(builder.BuildBlocked, match="^" + reason + "$"):
+            builder.pe_imports(bytes(data))
+    else:
+        value = builder.pe_imports(bytes(data))
+        assert value["delay_imports"][0]["symbols"] == [{"name": "DelayedCall", "hint": 1}]
+        assert value["closure_qualification"] == "UNKNOWN"
+
+
+def test_pe_imports_delay_handle_virtual_zero_fill_is_never_dereferenced(builder):
+    data = pe_imports_fixture(delayed=True)
+    struct.pack_into("<I", data, 0x188 + 16, 0x800)
+    struct.pack_into("<I", data, 0x300 + 8, 0x1FF8)
+    value = builder.pe_imports(bytes(data[:0xA00]))
+    assert value["delay_imports"][0]["dll"] == "DELAY.dll"
+
+
+@pytest.mark.parametrize("cut", [0, 63, 0x96, 0x198, 0x11FF])
+def test_pe_imports_truncated_bytes_are_bounded_failures(builder, cut):
+    with pytest.raises(builder.BuildBlocked, match="^PE_"):
+        builder.pe_imports(bytes(pe_imports_fixture()[:cut]))
+
+
+@pytest.mark.parametrize("edit,reason", [
+    ("dos", "PE_DOS_SIGNATURE"), ("signature", "PE_SIGNATURE"),
+    ("machine", "PE_FORMAT_UNSUPPORTED"), ("magic", "PE_FORMAT_UNSUPPORTED"),
+    ("header_pointer", "PE_HEADER_BOUND"), ("sections", "PE_HEADER_BOUND"),
+    ("directory_count", "PE_DIRECTORY_BOUND"), ("raw_range", "PE_SECTION_RANGE"),
+    ("virtual_range", "PE_SECTION_RANGE"), ("virtual_overlap", "PE_SECTION_OVERLAP"),
+    ("raw_overlap", "PE_SECTION_OVERLAP"), ("directory_partial", "PE_DIRECTORY_BOUND"),
+    ("no_descriptor_end", "PE_DESCRIPTOR_TERMINATOR"), ("duplicate_dll", "PE_DUPLICATE_DLL"),
+    ("duplicate_symbol", "PE_DUPLICATE_IMPORT"), ("ordinal_bits", "PE_ORDINAL_BITS"),
+    ("string_end", "PE_STRING_TERMINATOR"), ("iat_end", "PE_IAT_TERMINATOR"),
+    ("delay_format", "PE_DELAY_FORMAT_UNSUPPORTED"), ("delay_end", "PE_DESCRIPTOR_TERMINATOR"),
+    ("delay_lookup", "PE_DELAY_DESCRIPTOR"), ("unbacked_name", "PE_RVA_UNBACKED"),
+    ("thunk_end", "PE_RVA_RANGE")])
+def test_pe_imports_malformed_sections_tables_and_termination_are_rejected(builder, edit, reason):
+    data = pe_imports_fixture(delayed=edit.startswith("delay_"))
+    put = lambda offset, value: struct.pack_into("<I", data, offset, value)
+    if edit == "dos":
+        data[:2] = b"NO"
+    elif edit == "signature":
+        data[0x80:0x84] = b"NOPE"
+    elif edit == "machine":
+        struct.pack_into("<H", data, 0x84, 0x14C)
+    elif edit == "magic":
+        struct.pack_into("<H", data, 0x98, 0x10B)
+    elif edit == "header_pointer":
+        put(60, 0xFFFFFFFF)
+    elif edit == "sections":
+        struct.pack_into("<H", data, 0x86, 0)
+    elif edit == "directory_count":
+        put(0x98 + 108, 17)
+    elif edit == "raw_range":
+        put(0x188 + 16, 0x2000)
+    elif edit == "virtual_range":
+        put(0x188 + 8, 0x2000)
+    elif edit in {"virtual_overlap", "raw_overlap"}:
+        struct.pack_into("<H", data, 0x86, 2)
+        data[0x1B0:0x1D8] = data[0x188:0x1B0]
+        if edit == "raw_overlap":
+            put(0x98 + 56, 0x3000)
+            put(0x1B0 + 12, 0x2000)
+    elif edit == "directory_partial":
+        put(0x98 + 120, 0)
+    elif edit == "no_descriptor_end":
+        put(0x98 + 124, 20)
+    elif edit == "duplicate_dll":
+        put(0x98 + 124, 60)
+        data[0x214:0x228] = data[0x200:0x214]
+    elif edit == "duplicate_symbol":
+        struct.pack_into("<Q", data, 0x408, 0x12C0)
+    elif edit == "ordinal_bits":
+        struct.pack_into("<Q", data, 0x400, (1 << 63) | (1 << 20) | 7)
+    elif edit == "string_end":
+        data[0x480:] = b"A" * (len(data) - 0x480)
+    elif edit == "iat_end":
+        struct.pack_into("<Q", data, 0x450, 1)
+    elif edit == "delay_format":
+        put(0x300, 0)
+    elif edit == "delay_end":
+        put(0x98 + 220, 32)
+    elif edit == "delay_lookup":
+        put(0x310, 0)
+    elif edit == "unbacked_name":
+        put(0x188 + 16, 0x200)
+    else:
+        put(0x200, 0x1800)
+        for i in range(256):
+            struct.pack_into("<Q", data, 0xA00 + i * 8, (1 << 63) | (i + 1))
+    with pytest.raises(builder.BuildBlocked, match="^" + reason + "$"):
+        builder.pe_imports(bytes(data))
+
+
+@pytest.mark.parametrize("member", ["python312.dll", "_ssl.pyd", "_wmi.pyd",
+                                    "cryptography/hazmat/bindings/_rust.pyd"])
+def test_pe_imports_real_fixed_native_bytes_are_observed_and_bound(builder, member):
+    lock, _ = builder.load_build_lock()
+    rows = lock["native_import_observations"]
+    assert len(rows) == 31
+    row = next(p for p in rows if p["member"] == member)
+    if row["artifact"] == lock["cpython"]["distribution_artifact"]["filename"]:
+        payload = builder.CPYTHON_ARCHIVE.read_bytes()
+    else:
+        payload = (builder.WHEELHOUSE / row["artifact"]).read_bytes()
+    with builder.checked_zip(payload) as archive:
+        data = builder.member_bytes(archive, row)
+    assert row["imports"] == builder.pe_imports(data)
+    assert row["static_imports_sha256"] == hashlib.sha256(builder.canonical(row["imports"])).hexdigest()
+    assert row["imports"]["normal_imports"] and row["imports"]["closure_qualification"] == "UNKNOWN"
+    if member == "_wmi.pyd":
+        assert row["imports"]["delay_imports"]
+
+
+@pytest.mark.parametrize("data_row", [False, True])
+def test_pe_imports_exact_native_input_metadata_binding_is_structural_only(builder, data_row):
+    lock, _ = builder.load_build_lock()
+    rows = lock["native_import_observations"]
+    selected = [{k: p[k] for k in ("artifact", "member", "path", "length", "sha256", "static_imports_sha256")}
+                for p in rows]
+    if data_row:
+        selected.append({"path": "runtime/python312.zip"})
+    builder.native_import_bindings(rows, selected)
+    assert lock["runtime_files"] is None
+
+
+@pytest.mark.parametrize("edit", ["metadata", "bytes", "missing", "extra_alias", "duplicate", "replace_alias"])
+def test_pe_imports_selected_input_mismatch_missing_or_alias_is_rejected(builder, edit):
+    lock, _ = builder.load_build_lock()
+    rows = lock["native_import_observations"]
+    selected = [{k: p[k] for k in ("artifact", "member", "path", "length", "sha256", "static_imports_sha256")}
+                for p in rows]
+    if edit == "metadata":
+        selected[0]["static_imports_sha256"] = "0" * 64
+    elif edit == "bytes":
+        selected[0]["sha256"] = "0" * 64
+    elif edit == "missing":
+        selected.pop()
+    elif edit == "extra_alias":
+        selected.append(dict(selected[0], path="runtime/alias.pyd"))
+    elif edit == "duplicate":
+        selected.append(copy.deepcopy(selected[0]))
+    else:
+        selected[0]["path"] = "runtime/alias.pyd"
+    with pytest.raises(builder.BuildBlocked, match="^NATIVE_IMPORT_SELECTION_UNRESOLVED$"):
+        builder.native_import_bindings(rows, selected)
+
+
+def test_pe_imports_unselected_runtime_is_not_dependency_closure_approval(builder):
+    lock, _ = builder.load_build_lock()
+    with pytest.raises(builder.BuildBlocked, match="^NATIVE_IMPORT_SELECTION_UNRESOLVED$"):
+        builder.native_import_bindings(lock["native_import_observations"], lock["runtime_files"])

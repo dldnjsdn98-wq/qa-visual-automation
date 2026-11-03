@@ -1,0 +1,97 @@
+{
+  "status": "SUBMITTED_FOR_INDEPENDENT_REVIEW",
+  "command": "node docs/progress-tracker-11/verify-refresh.cjs --interval-policy-only",
+  "attempts": 1,
+  "exitCode": 0,
+  "rawToolChunk": "055cf2",
+  "ownedProcess": "completed; no session",
+  "testResult": {
+    "scope": "60/120 interval policy delta only; pure fixtures and read-only existing publication binding",
+    "attempt": 1,
+    "maximum": 2,
+    "time": "2026-10-31T10:01:26.146Z",
+    "node": "v24.19.0",
+    "checks": [
+      {
+        "name": "60-minute boundary:59 not due, exact60 queues",
+        "result": "PASS"
+      },
+      {
+        "name": "Legacy120-minute boundary remains119/120",
+        "result": "PASS"
+      },
+      {
+        "name": "Both policies preserve UNKNOWN/stopped app and unknown baseline gate",
+        "result": "PASS"
+      },
+      {
+        "name": "Observed approval before due and coalesced dedup remain valid",
+        "result": "PASS"
+      },
+      {
+        "name": "Published legacy binding valid; draft60 and both schemas agree; invalid policy rejects",
+        "result": "PASS"
+      },
+      {
+        "name": "Events, sessions06/10, published files unchanged from fixed before",
+        "result": "PASS"
+      }
+    ],
+    "passed": 6,
+    "failed": 0,
+    "legacySuiteRerun": false,
+    "browserSchedulerAppDetectorPublication": "NOT_RUN"
+  },
+  "sourcePins": [
+    {
+      "path": "docs/progress-tracker-11/tracker-model.cjs",
+      "bytes": 11648,
+      "sha256": "ca23630d9329413d97f271a89a1c19b0041ab1e73421e743116637ba8a29bc13"
+    },
+    {
+      "path": "docs/progress-tracker-11/tracker-input.schema.json",
+      "bytes": 12485,
+      "sha256": "cda90b277cf2de887254a23e48c708088efbd653b1ecbc4c9913bff4c61cbd45"
+    },
+    {
+      "path": "docs/progress-tracker-11/tracker-state.schema.json",
+      "bytes": 13629,
+      "sha256": "06663abe808260a845a4a154ef7216fb6affa42de4cb0e2bb3bf9601170d9023"
+    },
+    {
+      "path": "docs/progress-tracker-11/tracker-input.json",
+      "bytes": 35983,
+      "sha256": "a7f551b4ca7a58f9a26e546b1a1855d83ef198b0359e4dedfd58aff2fc9353a0"
+    },
+    {
+      "path": "docs/progress-tracker-11/tracker-template.html",
+      "bytes": 78018,
+      "sha256": "b4ed530377e22c9425665c5a238dd5f58ae9f6bac9b12057e8fe5ba2317b7cbb"
+    },
+    {
+      "path": "docs/progress-tracker-11/COORDINATOR_CONTRACT.md",
+      "bytes": 12671,
+      "sha256": "4678bee4203ebcd8caa237f48613fab7877af1e21f79d20366165ee42676585b"
+    },
+    {
+      "path": "docs/progress-tracker-11/verify-refresh.cjs",
+      "bytes": 17857,
+      "sha256": "02d0b93811e589f9daa8e0933fabc0b51aba23df049595dd98a320f35a12954f"
+    }
+  ],
+  "artifactPins": [
+    {
+      "path": "docs/progress-tracker-11/interval-policy-test-result-20261031-01.json",
+      "bytes": 1023,
+      "sha256": "321b31ca881bcafc2367d8472a2bcef92a6b0016d928ae336e40a1365319dc71"
+    },
+    {
+      "path": "docs/progress-tracker-11/interval-policy-test-dispatch-20261031-01.json",
+      "bytes": 1737,
+      "sha256": "ee619879bb2882a5f9289cbc0a58495afb1ab19e09c807e8c132a2aeadcf4a65"
+    }
+  ],
+  "remaining": "08 independent delta review then PM exact separate publication; current published policy remains120",
+  "notRun": "legacy suite/browser/native/scheduler/app detector/subscription/publication",
+  "sourcePinsUnchanged": true
+}

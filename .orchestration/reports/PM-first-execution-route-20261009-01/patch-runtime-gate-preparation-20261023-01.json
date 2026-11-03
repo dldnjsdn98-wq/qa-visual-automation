@@ -1,0 +1,28 @@
+{
+  "operations": [
+    {
+      "value": {
+        "requested_model": "gpt-6.1-sol",
+        "task": "BACKEND-OCR-001",
+        "reason": "Exact future owned app import and HTTP lifecycle scope/authority",
+        "owner": "existing03",
+        "status": "READY_SOURCE_DATA_ONLY",
+        "execution_authorized": false,
+        "actual_model": "unverified",
+        "runtime_activated": false,
+        "docker_state": "USER_REPORTED_ON_NOT_PROBED",
+        "next": "Owner minimal packet -> independent08 gate review -> PM exact disposition",
+        "difficulty": "high",
+        "requested_reasoning": "high",
+        "handoff": ".orchestration/handoffs/PM-api-health-runtime-gate-preparation-20261023-01.md"
+      },
+      "expected": null,
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_health_preparation",
+        "runtime_gate_preparation_20261023"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "tool_chunk": "fd0f5b",
+  "exit_code": 0,
+  "purpose": "Guarded local source import/ZIP facts generation only",
+  "candidate_length": 148387,
+  "candidate_sha256": "2fed34ebdbe8457976b7b6ef89e6f6af32c1838825eb26b37e114c7c056c9b6e",
+  "vendor_code_import_execute": 0,
+  "file_extract": 0
+}

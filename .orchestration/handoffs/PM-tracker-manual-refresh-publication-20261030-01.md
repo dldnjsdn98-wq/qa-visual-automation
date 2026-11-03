@@ -1,0 +1,8 @@
+# PM tracker manual refresh exact publication activation
+2026-10-30 KST. Existing11 sole writer. Requested gpt-6.1-sol/medium,actualunverified; PM requestedAstra/medium.
+PM whole-read08 final report/handoff and matched SHA0c6ed943a1abe689c0399e4cb04eab8113642c99e8d262f43e3aeb08ee5727dd /815d4b349a5434af0306f079e3b220e249f10aca52f82bf5bb9de003a4df19a8. ACCEPTED_MANUAL_DATA_TEXT_AND_PUBLISH_PLAN_ONLY,required0 adopted.
+Explicitly activate ONE invocation by11, cwd C:/Dev/qa-visual-automation:
+node docs/progress-tracker-11/publish-tracker.cjs
+Immediately before launch verify fixed manifest b3ad07ca31b53218eb79b2121308e463292ccb975d70ead8aa4c05a636cfcee5, all named source/data/history/protected pins, baseline indexae963fa4.../state84839a67.... Drift/mismatch=>launch0/UNKNOWN/no repair. No parallel writer or repeat.
+Writes limited to tracker index.html,normalized tracker-input.json,tracker-state.json,new corresponding timestamp publication receipt and own result evidence. Preserve old snapshots. Expect content6/pub5 and fixed snapshot2026-10-30T14:33:06.605Z,not current live state. Do not increment fixed role completion retrospectively.
+Record exact command/start-endUTC/rawresult/exit/owned-session termination;read back receipt,HTML-input-state canonical equality/hash/sourceDigest/revisions/snapshot. Failure/partial write/unknown termination=>UNKNOWN,no rerun/repair/republish. No code/schema/publisher change/tests/browser/native/DB/host/install/ACL/delete/commitpush or new automation. scheduledUNKNOWN/3UNVERIFIED and project phase gates unchanged. Activation is not publication success; PM adoption follows actual result evidence.

@@ -1,0 +1,44 @@
+{
+  "operations": [
+    {
+      "expected": "READY",
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "isolated_db_config",
+        "status"
+      ],
+      "value": "IN_PROGRESS"
+    },
+    {
+      "expected": "NOT_SENT",
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "isolated_db_config",
+        "delivery"
+      ],
+      "value": "SEND_SUCCEEDED"
+    },
+    {
+      "expected": "NOT_OBSERVED",
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "isolated_db_config",
+        "execution"
+      ],
+      "value": "ACTIVE_TURN_OBSERVED"
+    },
+    {
+      "expected": null,
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "isolated_db_config",
+        "turn"
+      ],
+      "value": "01a13a9e-4f58-7c23-b932-d913e5a4b6ef"
+    }
+  ]
+}

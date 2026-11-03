@@ -1,0 +1,695 @@
+{
+    "schema_version":  1,
+    "candidate_id":  "PREP-HYPERV-READINESS-001/03/r5-01",
+    "status":  "EXECUTED_RESULT_PENDING_PM_INTAKE_AND_INDEPENDENT_REVIEW",
+    "channel":  "HUMAN_EXTERNAL_POWERSHELL",
+    "cwd":  "C:\\Dev\\qa-visual-automation",
+    "candidate_path":  ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r5-01/candidate.json",
+    "candidate_sha256":  "4ceba39e880fd8b6ed0f82af1f91788ad4b35c16110fd0a20c9723e82c82930f",
+    "candidate_bytes":  19345,
+    "integrity_path":  ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r5-01/publication-integrity-r5.json",
+    "integrity_sha256":  "b39e1ccdcf2a1d8a5fde8cd7e4f4cca8cc61e32424f2174cf5538d5e5df9a2ad",
+    "integrity_bytes":  10439,
+    "invocation_path":  ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r5-01/invocation-r5.json",
+    "case_map_path":  ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r5-01/test-case-map-r5.json",
+    "preparation_status":  "STATIC_ONLY_NOT_RUN",
+    "preparation_authority":  "NOT_AUTHORIZED_FOR_EXECUTION",
+    "execution_attempts":  1,
+    "process_started":  true,
+    "exit_code":  0,
+    "start_utc":  "2026-10-05T08:39:22.1717736Z",
+    "end_utc":  "2026-10-05T08:39:25.1211325Z",
+    "suite_counts":  [
+                         {
+                             "name":  "pytest",
+                             "tests":  "492",
+                             "failures":  "0",
+                             "errors":  "0",
+                             "skipped":  "0",
+                             "time":  "2.286"
+                         }
+                     ],
+    "management_reads":  0,
+    "grant":  "UNCONSUMED",
+    "finding_closure":  "NOT_GRANTED",
+    "owner_tests_previously":  "NOT_RUN",
+    "stdout_complete":  true,
+    "stderr_complete":  true,
+    "error":  null,
+    "before_pins":  [
+                        {
+                            "path":  "AGENTS.md",
+                            "sha256":  "622d7b46d2f59b53205c11ce9261657f37e9651fbab2e6e57ce28f147e01eb2e",
+                            "bytes":  9012,
+                            "match":  true
+                        },
+                        {
+                            "path":  "docs/prompts/03_backend.md",
+                            "sha256":  "2f522843b5ebfc04ae80c2dce2198382e445f397548c20b05f0d508bdd2ed079",
+                            "bytes":  2618,
+                            "match":  true
+                        },
+                        {
+                            "path":  ".orchestration/handoffs/PREP-HYPERV-READINESS-001-r4-corrections-01.md",
+                            "sha256":  "5674a1ccd882896411c66b39c5d4b07d05fdbec8b3f17cf3457fde8cbda34238",
+                            "bytes":  8258,
+                            "match":  true
+                        },
+                        {
+                            "path":  ".orchestration/reports/REVIEW-HYPERV-READINESS-001-08-r4-implementation-01.md",
+                            "sha256":  "665fa5e5c8fbe870e2abf61f5e424fbb77e38855b98bdb0e2be784f22e1aef3f",
+                            "bytes":  19955,
+                            "match":  true
+                        },
+                        {
+                            "path":  ".orchestration/handoffs/REVIEW-HYPERV-READINESS-001-08-r4-implementation-01.md",
+                            "sha256":  "39609ba665091a36bde036993427e7c2f03bc9a698c2e85cb51a96f10a265da5",
+                            "bytes":  4413,
+                            "match":  true
+                        },
+                        {
+                            "path":  "docs/architecture/hyperv-readiness-amendment.md",
+                            "sha256":  "f25122df0d90d03a76c9d64d7df216f8b90de048ea954738ce062864308da0a4",
+                            "bytes":  35831,
+                            "match":  true
+                        },
+                        {
+                            "path":  ".orchestration/handoffs/PM-hyperv-internal-read-policy-20261004-01.md",
+                            "sha256":  "f2fcf62244007cd25d9038387e5c303a5842f053293b6d0b0f615501cf252cf7",
+                            "bytes":  4305,
+                            "match":  true
+                        },
+                        {
+                            "path":  ".orchestration/reports/PREP-HYPERV-READINESS-001-03/readiness.ps1",
+                            "sha256":  "165d01e64a931ae874ee4892aeda2cc7ac1343075a07b83846364f5c40e87670",
+                            "bytes":  12167,
+                            "match":  true
+                        },
+                        {
+                            "path":  ".orchestration/reports/PREP-HYPERV-READINESS-001-03/readiness_policy.py",
+                            "sha256":  "e595ccaa1cdd981e3adde46945488c54736e034808bdbec51760af088cba54e2",
+                            "bytes":  46544,
+                            "match":  true
+                        },
+                        {
+                            "path":  ".orchestration/reports/PREP-HYPERV-READINESS-001-03/payload_source_fake.py",
+                            "sha256":  "d4b31f82db274b9c5f7a6549fb564fe49c478af4f6bd3ca8837d73fdc8ab27e5",
+                            "bytes":  37595,
+                            "match":  true
+                        },
+                        {
+                            "path":  ".orchestration/reports/PREP-HYPERV-READINESS-001-03/test_readiness_policy.py",
+                            "sha256":  "dcfc59ed2360a37509bad4acc6cb510d67ce48fb9149d5dc956efd7e9fb9f91c",
+                            "bytes":  44824,
+                            "match":  true
+                        },
+                        {
+                            "path":  ".orchestration/reports/PREP-HYPERV-READINESS-001-03/agent-binding.js.txt",
+                            "sha256":  "a08c2045a52ea8b39e4e6ea8a357527f033f03c48033c13fd669fc6e531e9260",
+                            "bytes":  20347,
+                            "match":  true
+                        },
+                        {
+                            "path":  ".orchestration/reports/PREP-HYPERV-READINESS-001-03/test_payload_stream_regression.py",
+                            "sha256":  "7b401f7127d579cec7834ebbc897b703bd8859c4b4a3a0709c881a4253d37082",
+                            "bytes":  20621,
+                            "match":  true
+                        },
+                        {
+                            "path":  ".orchestration/reports/PREP-HYPERV-READINESS-001-03/test_evidence_regression.py",
+                            "sha256":  "a60e7ed0185b4811e6e841056a4fde5ff533eaa14148d1550e3513b038b664be",
+                            "bytes":  21505,
+                            "match":  true
+                        },
+                        {
+                            "path":  ".orchestration/reports/PREP-HYPERV-READINESS-001-03/agent_source_fake.py",
+                            "sha256":  "377cb018969d34b2698b8e1cfb41becfce28edb06342bb67f8748d6a9d3debfb",
+                            "bytes":  31973,
+                            "match":  true
+                        },
+                        {
+                            "path":  ".orchestration/reports/PREP-HYPERV-READINESS-001-03/test_agent_source_regression.py",
+                            "sha256":  "d008bc55310f63d2e3bc450784494808090cb5c08d187c909eb01305e910c77c",
+                            "bytes":  26134,
+                            "match":  true
+                        },
+                        {
+                            "path":  ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r5-01/before/payload_source_fake.py.txt",
+                            "sha256":  "509af3b8a875682274dd5870bf252770bcd58daa071432bc4aea886be912a332",
+                            "bytes":  36983,
+                            "match":  true
+                        },
+                        {
+                            "path":  ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r5-01/before/test_payload_stream_regression.py.txt",
+                            "sha256":  "53e705e5e1cb067792981f8d01ad9a031320fdbfe2f96f0e9302a94d1036424e",
+                            "bytes":  17482,
+                            "match":  true
+                        },
+                        {
+                            "path":  ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r5-01/before/readiness_policy.py.txt",
+                            "sha256":  "5b8fd3043a4bdd6fc40afb3824ba08b5d6c7c2bcc8fb074897df7bd593a1c2d5",
+                            "bytes":  44600,
+                            "match":  true
+                        },
+                        {
+                            "path":  ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r5-01/before/test_evidence_regression.py.txt",
+                            "sha256":  "f0b159bc8bc2073c1ff4bb5c24aebd844b78151f715ba06b751d9a26df4f2a94",
+                            "bytes":  19075,
+                            "match":  true
+                        },
+                        {
+                            "path":  ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r5-01/invocation-r5.json",
+                            "sha256":  "d8777d49ac381a6e29057df316faf4d9062a47682b7248231623feb8fa7096d6",
+                            "bytes":  15166,
+                            "match":  true
+                        },
+                        {
+                            "path":  ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r5-01/test-case-map-r5.json",
+                            "sha256":  "c0a7d5e6ca53bc5130bf0fef6eaed628bdad7ab7df867e7f974fc6407717030e",
+                            "bytes":  56495,
+                            "match":  true
+                        },
+                        {
+                            "path":  ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r5-01/fake-results-r5.json",
+                            "sha256":  "80c1bd020a59feb704f5cc308964822d00d67aa10509ab5e2e2eb170e3d4116e",
+                            "bytes":  3496,
+                            "match":  true
+                        },
+                        {
+                            "path":  ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r5-01/source-diff-summary.json",
+                            "sha256":  "43b4898109aefad561ebc5a7d98b041187cda6caf1d58af145a21f29d4512560",
+                            "bytes":  6303,
+                            "match":  true
+                        },
+                        {
+                            "path":  ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r5-01/integration-notes.md",
+                            "sha256":  "38fcccf9c983d5c5ee67da9e838d1d13978b2add0e208fa313589280bded155b",
+                            "bytes":  6299,
+                            "match":  true
+                        },
+                        {
+                            "path":  ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r5-01/lane-a-notes.md",
+                            "sha256":  "3faf1ad7318c6e10f7007ec63316c8cdcb009cff99f0cb24a0866595db1053e4",
+                            "bytes":  3040,
+                            "match":  true
+                        },
+                        {
+                            "path":  ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r5-01/lane-b-notes.md",
+                            "sha256":  "ca5a39005c2f6e629f49fdc719ba8671c1bc63674ece8fefc823ecaeb8326468",
+                            "bytes":  2842,
+                            "match":  true
+                        },
+                        {
+                            "path":  ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/before/readiness.ps1.txt",
+                            "sha256":  "3dea0d9e74810df766f4e089773471d4b15225ba2a8c6f7dcb0bab0f84ff5ca4",
+                            "bytes":  12034,
+                            "match":  true
+                        },
+                        {
+                            "path":  ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/before/readiness_policy.py.txt",
+                            "sha256":  "3b849f0add477cb4dcb7156f943dfc38727ea2dcd845f99a8ba7b69759b518a8",
+                            "bytes":  36307,
+                            "match":  true
+                        },
+                        {
+                            "path":  ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/before/payload_source_fake.py.txt",
+                            "sha256":  "a10e2e5d4fc48343e86146c54f691d24315e04a55190216a0f887eca9f6095e1",
+                            "bytes":  10086,
+                            "match":  true
+                        },
+                        {
+                            "path":  ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/before/test_readiness_policy.py.txt",
+                            "sha256":  "0cee1488acb9a50f8163c504e973a51d9ee99439c8b43a820a8bc2e59dab56bf",
+                            "bytes":  44209,
+                            "match":  true
+                        },
+                        {
+                            "path":  ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/before/agent-binding.js.txt.txt",
+                            "sha256":  "4be8eb83f481f127538d429cd9c5873c775b5314719f1258c6067f62207c08de",
+                            "bytes":  20347,
+                            "match":  true
+                        },
+                        {
+                            "path":  ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/test-case-map-r4.json",
+                            "sha256":  "f00c7d44cbc36b6c2fd5bed1cda7264134bb32a842f1637fe7a0bc21e9dcf89f",
+                            "bytes":  64211,
+                            "match":  true
+                        },
+                        {
+                            "path":  ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/source-diff-summary.json",
+                            "sha256":  "bea215162a37345526b362362a7d6033877057eab72f2297a040ea6a4a01c324",
+                            "bytes":  6580,
+                            "match":  true
+                        },
+                        {
+                            "path":  ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/invocation-r4.json",
+                            "sha256":  "0cc559b2a9322e688e8eca22a214a9cd80b0738d7ffb5c63d555200eb3a95f6a",
+                            "bytes":  13822,
+                            "match":  true
+                        },
+                        {
+                            "path":  ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/fake-results-r4.json",
+                            "sha256":  "299aff420d0472037bc0c60f46db2b882e4b8f2fb99a1e1814e59460d09ec377",
+                            "bytes":  5829,
+                            "match":  true
+                        },
+                        {
+                            "path":  ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/integration-notes.md",
+                            "sha256":  "d9cf6b2e2ff42f70c8c0797e854989a1370142bd3344709b6cdfef8f1a30a467",
+                            "bytes":  6406,
+                            "match":  true
+                        },
+                        {
+                            "path":  ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/lane-a-notes.md",
+                            "sha256":  "4339e26da76158fbd61fb1f3359f0edf76e41091db6278b49b7e7f040b861958",
+                            "bytes":  7827,
+                            "match":  true
+                        },
+                        {
+                            "path":  ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/lane-b-notes.md",
+                            "sha256":  "45b66ec7427412a07347aaa68aaf1f3e83f1bfa60e82ea5dbee1de0416290d24",
+                            "bytes":  6583,
+                            "match":  true
+                        },
+                        {
+                            "path":  ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/lane-c-notes.md",
+                            "sha256":  "29d77f4442f7ebb928a9c9e3e57939314ebcbea7901380f0b1395fb8e89b79b3",
+                            "bytes":  7381,
+                            "match":  true
+                        },
+                        {
+                            "path":  ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/candidate.json",
+                            "sha256":  "b4dae85f12d6440c0c6c4a2f90e1c3b49395d47114aa5ee5860d6d2f03215720",
+                            "bytes":  19276,
+                            "match":  true
+                        },
+                        {
+                            "path":  ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01.md",
+                            "sha256":  "d0d0daa141798ea7897d23a033b365b38686b4036478b56b9f829a18f0471003",
+                            "bytes":  14910,
+                            "match":  true
+                        },
+                        {
+                            "path":  ".orchestration/handoffs/PREP-HYPERV-READINESS-001-03-r4-01.md",
+                            "sha256":  "a51f232eac8b1f6f6d7e66c2d701679b905bb7a7006a2e9c4d7cf4391106d1e3",
+                            "bytes":  8042,
+                            "match":  true
+                        },
+                        {
+                            "path":  ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/publication-integrity-r4.json",
+                            "sha256":  "ef150ae88ed4c64c24c274321ede7d5943bdc80a19112f3271ac4fd65e10a2b0",
+                            "bytes":  10460,
+                            "match":  true
+                        },
+                        {
+                            "path":  ".orchestration/reports/PM-hyperv-r4-pure-verification-20261004-01/run-20261004T134532716Z-cc838af614dd48bd91bd4f471fadd220/receipt.json",
+                            "sha256":  "a82393b556aaffa3f26b3c40ff30ba633d2e994f4ff8af159cb7a5a88e73821b",
+                            "bytes":  42717,
+                            "match":  true
+                        }
+                    ],
+    "before_runtime_pins":  [
+                                {
+                                    "path":  "pyproject.toml",
+                                    "sha256":  "55aff766409ac914d161f7c42ddfda7e8a8f8d80213791af6b23fe595423ce57",
+                                    "bytes":  1064,
+                                    "match":  true
+                                },
+                                {
+                                    "path":  ".venv/pyvenv.cfg",
+                                    "sha256":  "105b80924da90a9db4628d1ee6a6e7cf3518243aca2c39d2301db9aa6a93d1ca",
+                                    "bytes":  319,
+                                    "match":  true
+                                },
+                                {
+                                    "path":  ".venv/Scripts/python.exe",
+                                    "sha256":  "0b471133e110cfb53a061cad528ce8e517d7b9ac41a0a396c39ad795a487fc14",
+                                    "bytes":  274424,
+                                    "match":  true
+                                },
+                                {
+                                    "path":  ".venv/Lib/site-packages/__editable__.qa_visual_automation-0.1.0.pth",
+                                    "sha256":  "d106c5f16042a3ec9246a797d1c2e7d635bc0dac0891945636a17394dd84cb56",
+                                    "bytes":  111,
+                                    "match":  true
+                                },
+                                {
+                                    "path":  ".venv/Lib/site-packages/__editable___qa_visual_automation_0_1_0_finder.py",
+                                    "sha256":  "10f054d8d85c7c282fb0afb5323cafa3939037621b16ad74c3439d26498b79b4",
+                                    "bytes":  4151,
+                                    "match":  true
+                                }
+                            ],
+    "launcher_sha256":  "0b471133e110cfb53a061cad528ce8e517d7b9ac41a0a396c39ad795a487fc14",
+    "venv_config_sha256":  "105b80924da90a9db4628d1ee6a6e7cf3518243aca2c39d2301db9aa6a93d1ca",
+    "powershell_version":  "5.1.26100.9444",
+    "actual_python_version":  null,
+    "actual_pytest_version":  null,
+    "runner_sha256":  "2f64bd221f98b2c589c479fb77c049e723a40aae7c9e873c044fb71e0aaa14f4",
+    "executable":  ".venv/Scripts/python.exe",
+    "argv":  [
+                 "-m",
+                 "pytest",
+                 ".orchestration/reports/PREP-HYPERV-READINESS-001-03/test_readiness_policy.py",
+                 "-q",
+                 "--tb=line",
+                 "-p",
+                 "no:cacheprovider",
+                 "--junitxml=C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\PM-hyperv-r5-pure-verification-20261005-01\\run-20261005T083921787Z-19fdd579510146cfa10ec073d6bbf93c\\pytest.xml",
+                 "--confcutdir=C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\PREP-HYPERV-READINESS-001-03",
+                 "-c",
+                 "C:\\Dev\\qa-visual-automation\\pyproject.toml"
+             ],
+    "frozen_base_command":  ".venv/Scripts/python.exe -m pytest .orchestration/reports/PREP-HYPERV-READINESS-001-03/test_readiness_policy.py -q",
+    "extra_flags":  "line traceback;cache disabled;JUnit receipt;fixed config and conftest boundary;no test selection changes",
+    "actual_argument_string":  "-m pytest .orchestration/reports/PREP-HYPERV-READINESS-001-03/test_readiness_policy.py -q --tb=line -p no:cacheprovider --junitxml=C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\PM-hyperv-r5-pure-verification-20261005-01\\run-20261005T083921787Z-19fdd579510146cfa10ec073d6bbf93c\\pytest.xml --confcutdir=C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\PREP-HYPERV-READINESS-001-03 -c C:\\Dev\\qa-visual-automation\\pyproject.toml",
+    "child_environment_controls":  "remove inherited PYTHON*/PYTEST_*;set plugin-autoload-disable/bytecode-disable/user-site-disable/safe-path/UTF8/UTF8-IO;no parent/global changes",
+    "owned_process_timeout_seconds":  60,
+    "owned_stop_request":  "NOT_SENT",
+    "stdout_source_bytes":  588,
+    "stderr_source_bytes":  0,
+    "raw_scope":  "Exact emitted byte streams when complete;otherwise exact bounded prefixes;transient buffering not hard memory certified",
+    "after_pins":  [
+                       {
+                           "path":  "AGENTS.md",
+                           "sha256":  "622d7b46d2f59b53205c11ce9261657f37e9651fbab2e6e57ce28f147e01eb2e",
+                           "bytes":  9012,
+                           "match":  true
+                       },
+                       {
+                           "path":  "docs/prompts/03_backend.md",
+                           "sha256":  "2f522843b5ebfc04ae80c2dce2198382e445f397548c20b05f0d508bdd2ed079",
+                           "bytes":  2618,
+                           "match":  true
+                       },
+                       {
+                           "path":  ".orchestration/handoffs/PREP-HYPERV-READINESS-001-r4-corrections-01.md",
+                           "sha256":  "5674a1ccd882896411c66b39c5d4b07d05fdbec8b3f17cf3457fde8cbda34238",
+                           "bytes":  8258,
+                           "match":  true
+                       },
+                       {
+                           "path":  ".orchestration/reports/REVIEW-HYPERV-READINESS-001-08-r4-implementation-01.md",
+                           "sha256":  "665fa5e5c8fbe870e2abf61f5e424fbb77e38855b98bdb0e2be784f22e1aef3f",
+                           "bytes":  19955,
+                           "match":  true
+                       },
+                       {
+                           "path":  ".orchestration/handoffs/REVIEW-HYPERV-READINESS-001-08-r4-implementation-01.md",
+                           "sha256":  "39609ba665091a36bde036993427e7c2f03bc9a698c2e85cb51a96f10a265da5",
+                           "bytes":  4413,
+                           "match":  true
+                       },
+                       {
+                           "path":  "docs/architecture/hyperv-readiness-amendment.md",
+                           "sha256":  "f25122df0d90d03a76c9d64d7df216f8b90de048ea954738ce062864308da0a4",
+                           "bytes":  35831,
+                           "match":  true
+                       },
+                       {
+                           "path":  ".orchestration/handoffs/PM-hyperv-internal-read-policy-20261004-01.md",
+                           "sha256":  "f2fcf62244007cd25d9038387e5c303a5842f053293b6d0b0f615501cf252cf7",
+                           "bytes":  4305,
+                           "match":  true
+                       },
+                       {
+                           "path":  ".orchestration/reports/PREP-HYPERV-READINESS-001-03/readiness.ps1",
+                           "sha256":  "165d01e64a931ae874ee4892aeda2cc7ac1343075a07b83846364f5c40e87670",
+                           "bytes":  12167,
+                           "match":  true
+                       },
+                       {
+                           "path":  ".orchestration/reports/PREP-HYPERV-READINESS-001-03/readiness_policy.py",
+                           "sha256":  "e595ccaa1cdd981e3adde46945488c54736e034808bdbec51760af088cba54e2",
+                           "bytes":  46544,
+                           "match":  true
+                       },
+                       {
+                           "path":  ".orchestration/reports/PREP-HYPERV-READINESS-001-03/payload_source_fake.py",
+                           "sha256":  "d4b31f82db274b9c5f7a6549fb564fe49c478af4f6bd3ca8837d73fdc8ab27e5",
+                           "bytes":  37595,
+                           "match":  true
+                       },
+                       {
+                           "path":  ".orchestration/reports/PREP-HYPERV-READINESS-001-03/test_readiness_policy.py",
+                           "sha256":  "dcfc59ed2360a37509bad4acc6cb510d67ce48fb9149d5dc956efd7e9fb9f91c",
+                           "bytes":  44824,
+                           "match":  true
+                       },
+                       {
+                           "path":  ".orchestration/reports/PREP-HYPERV-READINESS-001-03/agent-binding.js.txt",
+                           "sha256":  "a08c2045a52ea8b39e4e6ea8a357527f033f03c48033c13fd669fc6e531e9260",
+                           "bytes":  20347,
+                           "match":  true
+                       },
+                       {
+                           "path":  ".orchestration/reports/PREP-HYPERV-READINESS-001-03/test_payload_stream_regression.py",
+                           "sha256":  "7b401f7127d579cec7834ebbc897b703bd8859c4b4a3a0709c881a4253d37082",
+                           "bytes":  20621,
+                           "match":  true
+                       },
+                       {
+                           "path":  ".orchestration/reports/PREP-HYPERV-READINESS-001-03/test_evidence_regression.py",
+                           "sha256":  "a60e7ed0185b4811e6e841056a4fde5ff533eaa14148d1550e3513b038b664be",
+                           "bytes":  21505,
+                           "match":  true
+                       },
+                       {
+                           "path":  ".orchestration/reports/PREP-HYPERV-READINESS-001-03/agent_source_fake.py",
+                           "sha256":  "377cb018969d34b2698b8e1cfb41becfce28edb06342bb67f8748d6a9d3debfb",
+                           "bytes":  31973,
+                           "match":  true
+                       },
+                       {
+                           "path":  ".orchestration/reports/PREP-HYPERV-READINESS-001-03/test_agent_source_regression.py",
+                           "sha256":  "d008bc55310f63d2e3bc450784494808090cb5c08d187c909eb01305e910c77c",
+                           "bytes":  26134,
+                           "match":  true
+                       },
+                       {
+                           "path":  ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r5-01/before/payload_source_fake.py.txt",
+                           "sha256":  "509af3b8a875682274dd5870bf252770bcd58daa071432bc4aea886be912a332",
+                           "bytes":  36983,
+                           "match":  true
+                       },
+                       {
+                           "path":  ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r5-01/before/test_payload_stream_regression.py.txt",
+                           "sha256":  "53e705e5e1cb067792981f8d01ad9a031320fdbfe2f96f0e9302a94d1036424e",
+                           "bytes":  17482,
+                           "match":  true
+                       },
+                       {
+                           "path":  ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r5-01/before/readiness_policy.py.txt",
+                           "sha256":  "5b8fd3043a4bdd6fc40afb3824ba08b5d6c7c2bcc8fb074897df7bd593a1c2d5",
+                           "bytes":  44600,
+                           "match":  true
+                       },
+                       {
+                           "path":  ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r5-01/before/test_evidence_regression.py.txt",
+                           "sha256":  "f0b159bc8bc2073c1ff4bb5c24aebd844b78151f715ba06b751d9a26df4f2a94",
+                           "bytes":  19075,
+                           "match":  true
+                       },
+                       {
+                           "path":  ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r5-01/invocation-r5.json",
+                           "sha256":  "d8777d49ac381a6e29057df316faf4d9062a47682b7248231623feb8fa7096d6",
+                           "bytes":  15166,
+                           "match":  true
+                       },
+                       {
+                           "path":  ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r5-01/test-case-map-r5.json",
+                           "sha256":  "c0a7d5e6ca53bc5130bf0fef6eaed628bdad7ab7df867e7f974fc6407717030e",
+                           "bytes":  56495,
+                           "match":  true
+                       },
+                       {
+                           "path":  ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r5-01/fake-results-r5.json",
+                           "sha256":  "80c1bd020a59feb704f5cc308964822d00d67aa10509ab5e2e2eb170e3d4116e",
+                           "bytes":  3496,
+                           "match":  true
+                       },
+                       {
+                           "path":  ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r5-01/source-diff-summary.json",
+                           "sha256":  "43b4898109aefad561ebc5a7d98b041187cda6caf1d58af145a21f29d4512560",
+                           "bytes":  6303,
+                           "match":  true
+                       },
+                       {
+                           "path":  ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r5-01/integration-notes.md",
+                           "sha256":  "38fcccf9c983d5c5ee67da9e838d1d13978b2add0e208fa313589280bded155b",
+                           "bytes":  6299,
+                           "match":  true
+                       },
+                       {
+                           "path":  ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r5-01/lane-a-notes.md",
+                           "sha256":  "3faf1ad7318c6e10f7007ec63316c8cdcb009cff99f0cb24a0866595db1053e4",
+                           "bytes":  3040,
+                           "match":  true
+                       },
+                       {
+                           "path":  ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r5-01/lane-b-notes.md",
+                           "sha256":  "ca5a39005c2f6e629f49fdc719ba8671c1bc63674ece8fefc823ecaeb8326468",
+                           "bytes":  2842,
+                           "match":  true
+                       },
+                       {
+                           "path":  ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/before/readiness.ps1.txt",
+                           "sha256":  "3dea0d9e74810df766f4e089773471d4b15225ba2a8c6f7dcb0bab0f84ff5ca4",
+                           "bytes":  12034,
+                           "match":  true
+                       },
+                       {
+                           "path":  ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/before/readiness_policy.py.txt",
+                           "sha256":  "3b849f0add477cb4dcb7156f943dfc38727ea2dcd845f99a8ba7b69759b518a8",
+                           "bytes":  36307,
+                           "match":  true
+                       },
+                       {
+                           "path":  ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/before/payload_source_fake.py.txt",
+                           "sha256":  "a10e2e5d4fc48343e86146c54f691d24315e04a55190216a0f887eca9f6095e1",
+                           "bytes":  10086,
+                           "match":  true
+                       },
+                       {
+                           "path":  ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/before/test_readiness_policy.py.txt",
+                           "sha256":  "0cee1488acb9a50f8163c504e973a51d9ee99439c8b43a820a8bc2e59dab56bf",
+                           "bytes":  44209,
+                           "match":  true
+                       },
+                       {
+                           "path":  ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/before/agent-binding.js.txt.txt",
+                           "sha256":  "4be8eb83f481f127538d429cd9c5873c775b5314719f1258c6067f62207c08de",
+                           "bytes":  20347,
+                           "match":  true
+                       },
+                       {
+                           "path":  ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/test-case-map-r4.json",
+                           "sha256":  "f00c7d44cbc36b6c2fd5bed1cda7264134bb32a842f1637fe7a0bc21e9dcf89f",
+                           "bytes":  64211,
+                           "match":  true
+                       },
+                       {
+                           "path":  ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/source-diff-summary.json",
+                           "sha256":  "bea215162a37345526b362362a7d6033877057eab72f2297a040ea6a4a01c324",
+                           "bytes":  6580,
+                           "match":  true
+                       },
+                       {
+                           "path":  ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/invocation-r4.json",
+                           "sha256":  "0cc559b2a9322e688e8eca22a214a9cd80b0738d7ffb5c63d555200eb3a95f6a",
+                           "bytes":  13822,
+                           "match":  true
+                       },
+                       {
+                           "path":  ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/fake-results-r4.json",
+                           "sha256":  "299aff420d0472037bc0c60f46db2b882e4b8f2fb99a1e1814e59460d09ec377",
+                           "bytes":  5829,
+                           "match":  true
+                       },
+                       {
+                           "path":  ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/integration-notes.md",
+                           "sha256":  "d9cf6b2e2ff42f70c8c0797e854989a1370142bd3344709b6cdfef8f1a30a467",
+                           "bytes":  6406,
+                           "match":  true
+                       },
+                       {
+                           "path":  ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/lane-a-notes.md",
+                           "sha256":  "4339e26da76158fbd61fb1f3359f0edf76e41091db6278b49b7e7f040b861958",
+                           "bytes":  7827,
+                           "match":  true
+                       },
+                       {
+                           "path":  ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/lane-b-notes.md",
+                           "sha256":  "45b66ec7427412a07347aaa68aaf1f3e83f1bfa60e82ea5dbee1de0416290d24",
+                           "bytes":  6583,
+                           "match":  true
+                       },
+                       {
+                           "path":  ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/lane-c-notes.md",
+                           "sha256":  "29d77f4442f7ebb928a9c9e3e57939314ebcbea7901380f0b1395fb8e89b79b3",
+                           "bytes":  7381,
+                           "match":  true
+                       },
+                       {
+                           "path":  ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/candidate.json",
+                           "sha256":  "b4dae85f12d6440c0c6c4a2f90e1c3b49395d47114aa5ee5860d6d2f03215720",
+                           "bytes":  19276,
+                           "match":  true
+                       },
+                       {
+                           "path":  ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01.md",
+                           "sha256":  "d0d0daa141798ea7897d23a033b365b38686b4036478b56b9f829a18f0471003",
+                           "bytes":  14910,
+                           "match":  true
+                       },
+                       {
+                           "path":  ".orchestration/handoffs/PREP-HYPERV-READINESS-001-03-r4-01.md",
+                           "sha256":  "a51f232eac8b1f6f6d7e66c2d701679b905bb7a7006a2e9c4d7cf4391106d1e3",
+                           "bytes":  8042,
+                           "match":  true
+                       },
+                       {
+                           "path":  ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/publication-integrity-r4.json",
+                           "sha256":  "ef150ae88ed4c64c24c274321ede7d5943bdc80a19112f3271ac4fd65e10a2b0",
+                           "bytes":  10460,
+                           "match":  true
+                       },
+                       {
+                           "path":  ".orchestration/reports/PM-hyperv-r4-pure-verification-20261004-01/run-20261004T134532716Z-cc838af614dd48bd91bd4f471fadd220/receipt.json",
+                           "sha256":  "a82393b556aaffa3f26b3c40ff30ba633d2e994f4ff8af159cb7a5a88e73821b",
+                           "bytes":  42717,
+                           "match":  true
+                       }
+                   ],
+    "after_runtime_pins":  [
+                               {
+                                   "path":  "pyproject.toml",
+                                   "sha256":  "55aff766409ac914d161f7c42ddfda7e8a8f8d80213791af6b23fe595423ce57",
+                                   "bytes":  1064,
+                                   "match":  true
+                               },
+                               {
+                                   "path":  ".venv/pyvenv.cfg",
+                                   "sha256":  "105b80924da90a9db4628d1ee6a6e7cf3518243aca2c39d2301db9aa6a93d1ca",
+                                   "bytes":  319,
+                                   "match":  true
+                               },
+                               {
+                                   "path":  ".venv/Scripts/python.exe",
+                                   "sha256":  "0b471133e110cfb53a061cad528ce8e517d7b9ac41a0a396c39ad795a487fc14",
+                                   "bytes":  274424,
+                                   "match":  true
+                               },
+                               {
+                                   "path":  ".venv/Lib/site-packages/__editable__.qa_visual_automation-0.1.0.pth",
+                                   "sha256":  "d106c5f16042a3ec9246a797d1c2e7d635bc0dac0891945636a17394dd84cb56",
+                                   "bytes":  111,
+                                   "match":  true
+                               },
+                               {
+                                   "path":  ".venv/Lib/site-packages/__editable___qa_visual_automation_0_1_0_finder.py",
+                                   "sha256":  "10f054d8d85c7c282fb0afb5323cafa3939037621b16ad74c3439d26498b79b4",
+                                   "bytes":  4151,
+                                   "match":  true
+                               }
+                           ],
+    "node_outcomes_source":  "Hashed raw pytest.xml testcase names and child failure/error/skipped records;not inferred from source inventory",
+    "evidence_pins":  [
+                          {
+                              "name":  "stdout.txt",
+                              "sha256":  "4c5fa8430b51f833660cf0b54bd4ad0f9258c3dab378b700c8d4954a8a4db362",
+                              "bytes":  588
+                          },
+                          {
+                              "name":  "stderr.txt",
+                              "sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                              "bytes":  0
+                          },
+                          {
+                              "name":  "pytest.xml",
+                              "sha256":  "b5778c5ee18077672671e309b2c3810f51820f37dba89f796e23abca26460cf1",
+                              "bytes":  114017
+                          }
+                      ],
+    "evidence_bytes_before_receipt":  114605
+}

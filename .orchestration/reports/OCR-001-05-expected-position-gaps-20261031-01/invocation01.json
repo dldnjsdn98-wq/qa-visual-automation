@@ -1,0 +1,142 @@
+{
+  "purpose": "OCR-001 nonnegative expected-position gaps contract correction",
+  "attempt": 1,
+  "cycle_maximum": 2,
+  "executable": "C:/Dev/qa-visual-automation/.venv/Scripts/python.exe",
+  "executable_sha256": "UNKNOWN_NOT_READ",
+  "arguments": [
+    "-B",
+    "-m",
+    "pytest",
+    "-q",
+    "-rs",
+    "-p",
+    "no:cacheprovider",
+    "--noconftest",
+    "--maxfail=1",
+    "tests/ocr/test_expected_position_gaps.py",
+    "--junitxml=C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-expected-position-gaps-20261031-01/pytest-01.xml"
+  ],
+  "cwd": "C:/Dev/qa-visual-automation",
+  "environment": {
+    "PYTEST_DISABLE_PLUGIN_AUTOLOAD": "1",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "PYTEST_ADDOPTS": "",
+    "PYTEST_PLUGINS": ""
+  },
+  "environment_observation": "Saved project pyvenv.cfg3.12.10/include-system-site-packages=false, Python metadata present274424bytes; no runtime import/version/native probe",
+  "prior_blockage": "No unresolved startup/permission failure known for this exact project pytest path; last source/pure project pytest18 PASS2026-10-30. Native/model/cache/Frontend EPERM lanes remain separate and are not retried.",
+  "scope": "Only new public verify_execute pure suite; no old suite/model/DB/HTTP/native OCR; plugin/cache/conftest/bytecode disabled",
+  "inputs": [
+    {
+      "path": "C:/Dev/qa-visual-automation/worker/ocr/schemas/v1/expected-snapshot.schema.json",
+      "bytes": 1322,
+      "sha256": "c6e8259ae47dd7dc88b65b811ecdc97f6c2bce422bf0aa607371c0ae87dba05b",
+      "snapshot": "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-expected-position-gaps-20261031-01/input-00.snapshot"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/worker/verification/adapter.py",
+      "bytes": 19271,
+      "sha256": "bf566a06cf277e17b5f2875ddec5992f35dcf00e477b04db008710e3acea7eae",
+      "snapshot": "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-expected-position-gaps-20261031-01/input-01.snapshot"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/tests/ocr/test_expected_position_gaps.py",
+      "bytes": 5161,
+      "sha256": "e8f55e536b72bf0b594de5ce4981b7695e677e39aa5588647f31766068449b31",
+      "snapshot": "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-expected-position-gaps-20261031-01/input-02.snapshot"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/worker/ocr/schemas/__init__.py",
+      "bytes": 9205,
+      "sha256": "3e9a7da0bb73e75f96e4bb71e05c00cd44ef924344aca48482afd7cceb22b902",
+      "snapshot": "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-expected-position-gaps-20261031-01/input-03.snapshot"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/worker/ocr/validation.py",
+      "bytes": 3050,
+      "sha256": "acd4204472d3fbc2f07c441a6831e863f5ef54545741a6fa72ee77b81ddcfe1e",
+      "snapshot": "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-expected-position-gaps-20261031-01/input-04.snapshot"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/worker/verification/assignment.py",
+      "bytes": 7614,
+      "sha256": "2818805068e5067ca69e619d65cc612b572c0ddcb150063b8274e1bc4b5c16ef",
+      "snapshot": "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-expected-position-gaps-20261031-01/input-05.snapshot"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/worker/verification/levenshtein.py",
+      "bytes": 1337,
+      "sha256": "6774d70c162e5944074760034d954d9496a547cfe6a13529b4600de4f43d0f70",
+      "snapshot": "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-expected-position-gaps-20261031-01/input-06.snapshot"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/worker/verification/normalization.py",
+      "bytes": 1300,
+      "sha256": "79ba9cd724e257418f987f84012db8bb37c42d4838ad45766431b5f6bcc95161",
+      "snapshot": "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-expected-position-gaps-20261031-01/input-07.snapshot"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/worker/ocr/errors.py",
+      "bytes": 1401,
+      "sha256": "51d24ecd1644a3dd1da86eee74592749099a6722f2ffb77ee1a4de5d2984fa40",
+      "snapshot": "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-expected-position-gaps-20261031-01/input-08.snapshot"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/worker/ocr/schemas/v1/verification-adapter-output.schema.json",
+      "bytes": 3321,
+      "sha256": "785b5dcbda5b548363463d1caf0811cdabb6ebc3cf996ad04b569861abf26b99",
+      "snapshot": "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-expected-position-gaps-20261031-01/input-09.snapshot"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/worker/ocr/schemas/v1/verification-config.schema.json",
+      "bytes": 704,
+      "sha256": "5e093e4bb6fcc28945b0e5b4d7fa7ab8bb503f0f866b3e17b11a65218e2511e4",
+      "snapshot": "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-expected-position-gaps-20261031-01/input-10.snapshot"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/worker/ocr/schemas/v1/canonical-regions.schema.json",
+      "bytes": 1552,
+      "sha256": "d8c7465376717a1f9ce109bb81b48465e76007d1154f300f18dda6e357cbc9db",
+      "snapshot": "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-expected-position-gaps-20261031-01/input-11.snapshot"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/architecture/phase-3-ocr-contract.md",
+      "bytes": 56878,
+      "sha256": "478fafdcf7d3876f9437137e382d41872f100dad40206a280da7551283e8dd44",
+      "snapshot": "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-expected-position-gaps-20261031-01/input-12.snapshot"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/AGENTS.md",
+      "bytes": 35926,
+      "sha256": "01209977bbbaa5bf2ad4e9b0f1890695b9d1e384e593be996aa46fe5794ae0a4",
+      "snapshot": "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-expected-position-gaps-20261031-01/input-13.snapshot"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/pyproject.toml",
+      "bytes": 1064,
+      "sha256": "55aff766409ac914d161f7c42ddfda7e8a8f8d80213791af6b23fe595423ce57",
+      "snapshot": "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-expected-position-gaps-20261031-01/input-14.snapshot"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/.venv/pyvenv.cfg",
+      "bytes": 319,
+      "sha256": "105b80924da90a9db4628d1ee6a6e7cf3518243aca2c39d2301db9aa6a93d1ca",
+      "snapshot": "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-expected-position-gaps-20261031-01/input-15.snapshot"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-control-native-fixture-20261030-01/owned-supervisor-r1.ps1",
+      "bytes": 7462,
+      "sha256": "bf866d245f5fb775da610e4fbf37083c30b73bed61fbbbbaf4dfa023e148bb33",
+      "snapshot": "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-expected-position-gaps-20261031-01/input-16.snapshot"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-expected-position-gaps-20261031-01/run01.ps1",
+      "bytes": 6082,
+      "sha256": "83719cc106c566db42dd2f48b72f2412dc27db77894dc7b940db4d8639e55908",
+      "snapshot": "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-expected-position-gaps-20261031-01/input-17.snapshot"
+    }
+  ],
+  "initial_owned_wait_ms": 20000,
+  "later_owned_poll_ms": 1000
+}

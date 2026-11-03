@@ -1,0 +1,128 @@
+{
+  "name": "prototype-ocr31210-contract-correction-dispatch",
+  "receipt": {
+    "status": "PASS_CHANGES_REQUESTED_INTAKE_AND_FIX_DISPATCH",
+    "tests_run": 0,
+    "delivery": "SEND_SUCCEEDED"
+  },
+  "checks": [
+    {
+      "bytes": 6407,
+      "sha256": "5541c683e8c02328c9d0e700f1995a9ab47c6ab2f8f30d1ea53f72fae4f5a8e0",
+      "path": ".orchestration/reports/REVIEW-ARCH-OCR-001-08-prototype-ocr31210-candidate-20261009-01.md"
+    },
+    {
+      "bytes": 2056,
+      "sha256": "e52781a8cc48f2691bfe34ce6046a2e79ad0d2fe330e6f05f40f37fcd0bcc3ab",
+      "path": ".orchestration/handoffs/REVIEW-ARCH-OCR-001-08-prototype-ocr31210-candidate-20261009-01.md"
+    },
+    {
+      "bytes": 2666,
+      "sha256": "9dccfac4693a42fc96c64065a19e25ee8a28af62026ac839555075ac74885dfa",
+      "path": ".orchestration/handoffs/PM-ocr31210-contract-correction-20261009-01.md"
+    }
+  ],
+  "operations": [
+    {
+      "value": "CONTRACT_CHANGES_REQUESTED_OWNER_CORRECTION",
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "ocr31210_candidate",
+        "status"
+      ]
+    },
+    {
+      "value": "CHANGES_REQUESTED",
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "ocr31210_candidate",
+        "tasks",
+        "REVIEW-ARCH-OCR-001",
+        "status"
+      ]
+    },
+    {
+      "value": {
+        "verdict": "CHANGES_REQUESTED",
+        "PM_receipt": "$EVENT_RECEIPT_PIN",
+        "finding": "R08-ARCH-OCR31210-001",
+        "status": "OPEN",
+        "scope": "Global structural vs reached-phase conditional-null precedence",
+        "severity": "P2",
+        "pins": [
+          {
+            "bytes": 6407,
+            "sha256": "5541c683e8c02328c9d0e700f1995a9ab47c6ab2f8f30d1ea53f72fae4f5a8e0",
+            "path": ".orchestration/reports/REVIEW-ARCH-OCR-001-08-prototype-ocr31210-candidate-20261009-01.md"
+          },
+          {
+            "bytes": 2056,
+            "sha256": "e52781a8cc48f2691bfe34ce6046a2e79ad0d2fe330e6f05f40f37fcd0bcc3ab",
+            "path": ".orchestration/handoffs/REVIEW-ARCH-OCR-001-08-prototype-ocr31210-candidate-20261009-01.md"
+          }
+        ]
+      },
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "ocr31210_candidate",
+        "tasks",
+        "REVIEW-ARCH-OCR-001",
+        "result"
+      ]
+    },
+    {
+      "value": "READY_CORRECTION_DISPATCHED",
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "ocr31210_candidate",
+        "tasks",
+        "ARCH-OCR-001",
+        "status"
+      ]
+    },
+    {
+      "value": {
+        "execution": "NOT_YET_OBSERVED",
+        "handoff": {
+          "bytes": 2666,
+          "sha256": "9dccfac4693a42fc96c64065a19e25ee8a28af62026ac839555075ac74885dfa",
+          "path": ".orchestration/handoffs/PM-ocr31210-contract-correction-20261009-01.md"
+        },
+        "requested_reasoning_effort": "medium",
+        "finding": "R08-ARCH-OCR31210-001",
+        "requested_model": "gpt-6.1-sol",
+        "delivery": "SEND_SUCCEEDED",
+        "actual_model": "unverified",
+        "difficulty": "medium",
+        "revision": "r1",
+        "reason": "One known semantic-priority fix and three bounded oracle variants"
+      },
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "ocr31210_candidate",
+        "tasks",
+        "ARCH-OCR-001",
+        "correction"
+      ]
+    },
+    {
+      "value": "02 one P2 validation precedence fix dispatched;08 newpin rereview after submission;05 waits contract acceptance,no live authority.",
+      "keys": [
+        "prototype_first_cut_20261009",
+        "next"
+      ]
+    },
+    {
+      "value": "PROTOTYPE_OCR31210_CONTRACT_CORRECTION",
+      "keys": [
+        "project_state_updates",
+        "current_milestone"
+      ]
+    }
+  ]
+}

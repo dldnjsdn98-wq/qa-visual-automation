@@ -1,0 +1,119 @@
+{
+  "operations": [
+    {
+      "expected": "IN_PROGRESS",
+      "value": "READY_FOR_REVIEW",
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_ready_preparation_20261023",
+        "source_diagnosis_20261024",
+        "status"
+      ]
+    },
+    {
+      "expected": null,
+      "value": {
+        "report_sha256": "fb9a3242e1589500fa455c91ec31fef971298a28866f92d867123187b9683f51",
+        "runtime_runs": 0,
+        "pins_match": true,
+        "tests": "NOT_RUN_SOURCE_DATA_ONLY",
+        "implementation_changes": 0,
+        "report": ".orchestration/reports/BACKEND-OCR-001-03-api-ready-diagnostic-design-20261024-01.md",
+        "handoff_sha256": "b0b392f0fbc3545ad4f6e2ea9ffe8c789ee408415b20be719de02db6884bb483",
+        "helper": {
+          "requested_reasoning": "high",
+          "requested_model": "gpt-6.1-sol",
+          "actual_model": "unverified",
+          "scope": "Independent outer exit source/evidence analysis",
+          "writes": 0,
+          "executions": 0,
+          "completion": "OWNER_REPORTED_COMPLETED_CLOSED",
+          "name": "Peirce",
+          "id": "01a1696e-2229-7d43-8974-a47fb7fec2bc"
+        },
+        "report_bytes": 16934,
+        "handoff": ".orchestration/handoffs/BACKEND-OCR-001-03-api-ready-diagnostic-design-20261024-01.md",
+        "handoff_bytes": 4233,
+        "PM_whole_read_pair": true
+      },
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_ready_preparation_20261023",
+        "source_diagnosis_20261024",
+        "submission"
+      ]
+    },
+    {
+      "expected": null,
+      "value": {
+        "verdict": "PENDING",
+        "requested_model": "gpt-6.1-sol",
+        "actual_model": "unverified",
+        "status": "READY",
+        "owner": "08",
+        "scope": "Diagnostic design delta only: six-field private protocol, connection ownership/cleanup and outer exit forwarding",
+        "runtime_authorized": false,
+        "dispatch_delivered": false,
+        "reason": "Concurrent lifecycle boundaries, strict protocol predicates and secret-safe failure observability",
+        "task": "REVIEW-OCR-001",
+        "requested_reasoning": "high",
+        "difficulty": "high"
+      },
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_ready_preparation_20261023",
+        "source_diagnosis_20261024",
+        "independent_review"
+      ]
+    },
+    {
+      "expected": "PROTOTYPE_API_READY_SOURCE_DIAGNOSIS_AFTER_FAILED_01",
+      "value": "PROTOTYPE_API_READY_DIAGNOSTIC_DESIGN_REVIEW",
+      "keys": [
+        "project_state_updates",
+        "current_milestone"
+      ]
+    },
+    {
+      "expected": [
+        "01",
+        "03"
+      ],
+      "value": [
+        "01",
+        "08"
+      ],
+      "keys": [
+        "project_state_updates",
+        "active_roles"
+      ]
+    },
+    {
+      "expected": [
+        "02",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09"
+      ],
+      "value": [
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "09"
+      ],
+      "keys": [
+        "project_state_updates",
+        "waiting_roles"
+      ]
+    }
+  ]
+}

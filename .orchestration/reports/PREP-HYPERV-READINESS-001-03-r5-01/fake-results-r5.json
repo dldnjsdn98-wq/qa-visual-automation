@@ -1,0 +1,86 @@
+{
+  "schema_version": 5,
+  "candidate_id": "PREP-HYPERV-READINESS-001/03/r5-01",
+  "task_id": "PREP-HYPERV-READINESS-001",
+  "scope": "STATIC_CORRECTION_ONLY",
+  "overall": "NOT_RUN_R5_CORRECTED_CANDIDATE",
+  "requested_model": "gpt-6.1-sol",
+  "requested_reasoning": "high",
+  "difficulty": "상",
+  "actual_model": "unverified",
+  "suite_started": false,
+  "collected": null,
+  "passed": null,
+  "failed": null,
+  "runs": [],
+  "executed_source_sha256": null,
+  "executed_candidate_sha256": null,
+  "exit_code": null,
+  "raw_receipt": null,
+  "execution_time": null,
+  "reason": "Exact r5 correction authority prohibits projectPython start/import,pytest collection/run,owner adapter/evaluator,PS/JS/wrapper/parser/runtime/native/host/VM/network calls. Separate meaningful current verification required; no human rerun request.",
+  "historical_execution": {
+    "candidate_id": "PREP-HYPERV-READINESS-001/03/r4-01",
+    "candidate_sha256": "b4dae85f12d6440c0c6c4a2f90e1c3b49395d47114aa5ee5860d6d2f03215720",
+    "receipt": {
+      "path": ".orchestration/reports/PM-hyperv-r4-pure-verification-20261004-01/run-20261004T134532716Z-cc838af614dd48bd91bd4f471fadd220/receipt.json",
+      "sha256": "a82393b556aaffa3f26b3c40ff30ba633d2e994f4ff8af159cb7a5a88e73821b",
+      "bytes": 42717
+    },
+    "result": "HUMAN_EXTERNAL_RECORDED480PASS_2.07s_EXIT0_BOUND_R4_ONLY",
+    "attribution": "Independent08 r4 report accepts this separate saved execution binding. Current r5 NOT_RUN is a new-source snapshot, not a rewrite or revocation of r4 binding closure007."
+  },
+  "findings": {
+    "closed_r4": [
+      "HYI08-001",
+      "HYI08-003",
+      "HYI08-004",
+      "HYI08-007"
+    ],
+    "open_r5_corrections": [
+      "HYI08-002",
+      "HYI08-005",
+      "HYI08-006"
+    ],
+    "owner_new_disposition": "CORRECTION_PROPOSED_ONLY",
+    "independent_result": "CHANGES_REQUESTED_NOT_EXECUTABLE"
+  },
+  "requirements": {
+    "F01": "NOT_RUN_R5_CANDIDATE",
+    "F02": "NOT_RUN_R5_CANDIDATE",
+    "F03": "NOT_RUN_R5_CANDIDATE",
+    "F04": "NOT_RUN_R5_CANDIDATE",
+    "F05": "NOT_RUN_R5_CANDIDATE",
+    "F06": "NOT_RUN_R5_CANDIDATE",
+    "F07": "NOT_RUN_R5_CANDIDATE",
+    "F08": "NOT_RUN_R5_CANDIDATE",
+    "F09": "NOT_RUN_R5_CANDIDATE",
+    "F10": "NOT_RUN_R5_CANDIDATE",
+    "F11": "NOT_RUN_R5_CANDIDATE",
+    "F12": "NOT_RUN_R5_CANDIDATE",
+    "F13": "NOT_RUN_R5_CANDIDATE",
+    "T1": "NOT_RUN_R5_CANDIDATE",
+    "T2": "NOT_RUN_R5_CANDIDATE",
+    "T3": "NOT_RUN_R5_CANDIDATE",
+    "T4": "NOT_RUN_R5_CANDIDATE",
+    "T5": "NOT_RUN_R5_CANDIDATE"
+  },
+  "actual_management": {
+    "launch": 0,
+    "R1": 0,
+    "R2": 0,
+    "R3": 0,
+    "input": 0,
+    "poll": 0,
+    "payload": "NOT_RUN",
+    "agent": "NOT_RUN",
+    "grant": "UNCONSUMED"
+  },
+  "source_binding": {
+    "candidate_manifest": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r5-01/candidate.json",
+    "test_map": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r5-01/test-case-map-r5.json",
+    "invocation": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r5-01/invocation-r5.json",
+    "note": "Final candidate externally pins exact9 source/tests/adapters and this snapshot; executed attribution remains null."
+  },
+  "remaining_gate": "PM separately admits meaningfully bound r5 pure verification and existing08 independently rereviews. Only after required gates may PM activate exact authorized native information-only attempt; no repeated human permission request needed for previously authorized necessary queries."
+}

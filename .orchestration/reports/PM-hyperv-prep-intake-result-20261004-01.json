@@ -1,0 +1,69 @@
+{
+  "status": "PASS",
+  "files": [
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/readiness.ps1",
+      "sha256": "3dea0d9e74810df766f4e089773471d4b15225ba2a8c6f7dcb0bab0f84ff5ca4",
+      "bytes": 12034
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/agent-binding.js.txt",
+      "sha256": "4be8eb83f481f127538d429cd9c5873c775b5314719f1258c6067f62207c08de",
+      "bytes": 20347
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/readiness_policy.py",
+      "sha256": "3b849f0add477cb4dcb7156f943dfc38727ea2dcd845f99a8ba7b69759b518a8",
+      "bytes": 36307
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/test_readiness_policy.py",
+      "sha256": "a97afe3489dcf69155ec20f9dba92e739fc61628b5e59bce0377ccf9573b234a",
+      "bytes": 44085
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/payload_source_fake.py",
+      "sha256": "a10e2e5d4fc48343e86146c54f691d24315e04a55190216a0f887eca9f6095e1",
+      "bytes": 10086
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/purepolicy-notes.md",
+      "sha256": "ca1d0383e041fde51f2a2bda7bbe60b4be5d3358a3dc0b6cb14ef4018232b91a",
+      "bytes": 5326
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/test-case-map.json",
+      "sha256": "774c7d9aeb7fe0e357f646beba59463e5932b922c6f38f170cc964d002ad1011",
+      "bytes": 6446
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/invocation.json",
+      "sha256": "472f820b590f5b24ab3903b3d3afad7d0c05c27cbc9c43fff95a8e892467520f",
+      "bytes": 10567
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/fake-results.json",
+      "sha256": "4ea7a8d0193779050bcc690886626a3e66e5fec5bec7dd8cd9c39cc10225984c",
+      "bytes": 7201
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/publication-integrity.json",
+      "sha256": "b5fbe2b97522ccf33143e61cca55ecb241c6fe75c85a19341781542817d14ecd",
+      "bytes": 6898
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03.md",
+      "sha256": "a3ab50b133898d025a0b295029cdac831630b99905f3c95cb892669b0256c456",
+      "bytes": 16310
+    },
+    {
+      "path": ".orchestration/handoffs/PREP-HYPERV-READINESS-001-03.md",
+      "sha256": "9411c621ca5dcf8f01e42da97266c71020f74d80a1f54eaed04b8f3bdd7427a6",
+      "bytes": 6894
+    }
+  ],
+  "total_bytes": 182501,
+  "source_receipt": "da5d73",
+  "exit_code": 0,
+  "scope": "READ_ONLY_HASH_AND_SIZE_INTAKE_NOT_CODE_TEST"
+}

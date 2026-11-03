@@ -1,0 +1,62 @@
+{
+  "revision": "prototype-ocr31210-guard-20261009-01",
+  "purpose": "Pure preparation evaluator: adopted 39 oracles and synthetic boundary variants",
+  "attempt": 2,
+  "maximum_attempts": 2,
+  "owner": "OCR-001/05",
+  "owner_shell_pid": 43956,
+  "started_at": "2026-10-09T22:14:52.6806467+09:00",
+  "finished_at": "2026-10-09T22:14:53.8579600+09:00",
+  "cwd": "C:\\Dev\\qa-visual-automation",
+  "requested_model": "gpt-6.1-sol",
+  "requested_reasoning": "high",
+  "actual_model": "unverified",
+  "command": "$env:PYTEST_DISABLE_PLUGIN_AUTOLOAD='1'; & '.\\.venv\\Scripts\\python.exe' -B -m pytest -q -rs -p no:cacheprovider tests/ocr/test_preparation_guard.py --junitxml=.orchestration/reports/OCR-001-05-prototype-ocr31210-guard-20261009-01/pytest-02.xml",
+  "environment": {
+    "bytecode": "disabled (-B)",
+    "pytest_cacheprovider": "disabled",
+    "PYTEST_DISABLE_PLUGIN_AUTOLOAD": "1"
+  },
+  "inputs": [
+    {
+      "path": "worker/ocr/preparation_guard.py",
+      "bytes": 20910,
+      "sha256": "18bd7a2496a9122dd04e516cdb30dbbe7c2c981262804253949a2931e781a294",
+      "snapshot": "preparation_guard.py"
+    },
+    {
+      "path": "tests/ocr/test_preparation_guard.py",
+      "bytes": 30768,
+      "sha256": "ab925fb9df7f5affc7072dea9e535d44c4cbf6b2e221ce064f17f9540021f248",
+      "snapshot": "test_preparation_guard-attempt02.py"
+    },
+    {
+      "path": "tests/ocr/preparation_guard_fixtures.py",
+      "bytes": 11065,
+      "sha256": "533c7457e8c4febe68253839d8aeddd2128ca08e4adfaf8169dd60f1be4cde3f",
+      "snapshot": "preparation_guard_fixtures.py"
+    },
+    {
+      "path": "docs/architecture/ocr31210-candidate-preparation-20261009-01.md",
+      "bytes": 30357,
+      "sha256": "3dd2f191eed9288decfee9cf5975afc69bbb9287e998a7d677053ec7f37f1d0f",
+      "snapshot": "contract.md"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 15721,
+      "sha256": "99145b016db5b87c3f37bddd9bda2d8118d57ec0a626b433773bc4b4c38e89be",
+      "snapshot": "AGENTS.md"
+    },
+    {
+      "path": ".orchestration/handoffs/PM-ocr31210-guard-implementation-20261009-01.md",
+      "bytes": 5014,
+      "sha256": "a4fcd07c33225899f8005cdad864bfa4c17f8974020e5f70b9b1f9515f9421a6",
+      "snapshot": "activation.md"
+    }
+  ],
+  "status": "PASS",
+  "exit_code": 0,
+  "synchronous_completion": true,
+  "correction": "Test harness only: install import trap after mock setup, scope traps to evaluator invocation, compare output/preservation after restoring pytest imports. Production source and literal oracle unchanged."
+}

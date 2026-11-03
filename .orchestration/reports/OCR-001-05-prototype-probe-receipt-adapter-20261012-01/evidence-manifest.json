@@ -1,0 +1,253 @@
+{
+  "revision": "prototype-probe-receipt-adapter-20261012-01",
+  "scope": "NAMED_FILES_ONLY_SOURCE_FAKE",
+  "count": 41,
+  "files": [
+    {
+      "path": "worker/ocr/preparation_probe_adapter.py",
+      "bytes": 26202,
+      "sha256": "1edf51b8c3904d345bb8de3b70cbaaed3a72e2a92f1d1f2a703682264f8fa0a2",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": "tests/ocr/test_preparation_probe_adapter.py",
+      "bytes": 64158,
+      "sha256": "415d9f886c73928e0f53b0e480eba678db2405bc1e6c674cff50922842276211",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 15721,
+      "sha256": "99145b016db5b87c3f37bddd9bda2d8118d57ec0a626b433773bc4b4c38e89be",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": "docs/prompts/05_ocr_verification.md",
+      "bytes": 2682,
+      "sha256": "564238023e5c7ae3de5c4f1fe76ee107394516d4a58b36540ee3e493ebfe8e17",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": "docs/architecture/probe-receipt-adapter-20261011-01.md",
+      "bytes": 20647,
+      "sha256": "d87b2e2c4d7cb467106d9eb95fa6b0eb645a295f7af24600dd82abea621226c2",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": ".orchestration/handoffs/PM-probe-adapter-implementation-20261012-01.md",
+      "bytes": 4901,
+      "sha256": "67f2833bf609334a1120d06007ac03658bb1f8348edea77f32814cdf85636496",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": ".orchestration/reports/REVIEW-OCR-001-08-prototype-probe-receipt-adapter-contract-20261012-01.md",
+      "bytes": 17906,
+      "sha256": "d9d717b725fe0b8f72cf2dd718aae7f22371d0d905302ef128d94402314e2abc",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": ".orchestration/handoffs/REVIEW-OCR-001-08-prototype-probe-receipt-adapter-contract-20261012-01.md",
+      "bytes": 8180,
+      "sha256": "b025d74bd224e9066959f231314c0e0e35d8f1d2b9c41d5d101dcbfe66bda2f1",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": "worker/ocr/preparation_windows_binding.py",
+      "bytes": 27063,
+      "sha256": "9338f17a131131448faa6971c980d3dc6195fdc891dd4a0d9c6b05a91b7ba3be",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": "worker/ocr/preparation_probe_supervisor.py",
+      "bytes": 31356,
+      "sha256": "06d742e281e59697950d337411053c3d5c872bd37ad5e53e864bf71b7b44b728",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": "pyproject.toml",
+      "bytes": 1064,
+      "sha256": "55aff766409ac914d161f7c42ddfda7e8a8f8d80213791af6b23fe595423ce57",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": ".orchestration/handoffs/TEMPLATE.md",
+      "bytes": 261,
+      "sha256": "c96c6986488e95cc0ef5042fdaa6f6568cfa37fafce4bc2de75ad595876d3b8f",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": ".orchestration/handoffs/PM-mcp-retry-exception-20261012-01.md",
+      "bytes": 2263,
+      "sha256": "089875a7849c1715c5d39e5d3f44a0cc85b18b0bbc0d7a494181de5e35512bf8",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": ".venv/Scripts/python.exe",
+      "bytes": 274424,
+      "sha256": "0b471133e110cfb53a061cad528ce8e517d7b9ac41a0a396c39ad795a487fc14",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-probe-receipt-adapter-20261012-01/AGENTS-before.md",
+      "bytes": 15721,
+      "sha256": "99145b016db5b87c3f37bddd9bda2d8118d57ec0a626b433773bc4b4c38e89be",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-probe-receipt-adapter-20261012-01/fixed-inputs-before.json",
+      "bytes": 1802,
+      "sha256": "bdecc367340e7b0576ea5d6a37c0f1a741bfca3d941bd420cc2cde935a4616c2",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-probe-receipt-adapter-20261012-01/shared-activation.json",
+      "bytes": 7396,
+      "sha256": "910fb99b2cd36a2430143308a636952e54a00789a348202e7151c94ab2afc7d1",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-probe-receipt-adapter-20261012-01/cycle-plan.md",
+      "bytes": 3652,
+      "sha256": "18e95c72f61a785ecb29709cf93fd0947ef2596d19df278d073d0b06863a2930",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-probe-receipt-adapter-20261012-01/runner-pin-before.json",
+      "bytes": 264,
+      "sha256": "e628136506a6d058b689d3332a971f6eb9656a298a228ae195a44e9b10abdc19",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-probe-receipt-adapter-20261012-01/approved-wrapper-input.json",
+      "bytes": 290,
+      "sha256": "72262f3c9f65974a74627278024163cc7a4e3b06a1d780b9f9be9ce3d140f45f",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-probe-receipt-adapter-20261012-01/run-fake-cycle.ps1",
+      "bytes": 5276,
+      "sha256": "ce8bdf2daed538a65966005a5317d759e6578a93b91f0f1165d228a8a04be2ae",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-probe-receipt-adapter-20261012-01/runner-preflight.json",
+      "bytes": 245,
+      "sha256": "1736f2ae058ee8595bd861a145eb84736a21c63bc73a0cb46d0e874b73d829c5",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-probe-receipt-adapter-20261012-01/fixed-inputs-preflight.json",
+      "bytes": 2382,
+      "sha256": "c5325500da168d3edaf97f36ef2595fb9bb8739c37941f3a9dc13693bcb333e5",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-probe-receipt-adapter-20261012-01/test-source-support-final.py",
+      "bytes": 64158,
+      "sha256": "415d9f886c73928e0f53b0e480eba678db2405bc1e6c674cff50922842276211",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-probe-receipt-adapter-20261012-01/support-final.json",
+      "bytes": 460,
+      "sha256": "8f65f6cc657e024816254c5d7c192da4b5fd599ba85995dad648bbeb4557d3c5",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-probe-receipt-adapter-20261012-01/support-result.json",
+      "bytes": 530,
+      "sha256": "0e9ee0f81d574dc62e123d388580bdb945a2ec74c7d5c866ca76224d8845e946",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-probe-receipt-adapter-20261012-01/run-inputs-before.json",
+      "bytes": 349,
+      "sha256": "770301dc09b234d719fa74b98a80b705c1c3f873c25488e16a034dc5137d0fca",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-probe-receipt-adapter-20261012-01/adapter-source-attempt01.py",
+      "bytes": 26202,
+      "sha256": "1edf51b8c3904d345bb8de3b70cbaaed3a72e2a92f1d1f2a703682264f8fa0a2",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-probe-receipt-adapter-20261012-01/test-source-attempt01.py",
+      "bytes": 64158,
+      "sha256": "415d9f886c73928e0f53b0e480eba678db2405bc1e6c674cff50922842276211",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-probe-receipt-adapter-20261012-01/attempt01-start.json",
+      "bytes": 1352,
+      "sha256": "adf5b70d6399ec94ec697df8c4b6e13fd669ecab5ba6496e7dab952239052d06",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-probe-receipt-adapter-20261012-01/attempt01.json",
+      "bytes": 1418,
+      "sha256": "e7616b3c27ad8ceb11d0a4b9757397c8f3bf28eebdea0f5c7450afc82ba6616f",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-probe-receipt-adapter-20261012-01/pytest-01.stdout.log",
+      "bytes": 264,
+      "sha256": "f2228ae0b9d08f302dea9f4e150833288c7ce490088a343d8adecc0bd693fd56",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-probe-receipt-adapter-20261012-01/pytest-01.stderr.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-probe-receipt-adapter-20261012-01/pytest-01.xml",
+      "bytes": 28163,
+      "sha256": "6f422c31c54dd3a12131a6d67f755cc3996b606ab71ae6cf87179cc4cf128df4",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-probe-receipt-adapter-20261012-01/run-inputs-after.json",
+      "bytes": 349,
+      "sha256": "770301dc09b234d719fa74b98a80b705c1c3f873c25488e16a034dc5137d0fca",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-probe-receipt-adapter-20261012-01/verify-evidence.ps1",
+      "bytes": 6680,
+      "sha256": "d450b04b5ead5058925e3f22b0c4afd78bc907aaa540dd32a4966060920382cd",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-probe-receipt-adapter-20261012-01/fixed-inputs-after.json",
+      "bytes": 2382,
+      "sha256": "c5325500da168d3edaf97f36ef2595fb9bb8739c37941f3a9dc13693bcb333e5",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-probe-receipt-adapter-20261012-01/runner-pin-after.json",
+      "bytes": 205,
+      "sha256": "d7705f9024e7f6262e7d408d15e9ed6bbc308d921bcc1fb80e535408cbf9c46d",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-probe-receipt-adapter-20261012-01/verification.json",
+      "bytes": 9176,
+      "sha256": "12f58ba0e43c2cda6c02c2c58485db7a8f950491108ee83c02a3996dbe82ffdc",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-probe-receipt-adapter-20261012-01/supplemental-authority.json",
+      "bytes": 377,
+      "sha256": "dbfdbcc3058b61c1f8c23481dddc39959f824a85fd3918dc6e9817899264339b",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-probe-receipt-adapter-20261012-01/static-integration.md",
+      "bytes": 3923,
+      "sha256": "243498ad5e49d9b33e5b3006841d5f109e96c05b752ea9d5ee32e4a94bc1f580",
+      "ancestry_nonreparse": true
+    }
+  ]
+}

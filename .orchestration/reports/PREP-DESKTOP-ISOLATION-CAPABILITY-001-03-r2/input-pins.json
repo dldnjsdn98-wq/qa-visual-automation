@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "scope": "EXPLICIT_NAMED_SAVED_INPUTS_ONLY",
+  "old_package_preserved": true,
+  "old_package_files": [
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03/readonly_handle_probe.py",
+      "bytes": 9573,
+      "sha256": "de5f7e23ccafcd81343eb409e5881b867126f718400f1ce530c1d56304362e7f"
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03/case-matrix.json",
+      "bytes": 3880,
+      "sha256": "b7a82e2fe8e8166eda427f97ebc817246e1b1ddb96e39512dd39b3b2af536eb6"
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03/static_validate.py",
+      "bytes": 2146,
+      "sha256": "253d4965828bca2e93b1061b7c50299c6d9eafcf2ef312c0a9e6241c0687bf15"
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03/static-result.json",
+      "bytes": 834,
+      "sha256": "a390c4d30a2c7bd5c53a47447cae4c3703cfa62357c9214fb9e495fbbcd74897"
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03/official-source-record.json",
+      "bytes": 1140,
+      "sha256": "8bfc2936dec24695966ad044bef9d9834b67e98b8b29d08d0bff5f3088d39ca9"
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03/windows-api-notes.md",
+      "bytes": 40189,
+      "sha256": "3c4dcf0dd8ac5a1d4c389100b918dad610d3844e4eb3ca570e34aca31877c61f"
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03/child-confinement-notes.md",
+      "bytes": 23878,
+      "sha256": "10bdf8622495b2596ac4e550052703521ce55260076e9a61b081ac056279123c"
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03.md",
+      "bytes": 20278,
+      "sha256": "02101fce1ac2ac92e32048c27e800c375d8fef8dc65a71fb58384d88d6e469dd"
+    },
+    {
+      "path": ".orchestration/handoffs/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03.md",
+      "bytes": 7206,
+      "sha256": "6cde04a5070e2f76dbc9166e1b04277cb5352b49bd150ff27c89f818ae30b31a"
+    }
+  ],
+  "authority_and_instruction_files": [
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03/output-manifest.json",
+      "bytes": 2556,
+      "sha256": "646cc21cd0d14f6bdfbc1e6cca5c788a6494d86e3cd1cc27b87749cbf0f64e03"
+    },
+    {
+      "path": ".orchestration/reports/REVIEW-DESKTOP-ISOLATION-PREPARATION-001-08.md",
+      "bytes": 25546,
+      "sha256": "44ce670ef9db5f61221d1f7704d3e2a3746b01dd4d677ab81a4eb841cabb7478"
+    },
+    {
+      "path": ".orchestration/handoffs/REVIEW-DESKTOP-ISOLATION-PREPARATION-001-08.md",
+      "bytes": 7893,
+      "sha256": "2bf273ec616bed1b70da16737a6022902a693f93e3c49b121d7bd2415ad29db2"
+    },
+    {
+      "path": ".orchestration/handoffs/REVIEW-DESKTOP-ISOLATION-PREPARATION-001-rework-r2-01.md",
+      "bytes": 9568,
+      "sha256": "4bc92bf1507d2fa2781a2288b374130436634ce94b37b868bd56cb766d6d2d02"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 4986,
+      "sha256": "8bfd85f93dccae1efb8a8aac5ff4ef810ab1045df179d5426133057be6ce761e"
+    },
+    {
+      "path": "docs/prompts/03_backend.md",
+      "bytes": 2618,
+      "sha256": "2f522843b5ebfc04ae80c2dce2198382e445f397548c20b05f0d508bdd2ed079"
+    }
+  ],
+  "runtime": {
+    "path": ".pytest_cache/agent-clean-win/Scripts/python.exe",
+    "bytes": 274424,
+    "sha256": "0b471133e110cfb53a061cad528ce8e517d7b9ac41a0a396c39ad795a487fc14",
+    "qualification": "STATIC_AND_PURE_FAKE_HELPER_TESTS_ONLY_NOT_WINDOWS_API"
+  }
+}

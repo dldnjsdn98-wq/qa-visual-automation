@@ -1,0 +1,40 @@
+{
+  "task": "BACKEND-OCR-001",
+  "scope": "48 new bounded static PE import tests only",
+  "authority": "PM native-imports direct delegation 2026-10-31",
+  "plan_sha256": "a0d2dd971ef2f3c76f1235beba47123764f1dad91c73c451b0d34a28381c1b53",
+  "attempt": 1,
+  "cycle_maximum": 2,
+  "automatic_retry": false,
+  "executable": "C:\\Dev\\qa-visual-automation\\.venv\\Scripts\\python.exe",
+  "arguments": [
+    "-B",
+    "-m",
+    "pytest",
+    "-q",
+    "-p",
+    "no:cacheprovider",
+    "--noconftest",
+    "tests/backend/test_desktop_builder_binding.py",
+    "-k",
+    "pe_imports",
+    "--tb=short"
+  ],
+  "cwd": "C:\\Dev\\qa-visual-automation",
+  "environment": {
+    "PYTHONNOUSERSITE": "1",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "PYTHONPYCACHEPREFIX": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-native-imports-20261031-01\\unused-pycache",
+    "PYTEST_DISABLE_PLUGIN_AUTOLOAD": "1",
+    "PYTEST_ADDOPTS": "",
+    "PYTEST_PLUGINS": "",
+    "PYTHONHOME": null,
+    "PYTHONOPTIMIZE": null,
+    "PYTHONINSPECT": null,
+    "PYTHONPATH": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01\\crypto-target;C:\\Dev\\qa-visual-automation",
+    "TMP": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-native-imports-20261031-01\\execution-1\\tmp",
+    "TEMP": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-native-imports-20261031-01\\execution-1\\tmp"
+  },
+  "wrapper_pid": 64304,
+  "started_utc": "2026-10-31T07:33:08.6663156+00:00"
+}

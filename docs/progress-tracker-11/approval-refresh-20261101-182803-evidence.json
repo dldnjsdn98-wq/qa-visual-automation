@@ -1,0 +1,67 @@
+{
+  "cutoffAt": "2026-11-01T09:28:53.393Z",
+  "reason": "Actual delivered PM extra-one exception question",
+  "before": [
+    {
+      "path": "docs/progress-tracker-11/tracker-input.json",
+      "stored": "docs/progress-tracker-11/history/approval-refresh-20261101-182803/tracker-input.json",
+      "bytes": 48283,
+      "sha256": "83a4cb1f9e360167598ee790a367cd6dc005d9accc5709cbd9b06efe601c3606"
+    },
+    {
+      "path": "docs/progress-tracker-11/tracker-template.html",
+      "stored": "docs/progress-tracker-11/history/approval-refresh-20261101-182803/tracker-template.html",
+      "bytes": 77983,
+      "sha256": "97c96365e98d455c0fe5a50bf9aebd9782fb1e4c6ae7ec066d3ea7eb358eeb1f"
+    },
+    {
+      "path": "docs/progress-tracker-11/tracker-state.json",
+      "stored": "docs/progress-tracker-11/history/approval-refresh-20261101-182803/tracker-state.json",
+      "bytes": 48569,
+      "sha256": "9a703681d8d771330d179c2c058d10e0207ff28618d28ef16ea0f22d7b757fb9"
+    },
+    {
+      "path": "docs/progress-tracker-11/index.html",
+      "stored": "docs/progress-tracker-11/history/approval-refresh-20261101-182803/index.html",
+      "bytes": 118040,
+      "sha256": "bbab3419f9b65bd0f3413e2d24258e59116e047c8ce458be9716ef4c3afbd4ca"
+    }
+  ],
+  "sources": [
+    {
+      "path": ".orchestration/EXECUTION_BOARD.json",
+      "stored": "docs/progress-tracker-11/history/approval-refresh-20261101-182803/EXECUTION_BOARD.json",
+      "bytes": 139993,
+      "sha256": "21618e160c84c2800d196aebf8109fabb7bdf0a92b88bca3bb9eb67b7515596b"
+    },
+    {
+      "path": "AGENTS.md",
+      "stored": "docs/progress-tracker-11/history/approval-refresh-20261101-182803/AGENTS.md",
+      "bytes": 43462,
+      "sha256": "5afc4b237e5b57b0736bf7559db8dab0397e97db38099935cf8cfd78f13bd749"
+    }
+  ],
+  "request": {
+    "thread": "01a06f36-8c18-7e01-8783-34f726415b9b",
+    "turn": "01a1966f-9775-7ac1-b976-ae4a18983515",
+    "message": "msg_06edbfa1d7c10dc4016ae70623bd788191987fb25594be578b",
+    "question": "기존2회소진보존·추가1회실행승인여부",
+    "scope": "Local preflight/copy/compile1/link1/static PE check;never run generated program",
+    "limits": "Preflight failure consumes1;no retry;uncertain exit stops followup;timeout not guaranteed forced termination",
+    "authority": "Explicit user exception required by independent review;ordinary test autonomy does not reset exhausted grant"
+  },
+  "boardStatus": "BLOCKED_INTERNAL",
+  "draft": [
+    {
+      "path": "docs/progress-tracker-11/tracker-input.json",
+      "bytes": 49071,
+      "sha256": "85649cc642c20f910e329bde0a2c5b163b90b018a5a642e182b1429eccc606dd"
+    },
+    {
+      "path": "docs/progress-tracker-11/tracker-template.html",
+      "bytes": 77948,
+      "sha256": "d67bba2d8a11919b8573dbb87c8ccd4c6b5471ac1c369459f590b2ca026970a0"
+    }
+  ],
+  "validation": "validateInput/baseline21 bindingPASS;pending1;tests/browser/publishNOT_RUN"
+}

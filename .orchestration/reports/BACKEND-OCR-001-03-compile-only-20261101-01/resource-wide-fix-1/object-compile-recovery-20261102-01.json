@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "task": "BACKEND-OCR-001",
+  "owner": "03",
+  "status": "ABNORMAL_OUTER_EXIT_RECOVERY_ONLY_CHILD_AND_HANDLE_CLOSURE_UNKNOWN",
+  "requested_model": "gpt-6.1-sol/high",
+  "actual_model": "unverified",
+  "observed_utc": "2026-11-02T12:50:46.8437006+00:00",
+  "scope": "Storedownexecution/ownartifact readonly diagnosis;no compiler/test/generation/wrapper re-execution orprocessquery",
+  "original_execution": {
+    "thread_id": "01a06f50-21ad-7d41-9c55-676bf7d3d4fd",
+    "turn_id": "01a1974f-f70a-77f0-951d-4cf2c421080a",
+    "item_id": "exec-926f2774-b264-4bef-b664-fbc258324338",
+    "tool_session_id": "42528",
+    "session_id_is_not_OS_PID": true,
+    "status": "failed",
+    "outer_exit_code": 1073807364,
+    "duration_ms": 46635.7068,
+    "started_at_ms": 1793540242964,
+    "completed_at_ms": 1793540289600,
+    "aggregated_output_chars": 0,
+    "session_observed": "Original finalpoll c3b956 returned exit1073807364,no pending session. Current recovery didnot re-poll/relaunch it."
+  },
+  "binding": {
+    "path": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/resource-wide-fix-1/stage2-final-binding.json",
+    "length": 14361,
+    "sha256": "8275ce683674d9a5b342e2da5c7c63c2304f52593a9dd9cb84bb1e875439e5fa",
+    "current_hash_verified": true,
+    "approval": "PM adoption08 ACCEPTED_RESOURCE_WIDE_FINAL_COMPILE_BINDING_PREPARATION_ONLY finding0 followed exactone-cl activation",
+    "meaning": "Pin fixes data/argv/control/read/process constraints;does not itself pin the later inline wrapper bytes"
+  },
+  "exact_actual_body": {
+    "source": "C:/Users/dldnj/.codex/sessions/2026/09/05/rollout-2026-09-05T11-05-17-01a06f50-21ad-7d41-9c55-676bf7d3d4fd.jsonl",
+    "event_line": 38128,
+    "event_timestamp": "2026-11-01T13:38:09.601Z",
+    "field": "payload.item.command[2]",
+    "UTF8_bytes": 24141,
+    "sha256": "b5d5a424bb32b471ccd0dd165fee7bdc5a9d21a98bb10a23b5098443a7c1e94c",
+    "binding_pin_literal_present": true,
+    "first_global_retention_index_0based": 18699,
+    "evidence_guard_index_0based": 18795,
+    "result_CreateNew_index_0based": 23260,
+    "second_global_retention_index_0based": 23673,
+    "retention_loop_index_0based": 24019,
+    "executed_reach": "UNKNOWN;storedbody is intended code,not evidence any particular branch ran"
+  },
+  "UNKNOWN_write_failure_delta": {
+    "code": "if($qaUnknown){$global:qaResourceWideCompileUnknown=@($qaLocks,$qaChildren,$qaObserver,$qaObj)} before final evidence try;catch qaEvidenceFailure;repeat global refs then try/catch Wait-UncertainOwned and infinite samecaller wait",
+    "initialization": "qaObserver/qaObserverHash explicitly null before preflight",
+    "effect_if_reached": "Intends to retain in-process refs when evidence write fails;cannot preserve refs after outerhost termination and is not proof containmentran",
+    "review": "Sidecar sol/high staticreview of earlierproposedwrapper identified evidence-write bypass plus namespace limitation. Owner added containmentdelta then parserreported0errors. Nullinitialization was added afterlastparse. No evidence finalexact24141bytebody or thisdelta received independent08 review beforeactualcall. 08 priorapproval covered fixedbinding,not thislaterterminationdelta.",
+    "namespace": "Approvedbasis held/named snapshots explicitlynot atomicparentseal;owner retained scope and reported transientnamespace risk,notfullstabilityPASS"
+  },
+  "observed_artifacts": {
+    "tool": "bb475f",
+    "state": "object-compile-result.json and object-compile-1 absent at recovery;therefore exact preflight/intent/process/terminal/stdout/stderr/OBJ/coff/stop children unavailable",
+    "not_inferred": "Absence doesnot prove CLI0,child0,initialcheckscomplete,normalclosure,or no sideeffects",
+    "existing_failure_outputs_modified": 0
+  },
+  "execution_status": {
+    "wrapper_started": "OBSERVED outercommand session",
+    "furthest_runtime_branch": "UNKNOWN",
+    "initial_input_admission": "UNKNOWN",
+    "cl_started": "UNKNOWN",
+    "actual_cl_invocations": "UNKNOWN",
+    "child_PID": "UNKNOWN",
+    "child_starttime": "UNKNOWN",
+    "child_exit": "UNKNOWN",
+    "capture_EOF_COPY_FLUSH_DISPOSE": "UNKNOWN",
+    "input_handle_count_and_closure": "UNKNOWN",
+    "OBJ": "NOT_OBSERVED",
+    "COFF": "NOT_OBSERVED",
+    "globalquiet": "UNKNOWN",
+    "compiler_success": "NOT_ESTABLISHED"
+  },
+  "reference_recovery": {
+    "same_OS_wrapper_Process_SafeHandle_tasks": "Unavailable from newturn;no stored wrapperPID/start/handle or childidentity;functionsstore oldscript unavailable",
+    "persisted_refs": "No accessible persisted liveProcess/Stream objects. Exactcode recovered only.",
+    "unknown_not_cleared": true,
+    "no_exitcode_cause_inferred": true
+  },
+  "next_bounded_observation_proposal": {
+    "target": "Existing tool session42528 and exactapp event exec-926f2774 only",
+    "method": "PM/toolprovider disposition may inspect retainedsession ownership/termination metadata if available;need real wrapperPID+starttime/childPID+starttime before any exactProcess lookup",
+    "current_limit": "No knownOSidentity;do not guessPID or enumerate processes by name. No additional observation executed.",
+    "execution": "No rerun or reset;08 narrow recoveryreview thenPM exactdisposition"
+  },
+  "actual_operations": {
+    "own_artifact_metadata_read": true,
+    "binding_hash_read_bytes": 14361,
+    "exact_own_rollout_search_and_parse": true,
+    "rollout_IO_total": "NOT_INSTRUMENTED;not folded into compile readbudgetPASS",
+    "new_recovery_data_write": 1,
+    "compiler": 0,
+    "test": 0,
+    "generator": 0,
+    "wrapper": 0,
+    "process_host_query": 0,
+    "kill_cancel": 0,
+    "original_outputs_modified": 0,
+    "sharedboard_changes": 0,
+    "source_changes": 0,
+    "install_DB_security_delete_push_deploy": 0
+  },
+  "preserved": "Originalexactone-cl attempt consumed includingpreflight;past grants untouched. UNKNOWN remains. InstallationUSER_REPORTED only/productionUNCONFIGURED/C4018unverified thisrun;no native/product/Phase3 acceptance."
+}

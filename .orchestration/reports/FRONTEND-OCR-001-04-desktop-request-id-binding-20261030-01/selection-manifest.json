@@ -1,0 +1,93 @@
+{
+  "pattern": "desktop request-id binding",
+  "sourceDeclaredGroups": [
+    {
+      "file": "desktop-request-id-binding.test.ts",
+      "describe": "desktop request-id binding",
+      "selected": 48,
+      "skipped": 0,
+      "declaredGroups": [
+        [
+          "accepts exactly lowercase ASCII UUIDv4 variant %s on both actual paths",
+          4
+        ],
+        [
+          "rejects $label in predicate, actual request, expected and echoed error IDs",
+          35
+        ],
+        [
+          "requires the exact same valid ID for the active request and negative response",
+          1
+        ],
+        [
+          "correlates escaped spellings by decoded canonical identity on both actual paths",
+          1
+        ],
+        [
+          "removes only codec pending, retains dispatch denial and unresolved gates: %s",
+          5
+        ],
+        [
+          "retains independent safe-message Unicode validation and UNKNOWN semantics",
+          1
+        ],
+        [
+          "does not normalize, generate, retry, dispatch, log or access IO on either path",
+          1
+        ]
+      ]
+    },
+    {
+      "file": "desktop-ipc-preflight.test.ts",
+      "describe": "desktop control preflight (never dispatchable)",
+      "selected": 24,
+      "skipped": 105,
+      "declaredGroups": [
+        [
+          "desktop request-id binding rejects structurally invalid request identity: %j",
+          10
+        ],
+        [
+          "desktop request-id binding rejects formerly opaque identity: %j",
+          6
+        ],
+        [
+          "desktop request-id binding preserves fatal UTF-8 checks in payload with canonical identity: $invalid",
+          6
+        ],
+        [
+          "desktop request-id binding keeps BOM rejection and explicit Unicode U+FFFD in payload",
+          1
+        ],
+        [
+          "desktop request-id binding counts multibyte payload bytes with canonical identity and preserves view bounds",
+          1
+        ]
+      ]
+    },
+    {
+      "file": "desktop-control-error.test.ts",
+      "describe": "closed Desktop CONTROL error inspection",
+      "selected": 11,
+      "skipped": 133,
+      "declaredGroups": [
+        [
+          "desktop request-id binding rejects invalid expected identity even when echoed: %j",
+          5
+        ],
+        [
+          "desktop request-id binding rejects nonstring echoed or supplied identity: %j",
+          5
+        ],
+        [
+          "desktop request-id binding correlates canonical identity without normalizing formerly opaque values",
+          1
+        ]
+      ]
+    }
+  ],
+  "expectedSelected": 83,
+  "expectedSkipped": 238,
+  "runtimeAggregate": "83 passed,238 skipped,321 total,3 files passed; raw6de755. Per-case names are declared by source; default successful reporter supplies aggregate counts, not a per-test trace.",
+  "skippedStatus": "NOT_RUN in this cycle; old129/144PASS not inherited as current PASS"
+}

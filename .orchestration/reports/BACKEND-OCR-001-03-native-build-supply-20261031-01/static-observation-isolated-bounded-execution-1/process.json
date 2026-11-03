@@ -1,0 +1,13 @@
+{
+  "child": {
+    "pid": 59396,
+    "start_utc": "2026-10-31T10:30:23.3978878Z",
+    "retained_handle": "8c8"
+  },
+  "wrapper": {
+    "pid": 45172,
+    "start_utc": "2026-10-31T10:30:22.9619834Z",
+    "invocation": "c495891b-61a4-4193-ac81-a9ccc27aecfc"
+  },
+  "identity_safe": true
+}

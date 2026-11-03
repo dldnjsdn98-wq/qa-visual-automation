@@ -1,0 +1,7 @@
+{
+  "chunk_id": "7a4e36",
+  "wall_time_seconds": 0.3530651,
+  "exit_code": 0,
+  "original_token_count": 124,
+  "output": "START_UTC=2026-10-30T09:13:18.8959367Z\r\nPASS same receiver, option identity, extra args and exact return value\nPASS identical synchronous error rethrown with code only\nPASS logging failure cannot prevent spawn or replace its return/error\nPASS unrelated command passes through without logs\nPASS no environment or connection stream inspected or logged\nPASS asynchronous error event retains default throw and adds no listener\nMOCK_CHECKS_PASSED=6\nEND_UTC=2026-10-30T09:13:19.0952006Z\r\nEXIT_CODE=0\r\n"
+}

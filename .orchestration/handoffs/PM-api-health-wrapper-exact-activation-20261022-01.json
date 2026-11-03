@@ -1,0 +1,18 @@
+{
+  "scope": "CORRECTED_PURE_WRAPPER_EXACT_ONE",
+  "execution_authorized": true,
+  "max_test_invocations": 1,
+  "grant_id": "b2c2ee16f9ed42d4b0d6059e59cc99a0",
+  "wrapper_sha256": "25078f72b02dfb5a0a4849432fce700811bc1005882e21b1b1866ff829b95597",
+  "result_directory": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-api-health-wrapper-validation-20261022-01",
+  "prior_stop_sha256": "194f48260717a99e69a606a712e6d2d82f382600a0699929e995c9b46a57493c",
+  "human_thread": "01a0d49d-f040-7e93-954c-25fcebdae0a8",
+  "human_message": "01a16404-cb76-7251-8409-7af44066c58e",
+  "question_message": "msg_09c0797b077f9541016ada1dd2f7fc81918a68597363afc6af",
+  "human_text": "승인",
+  "PM_direct_read": true,
+  "runtime_activated": false,
+  "failure_unknown_publication": "STOP_NO_RETRY",
+  "precheck_consumes_wrapper": true,
+  "created_utc": "2026-10-22T14:37:58.1273932+00:00"
+}

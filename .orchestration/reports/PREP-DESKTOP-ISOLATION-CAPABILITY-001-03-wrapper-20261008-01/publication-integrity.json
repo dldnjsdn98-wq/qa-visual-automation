@@ -1,0 +1,620 @@
+{
+  "schema": "management-wrapper-publication-integrity/1",
+  "revision": "management-wrapper-preparation-20261008-01",
+  "status": "READY_FOR_REVIEW_STATIC_WRAPPER_ONLY",
+  "outputs": [
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-wrapper-20261008-01/contract-fixtures.json",
+      "bytes": 42426,
+      "sha256": "e3cbbfb72398a5f76c3a4633b889c16a58b03ad97fc570d55a734bdad43aa977"
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-wrapper-20261008-01/control.py",
+      "bytes": 22016,
+      "sha256": "cd9127a790213f7e223bae14e2738e08c11174e81481c40e3f523e557e4115e6"
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-wrapper-20261008-01/core.py",
+      "bytes": 18443,
+      "sha256": "69bd79b43c2245da746723359855338a0e31ecd84f5b8034ff243c94fd9bcbc0"
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-wrapper-20261008-01/coverage.json",
+      "bytes": 5475,
+      "sha256": "66382ce6ef35dc665a18b380c3ce3b138d78218f8f667c859ab24f7164894975"
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-wrapper-20261008-01/fixtures.py",
+      "bytes": 6054,
+      "sha256": "917be54f0751eb3bb869b8268a960495ba18fae108dd4a0bd590b63075e365ad"
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-wrapper-20261008-01/interfaces.md",
+      "bytes": 2537,
+      "sha256": "daec6e7eb14e89170884d9c2102e761297040a3c98293a471add7289c9db7c02"
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-wrapper-20261008-01/ledger.py",
+      "bytes": 19232,
+      "sha256": "09c0f6554ba4fc56abbc0c15dd21ecf94c9541d55b960c0ace66bd3a75e03305"
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-wrapper-20261008-01/observation.py",
+      "bytes": 18345,
+      "sha256": "a20d6bd8a586a57cfe39fa2b492835e0ad17f6c3b3b4251f43263aac2205e0a6"
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-wrapper-20261008-01/preflight.py",
+      "bytes": 11893,
+      "sha256": "58c6f151861efbdd71b54df473974e5b3933448094ca4fa742928fb982510117"
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-wrapper-20261008-01/README.md",
+      "bytes": 11908,
+      "sha256": "742f4644efe7d66afd17be87654bfd8e68108369769f2b4d48c054b8a94ae094"
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-wrapper-20261008-01/run_fake.py",
+      "bytes": 9923,
+      "sha256": "5ad34902cd668c236ef763ae5f691240053038f2d23fa2270ec986703c3667e9"
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-wrapper-20261008-01/shared.py",
+      "bytes": 5001,
+      "sha256": "0ec06eaa66af3696b955a09be766a9a79cdbb7ee4584dbc1a60a36a863753a11"
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-wrapper-20261008-01/static-cases.json",
+      "bytes": 11644,
+      "sha256": "f014333f252e1ae0edfea978ac09e470c6d36ef9a17a772777d89caacd6afea3"
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-wrapper-20261008-01/test_control.py",
+      "bytes": 26249,
+      "sha256": "0768c57b9e83ad02bf45fa886e64862facabb86cd1efa4ba32eb005b84dadc80"
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-wrapper-20261008-01/test_core.py",
+      "bytes": 20697,
+      "sha256": "e68462dc03799399bc0699f50c01f54a693c64273071ba7fc496d57859f5104f"
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-wrapper-20261008-01/test_ledger.py",
+      "bytes": 20790,
+      "sha256": "c2835355b378e92dea501c1715d2bf33922b36c9d9763f3184ed1adcd05eeab4"
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-wrapper-20261008-01/test_observation.py",
+      "bytes": 21248,
+      "sha256": "4ce4101f5902b054533272d456615c8b8b8e55363cc196403740ddf0d4768143"
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-wrapper-20261008-01/test_validation.py",
+      "bytes": 33929,
+      "sha256": "b1bf92c359c064a1d3dd7909af2d2a5858778d907d2e6ad8b52df44ed9ba7740"
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-wrapper-20261008-01/validation.py",
+      "bytes": 67641,
+      "sha256": "73fec4d440ac5dbc19313df4b9bce0caf61b0ad6e21ed6eda589453ca957782b"
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-wrapper-20261008-01/wrapper-inputs.json",
+      "bytes": 20254,
+      "sha256": "b8e7f7c95b64014f725857fb528b5eeb65665f1940b7e499f833d8202ca1cd3d"
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-wrapper-20261008-01/wrapper.ps1",
+      "bytes": 25542,
+      "sha256": "ff6be0957614b902a05f75d93e83f7ef32b81eeb57178a05581939c72342ca9a"
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-wrapper-20261008-01.md",
+      "bytes": 18030,
+      "sha256": "ffa0e64a844ebb991f11d778b50e39e1287d32d22c30996d01400d0fc592284f"
+    },
+    {
+      "path": ".orchestration/handoffs/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-wrapper-20261008-01.md",
+      "bytes": 4215,
+      "sha256": "9e1709fffe54ea213868c5830cbb75ed355f8e58a86c630b872c0b7a4f8d5fe1"
+    }
+  ],
+  "sourceBindings": [
+    {
+      "bytes": 42426,
+      "name": "contract-fixtures.json",
+      "sha256": "e3cbbfb72398a5f76c3a4633b889c16a58b03ad97fc570d55a734bdad43aa977"
+    },
+    {
+      "bytes": 22016,
+      "name": "control.py",
+      "sha256": "cd9127a790213f7e223bae14e2738e08c11174e81481c40e3f523e557e4115e6"
+    },
+    {
+      "bytes": 18443,
+      "name": "core.py",
+      "sha256": "69bd79b43c2245da746723359855338a0e31ecd84f5b8034ff243c94fd9bcbc0"
+    },
+    {
+      "bytes": 5475,
+      "name": "coverage.json",
+      "sha256": "66382ce6ef35dc665a18b380c3ce3b138d78218f8f667c859ab24f7164894975"
+    },
+    {
+      "bytes": 6054,
+      "name": "fixtures.py",
+      "sha256": "917be54f0751eb3bb869b8268a960495ba18fae108dd4a0bd590b63075e365ad"
+    },
+    {
+      "bytes": 2537,
+      "name": "interfaces.md",
+      "sha256": "daec6e7eb14e89170884d9c2102e761297040a3c98293a471add7289c9db7c02"
+    },
+    {
+      "bytes": 19232,
+      "name": "ledger.py",
+      "sha256": "09c0f6554ba4fc56abbc0c15dd21ecf94c9541d55b960c0ace66bd3a75e03305"
+    },
+    {
+      "bytes": 18345,
+      "name": "observation.py",
+      "sha256": "a20d6bd8a586a57cfe39fa2b492835e0ad17f6c3b3b4251f43263aac2205e0a6"
+    },
+    {
+      "bytes": 11893,
+      "name": "preflight.py",
+      "sha256": "58c6f151861efbdd71b54df473974e5b3933448094ca4fa742928fb982510117"
+    },
+    {
+      "bytes": 11908,
+      "name": "README.md",
+      "sha256": "742f4644efe7d66afd17be87654bfd8e68108369769f2b4d48c054b8a94ae094"
+    },
+    {
+      "bytes": 9923,
+      "name": "run_fake.py",
+      "sha256": "5ad34902cd668c236ef763ae5f691240053038f2d23fa2270ec986703c3667e9"
+    },
+    {
+      "bytes": 5001,
+      "name": "shared.py",
+      "sha256": "0ec06eaa66af3696b955a09be766a9a79cdbb7ee4584dbc1a60a36a863753a11"
+    },
+    {
+      "bytes": 11644,
+      "name": "static-cases.json",
+      "sha256": "f014333f252e1ae0edfea978ac09e470c6d36ef9a17a772777d89caacd6afea3"
+    },
+    {
+      "bytes": 26249,
+      "name": "test_control.py",
+      "sha256": "0768c57b9e83ad02bf45fa886e64862facabb86cd1efa4ba32eb005b84dadc80"
+    },
+    {
+      "bytes": 20697,
+      "name": "test_core.py",
+      "sha256": "e68462dc03799399bc0699f50c01f54a693c64273071ba7fc496d57859f5104f"
+    },
+    {
+      "bytes": 20790,
+      "name": "test_ledger.py",
+      "sha256": "c2835355b378e92dea501c1715d2bf33922b36c9d9763f3184ed1adcd05eeab4"
+    },
+    {
+      "bytes": 21248,
+      "name": "test_observation.py",
+      "sha256": "4ce4101f5902b054533272d456615c8b8b8e55363cc196403740ddf0d4768143"
+    },
+    {
+      "bytes": 33929,
+      "name": "test_validation.py",
+      "sha256": "b1bf92c359c064a1d3dd7909af2d2a5858778d907d2e6ad8b52df44ed9ba7740"
+    },
+    {
+      "bytes": 67641,
+      "name": "validation.py",
+      "sha256": "73fec4d440ac5dbc19313df4b9bce0caf61b0ad6e21ed6eda589453ca957782b"
+    },
+    {
+      "bytes": 25542,
+      "name": "wrapper.ps1",
+      "sha256": "ff6be0957614b902a05f75d93e83f7ef32b81eeb57178a05581939c72342ca9a"
+    }
+  ],
+  "coreInputPins": [
+    {
+      "path": "docs/architecture/q0-management-admission-amendment.md",
+      "sha256": "42a7cf1fcb296a5f84cdce26f39a04199f25885320c5c02fcdf910bbc87ec619",
+      "bytes": 39043
+    },
+    {
+      "path": ".orchestration/reports/ARCH-DESKTOP-Q0-SPEC-001-02-management-20261005-01/input-pins.md",
+      "sha256": "9734e71facc1148ded7f6800f550cf706f6af133557f098c2842abb759ddc7a7",
+      "bytes": 4293
+    },
+    {
+      "path": ".orchestration/reports/ARCH-DESKTOP-Q0-SPEC-001-02-management-20261005-01.md",
+      "sha256": "414b37a3013c7cfd1f848628f1be6161b6948f9f3853783bf899c34b197d5748",
+      "bytes": 14300
+    },
+    {
+      "path": ".orchestration/handoffs/ARCH-DESKTOP-Q0-SPEC-001-02-management-20261005-01.md",
+      "sha256": "011060d25799c65439282b3c669448e143e45a0665f346cf65f725c73d1f5f39",
+      "bytes": 7987
+    },
+    {
+      "path": ".orchestration/handoffs/ARCH-DESKTOP-Q0-SPEC-001-management-amendment-20261005-01.md",
+      "sha256": "9aa4e34997f172cb8b74f4c0ee457fa46008b0a2215219c4e4afcb4559c60669",
+      "bytes": 6379
+    },
+    {
+      "path": ".orchestration/handoffs/PM-phase3-resume-minimum-decision-20261005-01.md",
+      "sha256": "a045d7aecbbea219bdc31a552170df42ad9b8aae5da16ee96dd225c5841d4520",
+      "bytes": 8045
+    },
+    {
+      "path": ".orchestration/reports/ARCH-DESKTOP-Q0-SPEC-001-02.md",
+      "sha256": "a71c5cd6e97e468d1aac4554e10edb76a79be3273b7984577c3a93671c0bbafd",
+      "bytes": 43757
+    },
+    {
+      "path": ".orchestration/handoffs/ARCH-DESKTOP-Q0-SPEC-001-02.md",
+      "sha256": "0f9e7a7279eb72253c059828251a2577be9990a30e5c8580a9e847cb0ff6d6ad",
+      "bytes": 7393
+    },
+    {
+      "path": ".orchestration/reports/ARCH-DESKTOP-Q0-SPEC-001-02/input-pins.md",
+      "sha256": "c389eae51a2706e61ee6266fa3853762989792e09adbbdfdf034b871094c31d6",
+      "bytes": 2131
+    },
+    {
+      "path": ".orchestration/reports/ARCH-DESKTOP-Q0-SPEC-001-02/bootstrap-notes.md",
+      "sha256": "561c623a509cccfad465fdae73646e3700b35e79604ee69c9361e1704a25ce28",
+      "bytes": 12348
+    },
+    {
+      "path": ".orchestration/reports/ARCH-DESKTOP-Q0-SPEC-001-02/read-api-notes.md",
+      "sha256": "160d728c07989a2aa1bb411309525ffa1b10330e9a26adda3e8a98674c2d56bb",
+      "bytes": 13476
+    },
+    {
+      "path": ".orchestration/reports/REVIEW-DESKTOP-Q0-SPEC-001-08.md",
+      "sha256": "9c7ea1865a8b1889a85c4184d6c33d6fe8d3c07b89b3239c4d80574f756480e1",
+      "bytes": 21957
+    },
+    {
+      "path": ".orchestration/handoffs/REVIEW-DESKTOP-Q0-SPEC-001-08.md",
+      "sha256": "03fe7c52e5b42cd9702b68e47598b755bdfb94086afe5db6b8106cb3e469929a",
+      "bytes": 7404
+    },
+    {
+      "path": ".orchestration/reports/PM-daytime-resume-20261008-01/AGENTS-before.md",
+      "sha256": "622d7b46d2f59b53205c11ce9261657f37e9651fbab2e6e57ce28f147e01eb2e",
+      "bytes": 9012,
+      "logicalOriginalPath": "AGENTS.md"
+    },
+    {
+      "path": "docs/prompts/02_architect.md",
+      "sha256": "d33b2969a4bc38830f5b7c064643476dc014822306c95372bace810f165de8d9",
+      "bytes": 2679
+    },
+    {
+      "path": ".orchestration/reports/PM-model-restoration-20261003-01/AGENTS-before.md",
+      "sha256": "dcc6fd7f63c2d1532454abbba7dd6350e6a29937fccb3d1f13fa22de1a08e55d",
+      "bytes": 7541
+    },
+    {
+      "path": "docs/prompts/08_reviewer.md",
+      "sha256": "28384182d4a24d51f09bc4b62809bdfae68889e9efd21c72b520abd72caab951",
+      "bytes": 2740
+    },
+    {
+      "path": ".orchestration/reports/REVIEW-DESKTOP-Q0-SPEC-001-08-management-20261005-01.md",
+      "sha256": "47517c3d6bac1d6d8fd004da9b4f193f303c370be9c9e3c171ae0c103d653af0",
+      "bytes": 22631
+    },
+    {
+      "path": ".orchestration/handoffs/REVIEW-DESKTOP-Q0-SPEC-001-08-management-20261005-01.md",
+      "sha256": "0901a3ecf7db2fff5a7b62619f6ec96221b28fe442d75917d607840f1e9aa8a1",
+      "bytes": 7421
+    },
+    {
+      "path": ".orchestration/handoffs/ARCH-DESKTOP-Q0-SPEC-001-management-corrections-20261005-02.md",
+      "sha256": "5720a531d44ee030f0028530f9baf8c73cdebf5b2ecf07ce332accb1abccf22d",
+      "bytes": 6679
+    },
+    {
+      "path": ".orchestration/reports/PM-q0-management-preparation-20261005-01/review-inputs-01.json",
+      "sha256": "dc5f22d0907aba624dca439f677a8c048f1162d129be3563fd5eef723bb797df",
+      "bytes": 2871
+    },
+    {
+      "path": "docs/architecture/q0-management-admission-amendment-r2.md",
+      "sha256": "7573fb3110d3a9b9cd1d596cf25cd65a191e19b24bd9a96d36a85a6085b157dc",
+      "bytes": 75680
+    },
+    {
+      "path": ".orchestration/reports/ARCH-DESKTOP-Q0-SPEC-001-02-management-20261005-02/input-pins.md",
+      "sha256": "531c8df2cbe77cc8e8bec137fb922e9f2cff45fe0b2a756470b9e6bca633f0f1",
+      "bytes": 4903
+    },
+    {
+      "path": ".orchestration/reports/ARCH-DESKTOP-Q0-SPEC-001-02-management-20261005-02.md",
+      "sha256": "88fbb9fbd3f378a242730d1f8a909c3280e6c8e0a0544e25eda2b8dfd350aa50",
+      "bytes": 11757
+    },
+    {
+      "path": ".orchestration/handoffs/ARCH-DESKTOP-Q0-SPEC-001-02-management-20261005-02.md",
+      "sha256": "b7a5a86b0ef8874bd55e58183a99055b832a6a7a73ea41ecd44dc59b49a90c68",
+      "bytes": 7308
+    },
+    {
+      "path": ".orchestration/reports/PM-q0-management-preparation-20261005-01/review-inputs-02.json",
+      "sha256": "dc77ee45d9ebee083b3807215803e79c70718b9062ad0bf6c570aa8610a712e2",
+      "bytes": 4478
+    },
+    {
+      "path": ".orchestration/reports/REVIEW-DESKTOP-Q0-SPEC-001-08-management-20261005-02.md",
+      "sha256": "2285772b869274bc6538b7bdaf0c7a331363fc3c6211051d1fa9da8c61877c37",
+      "bytes": 20132
+    },
+    {
+      "path": ".orchestration/handoffs/REVIEW-DESKTOP-Q0-SPEC-001-08-management-20261005-02.md",
+      "sha256": "141281424ee18a3376b8103a86c6303088b628a7836f32300cce0c09d2802b41",
+      "bytes": 7374
+    },
+    {
+      "path": ".orchestration/handoffs/REVIEW-DESKTOP-Q0-SPEC-001-management-r2-20261005-02.md",
+      "sha256": "b49ec33d674f1330342812b91ee10deb9ab0e9eb0e70bf186c239fd6dd7c173d",
+      "bytes": 7831
+    },
+    {
+      "path": ".orchestration/reports/PM-q0-management-preparation-20261005-01/implementation-inputs-01.json",
+      "sha256": "859346de3b28fa3881fccc9b56f82b7ae924d7ed25fe77a0361451a46866d377",
+      "bytes": 5218
+    },
+    {
+      "path": ".orchestration/handoffs/PREP-DESKTOP-ISOLATION-CAPABILITY-001-management-implementation-20261005-01.md",
+      "sha256": "3ebb1fc7324a8b69ba6a010c73bc9a7f844bac09c3373c932039dba086bd0fc4",
+      "bytes": 10238
+    },
+    {
+      "path": ".orchestration/reports/PM-q0-management-preparation-20261005-01/user-python-evidence-20261005-01.json",
+      "sha256": "01e19b8f007fe10fc37e8a2e5b6b8682a479bae8ce6c79d4f459fcc465918d6e",
+      "bytes": 1317
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261006-02/contract-fixtures.json",
+      "sha256": "e3cbbfb72398a5f76c3a4633b889c16a58b03ad97fc570d55a734bdad43aa977",
+      "bytes": 42426
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261006-02/control.py",
+      "sha256": "cd9127a790213f7e223bae14e2738e08c11174e81481c40e3f523e557e4115e6",
+      "bytes": 22016
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261006-02/core.py",
+      "sha256": "69bd79b43c2245da746723359855338a0e31ecd84f5b8034ff243c94fd9bcbc0",
+      "bytes": 18443
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261006-02/coverage.json",
+      "sha256": "ad5b4bbd677e924c79d9eea6fd7e2ecdb3e4b7da4af28754338517b6b50cf561",
+      "bytes": 148766
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261006-02/fixtures.py",
+      "sha256": "917be54f0751eb3bb869b8268a960495ba18fae108dd4a0bd590b63075e365ad",
+      "bytes": 6054
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261006-02/interfaces.md",
+      "sha256": "e41956e56d049535a5b50f4c3539e98b6e810df9bd8a43bc6f11527063bf1255",
+      "bytes": 3272
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261006-02/ledger.py",
+      "sha256": "09c0f6554ba4fc56abbc0c15dd21ecf94c9541d55b960c0ace66bd3a75e03305",
+      "bytes": 19232
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261006-02/observation.py",
+      "sha256": "a20d6bd8a586a57cfe39fa2b492835e0ad17f6c3b3b4251f43263aac2205e0a6",
+      "bytes": 18345
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261006-02/raw-run-01.json",
+      "sha256": "8df2f8ae564c6b987fabc522eecb9227178b70b66c1ced8609eae54dc8215cd8",
+      "bytes": 1057
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261006-02/README.md",
+      "sha256": "b409c3cca92c0acb85d4aa29e982d88b40373282e406da00ce2542fd63014dc0",
+      "bytes": 2993
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261006-02/run_fake.py",
+      "sha256": "4d3af8ed50777655856013dc9eadc20bc4908090310d80289d50dd63cac8b607",
+      "bytes": 9443
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261006-02/shared.py",
+      "sha256": "0ec06eaa66af3696b955a09be766a9a79cdbb7ee4584dbc1a60a36a863753a11",
+      "bytes": 5001
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261006-02/supports.json",
+      "sha256": "b0eabdf2aefd05980a39cc3798cb65b2bce67a24eb43ec2c0354a08025aa560c",
+      "bytes": 3197
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261006-02/test_control.py",
+      "sha256": "0768c57b9e83ad02bf45fa886e64862facabb86cd1efa4ba32eb005b84dadc80",
+      "bytes": 26249
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261006-02/test_core.py",
+      "sha256": "74ec80b9a1c604ec5023f9c9529d300d67acf82401470043914b0c493ac26492",
+      "bytes": 17430
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261006-02/test_ledger.py",
+      "sha256": "c2835355b378e92dea501c1715d2bf33922b36c9d9763f3184ed1adcd05eeab4",
+      "bytes": 20790
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261006-02/test_observation.py",
+      "sha256": "37f04c00127fe7d198e1da22befbc002d02324b537158954edb216285146e4d5",
+      "bytes": 18859
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261006-02/test_validation.py",
+      "sha256": "44ccbd3c964a63e34900ebe110ba565d60c3cea7891cceb6b2810fce04b69644",
+      "bytes": 31856
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261006-02/validation.py",
+      "sha256": "14ef39350a72233545a5361d5c2ab923d774940b654a69a72cb16f65f36b6da9",
+      "bytes": 67357
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261006-02.md",
+      "sha256": "79ce7a15e83e1413da4572b52fcc3e5ee25ee4cfa5c295d1f0152d8f402810d4",
+      "bytes": 11090
+    },
+    {
+      "path": ".orchestration/handoffs/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261006-02.md",
+      "sha256": "46435b8d5fcb969b0fc0878ba669f66a899e2ad051ce1d57273ec703156388e4",
+      "bytes": 5496
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261006-02/publication-integrity.json",
+      "sha256": "bb1e4b2834e23b2ceea4e2c2e8944f16eb4e55a4ab8315d4c1043bdf7a3673b1",
+      "bytes": 50916
+    },
+    {
+      "path": ".orchestration/reports/PM-q0-management-preparation-20261005-01/source-review-inputs-01.json",
+      "bytes": 9984,
+      "sha256": "f66f7835708505e8a954339a67ad219fe1da47e8db93e1a6f40e1a8ee2c15eb8"
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261005-01/raw-run-01.json",
+      "bytes": 707,
+      "sha256": "e155283b179a55e5ef91998c2c911073607dc1a2d5d17f22d4591a86ffec66c5"
+    },
+    {
+      "path": ".orchestration/reports/PM-q0-management-preparation-20261005-01/correction-inputs-20261006-02.json",
+      "bytes": 10586,
+      "sha256": "c1db4db71fde34246cd28523ae075dbd2697cf9e6773e11a02e431218a4b6303"
+    },
+    {
+      "path": ".orchestration/reports/REVIEW-DESKTOP-ISOLATION-PREPARATION-001-08-management-source-20261006-02.md",
+      "bytes": 28827,
+      "sha256": "4cbb1d831bbdcacfebc86406c0e8bdc4057308e7226ad90cfda769978c25d87a"
+    },
+    {
+      "path": ".orchestration/handoffs/REVIEW-DESKTOP-ISOLATION-PREPARATION-001-08-management-source-20261006-02.md",
+      "bytes": 3827,
+      "sha256": "774461dc822eaf0a3bf22e633ea86bd93fd3f82c1be2b5cdf2b112e7902d20ac"
+    },
+    {
+      "path": "AGENTS.md",
+      "sha256": "7435c8025eff810c1278d24081cdb87a1d700d2971e16160d9109b7ef2e3ed3a",
+      "bytes": 11071
+    }
+  ],
+  "currentAuthorityPins": [
+    {
+      "path": ".orchestration/handoffs/PREP-DESKTOP-ISOLATION-CAPABILITY-001-wrapper-20261008-01.md",
+      "sha256": "d97021d02226f49b79da84491c65fd0fb6dafea80eaeddef359e4ca583aa094e",
+      "bytes": 9006
+    },
+    {
+      "path": ".orchestration/reports/PM-daytime-resume-20261008-01/wrapper-cancellation-scope.md",
+      "sha256": "9a2f315d0eaa56a669bac9f03cf9f7438687dd60c682d7165523e18c57c3b937",
+      "bytes": 4039
+    },
+    {
+      "path": ".orchestration/reports/PM-daytime-resume-20261008-01/wrapper-packet-arrangement.md",
+      "sha256": "414064bf2f2a8471cd313b1b52cb18432f8ff26bb1aaedab9aa44539b98c32cd",
+      "bytes": 6094
+    }
+  ],
+  "model": {
+    "difficulty": "high",
+    "requested": "gpt-6.1-sol",
+    "reasoning": "high",
+    "actual": "unverified"
+  },
+  "staticCheckEvidence": {
+    "freshCoreAuthorityPins": 63,
+    "sourceArtifactPins": 20,
+    "identityMapping59Verified": true,
+    "exactPreservedNonRunnerModules": 12,
+    "preservedFixtureInterfaces": 2,
+    "runnerOracleCasePlainTextIdentical": true,
+    "wrapperDeclarationCases": 46,
+    "allActualNullAndNotRun": true,
+    "receipts": [
+      "66dc79",
+      "75289c",
+      "b85f86",
+      "aff77f"
+    ],
+    "targetSourceParsed": false,
+    "targetSourceImported": false,
+    "targetSourceExecuted": false,
+    "serializerExecuted": false,
+    "runtimeLaunched": false
+  },
+  "budgets": {
+    "core60": 1021613,
+    "authority3": 19139,
+    "manifest": 20254,
+    "corePacket": 1041867,
+    "corePacketLimit": 1048576,
+    "authorityPacket": 39393,
+    "authorityPacketLimit": 65536,
+    "source20": 400993,
+    "package21WithoutSelf": 421247,
+    "ownPair": 22245,
+    "ownPairLimit": 32768,
+    "wholePackagePairLimit": 1048576,
+    "ordinaryFutureEvidence": 1032192,
+    "terminalFutureEvidenceReserve": 16384,
+    "oneAggregateFutureEvidence": 1048576,
+    "sharedManifestChargedOnceInUniqueUnion": true
+  },
+  "uniqueUnion": {
+    "pathsBeforeUnresolvedRuntime": 87,
+    "baseCoreAuthority": 1040752,
+    "plus": "421247 package21 +this exact integrity bytes+22245 pair; external final receipt gives total; no actual future runtime bytes",
+    "actualFuturePreflightReads": "NOT_RUN",
+    "runtimeIdentityClosure": "UNVERIFIED_NOT_ZERO_PROOF"
+  },
+  "authoringToolError": {
+    "stage": "before pair/integrity authoring",
+    "error": "orchestratorJS SyntaxError: Octal literals are not allowed in strict mode",
+    "cause": "unquoted003 metadata object key",
+    "effect": "Script parse rejected before any nested tool call; no target parsing/execution/file write",
+    "correction": "quoted003 metadata key; normal allowed static authoring continued; not permission/runtime/model failure"
+  },
+  "limits": [
+    "Sequential identity is not atomic/hardlink/continuous confinement",
+    "Syntax/imports/runtime/complete outputfit196608/behavior/evidence timing NOT_RUN",
+    "No evidence directory or runtime receipt created",
+    "External integrity self seal avoids cycles",
+    "Current defaultclosed executionStatus/runtime/completeness gates retained"
+  ],
+  "acceptedHistory": {
+    "R3": "ACCEPTED_STATIC_SOURCE_ONLY_WITH_BEHAVIOR_NOT_RUN",
+    "003": "CLOSED_SOURCE_ONLY",
+    "prior9C01": "CLOSED_SOURCE_ONLY",
+    "hubbleReused": true,
+    "newSupport": false,
+    "grants": "CONSUMED_NO_RESET_NO_RETRY",
+    "q0": "NO_GO_NOT_RUN",
+    "phase": "Phase1/2ACCEPTED_Phase3IN_PROGRESS"
+  }
+}

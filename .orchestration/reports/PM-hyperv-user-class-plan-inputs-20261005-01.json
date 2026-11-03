@@ -1,0 +1,55 @@
+{
+  "scope": "NEW_STATIC_HUMAN_CLASS_PLAN_ONLY",
+  "identity": "PM-USER-CLASS-METADATA-20261005/one",
+  "inputs": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "622d7b46d2f59b53205c11ce9261657f37e9651fbab2e6e57ce28f147e01eb2e",
+      "bytes": 9012
+    },
+    {
+      "path": "docs/prompts/08_reviewer.md",
+      "sha256": "28384182d4a24d51f09bc4b62809bdfae68889e9efd21c72b520abd72caab951",
+      "bytes": 2740
+    },
+    {
+      "path": ".orchestration/reports/PM-hyperv-user-class-probe-20261005-01/probe-user-context.ps1",
+      "sha256": "15dffb50205ef9e3092772514ebb8076d78db9a9ea17af71c59cf3fd4a71273e",
+      "bytes": 10692
+    },
+    {
+      "path": ".orchestration/reports/PM-hyperv-user-class-probe-20261005-01/PREPARATION.md",
+      "sha256": "74f3db9b57aeea77dc7cda1628667b6de7ddf338f65495f36ee44445d81046d5",
+      "bytes": 9642
+    },
+    {
+      "path": ".orchestration/reports/PM-hyperv-user-class-probe-authority-20261005-01.json",
+      "sha256": "f083c1d44f930416c350ab39a5a758b249997dfcc6d8f912dd34c83b465878f1",
+      "bytes": 1575
+    },
+    {
+      "path": ".orchestration/handoffs/PM-hyperv-user-class-probe-decision-20261005-01.md",
+      "sha256": "3988e0e8d55f970a9be12b01900bfb4ef7980f86a8feee8355064a4d79bf2cba",
+      "bytes": 4063
+    },
+    {
+      "path": ".orchestration/reports/PM-hyperv-minimal-diagnosis-20261005-01.md",
+      "sha256": "540f1c44c9e82bb1b4da79d9a0e308f35e09fbd758cf68487ed22fe3f99451c3",
+      "bytes": 11999
+    },
+    {
+      "path": ".orchestration/reports/PM-hyperv-user-class-probe-state-result-20261005-01.json",
+      "sha256": "1bf30800ff38ba7323137402ae4d2ff767b9ad4503dffb6438d46cc5b7a2274a",
+      "bytes": 2128
+    },
+    {
+      "path": ".orchestration/handoffs/REVIEW-HYPERV-READINESS-001-user-class-plan-activation-20261005-01.md",
+      "sha256": "3dc5cf353652397f22cb720731dd24f6a983f8183fc05d506b265771cab1aa73",
+      "bytes": 2682
+    }
+  ],
+  "input_count": 9,
+  "input_bytes": 54533,
+  "runtime_tests": "NOT_RUN",
+  "native_queries": "NOT_RUN"
+}

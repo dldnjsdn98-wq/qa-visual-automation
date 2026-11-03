@@ -1,0 +1,60 @@
+{
+  "operations": [
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "isolated_db_config",
+        "schema_admission",
+        "status"
+      ],
+      "expected": "SOURCE_PURE_SUBMITTED_INDEPENDENT_REVIEW_DISPATCHED",
+      "value": "SOURCE_REVIEW_ADOPTED_EXACT_EXECUTION_ACTIVATED"
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "isolated_db_config",
+        "schema_admission",
+        "review"
+      ],
+      "expected": "08_SEND_SUCCEEDED_PENDING",
+      "value": "ACCEPTED_SOURCE_PURE_ONLY_PM_ADOPTED"
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "isolated_db_config",
+        "schema_admission",
+        "execution_activated"
+      ],
+      "expected": false,
+      "value": true
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "isolated_db_config",
+        "schema_admission",
+        "activation"
+      ],
+      "expected": null,
+      "value": {
+        "handoff": ".orchestration/handoffs/PM-schema-observation-exact-activation-20261018-01.md",
+        "review_report_sha256": "52a21ac5f7fa45da481a02f3fd74482a00e6a33e3851eb76a8e9ce8092b5db74",
+        "review_handoff_sha256": "325b23cd420109d1caa7d580a3f844c499aa51cbc340d1bc7d638d21d1c9acdb",
+        "PM_whole_read": true,
+        "PM_pins_match": 45,
+        "max_invocations": 1,
+        "DDL_authorized": false,
+        "requested_model": "gpt-6.1-sol",
+        "requested_reasoning": "medium",
+        "actual_model": "unverified",
+        "delivery": "NOT_YET_SENT"
+      }
+    }
+  ]
+}

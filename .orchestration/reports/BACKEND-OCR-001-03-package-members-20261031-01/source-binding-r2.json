@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "scope": "R2 observed member mapping plus raw ZIP name rejection, not runtime admission",
+  "candidate_sha256": "4f19a302894a3c9f4aeed13d5ce9f8979f85bbc7fbaa0953dc1af129b11870a8",
+  "basis_sha256": "ad3554cbde910d1df56512754f976bf65d2a0786c242b7ff01e1f7ae3fa67450",
+  "source_pins": [
+    {
+      "length": 1,
+      "path": "backend/__init__.py",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "length": 77,
+      "path": "backend/desktop/__init__.py",
+      "sha256": "659f34dfdd3c788a14056f1183fa93bf2de1b49f34c3eadd64eae3a62d9ef2c2"
+    },
+    {
+      "length": 2379,
+      "path": "backend/desktop/bootstrap.py",
+      "sha256": "849fb24feb3eeaf2d49fe1cfcc49324aac4708bcd47d49ad5af9cc1ae770f8a0"
+    },
+    {
+      "length": 6898,
+      "path": "backend/desktop/coordinator.py",
+      "sha256": "bdd02461a07cf5f1453d333c02487a0746486d2f6f34eae5933611ac22d92d69"
+    },
+    {
+      "length": 2058,
+      "path": "backend/desktop/launch_plan.py",
+      "sha256": "4f41f319ce44a5af0a79a27faf4f5ceb0a49e71ca6cbfbebc26f346a578094fa"
+    },
+    {
+      "length": 92797,
+      "path": "backend/desktop/windows_owner.py",
+      "sha256": "f89843c794f075736898477aa2855c5baaa0a34252f7787a734f11a4598aa076"
+    },
+    {
+      "length": 19438,
+      "path": "backend/desktop/startup_channel.py",
+      "sha256": "8a12c82780727cae48a834c567159a869766b25d7d07a35c315750bebcfc48dd"
+    },
+    {
+      "length": 3033,
+      "path": "backend/desktop/api_supervisor.py",
+      "sha256": "0af82f51a3cabe64dc10f2a2e5b0983ab5fe269c4dcf641f2a3d9b6b2cd6756b"
+    },
+    {
+      "length": 64530,
+      "path": "backend/desktop/installed_verifier.py",
+      "sha256": "669a5cc3ac1983ead5d0609d0bdde0503c9e630cfac1c1e77696c39558a026a3"
+    },
+    {
+      "length": 9115,
+      "path": "backend/desktop/provision_control.py",
+      "sha256": "4825d25b78c570c049c65ef610eeeeea03c1bd2c0e228baf9fdf1368fbe16dde"
+    },
+    {
+      "length": 119472,
+      "path": "desktop/bootstrap/b_host_win.cc",
+      "sha256": "23a5b843799bb42bf3241c68f28b27f3adffab3dea8fcad55ee5251014080fc7"
+    },
+    {
+      "length": 41747,
+      "path": "desktop/bootstrap/build_bootstrap.py",
+      "sha256": "49687dc08dbc2e863571838931f8dcf3891b493b6e167ca1e6d7841b42ba8174"
+    }
+  ],
+  "package_count": 7,
+  "archive_members": 281,
+  "native_members": 2,
+  "valid_empty_members": 9,
+  "native_signatures": "UNKNOWN_NULL_NOT_SELECTED",
+  "runtime_files": null,
+  "closure_review_status": "DERIVATIVE_CANDIDATE_UNRESOLVED_NOT_BUILDABLE",
+  "prior_attempt": "43PASS1FAIL, source/input bytes preserved with execution-1 and first test plan unchanged",
+  "cycle_rule": "Same immutable prior basis; new builder source pin rebase; no current-candidate digest embedded"
+}

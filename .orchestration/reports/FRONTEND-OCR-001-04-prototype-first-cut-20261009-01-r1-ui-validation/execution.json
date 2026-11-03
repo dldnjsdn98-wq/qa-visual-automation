@@ -1,0 +1,43 @@
+{
+  "task": "FRONTEND-OCR-001",
+  "revision": "prototype-first-cut-20261009-01-r1-ui-validation",
+  "requested_model": "gpt-6.1-sol",
+  "requested_reasoning": "low",
+  "actual": "unverified",
+  "authority": "user-ui-test-authority.json",
+  "max_invocations": 1,
+  "invocations": 1,
+  "command": "npm.cmd test -- tests/prototype.test.tsx tests/components.test.tsx tests/api.test.ts",
+  "cwd": "C:/Dev/qa-visual-automation/frontend",
+  "sandbox_permissions": "require_escalated",
+  "first_call": {
+    "chunk_id": "557266",
+    "wall_time_seconds": 10.0021567,
+    "session_id": 43742,
+    "original_token_count": 44,
+    "output": "\n> qa-visual-automation-web@0.1.0 test\n> vitest run tests/prototype.test.tsx tests/components.test.tsx tests/api.test.ts\n\n\n RUN  v5.0.1 C:/Dev/qa-visual-automation/frontend\n\n"
+  },
+  "poll_call": {
+    "chunk_id": "f8b165",
+    "wall_time_seconds": 2.9361753999999998,
+    "exit_code": 0,
+    "original_token_count": 93,
+    "output": "\n Test Files  3 passed (3)\n      Tests  43 passed (43)\n   Start at  16:50:53\n   Duration  15.93s (environment 78%, setup 14%, tests 4%, import 3%, transform 1%)\n\nnpm notice\nnpm notice New major version of npm available! 11.17.0 -> 12.2.0\nnpm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.0\nnpm notice To update run: npm install -g npm@12.2.0\nnpm notice\n"
+  },
+  "result": {
+    "exit_code": 0,
+    "files_passed": 3,
+    "files_total": 3,
+    "tests_passed": 43,
+    "tests_total": 43,
+    "duration_seconds": 15.93
+  },
+  "session": {
+    "id": 43742,
+    "polls": 1,
+    "completed": true,
+    "additional_invocation": false
+  },
+  "old_U1_reset": false,
+  "product_acceptance": false
+}

@@ -1,0 +1,28 @@
+{
+  "operations": [
+    {
+      "keys": [
+        "e7_future_writer_boundary_preparation_20261031",
+        "status"
+      ],
+      "value": "F1_F2_CORRECTION_UNDER_INDEPENDENT_REVIEW",
+      "expected": "CHANGES_REQUESTED_F1_F2_CORRECTION_RUNNING"
+    },
+    {
+      "keys": [
+        "e7_future_writer_boundary_preparation_20261031",
+        "correction_review"
+      ],
+      "value": {
+        "sha256": "ba1e52161f8bbbc05d70d42b44d813cfcd3ebdcfccfe29cf62fbc0ffb0419526",
+        "path": ".orchestration/handoffs/ARCH-OCR-001-02-E7-F1-F2-correction-20261031-01.md",
+        "turn": "01a18f91-38eb-7fd1-8b06-dbce16537f02",
+        "requested_model": "gpt-6.1-sol/high",
+        "start_observed": true,
+        "execution_authorized": false,
+        "actual": "unverified"
+      },
+      "expected": null
+    }
+  ]
+}

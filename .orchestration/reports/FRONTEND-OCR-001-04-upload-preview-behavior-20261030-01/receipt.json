@@ -1,0 +1,50 @@
+{
+  "task": "FRONTEND-OCR-001",
+  "owner": "04",
+  "requested_model": "gpt-6.1-sol",
+  "requested_reasoning": "high",
+  "actual_model": "unverified",
+  "purpose": "previously unexecuted upload-preview five-case behavior only",
+  "cwd": "C:/Dev/qa-visual-automation/frontend",
+  "exact_shell_command": "$env:QA_API_BASE_URL = ''\n$env:NODE_OPTIONS = ($env:NODE_OPTIONS + ' --require=C:/Dev/qa-visual-automation/frontend/scripts/trace-vitest-net-use.cjs').Trim()\n$previewBehaviorStart = [DateTime]::UtcNow.ToString('o')\nWrite-Output \"START_UTC=$previewBehaviorStart\"\nnpm.cmd test -- tests/upload-preview.test.tsx\n$previewBehaviorExit = $LASTEXITCODE\nWrite-Output \"END_UTC=$([DateTime]::UtcNow.ToString('o'))\"\nWrite-Output \"EXIT_CODE=$previewBehaviorExit\"\nexit $previewBehaviorExit",
+  "environment_delta": {
+    "QA_API_BASE_URL": "",
+    "NODE_OPTIONS": "Inherited value preserved privately; approved trace-r1 require only appended"
+  },
+  "start_utc": "2026-10-30T09:54:55.7369740Z",
+  "end_utc": "2026-10-30T09:54:58.4100236Z",
+  "tool_chunk": "2cfa2f",
+  "exit_code": 0,
+  "session_id": null,
+  "app_lineage": [
+    {
+      "turn_id": "01a18c3b-1c1e-7852-884a-5c6c4771fa25",
+      "item_id": "exec-b5a63637-eaf7-41ef-a2f9-69fee45a3596",
+      "status": "completed",
+      "exitCode": 0,
+      "durationMs": 2808
+    }
+  ],
+  "launches": 1,
+  "max_cycle": 2,
+  "first_pass_stopped": true,
+  "test_files_passed": 1,
+  "test_cases_passed": 5,
+  "pins_before_after_match": true,
+  "source_edits": 0,
+  "capture": "COMPLETE_RETURNED_OUTPUT_NO_TRUNCATION_INDICATOR",
+  "max_output_tokens": 4000,
+  "hard_aggregate_cap_claimed": false,
+  "sanitized_trace": [
+    {
+      "event": "spawn-attempt",
+      "pid": 15304,
+      "call": 1,
+      "executableClass": "WINDOWS_SYSTEM32_CMD",
+      "commandSignature": "NET_USE_TOKEN_PRESENT",
+      "argc": 5
+    }
+  ],
+  "root_cause_enforcer": "UNKNOWN",
+  "next_candidate_status": "PROPOSED_NOT_STARTED"
+}

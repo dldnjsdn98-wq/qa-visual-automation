@@ -1,0 +1,56 @@
+[
+  {
+    "path": "pytest-01.xml",
+    "bytes": 10127,
+    "sha256": "77b661a1ec3aa58d20bc0ce6ed40e4a2f12b16a7f578588130fba0efdef465fb",
+    "stable": true
+  },
+  {
+    "path": "stdout-01.txt",
+    "bytes": 101,
+    "sha256": "d7e76d0f325f55f779ca22533e7e19b992fc9076cb4e37a20a1b8e95f14736d7",
+    "stable": true
+  },
+  {
+    "path": "stderr-01.txt",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stable": true
+  },
+  {
+    "path": "entry-source-attempt01.py",
+    "bytes": 48646,
+    "sha256": "f6b842381ade66e2140560f6e7358fc69ee24ad1fe5e333d5e899f4a23ef986e",
+    "stable": true
+  },
+  {
+    "path": "test-source-attempt01.py",
+    "bytes": 44593,
+    "sha256": "457ae0ff277a9ec54d2a2702f2d116abee99db304cf46368278992430783ae12",
+    "stable": true
+  },
+  {
+    "path": "attempt01-start.json",
+    "bytes": 3216,
+    "sha256": "0c7938a124fb995385dbb9d1fe65a786ab001a58a8f69355277ad0b31a2c9d66",
+    "stable": true
+  },
+  {
+    "path": "attempt01.json",
+    "bytes": 3275,
+    "sha256": "43896c2ccb817f7eae00148780d9952f510b4151980c9171f8c7603906571237",
+    "stable": true
+  },
+  {
+    "path": "inputs-before.json",
+    "bytes": 1617,
+    "sha256": "da719444595308c0d833ae41c40b87bdd52ebe561b36337165fca22b6e57b97c",
+    "stable": true
+  },
+  {
+    "path": "inputs-after.json",
+    "bytes": 1537,
+    "sha256": "4bca2467f10683ed60d39df8b77affbdc8aecae4dfacdf6455a92ce5a985499c",
+    "stable": true
+  }
+]

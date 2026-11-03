@@ -1,0 +1,95 @@
+{
+  "schema": "management-residual003-supports/1",
+  "revision": "management-implementation-20261006-03",
+  "scope": "STATIC_CORRECTION_ONLY_RESIDUAL003",
+  "parent": {
+    "owner": "03",
+    "difficulty": "high",
+    "requestedModel": "gpt-6.1-sol",
+    "requestedReasoning": "high",
+    "actualModel": "unverified"
+  },
+  "support": {
+    "agent_id": "01a11186-3663-7fe3-83fe-7fdd5f8f950d",
+    "nickname": "Poincare",
+    "difficulty": "medium",
+    "reason": "Known one-field mutation and finite supplied positive truth-table; no provenance policy decision.",
+    "requestedModel": "gpt-6.1-sol",
+    "requestedReasoning": "medium",
+    "actualModel": "unverified",
+    "status": "COMPLETED_AND_CLOSED",
+    "closePreviousStatus": "completed",
+    "writeScope": [
+      "test_validation.py",
+      "test_core.py",
+      "test_observation.py"
+    ],
+    "staticReceipt": "63e297",
+    "staticExit": 0,
+    "staticChecks": "Support-reported strict UTF8/text retention/single run_tests hook/hash/read/finite nonreparse/whitespace; final parent checks separate.",
+    "authoredFiniteIds": [
+      "R003-residual-validator-one-field",
+      "R003-residual-validator-declaration-gap",
+      "R003-residual-validator-positive-API_OBSERVATION",
+      "R003-residual-validator-positive-CERTIFICATE",
+      "R003-residual-validator-unselected-null",
+      "R003-residual-core-declaration-direct",
+      "R003-residual-core-declaration-predispatch",
+      "R003-residual-core-positive-API_OBSERVATION",
+      "R003-residual-core-positive-CERTIFICATE",
+      "R003-residual-observation-forged-positive",
+      "R003-residual-observation-positive-API_OBSERVATION",
+      "R003-residual-observation-positive-CERTIFICATE"
+    ],
+    "sourceCheckSites": 9,
+    "authoredRows": 12,
+    "behavior": {
+      "attempts": 0,
+      "tests": 0,
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    "inventoryError": {
+      "receipt": "bf0f5d",
+      "exit": 1,
+      "command": "rg --files .orchestration | rg 'REVIEW-DESKTOP-ISOLATION-PREPARATION-001-08-management-source-20261006-02|test_validation.py|test_core.py|test_observation.py'",
+      "scope": "OUTSIDE_NAMED_INPUT_SCOPE_INVENTORY_MISTAKE",
+      "deniedPaths": [
+        ".orchestration/reports/BACKEND-OCR-001-native-diagnostic-evidence-03/windows-identity-03-mokoyye2",
+        ".orchestration/reports/backend-review-rework-03-full-tmp",
+        ".orchestration/reports/backend-review-rework-03-full-final-tmp",
+        ".orchestration/reports/backend-review-rework-03-targeted-tmp",
+        ".orchestration/reports/BACKEND-OCR-001-observer-validation-evidence-12/primary/basetemp",
+        ".orchestration/reports/backend-review-rework-03-risk-tmp",
+        ".orchestration/reports/backend-review-rework-03-regression-tmp"
+      ],
+      "originalError": "액세스가 거부되었습니다. (os error 5)",
+      "underlyingCause": "UNKNOWN",
+      "automaticApprovalReviewInvolvement": "UNKNOWN",
+      "retry": false,
+      "bypass": false,
+      "permissionsRepair": false,
+      "requiredForTask": false,
+      "followup": "Used existing receipt only to record exact errors; no further search/read of denied paths."
+    }
+  },
+  "parentIntegration": {
+    "predicateChange": "Only two-line SELECTED qualification DECLARATION guard",
+    "semanticScopeTextComparison": {
+      "receipt": "7e3aae",
+      "helperOnlyTwoLineTextInsertion": true,
+      "runnerOnlyExactCurrentManifestMetadata": true
+    },
+    "unchangedConsumers": [
+      "core.py",
+      "observation.py"
+    ],
+    "concurrentParentTestWrites": false,
+    "closedNineReaudit": false
+  },
+  "limits": [
+    "Coding support not independent08 approval.",
+    "Source declaration counts not executed test totals.",
+    "Nonreparse/sequential checks not hardlink exclusion/atomic containment."
+  ]
+}

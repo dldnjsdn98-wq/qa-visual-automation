@@ -1,0 +1,69 @@
+{
+  "operations": [
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "isolated_db_config",
+        "schema_apply",
+        "status"
+      ],
+      "expected": "IN_PROGRESS_SOURCE_PURE_PREPARATION",
+      "value": "SOURCE_PURE_REV02_SUBMITTED_INDEPENDENT_REVIEW_DISPATCHED"
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "isolated_db_config",
+        "schema_apply",
+        "review"
+      ],
+      "expected": "WAIT_OWNER_SUBMISSION",
+      "value": "08_SEND_SUCCEEDED_PENDING"
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "isolated_db_config",
+        "schema_apply",
+        "submission"
+      ],
+      "expected": null,
+      "value": {
+        "report": ".orchestration/reports/BACKEND-OCR-001-03-schema-apply-preparation-20261018-01.md",
+        "report_sha256": "55003c352ead31a8bb35331fe1da0fa6a77beaf9dd1d8ca602902215e26d584c",
+        "handoff_sha256": "b85569c73119d1ee97c00ee6320fa6c97f7025b784c89e94fedb146558886bb7",
+        "entry_sha256": "5dc251749419fb2279b2d986b157d32e109e57502c30f96dc9e2d0ceafb2e6ba",
+        "manifest_sha256": "a74f4c03b8cf10a976814da6c8fb802045a08b69221bcacd45718ccecda34c98",
+        "PM_whole_read_pair": true,
+        "PM_five_pins_match": true,
+        "revision": "02",
+        "pure_history": [
+          {
+            "revision": "01",
+            "passed": 282,
+            "failed": 0
+          },
+          {
+            "revision": "02",
+            "passed": 290,
+            "failed": 0
+          }
+        ],
+        "PM_test_runs": 0,
+        "runtime_DDL": "NOT_RUN",
+        "review_requested_model": "gpt-6.1-sol/high",
+        "review_actual_model": "unverified",
+        "focus": [
+          "Root transaction and unknown commit",
+          "Public-first target routing",
+          "Cache prefix loader",
+          "Precommit verification vs outcome",
+          "Secret privacy/strict protocol"
+        ]
+      }
+    }
+  ]
+}

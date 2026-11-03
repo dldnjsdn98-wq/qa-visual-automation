@@ -1,0 +1,22 @@
+{
+  "id": "01a120e3-380c-7913-9f70-9941f4ba2fb6",
+  "nickname": "Popper",
+  "difficulty": "HIGH",
+  "requested_model": "gpt-6.1-sol",
+  "reasoning": "high",
+  "actual_model": "unverified",
+  "status": "COMPLETED_CLOSED",
+  "files": [
+    {
+      "path": "tests/ocr/test_preparation_collector.py",
+      "sha256": "d48ee0fd8b0d0fde1c9f703d8f4f4559d00eafe979b57e583acb51f1475ad61b",
+      "bytes": 32394
+    }
+  ],
+  "test_functions": 27,
+  "agent_execution": "0 NOT_RUN",
+  "parent_review": "Read whole test file; confirmed independent finite18 subjects, literals, bounds, stop precedence, preservation, purity trap setup",
+  "static_issue": "Undocumented extra suffix after synthetic: rejected prefix-only snapshot/source refs",
+  "resolution": "Parent removed suffix requirements before attempt01; accepted guard/contract and agent test unchanged; before source snapshot preserved",
+  "independent_acceptance": "NOT_A_REVIEWER08_ACCEPTANCE"
+}

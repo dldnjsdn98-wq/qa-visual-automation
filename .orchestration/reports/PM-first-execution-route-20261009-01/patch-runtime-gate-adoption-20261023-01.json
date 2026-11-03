@@ -1,0 +1,36 @@
+{
+  "operations": [
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_health_preparation",
+        "runtime_gate_preparation_20261023",
+        "status"
+      ],
+      "expected": "OWNER_PACKET_INTAKEN_REVIEW_DISPATCHED",
+      "value": "GATE_ACCEPTED_WAITING_FOR_EXACT_RUNTIME_AUTHORITY"
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_health_preparation",
+        "runtime_gate_preparation_20261023",
+        "PM_gate_adoption"
+      ],
+      "expected": null,
+      "value": {
+        "runtime_activated": false,
+        "pins_match": true,
+        "decision": ".orchestration/handoffs/PM-api-health-exact-runtime-decision-20261023-01.md",
+        "whole_read_pair": true,
+        "execution_authorized": false,
+        "next": "One coordinator human exact authority decision; no execution or duplicate assignments while pending",
+        "report_sha256": "e9db5bc0dd6c5e7c91568346a83919d2e0670d40c54cc3a1daaf08ac63fceb13",
+        "handoff_sha256": "1099e9b00093875a6269bce74a19a1fd77fafcee0afe63bddf9f36aadb7f1196",
+        "blocking_findings": []
+      }
+    }
+  ]
+}

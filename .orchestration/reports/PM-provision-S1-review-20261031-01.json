@@ -1,0 +1,30 @@
+{
+  "operations": [
+    {
+      "keys": [
+        "desktop_B_boundary_preparation_20261031",
+        "seed_contract_review",
+        "status"
+      ],
+      "expected": "S1_CORRECTION_RUNNING",
+      "value": "S1_CORRECTION_UNDER_REVIEW"
+    },
+    {
+      "keys": [
+        "desktop_B_boundary_preparation_20261031",
+        "seed_S1_review"
+      ],
+      "expected": null,
+      "value": {
+        "pending_write": "completed original call;no denial or retry",
+        "path": ".orchestration/handoffs/ARCH-OCR-001-02-provision-commit-correction-20261031-01.md",
+        "sha256": "098e9a48f1c7fc052278e3732dca05a8d2522d65dfbb381b99c3922eeda7c0f6",
+        "start_observed": true,
+        "actual": "unverified",
+        "provision_authorized": false,
+        "requested_model": "gpt-6.1-sol/high",
+        "turn": "01a18fdc-a943-7f10-98da-1d2e8bfe461d"
+      }
+    }
+  ]
+}

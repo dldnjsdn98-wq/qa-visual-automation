@@ -1,0 +1,28 @@
+{
+  "status": "READY_FOR_REVIEW",
+  "independent_review": "PENDING",
+  "manifest_entries_verified": 47,
+  "sealed_utc": "2026-10-13T13:36:34.7860154Z",
+  "files": [
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-precreate-composition-20261013-01.md",
+      "bytes": 11237,
+      "sha256": "3fbfbb8de993567fb6c242fa8b5d1dbffc9cf3dea80d00af584ba1d3abbff70f"
+    },
+    {
+      "path": ".orchestration/handoffs/OCR-001-05-prototype-precreate-composition-20261013-01.md",
+      "bytes": 4443,
+      "sha256": "2661a1fb94d56332e978206f8176d2a1205b6a7d4ccbb026cef13a19da7f94b2"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-precreate-composition-20261013-01/evidence-manifest.json",
+      "bytes": 12086,
+      "sha256": "71f4e15e2ff47cfd7d4d081dd8cf96ff238459856a2a2c590b60569d55f35355"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-precreate-composition-20261013-01/verification.json",
+      "bytes": 3429,
+      "sha256": "ea3bea2fcdf7d58186263282bb08be71caddfdb2e7b0cfe78b4385f57a475291"
+    }
+  ]
+}

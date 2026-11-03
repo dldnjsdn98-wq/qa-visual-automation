@@ -1,0 +1,43 @@
+{
+  "purpose": "R08-PROGRESS11-REFRESH-001 binding/failure correction only",
+  "scope": "Pure binding checks and actual publisher control flow with injected in-memory I/O; production files read only, no browser/preview/native/filesystem-write simulation claimed as OS proof",
+  "attempt": 2,
+  "maximum": 2,
+  "node": "v24.19.0",
+  "time": "2026-10-30T00:26:45.729Z",
+  "publishedHtmlSha256": "1284adf3c0790d0bd5758d42c734cb5e2afb81e175fd18238e0018e07eb7ec48",
+  "publishedStateSha256": "f2ef9ad8e5a9d0006b6a47b6eef08b806b6c41687c24be820886310e74cdfa9e",
+  "checks": [
+    {
+      "name": "Matching published binding and unchanged drafts: NO_CHANGE preserves exact time/revision, zero writes and no clock call",
+      "result": "PASS"
+    },
+    {
+      "name": "Valid-ISO timestamp-only and revision-only/digest metadata tampering reject before any draft read or write",
+      "result": "PASS"
+    },
+    {
+      "name": "External content mismatch, artifact hash mismatch and missing/duplicate/invalid JSON markers cannot trigger repair publication",
+      "result": "PASS"
+    },
+    {
+      "name": "Only separate valid content/template drafts can publish from a verified baseline; final marker and input bind to exact HTML",
+      "result": "PASS"
+    },
+    {
+      "name": "HTML/draft/state/result write failures and all changed-file readback failures never return SUCCESS or create success report",
+      "result": "PASS"
+    },
+    {
+      "name": "Read-only inspector refuses unknown baseline and successful-time trust is bound to content, including self-hash exclusion",
+      "result": "PASS"
+    },
+    {
+      "name": "Escaped delimiter text in a future approved draft cannot create marker ambiguity; published artifact/state in this project remain unchanged",
+      "result": "PASS"
+    }
+  ],
+  "passed": 7,
+  "failed": 0,
+  "oldSuitesRerun": false
+}

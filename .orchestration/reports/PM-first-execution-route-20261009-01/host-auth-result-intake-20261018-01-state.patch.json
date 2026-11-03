@@ -1,0 +1,83 @@
+{
+  "operations": [
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "isolated_db_config",
+        "host_auth",
+        "status"
+      ],
+      "expected": "SOURCE_REVIEW_ADOPTED_EXACT_EXECUTION_ACTIVATED",
+      "value": "EXECUTED_SUCCESS_OBSERVED_PENDING_INDEPENDENT_RESULT_REVIEW"
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "isolated_db_config",
+        "host_auth",
+        "actual_runs"
+      ],
+      "expected": 0,
+      "value": 1
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "isolated_db_config",
+        "host_auth",
+        "execution_activated"
+      ],
+      "expected": true,
+      "value": false
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "isolated_db_config",
+        "host_auth",
+        "activation",
+        "owner_status"
+      ],
+      "expected": "inProgress_RUNTIME_RESULT_PENDING",
+      "value": "EXECUTION_COMPLETED_CLAIM_CONSUMED_NO_REDISPATCH"
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "isolated_db_config",
+        "host_auth",
+        "actual_result"
+      ],
+      "expected": null,
+      "value": {
+        "status": "HOST_AUTH_SELECT1_CONFIRMED",
+        "report": ".orchestration/reports/BACKEND-OCR-001-03-isolated-db-host-auth-execution-20261018-01.md",
+        "report_sha256": "c91cd965d368c51b185b0e256221cbe64a395c7f9e1952d10537e492a848cdc1",
+        "receipt_sha256": "a0c6e864a96953996da1611ae2a00aba6773c9411971cf3ad838ddefd7046211",
+        "claim_sha256": "df54628cba2b5642e0ba4ac459535fe0df7f3296421dd51ba0a55440ecc4df54",
+        "PM_tool_read": "exec-791fa18c-4a33-4024-b625-d549a1a6ddc6",
+        "PM_whole_read_pair": true,
+        "PM_four_pins_match": true,
+        "tool_exit": 0,
+        "wrapper_exit": 0,
+        "connect_attempts": 1,
+        "query_attempts": 1,
+        "password_used": true,
+        "identity_confirmed": true,
+        "readonly_confirmed": true,
+        "connection_closed": true,
+        "close_failed": false,
+        "independent_review": "08_SEND_SUCCEEDED_PENDING",
+        "review_requested_model": "gpt-6.1-sol/medium",
+        "review_actual_model": "unverified",
+        "PM_adopted": false,
+        "API_schema_OCR": "NOT_RUN"
+      }
+    }
+  ]
+}

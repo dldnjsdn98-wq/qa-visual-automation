@@ -1,0 +1,32 @@
+{
+  "operations": [
+    {
+      "value": "DESIGN_ADOPTED_CONNECTED_SOURCE_IMPLEMENTATION_RUNNING",
+      "expected": "08_F1_LIFETIME_REVIEW_RUNNING",
+      "keys": [
+        "desktop_B_boundary_preparation_20261031",
+        "status"
+      ]
+    },
+    {
+      "value": {
+        "backend_turn": "01a18faa-0a76-7513-8e55-666a18c23b7e",
+        "backend_requested": "gpt-6.1-sol/xhigh",
+        "frontend_turn": "01a18faa-0b06-7f43-ac4b-295ab5776bc9",
+        "runtime_authorized": false,
+        "frontend_requested": "gpt-6.1-sol/high",
+        "review_sha256": "cecf3739a7d30c19339b099b5a55cb7ff82efcff7e699b1ae6d29a1660815188",
+        "handoff": ".orchestration/handoffs/PM-desktop-closed-startup-source-20261031-01.md",
+        "actual": "unverified",
+        "tests": "Delegated;results pending",
+        "trust_policy": "UNCONFIGURED_NOT_FOR_DISTRIBUTION",
+        "start_observed": true
+      },
+      "expected": null,
+      "keys": [
+        "desktop_B_boundary_preparation_20261031",
+        "source_activation"
+      ]
+    }
+  ]
+}

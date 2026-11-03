@@ -1,0 +1,269 @@
+{
+  "owner": "11",
+  "task": "manual-maintenance-draft-only",
+  "requestedModel": "gpt-6.1-sol/medium",
+  "actualModel": "unverified",
+  "readWindow": {
+    "start": "2026-10-30T02:27:01.267Z",
+    "end": "2026-10-30T02:27:01.277Z",
+    "atomic": false
+  },
+  "sources": [
+    {
+      "path": "AGENTS.md",
+      "readStartedAt": "2026-10-30T02:27:01.267Z",
+      "readFinishedAt": "2026-10-30T02:27:01.268Z",
+      "bytes": 28005,
+      "sha256": "eaf4e7dac8c8517a87c58433c9722176a6cde8081822d4794050599a92506f34",
+      "savedCopy": "history/maintenance-draft-20261030-01/evidence/01-AGENTS.md"
+    },
+    {
+      "path": ".orchestration/PROJECT_STATE.yaml",
+      "readStartedAt": "2026-10-30T02:27:01.269Z",
+      "readFinishedAt": "2026-10-30T02:27:01.269Z",
+      "bytes": 778967,
+      "sha256": "770bf8f2d196abe405d511b7cc0cc0bc995e6a40e3da169c64c7ee1a09c896a5",
+      "savedCopy": "history/maintenance-draft-20261030-01/evidence/02-PROJECT_STATE.yaml"
+    },
+    {
+      "path": ".orchestration/TASKS.yaml",
+      "readStartedAt": "2026-10-30T02:27:01.270Z",
+      "readFinishedAt": "2026-10-30T02:27:01.271Z",
+      "bytes": 897669,
+      "sha256": "fbd959e2e97bc2fc6f3cf0580a48980a0d6b58afec9217ac19b4c60264a50bf6",
+      "savedCopy": "history/maintenance-draft-20261030-01/evidence/03-TASKS.yaml"
+    },
+    {
+      "path": ".orchestration/ACCEPTANCE.yaml",
+      "readStartedAt": "2026-10-30T02:27:01.272Z",
+      "readFinishedAt": "2026-10-30T02:27:01.273Z",
+      "bytes": 665636,
+      "sha256": "bbcfe2317a200fbb5c97baad0758410324a3fa2f3a5955296151d3786f97db4c",
+      "savedCopy": "history/maintenance-draft-20261030-01/evidence/04-ACCEPTANCE.yaml"
+    },
+    {
+      "path": ".orchestration/reports/PM-q0-management-preparation-20261005-01/record.json",
+      "readStartedAt": "2026-10-30T02:27:01.274Z",
+      "readFinishedAt": "2026-10-30T02:27:01.274Z",
+      "bytes": 548464,
+      "sha256": "717899f74f537b7a2cf0c0b50b6ac1e7dbbdf77dae335e5a9a8bb13badde13a0",
+      "savedCopy": "history/maintenance-draft-20261030-01/evidence/05-record.json"
+    },
+    {
+      "path": ".orchestration/handoffs/PM-real-integration-entry-decision-20261030-01.md",
+      "readStartedAt": "2026-10-30T02:27:01.275Z",
+      "readFinishedAt": "2026-10-30T02:27:01.275Z",
+      "bytes": 3860,
+      "sha256": "e8f06562143c87697cf3413532c5d6ba89e007b3d1deea04c9b9958582ac395b",
+      "savedCopy": "history/maintenance-draft-20261030-01/evidence/06-PM-real-integration-entry-decision-20261030-01.md"
+    },
+    {
+      "path": ".orchestration/reports/REVIEW-OCR-001-08-api-ready-binding-r2-fake-01-20261030-01.md",
+      "readStartedAt": "2026-10-30T02:27:01.276Z",
+      "readFinishedAt": "2026-10-30T02:27:01.276Z",
+      "bytes": 9275,
+      "sha256": "9ee25b8eceba72c294a89ac4f0b26c4fe869f605d8188c8744cdc9068ad0f91d",
+      "savedCopy": "history/maintenance-draft-20261030-01/evidence/07-REVIEW-OCR-001-08-api-ready-binding-r2-fake-01-20261030-01.md"
+    },
+    {
+      "path": ".orchestration/handoffs/REVIEW-OCR-001-08-api-ready-binding-r2-fake-01-20261030-01.md",
+      "readStartedAt": "2026-10-30T02:27:01.277Z",
+      "readFinishedAt": "2026-10-30T02:27:01.277Z",
+      "bytes": 3363,
+      "sha256": "a911541891b16f8e51cec4017f4a41891b537e9898efac1432982ed022e62ab1",
+      "savedCopy": "history/maintenance-draft-20261030-01/evidence/08-REVIEW-OCR-001-08-api-ready-binding-r2-fake-01-20261030-01.md"
+    }
+  ],
+  "r2FakeAdoption": {
+    "PM_pair_whole_read_hash_match": true,
+    "verdict": "ACCEPTED_PINNED_R2_FOCUSED_FAKE_EXECUTION_AND_RECEIPTS_ONLY",
+    "report_sha256": "9ee25b8eceba72c294a89ac4f0b26c4fe869f605d8188c8744cdc9068ad0f91d",
+    "handoff_sha256": "a911541891b16f8e51cec4017f4a41891b537e9898efac1432982ed022e62ab1",
+    "new_findings": 0,
+    "ps_assertions_passed": 25,
+    "pytest_passed": 37,
+    "grant": "CONSUMED_NO_REUSE_NO_RESET_NO_RETRY",
+    "owned_child_and_outer_exit_confirmed": true,
+    "descendant_termination": "UNKNOWN",
+    "actual01_db_closure": "UNKNOWN",
+    "actual02_authorized": false,
+    "phase3": "BLOCKED",
+    "requested_model": "gpt-6.1-sol",
+    "requested_reasoning": "medium",
+    "actual_model": "unverified",
+    "next": "Assess separate real integration prerequisites; do not reopen closed source or repeat fake"
+  },
+  "realIntegrationEntryDecision": {
+    "handoff": ".orchestration/handoffs/PM-real-integration-entry-decision-20261030-01.md",
+    "status": "HELD_EXISTING_PREDECESSOR_GUARD",
+    "source_and_focused_fake": "SATISFIED_SCOPED_ONLY",
+    "historical_db_closure": "UNKNOWN_UNSATISFIED",
+    "real_caller": "NO_REAL_ENTRY_UNQUALIFIED",
+    "actual02_authorized": false,
+    "new_assignment": false,
+    "new_product_tests": "NOT_RUN",
+    "recommendation": "Retain block; separate exact historical-UNKNOWN policy disposition required before real integration can be scoped",
+    "repeat_design_or_fake": false,
+    "user_approval_question_created": false,
+    "page11_refresh_requested": false,
+    "requested_pm_model": "gpt-6-astra",
+    "requested_pm_reasoning": "medium",
+    "actual_model": "unverified"
+  },
+  "dayAutonomy": {
+    "human_thread": "01a0d49d-f040-7e93-954c-25fcebdae0a8",
+    "human_message": "01a18a93-533a-7491-b36c-5fe3eaba45d9",
+    "PM_direct_read": true,
+    "expires_kst": "2026-10-31T00:00:00+09:00",
+    "agents_before": ".orchestration/reports/PM-day-autonomy-20261030-AGENTS-before.md",
+    "sensitive_boundaries_preserved": true,
+    "actual02_authorized": false,
+    "assignments": [
+      {
+        "task": "FRONTEND-OCR-001",
+        "owner": "04",
+        "scope": "Evidence-backed remaining DB-independent UI defect; conditional minimal frontend fix and new focused regression",
+        "difficulty": "high",
+        "requested_model": "gpt-6.1-sol",
+        "requested_reasoning": "high",
+        "actual_model": "unverified",
+        "delivery": true,
+        "execution": "NOT_YET_OBSERVED",
+        "dependency": "Prior completed source preserved; new defect evidence required before edit"
+      },
+      {
+        "task": "OCR-001",
+        "owner": "05",
+        "scope": "Identify single remaining DB-independent real OCR prerequisite from saved evidence; no native/probe/install or denied-path access",
+        "difficulty": "medium",
+        "requested_model": "gpt-6.1-sol",
+        "requested_reasoning": "medium",
+        "actual_model": "unverified",
+        "delivery": true,
+        "execution": "NOT_YET_OBSERVED"
+      },
+      {
+        "owner": "11",
+        "scope": "Prepare actual maintenance drafts from latest evidence; preserve published baseline and historical drafts; no publication",
+        "difficulty": "medium",
+        "requested_model": "gpt-6.1-sol",
+        "requested_reasoning": "medium",
+        "actual_model": "unverified",
+        "delivery": true,
+        "execution": "NOT_YET_OBSERVED",
+        "appRunningObserved": "UNKNOWN",
+        "publish_authorized": false
+      }
+    ],
+    "observed_starts": {
+      "11": {
+        "turn": "01a18a95-deae-7dc0-8b87-5c929abcf14d",
+        "status": "inProgress",
+        "error": null
+      },
+      "04": {
+        "turn": "01a18a95-4629-7d83-a349-7d771004fa86",
+        "status": "inProgress",
+        "error": null
+      },
+      "05": {
+        "turn": "01a18a95-4850-79e0-85ad-6650e8cd83e0",
+        "status": "inProgress",
+        "error": null
+      },
+      "source": "compact wait_threads snapshot",
+      "completion_confirmed": false,
+      "actual_models": "unverified",
+      "coordinator_delivery": true
+    },
+    "frontend_image_recovery_plan": {
+      "PM_pair_whole_read_hash_match": true,
+      "report_sha256": "eddcd0549342518ecc1c1349cae79edbee6e48688b3be9ab432f6d586a76d527",
+      "handoff_sha256": "aade7ed43d43771b9fc2367852fd3b52ca5545b2db3f571555b132ddd1a3eed2",
+      "owner_disposition": "NO_CHANGE_NO_NEW_PROVEN_DEFECT",
+      "gap": "Image decode failure after successful Blob retrieval, manual reload and URL cleanup with expectations preserved",
+      "status": "CONDITIONAL_PLAN_ACCEPTED_TEST_IMPLEMENTATION_EXECUTION_DISPATCHED",
+      "review_owner": "08",
+      "review_delivery": true,
+      "requested_model": "gpt-6.1-sol",
+      "requested_reasoning": "medium",
+      "actual_model": "unverified",
+      "test_file_created": false,
+      "tests": "NOT_RUN",
+      "historical_denied_directories": "No retry or bypass"
+    },
+    "ocr_native_entry_gap": {
+      "handoff": ".orchestration/handoffs/OCR-001-05-db-independent-next-step-20261030-01.md",
+      "sha256": "0ba9f02b830b7d09dcf6f33e3df03953d7c9b10e28409d375878a975e0068576",
+      "PM_whole_read_hash_match": true,
+      "gap": "Live packet factories remain UNBOUND; synthetic composition intentionally yields UNKNOWN current facts",
+      "status": "MINIMAL_INTERFACE_MAPPING_DISPATCHED",
+      "mapping_owner": "02",
+      "implementation_owner_reserved": "05",
+      "reserved_files": [
+        "worker/ocr/preparation_native_entry.py",
+        "tests/ocr/test_preparation_native_entry.py"
+      ],
+      "files_currently_absent": true,
+      "requested_model": "gpt-6.1-sol",
+      "requested_reasoning": "high",
+      "actual_model": "unverified",
+      "dispatch_delivered": true,
+      "native_execution_authorized": false,
+      "model_denied_path_access_authorized": false,
+      "db_dependency": false,
+      "tests": "NOT_RUN"
+    },
+    "image_recovery_test_activation": {
+      "PM_review_pair_whole_read_hash_match": true,
+      "report_sha256": "0f3e7dad86809a2daf72718e18488b5b50481b2b7c8b4c1e76b50a58f386473d",
+      "handoff_sha256": "8fd78d35681db6f12c97faf41ce197eb7688ed3c92567cdd82f65b2b7be838e9",
+      "activation": ".orchestration/handoffs/PM-image-recovery-test-activation-20261030-01.md",
+      "owner": "04",
+      "dispatch_delivered": true,
+      "requested_model": "gpt-6.1-sol",
+      "requested_reasoning": "medium",
+      "actual_model": "unverified",
+      "vitest_max": 2,
+      "typecheck_max": 1,
+      "production_source_edits": false,
+      "execution_result": "NOT_YET_OBSERVED"
+    }
+  },
+  "nativeStopAdoption": {
+    "verdict": "ACCEPTED_STOPPED_ATTEMPT_EVIDENCE_ONLY",
+    "PM_whole_read_hash_match": true,
+    "report_sha256": "33375b520713c5f2bf5741831ad7d2c921e2f7a15cb800258020663a4151de17",
+    "handoff_sha256": "e8a08c279267c97f2018c560d98bbf2f117c2b3fb5e3a6669302b8e89fb99122",
+    "native": "NOT_RUN",
+    "launch_allowance": "CONSUMED",
+    "retry_authorized": false,
+    "owned_termination": "INDEPENDENTLY_CORROBORATED",
+    "report_versions": {
+      "original": {
+        "bytes": 2364,
+        "sha256": "6fd239a65b467319f7f1f54a243089bab28872fb4574ebc7b8800e0bd44feb5f"
+      },
+      "current": {
+        "bytes": 2365,
+        "sha256": "47fad841de1255896de4e84f605b4388a213aa92ef0c01bc541e2c463446ec27"
+      },
+      "difference": "Heading translation only per independent in-memory comparison; PM measured current hash; no restoration",
+      "all_current_original_pins_match": false
+    },
+    "owner_freeze_notice_delivered": true
+  },
+  "sourceVerifiedMeaning": "Saved exact source bytes and PM adoption read; not direct human-message reread by role11 or live app/runtime evidence",
+  "appRunningObserved": "UNKNOWN",
+  "publishAuthorized": false,
+  "tests": "NOT_RUN",
+  "staticBinding": {
+    "artifactSha256": "1284adf3c0790d0bd5758d42c734cb5e2afb81e175fd18238e0018e07eb7ec48",
+    "stateSha256": "f2ef9ad8e5a9d0006b6a47b6eef08b806b6c41687c24be820886310e74cdfa9e",
+    "contentDigest": "6a53cb318690a86741b0da157b9931db6357f94f0d5a64c7d26b85de6100df5a",
+    "canonicalEmbeddedMatch": true
+  },
+  "staticComparisonNote": "Initial util.isDeepStrictEqual rejected cross-runtime object prototypes; canonical JSON value comparison matched. No artifact mismatch or repair.",
+  "history": "history/maintenance-draft-20261030-01",
+  "templateEmbeddedState": "Prior published placeholder retained; future authorized publisher replaces it. Template alone is not a published artifact."
+}

@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "task": "BACKEND-OCR-001",
+  "scope": "PM exact GET1 plus bounded nonexecuting ZIP member observations",
+  "status": "BYTES_AND_STATIC_OBSERVATIONS_READY_FOR_PM_08_REVIEW",
+  "requested_model": "gpt-6.1-sol/high",
+  "actual_model": "unverified",
+  "package": {
+    "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/python.3.12.10.nupkg",
+    "length": 14515433,
+    "sha256": "0eb85c2dfccccf1b17352de4c397f69194035b7d37149eacc16f1147d93de3b8"
+  },
+  "download": {
+    "attempts": 1,
+    "method": "GET",
+    "url": "https://api.nuget.org/v3-flatcontainer/python/3.12.10/python.3.12.10.nupkg",
+    "redirects": 0,
+    "network_total_timeout_seconds": 90,
+    "expected_sha512_match": true,
+    "body_eof": true,
+    "child_pid": 9880,
+    "wrapper_pid": 19552,
+    "child_exit": 0,
+    "wrapper_exit": 0,
+    "tool_chunk": "4311dc",
+    "raw_body": "python.3.12.10.nupkg",
+    "response_headers": {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/download-response-headers.json",
+      "length": 1460,
+      "sha256": "4f7fec5c8da911e88ec74adf8dc6ca6a7df36c15d850b77d783ce34450cf4189"
+    },
+    "receipt": {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/download-result.json",
+      "length": 672,
+      "sha256": "875d09d2b3b8b5f9c279737944462c80745ab53ccd4b8f934cceeedc5f919972"
+    },
+    "terminal": {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/acquisition-execution-1/terminal.json",
+      "length": 436,
+      "sha256": "caf9708fb1afbaa2aa9caa217955e3bf99b7d10634e52177d8b43760c0ce83be"
+    },
+    "postpins": {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/acquisition-execution-1/post-check.json",
+      "length": 195,
+      "sha256": "e4753fe9a46d842d81a758de1bdd70b5ccd483759266db7394282f0805d29287"
+    },
+    "io_drained": true
+  },
+  "static_observation": {
+    "attempts": 1,
+    "child_pid": 52068,
+    "wrapper_pid": 56576,
+    "child_exit": 0,
+    "wrapper_exit": 0,
+    "tool_chunk": "1f1e1e",
+    "member_count": 1329,
+    "header_members": 214,
+    "header_bytes": 1287556,
+    "lib_bytes": 380202,
+    "expanded_metadata_total": 39200793,
+    "actual_selected_bytes": 8613030,
+    "limits_respected": true,
+    "existing_zip_path_checks": "checked_zip/relative; exact safe OPC root exception [Content_Types].xml, selected paths strict",
+    "patchlevel_version": "3.12.10",
+    "import_lib_ar_magic": true,
+    "python312_dll_ascii_present": true,
+    "coff_machine": "UNKNOWN",
+    "symbols_abi": "UNKNOWN",
+    "optional_DLL_same_bytes": true,
+    "runtime_selection_changed": false,
+    "observations": {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/static-member-observations.json",
+      "length": 185092,
+      "sha256": "c60e464019478a593ffbdfac64bbcbfb925976b94677e57d106bf01aec2c42cd"
+    },
+    "terminal": {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/static-observation-execution-1/terminal.json",
+      "length": 437,
+      "sha256": "6fc155ea0f5b94d96d511ddda6be9a744366f61980a43d2dc8f3fd7b54850eda"
+    },
+    "postpins": {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/static-observation-execution-1/post-check.json",
+      "length": 195,
+      "sha256": "b9674ce6526ae9b6d3eff42b85f6df261bb9fffe44bb0ed1fd901f7a03a1c3a1"
+    },
+    "io_drained": true
+  },
+  "sources_unchanged": [
+    {
+      "path": "desktop/bootstrap/build_bootstrap.py",
+      "length": 63277,
+      "sha256": "2ec95bf63761b907a89fac029abff512b1213322893a94a9182f2eb75d6290f6"
+    },
+    {
+      "path": "tests/backend/test_desktop_builder_binding.py",
+      "length": 38557,
+      "sha256": "459c5af2c1acb1fd8e02308f0a7fb31735c953e8ed6f9c580cfae2e9ae1a0ad9"
+    },
+    {
+      "path": "desktop/bootstrap/trust-policy.json",
+      "length": 457,
+      "sha256": "511f76c8b7b3dbe605791589e0c1662f6724c3b4df421479778d0fb1fd2b1bdf"
+    }
+  ],
+  "not_run": [
+    "Supply code/props/NuGet/MSBuild/vendor import/execute",
+    "extract-to-files/staging/collect/native/build/install/hostprobe/newpytest",
+    "DB/applicationHTTP/ACL/delete/push"
+  ],
+  "unchanged": "runtime33/recorded26PASS, deselected expectation SOURCE_ONLY/NOT_RUN, historical UNKNOWN/grants, shared denied paths not revisited",
+  "qualification": "Signer/publisher/closure/COFF-ABI/compiler-SDK/CRT/namespace/OS UNKNOWN; policy UNCONFIGURED; operational HOLD",
+  "next": "PM connects necessary08 review then decides next existing consumer source slice; no automatic execution grant",
+  "completed_utc": "2026-10-31T10:01:45.2515157+00:00"
+}

@@ -1,0 +1,51 @@
+{
+  "operations": [
+    {
+      "expected": null,
+      "value": {
+        "contract_record": "desktop_request_id_contract_20261030",
+        "typecheck_utc": [
+          "2026-10-30T13:39:20.4928341Z",
+          "2026-10-30T13:39:23.3421060Z"
+        ],
+        "owner": "04",
+        "limits": "Default reporter aggregate, no per-case trace;skipped shared-fixture cases static review only;not full suite qualification",
+        "pins": "16protected+5executed MATCH;four originals preserved",
+        "actual_test": "npm.cmd test -- tests/desktop-request-id-binding.test.ts tests/desktop-ipc-preflight.test.ts tests/desktop-control-error.test.ts --testNamePattern \"desktop request-id binding\"",
+        "task": "FRONTEND-OCR-001 request-ID binding",
+        "test_utc": [
+          "2026-10-30T13:39:07.8060630Z",
+          "2026-10-30T13:39:09.3779294Z"
+        ],
+        "preserved": "E7DBclosureUNKNOWN/consumed grants/actual02NOT_AUTHORIZED/Phase3BLOCKED",
+        "pm_requested_model": "gpt-6-astra/medium",
+        "required_fixes": 0,
+        "not_qualified": [
+          "sender/auth/admission",
+          "runtime/generator",
+          "domain-success/lifetime ledger",
+          "native/DB/Desktop/Phase3"
+        ],
+        "requested_model": "gpt-6.1-sol/high",
+        "result": "83PASS(48new+24pre+11error);238SKIP=NOT_RUN;first exit0;separate typecheck firstPASS exit0;no session/rerun",
+        "source": {
+          "error_test": "7c3566acd132ce5ae42c33573770b04abe16d692eb8c8a97038709e4fd8c6845",
+          "preflight": "97cecf3279a04b6a2b1a19a303b900f1b602f90d506f191f7a28883197917f31",
+          "error": "333d2f4975356088b176a89b2f205be3e9ce056117ac927cd0ca414e66be0ab4",
+          "binding_test": "e1859a5e56e97b6bda312f60bf7b47f5db683c8fb8caa87373e18de8768830d0",
+          "preflight_test": "f13425e40bdd1dda8140857205bf1d30437ee33c791799f172b425c5e91dd169"
+        },
+        "behavior": "Actual request and error paths share canonical UUIDv4 predicate; codec pending removed only; scanners unchanged; dispatchfalse UNKNOWN retained",
+        "owner_handoff": ".orchestration/handoffs/FRONTEND-OCR-001-04-desktop-request-id-binding-20261030-01.md",
+        "status": "ACCEPTED_COUPLED_SOURCE_AND_RECORDED_SELECTED_RESULTS",
+        "actual_model": "unverified",
+        "review_handoff": ".orchestration/handoffs/REVIEW-FRONTEND-OCR-001-request-id-binding-result-20261030-01.md",
+        "review_sha256": "17209018f48ca9f4f56d10bc68960751b3bc6e705b2182d6ef464864df4eefe6",
+        "reviewer": "08"
+      },
+      "keys": [
+        "desktop_request_id_binding_20261030"
+      ]
+    }
+  ]
+}

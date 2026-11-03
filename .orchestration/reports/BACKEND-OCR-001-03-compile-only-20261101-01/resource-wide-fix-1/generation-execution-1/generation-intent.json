@@ -1,0 +1,28 @@
+{
+  "exe": "C:/Dev/qa-visual-automation/.venv/Scripts/python.exe",
+  "argv": [
+    "-I",
+    "-S",
+    "-B",
+    "C:/Dev/qa-visual-automation/desktop/bootstrap/build_bootstrap.py",
+    "--prepare-compile-only-declarations"
+  ],
+  "environment": {
+    "scope": "CHILD_ONLY",
+    "unset": [
+      "PYTHONHOME",
+      "PYTHONPATH",
+      "PYTHONSTARTUP",
+      "PYTHONOPTIMIZE",
+      "PYTHONINSPECT"
+    ],
+    "set": {
+      "PYTHONDONTWRITEBYTECODE": "1"
+    },
+    "parent_mutations": 0,
+    "inherited_secrets_logged": false
+  },
+  "wait_ms": 60000,
+  "drain_ms": 10000,
+  "kill_permitted": false
+}

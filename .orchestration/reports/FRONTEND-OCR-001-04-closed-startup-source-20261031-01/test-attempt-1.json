@@ -1,0 +1,7 @@
+{
+  "chunk_id": "980675",
+  "wall_time_seconds": 2.5953336,
+  "exit_code": 0,
+  "original_token_count": 184,
+  "output": "START_UTC=2026-10-31T02:07:49.8582396Z\r\nCOMMAND=npm.cmd test -- tests/desktop-sender-binding.test.ts;QA_API_BASE_URL=empty;NODE_OPTIONS=inherited-private + approved trace-r1 require;PURPOSE=connected closed-startup M source ordering\r\n\n> qa-visual-automation-web@0.1.0 test\n> vitest run tests/desktop-sender-binding.test.ts\n\nSPAWN_DIAGNOSTIC {\"event\":\"spawn-attempt\",\"pid\":45980,\"call\":1,\"executableClass\":\"WINDOWS_SYSTEM32_CMD\",\"commandSignature\":\"NET_USE_TOKEN_PRESENT\",\"argc\":5}\n\n RUN  v5.0.1 C:/Dev/qa-visual-automation/frontend\n\n\n Test Files  1 passed (1)\n      Tests  53 passed (53)\n   Start at  11:07:51\n   Duration  1.12s (setup 90%, transform 7%, tests 2%, import 1%, worker 1%)\n\nEND_UTC=2026-10-31T02:07:52.3700555Z\r\nEXIT=0\r\n"
+}

@@ -1,0 +1,37 @@
+{
+  "operations": [
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "isolated_db_config",
+        "schema_gap",
+        "delivery"
+      ],
+      "expected": "NOT_YET_SENT",
+      "value": "SEND_SUCCEEDED"
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "isolated_db_config",
+        "schema_gap",
+        "status"
+      ],
+      "expected": "READY_REPOSITORY_READ_ONLY_AUDIT",
+      "value": "IN_PROGRESS_REPOSITORY_READ_ONLY_AUDIT"
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "isolated_db_config",
+        "schema_gap",
+        "owner_turn"
+      ],
+      "expected": null,
+      "value": "01a14da5-e744-71b2-ae7e-9cc916f74c52"
+    }
+  ]
+}

@@ -1,0 +1,269 @@
+{
+  "status": "RECORDED_BEFORE_EXECUTION",
+  "purpose": "Changed-source Python AST inspection only; no product imports, native build/load/runtime, provision, installation or test execution",
+  "cwd": "C:/Dev/qa-visual-automation",
+  "command": [
+    "C:/Dev/qa-visual-automation/.venv/Scripts/python.exe",
+    "-B",
+    "-c",
+    "import ast\nimport json\nfrom pathlib import Path\nroot = Path('C:/Dev/qa-visual-automation')\nchanged = [\n 'backend/desktop/bootstrap.py', 'backend/desktop/coordinator.py',\n 'backend/desktop/installed_verifier.py', 'backend/desktop/provision_control.py',\n 'backend/desktop/windows_owner.py', 'desktop/bootstrap/build_bootstrap.py',\n 'tests/backend/test_desktop_bootstrap_entry.py',\n]\nfor relative in changed:\n ast.parse((root / relative).read_text(encoding='utf-8-sig'), filename=relative)\nprint(json.dumps({'status':'CHANGED_SOURCE_PARSE_OK','python_files':len(changed),'product_imports':0,'native_product_execution':0,'pytest_runs':0}))"
+  ],
+  "environment": {
+    "PYTHONDONTWRITEBYTECODE": "1"
+  },
+  "syntax_budget_maximum": 2,
+  "syntax_consumed": 1,
+  "first_sufficient_pass_stops": true,
+  "pytest_status": "NOT_RUN_PINNED_DEPS_ABSENT",
+  "pytest_consumed": 0,
+  "baseline_path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-fresh-source-baseline-20261031-01.json",
+  "baseline_sha256": "7a9f5200d11666a072872d310fb31c16615830d1426450ac1c01d82449efde05",
+  "delta": [
+    {
+      "path": "desktop/bootstrap/b_host_win.cc",
+      "before_sha256": "a13b8dbfc8788b788f44a28e62e7ee99c077b4ec82ffc228eddc7bd249799ce9",
+      "before_length": 62009,
+      "after_sha256": "23a5b843799bb42bf3241c68f28b27f3adffab3dea8fcad55ee5251014080fc7",
+      "after_length": 119472
+    },
+    {
+      "path": "desktop/bootstrap/build_bootstrap.py",
+      "before_sha256": "ccb7069d11978ddd6037a4e17c6f4423dbf1a9f033258c62dee09f0db9d3456e",
+      "before_length": 27722,
+      "after_sha256": "e89e825b2b49e314d1144521480da8afcf655b3430d72d32fe3c85a0d34a333c",
+      "after_length": 34298
+    },
+    {
+      "path": "backend/desktop/installed_verifier.py",
+      "before_sha256": "0459733a34912fc1489a3908f4873d354496d303c33d21c0878128e1eeda6dd7",
+      "before_length": 35384,
+      "after_sha256": "669a5cc3ac1983ead5d0609d0bdde0503c9e630cfac1c1e77696c39558a026a3",
+      "after_length": 64530
+    },
+    {
+      "path": "backend/desktop/provision_control.py",
+      "before_sha256": null,
+      "before_length": null,
+      "after_sha256": "4825d25b78c570c049c65ef610eeeeea03c1bd2c0e228baf9fdf1368fbe16dde",
+      "after_length": 9115
+    },
+    {
+      "path": "backend/desktop/windows_owner.py",
+      "before_sha256": "a36ac400991985eb10d764c6bba60a1b9d36dac51aa158903fc108f5986a7d27",
+      "before_length": 70750,
+      "after_sha256": "f89843c794f075736898477aa2855c5baaa0a34252f7787a734f11a4598aa076",
+      "after_length": 92797
+    },
+    {
+      "path": "backend/desktop/bootstrap.py",
+      "before_sha256": "92c6a79dc8ce5916a7d7e7dcd2398e8231cfbfd3bb548b41067e31c68c76bff9",
+      "before_length": 2592,
+      "after_sha256": "849fb24feb3eeaf2d49fe1cfcc49324aac4708bcd47d49ad5af9cc1ae770f8a0",
+      "after_length": 2379
+    },
+    {
+      "path": "backend/desktop/coordinator.py",
+      "before_sha256": "c5613a4f2303e5573d14c5788b15cd3bced0b6cd1e51919176b2d224f70ac87b",
+      "before_length": 6494,
+      "after_sha256": "bdd02461a07cf5f1453d333c02487a0746486d2f6f34eae5933611ac22d92d69",
+      "after_length": 6898
+    },
+    {
+      "path": "tests/backend/test_desktop_bootstrap_entry.py",
+      "before_sha256": "d512ba0fa6e818a79f01e5417ce9035589e148f208a0abce319697df61578812",
+      "before_length": 23221,
+      "after_sha256": "179a13daae1d6836f54c9289ea77024d96a5781670467b6a0300b371a08b339d",
+      "after_length": 44875
+    }
+  ],
+  "protected_pins_confirmed": 14,
+  "protected_pins": [
+    {
+      "path": "desktop/native/b_startup_peer_win.cc",
+      "exists": true,
+      "sha256": "25e48eb42db2fb7985168a21e01febe850f13238f845fc0ee889b75493a8d5fc",
+      "length": 49094
+    },
+    {
+      "path": "desktop/native/binding.gyp",
+      "exists": true,
+      "sha256": "4919cd7d2c67cb68e7c36d6cdb9e8079ceb835f36867c39854bf97e1236067f4",
+      "length": 884
+    },
+    {
+      "path": "desktop/bootstrap/verification-lock.json",
+      "exists": true,
+      "sha256": "73021aaa1dbed8a68ea1c4836965bb7abcdfd3236e666e72bf77fff8e42f4e4d",
+      "length": 10152
+    },
+    {
+      "path": "desktop/bootstrap/trust-policy.json",
+      "exists": true,
+      "sha256": "511f76c8b7b3dbe605791589e0c1662f6724c3b4df421479778d0fb1fd2b1bdf",
+      "length": 457
+    },
+    {
+      "path": "desktop/package.json",
+      "exists": true,
+      "sha256": "b19ab98b7277f01c1ac515580515e8172782d31eef2baa21be0e776101b088c4",
+      "length": 593
+    },
+    {
+      "path": "desktop/package-lock.json",
+      "exists": true,
+      "sha256": "ec828c66f4308024f187281a714f58bfa6a884b3f1a890842fdf767fa1924a01",
+      "length": 213
+    },
+    {
+      "path": "desktop/tsconfig.json",
+      "exists": true,
+      "sha256": "98a1d80896ba3d45bc40fccdcd12fdebe095a4ac89fc76651559116fb2e3c108",
+      "length": 354
+    },
+    {
+      "path": "desktop/scripts/build.mjs",
+      "exists": true,
+      "sha256": "575a2e22ec73cc5aba6b74c1d1ee7b0aaa281d379d54be6edfef3f4be388327b",
+      "length": 2468
+    },
+    {
+      "path": "desktop/main/index.ts",
+      "exists": true,
+      "sha256": "0ac964b4a75330740b628260afa48ce6c5430b91eba44a06a000b693dfef4fa2",
+      "length": 8041
+    },
+    {
+      "path": "desktop/main/control-request-boundary.ts",
+      "exists": true,
+      "sha256": "57de90da2dcddaa96f0004ecd11265d0dd0c58cfe5df2ab97197962c52fd918a",
+      "length": 6567
+    },
+    {
+      "path": "desktop/preload/index.ts",
+      "exists": true,
+      "sha256": "68823b9696d1f8d7e13ee8acab4d1286627c8937cb4e92fc3308198c65178eaf",
+      "length": 227
+    },
+    {
+      "path": "desktop/preload/control-request-bridge.ts",
+      "exists": true,
+      "sha256": "370b9f526d98da643f98ec737fe227b11449fcf575ec9b116208378736882b61",
+      "length": 222
+    },
+    {
+      "path": "frontend/tests/desktop-sender-binding.test.ts",
+      "exists": true,
+      "sha256": "104e724f99d381e97aa5fdf5ab3ebb4b216e00da4413f065287ef0689e3a2ce3",
+      "length": 13501
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-desktop-source-parse-20261031-01.json",
+      "exists": true,
+      "sha256": "5d5a30fe4cb911da9841d4bc80501c583bb64f272b597ef54f58066ac8480343",
+      "length": 4526
+    }
+  ],
+  "design_inputs": [
+    {
+      "path": ".orchestration/handoffs/ARCH-OCR-001-02-provision-seed-contract-20261031-01.md",
+      "sha256": "e2d04cc6fd0b4ee22ae020a40d0aeea231c26ebc712c17a6bbbba1e07d10680e"
+    },
+    {
+      "path": ".orchestration/handoffs/ARCH-OCR-001-02-provision-commit-correction-20261031-01.md",
+      "sha256": "098e9a48f1c7fc052278e3732dca05a8d2522d65dfbb381b99c3922eeda7c0f6"
+    },
+    {
+      "path": ".orchestration/handoffs/REVIEW-provision-commit-correction-20261031-01.md",
+      "sha256": "b4203b4a7236ed0d7e5c0772f89274449c4a012563c8b034b1bc8b971cf55c8d"
+    }
+  ],
+  "actual_result": {
+    "status": "CHANGED_SOURCE_PARSE_OK",
+    "terminal_exit_code": 0,
+    "raw_tool_chunk": "1d0602",
+    "python_files": 7,
+    "product_imports": 0,
+    "native_product_execution": 0,
+    "pytest_runs": 0,
+    "attempt": 1,
+    "stopped_after_first_sufficient_pass": true
+  },
+  "unchanged_core_confirmed": 4,
+  "current15_source_pins": [
+    {
+      "path": "backend/desktop/__init__.py",
+      "sha256": "659f34dfdd3c788a14056f1183fa93bf2de1b49f34c3eadd64eae3a62d9ef2c2",
+      "length": 77
+    },
+    {
+      "path": "backend/desktop/api_supervisor.py",
+      "sha256": "0af82f51a3cabe64dc10f2a2e5b0983ab5fe269c4dcf641f2a3d9b6b2cd6756b",
+      "length": 3033
+    },
+    {
+      "path": "backend/desktop/bootstrap.py",
+      "sha256": "849fb24feb3eeaf2d49fe1cfcc49324aac4708bcd47d49ad5af9cc1ae770f8a0",
+      "length": 2379
+    },
+    {
+      "path": "backend/desktop/coordinator.py",
+      "sha256": "bdd02461a07cf5f1453d333c02487a0746486d2f6f34eae5933611ac22d92d69",
+      "length": 6898
+    },
+    {
+      "path": "backend/desktop/installed_verifier.py",
+      "sha256": "669a5cc3ac1983ead5d0609d0bdde0503c9e630cfac1c1e77696c39558a026a3",
+      "length": 64530
+    },
+    {
+      "path": "backend/desktop/launch_plan.py",
+      "sha256": "4f41f319ce44a5af0a79a27faf4f5ceb0a49e71ca6cbfbebc26f346a578094fa",
+      "length": 2058
+    },
+    {
+      "path": "backend/desktop/provision_control.py",
+      "sha256": "4825d25b78c570c049c65ef610eeeeea03c1bd2c0e228baf9fdf1368fbe16dde",
+      "length": 9115
+    },
+    {
+      "path": "backend/desktop/startup_channel.py",
+      "sha256": "8a12c82780727cae48a834c567159a869766b25d7d07a35c315750bebcfc48dd",
+      "length": 19438
+    },
+    {
+      "path": "backend/desktop/windows_owner.py",
+      "sha256": "f89843c794f075736898477aa2855c5baaa0a34252f7787a734f11a4598aa076",
+      "length": 92797
+    },
+    {
+      "path": "desktop/bootstrap/b_host_win.cc",
+      "sha256": "23a5b843799bb42bf3241c68f28b27f3adffab3dea8fcad55ee5251014080fc7",
+      "length": 119472
+    },
+    {
+      "path": "desktop/bootstrap/build_bootstrap.py",
+      "sha256": "e89e825b2b49e314d1144521480da8afcf655b3430d72d32fe3c85a0d34a333c",
+      "length": 34298
+    },
+    {
+      "path": "desktop/bootstrap/verification-lock.json",
+      "sha256": "73021aaa1dbed8a68ea1c4836965bb7abcdfd3236e666e72bf77fff8e42f4e4d",
+      "length": 10152
+    },
+    {
+      "path": "desktop/native/b_startup_peer_win.cc",
+      "sha256": "25e48eb42db2fb7985168a21e01febe850f13238f845fc0ee889b75493a8d5fc",
+      "length": 49094
+    },
+    {
+      "path": "desktop/native/binding.gyp",
+      "sha256": "4919cd7d2c67cb68e7c36d6cdb9e8079ceb835f36867c39854bf97e1236067f4",
+      "length": 884
+    },
+    {
+      "path": "tests/backend/test_desktop_bootstrap_entry.py",
+      "sha256": "179a13daae1d6836f54c9289ea77024d96a5781670467b6a0300b371a08b339d",
+      "length": 44875
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "operations": [
+    {
+      "value": "DISPATCH_DELIVERED_PENDING_OWNER_RESULT",
+      "expected": "AUTHORIZED_NOT_DISPATCHED",
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_health_preparation",
+        "corrected_wrapper_exact_one",
+        "status"
+      ]
+    },
+    {
+      "value": {
+        "thread": "01a06f50-21ad-7d41-9c55-676bf7d3d4fd",
+        "requested_model": "gpt-6.1-sol",
+        "requested_reasoning": "medium",
+        "delivered": true,
+        "utc": "2026-10-22T14:39:05.4139584+00:00",
+        "actual_model": "unverified"
+      },
+      "expected": null,
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_health_preparation",
+        "corrected_wrapper_exact_one",
+        "dispatch"
+      ]
+    }
+  ]
+}

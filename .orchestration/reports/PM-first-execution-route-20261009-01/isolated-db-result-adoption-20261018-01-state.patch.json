@@ -1,0 +1,86 @@
+{
+  "operations": [
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "isolated_db_config",
+        "creation_start",
+        "status"
+      ],
+      "expected": "EXECUTED_SUCCESS_OBSERVED_PENDING_INDEPENDENT_RESULT_REVIEW",
+      "value": "ACCEPTED_ACTUAL_ISOLATED_DB_START_RESULT_PM_ADOPTED"
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "isolated_db_config",
+        "creation_start",
+        "actual_result",
+        "independent_result_review"
+      ],
+      "expected": "08_RESUMED_INCOMPLETE_RESULT_REVIEW_SEND_SUCCEEDED",
+      "value": "ACCEPTED_ACTUAL_ISOLATED_DB_START_RESULT_ONLY"
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "isolated_db_config",
+        "creation_start",
+        "actual_result",
+        "PM_adopted"
+      ],
+      "expected": false,
+      "value": true
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "isolated_db_config",
+        "creation_start",
+        "actual_result",
+        "adoption"
+      ],
+      "expected": null,
+      "value": {
+        "handoff": ".orchestration/handoffs/PM-isolated-db-result-adoption-host-auth-preparation-20261018-01.md",
+        "review_report_sha256": "a6b49ecccd882ffd6fd2a26905f99c138ce962a8fdcf14309bf93a0e2f755ab5",
+        "review_handoff_sha256": "415ff7e394ff2dd18c014d7b71fb533fd03934502c98e3502d81d2df85ede4df",
+        "PM_whole_read": true,
+        "PM_pins_match": 31,
+        "blocking": [],
+        "nonblocking": [
+          "OUT-01 whole stdout not JSON; use saved receipt"
+        ]
+      }
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "isolated_db_config",
+        "host_auth"
+      ],
+      "expected": null,
+      "value": {
+        "task": "BACKEND-OCR-001",
+        "status": "READY_SOURCE_PURE_PREPARATION",
+        "owner": "03",
+        "difficulty": "high",
+        "reason": "Secret transfer, existing Backend driver settings, child failure/privacy boundaries",
+        "requested_model": "gpt-6.1-sol",
+        "requested_reasoning": "high",
+        "actual_model": "unverified",
+        "handoff": ".orchestration/handoffs/PM-isolated-db-result-adoption-host-auth-preparation-20261018-01.md",
+        "dependency": "Scoped DB start result independently accepted and PM adopted",
+        "execution_activated": false,
+        "actual_runs": 0,
+        "review": "WAIT_OWNER_SUBMISSION",
+        "delivery": "NOT_YET_SENT"
+      }
+    }
+  ]
+}

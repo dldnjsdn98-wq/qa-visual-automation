@@ -1,0 +1,52 @@
+{
+  "scope": "New approval/freshness UI and machine-readable state only; pure model and actual HTML script with isolated DOM/storage doubles",
+  "attempt": 1,
+  "maximum": 2,
+  "sourceSha256": "1284adf3c0790d0bd5758d42c734cb5e2afb81e175fd18238e0018e07eb7ec48",
+  "node": "v24.19.0",
+  "time": "2026-10-30T00:06:22.426Z",
+  "checks": [
+    {
+      "name": "Actual state and top UI: no verified user approvals; internal reviews separate; cutoff and successful file update visible",
+      "result": "PASS"
+    },
+    {
+      "name": "Stable ID/revision dedup, conflict rejection, resolution/supersession history and notification keys",
+      "result": "PASS"
+    },
+    {
+      "name": "Unknown/unverified approval details are not actionable pending; status arrays and invalid observations reject",
+      "result": "PASS"
+    },
+    {
+      "name": "Actual UI state transitions keep history and render untrusted action/target/response as text",
+      "result": "PASS"
+    },
+    {
+      "name": "120-minute observed refresh only: unknown/stopped app does not queue, one pending request coalesces without backlog",
+      "result": "PASS"
+    },
+    {
+      "name": "Observed approval event can request immediate update; internal review cannot masquerade as approval",
+      "result": "PASS"
+    },
+    {
+      "name": "Publication completes one coalesced request, preserves events and old input, and escapes embedded JSON",
+      "result": "FAIL",
+      "error": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n+ actual - expected\n\n+ 'NOT_DUE'\n- 'ALREADY_COMPLETED'\n\n    at C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\verify-refresh.cjs:70:955\n    at check (C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\verify-refresh.cjs:34:41)\n    at C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\verify-refresh.cjs:69:8"
+    },
+    {
+      "name": "Machine state schema/published artifact bindings and malformed success marker handling",
+      "result": "PASS"
+    },
+    {
+      "name": "User notes and previously accepted lock/save implementation are preserved; no scheduler or permission execution API added",
+      "result": "PASS"
+    }
+  ],
+  "passed": 8,
+  "failed": 1,
+  "nativeBrowser": "NOT_RUN",
+  "scheduler": "NOT_CONFIGURED_OR_VERIFIED_BY_ROLE11",
+  "oldSuitesRerun": false
+}

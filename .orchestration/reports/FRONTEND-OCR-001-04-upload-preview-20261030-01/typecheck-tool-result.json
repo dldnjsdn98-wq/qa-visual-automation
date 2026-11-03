@@ -1,0 +1,7 @@
+{
+  "chunk_id": "8f76b3",
+  "wall_time_seconds": 3.7237465,
+  "exit_code": 2,
+  "original_token_count": 266,
+  "output": "START_UTC=2026-10-30T04:21:03.8635806Z\r\n\n> qa-visual-automation-web@0.1.0 typecheck\n> tsc --noEmit --incremental false\n\ntests/upload-preview.test.tsx(18,24): error TS2417: Class static side 'typeof (Anonymous class)' incorrectly extends base class static side '{ prototype: URL; canParse(url: string | URL, base?: string | URL | undefined): boolean; createObjectURL(obj: Blob | MediaSource): string; parse(url: string | URL, base?: string | ... 1 more ... | undefined): URL | null; revokeObjectURL(url: string): void; }'.\r\n  Types of property 'createObjectURL' are incompatible.\r\n    Type 'Mock<Procedure | Constructable>' is not assignable to type '(obj: Blob | MediaSource) => string'.\r\n      Type 'MockInstance<Procedure | Constructable> & (new (...args: any[]) => any) & {}' is not assignable to type '(obj: Blob | MediaSource) => string'.\r\n        Type 'MockInstance<Procedure | Constructable> & (new (...args: any[]) => any) & {}' provides no match for the signature '(obj: Blob | MediaSource): string'.\r\nEND_UTC=2026-10-30T04:21:07.4930138Z\r\nEXIT_CODE=2\r\n"
+}

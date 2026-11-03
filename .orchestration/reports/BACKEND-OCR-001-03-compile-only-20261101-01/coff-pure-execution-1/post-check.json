@@ -1,0 +1,28 @@
+{
+  "fixed_file_pins": 5,
+  "mismatches": [],
+  "observer_matrix_script_pre_pins": true,
+  "held_parent_inputs_closed": [
+    {
+      "label": "fixture",
+      "closed": true
+    },
+    {
+      "label": "fix",
+      "closed": true
+    },
+    {
+      "label": "basis",
+      "closed": true
+    },
+    {
+      "label": "pwsh",
+      "closed": true
+    },
+    {
+      "label": "capture",
+      "closed": true
+    }
+  ],
+  "source_edits": 0
+}

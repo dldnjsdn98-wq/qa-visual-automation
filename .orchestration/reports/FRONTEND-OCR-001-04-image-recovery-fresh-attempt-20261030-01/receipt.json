@@ -1,0 +1,37 @@
+{
+  "task": "FRONTEND-OCR-001",
+  "owner": "04",
+  "requested_model": "gpt-6.1-sol",
+  "requested_reasoning": "medium",
+  "actual_model": "unverified",
+  "authority": {
+    "source_thread": "01a06f36-8c18-7e01-8783-34f726415b9b",
+    "human_message": "01a18b6c-5f44-7d20-abca-c8e3df0632d4",
+    "verification": "PM attests direct original approval in delegation; historical decision MD remains unchanged"
+  },
+  "cwd": "C:/Dev/qa-visual-automation/frontend",
+  "exact_shell_command": "$env:QA_API_BASE_URL = ''\n$freshStartUtc = [DateTime]::UtcNow.ToString('o')\nWrite-Output \"START_UTC=$freshStartUtc\"\nnpm.cmd test -- tests/image-recovery.test.tsx\n$freshExitCode = $LASTEXITCODE\n$freshEndUtc = [DateTime]::UtcNow.ToString('o')\nWrite-Output \"END_UTC=$freshEndUtc\"\nWrite-Output \"EXIT_CODE=$freshExitCode\"\nexit $freshExitCode",
+  "environment": {
+    "QA_API_BASE_URL": "",
+    "scope": "command process and descendants only"
+  },
+  "invocations": 1,
+  "max_invocations": 1,
+  "start_utc": "2026-10-30T06:10:12.1624340Z",
+  "end_utc": "2026-10-30T06:10:13.6057878Z",
+  "exit_code": 1,
+  "tool_chunk": "714b16",
+  "ongoing_session": null,
+  "sandbox_permissions_override": "omitted",
+  "input_pin_count": 13,
+  "pre_match": true,
+  "post_match": true,
+  "result": "STARTUP_SPAWN_EPERM",
+  "test_case_status": "NOT_RUN",
+  "additional_attempts": 0,
+  "source_options_runtime_changes": 0,
+  "net_use_standalone_probe": 0,
+  "mapped_connection_listing_collected_or_disclosed": false,
+  "temporary_config_lifecycle": "Dependency-only exception authorized; actual creation/unlink not independently observed, no manual deletion",
+  "limits": "Terminal tool return confirms owned command exit, not a global process tree audit; exact enforcing layer remains UNKNOWN."
+}

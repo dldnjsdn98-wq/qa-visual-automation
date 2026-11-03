@@ -1,0 +1,1 @@
+{"status":"NEW_R2_SOURCE_PREPARED","oldLeafCount":26,"oldInputCount":25,"totalReadBytes":59544464,"outputRoot":"C:/Dev/qa-visual-automation/.orchestration/reports/PREP-DESKTOP-ISOLATION-MANIFEST-001-04-r2"}

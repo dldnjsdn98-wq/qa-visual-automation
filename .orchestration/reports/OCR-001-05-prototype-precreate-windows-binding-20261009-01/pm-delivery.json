@@ -1,0 +1,30 @@
+{
+  "revision": "prototype-precreate-windows-binding-20261009-01",
+  "target_thread_id": "01a06f36-8c18-7e01-8783-34f726415b9b",
+  "delivery": "SEND_TOOL_SUCCESS",
+  "independent_review_started": "UNVERIFIED",
+  "independent_review_completed": "UNVERIFIED",
+  "no_acknowledgement_poll": true,
+  "report": {
+    "bytes": 16886,
+    "sha256": "e5f94890960525adfd48088a57584455bd8a93a436c874c3dc3fc5cf891e8351"
+  },
+  "handoff": {
+    "bytes": 7882,
+    "sha256": "aac01135c2968ed53a42ff5f795e7abc57a638243748b87b140d0324f668fecb"
+  },
+  "evidence_manifest": {
+    "bytes": 4444,
+    "sha256": "e7dd76b2bf7210152ca254f07511c3bc902b1f2ffb2ef862490218bbb5789ec2"
+  },
+  "note": "After-manifest delivery receipt; not included in the immutable18-file test evidence manifest. Transmission is not PM intake or independent review start/completion.",
+  "tool_result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"threadId\":\"01a06f36-8c18-7e01-8783-34f726415b9b\"}"
+      }
+    ],
+    "isError": false
+  }
+}

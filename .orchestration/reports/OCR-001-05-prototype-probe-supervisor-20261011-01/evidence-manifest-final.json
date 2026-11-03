@@ -1,0 +1,189 @@
+{
+  "revision": "prototype-probe-supervisor-20261011-01",
+  "scope": "FINAL_SOURCE_FAKE_READY_FOR_REVIEW",
+  "attempts": 2,
+  "entries": [
+    {
+      "path": "worker/ocr/preparation_probe_supervisor.py",
+      "bytes": 31356,
+      "sha256": "06d742e281e59697950d337411053c3d5c872bd37ad5e53e864bf71b7b44b728"
+    },
+    {
+      "path": "tests/ocr/test_preparation_probe_supervisor.py",
+      "bytes": 49974,
+      "sha256": "8420d66607362e0752af857d20b5b807feb3f1016a51f827a52599e032c8ccbd"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-probe-supervisor-20261011-01/fixed-inputs-before.json",
+      "bytes": 2086,
+      "sha256": "a993ebc89346a58895fd7ef3d3ba530086b222d0b9396a4afb89a75c07508192"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-probe-supervisor-20261011-01/AGENTS-before.md",
+      "bytes": 15721,
+      "sha256": "99145b016db5b87c3f37bddd9bda2d8118d57ec0a626b433773bc4b4c38e89be"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-probe-supervisor-20261011-01/shared-activation-observed.json",
+      "bytes": 9764,
+      "sha256": "d1565f2c67e1c44bbc59b2af48cf16c2ee7f68ee65d57008374658ae559776ef"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-probe-supervisor-20261011-01/runner-pin-before.json",
+      "bytes": 265,
+      "sha256": "d9800e7f4a04ffb56b2a14a6ac1d8191dcef8f735e55452b7332f2f92e1d1f03"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-probe-supervisor-20261011-01/cycle-plan.md",
+      "bytes": 3159,
+      "sha256": "f4dca796ff1942001b9249ab47a659c5115f11ca68ce4047bc85d9ec5be11c14"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-probe-supervisor-20261011-01/run-fake-cycle.ps1",
+      "bytes": 5270,
+      "sha256": "1185780b6bb91b7c6ed1b68f842f8862fae961ce32bbed0acafc1074e86dd281"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-probe-supervisor-20261011-01/support-result.json",
+      "bytes": 1486,
+      "sha256": "31888fe06e14478a31f05cc250403659025c576c7e6084030fb5404fff009e55"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-probe-supervisor-20261011-01/test-source-support-final.py",
+      "bytes": 47090,
+      "sha256": "578ca4c189d4c762936b754574c37ed1c5b63d1ed971a282be45c3dcbd7615fc"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-probe-supervisor-20261011-01/run-inputs-before.json",
+      "bytes": 355,
+      "sha256": "5c03088a8f1088444820feafd77e0825abd6edef46613630a4f341fee1c4ddf3"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-probe-supervisor-20261011-01/supervisor-source-final.py",
+      "bytes": 31213,
+      "sha256": "275ca81d4875f509f9f64cbc5fd7a36804afe30b73945351d7ba2e1281bdc8d4"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-probe-supervisor-20261011-01/test-source-final.py",
+      "bytes": 48970,
+      "sha256": "73c0110906936cad0ff1f951814f4ae47604681e4a0d017326e7bce271dbda83"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-probe-supervisor-20261011-01/attempt01-start.json",
+      "bytes": 1352,
+      "sha256": "7ba66a06e6c7ece7789aa69746f66d1aab9def488c8f731bca08709083638b1d"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-probe-supervisor-20261011-01/pytest-01.stdout.log",
+      "bytes": 264,
+      "sha256": "da2ab8db68810c2e21e922b2a469c7d8298657e95adc212c8d0f045050810e0b"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-probe-supervisor-20261011-01/pytest-01.stderr.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-probe-supervisor-20261011-01/pytest-01.xml",
+      "bytes": 23756,
+      "sha256": "1993415f4cad6118c626cb28246447fea2f9c540abf005ffa21267c3f77763ab"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-probe-supervisor-20261011-01/attempt01.json",
+      "bytes": 1418,
+      "sha256": "49f2317cd2b664878c0e2c4c067ffa0d1052474820e7076b823ce626eceb7785"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-probe-supervisor-20261011-01/run-inputs-after.json",
+      "bytes": 355,
+      "sha256": "5c03088a8f1088444820feafd77e0825abd6edef46613630a4f341fee1c4ddf3"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-probe-supervisor-20261011-01/fixed-inputs-after.json",
+      "bytes": 2374,
+      "sha256": "6bae49fc7fbd533fc0baa84b7a8b9a7ff9bafe053f11b14543b4e834a56f798d"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-probe-supervisor-20261011-01/verification.json",
+      "bytes": 881,
+      "sha256": "6026a4f71dcc240c880163faf0cada05790a1dbef5e4333919eb6166d734b8e2"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-probe-supervisor-20261011-01/artifact-check-deviation.json",
+      "bytes": 952,
+      "sha256": "930b7e4ce25ee0321145f5f63ee8c182edf4e1addd67685e0fc677b7af3251ec"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-probe-supervisor-20261011-01/evidence-manifest.json",
+      "bytes": 5248,
+      "sha256": "1f847111f63a68b179b07cde3a627a9cfedeee1f081e18df760dbafd89f84f93"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-probe-supervisor-20261011-01/finalization-delta.md",
+      "bytes": 1437,
+      "sha256": "26647c623cce15cd46e2f32f0d90720e136497e0fe86dbd4299142f8ac4c07e0"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-probe-supervisor-20261011-01/run-fake-cycle-02.ps1",
+      "bytes": 5901,
+      "sha256": "a42bd00e67fbaf8c0b131860e492d44982b6a4d6174ed472818ae67de34c55b6"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-probe-supervisor-20261011-01/run-inputs-02-before.json",
+      "bytes": 355,
+      "sha256": "08f76cb3eb379748dc0eaa62181063df9087eba820f1a9488191685d737319f8"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-probe-supervisor-20261011-01/supervisor-source-attempt02.py",
+      "bytes": 31356,
+      "sha256": "06d742e281e59697950d337411053c3d5c872bd37ad5e53e864bf71b7b44b728"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-probe-supervisor-20261011-01/test-source-attempt02.py",
+      "bytes": 49974,
+      "sha256": "8420d66607362e0752af857d20b5b807feb3f1016a51f827a52599e032c8ccbd"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-probe-supervisor-20261011-01/attempt02-start.json",
+      "bytes": 1352,
+      "sha256": "cf3ab636b33a022abb7534dc560f7af5e192ffe9e563705f11e487d26826b999"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-probe-supervisor-20261011-01/pytest-02.stdout.log",
+      "bytes": 264,
+      "sha256": "a43e19c41429764bdc1ac7b363efcefe61d2341e03f642cb9b3992164cbb9985"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-probe-supervisor-20261011-01/pytest-02.stderr.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-probe-supervisor-20261011-01/pytest-02.xml",
+      "bytes": 23908,
+      "sha256": "a995c33f17b66439012b8a5818c587c2b679838396958b153797cc22f5b06ee4"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-probe-supervisor-20261011-01/attempt02.json",
+      "bytes": 1418,
+      "sha256": "9c8bd21f68815d7fa8bb780ea89041b8f8c0c743308473cfffea112aba1c0335"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-probe-supervisor-20261011-01/run-inputs-02-after.json",
+      "bytes": 355,
+      "sha256": "08f76cb3eb379748dc0eaa62181063df9087eba820f1a9488191685d737319f8"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-probe-supervisor-20261011-01/fixed-inputs-final.json",
+      "bytes": 2374,
+      "sha256": "6bae49fc7fbd533fc0baa84b7a8b9a7ff9bafe053f11b14543b4e834a56f798d"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-probe-supervisor-20261011-01/verification-final.json",
+      "bytes": 7520,
+      "sha256": "55591038cd8ec6fe358b9483c3ff94ecf5902d02ead3a6de1f0b1c3865798135"
+    }
+  ],
+  "count": 36,
+  "first_manifest": "Historical attempt01 inputs; its two live-source labels map to saved attempt01 snapshots, not changed current source/test. See verification-final.json."
+}

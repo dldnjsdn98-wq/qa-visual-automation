@@ -1,0 +1,40 @@
+{
+  "operations": [
+    {
+      "keys": [
+        "desktop_producer_lease_20261030"
+      ],
+      "expected": null,
+      "value": {
+        "reviewer": "08",
+        "review_sha256": "499d2283f7209923d5ba36232ea95b1b65a3b41534722e13d6674dc4c34d6cad",
+        "started_utc": "2026-10-30T12:44:13.4482604Z",
+        "ended_utc": "2026-10-30T12:44:13.9263028Z",
+        "pins": "10 before/after/current MATCH; executed sources MATCH",
+        "task": "DESKTOP-QUEUE-001 producer lease memory slice",
+        "actual_test": ".venv/Scripts/python.exe -B -m pytest -q -rs -p no:cacheprovider --noconftest tests/upload/test_producer_lease_state.py --tb=short",
+        "owner": "06",
+        "result": "61PASS;attempt1;exit0;no session;firstPASSstop;reviewer rerun0",
+        "owner_handoff": ".orchestration/handoffs/DESKTOP-QUEUE-001-06-producer-lease-20261030-01.md",
+        "test_sha256": "211356cb0572dc0c6772ea9d38eca6d9ae8a60bf1adb3f2ac90fdf04eb3924f4",
+        "behavior": "Caller-serialized single-epoch local lease accounting; permanent close retains handles; exact issued active identity release once; detached immutable snapshot",
+        "source_sha256": "de9c263b8e1f1825316b013e1678da08e1b5c1a251c244bd85f4f25a89301c63",
+        "not_qualified": [
+          "actual B/P admission or IPC",
+          "durable epoch and restart recovery",
+          "producer publish wiring",
+          "global freeze/drain",
+          "OS process exit and lock custody",
+          "DB/native/desktop acceptance"
+        ],
+        "actual_model": "unverified",
+        "pm_requested_model": "gpt-6-astra/medium",
+        "requested_model": "gpt-6.1-sol/high",
+        "preserved": "Phase2 accepted;E7/DBclosureUNKNOWN/consumed grants;actual02NOT_AUTHORIZED;Phase3BLOCKED",
+        "review_handoff": ".orchestration/handoffs/REVIEW-DESKTOP-QUEUE-001-producer-lease-20261030-01.md",
+        "status": "ACCEPTED_SOURCE_AND_RECORDED_MEMORY_RESULT",
+        "required_fixes": 0
+      }
+    }
+  ]
+}

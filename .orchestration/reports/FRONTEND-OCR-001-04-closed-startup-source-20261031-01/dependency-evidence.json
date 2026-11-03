@@ -1,0 +1,24 @@
+{
+  "electron": {
+    "version": "45.2.1",
+    "observed": "public npm registry /electron/latest, raw9f29c2",
+    "packageIntegrity": "sha512-t433yuo8Kh8WG/mTStnPRT/NtpWw8A+caNLJgeU0tS/FlfOkeNEntFsac4ViLgDxZOmDe7BeSkOANVqrqNHhDA==",
+    "runtimeProvider": "B verified installed-current catalog; npm package integrity is NOT an Electron executable pin",
+    "installed": false,
+    "abi": "NOT_RUN"
+  },
+  "compiler": {
+    "version": "5.9.3",
+    "provider": "existing frontend/node_modules/typescript/package.json; prior frontend package-lock",
+    "newInstallation": false
+  },
+  "esbuild": {
+    "observedVersion": "0.28.2",
+    "used": false,
+    "installed": false
+  },
+  "npmDependenciesAdded": 0,
+  "lockMeaning": "empty npm closure only; runtime/native/compiler qualification remains external",
+  "api": "03 fixed NativeAddon.openBStartupDelivery v1; exact locator four tokens agreed; factory rejection must mean no pending native resources, UNKNOWN is retained rather than rejected",
+  "sourcePresence": "All9 claims absent at initial named inventory raw0396c0"
+}

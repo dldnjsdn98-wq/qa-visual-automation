@@ -1,0 +1,34 @@
+{
+  "operations": [
+    {
+      "value": "PREPARATION_SUBMITTED_MINIMAL_TEST_REVIEW",
+      "keys": [
+        "desktop_B_boundary_preparation_20261031",
+        "derivative_preparation",
+        "status"
+      ],
+      "expected": "RUNNING"
+    },
+    {
+      "value": {
+        "status": "REVIEW",
+        "owner": "08",
+        "turn": "01a19030-d9fb-70a1-ab09-61807cdb34c1",
+        "start_observed": true,
+        "delivery": "SUCCESS",
+        "requested_model": "gpt-6.1-sol/high",
+        "actual": "unverified",
+        "manifest": ".orchestration/reports/BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01/execution-manifest.json",
+        "sha256": "f9b894276da1e50eef6e0c6e0dd708344dfc1b1a61aafb7051373cdb9a5b856d",
+        "scope": "Minimal dependency and fixed crypto pytest path only",
+        "execution": "NOT_RUN",
+        "next": "08 minimal review then PM exact Initial chain activation"
+      },
+      "keys": [
+        "desktop_B_boundary_preparation_20261031",
+        "minimal_crypto_review"
+      ],
+      "expected": null
+    }
+  ]
+}

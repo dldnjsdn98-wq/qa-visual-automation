@@ -1,0 +1,60 @@
+{
+  "execution": {
+    "startedAt": "2026-10-30T14:46:33.268Z",
+    "finishedAt": "2026-10-30T14:46:33.804Z",
+    "command": "node docs/progress-tracker-11/publish-tracker.cjs",
+    "cwd": "C:/Dev/qa-visual-automation",
+    "invocations": 1,
+    "result": {
+      "chunk_id": "26a870",
+      "wall_time_seconds": 0.3488997,
+      "exit_code": 0,
+      "original_token_count": 223,
+      "output": "{\n  \"status\": \"SUCCESS\",\n  \"operationAt\": \"2026-10-30T14:46:33.719Z\",\n  \"timeSemantics\": \"Timestamp of the operation whose HTML/draft writes, exact readbacks and published marker completed; not a browser load or scheduler observation\",\n  \"artifact\": \"C:\\\\Dev\\\\qa-visual-automation\\\\docs\\\\progress-tracker-11\\\\index.html\",\n  \"artifactSha256\": \"118ef85037112b47b442ea0b57afe487254d835773abd15bb954f9c052159866\",\n  \"statePath\": \"C:\\\\Dev\\\\qa-visual-automation\\\\docs\\\\progress-tracker-11\\\\tracker-state.json\",\n  \"inputPath\": \"C:\\\\Dev\\\\qa-visual-automation\\\\docs\\\\progress-tracker-11\\\\tracker-input.json\",\n  \"stateSha256\": \"2daea848d1f0906215163cb1a76332a4b6c17f95a15173a79ba31a2a107c1b64\",\n  \"publicationRevision\": 5,\n  \"schedulerChanged\": false,\n  \"nativeExecuted\": false,\n  \"resultPath\": \"C:\\\\Dev\\\\qa-visual-automation\\\\docs\\\\progress-tracker-11\\\\tracker-publication-20261030144633719.json\"\n}\n"
+    }
+  },
+  "readback": {
+    "htmlShaMatchesMarker": true,
+    "inlineExternalCanonical": true,
+    "sourceDigest": true,
+    "inputCanonical": true,
+    "receiptHashes": true,
+    "contentRevision": 6,
+    "publicationRevision": 5,
+    "snapshotAt": "2026-10-30T14:33:06.605Z",
+    "publishedAt": "2026-10-30T14:46:33.719Z",
+    "sessions": 11
+  },
+  "outputs": [
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/index.html",
+      "bytes": 101733,
+      "sha256": "118ef85037112b47b442ea0b57afe487254d835773abd15bb954f9c052159866"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/tracker-state.json",
+      "bytes": 32507,
+      "sha256": "2daea848d1f0906215163cb1a76332a4b6c17f95a15173a79ba31a2a107c1b64"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/tracker-input.json",
+      "bytes": 32222,
+      "sha256": "5df70859e6c596fb0f1639e414092d95b2de95a7ccfe285cb93e15fdcda3385a"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/tracker-template.html",
+      "bytes": 76620,
+      "sha256": "558d9b1b84afeac3a0ac5eea4009909b3e3ded29df2a9e4a82da1865db6e59c6"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/tracker-publication-20261030144633719.json",
+      "bytes": 770,
+      "sha256": "31a36ca1de837aaf6a59199511ca8bbc4dfa3d6aa82261c3b74290b563da6bd4"
+    }
+  ],
+  "historyAndProtectedSourcesUnchanged": true,
+  "tests": "NOT_RUN",
+  "browser": "NOT_RUN",
+  "appRunningObserved": "UNKNOWN",
+  "scheduledHold": true
+}

@@ -1,0 +1,177 @@
+{
+  "schema_version": 3,
+  "task_id": "PREP-HYPERV-READINESS-001",
+  "revision": "r3",
+  "result": "FROZEN_SOURCE_AND_ENVIRONMENT_FAILURE_SUBMISSION_NOT_ACCEPTANCE",
+  "input_pins": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "622d7b46d2f59b53205c11ce9261657f37e9651fbab2e6e57ce28f147e01eb2e",
+      "bytes": 9012
+    },
+    {
+      "path": "docs/prompts/03_backend.md",
+      "sha256": "2f522843b5ebfc04ae80c2dce2198382e445f397548c20b05f0d508bdd2ed079",
+      "bytes": 2618
+    },
+    {
+      "path": ".orchestration/handoffs/PREP-HYPERV-READINESS-001-r3-01.md",
+      "sha256": "ab2643150888a9cfa629aa80cb17d98a7d875c7d58f4e63affcf8cc08b966c0e",
+      "bytes": 5937
+    },
+    {
+      "path": "docs/architecture/hyperv-readiness-amendment.md",
+      "sha256": "f25122df0d90d03a76c9d64d7df216f8b90de048ea954738ce062864308da0a4",
+      "bytes": 35831
+    },
+    {
+      "path": ".orchestration/reports/REVIEW-ARCH-HYPERV-READINESS-001-08-r3.md",
+      "sha256": "59dda481a01f75829464054053ab63f3bed589a81e65c7346e7a46c145a61793",
+      "bytes": 16433
+    },
+    {
+      "path": ".orchestration/handoffs/REVIEW-ARCH-HYPERV-READINESS-001-08-r3.md",
+      "sha256": "99ad87d48f8e6275c2dc34d744c1b32818ff67dd0881d4c30b671e86fc82ad93",
+      "bytes": 7514
+    },
+    {
+      "path": ".orchestration/reports/ARCH-HYPERV-READINESS-001-02-r3.md",
+      "sha256": "28f2c646d41c2e79abaaa90f670a4957406ce847491a08b146005266817b2232",
+      "bytes": 11097
+    },
+    {
+      "path": ".orchestration/handoffs/ARCH-HYPERV-READINESS-001-02-r3.md",
+      "sha256": "cb41090b94c47dbf34ba8056e5d18fa287ea08e7738107506a0efa2745fc94dd",
+      "bytes": 6079
+    },
+    {
+      "path": ".orchestration/reports/ARCH-HYPERV-READINESS-001-02-r3/local-policy-notes.md",
+      "sha256": "196c1322a5fc66032183c81ba90d0e2ec324a0a2afb6255cb614a5d3c33fad2d",
+      "bytes": 9074
+    },
+    {
+      "path": ".orchestration/reports/ARCH-HYPERV-READINESS-001-02-r3/amendment-before.md",
+      "sha256": "b924489c166b60386b360733fcee3db5c61afa4920f797980b2ed1d72a469977",
+      "bytes": 29589
+    },
+    {
+      "path": ".orchestration/handoffs/PM-hyperv-internal-read-policy-20261004-01.md",
+      "sha256": "f2fcf62244007cd25d9038387e5c303a5842f053293b6d0b0f615501cf252cf7",
+      "bytes": 4305
+    }
+  ],
+  "output_pins_excluding_this_manifest": [
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/readiness.ps1",
+      "sha256": "3dea0d9e74810df766f4e089773471d4b15225ba2a8c6f7dcb0bab0f84ff5ca4",
+      "bytes": 12034
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/agent-binding.js.txt",
+      "sha256": "4be8eb83f481f127538d429cd9c5873c775b5314719f1258c6067f62207c08de",
+      "bytes": 20347
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/readiness_policy.py",
+      "sha256": "3b849f0add477cb4dcb7156f943dfc38727ea2dcd845f99a8ba7b69759b518a8",
+      "bytes": 36307
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/test_readiness_policy.py",
+      "sha256": "a97afe3489dcf69155ec20f9dba92e739fc61628b5e59bce0377ccf9573b234a",
+      "bytes": 44085
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/payload_source_fake.py",
+      "sha256": "a10e2e5d4fc48343e86146c54f691d24315e04a55190216a0f887eca9f6095e1",
+      "bytes": 10086
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/purepolicy-notes.md",
+      "sha256": "ca1d0383e041fde51f2a2bda7bbe60b4be5d3358a3dc0b6cb14ef4018232b91a",
+      "bytes": 5326
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/test-case-map.json",
+      "sha256": "774c7d9aeb7fe0e357f646beba59463e5932b922c6f38f170cc964d002ad1011",
+      "bytes": 6446
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/invocation.json",
+      "sha256": "472f820b590f5b24ab3903b3d3afad7d0c05c27cbc9c43fff95a8e892467520f",
+      "bytes": 10567
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/fake-results.json",
+      "sha256": "4ea7a8d0193779050bcc690886626a3e66e5fec5bec7dd8cd9c39cc10225984c",
+      "bytes": 7201
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03.md",
+      "sha256": "a3ab50b133898d025a0b295029cdac831630b99905f3c95cb892669b0256c456",
+      "bytes": 16310
+    },
+    {
+      "path": ".orchestration/handoffs/PREP-HYPERV-READINESS-001-03.md",
+      "sha256": "9411c621ca5dcf8f01e42da97266c71020f74d80a1f54eaed04b8f3bdd7427a6",
+      "bytes": 6894
+    }
+  ],
+  "self_hash_policy": "No self-hash/report-handoff cycle. This file's final SHA256/bytes are measured after writing and supplied directly to PM.",
+  "publication_accounting": {
+    "measurement": "Named file Get-Item Length after UTF8 publication; final data hashes checked against these pins, no code execution",
+    "source_files_bytes": 122859,
+    "evidence_fake_results_bytes": 7201,
+    "summary_files": [
+      ".orchestration/reports/PREP-HYPERV-READINESS-001-03/purepolicy-notes.md",
+      ".orchestration/reports/PREP-HYPERV-READINESS-001-03/test-case-map.json",
+      ".orchestration/reports/PREP-HYPERV-READINESS-001-03/invocation.json",
+      ".orchestration/reports/PREP-HYPERV-READINESS-001-03.md",
+      ".orchestration/handoffs/PREP-HYPERV-READINESS-001-03.md"
+    ],
+    "summary_existing_bytes": 45543,
+    "this_integrity_file_reserved_max_bytes": 8192,
+    "summary_conservative_max_bytes": 53735,
+    "summary_limit": 65536,
+    "evidence_limit_including_metadata": 983040,
+    "aggregate_conservative_all_new_files_max_bytes": 183795,
+    "aggregate_limit": 1048576,
+    "includes_all_code_as_additional_conservative_aggregate": true,
+    "raw_sidefiles": 0,
+    "actual_read_evidence_generated": false
+  },
+  "verification": {
+    "named_json_readback": "PASS_STATIC_2_DOCUMENTS",
+    "pin_comparisons": 25,
+    "mismatches": 0,
+    "pin_comparison_receipt": "534d82",
+    "test_command": ".venv/Scripts/python.exe -m pytest .orchestration/reports/PREP-HYPERV-READINESS-001-03/test_readiness_policy.py -q",
+    "attempts": 1,
+    "exit_code": 1,
+    "wall_time_seconds": 0.2043378,
+    "launcher_receipt": "d1c637",
+    "result": "FAIL_ENVIRONMENT_BEFORE_PYTEST",
+    "tests": "NOT_RUN",
+    "final_source_tests": "NOT_RUN",
+    "runtime_tool_proof": "NOT_RUN"
+  },
+  "management_counts": {
+    "launch": 0,
+    "R1": 0,
+    "R2": 0,
+    "R3": 0,
+    "input": 0,
+    "poll": 0
+  },
+  "grant": "UNCONSUMED",
+  "requested_model": "gpt-6.1-sol",
+  "requested_reasoning": "high",
+  "actual_model": "unverified",
+  "pending": [
+    "PM environment disposition; no retry/fallback here",
+    "Actual meaningful pure fake evidence",
+    "08 exact implementation review after PM activation",
+    "Separate exact PM one-attempt activation"
+  ],
+  "notification": "PENDING_AT_PUBLICATION_SEPARATE_TOOL_RECEIPT_REQUIRED"
+}

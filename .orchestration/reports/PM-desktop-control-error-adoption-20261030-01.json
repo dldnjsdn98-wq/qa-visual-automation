@@ -1,0 +1,50 @@
+{
+  "operations": [
+    {
+      "keys": [
+        "desktop_control_error_20261030"
+      ],
+      "expected": null,
+      "value": {
+        "required_fixes": 0,
+        "behavior": "Pure bounded closed CONTROL error parser; exact correlation; immutable DTO; UNKNOWN/retryable preserved; unusable never synthesizes NOT_SENT or retry permission",
+        "preserved": "E7/DBclosureUNKNOWN/consumed grants;actual02NOT_AUTHORIZED;Phase3BLOCKED",
+        "requested_model": "gpt-6.1-sol/high",
+        "review_handoff": ".orchestration/handoffs/REVIEW-FRONTEND-OCR-001-desktop-control-error-20261030-01.md",
+        "source_sha256": "2993e3610a834dd343cbe6b44c8011911e91981f27a0db8782ce45f9d3254b4a",
+        "typecheck_utc": [
+          "2026-10-30T13:01:05.2042551Z",
+          "2026-10-30T13:01:07.8294502Z"
+        ],
+        "reviewer": "08",
+        "task": "FRONTEND-OCR-001 Desktop control-error inspector",
+        "actual_tests": [
+          "npm.cmd test -- tests/desktop-control-error.test.ts",
+          "npm.cmd run typecheck -- --incremental false"
+        ],
+        "pins": "17protected+2new before/after/current MATCH independently reviewed",
+        "pm_requested_model": "gpt-6-astra/medium",
+        "not_qualified": [
+          "sender authenticity/redaction",
+          "actual operation outcome",
+          "main/preload routing",
+          "ID codec/domain success schemas",
+          "retry integration/admission",
+          "Electron/native/DB/desktop acceptance"
+        ],
+        "test_utc": [
+          "2026-10-30T13:00:57.1717874Z",
+          "2026-10-30T13:00:58.5457995Z"
+        ],
+        "actual_model": "unverified",
+        "owner": "04",
+        "results": "First144PASS exit0;first separate typecheckPASS exit0;no sessions;no reruns",
+        "owner_handoff": ".orchestration/handoffs/FRONTEND-OCR-001-04-desktop-control-error-20261030-01.md",
+        "review_sha256": "218324089eed75e99c22ffb3d1d9417f21d669e290cacd6b89ef99bbe3a1cb71",
+        "status": "ACCEPTED_PARTIAL_PURE_CONTROL_ERROR_AND_RECORDED_RESULTS",
+        "cwd": "C:/Dev/qa-visual-automation/frontend",
+        "test_sha256": "b9726cafbc8c4ae585c5fcb1e31bd6b0df05bf13972f26f44fc6c93f6c3f4193"
+      }
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "cycle": "64d70621207a4af1a926f312dbb24656",
+  "attempt": 1,
+  "scope": "API_READY_EXACT_ONE_ATTEMPT",
+  "created_utc": "2026-10-23T15:19:25.7980478+00:00",
+  "PM_direct_read": true,
+  "authority": "PM exact disposition under directly verified temporary development/testing autonomy",
+  "review_handoff_sha256": "b9f6c96a0687a6016dc39b752645fabe99a2dd1080e1d5637fac9d15640fd6ce",
+  "manifest_sha256": "a1658704874abdbc3e6efbe04c1d240ff72b178b40ffb3c83de8b67d5849865d",
+  "automatic_retry": false,
+  "execution_authorized": true,
+  "grant_id": "2914e77b1d294548a18d6d787dbaff57",
+  "entry_sha256": "3c1dc5072556efe13002f0388eb08c04cc5983bffb28ebaade2d0e1e79c4999e",
+  "preclaim_stop_consumes": true,
+  "max_this_dispatch": 1,
+  "review_report_sha256": "56fa94b3b4965776a2b95cde39c238e9848f7e3e002876d85372922332f49dd6",
+  "human_messages": [
+    "01a16922-c1bf-7203-8a65-bfb507c60dee",
+    "01a16923-0231-7d52-8297-1ffa3276380e"
+  ]
+}

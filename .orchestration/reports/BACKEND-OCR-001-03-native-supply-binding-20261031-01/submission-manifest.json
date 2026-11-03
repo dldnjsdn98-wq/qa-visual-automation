@@ -1,0 +1,159 @@
+{
+  "schema_version": 1,
+  "task": "BACKEND-OCR-001",
+  "submission": "03-native-supply-binding-20261031-01",
+  "status": "SOURCE_AND_RECORDED24PASS_SUBMITTED_FOR_SINGLE08_DELTA_REVIEW",
+  "sources": [
+    {
+      "path": "desktop/bootstrap/build_bootstrap.py",
+      "length": 66170,
+      "sha256": "93a48038a34955834ab461ab1610720724a8737f442383f3dfed4def8fff8fe8"
+    },
+    {
+      "path": "tests/backend/test_desktop_builder_binding.py",
+      "length": 44778,
+      "sha256": "6feae5c79edae230619bd592f44c9b1028c58c9b2e38c95365ad91ae3c0c25d2"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-supply-binding-20261031-01/build_bootstrap-before.py",
+      "length": 63277,
+      "sha256": "2ec95bf63761b907a89fac029abff512b1213322893a94a9182f2eb75d6290f6"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-supply-binding-20261031-01/candidate-verification-lock.json",
+      "length": 421355,
+      "sha256": "312a94fef93bb2be2b6fe9f34e40782fd863ce6437faad4eaf515458f59a691b"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-supply-binding-20261031-01/execution-1/intent.json",
+      "length": 1720,
+      "sha256": "d978bc174de8b56dcc92a678f75ccfbe53e6c276170951d82cfec6c92b3fb1bb"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-supply-binding-20261031-01/execution-1/post-check.json",
+      "length": 195,
+      "sha256": "4fdc4199957ce08fefe4d5820d3c5b670aa430695454e2859c0fb850610bb4cb"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-supply-binding-20261031-01/execution-1/process.json",
+      "length": 299,
+      "sha256": "9d29b1b85db656cb972fc5cfeecc460e786f84c2a26bf107c21e06ca8dd57b28"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-supply-binding-20261031-01/execution-1/stderr.bin",
+      "length": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-supply-binding-20261031-01/execution-1/stdout.bin",
+      "length": 118,
+      "sha256": "5bce62a42b626409a0d7229bd05d09e530624e57d9b4a08236761f0e0221854b"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-supply-binding-20261031-01/execution-1/terminal.json",
+      "length": 959,
+      "sha256": "a736199c7d176914323a640733d0a7c84450c65df74d0288c354507c6e1523ef"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-supply-binding-20261031-01/handoff.md",
+      "length": 4567,
+      "sha256": "9f50414ee8b4b1327d07ef1af4efd664b1c12f78ff24090ab9e024f573b88989"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-supply-binding-20261031-01/materialize-execution-1/intent.json",
+      "length": 637,
+      "sha256": "d90e86555c22337a4deb4c20d62aebfc2bc5cea15df3ebd4a5f57c93f377ad6b"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-supply-binding-20261031-01/materialize-execution-1/post-check.json",
+      "length": 195,
+      "sha256": "4c0677e3fd4c61721e0eba870bbd032d7ab155edeb0316d46159e8a37d202eb7"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-supply-binding-20261031-01/materialize-execution-1/process.json",
+      "length": 299,
+      "sha256": "342b36198dbe2b55f66782fc2e651de07cce330a38e14398ea913931c2e8273e"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-supply-binding-20261031-01/materialize-execution-1/stderr.bin",
+      "length": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-supply-binding-20261031-01/materialize-execution-1/stdout.bin",
+      "length": 203,
+      "sha256": "0bdfada349beafd251d506aa95960ecab27f4d698316582fec11aadee5dba63e"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-supply-binding-20261031-01/materialize-execution-1/terminal.json",
+      "length": 959,
+      "sha256": "7b4fd749bddbdfbd545c040c273d451ca8296014cdd173cc5a9ec825d27a1a3e"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-supply-binding-20261031-01/materialize-input.py",
+      "length": 1784,
+      "sha256": "647d8635c2ae8dea40655dcbf47d85aa98e2404ac7798ec39ee7ac210b20a733"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-supply-binding-20261031-01/materialize-plan.json",
+      "length": 5106,
+      "sha256": "7068941872e32ba8d41e597c999a675430392920f36e055060d7b58f4bb2b272"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-supply-binding-20261031-01/result.json",
+      "length": 6035,
+      "sha256": "e67ab7b28b9d019c8646d5e4ca5d6f8992477e0546327622ca0651c75b41522c"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-supply-binding-20261031-01/run-materialize-input.ps1",
+      "length": 10138,
+      "sha256": "7207079998daf5b736b0d74cfff53863f4f8991ac5a1173dd7dbe202085ed90d"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-supply-binding-20261031-01/run-pure-native-supply-tests.ps1",
+      "length": 12140,
+      "sha256": "e5fed4dbfda05fba064ee0220dc71748108edb14d65ae8d1cbbdfeb4869fc16a"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-supply-binding-20261031-01/source-binding.json",
+      "length": 2853,
+      "sha256": "df1dd55ae1f57fcd7b68a0442d170760875b8deaa31eb9d54c8d6fc29d7c0e50"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-supply-binding-20261031-01/source-review.json",
+      "length": 577,
+      "sha256": "4a108a9c0fd0c2ec4137f9349a1c4f169ddf675e1bafeb7ef46aea93f723283d"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-supply-binding-20261031-01/test_desktop_builder_binding-before.py",
+      "length": 38557,
+      "sha256": "459c5af2c1acb1fd8e02308f0a7fb31735c953e8ed6f9c580cfae2e9ae1a0ad9"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-supply-binding-20261031-01/test-plan-before-source-pin-closure.json",
+      "length": 13760,
+      "sha256": "9694e4d6c62459867bfd1851a7379e9ca8591dd1a14708402fd9de3c31342660"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-supply-binding-20261031-01/test-plan.json",
+      "length": 15648,
+      "sha256": "fafc56828481a1923a405f9effebb60861f168166b5c8f5360a30b548fbee978"
+    }
+  ],
+  "headers": 214,
+  "import_libs": 1,
+  "passed": 24,
+  "deselected": 137,
+  "attempts": 1,
+  "cycle_maximum": 2,
+  "first_sufficient_PASS_cycle_closed": true,
+  "post_test_source_delta": "NONE",
+  "staging_native": "NOT_RUN",
+  "pytest_startup_isolation": "NOT_CLAIMED",
+  "remaining": "UNCONFIGURED/UNKNOWN/HOLD",
+  "requested_model": "gpt-6.1-sol/high",
+  "actual_model": "unverified",
+  "owner_thread": "01a06f50-21ad-7d41-9c55-676bf7d3d4fd"
+}

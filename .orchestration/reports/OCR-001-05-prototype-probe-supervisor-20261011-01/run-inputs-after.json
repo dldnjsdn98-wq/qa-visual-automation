@@ -1,0 +1,12 @@
+[
+  {
+    "path": "worker/ocr/preparation_probe_supervisor.py",
+    "bytes": 31213,
+    "sha256": "275ca81d4875f509f9f64cbc5fd7a36804afe30b73945351d7ba2e1281bdc8d4"
+  },
+  {
+    "path": "tests/ocr/test_preparation_probe_supervisor.py",
+    "bytes": 48970,
+    "sha256": "73c0110906936cad0ff1f951814f4ae47604681e4a0d017326e7bce271dbda83"
+  }
+]

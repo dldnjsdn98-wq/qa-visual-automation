@@ -1,0 +1,686 @@
+"""Create the sealed host's real code archive, resources and addon identity pins.
+
+Authoring this file does not authorize invoking it. prepare performs no download,
+install, signing or compiler invocation; it accepts only the reviewed, explicitly
+listed supply artifacts/files in verification-lock.json and CONFIGURED PM policy.
+The build must compile b_host_win.cc + generated/qa_resources.rc with /MT,
+/DELAYLOAD:python312.dll and the pinned CPython 3.12 import library/headers. Sign
+that PE externally; only then call pin-host <signed-host>. The resulting
+b_build_pins.h is an addon input. The host does not embed its own final digest,
+the addon, or the final M component catalog, so there is no circular identity.
+
+Unresolved hashes/file lists/toolchain pins are intentionally null in the lock.
+Neither prepare nor pin-host treats null, a version, or npm dist.integrity as a
+verified installed runtime. No environment or command-line trust override exists.
+"""
+from __future__ import annotations
+
+import argparse
+import base64
+import ctypes as C
+from ctypes import wintypes as W
+import hashlib
+import io
+import json
+import os
+from pathlib import Path, PurePosixPath
+import re
+import stat
+import sys
+import zipfile
+
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parent.parent
+OUT = HERE / "generated"
+INPUTS = HERE / "vendor"
+POLICY = HERE / "trust-policy.json"  # PM owns this input; never rewrite it.
+LOCK = HERE / "verification-lock.json"
+SOURCE_FILES = (
+    "backend/__init__.py",
+    "backend/desktop/__init__.py",
+    "backend/desktop/bootstrap.py",
+    "backend/desktop/coordinator.py",
+    "backend/desktop/launch_plan.py",
+    "backend/desktop/windows_owner.py",
+    "backend/desktop/startup_channel.py",
+    "backend/desktop/api_supervisor.py",
+    "backend/desktop/installed_verifier.py",
+    "backend/desktop/provision_control.py",
+)
+MAX_FILE = 256 * 1024 * 1024
+MAX_ARCHIVE = 128 * 1024 * 1024
+HEX = re.compile(r"[0-9a-f]{64}\Z", re.ASCII)
+NATIVE = {".dll", ".pyd", ".exe", ".node"}
+
+
+class BuildBlocked(RuntimeError):
+    """Bounded reasons only: no input file contents, paths or secrets in logs."""
+
+
+def require(condition, code):
+    if not condition:
+        raise BuildBlocked(code)
+
+
+def pairs(items):
+    out = {}
+    for key, value in items:
+        require(key not in out, "DUPLICATE_JSON_KEY")
+        out[key] = value
+    return out
+
+
+def read_json(path):
+    data = read_local(path, MAX_FILE)
+    require(not data.startswith(b"\xef\xbb\xbf"), "JSON_BOM")
+    try:
+        obj = json.loads(data.decode("utf-8", "strict"), object_pairs_hook=pairs,
+                         parse_constant=lambda _: require(False, "JSON_NONFINITE"))
+    except (ValueError, UnicodeError, RecursionError):
+        raise BuildBlocked("JSON_ENCODING") from None
+    require(type(obj) is dict, "JSON_OBJECT")
+    return obj, data
+
+
+def relative(value):
+    require(type(value) is str and 0 < len(value) <= 240, "RELATIVE_PATH")
+    require(re.fullmatch(r"[A-Za-z0-9_./-]+", value, re.ASCII) is not None,
+            "RELATIVE_PATH")
+    path = PurePosixPath(value)
+    require(not path.is_absolute() and str(path) == value, "RELATIVE_PATH")
+    reserved = {"CON", "PRN", "AUX", "NUL", *[f"COM{i}" for i in range(10)],
+                *[f"LPT{i}" for i in range(10)]}
+    require(all(p not in (".", "..") and not p.endswith((".", " ")) and
+                p.split(".")[0].upper() not in reserved for p in path.parts),
+            "RELATIVE_PATH")
+    return value
+
+
+def digest(value):
+    require(type(value) is str and HEX.fullmatch(value) is not None,
+            "UNRESOLVED_SHA256")
+    return value
+
+
+def integer(value, *, minimum=1):
+    require(type(value) is int and minimum <= value <= MAX_FILE,
+            "UNRESOLVED_LENGTH_OR_VERSION")
+    return value
+
+
+def no_reparse(path):
+    # This source-build input check is not the production host's lifetime lease.
+    for part in (path, *path.parents):
+        if not part.exists():
+            continue
+        info = part.lstat()
+        require(not stat.S_ISLNK(info.st_mode) and not
+                getattr(info, "st_file_attributes", 0) & 0x400, "BUILD_REPARSE")
+
+
+def read_local(path, limit=MAX_FILE):
+    no_reparse(path)
+    try:
+        require(path.is_file(), "INPUT_FILE_MISSING")
+        with path.open("rb") as stream:
+            data = stream.read(limit + 1)
+    except OSError:
+        raise BuildBlocked("INPUT_UNREADABLE") from None
+    require(0 < len(data) <= limit, "INPUT_LENGTH")
+    return data
+
+
+def pinned_bytes(path, pin):
+    expected = digest(pin.get("sha256"))
+    length = integer(pin.get("length"))
+    data = read_local(path)
+    require(len(data) == length and hashlib.sha256(data).hexdigest() == expected,
+            "INPUT_HASH_OR_LENGTH")
+    return data
+
+
+def canonical(value):
+    # Resource encoding only; this is not a reimplementation of TUF canonical
+    # serialization or a signature verifier. Signed TUF bytes remain unchanged.
+    return json.dumps(value, sort_keys=True, separators=(",", ":"),
+                      ensure_ascii=True, allow_nan=False).encode("ascii")
+
+
+def configured_policy(policy, lock):
+    require(policy.get("schema_version") == 1 and
+            policy.get("profile") == "closed-startup/1" and
+            policy.get("status") == "CONFIGURED" and
+            policy.get("production_build_and_launch_authorized") is True,
+            "TRUST_POLICY_UNCONFIGURED")
+    require(policy.get("custodian") and policy.get("product") and policy.get("channel"),
+            "TRUST_POLICY_IDENTITY")
+    anchor = policy.get("tuf_root_anchor")
+    require(type(anchor) is dict and set(anchor) == {"metadata_base64", "sha256", "version"},
+            "TUF_ROOT_UNCONFIGURED")
+    integer(anchor["version"])
+    try:
+        root = base64.b64decode(anchor["metadata_base64"], validate=True)
+    except (ValueError, TypeError):
+        raise BuildBlocked("TUF_ROOT_ENCODING") from None
+    require(root and hashlib.sha256(root).hexdigest() == digest(anchor["sha256"]),
+            "TUF_ROOT_HASH")
+    publishers = policy.get("publisher_constraints")
+    require(type(publishers) is dict and set(publishers) == {"certificate_sha256"},
+            "PUBLISHERS_UNCONFIGURED")
+    certs = publishers["certificate_sha256"]
+    require(type(certs) is list and 1 <= len(certs) <= 32 and
+            len(set(certs)) == len(certs), "PUBLISHERS_UNCONFIGURED")
+    for cert in certs:
+        digest(cert)
+    host_signer = digest(lock.get("host_publisher_sha256"))
+    require(host_signer in certs, "HOST_PUBLISHER_NOT_APPROVED")
+    location = policy.get("root_location_policy")
+    require(type(location) is dict and location.get("known_folder") == "LocalAppData",
+            "ROOT_LOCATION_UNCONFIGURED")
+    suffix = relative(location.get("relative_path"))
+    require("/" in suffix, "ROOT_SUFFIX_TOO_BROAD")
+    return host_signer, suffix.replace("/", "\\")
+
+
+def explicit_lock(lock):
+    require(lock.get("schema_version") == 1 and lock.get("profile") == "closed-startup/1",
+            "LOCK_SCHEMA")
+    require(lock.get("closure_review_status") == "PINNED_REVIEWED", "CLOSURE_UNREVIEWED")
+    cpython = lock.get("cpython", {})
+    require(re.fullmatch(r"3\.12\.[0-9]+", cpython.get("version", "")) is not None and
+            cpython.get("architecture") == "win_amd64", "CPYTHON_PIN")
+    require(lock.get("native_build", {}).get("review_status") == "PINNED_REVIEWED",
+            "NATIVE_TOOLCHAIN_UNRESOLVED")
+    for key in ("headers_artifact", "import_library_artifact"):
+        pin = lock["native_build"].get(key)
+        require(type(pin) is dict, "NATIVE_BUILD_INPUT_UNRESOLVED")
+        pinned_bytes(INPUTS / relative(pin["filename"]), pin)
+    build = lock["native_build"]
+    require(build.get("compiler_version") and build.get("windows_sdk_version") and
+            build.get("crt") == "MT" and
+            build.get("delay_load") == ["python312.dll"], "NATIVE_BUILD_CONFIGURATION")
+    native_sources = build.get("source_files")
+    require(type(native_sources) is list and tuple(p.get("path") for p in native_sources) ==
+            ("desktop/bootstrap/b_host_win.cc", "desktop/bootstrap/build_bootstrap.py"),
+            "NATIVE_SOURCE_LIST_NOT_CLOSED")
+    for pin in native_sources:
+        pinned_bytes(ROOT / pin["path"], pin)
+    sources = lock.get("source_files")
+    require(type(sources) is list and tuple(x.get("path") for x in sources) == SOURCE_FILES,
+            "SOURCE_LIST_NOT_CLOSED")
+    require(type(lock.get("packages")) is list and lock["packages"], "PACKAGE_LIST_MISSING")
+    require(type(lock.get("runtime_files")) is list and lock["runtime_files"],
+            "RUNTIME_CLOSURE_UNRESOLVED")
+
+
+def checked_zip(data):
+    try:
+        archive = zipfile.ZipFile(io.BytesIO(data))
+        names = archive.namelist()
+        require(len(names) == len(set(names)) and len(names) <= 50000, "SUPPLY_ZIP_MEMBERS")
+        return archive
+    except (ValueError, zipfile.BadZipFile):
+        raise BuildBlocked("SUPPLY_ZIP_ENCODING") from None
+
+
+def member_bytes(archive, entry):
+    name = relative(entry.get("member"))
+    try:
+        info = archive.getinfo(name)
+        require(not info.is_dir() and info.file_size <= MAX_FILE and not
+                stat.S_ISLNK(info.external_attr >> 16), "SUPPLY_MEMBER_KIND")
+        data = archive.read(info)
+    except (KeyError, OSError, RuntimeError, zipfile.BadZipFile):
+        raise BuildBlocked("SUPPLY_MEMBER_READ") from None
+    require(len(data) == integer(entry.get("length")) and
+            hashlib.sha256(data).hexdigest() == digest(entry.get("sha256")),
+            "SUPPLY_MEMBER_PIN")
+    return data
+
+
+def collect(lock, policy):
+    members = {}
+    runtime = {}
+    def add_archive(name, data):
+        name = relative(name)
+        require(name not in members and name.casefold() not in {n.casefold() for n in members},
+                "ARCHIVE_MEMBER_COLLISION")
+        require(not name.endswith((".pyc", ".pth")) and
+                PurePosixPath(name).suffix.lower() not in NATIVE, "ARCHIVE_MEMBER_KIND")
+        members[name] = data
+    for pin in lock["source_files"]:
+        add_archive(pin["path"], pinned_bytes(ROOT / pin["path"], pin))
+    artifacts = {}
+    supplies = [lock["cpython"]["distribution_artifact"], *lock["packages"]]
+    for pin in supplies:
+        filename = relative(pin.get("filename"))
+        require("/" not in filename and filename not in artifacts, "SUPPLY_ARTIFACT_NAME")
+        artifacts[filename] = checked_zip(pinned_bytes(INPUTS / filename, pin))
+        entries = pin.get("archive_members")
+        require(type(entries) is list, "PACKAGE_MEMBER_LIST_UNRESOLVED")
+        for entry in entries:
+            require(type(entry) is dict, "PACKAGE_MEMBER_SCHEMA")
+            add_archive(entry.get("archive_path"), member_bytes(artifacts[filename], entry))
+    certs = policy["publisher_constraints"]["certificate_sha256"]
+    for entry in lock["runtime_files"]:
+        path = relative(entry.get("path"))
+        require(path.startswith("runtime/") and path not in runtime and
+                path.casefold() not in {n.casefold() for n in runtime}, "RUNTIME_PATH")
+        supply = entry.get("artifact")
+        require(supply in artifacts, "RUNTIME_SUPPLY")
+        data = member_bytes(artifacts[supply], entry)
+        native = PurePosixPath(path).suffix.lower() in NATIVE
+        if native:
+            signature = entry.get("signature_binding")
+            require(signature in ("authenticode", "signed-host-resource-manifest"),
+                    "RUNTIME_SIGNATURE_BINDING")
+            if signature == "authenticode":
+                require(digest(entry.get("publisher_sha256")) in certs, "RUNTIME_PUBLISHER_PIN")
+            else:
+                # An unsigned supply PYD is authenticated by its SHA256 in the
+                # Authenticode-signed host resource manifest, never a fake
+                # leaf-certificate claim for an unsigned wheel member.
+                require(entry.get("publisher_sha256") is None, "MANIFEST_SIGNER_BINDING")
+        else:
+            require(entry.get("publisher_sha256") is None, "NON_PE_PUBLISHER")
+        module = entry.get("module")
+        if module is not None:
+            require(native and path.endswith(".pyd") and
+                    re.fullmatch(r"[A-Za-z_][A-Za-z0-9_.]*", module) is not None,
+                    "EXTENSION_MODULE")
+        runtime[path] = (entry, data)
+    expected = {lock["cpython"].get("dll_path"), lock["cpython"].get("stdlib_zip_path")}
+    require(None not in expected and expected <= set(runtime), "CPYTHON_RUNTIME_CLOSURE")
+    dll_names = [PurePosixPath(p).name.casefold() for p in runtime if p.lower().endswith(".dll")]
+    require(len(dll_names) == len(set(dll_names)), "AMBIGUOUS_DLL_SEARCH_CLOSURE")
+    for path in runtime:
+        require(not any(PurePosixPath(path).is_relative_to(PurePosixPath(other))
+                        for other in runtime if other != path), "RUNTIME_FILE_DIRECTORY_COLLISION")
+    # All packaged runtime bytes have an explicit per-file pin. No extractall,
+    # wildcard, package discovery, installed site-packages or wheel execution.
+    for archive in artifacts.values():
+        archive.close()
+    return members, runtime
+
+
+def code_archive(members):
+    stream = io.BytesIO()
+    with zipfile.ZipFile(stream, "w", compression=zipfile.ZIP_STORED,
+                         strict_timestamps=True) as archive:
+        for name in sorted(members):
+            entry = zipfile.ZipInfo(name, date_time=(1980, 1, 1, 0, 0, 0))
+            entry.create_system = 0
+            entry.external_attr = 0
+            archive.writestr(entry, members[name])
+    result = stream.getvalue()
+    require(0 < len(result) <= MAX_ARCHIVE, "CODE_ARCHIVE_BOUND")
+    return result
+
+
+def native_build_inputs(lock):
+    """Stage only explicitly pinned headers/import library; never a toolchain install."""
+    outputs = {}
+    for key, prefix in (("headers_artifact", "build/include/"),
+                        ("import_library_artifact", "build/lib/")):
+        pin = lock["native_build"][key]
+        entries = pin.get("files")
+        require(type(entries) is list and entries, "NATIVE_BUILD_MEMBER_LIST_UNRESOLVED")
+        archive = checked_zip(pinned_bytes(INPUTS / relative(pin["filename"]), pin))
+        try:
+            for entry in entries:
+                path = relative(entry.get("path"))
+                require(path.startswith(prefix) and path not in outputs,
+                        "NATIVE_BUILD_MEMBER_PATH")
+                outputs[path] = member_bytes(archive, entry)
+        finally:
+            archive.close()
+    require("build/include/Python.h" in outputs and "build/lib/python312.lib" in outputs,
+            "NATIVE_BUILD_REQUIRED_INPUTS")
+    return outputs
+
+
+def cpp(value):
+    require(type(value) is str and value.isascii(), "CPP_ASCII")
+    return json.dumps(value, ensure_ascii=True)
+
+
+def output_file(name, data):
+    path = OUT / relative(name)
+    no_reparse(path)
+    require(path.resolve().is_relative_to(OUT.resolve()), "OUTPUT_BOUNDARY")
+    path.parent.mkdir(parents=True, exist_ok=True)
+    # Generated files belong to this action. Existing source/policy is never
+    # replaced; no cleanup/deletion is performed, even after build failure.
+    with path.open("wb") as stream:
+        stream.write(data)
+        stream.flush()
+        os.fsync(stream.fileno())
+
+
+def namespace_inputs(lock, manifest, policy):
+    """Seal reviewed support evidence, not an inferred FlushFileBuffers guarantee.
+
+    Parent owns new derivative pins. An absent qualification is represented in
+    generated constants and makes native require_support HOLD before mutation.
+    The build binding excludes this qualification's own digest to avoid a hash
+    cycle, but includes native/source/archive/policy/runtime/toolchain inputs.
+    """
+    build = lock["native_build"]
+    fresh = lock.get("fresh_provision")
+    selector, bundle = "", ""
+    if fresh is not None:
+        require(type(fresh) is dict and set(fresh) == {"seed_target", "seed_bundle_relative"},
+                "FRESH_SELECTOR_SCHEMA")
+        selector = relative(fresh["seed_target"])
+        bundle = relative(fresh["seed_bundle_relative"])
+        require(not bundle.startswith(("runtime/", "build/")), "FRESH_BUNDLE_LOCATION")
+    # The normal-current gate also checks the same signed producer seed; a
+    # selector is required for every production host, not only --provision.
+    require(bool(selector and bundle), "SEALED_SEED_SELECTOR_UNCONFIGURED")
+    binding = hashlib.sha256(canonical({
+        "source_files": build["source_files"], "archive_sha256": manifest["archive_sha256"],
+        "policy_sha256": manifest["policy_sha256"], "files": manifest["files"],
+        "cpython": lock["cpython"]["version"], "compiler": build["compiler_version"],
+        "sdk": build["windows_sdk_version"], "crt": build["crt"],
+        "headers": build["headers_artifact"]["sha256"],
+        "import_library": build["import_library_artifact"]["sha256"],
+        "fresh_provision": fresh,
+    })).hexdigest()
+    selected = lock.get("namespace_durability_qualification")
+    result = {"build_binding_sha256": binding, "seed_target": selector,
+              "seed_bundle_relative": bundle, "recipe": None, "recipe_bytes": None}
+    if selected is None:
+        return result
+    require(type(selected) is dict and set(selected) == {"recipe_artifact", "evidence_artifact"},
+            "NAMESPACE_QUALIFICATION_INPUTS")
+    recipe_pin, evidence_pin = selected["recipe_artifact"], selected["evidence_artifact"]
+    raw = pinned_bytes(INPUTS / relative(recipe_pin["filename"]), recipe_pin)
+    require(len(raw) <= 65536, "NAMESPACE_RECIPE_BOUND")
+    try:
+        recipe = json.loads(raw.decode("utf-8", "strict"), object_pairs_hook=pairs)
+    except (ValueError, UnicodeError):
+        raise BuildBlocked("NAMESPACE_RECIPE_ENCODING") from None
+    keys = {"schema_version", "recipe_id", "qualification_status", "build_binding_sha256",
+            "qualification_evidence_sha256", "documentation_url", "api_flags", "file_access_mask",
+            "directory_access_mask", "os_major", "os_minor", "os_build", "ntdll_sha256",
+            "filesystem_name", "filesystem_flags", "volume_serial", "ancestor_lease", "barrier_order"}
+    require(type(recipe) is dict and set(recipe) == keys, "NAMESPACE_RECIPE_SCHEMA")
+    require(recipe["schema_version"] == 1 and type(recipe["schema_version"]) is int and
+            recipe["recipe_id"] == "ntfs-directory-ntflushbuffersfileex/v1" and
+            recipe["qualification_status"] == "REVIEWED_QUALIFIED" and
+            recipe["build_binding_sha256"] == binding,
+            "NAMESPACE_RECIPE_NOT_FOR_THIS_BUILD")
+    evidence = pinned_bytes(INPUTS / relative(evidence_pin["filename"]), evidence_pin)
+    require(hashlib.sha256(evidence).hexdigest() == digest(recipe["qualification_evidence_sha256"]),
+            "NAMESPACE_QUALIFICATION_EVIDENCE")
+    require(recipe["documentation_url"] ==
+            "https://learn.microsoft.com/en-us/windows-hardware/drivers/ddi/ntifs/nf-ntifs-ntflushbuffersfileex" and
+            type(recipe["api_flags"]) is int and recipe["api_flags"] == 0 and
+            recipe["file_access_mask"] == 0x100083 and
+            recipe["directory_access_mask"] == 0x100187 and
+            type(recipe["os_major"]) is int and recipe["os_major"] == 10 and
+            type(recipe["os_minor"]) is int and recipe["os_minor"] == 0 and
+            type(recipe["os_build"]) is int and recipe["os_build"] >= 22000 and
+            recipe["filesystem_name"] == "NTFS" and
+            recipe["ancestor_lease"] == "deny-write-delete-open-reparse/1" and
+            recipe["barrier_order"] == "files-bottom-up-directories-readback",
+            "NAMESPACE_RECIPE_UNSUPPORTED")
+    for key in ("filesystem_flags", "volume_serial"):
+        require(type(recipe[key]) is int and 0 <= recipe[key] < (1 << (32 if key == "filesystem_flags" else 64)),
+                "NAMESPACE_RECIPE_INTEGER")
+    require(recipe["filesystem_flags"] & 8, "NAMESPACE_REQUIRES_PERSISTENT_ACLS")
+    digest(recipe["ntdll_sha256"])
+    result.update(recipe=recipe, recipe_bytes=raw)
+    return result
+
+
+def prepare():
+    policy, policy_bytes = read_json(POLICY)
+    lock, lock_bytes = read_json(LOCK)
+    signer, root_suffix = configured_policy(policy, lock)  # fail before output
+    explicit_lock(lock)
+    members, runtime = collect(lock, policy)
+    native_inputs = native_build_inputs(lock)
+    archive = code_archive(members)
+    rows = []
+    for path, (entry, data) in sorted(runtime.items()):
+        rows.append({"path": path, "sha256": hashlib.sha256(data).hexdigest(),
+                     "length": len(data), "publisher_sha256": entry.get("publisher_sha256"),
+                     "module": entry.get("module")})
+    manifest = {
+        "schema_version": 1, "profile": "closed-startup/1",
+        "bootstrap_version": integer(lock.get("bootstrap_version")),
+        "host_filename": relative(lock.get("host_filename")),
+        "archive_sha256": hashlib.sha256(archive).hexdigest(),
+        "policy_sha256": hashlib.sha256(policy_bytes).hexdigest(),
+        "verification_lock_sha256": hashlib.sha256(lock_bytes).hexdigest(),
+        "source_files": [{"path": n, "sha256": hashlib.sha256(members[n]).hexdigest()}
+                         for n in SOURCE_FILES],
+        "archive_members": sorted(members), "files": rows,
+        "host_publisher_sha256": signer,
+    }
+    namespace = namespace_inputs(lock, manifest, policy)
+    recipe = namespace["recipe"]
+    manifest["fresh_provision"] = {"seed_target": namespace["seed_target"],
+                                   "seed_bundle_relative": namespace["seed_bundle_relative"]}
+    manifest["namespace_durability"] = {
+        "build_binding_sha256": namespace["build_binding_sha256"],
+        "recipe_sha256": hashlib.sha256(namespace["recipe_bytes"]).hexdigest() if recipe else None,
+        "qualification_evidence_sha256": recipe["qualification_evidence_sha256"] if recipe else None,
+    }
+    manifest_bytes = canonical(manifest)
+    extensions = [(row["module"], row["path"]) for row in rows if row["module"]]
+    require(extensions and len(set(m for m, _ in extensions)) == len(extensions),
+            "EXTENSION_LIST_UNRESOLVED")
+    dirs = sorted({str(PurePosixPath(row["path"]).parent) for row in rows})
+    # Exact directory content expectations close initialization-time searches,
+    # before the in-memory importer replaces PathFinder.
+    allowed = {}
+    for row in rows:
+        path = PurePosixPath(row["path"])
+        for child, parent in zip((path, *path.parents), path.parents):
+            if str(parent) == ".":
+                break
+            allowed.setdefault(str(parent), set()).add(child.name)
+    header = ["// Generated from reviewed signed-resource inputs.\n#pragma once\n",
+              "#include <cstdint>\nnamespace qa_sealed {\n",
+              "inline constexpr bool policy_configured = true;\n",
+              "inline constexpr bool provisioning_authorized = " +
+              ("true" if policy.get("provisioning_authorized") is True else "false") + ";\n",
+              f"inline constexpr unsigned bootstrap_version = {manifest['bootstrap_version']};\n"]
+    for key, value in {
+        "archive_sha256": manifest["archive_sha256"],
+        "policy_sha256": manifest["policy_sha256"],
+        "manifest_sha256": hashlib.sha256(manifest_bytes).hexdigest(),
+        "python_dll": lock["cpython"]["dll_path"],
+        "python_version": lock["cpython"]["version"],
+        "python_home": "runtime",
+        "stdlib_zip": lock["cpython"]["stdlib_zip_path"],
+        "host_filename": manifest["host_filename"], "root_suffix": root_suffix,
+        "seed_target": namespace["seed_target"], "seed_bundle_relative": namespace["seed_bundle_relative"],
+        "namespace_build_binding_sha256": namespace["build_binding_sha256"],
+        "namespace_recipe_sha256": manifest["namespace_durability"]["recipe_sha256"] or "",
+        "namespace_ntdll_sha256": recipe["ntdll_sha256"] if recipe else "",
+    }.items():
+        header.append(f"inline constexpr char {key}[] = {cpp(value)};\n")
+    header.append("inline constexpr bool namespace_qualified = " + ("true" if recipe else "false") + ";\n")
+    for key, value in {"namespace_os_build": recipe["os_build"] if recipe else 0,
+                       "namespace_filesystem_flags": recipe["filesystem_flags"] if recipe else 0,
+                       "namespace_volume_serial": recipe["volume_serial"] if recipe else 0}.items():
+        header.append(f"inline constexpr std::uint64_t {key} = {value}ULL;\n")
+    header.append(f"inline constexpr const char* host_publishers[] = {{{cpp(signer)}}};\n")
+    header.append("struct File {const char* path; const char* sha256; std::uint64_t length; const char* publisher_sha256;};\ninline constexpr File files[] = {\n")
+    for row in rows:
+        publisher = cpp(row["publisher_sha256"]) if row["publisher_sha256"] else "nullptr"
+        header.append(f"{{{cpp(row['path'])},{cpp(row['sha256'])},{row['length']}ULL,{publisher}}},\n")
+    header.append("};\nstruct Extension {const char* module; const char* path;};\ninline constexpr Extension extensions[] = {\n")
+    for module, path in extensions:
+        header.append(f"{{{cpp(module)},{cpp(path)}}},\n")
+    header.append("};\ninline constexpr const char* dll_directories[] = {\n")
+    header.extend(f"{cpp(d)},\n" for d in dirs)
+    header.append("};\nstruct DirectoryEntry {const char* directory; const char* name;};\ninline constexpr DirectoryEntry directory_entries[] = {\n")
+    for directory, names in sorted(allowed.items()):
+        header.extend(f"{{{cpp(directory)},{cpp(n)}}},\n" for n in sorted(names))
+    header.append("};\n}\n")
+    # All validation/serialization is complete before any output mutation.
+    output_file("bootstrap-code.zip", archive)
+    output_file("trust-policy.json", policy_bytes)
+    output_file("runtime-manifest.json", manifest_bytes)
+    output_file("qa_bootstrap_manifest.h", "".join(header).encode("ascii"))
+    resource = ["#include <windows.h>\n"]
+    for number, name in ((101, "bootstrap-code.zip"), (102, "trust-policy.json"),
+                         (103, "runtime-manifest.json")):
+        resource.append(f"{number} RCDATA {cpp(str((OUT / name).resolve()))}\n")
+    if recipe:
+        output_file("namespace-recipe.json", namespace["recipe_bytes"])
+        resource.append(f"104 RCDATA {cpp(str((OUT / 'namespace-recipe.json').resolve()))}\n")
+    output_file("qa_resources.rc", "".join(resource).encode("ascii"))
+    for path, (_, data) in runtime.items():
+        output_file(path, data)
+    for path, data in native_inputs.items():
+        output_file(path, data)
+
+
+def authenticode(path, expected, handle):
+    """WinVerifyTrust + actual leaf DER SHA256, using the retained file handle.
+
+    Cache-only chain checking matches the host's offline-current policy; online
+    revocation/freshness qualification is not asserted by these source checks.
+    """
+    require(os.name == "nt", "AUTHENTICODE_REQUIRES_WINDOWS")
+    class GUID(C.Structure):
+        _fields_ = [("data1", W.DWORD), ("data2", W.WORD), ("data3", W.WORD),
+                    ("data4", C.c_ubyte * 8)]
+    class FILE(C.Structure):
+        _fields_ = [("size", W.DWORD), ("path", W.LPCWSTR), ("file", W.HANDLE),
+                    ("subject", C.c_void_p)]
+    class TRUST(C.Structure):
+        _fields_ = [("size", W.DWORD), ("policy", C.c_void_p), ("sip", C.c_void_p),
+                    ("ui", W.DWORD), ("revocation", W.DWORD), ("choice", W.DWORD),
+                    ("file", C.POINTER(FILE)), ("action", W.DWORD), ("state", W.HANDLE),
+                    ("url", W.LPCWSTR), ("flags", W.DWORD), ("context", W.DWORD),
+                    ("settings", C.c_void_p)]
+    class CERT_CONTEXT(C.Structure):
+        _fields_ = [("encoding", W.DWORD), ("data", C.POINTER(C.c_ubyte)),
+                    ("length", W.DWORD), ("info", C.c_void_p), ("store", W.HANDLE)]
+    class PROVIDER_CERT(C.Structure):
+        _fields_ = [("size", W.DWORD), ("cert", C.POINTER(CERT_CONTEXT))]
+    class SIGNER(C.Structure):
+        _fields_ = [("size", W.DWORD), ("time", W.FILETIME), ("count", W.DWORD),
+                    ("certs", C.POINTER(PROVIDER_CERT))]
+    api = C.WinDLL("wintrust", use_last_error=True)
+    api.WinVerifyTrust.argtypes = [W.HWND, C.POINTER(GUID), C.POINTER(TRUST)]
+    api.WinVerifyTrust.restype = W.LONG
+    api.WTHelperProvDataFromStateData.argtypes = [W.HANDLE]
+    api.WTHelperProvDataFromStateData.restype = C.c_void_p
+    api.WTHelperGetProvSignerFromChain.argtypes = [C.c_void_p, W.DWORD, W.BOOL, W.DWORD]
+    api.WTHelperGetProvSignerFromChain.restype = C.POINTER(SIGNER)
+    action = GUID(0x00AAC56B, 0xCD44, 0x11D0,
+                  (C.c_ubyte * 8)(0x8C, 0xC2, 0, 0xC0, 0x4F, 0xC2, 0x95, 0xEE))
+    file = FILE(C.sizeof(FILE), str(path), handle, None)
+    trust = TRUST()
+    trust.size = C.sizeof(TRUST)
+    trust.ui, trust.choice, trust.file, trust.action = 2, 1, C.pointer(file), 1
+    trust.flags = 0x1000 | 0x2000  # CACHE_ONLY_URL_RETRIEVAL | DISABLE_MD2_MD4
+    try:
+        require(api.WinVerifyTrust(None, C.byref(action), C.byref(trust)) == 0,
+                "HOST_AUTHENTICODE")
+        provider = api.WTHelperProvDataFromStateData(trust.state)
+        signer = api.WTHelperGetProvSignerFromChain(provider, 0, False, 0)
+        require(bool(signer) and signer.contents.count > 0, "HOST_SIGNER")
+        cert = signer.contents.certs[0].cert.contents
+        actual = hashlib.sha256(C.string_at(cert.data, cert.length)).hexdigest()
+        require(actual == expected, "HOST_PUBLISHER")
+        return actual
+    finally:
+        trust.action = 2
+        api.WinVerifyTrust(None, C.byref(action), C.byref(trust))
+
+
+def pin_host(path):
+    require(os.name == "nt", "PIN_HOST_REQUIRES_WINDOWS")
+    policy, policy_bytes = read_json(POLICY)
+    lock, lock_bytes = read_json(LOCK)
+    signer, _ = configured_policy(policy, lock)
+    explicit_lock(lock)
+    manifest, manifest_bytes = read_json(OUT / "runtime-manifest.json")
+    require(manifest["verification_lock_sha256"] == hashlib.sha256(lock_bytes).hexdigest() and
+            manifest["policy_sha256"] == hashlib.sha256(policy_bytes).hexdigest(),
+            "GENERATED_INPUTS_STALE")
+    path = Path(path).absolute()
+    no_reparse(path)
+    require(path.name == lock["host_filename"], "SIGNED_HOST_NAME")
+    kernel = C.WinDLL("kernel32", use_last_error=True)
+    kernel.CreateFileW.argtypes = [W.LPCWSTR, W.DWORD, W.DWORD, C.c_void_p,
+                                  W.DWORD, W.DWORD, W.HANDLE]
+    kernel.CreateFileW.restype = W.HANDLE
+    kernel.CloseHandle.argtypes = [W.HANDLE]
+    handle = kernel.CreateFileW(str(path), 0x80000000, 1, None, 3, 0x00200000, None)
+    require(handle not in (None, C.c_void_p(-1).value), "SIGNED_HOST_OPEN")
+    try:
+        # Holding the read-only/no-write/no-delete handle keeps signature, file
+        # digest and resource observation on the same immutable image.
+        publisher = authenticode(path, signer, handle)
+        data = read_local(path)
+        kernel.LoadLibraryExW.argtypes = [W.LPCWSTR, W.HANDLE, W.DWORD]
+        kernel.LoadLibraryExW.restype = W.HMODULE
+        image = kernel.LoadLibraryExW(str(path), None, 0x2 | 0x20)
+        require(bool(image), "SIGNED_HOST_RESOURCE_MAP")
+        try:
+            kernel.FindResourceW.argtypes = [W.HMODULE, C.c_void_p, C.c_void_p]
+            kernel.FindResourceW.restype = W.HANDLE
+            kernel.SizeofResource.argtypes = [W.HMODULE, W.HANDLE]
+            kernel.SizeofResource.restype = W.DWORD
+            kernel.LoadResource.argtypes = [W.HMODULE, W.HANDLE]
+            kernel.LoadResource.restype = W.HANDLE
+            kernel.LockResource.argtypes = [W.HANDLE]
+            kernel.LockResource.restype = C.c_void_p
+            resource_pins = [(101, manifest["archive_sha256"]), (102, manifest["policy_sha256"]),
+                             (103, hashlib.sha256(manifest_bytes).hexdigest())]
+            recipe_hash = manifest.get("namespace_durability", {}).get("recipe_sha256")
+            if recipe_hash is not None:
+                resource_pins.append((104, digest(recipe_hash)))
+            for number, expected in resource_pins:
+                resource = kernel.FindResourceW(image, C.c_void_p(number), C.c_void_p(10))
+                require(bool(resource), "SIGNED_HOST_RESOURCE")
+                size = kernel.SizeofResource(image, resource)
+                ptr = kernel.LockResource(kernel.LoadResource(image, resource))
+                require(0 < size <= MAX_ARCHIVE and ptr, "SIGNED_HOST_RESOURCE_SIZE")
+                require(hashlib.sha256(C.string_at(ptr, size)).hexdigest() == expected,
+                        "SIGNED_HOST_RESOURCE_BINDING")
+        finally:
+            kernel.FreeLibrary.argtypes = [W.HMODULE]
+            kernel.FreeLibrary(image)  # datafile mapping only; no host code loaded
+        host_hash = hashlib.sha256(data).hexdigest()
+        header = ("// Generated ONLY after real host signing and verification.\n#pragma once\n"
+                  f"#define QA_B_IMAGE_SHA256 {cpp(host_hash)}\n"
+                  f"#define QA_B_PUBLISHER_SHA256 {cpp(publisher)}\n")
+        output_file("b_build_pins.h", header.encode("ascii"))
+        output_file("b_host_identity.json", canonical({"schema_version": 1,
+                    "host_sha256": host_hash, "publisher_sha256": publisher,
+                    "resource_manifest_sha256": hashlib.sha256(manifest_bytes).hexdigest()}))
+    finally:
+        kernel.CloseHandle(handle)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    choice = parser.add_mutually_exclusive_group(required=True)
+    choice.add_argument("--prepare", action="store_true")
+    choice.add_argument("--pin-host", metavar="SIGNED_HOST")
+    args = parser.parse_args()
+    try:
+        if args.prepare:
+            prepare()
+        else:
+            pin_host(args.pin_host)
+    except (BuildBlocked, OSError, KeyError, TypeError) as error:
+        reason = str(error) if isinstance(error, BuildBlocked) else "INPUT_SCHEMA_OR_IO"
+        print("qa-bootstrap build blocked: " + reason, file=sys.stderr)
+        return 78
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

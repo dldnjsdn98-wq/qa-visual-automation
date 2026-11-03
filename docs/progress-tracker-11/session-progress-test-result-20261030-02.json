@@ -1,0 +1,187 @@
+{
+  "execution": {
+    "startedAt": "2026-10-30T11:31:56.723Z",
+    "finishedAt": "2026-10-30T11:31:57.216Z",
+    "command": "node docs/progress-tracker-11/verify-session-progress.cjs",
+    "cwd": "C:/Dev/qa-visual-automation",
+    "cycleInvocation": 2,
+    "result": {
+      "chunk_id": "a7f322",
+      "wall_time_seconds": 0.318497,
+      "exit_code": 0,
+      "original_token_count": 515,
+      "output": "{\n  \"purpose\": \"Scoped session calculation, classification and standalone injected DOM only\",\n  \"checks\": [\n    {\n      \"name\": \"known scoped progress rounds item completion, not test-case totals\",\n      \"result\": \"PASS\"\n    },\n    {\n      \"name\": \"unknown and empty denominator never fabricate zero or NaN percent\",\n      \"result\": \"PASS\"\n    },\n    {\n      \"name\": \"blocked scope can have complete code items without product completion\",\n      \"result\": \"PASS\"\n    },\n    {\n      \"name\": \"review, environment, unknown UI wait and user action stay separate\",\n      \"result\": \"PASS\"\n    },\n    {\n      \"name\": \"user action requires a current exact user approval, not internal review or stale history\",\n      \"result\": \"PASS\"\n    },\n    {\n      \"name\": \"false completion, duplicate role, future observation, and unknown done evidence rejected\",\n      \"result\": \"PASS\"\n    },\n    {\n      \"name\": \"array or object enum and role id cannot pass via string coercion\",\n      \"result\": \"PASS\"\n    },\n    {\n      \"name\": \"safe local evidence links reject URLs, traversal, encoded pseudo-protocol and control characters\",\n      \"result\": \"PASS\"\n    },\n    {\n      \"name\": \"old published state stays valid while sessions participate in new content binding\",\n      \"result\": \"PASS\"\n    },\n    {\n      \"name\": \"schemas retain historical compatibility and declare optional session structure\",\n      \"result\": \"PASS\"\n    },\n    {\n      \"name\": \"F1 decoded schema regexes accept canonical times and both source prefixes consistently\",\n      \"result\": \"PASS\"\n    },\n    {\n      \"name\": \"full standalone UI renders scoped metrics, current blocker/next owner/evidence and never writes notes\",\n      \"result\": \"PASS\"\n    },\n    {\n      \"name\": \"shared browser calculation matches node and untrusted text stays text nodes\",\n      \"result\": \"PASS\"\n    },\n    {\n      \"name\": \"bad session data fails closed visibly, not as zero percent or a live state\",\n      \"result\": \"PASS\"\n    }\n  ],\n  \"passed\": 14,\n  \"failed\": 0,\n  \"native\": false,\n  \"browser\": false,\n  \"publication\": false\n}\n"
+    }
+  },
+  "result": {
+    "purpose": "Scoped session calculation, classification and standalone injected DOM only",
+    "checks": [
+      {
+        "name": "known scoped progress rounds item completion, not test-case totals",
+        "result": "PASS"
+      },
+      {
+        "name": "unknown and empty denominator never fabricate zero or NaN percent",
+        "result": "PASS"
+      },
+      {
+        "name": "blocked scope can have complete code items without product completion",
+        "result": "PASS"
+      },
+      {
+        "name": "review, environment, unknown UI wait and user action stay separate",
+        "result": "PASS"
+      },
+      {
+        "name": "user action requires a current exact user approval, not internal review or stale history",
+        "result": "PASS"
+      },
+      {
+        "name": "false completion, duplicate role, future observation, and unknown done evidence rejected",
+        "result": "PASS"
+      },
+      {
+        "name": "array or object enum and role id cannot pass via string coercion",
+        "result": "PASS"
+      },
+      {
+        "name": "safe local evidence links reject URLs, traversal, encoded pseudo-protocol and control characters",
+        "result": "PASS"
+      },
+      {
+        "name": "old published state stays valid while sessions participate in new content binding",
+        "result": "PASS"
+      },
+      {
+        "name": "schemas retain historical compatibility and declare optional session structure",
+        "result": "PASS"
+      },
+      {
+        "name": "F1 decoded schema regexes accept canonical times and both source prefixes consistently",
+        "result": "PASS"
+      },
+      {
+        "name": "full standalone UI renders scoped metrics, current blocker/next owner/evidence and never writes notes",
+        "result": "PASS"
+      },
+      {
+        "name": "shared browser calculation matches node and untrusted text stays text nodes",
+        "result": "PASS"
+      },
+      {
+        "name": "bad session data fails closed visibly, not as zero percent or a live state",
+        "result": "PASS"
+      }
+    ],
+    "passed": 14,
+    "failed": 0,
+    "native": false,
+    "browser": false,
+    "publication": false
+  },
+  "dispatchSha256": "08657010a8acc83173eb3a1f52c37b2bf420a9f4d5c313ec80b49f80b3cb4ef6",
+  "postInputs": [
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/session-progress.cjs",
+      "bytes": 4714,
+      "sha256": "b6002516d18a92a6e57ed4e769b8637b296d0b036fc577610b5a6435b8ba0268",
+      "match": true
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/tracker-model.cjs",
+      "bytes": 11610,
+      "sha256": "b482cafcebd40333ba3e88362e6f0babad1062928b608b532a3a17bbd1b8f5ea",
+      "match": true
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/tracker-input.schema.json",
+      "bytes": 12444,
+      "sha256": "026a4069534eb2adbaa2a59102d3f6b94bf5a020918e30317fc76cade08cd469",
+      "match": true
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/tracker-state.schema.json",
+      "bytes": 13588,
+      "sha256": "ce073ff22bdcc1e5cf65a91912a2e97ce7a05f833c09d5aa5e7adc060bf64966",
+      "match": true
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/tracker-input.json",
+      "bytes": 26771,
+      "sha256": "a9cfbc3dc0a0acbac88a3b56380f7f3eeff0b5fed1edd87e9f14d1b4441ed1a4",
+      "match": true
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/tracker-template.html",
+      "bytes": 74128,
+      "sha256": "1cacc79017fa23a656ce738bbdd664f1e2eedac38d2a6b42e7908b25aa6fa03d",
+      "match": true
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/verify-session-progress.cjs",
+      "bytes": 11221,
+      "sha256": "95074f91a8f809098a4a3b101cad4819f1d39a4d314aae261a09f6e3ffa4b9df",
+      "match": true
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/index.html",
+      "bytes": 71583,
+      "sha256": "d528d047ba41df3c53a67a3a84684393f9dfa4d92400899d3f32b11adef481a3",
+      "match": true
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/tracker-state.json",
+      "bytes": 11377,
+      "sha256": "663f22b419c533782687427afbf76016daa2c63b144fa209638ed0049dd29922",
+      "match": true
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/history/session-progress-review-F1-before/tracker-input.schema.json",
+      "bytes": 12444,
+      "sha256": "d22fc186b94d39ca1b9cf482788391b3119fecf57aa163827a53b6212c1a3b9d",
+      "match": true
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/history/session-progress-review-F1-before/tracker-state.schema.json",
+      "bytes": 13588,
+      "sha256": "6acfd9ab3b8e6caff9c43b46993532b849b6bda5ae684c647573114daaa9c6eb",
+      "match": true
+    }
+  ],
+  "patternComparison": [
+    {
+      "file": "tracker-input.schema.json",
+      "timestampOriginal": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}\\.\\d{3}Z$",
+      "timestampCurrent": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}\\.\\d{3}Z$",
+      "timestampUnchanged": true,
+      "originalTimestampFirst5CharCodes": [
+        94,
+        92,
+        100,
+        123,
+        52
+      ],
+      "sourcePathOriginal": "^(docs|\\.orchestration)/",
+      "sourcePathCurrent": "^(docs|[.]orchestration)/"
+    },
+    {
+      "file": "tracker-state.schema.json",
+      "timestampOriginal": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}\\.\\d{3}Z$",
+      "timestampCurrent": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}\\.\\d{3}Z$",
+      "timestampUnchanged": true,
+      "originalTimestampFirst5CharCodes": [
+        94,
+        92,
+        100,
+        123,
+        52
+      ],
+      "sourcePathOriginal": "^(docs|\\.orchestration)/",
+      "sourcePathCurrent": "^(docs|[.]orchestration)/"
+    }
+  ],
+  "scope": "Actual JS RegExp matching on live and preserved original schemas; not an external JSON Schema engine full validation",
+  "cycle": "2_OF_2_CONSUMED_STOP",
+  "original13Pass": "session-progress-test-result-20261030-01.json",
+  "publication": "NOT_RUN"
+}

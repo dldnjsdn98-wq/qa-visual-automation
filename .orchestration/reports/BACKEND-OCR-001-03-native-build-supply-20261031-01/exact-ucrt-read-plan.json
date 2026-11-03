@@ -1,0 +1,213 @@
+{
+  "schema_version": 1,
+  "task": "BACKEND-OCR-001",
+  "purpose": "EXACT_ONE_UCRT_LENGTH_ROLE_BYTEIDENTITY_OBSERVATION",
+  "status": "SOURCE_PREPARATION_ONLY_PENDING08_PACKET_REVIEW_THEN_PM_EXACT_ONE_SHOT_ACTIVATION",
+  "requested_model": "gpt-6.1-sol/high",
+  "actual_model": "unverified",
+  "eligibility_review": "01a19639-258a-7da0-b389-74e80c93592b",
+  "maximum_invocations": 1,
+  "original_native_cycle": "2_OF_2_EXHAUSTED_NO_ATTEMPT3",
+  "prior_pure27_and_workspace_io_grants": "CONSUMED_CLOSED_NOT_RERUN",
+  "target": {
+    "canonical_path": "C:/Program Files (x86)/Windows Kits/10/Lib/10.0.26100.0/ucrt/x64/libucrt.lib",
+    "role": "RELEASE_SDK_UCRT",
+    "expected_length": 43370172,
+    "maximum_inclusive": 43370172,
+    "zero_or_expected_plus_minus_one": "HOLD_BEFORE_ANY_TARGET_DIGEST",
+    "expected_sha256": null,
+    "content_dump": false,
+    "mutations": 0
+  },
+  "pins": [
+    {
+      "name": "read-exact-ucrt-identity.ps1",
+      "length": 12183,
+      "sha256": "8f7b1943251842ebe970f6206f487863b5ec6bfa45b0256f4b2c88b7fb8900b2"
+    },
+    {
+      "name": "minimal-abi-size-policy-source.ps1",
+      "length": 29396,
+      "sha256": "4a06bfec5c6de451df8eaef234a07ef3e1246829f68c0fbc280576b5ba9e36e6"
+    }
+  ],
+  "frozen_reference_pins": [
+    {
+      "name": "minimal-abi-size-policy-cases.ps1",
+      "length": 7880,
+      "sha256": "d4f0f6f4e45f666c2dcb8047644c2b358fc5a0834a7bd40f9bf8d4a2665cdc5e"
+    },
+    {
+      "name": "minimal-abi-size-policy-preparation.json",
+      "length": 17834,
+      "sha256": "2a26445bc80e110d8b1ace4e5ea3116d21e27c1cf6cbb7cf6bdf8b8cac29c840"
+    },
+    {
+      "name": "run-size-policy-file-integration.ps1",
+      "length": 15448,
+      "sha256": "c2d79622328c17311e46593c1ddc82096cb91f3a9c2b562298538ff552c9d49c"
+    }
+  ],
+  "allowed_source_functions": [
+    "Budget",
+    "Local-ToolRoot",
+    "Safe-Path",
+    "Digest",
+    "Resolve-FileSizePolicy",
+    "Assert-HeldFilePolicy",
+    "Hold-File",
+    "Confirm-Stability"
+  ],
+  "ucrt_policy_row_text_sha256": "c606a7e0deaa3cf6aae66a5546b9d5551ebd1af05ce150f9504581fe26bf059f",
+  "ucrt_policy_row_text": "@{role='RELEASE_SDK_UCRT';path=[IO.Path]::Combine($sdkRoot,'Lib/10.0.26100.0/ucrt/x64/libucrt.lib');fixed_cap=43370172L;expected_length=43370172L}",
+  "policy_data_selection": "Inspect unique Release-LibraryRoles AST definition only,do not define/call6-library constructor. Select exactly1pinned HashtableAst UCRT row,verifyUTF8textSHA,then evaluate only that fixed pure expression with Local-ToolRoot validated literal SDKroot. No fakeMSVCroot,otherlib path selection,registry or discovery.",
+  "sequence": [
+    "Read+lock fixed workspace control plan/entry/acceptedsource;verify pins and original guard;load exactly8unique function definitions,not original file top-level/main.",
+    "Pure SDKroot lexical gate and exact one source row expression;canonical path+role+expected/fixedcap43370172 equality;Resolve current role policy.",
+    "CreateNew bounded result reserve before any SDK ancestor admission. Existing/empty/partial result is consumed orUNKNOWN,no retry/overwrite/delete.",
+    "Original Safe-Path ancestor-first no-reparse + regular-file check under exact Get-Item whitelist,targetand ancestors only;no directory child enumeration.",
+    "Entry Open exacttarget Read/Open/FileShare.Read;retain returned stream/SafeFileHandle BEFORE lengthvalidation/hash. Assert-HeldFilePolicy on same handle length;changedlengthHOLD,no cap exception.",
+    "Original Digest(Stream) initialSHA1. Bind sole observed row in qaLocks;exact original Hold-File cached request verifies role/path/length/cap and same owner,without another stream/digest/Add.",
+    "Confirm-Stability once for sole row:heldSHA1+exactnamedReadSHA1. No added observation passes,library mutation,or data interpretation.",
+    "Close/attest known nonresult streams,write bounded observationJSON,close resultwriter;actual finalcallerexit0+stdout+postpins are all required. End here."
+  ],
+  "cost": {
+    "prior_perfile_limit": 33554432,
+    "new_exact_role_cap": 43370172,
+    "real_perfile_increase": 9815740,
+    "maximum_target_content_passes": 3,
+    "target_hash_read_upper_bytes": 130110516,
+    "formula": "1 initial +1 held +1 named;3*43370172",
+    "no_pass_auto_expansion": true,
+    "metadata_control_result_os_io": "SEPARATE_NOT_INCLUDED_IN_TARGET_HASH_BOUND",
+    "hash_method": "Unchanged pinned Digest SHA256.ComputeHash(Stream),not ReadAllBytes or incremental redesign",
+    "partial_failure_counts": "Entry records confirmed boundary counts only;failed Confirm subpass count not instrumented,never infer exact lower count or add pass to recover"
+  },
+  "boundary": {
+    "SDK_admission": "Only exact target plus exact ancestor chain admitted to source Get-Item;no registry/SDK enumeration/fallback/other library/System32 query.",
+    "workspace": "Known exact plan/entry/acceptedsource names read-only share;known workspace ancestry no-reparse;CreateNew single result. No atomic namespace seal or OSqualification claim.",
+    "source_guard": "Accepted source/caseguards unchanged;only8specified definitions+1pinned data expression. No wholefile/main/oldrunner or completedpure27/workspaceIO cases invoked.",
+    "role_cache": "Pinned current Resolve/Assert/Hold cached binding rules intact;one exact row only,strict expectedlength,caller/path/role not overridable viaCLI/env.",
+    "readshare": "Target and named pass both Read/FileShare.Read;no write/delete/replace/ACL/share weakening",
+    "no_native_resume": "No integrated preflight/staging/cl/link/PE/builder or executable/PythonDLL/addon loading. Separate purpose does not restore any exhausted grant."
+  },
+  "owner_lifetime": {
+    "basis": "Reuse reviewed smallworkspace Track-Stream/Close-Owned semantics;known streamref retained BEFORE SafeFileHandle acquisition;Disposeonce;SafeHandle.IsClosed plus CanRead/CanWrite false;never separatelyDisposeSafeHandle.",
+    "target_before_hash": "Entry owns exact target stream before Assert/Digest. Length mismatch can be reportedHOLD after known handle cleanup;no unreturned fresh Hold-File stream to pretend-owned.",
+    "source_named_exception": "Confirm's internal named stream may be unobservable on exceptional failure;its finally attemptsDispose but external owner cannot invent ref/attest it. Mark named-pending and preserve only observed error/available refs.",
+    "target_open_exception": "No successful return/ownership attestation is inferred from throwing Open;open-pending remainsUNKNOWN.",
+    "unknown": "Keep same live caller/known refs,NO_OVERLAP,30s observe known closures,never repeatDispose/test/open/hash,kill/cancel/close or fallback. Unconfirmed source/internal Open requires PM disposition.",
+    "external_shutdown": "Reference/pump/lock guarantee does not survive caller/app/OS termination;remainUNKNOWN,no restart authority.",
+    "cleanup_result": "Known-closure facts separate from overall ownership. ResultJSON is pending finalresultwriter/caller proof;JSONalone neverPASS.",
+    "fresh_vs_cached_binding": "Entry owns raw read-share target handle before Source Assert/Digest;observed row then registered once for existing Hold-File cached policy validation and one Confirm. Does not rerun original fresh-Hold integration or untracked constructor."
+  },
+  "result": {
+    "path": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/exact-ucrt-read-result-1.json",
+    "mode": "CreateNew reserved before SDK metadata/file admission;empty/partial is consumed/UNKNOWN,preserve,no retry",
+    "maximum_bytes": 8192,
+    "expected_normal_status": "EXACT_UCRT_BYTES_RECORDED_AWAIT_FINAL_CALLER_EXIT0",
+    "final_stdout": "EXACT_UCRT_READ_COMPLETED length=43370172 hashPasses=3",
+    "success_conjunction": "Actual callerexit0+finalstdout after resultclose+exact role/path/length/SHA/stability/knownowner fields+post control pins",
+    "interpretation": "Observed byteidentity/normal same-handle and exact-name consistency ONLY,not supplier authenticity/signature/COFF/ABI/compile eligibility/native/product acceptance"
+  },
+  "invocation_candidate": {
+    "authorization": "NOT_AUTHORIZED",
+    "cwd": "C:/Dev/qa-visual-automation",
+    "executable": "C:/Users/dldnj/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/powershell/pwsh.exe",
+    "arguments_before_plan_sha": [
+      "-NoProfile",
+      "-NonInteractive",
+      "-File",
+      "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/read-exact-ucrt-identity.ps1",
+      "-PlanSha256"
+    ],
+    "final_plan_sha": "FINAL_SERIALIZED_PLAN_SHA_REPORTED_IN_HANDOFF_NOT_SELF_PINNED",
+    "count": 1,
+    "exec_yield_time_ms": 1000,
+    "session": "Retain realprocesssession_id;write_stdin same session;functions.cell separate;await all promises;observe<=30-60s,no automatic cancel/kill/closure"
+  },
+  "timing": {
+    "entry_work_observation_ms": 60000,
+    "source_budget_soft_ms": 300000,
+    "synchronous_IO": "Can block;these are not hard wall-clock/OS termination guarantees",
+    "unknown_lifetime": "May retain samecaller indefinitely pending PM recovery decision,not new execution permission"
+  },
+  "not_run": [
+    "SDK target or ancestor metadata/file reads",
+    "all sourcefunctions/policy row expression/entry behavior",
+    "actual targetSHA/stability/handles/resultcreation",
+    "all earlier closed tests or compiler/native paths"
+  ],
+  "static_validation": {
+    "purpose": "SOURCE_PACKET_STATIC_ONLY",
+    "exact_command": "$qaOwn='C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01';$qaEntry=Join-Path $qaOwn 'read-exact-ucrt-identity.ps1';$qaTokens=$null;$qaErrors=$null;[void][Management.Automation.Language.Parser]::ParseFile($qaEntry,[ref]$qaTokens,[ref]$qaErrors);$qaPlanPath=Join-Path $qaOwn 'exact-ucrt-read-plan.json';$qaPlan=Get-Content -LiteralPath $qaPlanPath -Raw|ConvertFrom-Json;$qaBad=@(foreach($qaPin in @($qaPlan.pins)+@($qaPlan.frozen_reference_pins)){$qaPath=Join-Path $qaOwn $qaPin.name;if((Get-Item -LiteralPath $qaPath).Length -ne $qaPin.length -or (Get-FileHash -LiteralPath $qaPath).Hash.ToLowerInvariant() -cne $qaPin.sha256){$qaPin.name}});$qaText=[IO.File]::ReadAllText((Join-Path $qaOwn 'minimal-abi-size-policy-source.ps1'));$qaST=$null;$qaSE=$null;$qaAst=[Management.Automation.Language.Parser]::ParseInput($qaText,[ref]$qaST,[ref]$qaSE);$qaFuncs=@(foreach($qaName in $qaPlan.allowed_source_functions){$qaNodes=@($qaAst.FindAll({param($n)$n -is [Management.Automation.Language.FunctionDefinitionAst] -and $n.Name -ceq $qaName},$true));[ordered]@{name=$qaName;count=$qaNodes.Count}});$qaCtor=@($qaAst.FindAll({param($n)$n -is [Management.Automation.Language.FunctionDefinitionAst] -and $n.Name -ceq 'Release-LibraryRoles'},$true));if($qaCtor.Count -ne 1){throw 'STATIC_ROLE_CONSTRUCTOR_COUNT'};$qaRows=@($qaCtor[0].FindAll({param($n)$n -is [Management.Automation.Language.HashtableAst] -and $n.Extent.Text.Contains(\"role='RELEASE_SDK_UCRT'\")},$true));if($qaRows.Count -ne 1){throw 'STATIC_UCRT_ROW_COUNT'};$qaSha=[Security.Cryptography.SHA256]::Create();try{$qaRowHash=[Convert]::ToHexString($qaSha.ComputeHash([Text.Encoding]::UTF8.GetBytes($qaRows[0].Extent.Text))).ToLowerInvariant()}finally{$qaSha.Dispose()};$qaVars=@($qaRows[0].FindAll({param($n)$n -is [Management.Automation.Language.VariableExpressionAst]},$true)|ForEach-Object{$_.VariablePath.UserPath}|Sort-Object -Unique);$qaKeys=@($qaRows[0].KeyValuePairs|ForEach-Object{$_.Item1.Value});$qaExists=Test-Path -LiteralPath (Join-Path $qaOwn 'exact-ucrt-read-result-1.json');[ordered]@{purpose='EXACT_ONE_LIBRARY_PACKET_PREPARATION_STATIC_ONLY';main_command_invocations=1;entry_parse_errors=$qaErrors.Count;errors=@($qaErrors|ForEach-Object{$_.Message});source_parse_errors=$qaSE.Count;source_functions=$qaFuncs;ucrt_row_count=$qaRows.Count;ucrt_row_sha256=$qaRowHash;row_text_matches=($qaRows[0].Extent.Text -ceq $qaPlan.ucrt_policy_row_text);row_hash_matches=($qaRowHash -ceq $qaPlan.ucrt_policy_row_text_sha256);row_keys=$qaKeys;row_variables=$qaVars;five_workspace_pins_checked=5;pin_mismatches=$qaBad;source_guard_unchanged=$qaText.StartsWith(\"throw 'SOURCE_ONLY_SIZE_POLICY_PREPARATION_CYCLE_2_OF_2_EXHAUSTED_NO_EXECUTION'\");result_exists=$qaExists;target_hash_read_upper_bytes=(3L*43370172L);SDK_target_or_ancestor_queries=0;project_function_rowexpression_entry_behavior_executed=$false}|ConvertTo-Json -Depth 5 -Compress;if($qaErrors.Count -or $qaSE.Count -or @($qaFuncs|Where-Object count -ne 1).Count -or $qaBad.Count -or $qaExists -or $qaRowHash -cne $qaPlan.ucrt_policy_row_text_sha256 -or $qaRows[0].Extent.Text -cne $qaPlan.ucrt_policy_row_text -or $qaVars.Count -ne 1 -or $qaVars[0] -cne 'sdkRoot' -or $qaKeys.Count -ne 4){exit 1}",
+    "tool_chunk": "11f495",
+    "caller_exit": 0,
+    "main_command_invocations": 1,
+    "observed": {
+      "purpose": "EXACT_ONE_LIBRARY_PACKET_PREPARATION_STATIC_ONLY",
+      "main_command_invocations": 1,
+      "entry_parse_errors": 0,
+      "errors": [],
+      "source_parse_errors": 0,
+      "source_functions": [
+        {
+          "name": "Budget",
+          "count": 1
+        },
+        {
+          "name": "Local-ToolRoot",
+          "count": 1
+        },
+        {
+          "name": "Safe-Path",
+          "count": 1
+        },
+        {
+          "name": "Digest",
+          "count": 1
+        },
+        {
+          "name": "Resolve-FileSizePolicy",
+          "count": 1
+        },
+        {
+          "name": "Assert-HeldFilePolicy",
+          "count": 1
+        },
+        {
+          "name": "Hold-File",
+          "count": 1
+        },
+        {
+          "name": "Confirm-Stability",
+          "count": 1
+        }
+      ],
+      "ucrt_row_count": 1,
+      "ucrt_row_sha256": "c606a7e0deaa3cf6aae66a5546b9d5551ebd1af05ce150f9504581fe26bf059f",
+      "row_text_matches": true,
+      "row_hash_matches": true,
+      "row_keys": [
+        "role",
+        "path",
+        "fixed_cap",
+        "expected_length"
+      ],
+      "row_variables": [
+        "sdkRoot"
+      ],
+      "five_workspace_pins_checked": 5,
+      "pin_mismatches": [],
+      "source_guard_unchanged": true,
+      "result_exists": false,
+      "target_hash_read_upper_bytes": 130110516,
+      "SDK_target_or_ancestor_queries": 0,
+      "project_function_rowexpression_entry_behavior_executed": false
+    },
+    "sidecar": "One read-only source AST parser invocation reported by sol/medium support;no row/function/SDK evaluation;not08 finalreview",
+    "behavior": "NOT_RUN_NO_SDK_METADATA_OR_BYTES"
+  },
+  "support": "Read-only sol/medium source row ASTselection/cost check;actualunverified;sourceParser only,no row/function eval/hostread;closed;not08 finalreview",
+  "residual": "08 exactpacket boundary review then PM explicit1 activation,not user reapproval question. SDKSHA remainsUNKNOWN until separately activated. Any toolblock/scope change stops,no retry/bypass. Current sourcepreparation creates no executiongrant."
+}

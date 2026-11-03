@@ -1,0 +1,11 @@
+{
+  "result": "PASS_UNUSED_IDENTITY_AND_EXACT_SOURCE_METADATA_ONLY",
+  "identity": "PM-USER-CLASS-METADATA-20261005/one",
+  "candidate_default_and_run": "NOT_RUN",
+  "native_queries": "NOT_RUN",
+  "reservation": "NOT_CREATED_AT_CHECK",
+  "evidence": "ABSENT_AT_CHECK",
+  "continuous_monitor": false,
+  "human_only": true,
+  "commit_push": "NOT_RUN"
+}

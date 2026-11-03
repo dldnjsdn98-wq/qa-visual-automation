@@ -1,0 +1,95 @@
+{
+  "revision": "prototype-precreate-windows-binding-20261009-01",
+  "files": [
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-precreate-windows-binding-20261009-01/preparation_windows_binding-before-test.py",
+      "bytes": 25994,
+      "sha256": "a6d9e6f1355c5157cc7ce91dcffb05daf6a12c151a6d0a894d45e2effcee2c1b"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-precreate-windows-binding-20261009-01/preparation_guard.py",
+      "bytes": 20910,
+      "sha256": "18bd7a2496a9122dd04e516cdb30dbbe7c2c981262804253949a2931e781a294"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-precreate-windows-binding-20261009-01/preparation_collector.py",
+      "bytes": 10828,
+      "sha256": "2d5827037738657c9699491b09d61e2bead910e4e3cbd793aa2cd6b9687195e2"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-precreate-windows-binding-20261009-01/contract.md",
+      "bytes": 30357,
+      "sha256": "3dd2f191eed9288decfee9cf5975afc69bbb9287e998a7d677053ec7f37f1d0f"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-precreate-windows-binding-20261009-01/AGENTS.md",
+      "bytes": 15721,
+      "sha256": "99145b016db5b87c3f37bddd9bda2d8118d57ec0a626b433773bc4b4c38e89be"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-precreate-windows-binding-20261009-01/activation.md",
+      "bytes": 6368,
+      "sha256": "ce9f44560e4bddf1c9904c15ed53522b2d1f6dbd83ef5198395382e816725c3a"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-precreate-windows-binding-20261009-01/role05.md",
+      "bytes": 2682,
+      "sha256": "564238023e5c7ae3de5c4f1fe76ee107394516d4a58b36540ee3e493ebfe8e17"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-precreate-windows-binding-20261009-01/pyproject.toml",
+      "bytes": 1064,
+      "sha256": "55aff766409ac914d161f7c42ddfda7e8a8f8d80213791af6b23fe595423ce57"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-precreate-windows-binding-20261009-01/ocr-init.py",
+      "bytes": 697,
+      "sha256": "4c407a0ab19db1821c7327aed0b206c3d6e36adca896d4fa3af2b844f008ce91"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-precreate-windows-binding-20261009-01/cycle-plan.json",
+      "bytes": 2906,
+      "sha256": "be8ad936d849d88c5d47e4841d3fb77e0944514ff69c417a9120575db667e52c"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-precreate-windows-binding-20261009-01/test-source-before-alignment.py",
+      "bytes": 45068,
+      "sha256": "956baa9e7035c419fb29dcf86a2cc856c2f4ff82e4c43a0b06e88ab101c0a79e"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-precreate-windows-binding-20261009-01/support-result.json",
+      "bytes": 7084,
+      "sha256": "70cac914da83fdf9f99e4f72b833534472ac518863a49e0424d94884a6fd0b72"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-precreate-windows-binding-20261009-01/preparation_windows_binding-attempt01.py",
+      "bytes": 27063,
+      "sha256": "9338f17a131131448faa6971c980d3dc6195fdc891dd4a0d9c6b05a91b7ba3be"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-precreate-windows-binding-20261009-01/test_preparation_windows_binding.py",
+      "bytes": 46462,
+      "sha256": "fd764fff146aa4171ab5dc19a77a56b517131707d63993209b5c722ff6b040d8"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-precreate-windows-binding-20261009-01/attempt-01.json",
+      "bytes": 3884,
+      "sha256": "07db16d4645f2e781285a7ad40622ec28aa0e94e518b7dfa6cbcc1aeef0879d9"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-precreate-windows-binding-20261009-01/pytest-01.log",
+      "bytes": 264,
+      "sha256": "887f0add90373d4b6336b5456eb76dde3b84ddb1947faf895c2aeb94a8832c4e"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-precreate-windows-binding-20261009-01/pytest-01.xml",
+      "bytes": 44810,
+      "sha256": "9eaf0b3b4b0222df0f8fa6742761692011038e5d98eeb8ac3b1550d1672f4504"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-precreate-windows-binding-20261009-01/verification.json",
+      "bytes": 3109,
+      "sha256": "8c445327950a6446ac024228083da6e921ba12c13d7f1b802c67d49f4d4befd4"
+    }
+  ]
+}

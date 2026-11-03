@@ -1,0 +1,80 @@
+{
+  "revision": "prototype-precreate-collector-20261009-01",
+  "purpose": "Disabled PRE_CREATE collector fake-only finite orchestration and accepted-guard integration",
+  "created_at": "2026-10-09T22:45:04.7227717+09:00",
+  "cwd": "C:\\Dev\\qa-visual-automation",
+  "maximum_attempts": 2,
+  "attempts_used": 0,
+  "owner": "OCR-001/05",
+  "requested_model": "gpt-6.1-sol",
+  "requested_reasoning": "high",
+  "actual_model": "unverified",
+  "support": {
+    "reasoning": "high",
+    "actual_model": "unverified",
+    "id": "01a120e3-380c-7913-9f70-9941f4ba2fb6",
+    "requested_model": "gpt-6.1-sol",
+    "scope": "new test and fixture only; no execution"
+  },
+  "guard_cycle_reopened": false,
+  "live_authority": 0,
+  "live_transport": "UNBOUND",
+  "all_live_queries": "NOT_RUN",
+  "selected_test": "tests/ocr/test_preparation_collector.py",
+  "runner": ".venv/Scripts/python.exe",
+  "conftest": {
+    "tests": "ABSENT",
+    "root": "ABSENT",
+    "ocr": "ABSENT"
+  },
+  "inputs": [
+    {
+      "path": "worker/ocr/preparation_collector.py",
+      "bytes": 10896,
+      "sha256": "b993a0c8bcbf7b2aa56e309c50450405b804ed90c5e45626ceb03b952c1c4c95",
+      "snapshot": "preparation_collector.py"
+    },
+    {
+      "path": "worker/ocr/preparation_guard.py",
+      "bytes": 20910,
+      "sha256": "18bd7a2496a9122dd04e516cdb30dbbe7c2c981262804253949a2931e781a294",
+      "snapshot": "preparation_guard.py"
+    },
+    {
+      "path": "docs/architecture/ocr31210-candidate-preparation-20261009-01.md",
+      "bytes": 30357,
+      "sha256": "3dd2f191eed9288decfee9cf5975afc69bbb9287e998a7d677053ec7f37f1d0f",
+      "snapshot": "contract.md"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 15721,
+      "sha256": "99145b016db5b87c3f37bddd9bda2d8118d57ec0a626b433773bc4b4c38e89be",
+      "snapshot": "AGENTS.md"
+    },
+    {
+      "path": ".orchestration/handoffs/PM-precreate-collector-activation-20261009-01.md",
+      "bytes": 6205,
+      "sha256": "0034c9aa91970e913696199c96d9973ef075204e1545975ebcbe0e81c8c29f0f",
+      "snapshot": "activation.md"
+    },
+    {
+      "path": "docs/prompts/05_ocr_verification.md",
+      "bytes": 2682,
+      "sha256": "564238023e5c7ae3de5c4f1fe76ee107394516d4a58b36540ee3e493ebfe8e17",
+      "snapshot": "role05.md"
+    },
+    {
+      "path": "pyproject.toml",
+      "bytes": 1064,
+      "sha256": "55aff766409ac914d161f7c42ddfda7e8a8f8d80213791af6b23fe595423ce57",
+      "snapshot": "pyproject.toml"
+    },
+    {
+      "path": "worker/ocr/__init__.py",
+      "bytes": 697,
+      "sha256": "4c407a0ab19db1821c7327aed0b206c3d6e36adca896d4fa3af2b844f008ce91",
+      "snapshot": "ocr-init.py"
+    }
+  ]
+}

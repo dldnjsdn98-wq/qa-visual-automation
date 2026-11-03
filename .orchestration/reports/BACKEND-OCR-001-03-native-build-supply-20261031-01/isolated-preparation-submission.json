@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "task": "BACKEND-OCR-001",
+  "scope": "Startup P2 minimal separate source/plan preparation only",
+  "status": "PREPARED_NOT_RUN_AWAIT08_THEN_PM_EXACT_ACTIVATION",
+  "requested_model": "gpt-6.1-sol/high",
+  "actual_model": "unverified",
+  "artifacts": [
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/observe-package-isolated.py",
+      "length": 8694,
+      "sha256": "abf4d0c4834517b1477c78e50bbd3a4753b3e450c66435049a414140acf9c60a"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/run-static-observation-isolated.ps1",
+      "length": 4686,
+      "sha256": "1ca7da308c83a4a456eaa1382b884893440c535413e7f2fafb230cceabe3ef09"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/isolated-observation-plan.json",
+      "length": 7984,
+      "sha256": "e6f898e864a26f62c588f73838e7799f4ae2055678b84f14e401556c7345e138"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/isolated-observation-preparation.md",
+      "length": 3947,
+      "sha256": "34f988f408c1eca3ca0f38792090c018704964fa12eef4265b8f958fc1343bcd"
+    }
+  ],
+  "prior_submission": {
+    "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/byte-acquisition-submission.json",
+    "length": 9524,
+    "sha256": "558e4c92714e3cad5b57874a07f02e9db9c111712edfd1579c37ee1eddb0a8fc"
+  },
+  "package": {
+    "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/python.3.12.10.nupkg",
+    "length": 14515433,
+    "sha256": "0eb85c2dfccccf1b17352de4c397f69194035b7d37149eacc16f1147d93de3b8"
+  },
+  "sources_unchanged": [
+    {
+      "path": "desktop/bootstrap/build_bootstrap.py",
+      "length": 63277,
+      "sha256": "2ec95bf63761b907a89fac029abff512b1213322893a94a9182f2eb75d6290f6"
+    },
+    {
+      "path": "tests/backend/test_desktop_builder_binding.py",
+      "length": 38557,
+      "sha256": "459c5af2c1acb1fd8e02308f0a7fb31735c953e8ed6f9c580cfae2e9ae1a0ad9"
+    },
+    {
+      "path": "desktop/bootstrap/trust-policy.json",
+      "length": 457,
+      "sha256": "511f76c8b7b3dbe605791589e0c1662f6724c3b4df421479778d0fb1fd2b1bdf"
+    }
+  ],
+  "static_preparation_checks": {
+    "tool_chunk": "f616ac",
+    "observer_delta": "Exact startup flag assertion/recording and distinct plan/output paths only; reversible text substitution equals old source",
+    "wrapper_delta": "Plan/capture path and console marker only; inverse text substitution equals old wrapper",
+    "old_prior_submission_pins": "All source and32 artifact hashes unchanged",
+    "new_capture_exists": false,
+    "new_receipt_exists": false,
+    "python_wrapper_observation_execution": 0,
+    "new_pytest": 0,
+    "GET": 0
+  },
+  "import_boundary": "Standard library plus exact pinned local builder full-module import after guards; explicitly requires08 source review",
+  "startup_P2": "NOT_RESOLVED_BY_PREPARATION_ALONE",
+  "no_effect_limit": "-I -S is not all-OS side-effect isolation or supply qualification",
+  "operational": "UNCONFIGURED_UNKNOWN_HOLD",
+  "next_owner": "PM connects08 review, then separate exact activation only",
+  "completed_utc": "2026-10-31T10:07:28.4388294+00:00"
+}

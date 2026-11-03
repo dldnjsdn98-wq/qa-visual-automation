@@ -1,0 +1,169 @@
+{
+  "schema_version": 1,
+  "task": "BACKEND-OCR-001",
+  "status": "PREPARATION_ONLY_REQUIRES08_REVIEW_THEN_PM_EXACT_ACTIVATION",
+  "authority": "Current PM preparation-only delegation; execution NOT_AUTHORIZED",
+  "requested_model": "gpt-6.1-sol/high",
+  "actual_model": "unverified",
+  "builder_sha256": "2ec95bf63761b907a89fac029abff512b1213322893a94a9182f2eb75d6290f6",
+  "pins": [
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/observe-package-isolated.py",
+      "length": 8694,
+      "sha256": "abf4d0c4834517b1477c78e50bbd3a4753b3e450c66435049a414140acf9c60a"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/run-static-observation-isolated.ps1",
+      "length": 4686,
+      "sha256": "1ca7da308c83a4a456eaa1382b884893440c535413e7f2fafb230cceabe3ef09"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/python.3.12.10.nupkg",
+      "length": 14515433,
+      "sha256": "0eb85c2dfccccf1b17352de4c397f69194035b7d37149eacc16f1147d93de3b8"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/download-result.json",
+      "length": 672,
+      "sha256": "875d09d2b3b8b5f9c279737944462c80745ab53ccd4b8f934cceeedc5f919972"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/acquisition-execution-1/terminal.json",
+      "length": 436,
+      "sha256": "caf9708fb1afbaa2aa9caa217955e3bf99b7d10634e52177d8b43760c0ce83be"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/observe-package.py",
+      "length": 8319,
+      "sha256": "7fbbe959168821cc4965e7a01d74efc003be35dcd4ddb76ce3d63a67a0d7d449"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/run-static-observation.ps1",
+      "length": 4666,
+      "sha256": "d6e9d5cc56c34f5787edafee717dcc9d707e9b2aa639e53879201a2ab6b2d6d9"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/static-observation-plan.json",
+      "length": 3971,
+      "sha256": "edad9e3fc656b50e7b4bec740910e7fc2f535bfa00112ecb1902d3cc7bd42d3f"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/static-observation-execution-1/terminal.json",
+      "length": 437,
+      "sha256": "6fc155ea0f5b94d96d511ddda6be9a744366f61980a43d2dc8f3fd7b54850eda"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/static-member-observations.json",
+      "length": 185092,
+      "sha256": "c60e464019478a593ffbdfac64bbcbfb925976b94677e57d106bf01aec2c42cd"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/byte-acquisition-review-addendum.json",
+      "length": 1782,
+      "sha256": "b794ea451670f1ac86ef830d16b57f4dbaf9a513a26e2efa3b756ea4cf3511d4"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/byte-acquisition-submission.json",
+      "length": 9524,
+      "sha256": "558e4c92714e3cad5b57874a07f02e9db9c111712edfd1579c37ee1eddb0a8fc"
+    },
+    {
+      "path": "desktop/bootstrap/build_bootstrap.py",
+      "length": 63277,
+      "sha256": "2ec95bf63761b907a89fac029abff512b1213322893a94a9182f2eb75d6290f6"
+    },
+    {
+      "path": "tests/backend/test_desktop_builder_binding.py",
+      "length": 38557,
+      "sha256": "459c5af2c1acb1fd8e02308f0a7fb31735c953e8ed6f9c580cfae2e9ae1a0ad9"
+    },
+    {
+      "path": "desktop/bootstrap/trust-policy.json",
+      "length": 457,
+      "sha256": "511f76c8b7b3dbe605791589e0c1662f6724c3b4df421479778d0fb1fd2b1bdf"
+    },
+    {
+      "path": ".venv/Scripts/python.exe",
+      "length": 274424,
+      "sha256": "0b471133e110cfb53a061cad528ce8e517d7b9ac41a0a396c39ad795a487fc14"
+    },
+    {
+      "path": ".venv/pyvenv.cfg",
+      "length": 319,
+      "sha256": "105b80924da90a9db4628d1ee6a6e7cf3518243aca2c39d2301db9aa6a93d1ca"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-runtime-selection-20261031-01/candidate-verification-lock.json",
+      "length": 381960,
+      "sha256": "b43edd2ef130b89ed8c32925043b86b417ce583ba77b6bdab7766c6979b5f905"
+    }
+  ],
+  "executable": "C:/Dev/qa-visual-automation/.venv/Scripts/python.exe",
+  "arguments": [
+    "-I",
+    "-S",
+    "-B",
+    "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-native-build-supply-20261031-01\\observe-package-isolated.py"
+  ],
+  "cwd": "C:/Dev/qa-visual-automation",
+  "caller_executable": "C:/Users/dldnj/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/powershell/pwsh.exe",
+  "caller_arguments": [
+    "-NoLogo",
+    "-NoProfile",
+    "-NonInteractive",
+    "-File",
+    "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-native-build-supply-20261031-01\\run-static-observation-isolated.ps1",
+    "-PlanSha256",
+    "<exact plan SHA256 supplied externally after review>"
+  ],
+  "capture_directory": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-native-build-supply-20261031-01\\static-observation-isolated-execution-1",
+  "output_path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-native-build-supply-20261031-01\\static-member-observations-isolated.json",
+  "startup_required": [
+    "sys.flags.isolated",
+    "sys.flags.no_site",
+    "sys.flags.ignore_environment",
+    "sys.flags.dont_write_bytecode",
+    "sys.flags.safe_path"
+  ],
+  "startup_assertion": "Runs immediately after import sys and before remaining observer imports; all five flags recorded in result",
+  "network_requests": 0,
+  "GET_grant": "CONSUMED_PRESERVED_NO_RETRY",
+  "maximum_invocations_on_later_activation": 1,
+  "maximum_invocations": 1,
+  "current_execution_authorized": false,
+  "zip_entries_max": 10000,
+  "expanded_aggregate_max": 134217728,
+  "header_member_max": 4194304,
+  "lib_member_max": 8388608,
+  "actual_read_bounds": true,
+  "paths": "Unchanged existing ZIP/path rules and exact metadata-safe OPC root exception; selected names strict",
+  "import_boundary": {
+    "stdlib": "ctypes/hashlib/importlib.util/json/os/pathlib/re/stat/subprocess/sys; trusted installed standard library under isolated no-site startup",
+    "product_module": "desktop/bootstrap/build_bootstrap.py full module imported by fixed spec path and exact source hash after audit/ctypes/subprocess guards",
+    "pure_functions_used": [
+      "read_local (no_reparse)",
+      "require",
+      "checked_zip",
+      "relative",
+      "read_json",
+      "canonical"
+    ],
+    "forbidden_before_product_import": "socket.*, ctypes.dlopen, subprocess.Popen, os.system via audit; ctypes CDLL/WinDLL and subprocess/os entrypoints replaced",
+    "forbidden_after_product_import": [
+      "prepare",
+      "pin_host",
+      "collect",
+      "output_file",
+      "authenticode",
+      "native_build_inputs",
+      "expected_build_lock",
+      "load_build_lock"
+    ],
+    "review_limit": "Full pinned local product module top-level code executes at import; inspect that boundary explicitly. No supply bytes/modules/props loaded as code."
+  },
+  "capture": "CreateNew fresh run/output; owned PID/real WaitForExit and raw stdout/stderr drain/terminal exit/post fixed-input hashes; input pins verified pre/post; parent env untouched",
+  "no_effect_claim": "-I -S controls Python startup only, not all OS effects or supplier trust; existing script guards remain",
+  "stop": "Any denial/drift/unsupported input/nonzero/UNKNOWN STOP; preserve all old/new evidence and no retry/fallback/delete/reset",
+  "executions_so_far": 0,
+  "created_utc": "2026-10-31T10:06:02.2061865+00:00"
+}

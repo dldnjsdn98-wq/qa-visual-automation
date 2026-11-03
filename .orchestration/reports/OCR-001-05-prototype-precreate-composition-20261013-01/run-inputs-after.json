@@ -1,0 +1,12 @@
+[
+  {
+    "path": "worker/ocr/preparation_composition.py",
+    "bytes": 13345,
+    "sha256": "9c123a7c37bc36a48c99794508cb82f790a6590904db5e4b5e94ad9813d32dbd"
+  },
+  {
+    "path": "tests/ocr/test_preparation_composition.py",
+    "bytes": 35594,
+    "sha256": "0df2e8e29cd6cfa6e9cf68d8b23be16f97913f7aab1fc2f3f12650e683eeac54"
+  }
+]

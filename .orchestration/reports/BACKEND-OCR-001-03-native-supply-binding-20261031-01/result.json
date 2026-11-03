@@ -1,0 +1,141 @@
+{
+  "schema_version": 1,
+  "task": "BACKEND-OCR-001",
+  "role": "03",
+  "branch": null,
+  "commit": null,
+  "status": "SOURCE_AND_RECORDED24PASS_READY_FOR08_DELTA_REVIEW",
+  "requested_model": "gpt-6.1-sol/high",
+  "actual_model": "unverified",
+  "sources": [
+    {
+      "path": "desktop/bootstrap/build_bootstrap.py",
+      "length": 66170,
+      "sha256": "93a48038a34955834ab461ab1610720724a8737f442383f3dfed4def8fff8fe8"
+    },
+    {
+      "path": "tests/backend/test_desktop_builder_binding.py",
+      "length": 44778,
+      "sha256": "6feae5c79edae230619bd592f44c9b1028c58c9b2e38c95365ad91ae3c0c25d2"
+    }
+  ],
+  "basis": {
+    "path": ".orchestration/reports/BACKEND-OCR-001-03-runtime-selection-20261031-01/candidate-verification-lock.json",
+    "length": 381960,
+    "sha256": "b43edd2ef130b89ed8c32925043b86b417ce583ba77b6bdab7766c6979b5f905"
+  },
+  "receipt": {
+    "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/static-member-observations-isolated-bounded.json",
+    "length": 185199,
+    "sha256": "929de180dd8d208d04d61751d79c6d0d66b9a6bf42fcca0bcd7f31cf88aadb0c"
+  },
+  "candidate": {
+    "path": ".orchestration/reports/BACKEND-OCR-001-03-native-supply-binding-20261031-01/candidate-verification-lock.json",
+    "length": 421355,
+    "sha256": "312a94fef93bb2be2b6fe9f34e40782fd863ce6437faad4eaf515458f59a691b"
+  },
+  "changes": [
+    "New immutable runtime33 basis and current builder source self-pin; exact accepted native supply metadata fills existing headers_artifact/import_library_artifact",
+    "Receipt SHA/package identity/exact214+1 member schema-prefix-path-count-order-digest/collision validation inside existing expected_build_lock; canonical load_build_lock rejects selection mutations",
+    "Existing native_build_inputs consumes these fields on future authorized path; body not invoked; no new product parser/helper",
+    "Historical observation/null fixture references and missing-header negative fixture updated; actual qualification values unchanged"
+  ],
+  "materialization": {
+    "tool_chunk": "e81396",
+    "wrapper_pid": 53072,
+    "child_pid": 48520,
+    "wrapper_exit": 0,
+    "child_exit": 0,
+    "io_drained": true,
+    "timed_out": false,
+    "terminal": {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-supply-binding-20261031-01/materialize-execution-1/terminal.json",
+      "length": 959,
+      "sha256": "7b4fd749bddbdfbd545c040c273d451ca8296014cdd173cc5a9ec825d27a1a3e"
+    },
+    "NuGet_ZIP_reobservation": false,
+    "native_staging": false
+  },
+  "test": {
+    "exact_child_argv": [
+      "-B",
+      "-m",
+      "pytest",
+      "-q",
+      "-p",
+      "no:cacheprovider",
+      "--noconftest",
+      "tests/backend/test_desktop_builder_binding.py",
+      "-k",
+      "native_supply_binding_slice or unknown_inputs_still_block_before_supply_or_output or unconfigured_real_policy_is_not_promoted_by_binding",
+      "--tb=short"
+    ],
+    "attempt": 1,
+    "cycle_maximum": 2,
+    "passed": 24,
+    "new_cases": 20,
+    "retained_negative_gates": 4,
+    "deselected": 137,
+    "duration_seconds": 34.92,
+    "wrapper_pid": 46636,
+    "child_pid": 54420,
+    "exec_session": 83469,
+    "start_tool_chunk": "22886b",
+    "completion_tool_chunk": "19f786",
+    "wrapper_exit": 0,
+    "child_exit": 0,
+    "io_drained": true,
+    "async_dispose_completed": true,
+    "timed_out": false,
+    "termination_requests": 0,
+    "error": null,
+    "cleanup_error": null,
+    "plan": {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-supply-binding-20261031-01/test-plan.json",
+      "length": 15648,
+      "sha256": "fafc56828481a1923a405f9effebb60861f168166b5c8f5360a30b548fbee978"
+    },
+    "terminal": {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-supply-binding-20261031-01/execution-1/terminal.json",
+      "length": 959,
+      "sha256": "a736199c7d176914323a640733d0a7c84450c65df74d0288c354507c6e1523ef"
+    },
+    "stdout": {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-supply-binding-20261031-01/execution-1/stdout.bin",
+      "length": 118,
+      "sha256": "5bce62a42b626409a0d7229bd05d09e530624e57d9b4a08236761f0e0221854b"
+    },
+    "stderr": {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-supply-binding-20261031-01/execution-1/stderr.bin",
+      "length": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "postpins": {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-supply-binding-20261031-01/execution-1/post-check.json",
+      "length": 195,
+      "sha256": "4fdc4199957ce08fefe4d5820d3c5b670aa430695454e2859c0fb850610bb4cb"
+    },
+    "verification_tool_chunk": "676b0f",
+    "source_pins_postcheck": 51,
+    "old_observation_pins_unchanged": 32,
+    "first_sufficient_PASS_stop": true,
+    "extra_invocations": 0,
+    "startup_isolation": "NOT_CLAIMED_-B_EXISTING_PYTEST_ENV_ONLY",
+    "runtime_dependency_changes": 0
+  },
+  "review": {
+    "path": ".orchestration/reports/BACKEND-OCR-001-03-native-supply-binding-20261031-01/source-review.json",
+    "length": 577,
+    "sha256": "4a108a9c0fd0c2ec4137f9349a1c4f169ddf675e1bafeb7ef46aea93f723283d"
+  },
+  "mandatory08": "PENDING_PM_POST_TEST_DELTA_REVIEW",
+  "not_run": [
+    "Consumed observation/GET/timeout callers not repeated; no new NuGet ZIP parsing or package execution",
+    "native_build_inputs/staging/collect/prepare/build/install/native/hostprobe",
+    "New dependency/runtime/helper installation, old full pytest suites",
+    "ACL/delete/push/deploy/sharedpolicy edits"
+  ],
+  "preserved": "UNCONFIGURED; compilerSDK/COFFABI/CRT/closure/namespace/signer UNKNOWN/HOLD, old startupUNKNOWN/exhausted grants unchanged",
+  "next": "PM single08 source+recorded24PASS delta review; then next existing permitted source slice",
+  "completed_utc": "2026-10-31T10:47:50.8511026+00:00"
+}

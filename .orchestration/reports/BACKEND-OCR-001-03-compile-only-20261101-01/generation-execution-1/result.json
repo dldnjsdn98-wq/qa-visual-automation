@@ -1,0 +1,12 @@
+{
+  "status": "GENERATION_CHILD_RECORDED_REQUIRES_ACTUAL_OUTER_CALLER_EXIT_AND_OUTPUT_VALIDATION",
+  "child_succeeded": true,
+  "failure": null,
+  "attempt": 1,
+  "authorized_invocations": 1,
+  "post_pins": 11,
+  "post_mismatches": [],
+  "packet_unchanged": true,
+  "stage2": "NOT_AUTHORIZED",
+  "qualification": "NOT_ESTABLISHED"
+}

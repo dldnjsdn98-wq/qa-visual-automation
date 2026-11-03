@@ -1,0 +1,29 @@
+{
+  "source_binding_sha256": "15f10860f990a0722ad6038241509849a4661f9eb75215988efd4a1fd8e38bfd",
+  "pin_count": 25,
+  "pre_hashes": 25,
+  "pre_hash_bytes": 18038358,
+  "exact_command": "& 'C:/Dev/qa-visual-automation/.venv/Scripts/python.exe' -B -m pytest -q -p no:cacheprovider --noconftest tests/backend/test_desktop_builder_binding.py -k compile_only_slice --basetemp=C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/resource-wide-fix-1/pytest-1 --tb=short",
+  "argv": [
+    "-B",
+    "-m",
+    "pytest",
+    "-q",
+    "-p",
+    "no:cacheprovider",
+    "--noconftest",
+    "tests/backend/test_desktop_builder_binding.py",
+    "-k",
+    "compile_only_slice",
+    "--basetemp=C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/resource-wide-fix-1/pytest-1",
+    "--tb=short"
+  ],
+  "cwd": "C:/Dev/qa-visual-automation",
+  "wrapper_pid": 13668,
+  "wrapper_start_utc": "2026-11-01T13:09:14.4304728Z",
+  "known_owned_conflict": false,
+  "four_output_paths_absent": true,
+  "attempt": 1,
+  "authorized_invocations": 1,
+  "no_retry": true
+}

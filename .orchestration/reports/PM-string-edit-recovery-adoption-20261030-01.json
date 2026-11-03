@@ -1,0 +1,35 @@
+{
+  "operations": [{
+    "keys": ["frontend_string_edit_recovery_20261030"],
+    "expected": null,
+    "value": {
+      "status": "ACCEPTED_CATALOG_PENDING_SAVE_FIX_AND_VERSIONED_RECORDED_RESULTS",
+      "owner": "04",
+      "reviewer": "08",
+      "required_fixes": 0,
+      "scope": "Catalog New/Edit disabled while Editor save pending; preserve draft and typed422 error for explicit retry, existing revision readback",
+      "product": "frontend/components/catalog.tsx",
+      "product_sha256": "68171ba591441c47503026429f7ea1f22afef21642b0345af589460aa5f22eb5",
+      "review_report": ".orchestration/reports/REVIEW-FRONTEND-OCR-001-string-edit-recovery-20261030-01.md",
+      "review_report_sha256": "f853378dd2e2d91d9bf3f3c9ff829f73936493e3fa62be711e5d8df01f426d1d",
+      "review_handoff": ".orchestration/handoffs/REVIEW-FRONTEND-OCR-001-string-edit-recovery-20261030-01.md",
+      "review_handoff_sha256": "10765a91ea38aaa00f4af44cc6019f1012364124d91db2753ccc1584ca99875e",
+      "behavior": "Recorded 239728 exit1 baseline FAIL then 6d227c exit0 1PASS; product68171ba with preserved testb5b2ea only; cycle2/2 CLOSED",
+      "behavior_command": "npm.cmd test -- tests/string-edit-recovery.test.tsx",
+      "executed_test_sha256": "b5b2eaabd06bf2f7f14256312a515acd4119efb8f0c27f7f4a69b77cdf97ca63",
+      "final_test_sha256": "6a30fb94dfc6174c066d5ed789ee5d468796e6985fa04a0414eb42bd15c82c4f",
+      "final_test_runtime": "NOT_RUN; two selector-only corrections independently accepted statically, no assertion weakening",
+      "typecheck": "Recorded d5b1ce exit2 TS2769 then 33cc95 exit0 PASS on final test; cycle2/2 CLOSED",
+      "typecheck_command": "npm.cmd run typecheck -- --incremental false",
+      "cwd": "C:/Dev/qa-visual-automation/frontend",
+      "pm_verification": "Whole-read review pair and matched both review hashes, current product/final test and preserved executed test; no new test execution",
+      "limitations": "jsdom/API doubles only; no real HTTP/DB/IME/OCR/native or global navigation/concurrent mutation acceptance; initial failures preserved",
+      "requested_model": "gpt-6.1-sol/high",
+      "pm_requested_model": "gpt-6-astra/medium",
+      "actual_model": "unverified",
+      "phase3": "BLOCKED",
+      "E7": "UNKNOWN",
+      "actual02": "NOT_AUTHORIZED"
+    }
+  }]
+}

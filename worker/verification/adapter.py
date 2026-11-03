@@ -163,7 +163,6 @@ def _parse_expected_snapshot(value: object) -> tuple[str, list[dict[str, Any]]]:
         position = require_int(
             item["position"],
             minimum=0,
-            maximum=999,
             stage="VERIFY",
             code="SNAPSHOT_INTEGRITY_ERROR",
         )

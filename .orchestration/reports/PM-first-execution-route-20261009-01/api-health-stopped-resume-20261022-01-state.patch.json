@@ -1,0 +1,30 @@
+{
+  "operations": [
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_health_preparation",
+        "resume_20261022"
+      ],
+      "value": {
+        "review_delivery": "SEND_SUCCEEDED",
+        "test_execution_authorized": false,
+        "constraints": "No wrapper/test/parser/targeted execution; exact known paths only; no legacy denied access; no grant reset",
+        "runtime_activated": false,
+        "review_actual_model": "unverified",
+        "source_scope": "Minimal type-aware outer wrapper SOURCE ONLY; immutable product/test/manifest and stop evidence",
+        "actual_starts": "NOT_CONFIRMED",
+        "review_requested_model": "gpt-6.1-sol/medium",
+        "source_actual_model": "unverified",
+        "review_owner": "08",
+        "review_status": "STOPPED_REVIEW_DRAFT_READ_HANDOFF_ABSENT_CLOSURE_DISPATCHED",
+        "source_owner": "03",
+        "source_requested_model": "gpt-6.1-sol/medium",
+        "next": "08 finalize stopped pair for PM intake;03 prepare minimal wrapper text;08 delta review then exact authorization disposition",
+        "source_delivery": "SEND_SUCCEEDED"
+      },
+      "expected": null
+    }
+  ]
+}

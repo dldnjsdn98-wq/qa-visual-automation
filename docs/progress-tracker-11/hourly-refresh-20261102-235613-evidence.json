@@ -1,0 +1,72 @@
+{
+  "cutoffAt": "2026-11-02T14:56:52.123Z",
+  "savedBoardUpdatedAt": "2026-11-02T23:11:21.7391769+09:00",
+  "before": [
+    {
+      "path": "docs/progress-tracker-11/tracker-input.json",
+      "bytes": 51079,
+      "sha256": "47de56cbc1d7d64d03ff3d821d25334a4e16865bd915177c1438dc75c97a1c2e",
+      "stored": "docs/progress-tracker-11/history/hourly-refresh-20261102-235613/tracker-input.json"
+    },
+    {
+      "path": "docs/progress-tracker-11/tracker-template.html",
+      "bytes": 78064,
+      "sha256": "a2d2432b75cb6b1aa41ef2f587330ec5c61ccc9bb569f5d64b9913081f273db3",
+      "stored": "docs/progress-tracker-11/history/hourly-refresh-20261102-235613/tracker-template.html"
+    },
+    {
+      "path": "docs/progress-tracker-11/tracker-state.json",
+      "bytes": 51365,
+      "sha256": "9a65bdf2153486bc1f1f2656240fe98c4e35eb1a67c8a7e8c94f2765858617ce",
+      "stored": "docs/progress-tracker-11/history/hourly-refresh-20261102-235613/tracker-state.json"
+    },
+    {
+      "path": "docs/progress-tracker-11/index.html",
+      "bytes": 120924,
+      "sha256": "fbcfb1e8879edac05c1cd2aa825f5d509029cc521d8c2c8732e6699c4f1c30ae",
+      "stored": "docs/progress-tracker-11/history/hourly-refresh-20261102-235613/index.html"
+    }
+  ],
+  "sources": [
+    {
+      "path": ".orchestration/EXECUTION_BOARD.json",
+      "bytes": 192721,
+      "sha256": "56d645ae27150e28671c8a22028baadc29ff4188f2905a6a4452dc3337f110ad",
+      "stored": "docs/progress-tracker-11/history/hourly-refresh-20261102-235613/EXECUTION_BOARD.json"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 43462,
+      "sha256": "5afc4b237e5b57b0736bf7559db8dab0397e97db38099935cf8cfd78f13bd749",
+      "stored": "docs/progress-tracker-11/history/hourly-refresh-20261102-235613/AGENTS.md"
+    }
+  ],
+  "baselinePublication": 28,
+  "scope": "01/03/08/11 cards and SNAPSHOT only;events/06/10/denominators preserved",
+  "pmObservation": {
+    "thread": "01a06f36-8c18-7e01-8783-34f726415b9b",
+    "message": "msg_0a0a434aeed07701016ae89a1211988191bc313e432c01f40e",
+    "turn": "01a19c98-fb31-78a1-b904-44f5d1c13e8c",
+    "text": "08 수정 반영한 복구 절차 전달. C++ 설치 완료 보고 대기; 설치 중 재시작 없음. 완료 후 작업 저장·영향 확인→부팅 기준→정상 재시작→새 실행 경계 확인. 조회·재부팅·컴파일 미실행, 과거 UNKNOWN 유지."
+  },
+  "draft": [
+    {
+      "path": "docs/progress-tracker-11/tracker-input.json",
+      "bytes": 51398,
+      "sha256": "3f0dddf991863b74f06bc9151379d6ab83c145722258fa940342cecbc66138a2"
+    },
+    {
+      "path": "docs/progress-tracker-11/tracker-template.html",
+      "bytes": 78056,
+      "sha256": "07e70187aa4bf1900fa54b495f3a0cf95198b86fe8e8088e35a1e8fabe1a28f8"
+    }
+  ],
+  "validation": "validateInput/baselineBinding PASS;tests/browser/publication NOT_RUN",
+  "pendingApprovals": 0,
+  "preserved": {
+    "phase3": "BLOCKED",
+    "E7": "UNKNOWN",
+    "actual02": "NOT_AUTHORIZED",
+    "historical_grants": "UNCHANGED"
+  }
+}

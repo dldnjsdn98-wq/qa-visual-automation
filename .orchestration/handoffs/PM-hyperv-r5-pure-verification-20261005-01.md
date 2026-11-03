@@ -1,0 +1,23 @@
+# PM exact r5 external pure-verification proposal
+
+Root C:/Dev/qa-visual-automation;2026-10-05 Asia/Seoul. HUMAN_EXTERNAL_ONE_RUN_AUTHORIZED_AWAITING_ACTUAL_RECEIPT. No app runtime,08 or native activation in this document.
+
+Directhuman asyncreply call_NktabiN6LqgbzGko5847ndMm "일반 PowerShell에서 직접 1회 실행 (추천)" authorizes the exact newrunner below, one ordinary externalhuman invocation with stated child/test/evidence controls. Actual invocation/receipt/PASS notobserved; do not retry after failure. Author-time proposal/NOT_AUTHORIZED fields preserved as historical preparation metadata; current PM directhumanreply is separate authority. The scope-choice discussion below explains the completed new choice.
+
+The new saved r5 source candidate passed parent boundedDATA intake1e4ca5(45inputs/49files949347bytes/4BEFORE/5unchanged/18history/24publications527928/pairintegrity35092). Candidate4ceba39e880fd8b6ed0f82af1f91788ad4b35c16110fd0a20c9723e82c82930f/19345; integrityb39e1ccdcf2a1d8a5fde8cd7e4f4cca8cc61e32424f2174cf5538d5e5df9a2ad/10439. CurrentbehaviorNOT_RUN.142literaldefs/5added are source names,not collected/executed/PASS counts.
+
+Concrete new script `.orchestration/reports/PM-hyperv-r5-pure-verification-20261005-01/verify-r5-utf8.ps1`,SHA2562f64bd221f98b2c589c479fb77c049e723a40aae7c9e873c044fb71e0aaa14f4/17503. Preparation report `.orchestration/reports/PM-hyperv-r5-pure-verification-preparation-20261005-01.md`,SHA25696c671e200a300a4f2463191274819147f95a992ef0ee55817604a14937f03b4/9327. Kuhn high/sol-highrequestedactualunverified completed/closed; parent whole report+wrapper read and exacthash matched9e3e4c. Only r5binding/inventory/contractpins/newpath/receiptfields/sizechecks changed; fixed target+argv/child-onlyenv/60sone-owned-test-childstop/no-retry/rawbyte-JUnit-exit-UTC/strictUTF8 controls preserved. Preparation record in a later actual receipt remains historical author-time NOT_AUTHORIZED,not runtime authority; PM actual separate human decision supplies provenance.
+
+Proposed exact human ordinaryPowerShell command:
+
+```powershell
+& 'C:\Dev\qa-visual-automation\.orchestration\reports\PM-hyperv-r5-pure-verification-20261005-01\verify-r5-utf8.ps1' -Run
+```
+
+One project `.venv` pure pytest child uses the same saved test target and before/after45candidate+5runtimeconfigurationpins. New unique evidence directory records actualargv,exit/UTC,rawstdout/stderr/JUnit,executioninput/runtime/runner/evidencepins. No version-probe extra start, installation, global environment/security/ACL change or HyperV query.60s exceeded requests stop once against only this newly owned test process; stop/stream uncertainty records incomplete evidence without retry/fallback. Raw memory buffering is not hard-bound assurance; fullQ0 qualification remainsNO_GO. Failure may leave incomplete evidence; preserve original files and report its receipt, do not retry or change source/environment while it runs.
+
+Separate new external-run scope choice is required: current03 activation is STATIC_CORRECTION_ONLY and old exacthumanone-run choices were r4-only/consumed. The app's failed project launcher and one version diagnostic remain prohibited from retry/fallback. Existing directly approved necessary information query is a separate scope and needs no repeated query-permission question after currentverification/independentEXECUTABLE/exactPMone-shotactivation.
+
+Next receipt is intake evidence,not acceptance. Parent verifies currentcandidate/env/argv/actualcases/rawoutputs/exit/time, then explicitly activates existing08「리뷰」for independent r5fidelity/disposition. ThreeP2findings stayOPEN,CLOSED001/003/004/007 and boundr4external480PASS preserved. PREPBLOCKED,REVIEWDONEr4NOT_EXECUTABLE,HYPERVBLOCKED/read0/grantUNCONSUMED/Phase1-2ACCEPTED3IN_PROGRESS/12ACNOT_RUN/PROOFBLOCKED. No Commit/Push.
+
+2026-10-05 actual disposition supersedes the pending execution checkpoint above: human supplied run-20261005T083921787Z-19fdd579510146cfa10ec073d6bbf93c/receipt.json, process exit0. Parent154193 bounded DATA intakePASS45plus5before-after-current pins, exactargv/rawstreams/UTC/runner. JUnit492uniquePASS/0fail/error/skip,stdout492passed2.32s,collectednull,actualPython/pytestversionsnull. One approved external invocation observed; no agent owner test rerun, native query or retry. Source snapshot NOT_RUN labels preserved. PREP READY_FOR_REVIEW,current08r5reviewREADY,nativeBLOCKED/read0/unconsumed. Exact new activation REVIEW-HYPERV-READINESS-001-r5-implementation-01.md and reviewmanifest3fa955...615ed; detailed current intake/entry/dispatch evidence in PM-hyperv-r5-successful-external-review-dispatch-20261005-01.md. Findings remainOPEN pending independent verdict; no Phase3 acceptance.

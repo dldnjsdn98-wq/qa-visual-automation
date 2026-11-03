@@ -1,0 +1,78 @@
+{
+  "record_kind": "ACTUAL_PARENT_COMMAND_RESULT_WITH_FULL_DECODED_OUTPUT_LOG",
+  "command": "& .pytest_cache/agent-clean-win/Scripts/python.exe -I -S -B .orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-r2/static_validate.py",
+  "exit_code": 0,
+  "wall_time_seconds": 0.5339933,
+  "status": "PASS",
+  "scope": "R2_STATIC_AST_JSON_ONLY",
+  "raw_output": "raw-static-output.txt",
+  "log_encoding": "UTF8_TEXT_LINE_ENDINGS_NORMALIZED_FROM_TOOL_OUTPUT",
+  "candidate_import": "NOT_RUN",
+  "native_execution": "NOT_RUN",
+  "summary": {
+    "candidate_import": "NOT_RUN",
+    "environment": {
+      "dont_write_bytecode": true,
+      "isolated": 1,
+      "no_site": 1,
+      "os": "Windows",
+      "python": "3.12.14"
+    },
+    "files": [
+      {
+        "bytes": 11672,
+        "imports": [
+          "argparse",
+          "ctypes",
+          "hashlib",
+          "importlib",
+          "json",
+          "os",
+          "pathlib",
+          "re",
+          "time"
+        ],
+        "path": "readonly_handle_probe.py",
+        "sha256": "d3764daf6f70e850ec2633dbf896a189b7326861e05f4d1e45b008ef3c9d8006"
+      },
+      {
+        "bytes": 5125,
+        "imports": [],
+        "path": "cleanup_policy.py",
+        "sha256": "f3ea71cd812a0e342ec807f8f84936891c477e30ac3d0d6114b45ec914bfffe7"
+      },
+      {
+        "bytes": 16099,
+        "imports": [
+          "importlib",
+          "json",
+          "pathlib"
+        ],
+        "path": "test_cleanup_policy.py",
+        "sha256": "1c366c6bd9faf7f0c54a1b64f5ec104c5fd9e99c16c402275caec85245063977"
+      },
+      {
+        "bytes": 3965,
+        "imports": [
+          "ast",
+          "hashlib",
+          "json",
+          "pathlib",
+          "platform",
+          "sys"
+        ],
+        "path": "static_validate.py",
+        "sha256": "27d034dd590f11d29fe8175cc54f8aac2559f4e8043558473493fbb1675d0d57"
+      },
+      {
+        "bytes": 5115,
+        "path": "case-matrix.json",
+        "sha256": "560f035f8a13a1dcb0e4cc87a68b35177131d898271bed8c7707a497594589c5"
+      }
+    ],
+    "native_cases_not_run": 14,
+    "native_execution": "NOT_RUN",
+    "scope": "R2_STATIC_AST_JSON_ONLY",
+    "status": "PASS"
+  }
+}

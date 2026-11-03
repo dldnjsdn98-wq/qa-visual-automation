@@ -1,0 +1,1 @@
+{"operations":[{"keys":["ocr_control_native_fixture_slice_20261030","status"],"expected":"READY_SOURCE_AND_PURE_ONLY","value":"DISPATCHED_ROLE_TURN_IN_PROGRESS_SOURCE_AND_PURE_ONLY"},{"keys":["ocr_control_native_fixture_slice_20261030","delivery"],"expected":"PENDING","value":"SUCCESS_05_TURN_01a18bd6-be7d-7e40-9e52-52676610567a_IN_PROGRESS_RESULTS_PENDING"}]}

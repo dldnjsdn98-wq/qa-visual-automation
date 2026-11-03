@@ -1,0 +1,62 @@
+{
+  "purpose": "F1-r1 injected supervisor checks",
+  "tests": 10,
+  "failures": 0,
+  "checks": [
+    {
+      "name": "normal owned exit and no input",
+      "result": "PASS",
+      "provenance": "INJECTED_PROCESS_WAIT_EVIDENCE_ONLY"
+    },
+    {
+      "name": "F1 two evidence failures plus closed input retain owner until eventual exit",
+      "result": "PASS",
+      "provenance": "INJECTED_PROCESS_WAIT_EVIDENCE_ONLY"
+    },
+    {
+      "name": "successful fallback log does not erase first evidence failure",
+      "result": "PASS",
+      "provenance": "INJECTED_PROCESS_WAIT_EVIDENCE_ONLY"
+    },
+    {
+      "name": "terminal publication failure no retry/no false success",
+      "result": "PASS",
+      "provenance": "INJECTED_PROCESS_WAIT_EVIDENCE_ONLY"
+    },
+    {
+      "name": "disposal failure once and retained evidence",
+      "result": "PASS",
+      "provenance": "INJECTED_PROCESS_WAIT_EVIDENCE_ONLY"
+    },
+    {
+      "name": "wait exception retains owner then observes actual same fake exit",
+      "result": "PASS",
+      "provenance": "INJECTED_PROCESS_WAIT_EVIDENCE_ONLY"
+    },
+    {
+      "name": "handle capture failure retains returned Process",
+      "result": "PASS",
+      "provenance": "INJECTED_PROCESS_WAIT_EVIDENCE_ONLY"
+    },
+    {
+      "name": "bounded injected steps leave unknown launch UNKNOWN without adoption or retry",
+      "result": "PASS",
+      "provenance": "INJECTED_PROCESS_WAIT_EVIDENCE_ONLY"
+    },
+    {
+      "name": "malformed exit is not termination",
+      "result": "PASS",
+      "provenance": "INJECTED_PROCESS_WAIT_EVIDENCE_ONLY"
+    },
+    {
+      "name": "r1 parser/static binding/exact session contract and historical preservation",
+      "result": "PASS",
+      "provenance": "INJECTED_PROCESS_WAIT_EVIDENCE_ONLY"
+    }
+  ],
+  "native_executed": false,
+  "fixture_created": false,
+  "real_native_termination": "NOT_RUN",
+  "host_death_guarantee": false,
+  "unknown_launch_case": "Bounded virtual steps only; production retains UNKNOWN until external state change/host failure; no infinite test"
+}

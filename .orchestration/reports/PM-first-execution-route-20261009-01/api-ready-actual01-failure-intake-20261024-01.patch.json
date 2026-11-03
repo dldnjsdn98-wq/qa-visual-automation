@@ -1,0 +1,136 @@
+{
+  "operations": [
+    {
+      "value": "ACTUAL_01_FAILED_OWNER_PUBLICATION_PENDING_INDEPENDENT_REVIEW",
+      "expected": "SOURCE_PURE_ACCEPTED_EXACT_ACTUAL_01_AUTHORIZED",
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_ready_preparation_20261023",
+        "status"
+      ]
+    },
+    {
+      "value": false,
+      "expected": true,
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_ready_preparation_20261023",
+        "actual_runtime_authorized"
+      ]
+    },
+    {
+      "value": "CONSUMED_STOP_READY_PARTIAL_PENDING_INDEPENDENT_REVIEW",
+      "expected": "OWNER_ACTIVE_PREFLIGHT_PENDING_RESULT",
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_ready_preparation_20261023",
+        "actual_01",
+        "status"
+      ]
+    },
+    {
+      "value": 1,
+      "expected": 0,
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_ready_preparation_20261023",
+        "actual_01",
+        "invocations"
+      ]
+    },
+    {
+      "value": "Receive final03 report/handoff -> PM whole-read/hash intake ->08 actual failure/publication review -> scoped disposition; no retry/probe/02 while DB completion UNKNOWN",
+      "expected": "03 fresh public preflight exact01 ->08 actual review",
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_ready_preparation_20261023",
+        "actual_01",
+        "PM_next"
+      ]
+    },
+    {
+      "value": {
+        "physical_connections": 0,
+        "wrapper_exit": 2,
+        "receipt": ".orchestration/reports/BACKEND-OCR-001-03-api-ready-20261023-01/actual-01-result.json",
+        "lifecycle_complete": false,
+        "attempt02_authorized": false,
+        "status": "STOP_READY_PARTIAL",
+        "independent_verdict": "PENDING",
+        "health_observation": "FAIL",
+        "parent_exit_confirmed": true,
+        "runtime_retry_authorized": false,
+        "owner_reported_tool_exit": 1,
+        "receipt_sha256": "e3e918d14505b35d1ed4ec57d11e2c8c912121d3dcc8165211ae9e99dd158d4a",
+        "exact_failure_cause": "UNKNOWN",
+        "connect_attempts": 1,
+        "actual_model": "unverified",
+        "grant_consumed": true,
+        "db_work_completion": "UNKNOWN",
+        "PM_receipt_read": true,
+        "native_exit": 2,
+        "tool_exit_independently_verified": false,
+        "streams_drained": true
+      },
+      "expected": null,
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_ready_preparation_20261023",
+        "actual_01",
+        "observed_result"
+      ]
+    },
+    {
+      "value": "PROTOTYPE_API_READY_ACTUAL_01_FAILURE_EVIDENCE_REVIEW",
+      "expected": "PROTOTYPE_PROBE_RECEIPT_ADAPTER_MINIMAL_CONTRACT",
+      "keys": [
+        "project_state_updates",
+        "current_milestone"
+      ]
+    },
+    {
+      "value": [
+        "01",
+        "03"
+      ],
+      "expected": [
+        "01"
+      ],
+      "keys": [
+        "project_state_updates",
+        "active_roles"
+      ]
+    },
+    {
+      "value": [
+        "02",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09"
+      ],
+      "expected": [
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09"
+      ],
+      "keys": [
+        "project_state_updates",
+        "waiting_roles"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+# BACKEND-OCR-001 /03 remaining configuration preparation
+
+PM received coordinator instruction after its intake of the previous activation and successful exact create. Prior direct human separate-development-DB preparation and resolve/resume authority remain the basis; this is no new runtime authorization. PM verified live lane and owner03 idle/latest completed user-authorized create before assignment.
+
+READY: resume only remaining new configuration/examples/README inside backend/dev/isolated-db and own named reports/handoff, following PM-isolated-db-config-activation-20261014-01.md. Root C:/Dev/qa-visual-automation. Read live AGENTS and docs/prompts/03_backend.md plus shared state. Preserve existing files and other owners. Do not repeat directory creation or permission diagnostics.
+
+The original tests/backend/test_isolated_db_config.py creation was separately denied; its route remains blocked. Do not retry it or move that test to another path/runtime/agent. Minimal pure verification may inspect approved config artifacts without creating that denied test, only if independently permitted and not an execution-route workaround; report exact command/runtime/count/output. No replacement runtime or broad backend tests. Any unavailable required check is NOT_RUN with reason, never a PASS. Fixed approved purpose necessary1/max2; actual permission failure stops affected route without retry. Do not restart previously blocked runtime routes.
+
+Preserve existing5433/data; proposed loopback5434, qa_visual_proto_isolated, API8003 availability remains UNKNOWN. Use existing recorded PostgreSQL/version/driver conventions, separate nonexternal volume/project/storage, no usable password defaults/secrets, missing secret fail closed. No root/shared config edits, DB/Docker/host/native/installation/security/ACL/delete/migration/start/build/push/deploy. Example commands clearly NOT_EXECUTED; no cleanup commands touching existing data.
+
+Completion: configuration/examples and own handoff with exact path/bytes/SHA256 manifest, actual validation versus NOT_RUN, blockers, unchanged existing configuration evidence. Submit source-only scope for existing08 independent review after PM intake. Shared4 PM-only. No product/fullQ0 acceptance. If write blocked, stop affected route; report once. No deletion needed, preserve all history and created folder.
+
+Difficulty medium: bounded configuration isolation with fixed existing conventions; request gpt-6.1-sol/medium, actual unverified. Escalate to high if new data-boundary/contract uncertainty changes scope. PM requested Astra/medium actual unverified. Existing08 review is dependent, not started now; no duplicate assignments or completed-review reopenings.

@@ -1,0 +1,17 @@
+{
+  "scope": "Bounded static import metadata only; all dynamic/APIset/OS/qualification UNKNOWN",
+  "builder_sha256": "8d23576c8317204a674c542945a4c2480ba97ed73ea1af087894caaf11cb942d",
+  "test_sha256": "e238e4350a599d739aea6ff2296a3f50501ff6e533cf8483b586d87a0718f7bc",
+  "script_sha256": "4af81acc7aa98ac59af9dd5dd3f31912147ac6b0f671f295e1430b76d5f635d4",
+  "basis_sha256": "d4626c6adf1aca9da335148e08d0cc927fafa519e81a441d8810a6b48b0d0d2d",
+  "executable": "C:/Dev/qa-visual-automation/.venv/Scripts/python.exe",
+  "argv": [
+    "-B",
+    "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-native-imports-20261031-01\\materialize-delay-correction-input.py"
+  ],
+  "maximum_invocations": 1,
+  "vendor_native_or_import_execution": false,
+  "extract_download": false,
+  "authority": "PM native-imports direct delegation",
+  "correction": "Actual _wmi unbound delay bound-IAT is all zero at timestamp0; preserve materialize-failure-1, no unchanged retry"
+}

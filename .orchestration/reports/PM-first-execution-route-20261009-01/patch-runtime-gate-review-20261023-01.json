@@ -1,0 +1,38 @@
+{
+  "operations": [
+    {
+      "value": "OWNER_PACKET_INTAKEN_REVIEW_DISPATCHED",
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_health_preparation",
+        "runtime_gate_preparation_20261023",
+        "status"
+      ],
+      "expected": "DISPATCH_DELIVERED_PENDING_PACKET"
+    },
+    {
+      "value": {
+        "requested_model": "gpt-6.1-sol",
+        "review_delivered": true,
+        "actual_model": "unverified",
+        "review_thread": "01a06d9e-1f60-74e0-b8f2-c5af626c0f32",
+        "execution_authorized": false,
+        "requested_reasoning": "high",
+        "handoff_sha256": "48dfc7ccec24bcc537de6c298149cd29c97364f1bca454394206fd2447e3bbaa",
+        "report_sha256": "276b23883b5e1c3342cc3f62f80a30be6311298b2de930da7be4e81a88b7243f",
+        "difficulty": "high",
+        "whole_read_pair": true,
+        "pins_match": true
+      },
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_health_preparation",
+        "runtime_gate_preparation_20261023",
+        "intake"
+      ],
+      "expected": null
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "requested_model": "gpt-6.1-sol/high",
+  "turn": "01a19074-ec99-7ca3-8f82-acad2c9e2668",
+  "next": "CPython embedded member observation and fixed consumer connection plus pure tests",
+  "start_observed": true,
+  "adoption": "PACKAGE_MAPPING_SOURCE_AND_44PASS_ONLY",
+  "actual": "unverified",
+  "tests": "New changed-scope pure1/max2;firstPASSstop",
+  "shared_sync": "WINERROR5_NOT_RETRIED",
+  "review_sha256": "db46242e43d9504e481c0655c6293152aed6e83e095bba2f392a82446a3a9b65",
+  "phase3": "BLOCKED",
+  "install_extract_native_build": "NOT_AUTHORIZED",
+  "download": "Reuse exact existing bytes or one fixed python.org ZIP fetch; bounded11133606bytes/hash4acbed6dd1c744b0376e3b1cf57ce906f9dc9e95e68824584c8099a63025a3c3/no retries",
+  "owner": "03",
+  "status": "RUNNING"
+}

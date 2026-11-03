@@ -1,0 +1,7 @@
+{
+  "chunk_id": "2a9614",
+  "wall_time_seconds": 1.5034374000000001,
+  "exit_code": 0,
+  "original_token_count": 172,
+  "output": "START_UTC=2026-10-30T13:00:57.1717874Z\r\nCOMMAND=npm.cmd test -- tests/desktop-control-error.test.ts; QA_API_BASE_URL=empty; NODE_OPTIONS=inherited-private + approved trace-r1 require\r\n\n> qa-visual-automation-web@0.1.0 test\n> vitest run tests/desktop-control-error.test.ts\n\nSPAWN_DIAGNOSTIC {\"event\":\"spawn-attempt\",\"pid\":49612,\"call\":1,\"executableClass\":\"WINDOWS_SYSTEM32_CMD\",\"commandSignature\":\"NET_USE_TOKEN_PRESENT\",\"argc\":5}\n\n RUN  v5.0.1 C:/Dev/qa-visual-automation/frontend\n\n\n Test Files  1 passed (1)\n      Tests  144 passed (144)\n   Start at  22:00:57\n   Duration  562ms (setup 82%, transform 8%, tests 7%, import 2%, worker 1%)\n\nEND_UTC=2026-10-30T13:00:58.5457995Z\r\nEXIT=0\r\n"
+}

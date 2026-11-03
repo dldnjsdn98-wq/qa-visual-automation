@@ -1,0 +1,40 @@
+{
+  "status": "INTENT_BUDGET_CONSUMED",
+  "stage": "wheel-audit-1",
+  "task": "BACKEND-OCR-001",
+  "owner": "03",
+  "purpose": "Fixed current Fresh crypto fixture validation; no native/product qualification",
+  "attempt": 1,
+  "maximum_attempts": 1,
+  "activation_id": "PM-CRYPTO-INITIAL-20261031-01",
+  "mode": "Initial",
+  "manifest_sha256": "f9b894276da1e50eef6e0c6e0dd708344dfc1b1a61aafb7051373cdb9a5b856d",
+  "review_path": "C:\\Dev\\qa-visual-automation\\.orchestration\\handoffs\\REVIEW-03-fixed-crypto-execution-20261031-01.md",
+  "review_sha256": "1b2dfefda0b44414e91f410c970878a30e56f868d924de0e2f9064eb5f73483e",
+  "caller_correlation_tag": "PM03-CRYPTO-INITIAL-20261031-01",
+  "wrapper_pid": 23204,
+  "executable": "C:\\Dev\\qa-visual-automation\\.venv\\Scripts\\python.exe",
+  "arguments": [
+    "-B",
+    "-c",
+    "import hashlib, json, sys, zipfile\nif sys.flags.optimize != 0:\n    raise RuntimeError(\"Audit requires optimization disabled\")\nfrom email.parser import BytesParser\nfrom pathlib import Path, PurePosixPath\nfrom packaging.markers import default_environment\nfrom packaging.requirements import Requirement\nfrom packaging.specifiers import SpecifierSet\nfrom packaging.tags import sys_tags\nfrom packaging.utils import canonicalize_name, parse_wheel_filename\np = Path(sys.argv[1]).resolve()\ncandidate = json.loads((p / \"candidate-verification-lock.json\").read_text(encoding=\"utf-8-sig\"))\npins = {canonicalize_name(x[\"distribution\"]): x for x in candidate[\"packages\"]}\nassert len(pins) == 7\nwheels = p / \"wheelhouse\"\nassert {x.name for x in wheels.iterdir()} == {x[\"filename\"] for x in pins.values()}\nsupported = set(sys_tags())\nenv = default_environment()\nassert env[\"python_version\"] == \"3.12\" and env[\"implementation_name\"] == \"cpython\" and env[\"sys_platform\"] == \"win32\"\nrequirements, rows = {}, []\nfor name, pin in pins.items():\n    path = wheels / pin[\"filename\"]\n    assert path.is_file() and not path.is_symlink()\n    data = path.read_bytes()\n    assert len(data) == pin[\"length\"] and hashlib.sha256(data).hexdigest() == pin[\"sha256\"]\n    dist, version, _, tags = parse_wheel_filename(path.name)\n    assert canonicalize_name(dist) == name and str(version) == pin[\"version\"] and tags & supported\n    with zipfile.ZipFile(path) as z:\n        infos = z.infolist()\n        names = [i.filename for i in infos]\n        assert len(names) == len(set(names)) and sum(i.file_size for i in infos) <= 100 * 1024 * 1024\n        for i in infos:\n            q = PurePosixPath(i.filename)\n            assert not q.is_absolute() and \"..\" not in q.parts and \"\\\\\" not in i.filename and \":\" not in i.filename\n            assert (i.external_attr >> 16) & 0o170000 != 0o120000\n            assert not i.filename.lower().endswith((\".pth\", \".pyc\"))\n        metas = [i for i in infos if i.filename.endswith(\".dist-info/METADATA\")]\n        wh = [i for i in infos if i.filename.endswith(\".dist-info/WHEEL\")]\n        assert len(metas) == len(wh) == 1 and metas[0].file_size <= 1048576 and wh[0].file_size <= 1048576\n        assert metas[0].filename.rsplit(\"/\", 1)[0] == wh[0].filename.rsplit(\"/\", 1)[0]\n        m = BytesParser().parsebytes(z.read(metas[0]))\n        w = BytesParser().parsebytes(z.read(wh[0]))\n        assert canonicalize_name(m[\"Name\"]) == name and m[\"Version\"] == pin[\"version\"]\n        assert m.get(\"Requires-Python\") and SpecifierSet(m[\"Requires-Python\"]).contains(env[\"python_full_version\"])\n        assert set(w.get_all(\"Tag\", [])) == {str(t) for t in tags}\n        requirements[name] = [Requirement(r) for r in m.get_all(\"Requires-Dist\", [])]\n        rows.append({\"distribution\": name, \"version\": pin[\"version\"], \"filename\": path.name, \"sha256\": pin[\"sha256\"], \"length\": len(data), \"requires_python\": m[\"Requires-Python\"], \"requires_dist\": m.get_all(\"Requires-Dist\", []), \"metadata_sha256\": hashlib.sha256(z.read(metas[0])).hexdigest()})\nextras = {name: {\"\"} for name in pins}\nextras[\"securesystemslib\"].add(\"crypto\")\nchanged = True\nwhile changed:\n    changed = False\n    for name, deps in requirements.items():\n        for dep in deps:\n            if dep.marker and not any(dep.marker.evaluate(dict(env, extra=e)) for e in tuple(extras[name])):\n                continue\n            child = canonicalize_name(dep.name)\n            assert not dep.url and child in pins\n            assert dep.specifier.contains(pins[child][\"version\"])\n            old = len(extras[child])\n            extras[child].update(dep.extras)\n            changed |= len(extras[child]) != old\nout = p / \"wheel-metadata-audit.json\"\nwith out.open(\"x\", encoding=\"utf-8\") as f:\n    json.dump({\"status\": \"AUDIT_PASS_NOT_INSTALL_AUTHORITY\", \"environment\": env, \"packages\": rows, \"selected_extras\": {k: sorted(v) for k,v in extras.items()}}, f, indent=2)\nprint(\"WHEEL_AUDIT_PASS packages=7\")\n",
+    "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01"
+  ],
+  "cwd": "C:\\Dev\\qa-visual-automation",
+  "environment_overrides": {
+    "PYTHONNOUSERSITE": "1",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "PYTHONPYCACHEPREFIX": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01\\unused-pycache",
+    "PYTEST_DISABLE_PLUGIN_AUTOLOAD": "1",
+    "PYTEST_ADDOPTS": "",
+    "PYTEST_PLUGINS": "",
+    "PYTHONHOME": null,
+    "PYTHONOPTIMIZE": null,
+    "PYTHONINSPECT": null,
+    "PYTHONPATH": null,
+    "TMP": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01\\pip-tmp",
+    "TEMP": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01\\pip-tmp"
+  },
+  "started_at": "2026-10-31T04:35:24.3281669+00:00",
+  "tool_session": "Record actual exec tool session externally against caller_correlation_tag; this tag is not an actual tool session id"
+}

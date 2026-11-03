@@ -1,0 +1,10 @@
+{
+  "status": "FAILED_STOP",
+  "mode": "Initial",
+  "activation_id": "PM-CRYPTO-INITIAL-20261031-01",
+  "manifest_sha256": "f9b894276da1e50eef6e0c6e0dd708344dfc1b1a61aafb7051373cdb9a5b856d",
+  "target_snapshot_sha256": "4869b2a558a1c7f2990e679a20e86562d00144714c44046dc81498667eae0b3d",
+  "completed_at": "2026-10-31T04:35:53.0334277+00:00",
+  "error": "Stage failed; preserve evidence and stop: pytest-1 exit=1",
+  "action": "Preserve partial evidence; no retry/cleanup/budget reset. Unknown child requires original tool session terminal evidence."
+}

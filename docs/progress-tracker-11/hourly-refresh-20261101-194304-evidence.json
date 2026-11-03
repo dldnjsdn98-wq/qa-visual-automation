@@ -1,0 +1,67 @@
+{
+  "cutoffAt": "2026-11-01T10:44:01.079Z",
+  "reason": "60-minute scheduled data/text refresh",
+  "savedBoardUpdatedAt": "2026-11-01T19:24:31.8952870+09:00",
+  "before": [
+    {
+      "path": "docs/progress-tracker-11/tracker-input.json",
+      "bytes": 50080,
+      "sha256": "c06197533edefd5c1e52eeda63f6bbbaffcc4ef3b02cc063140829fcb3aff397",
+      "stored": "docs/progress-tracker-11/history/hourly-refresh-20261101-194304/tracker-input.json"
+    },
+    {
+      "path": "docs/progress-tracker-11/tracker-template.html",
+      "bytes": 77984,
+      "sha256": "c30b674a9346c4ce3f997f12c88d9eebec228767b8b71198b81c1617fba6ccdd",
+      "stored": "docs/progress-tracker-11/history/hourly-refresh-20261101-194304/tracker-template.html"
+    },
+    {
+      "path": "docs/progress-tracker-11/tracker-state.json",
+      "bytes": 50366,
+      "sha256": "3ac7187ca1cbc3a2213d73347c5cecaeda254c1c0d006084c1e81b8634fd9975",
+      "stored": "docs/progress-tracker-11/history/hourly-refresh-20261101-194304/tracker-state.json"
+    },
+    {
+      "path": "docs/progress-tracker-11/index.html",
+      "bytes": 119649,
+      "sha256": "45284a7ef00b00a2ad475d6824fc0e14260cd92e8894c8a2b858eeca2b9c44a4",
+      "stored": "docs/progress-tracker-11/history/hourly-refresh-20261101-194304/index.html"
+    }
+  ],
+  "sources": [
+    {
+      "path": ".orchestration/EXECUTION_BOARD.json",
+      "bytes": 147525,
+      "sha256": "dd5fb5e967469cb2523a486421f8fbd65ec6a39db1306ecb5c6de0af3a7f24b6",
+      "stored": "docs/progress-tracker-11/history/hourly-refresh-20261101-194304/EXECUTION_BOARD.json"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 43462,
+      "sha256": "5afc4b237e5b57b0736bf7559db8dab0397e97db38099935cf8cfd78f13bd749",
+      "stored": "docs/progress-tracker-11/history/hourly-refresh-20261101-194304/AGENTS.md"
+    }
+  ],
+  "baselinePublication": 23,
+  "scope": "Only sessions01/02/03/08/11 and SNAPSHOT;events and denominator scopes unchanged;06/10 unchanged",
+  "approval": "No new concrete verified approval request;existing information question delivered coordinator;pending0 retained",
+  "preserved": {
+    "phase3": "BLOCKED",
+    "E7": "UNKNOWN",
+    "actual02": "NOT_AUTHORIZED",
+    "historical_grants": "UNCHANGED"
+  },
+  "draft": [
+    {
+      "path": "docs/progress-tracker-11/tracker-input.json",
+      "bytes": 50693,
+      "sha256": "2389c6dc7b1949b99b7f6771f7503f2e2897a7a260cbcef02830064be34aaf4c"
+    },
+    {
+      "path": "docs/progress-tracker-11/tracker-template.html",
+      "bytes": 78024,
+      "sha256": "4f74520396a6fe947a5b5dad3c9b9aa3371e560b1cfcbd67aa1832b0d8ec1050"
+    }
+  ],
+  "validation": "validateInput and baseline publicationBinding PASS;tests/browser/publication NOT_RUN"
+}

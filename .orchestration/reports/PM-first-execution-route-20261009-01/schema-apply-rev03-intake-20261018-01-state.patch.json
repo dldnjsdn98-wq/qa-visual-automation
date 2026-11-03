@@ -1,0 +1,73 @@
+{
+  "operations": [
+    {
+      "expected": "CHANGES_REQUESTED_APL_01_CORRECTION_DISPATCHED",
+      "value": "SOURCE_PURE_REV03_SUBMITTED_INDEPENDENT_DELTA_REVIEW_DISPATCHED",
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "isolated_db_config",
+        "schema_apply",
+        "status"
+      ]
+    },
+    {
+      "expected": "CHANGES_REQUESTED_APL_01_PM_ADOPTED",
+      "value": "08_REV03_DELTA_SEND_SUCCEEDED_PENDING",
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "isolated_db_config",
+        "schema_apply",
+        "review"
+      ]
+    },
+    {
+      "expected": "PENDING",
+      "value": "OWNER_SUBMITTED_PM_INTAKE_COMPLETE_PENDING_INDEPENDENT_REVIEW",
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "isolated_db_config",
+        "schema_apply",
+        "apl01_correction",
+        "completion"
+      ]
+    },
+    {
+      "expected": null,
+      "value": {
+        "owner_focused_pure": {
+          "runs": 1,
+          "evidence_sha256": "f963e3679eb10ed555b16c92ee82701cfeeaf8b6548528025074bc788b9bb8fe",
+          "verification": "OWNER_REPORTED_SAVED_PAIR_READ",
+          "passed": 56,
+          "failed": 0,
+          "scope": "SOURCE_LEXICAL_ONLY"
+        },
+        "review_completion": "PENDING",
+        "handoff_sha256": "503c6cbb0316579336e78d195ad3046186b6365e0d9ecd8927b4314159fd1686",
+        "review_requested_model": "gpt-6.1-sol/high",
+        "PM_six_pins_match": true,
+        "manifest_sha256": "4563d612b6c8145009a2121bae1b298ea5a0bfe50b3e9b460cca38e5dd9fd00b",
+        "review_delivery": "SEND_SUCCEEDED",
+        "PM_whole_read_pair": true,
+        "revision": "03",
+        "runtime_DDL": "NOT_RUN",
+        "entry_sha256": "a5984c018f9067bed415f9cbfd7968b645367f65f5986b0cd5fd0e2a314c8e40",
+        "PM_test_runs": 0,
+        "review_actual_model": "unverified",
+        "next": "08 independent delta verdict then PM exact activation if eligible",
+        "report_sha256": "247428d6e34b3f145198761a883069e10c4a27a79944794772c8423a4afd985f",
+        "prior_submission": "submission retains historical revision02"
+      },
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "isolated_db_config",
+        "schema_apply",
+        "submission_rev03"
+      ]
+    }
+  ]
+}

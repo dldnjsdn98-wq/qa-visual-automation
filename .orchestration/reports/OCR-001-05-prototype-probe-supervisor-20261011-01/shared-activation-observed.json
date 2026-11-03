@@ -1,0 +1,202 @@
+[
+  {
+    "path": ".orchestration/PROJECT_STATE.yaml",
+    "probe_supervisor": {
+      "status": "IN_PROGRESS",
+      "authority": {
+        "path": ".orchestration/reports/PM-first-execution-route-20261009-01/prototype-supervisor-authority-await-automation-20261011-receipt.json",
+        "bytes": 811,
+        "sha256": "a1cf85d77681b7b29e39d28c353f03fedde70b4760d581804e903b0211f1080a"
+      },
+      "human_message": "01a12b39-5425-7601-8275-9c6e188ecbe2",
+      "scope": "New designated probe child supervisor source+fake only",
+      "proposal": ".orchestration/handoffs/PM-next-owned-probe-source-choice-20261010-01.md",
+      "intended_task": "OCR-001",
+      "intended_owner": "05",
+      "difficulty": "high",
+      "reason": "Owned child lifecycle, cancellation vs observed termination, uncertainty",
+      "requested_model": "gpt-6.1-sol",
+      "requested_reasoning": "high",
+      "actual_model": "unverified",
+      "delivery": "SEND_SUCCEEDED",
+      "execution": "ACTIVE_TURN_OBSERVED",
+      "proposed_claims": [
+        "worker/ocr/preparation_probe_supervisor.py",
+        "tests/ocr/test_preparation_probe_supervisor.py",
+        "tests/ocr/preparation_probe_supervisor_fixtures.py"
+      ],
+      "claims_status": "ACTIVATED_AFTER_ABSENCE_RECHECK_3f8180",
+      "live_authorized": false,
+      "activation": {
+        "revision": "prototype-probe-supervisor-20261011-01",
+        "handoff": ".orchestration/handoffs/PM-probe-supervisor-activation-20261011-01.md",
+        "PM_receipt": {
+          "path": ".orchestration/reports/PM-first-execution-route-20261009-01/prototype-supervisor-resume-start-20261011-receipt.json",
+          "bytes": 658,
+          "sha256": "a3fe79c560ee5a2a247e6f89081d771e36a5096cceaead6971354778a0c91e8b"
+        },
+        "task": "OCR-001",
+        "owner": "05",
+        "turn": "01a12b3d-931c-7d01-b3c0-08630bfe225c",
+        "dependency": "Direct human supervisor source choice and hold release; accepted binding source",
+        "completion": "Pinned concrete supervisor source/fake RFR then08 independent review",
+        "verification": "New selected project.venv fake purpose needed1max2; actualOS/process0",
+        "difficulty": "high",
+        "requested_model": "gpt-6.1-sol",
+        "requested_reasoning": "high",
+        "actual_model": "unverified",
+        "independent_review": "WAITING_OWNER_SUBMISSION"
+      }
+    }
+  },
+  {
+    "path": ".orchestration/TASKS.yaml",
+    "probe_supervisor": {
+      "status": "IN_PROGRESS",
+      "authority": {
+        "path": ".orchestration/reports/PM-first-execution-route-20261009-01/prototype-supervisor-authority-await-automation-20261011-receipt.json",
+        "bytes": 811,
+        "sha256": "a1cf85d77681b7b29e39d28c353f03fedde70b4760d581804e903b0211f1080a"
+      },
+      "human_message": "01a12b39-5425-7601-8275-9c6e188ecbe2",
+      "scope": "New designated probe child supervisor source+fake only",
+      "proposal": ".orchestration/handoffs/PM-next-owned-probe-source-choice-20261010-01.md",
+      "intended_task": "OCR-001",
+      "intended_owner": "05",
+      "difficulty": "high",
+      "reason": "Owned child lifecycle, cancellation vs observed termination, uncertainty",
+      "requested_model": "gpt-6.1-sol",
+      "requested_reasoning": "high",
+      "actual_model": "unverified",
+      "delivery": "SEND_SUCCEEDED",
+      "execution": "ACTIVE_TURN_OBSERVED",
+      "proposed_claims": [
+        "worker/ocr/preparation_probe_supervisor.py",
+        "tests/ocr/test_preparation_probe_supervisor.py",
+        "tests/ocr/preparation_probe_supervisor_fixtures.py"
+      ],
+      "claims_status": "ACTIVATED_AFTER_ABSENCE_RECHECK_3f8180",
+      "live_authorized": false,
+      "activation": {
+        "revision": "prototype-probe-supervisor-20261011-01",
+        "handoff": ".orchestration/handoffs/PM-probe-supervisor-activation-20261011-01.md",
+        "PM_receipt": {
+          "path": ".orchestration/reports/PM-first-execution-route-20261009-01/prototype-supervisor-resume-start-20261011-receipt.json",
+          "bytes": 658,
+          "sha256": "a3fe79c560ee5a2a247e6f89081d771e36a5096cceaead6971354778a0c91e8b"
+        },
+        "task": "OCR-001",
+        "owner": "05",
+        "turn": "01a12b3d-931c-7d01-b3c0-08630bfe225c",
+        "dependency": "Direct human supervisor source choice and hold release; accepted binding source",
+        "completion": "Pinned concrete supervisor source/fake RFR then08 independent review",
+        "verification": "New selected project.venv fake purpose needed1max2; actualOS/process0",
+        "difficulty": "high",
+        "requested_model": "gpt-6.1-sol",
+        "requested_reasoning": "high",
+        "actual_model": "unverified",
+        "independent_review": "WAITING_OWNER_SUBMISSION"
+      }
+    }
+  },
+  {
+    "path": ".orchestration/ACCEPTANCE.yaml",
+    "probe_supervisor": {
+      "status": "IN_PROGRESS",
+      "authority": {
+        "path": ".orchestration/reports/PM-first-execution-route-20261009-01/prototype-supervisor-authority-await-automation-20261011-receipt.json",
+        "bytes": 811,
+        "sha256": "a1cf85d77681b7b29e39d28c353f03fedde70b4760d581804e903b0211f1080a"
+      },
+      "human_message": "01a12b39-5425-7601-8275-9c6e188ecbe2",
+      "scope": "New designated probe child supervisor source+fake only",
+      "proposal": ".orchestration/handoffs/PM-next-owned-probe-source-choice-20261010-01.md",
+      "intended_task": "OCR-001",
+      "intended_owner": "05",
+      "difficulty": "high",
+      "reason": "Owned child lifecycle, cancellation vs observed termination, uncertainty",
+      "requested_model": "gpt-6.1-sol",
+      "requested_reasoning": "high",
+      "actual_model": "unverified",
+      "delivery": "SEND_SUCCEEDED",
+      "execution": "ACTIVE_TURN_OBSERVED",
+      "proposed_claims": [
+        "worker/ocr/preparation_probe_supervisor.py",
+        "tests/ocr/test_preparation_probe_supervisor.py",
+        "tests/ocr/preparation_probe_supervisor_fixtures.py"
+      ],
+      "claims_status": "ACTIVATED_AFTER_ABSENCE_RECHECK_3f8180",
+      "live_authorized": false,
+      "activation": {
+        "revision": "prototype-probe-supervisor-20261011-01",
+        "handoff": ".orchestration/handoffs/PM-probe-supervisor-activation-20261011-01.md",
+        "PM_receipt": {
+          "path": ".orchestration/reports/PM-first-execution-route-20261009-01/prototype-supervisor-resume-start-20261011-receipt.json",
+          "bytes": 658,
+          "sha256": "a3fe79c560ee5a2a247e6f89081d771e36a5096cceaead6971354778a0c91e8b"
+        },
+        "task": "OCR-001",
+        "owner": "05",
+        "turn": "01a12b3d-931c-7d01-b3c0-08630bfe225c",
+        "dependency": "Direct human supervisor source choice and hold release; accepted binding source",
+        "completion": "Pinned concrete supervisor source/fake RFR then08 independent review",
+        "verification": "New selected project.venv fake purpose needed1max2; actualOS/process0",
+        "difficulty": "high",
+        "requested_model": "gpt-6.1-sol",
+        "requested_reasoning": "high",
+        "actual_model": "unverified",
+        "independent_review": "WAITING_OWNER_SUBMISSION"
+      }
+    }
+  },
+  {
+    "path": ".orchestration/DECISIONS.md",
+    "probe_supervisor": {
+      "status": "IN_PROGRESS",
+      "authority": {
+        "path": ".orchestration/reports/PM-first-execution-route-20261009-01/prototype-supervisor-authority-await-automation-20261011-receipt.json",
+        "bytes": 811,
+        "sha256": "a1cf85d77681b7b29e39d28c353f03fedde70b4760d581804e903b0211f1080a"
+      },
+      "human_message": "01a12b39-5425-7601-8275-9c6e188ecbe2",
+      "scope": "New designated probe child supervisor source+fake only",
+      "proposal": ".orchestration/handoffs/PM-next-owned-probe-source-choice-20261010-01.md",
+      "intended_task": "OCR-001",
+      "intended_owner": "05",
+      "difficulty": "high",
+      "reason": "Owned child lifecycle, cancellation vs observed termination, uncertainty",
+      "requested_model": "gpt-6.1-sol",
+      "requested_reasoning": "high",
+      "actual_model": "unverified",
+      "delivery": "SEND_SUCCEEDED",
+      "execution": "ACTIVE_TURN_OBSERVED",
+      "proposed_claims": [
+        "worker/ocr/preparation_probe_supervisor.py",
+        "tests/ocr/test_preparation_probe_supervisor.py",
+        "tests/ocr/preparation_probe_supervisor_fixtures.py"
+      ],
+      "claims_status": "ACTIVATED_AFTER_ABSENCE_RECHECK_3f8180",
+      "live_authorized": false,
+      "activation": {
+        "revision": "prototype-probe-supervisor-20261011-01",
+        "handoff": ".orchestration/handoffs/PM-probe-supervisor-activation-20261011-01.md",
+        "PM_receipt": {
+          "path": ".orchestration/reports/PM-first-execution-route-20261009-01/prototype-supervisor-resume-start-20261011-receipt.json",
+          "bytes": 658,
+          "sha256": "a3fe79c560ee5a2a247e6f89081d771e36a5096cceaead6971354778a0c91e8b"
+        },
+        "task": "OCR-001",
+        "owner": "05",
+        "turn": "01a12b3d-931c-7d01-b3c0-08630bfe225c",
+        "dependency": "Direct human supervisor source choice and hold release; accepted binding source",
+        "completion": "Pinned concrete supervisor source/fake RFR then08 independent review",
+        "verification": "New selected project.venv fake purpose needed1max2; actualOS/process0",
+        "difficulty": "high",
+        "requested_model": "gpt-6.1-sol",
+        "requested_reasoning": "high",
+        "actual_model": "unverified",
+        "independent_review": "WAITING_OWNER_SUBMISSION"
+      }
+    }
+  }
+]

@@ -1,0 +1,56 @@
+$ErrorActionPreference = 'Stop'
+function Write-ObservedValue($taskName, $taskValue) {
+    if ($null -eq $taskValue) {
+        Write-Output ($taskName + '=MISSING_VALUE')
+        throw 'INCOMPLETE_VALUE'
+    }
+    $taskText = [string]$taskValue
+    if ($taskText.Length -eq 0) {
+        Write-Output ($taskName + '=MISSING_VALUE')
+        throw 'INCOMPLETE_VALUE'
+    }
+    if ($taskText.Length -gt 256) {
+        Write-Output ($taskName + '=TRUNCATED_VALUE')
+        throw 'INCOMPLETE_VALUE'
+    }
+    $taskEncoded = ConvertTo-Json -InputObject $taskText -Compress
+    Write-Output ($taskName + '=' + $taskEncoded)
+}
+try {
+    Write-ObservedValue 'observed_process_computer_label' $env:COMPUTERNAME
+    Write-ObservedValue 'observed_process_architecture_label' $env:PROCESSOR_ARCHITECTURE
+    $taskOs = Get-ItemProperty -LiteralPath 'HKLM:\SOFTWARE\Microsoft\Windows NT\CurrentVersion' -Name ProductName,EditionID,CurrentBuildNumber,UBR -ErrorAction Stop
+    foreach ($taskName in @('ProductName','EditionID','CurrentBuildNumber','UBR')) {
+        Write-ObservedValue ('observed_os_' + $taskName) $taskOs.$taskName
+    }
+    $taskVmKey = 'HKLM:\SYSTEM\CurrentControlSet\Services\vmms'
+    if (Test-Path -LiteralPath $taskVmKey -ErrorAction Stop) {
+        Write-ObservedValue 'vmms_registry_key' 'OBSERVED_PRESENT'
+        $taskService = Get-ItemProperty -LiteralPath $taskVmKey -Name Start -ErrorAction Stop
+        Write-ObservedValue 'observed_vmms_start_configuration' $taskService.Start
+    } else {
+        Write-ObservedValue 'vmms_registry_key' 'NOT_OBSERVED_NOT_CAPABILITY_ABSENCE'
+        throw 'INCOMPLETE_VMMS_KEY'
+    }
+    Write-Output 'result=INFORMATION_ONLY_NOT_Q0_PASS'
+} catch {
+    $taskErrorId = [string]$_.FullyQualifiedErrorId
+    $taskErrorMessage = [string]$_.Exception.Message
+    $taskErrorFieldsComplete = 'true'
+    if ($taskErrorId.Length -eq 0 -or $taskErrorMessage.Length -eq 0) {
+        $taskErrorFieldsComplete = 'false'
+    }
+    if ($taskErrorId.Length -gt 256) {
+        $taskErrorId = $taskErrorId.Substring(0,256)
+        $taskErrorFieldsComplete = 'false'
+    }
+    if ($taskErrorMessage.Length -gt 256) {
+        $taskErrorMessage = $taskErrorMessage.Substring(0,256)
+        $taskErrorFieldsComplete = 'false'
+    }
+    Write-Output ('primary_error_id=' + (ConvertTo-Json -InputObject $taskErrorId -Compress))
+    Write-Output ('primary_error_message=' + (ConvertTo-Json -InputObject $taskErrorMessage -Compress))
+    Write-Output ('selected_error_fields_complete=' + $taskErrorFieldsComplete)
+    Write-Output 'result=NOT_ESTABLISHED'
+    exit 1
+}

@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "task": "BACKEND-OCR-001",
+  "requested_model": "gpt-6.1-sol/high",
+  "actual_model": "unverified",
+  "status": "FAILED_STOP_DURING_INTEGRATED_PREFLIGHT",
+  "attempt": 2,
+  "cycle_attempts_used": 2,
+  "cycle_limit": 2,
+  "grant": "CONSUMED_FINAL_EXTRA_ONCE_NO_ATTEMPT3_NO_RETRY_NO_NAME_RESET",
+  "plan_sha256": "043c0dc5ebbb1cdf0101ef7966994db7f90997690fb7e96436892cde5bf38b3d",
+  "output_path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-native-build-supply-20261031-01\\compile-link-14-51-execution-2",
+  "source_edits": 0,
+  "actual_caller": {
+    "pending_tool_promise": false,
+    "launch_chunk": "059ed2",
+    "process_session_id": 32295,
+    "completion_chunk": "0fb499",
+    "wrapper_start_utc_from_saved_intent": "2026-10-31T16:06:22.6939009Z",
+    "wrapper_pid_from_saved_intent": 27636,
+    "exit_code": 1,
+    "tool_observed_lines": [
+      "STOP: FILE_SIZE_BOUND",
+      "FILE_SIZE_BOUND_CONTEXT {\"code\":\"FILE_SIZE_BOUND\",\"path\":\"C:\\\\Program Files (x86)\\\\Windows Kits\\\\10\\\\Lib\\\\10.0.26100.0\\\\ucrt\\\\x64\\\\libucrt.lib\",\"path_recorded_exactly\":true,\"path_chars\":76,\"path_chars_max\":4096,\"path_omission\":null,\"measured_length\":43370172,\"minimum_exclusive\":0,\"maximum_inclusive\":33554432,\"cause\":\"oversize\",\"measurement\":\"SAME_OPEN_READ_ONLY_FILE_HANDLE_LENGTH\",\"extra_path_queries\":0,\"file_content_dumped\":false}"
+    ],
+    "session_completed": true,
+    "tool_capture": "Outer combined tool text,not separately saved compiler child raw streams;no compiler child started"
+  },
+  "saved_stop": {
+    "status": "FAILED_STOP",
+    "reason": "FILE_SIZE_BOUND",
+    "file_size_bound": {
+      "code": "FILE_SIZE_BOUND",
+      "path": "C:\\Program Files (x86)\\Windows Kits\\10\\Lib\\10.0.26100.0\\ucrt\\x64\\libucrt.lib",
+      "path_recorded_exactly": true,
+      "path_chars": 76,
+      "path_chars_max": 4096,
+      "path_omission": null,
+      "measured_length": 43370172,
+      "minimum_exclusive": 0,
+      "maximum_inclusive": 33554432,
+      "cause": "oversize",
+      "measurement": "SAME_OPEN_READ_ONLY_FILE_HANDLE_LENGTH",
+      "extra_path_queries": 0,
+      "file_content_dumped": false
+    },
+    "no_retry": true,
+    "no_overlap": true,
+    "termination_requests": 0,
+    "preserve_outputs": true,
+    "observation": "NO_PENDING_OWNED_LIFETIME"
+  },
+  "diagnostic_observation": {
+    "measured_length": 43370172,
+    "path": "C:\\Program Files (x86)\\Windows Kits\\10\\Lib\\10.0.26100.0\\ucrt\\x64\\libucrt.lib",
+    "cause": "oversize",
+    "attempt1_attribution": "NOT_ESTABLISHED_NO_RETROACTIVE_CAUSE_ASSIGNMENT",
+    "scope": "ATTEMPT2_ONLY_MEASURED_CONTEXT_NOT_COMPILER_QUALIFICATION",
+    "source": "Same originally opened read-only file handle;new path query0",
+    "maximum_inclusive": 33554432,
+    "byte_hash": "NOT_COMPUTED_BECAUSE_SIZE_GATE_REJECTED"
+  },
+  "artifacts": [
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-native-build-supply-20261031-01\\compile-link-14-51-execution-2\\intent.json",
+      "length": 292,
+      "sha256": "3e8d9995e08a2287a125c79706c12e8aafd7325c18c43ea1d296b349889fc9f2"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-native-build-supply-20261031-01\\compile-link-14-51-execution-2\\stop.json",
+      "length": 745,
+      "sha256": "cf3560842a6eccc62de2f5006fdd16e74b7f69c3db320b25a26ad53a64112933"
+    }
+  ],
+  "post_pins": {
+    "approved_count": 3,
+    "actual_caller_exit": 0,
+    "tool_chunk": "f111a8",
+    "plan_input_count": 19,
+    "attempt1_frozen_evidence": "Included7original/result/intent/stop pins all unchanged",
+    "approved_mismatches": 0,
+    "input_mismatches": 0
+  },
+  "boundary": {
+    "compile": "NOT_RUN;no compile-intent/process/capture;reviewed source savesintent BEFORE Start",
+    "cap_changes": 0,
+    "owned_lifetime": "NO_PENDING_OWNED_LIFETIME per savedstop;outer actualcaller completedexit1",
+    "preflight_manifest": "NOT_PRODUCED",
+    "static_pe": "NOT_RUN_NO_IMAGE",
+    "staging": "NOT_RUN",
+    "produced_exe_pythonDll_addon_execution": 0,
+    "host_queries_outside_approved_preflight": 0,
+    "termination_cancel_retry": 0,
+    "link": "NOT_RUN",
+    "run_contents": "Only intent.json and stop.json"
+  },
+  "qualification": "NO_COMPILE_LINK_PASS;FULL_B_HOST_RUNTIME_ABI_PRODUCT_ACCEPTANCE_NOT_ESTABLISHED",
+  "next_owner": "PM independentfailedresult review and any subsequent genuine source/policy decision;cycle exhausted,no automatic further execution",
+  "created_utc": "2026-10-31T16:08:37.0265228+00:00"
+}

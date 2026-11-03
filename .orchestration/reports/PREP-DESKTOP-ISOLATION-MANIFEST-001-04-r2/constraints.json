@@ -1,0 +1,164 @@
+{
+  "status": "NOT_MATERIALIZED",
+  "executionGo": false,
+  "proofOnlyIdentity": {
+    "controls": [
+      {
+        "path": "frontend/node_modules/.pnpm/lock.yaml",
+        "node": null,
+        "size": 58323,
+        "sha256": "3ead58a377d1728351dc23bde6bcc6c64c666de020cf213c69c2ec08b2701d18",
+        "dev": "1923695939",
+        "ino": "1125899907618435",
+        "nlink": "1",
+        "mtimeNs": "1790300644673221500",
+        "ctimeNs": "1790300644674726100",
+        "birthtimeNs": "1790300644673221500",
+        "mode": "33206"
+      },
+      {
+        "path": "frontend/node_modules/.modules.yaml",
+        "node": null,
+        "size": 10749,
+        "sha256": "41f81f64cf5dc35d28f28f9f126a0afce116bb357e4a5756192107c3f3ee6653",
+        "dev": "1923695939",
+        "ino": "1125899907618433",
+        "nlink": "1",
+        "mtimeNs": "1790300644672222600",
+        "ctimeNs": "1790300644672222600",
+        "birthtimeNs": "1790300644668712200",
+        "mode": "33206"
+      }
+    ],
+    "attribution": "Historical graph.controls; NOT newly read live lock/metadata; not release policy"
+  },
+  "excludedWrappers": [
+    {
+      "source": "frontend/node_modules/.bin/next",
+      "size": 2292,
+      "sha256": "15a90375776785ddc7259a618ed1614df7dd4de3dff577f4fd67e5b7c17d1baa",
+      "disposition": "EXCLUDED_FROM_COPY_AND_EXECUTION",
+      "reason": "Absolute source NODE_PATH / inherited source tooling"
+    },
+    {
+      "source": "frontend/node_modules/.bin/next.cmd",
+      "size": 972,
+      "sha256": "36d0781e9f13510ff4d4387390da0ce26e8949d6fadb2204a549fa313c6f7933",
+      "disposition": "EXCLUDED_FROM_COPY_AND_EXECUTION",
+      "reason": "Absolute source NODE_PATH / inherited source tooling"
+    },
+    {
+      "source": "frontend/node_modules/.bin/next.ps1",
+      "size": 1783,
+      "sha256": "2e3213b39c74a41cffa86337f88210f06a34e83939fed5a4556e27fa9285afbc",
+      "disposition": "EXCLUDED_FROM_COPY_AND_EXECUTION",
+      "reason": "Absolute source NODE_PATH / inherited source tooling"
+    },
+    {
+      "source": "frontend/node_modules/.bin/tsc",
+      "size": 2128,
+      "sha256": "7b88121ac805bbba12b92519c0164162792e015874e24d46f3acd09cd8075d90",
+      "disposition": "EXCLUDED_FROM_COPY_AND_EXECUTION",
+      "reason": "Absolute source NODE_PATH / inherited source tooling"
+    },
+    {
+      "source": "frontend/node_modules/.bin/tsc.cmd",
+      "size": 808,
+      "sha256": "c11c101fc366ed88b127db1516c877323308a71c8b62116cc69c33a995bcaae4",
+      "disposition": "EXCLUDED_FROM_COPY_AND_EXECUTION",
+      "reason": "Absolute source NODE_PATH / inherited source tooling"
+    },
+    {
+      "source": "frontend/node_modules/.bin/tsc.ps1",
+      "size": 1619,
+      "sha256": "15e786ded435a112e923510e37b3d88ccdf1e326ec9f70e1c86a7e3d62fbfb7c",
+      "disposition": "EXCLUDED_FROM_COPY_AND_EXECUTION",
+      "reason": "Absolute source NODE_PATH / inherited source tooling"
+    },
+    {
+      "source": "frontend/node_modules/.bin/tsserver",
+      "size": 2158,
+      "sha256": "2a49ee3f35070377d63ac5c294cff8344a04f0ccd2256586b28757b64f12512a",
+      "disposition": "EXCLUDED_FROM_COPY_AND_EXECUTION",
+      "reason": "Absolute source NODE_PATH / inherited source tooling"
+    },
+    {
+      "source": "frontend/node_modules/.bin/tsserver.cmd",
+      "size": 818,
+      "sha256": "7ddf784eb309c7f5e384753af8c5177790862c36d3ab1e589499b3e464326deb",
+      "disposition": "EXCLUDED_FROM_COPY_AND_EXECUTION",
+      "reason": "Absolute source NODE_PATH / inherited source tooling"
+    },
+    {
+      "source": "frontend/node_modules/.bin/tsserver.ps1",
+      "size": 1639,
+      "sha256": "3911a6427331b50be9c12e1586a21448126d3f0b881868bfa2edc1e3741d63a4",
+      "disposition": "EXCLUDED_FROM_COPY_AND_EXECUTION",
+      "reason": "Absolute source NODE_PATH / inherited source tooling"
+    }
+  ],
+  "exclusions": [
+    ".env*",
+    "original .bin",
+    "global storeDir",
+    ".ignored",
+    "private-hoist .pnpm/node_modules not in accounted namespace",
+    ".vite*",
+    "source generated types/build caches",
+    "profiles/userdata",
+    "outside-root computed lookups"
+  ],
+  "futureEntrypoints": {
+    "canonicalCopiedCliSuffixes": [
+      "node_modules/.pnpm/n010/node_modules/typescript/bin/tsc",
+      "node_modules/.pnpm/n007/node_modules/next/dist/bin/next"
+    ],
+    "status": "PROPOSED_NOT_RUN",
+    "hostNode": {
+      "path": "C:/Program Files/nodejs/node.exe",
+      "sha256": "3602f2bb1a10f2cbab4c36886218a33c1ab3db87290e73b033c46c77147d0237",
+      "attribution": "Hash read in this turn; host used solely for own static JSON/syntax tools; not a copied dependency"
+    },
+    "requiredEnvironment": "No NODE_PATH/NODE_OPTIONS loader/preload/global injections; immutable payload/alias ancestry; reviewed task-only caches/temp; real child confinement/no-egress and limited host/OS exceptions required",
+    "resolverFlags": "No preserve-symlinks/preserve-symlinks-main or unreviewed resolver changes"
+  },
+  "authority": {
+    "path": "C:/Dev/qa-visual-automation/.orchestration/handoffs/PM-desktop-isolation-preparation-disposition-20261001-01.md",
+    "sha256": "bb3794d1f69750c5963e5ec90a9cc229e66dcb3c6c9427f6906d5a299c1e5d74"
+  },
+  "generatedBranches": "Prospective .next/out/.proof-cache/.proof-temp/.proof-journal/.proof-log declarations grant no writes; exact generated whitelist/quota enforcement pending",
+  "materializationFailurePolicy": "INCOMPLETE; retain journal/root, stop admission, positively close handles/children; no overwrite/resume/cleanup/version/install/permission fallback",
+  "staticFailurePolicy": "Nonzero exit and retained OWN command log; no READY on any failed validation/publication; create-new artifacts only, no automatic retry/cleanup",
+  "capabilityOwnerOutcome": {
+    "pins": [
+      {
+        "path": "C:/Dev/qa-visual-automation/.orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03.md",
+        "sha256": "02101fce1ac2ac92e32048c27e800c375d8fef8dc65a71fb58384d88d6e469dd"
+      },
+      {
+        "path": "C:/Dev/qa-visual-automation/.orchestration/handoffs/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03.md",
+        "sha256": "6cde04a5070e2f76dbc9166e1b04277cb5352b49bd150ff27c89f818ae30b31a"
+      }
+    ],
+    "verdict": "NO_ADMISSIBLE_ROUTE_FOR_CURRENT_COMPLETE_CLONE_ALIAS_ROUTE",
+    "reason": "172 individual guards exceed32; root guard is nonrecursive; no qualified child read/write confinement",
+    "attribution": "Backend03 submitted owner outcome and PM message; docs pinned here; independent review PENDING; not universal Windows impossibility or04 independent capability test"
+  },
+  "limitations": [
+    "Ordinary saved/UI pathname reads are not Windows stable-handle/reparse/ACL proof",
+    "UI snapshot producer initial advisory pre-stat read cap, not a race-proof hard limit; executed source preserved",
+    "Algebraic shared targets are not runtime cache identities",
+    "03 code/evidence directory not read or modified; report/handoff pinned only",
+    "60s monotonic checks are cooperative checkpoints, not preemptive synchronous-I/O timeout; serialized byte cap is not peak-memory proof"
+  ],
+  "gates": {
+    "conditionAdoption": "UNADOPTED",
+    "preparationReview": "PENDING",
+    "nativeProbes": "NOT_ACTIVATED",
+    "materialization": "NOT_RUN",
+    "compilerExport": "NOT_RUN",
+    "all12AC": "NOT_RUN",
+    "phase3": "IN_PROGRESS",
+    "exportProof": "BLOCKED"
+  }
+}

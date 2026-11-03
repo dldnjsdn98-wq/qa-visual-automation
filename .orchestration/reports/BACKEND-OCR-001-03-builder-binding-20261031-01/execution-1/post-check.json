@@ -1,0 +1,8 @@
+{
+  "status": "INPUT_AND_TARGET_PINS_UNCHANGED",
+  "plan_sha256": "8cc00ea274ea38936eae17e6d2585f5124eaf96d3383ce26b775736cca69a5e4",
+  "completed_utc": "2026-10-31T05:06:29.0667452+00:00",
+  "build": "NOT_RUN",
+  "native": "NOT_RUN",
+  "environment": "Child-only overrides; parent process unchanged"
+}

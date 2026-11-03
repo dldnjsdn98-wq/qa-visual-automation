@@ -1,0 +1,39 @@
+{
+  "operations": [
+    {
+      "expected": "DELIVERED_PENDING_VERDICT",
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_health_preparation",
+        "corrected_wrapper_exact_one",
+        "review_dispatch",
+        "status"
+      ],
+      "value": "RESUME_DELIVERED_AFTER_CONTEXT_DRIFT_PENDING_VERDICT"
+    },
+    {
+      "expected": null,
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_health_preparation",
+        "corrected_wrapper_exact_one",
+        "review_resume"
+      ],
+      "value": {
+        "requested_model": "gpt-6.1-sol",
+        "actual_permission_block": "NOT_ESTABLISHED_AS_CAUSE",
+        "actual_model": "unverified",
+        "requested_reasoning": "medium",
+        "prior_turn": "01a16412-79b2-7b52-82b4-359e43953906",
+        "delivered": true,
+        "docker_state": "USER_REPORTED_ON_NOT_PROBED",
+        "reuse_collected_evidence": true,
+        "utc": "2026-10-22T14:51:06.5275095+00:00",
+        "reason": "Prior review ended with unrelated historical message-denial audit; exact result review incomplete, pair absent",
+        "new_execution_authorized": false
+      }
+    }
+  ]
+}

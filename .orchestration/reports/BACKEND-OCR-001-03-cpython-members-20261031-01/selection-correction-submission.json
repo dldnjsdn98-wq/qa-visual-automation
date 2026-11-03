@@ -1,0 +1,271 @@
+{
+  "schema_version": 1,
+  "task": "BACKEND-OCR-001",
+  "scope": "P2 selected CPython artifact31-row bijection correction only",
+  "requested_model": "gpt-6.1-sol/high",
+  "actual_model": "unverified",
+  "created_at": "2026-10-31T15:07:47.7390466+09:00",
+  "artifacts": [
+    {
+      "path": ".orchestration/handoffs/REVIEW-03-cpython-members-20261031-01.md",
+      "length": 9285,
+      "sha256": "bcc014926e32b689ef6ac5cb39c2787d9ed7b8c857d0f33770f467b4666d733d"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-cpython-members-20261031-01/build_bootstrap-before-selection-correction.py",
+      "length": 48097,
+      "sha256": "909312e5f4bf6bb6888f7730367cb5424b95c49fa5f5467b5713bc2a2b1367dd"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-cpython-members-20261031-01/build_bootstrap-before.py",
+      "length": 41747,
+      "sha256": "49687dc08dbc2e863571838931f8dcf3891b493b6e167ca1e6d7841b42ba8174"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-cpython-members-20261031-01/candidate-verification-lock-selection-correction.json",
+      "length": 148408,
+      "sha256": "d4626c6adf1aca9da335148e08d0cc927fafa519e81a441d8810a6b48b0d0d2d"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-cpython-members-20261031-01/candidate-verification-lock.json",
+      "length": 148387,
+      "sha256": "2fed34ebdbe8457976b7b6ef89e6f6af32c1838825eb26b37e114c7c056c9b6e"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-cpython-members-20261031-01/download-archive-once.ps1",
+      "length": 4416,
+      "sha256": "def9c5cda0c622f2b35f5cd0b4ff3866cf1001bf0439b671a6aa7ffc7513069c"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-cpython-members-20261031-01/download-intent.json",
+      "length": 696,
+      "sha256": "5ffab9ad7dd74fe0765e5bf24a70fc44c733853c6aa4768b3ba5d34f9176cd39"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-cpython-members-20261031-01/download-plan.json",
+      "length": 1063,
+      "sha256": "2e9255b2003625e4e15f7dd3c1b210421f4b56fea3ee8aea9ba459a5ff68cf00"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-cpython-members-20261031-01/download-result.json",
+      "length": 542,
+      "sha256": "980a194e8881ba7b9a518633e5ca70b5ebe35d1e49afc2faca52d47e9e6681fb"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-cpython-members-20261031-01/materialize-input.py",
+      "length": 1807,
+      "sha256": "bf0b91631cc059b2897c99b96e917328caa9d7707e7acfc36022f1be0d355bb3"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-cpython-members-20261031-01/materialize-plan.json",
+      "length": 859,
+      "sha256": "5ba5ab81f12c31bea38b0a2516e4df89733aafbc7e714fe661bf17283ab4624e"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-cpython-members-20261031-01/materialize-result.json",
+      "length": 302,
+      "sha256": "0497943bdc224c233a6f0f3298590c8974473544ef5ec82f6ce9a1860e56f78b"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-cpython-members-20261031-01/materialize-selection-input.py",
+      "length": 1838,
+      "sha256": "e7b4de615859193d6a34486afb946d20d29919fa9af6a56c42a2384bffbfa695"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-cpython-members-20261031-01/materialize-selection-plan.json",
+      "length": 962,
+      "sha256": "437265d65b214b512fa6891b3722ffb7e4a8dd923ffe3782fb217639cc19f4af"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-cpython-members-20261031-01/materialize-selection-result.json",
+      "length": 270,
+      "sha256": "d62a67a95c101ee1bbd0812ef337a51538b7b1cf6f2fe01acca66850ea82ac4e"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-cpython-members-20261031-01/python-3.12.10-embed-amd64.zip",
+      "length": 11133606,
+      "sha256": "4acbed6dd1c744b0376e3b1cf57ce906f9dc9e95e68824584c8099a63025a3c3"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-cpython-members-20261031-01/result.json",
+      "length": 6338,
+      "sha256": "49ba08104fa19a6f2382ee466dea3fc130fe42c5b7eb71f6421a08f755817a80"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-cpython-members-20261031-01/run-selection-correction-tests.ps1",
+      "length": 7207,
+      "sha256": "616204d3f37e819b8bdaa43814ebde6775acf59381c407d0e73a888f7889a8f3"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-cpython-members-20261031-01/selection-correction-execution-1/intent.json",
+      "length": 1704,
+      "sha256": "bffd2e3e769794bf694c4ec6f9c5f6433ff3935b5b3bb855705092e3b80f7926"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-cpython-members-20261031-01/selection-correction-execution-1/post-check.json",
+      "length": 311,
+      "sha256": "c15600e555ea1a0e5f8a133dea613e569e1b35f710f26c030cb7ac755c1c6758"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-cpython-members-20261031-01/selection-correction-execution-1/process.json",
+      "length": 107,
+      "sha256": "2cb8b9f869d9ecdabf8451fdb2c6082f1e8cc46b2a49ff88f51f6216b6cc5613"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-cpython-members-20261031-01/selection-correction-execution-1/stderr.bin",
+      "length": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-cpython-members-20261031-01/selection-correction-execution-1/stdout.bin",
+      "length": 115,
+      "sha256": "d3af265a9385159ddd592b3b18812ba452aa3aa7a956e43676bd55b75cea728a"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-cpython-members-20261031-01/selection-correction-execution-1/terminal.json",
+      "length": 787,
+      "sha256": "a1ca20352247a8f4947e94b179cc44313540b58d724458e85ed75ec642bad78c"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-cpython-members-20261031-01/selection-correction-handoff.md",
+      "length": 3464,
+      "sha256": "d770c1ee042b014b0af146d59758cdcae7ddca73ece87e92136a176a6cefdc3c"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-cpython-members-20261031-01/selection-correction-result.json",
+      "length": 5846,
+      "sha256": "3039b2f304d72ac112b3b421d264d4b39ffadcccf4c7859aeb8532b5cae86dda"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-cpython-members-20261031-01/source-binding-selection-correction.json",
+      "length": 2833,
+      "sha256": "54e3cd9b66a5921ae7786b999e62bcd429c078da8a346db84508dfe21bbcccb6"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-cpython-members-20261031-01/source-binding.json",
+      "length": 2926,
+      "sha256": "ee4ec2b78752ddf424412bcaef72135980e023e4bbdcdec35d774a2d62ed816b"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-cpython-members-20261031-01/submission-manifest.json",
+      "length": 6221,
+      "sha256": "ebab11d0aff40fb7fccca41e9624cb189882d7a958d75b0a5d4aa4c57f207f63"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-cpython-members-20261031-01/test_desktop_builder_binding-before-selection-correction.py",
+      "length": 18658,
+      "sha256": "814d1b5dd2abdbc8fbbf069a217b498511c94f748911803fff2617eeba924045"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-cpython-members-20261031-01/test_desktop_builder_binding-before.py",
+      "length": 12868,
+      "sha256": "97320e33aacfd8e2e83bed26a6c05be8bf7d7a70a72931f17792b85d3bfc5f97"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-cpython-members-20261031-01/test-plan-selection-correction.json",
+      "length": 14162,
+      "sha256": "edd909c96350e0b4ed068a36c5c16d60ef86da2a10f89405c84154b24d50bb37"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-cpython-members-20261031-01/test-plan.json",
+      "length": 11279,
+      "sha256": "f8f96f9803b8dc4fbcdf8258adf61f732d7abbaab7b60bc06680a07480039e0e"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01/base-pytest-metadata.json",
+      "length": 5537,
+      "sha256": "04a5183ebcbbae75b2d5ee44ebc8039fb10128cef2d4e6d02ba65af823082b26"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01/run-evidence/target-snapshot.json",
+      "length": 52678,
+      "sha256": "4869b2a558a1c7f2990e679a20e86562d00144714c44046dc81498667eae0b3d"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01/run-fixed-crypto-test.ps1",
+      "length": 22049,
+      "sha256": "d53806d0fe8c6c1c53ebd1d360e991623c36e73320c2ce82b93d15c77a3f1740"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01/wheelhouse/cffi-2.0.0-cp312-cp312-win_amd64.whl",
+      "length": 183557,
+      "sha256": "da68248800ad6320861f129cd9c1bf96ca849a2771a59e0344e88681905916f5"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01/wheelhouse/cryptography-46.0.3-cp311-abi3-win_amd64.whl",
+      "length": 3514451,
+      "sha256": "a9a3008438615669153eb86b26b61e09993921ebdd75385ddd748702c5adfddb"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01/wheelhouse/pycparser-2.23-py3-none-any.whl",
+      "length": 118140,
+      "sha256": "e5c6e8d3fbad53479cab09ac03729e0a9faf2bee3db8208a550daf5af81a5934"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01/wheelhouse/rfc8785-0.1.4-py3-none-any.whl",
+      "length": 9240,
+      "sha256": "520d690b448ecf0703691c76e1a34a24ddcd4fc5bc41d589cb7c58ec651bcd48"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01/wheelhouse/securesystemslib-1.3.1-py3-none-any.whl",
+      "length": 871380,
+      "sha256": "2e5414bbdde33155a91805b295cbedc4ae3f12b48dccc63e1089093537f43c81"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01/wheelhouse/tuf-6.0.0-py3-none-any.whl",
+      "length": 54774,
+      "sha256": "458f663a233d95cc76dde0e1a3d01796516a05ce2781fefafebe037f7729601a"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01/wheelhouse/urllib3-2.6.3-py3-none-any.whl",
+      "length": 131584,
+      "sha256": "bf272323e553dfb2e87d9bfd225ca7b0f467b919d7bbd355436d3fd37cb0acd4"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-package-members-20261031-01/candidate-verification-lock-r2.json",
+      "length": 64111,
+      "sha256": "4f19a302894a3c9f4aeed13d5ce9f8979f85bbc7fbaa0953dc1af129b11870a8"
+    },
+    {
+      "path": ".venv/pyvenv.cfg",
+      "length": 319,
+      "sha256": "105b80924da90a9db4628d1ee6a6e7cf3518243aca2c39d2301db9aa6a93d1ca"
+    },
+    {
+      "path": ".venv/Scripts/python.exe",
+      "length": 274424,
+      "sha256": "0b471133e110cfb53a061cad528ce8e517d7b9ac41a0a396c39ad795a487fc14"
+    },
+    {
+      "path": "desktop/bootstrap/build_bootstrap.py",
+      "length": 48341,
+      "sha256": "e089761fcb4a00a0a218b486867477632ba00fbc6d9ec6036b10a27071a4578e"
+    },
+    {
+      "path": "desktop/bootstrap/trust-policy.json",
+      "length": 457,
+      "sha256": "511f76c8b7b3dbe605791589e0c1662f6724c3b4df421479778d0fb1fd2b1bdf"
+    },
+    {
+      "path": "desktop/bootstrap/verification-lock.json",
+      "length": 10152,
+      "sha256": "73021aaa1dbed8a68ea1c4836965bb7abcdfd3236e666e72bf77fff8e42f4e4d"
+    },
+    {
+      "path": "tests/backend/test_desktop_bootstrap_entry.py",
+      "length": 46030,
+      "sha256": "572f5b6ec5c36db88fe01f57bc473a437f98345a72dbc6101500feeb6216473b"
+    },
+    {
+      "path": "tests/backend/test_desktop_builder_binding.py",
+      "length": 21008,
+      "sha256": "5dc570cf74a86e27389b777c302cfe71933328cdee0351567b09332c80e270bd"
+    }
+  ],
+  "result": "9PASS0FAIL0SKIP62deselected,attempt1,wrapper+child exit0",
+  "previous18PASS": "PRESERVED",
+  "runtime_selection": "NOT_AUTHORIZED",
+  "product_readiness": "HOLD",
+  "independent08_review": "PENDING",
+  "self_hash": "Excluded; exact manifest SHA passed externally"
+}

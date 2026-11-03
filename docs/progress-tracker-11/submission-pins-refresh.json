@@ -1,0 +1,134 @@
+{
+  "owner": "11",
+  "revision": "refresh-approval-01",
+  "status": "OWNER_READY_FOR_REVIEW",
+  "requestedModel": "gpt-6.1-sol/medium",
+  "actualModel": "unverified",
+  "capturedUtc": "2026-10-30T00:10:34.8310964Z",
+  "newTests": "First8PASS1FAIL fixture timing; corrected second9PASS0FAIL, no further runs",
+  "native": "NOT_RUN_IN_NEW_SCOPE; oldsmoke1CONSUMED/noRetry",
+  "scheduler": "Existing5mheartbeat reported only; detector/subscription/noCatchupUNVERIFIED",
+  "preservation": "17r1historycopies exact; three native artifacts unchanged",
+  "files": [
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\index.html",
+      "bytes": 57914,
+      "sha256": "1284adf3c0790d0bd5758d42c734cb5e2afb81e175fd18238e0018e07eb7ec48"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\HANDOFF.md",
+      "bytes": 18904,
+      "sha256": "941f0afb6c07bceda7c2e717fc3d3f1a23c028d3a316b40ee2ce357341d5a38f"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\COORDINATOR_CONTRACT.md",
+      "bytes": 7592,
+      "sha256": "7e0283a4b6d02d852e19cb53e5eedd838763640f00742671ba38516ecb0e7f69"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\verification-refresh.md",
+      "bytes": 5176,
+      "sha256": "6aa2853d21df6b9e94ec4f9f8fbb0f5546831526b19507cefb59849733b47752"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\tracker-state.json",
+      "bytes": 2664,
+      "sha256": "f2ef9ad8e5a9d0006b6a47b6eef08b806b6c41687c24be820886310e74cdfa9e"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\tracker-state.schema.json",
+      "bytes": 8459,
+      "sha256": "7712b41935ee00c21b1de79ff0fc80747ec3935542f1434b5a213fd50b1122b0"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\tracker-model.cjs",
+      "bytes": 8933,
+      "sha256": "6d614348b351f3dfc820a5fab80dcca925b9bbf5c418d0460484ee40bebd7883"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\publish-tracker.cjs",
+      "bytes": 2484,
+      "sha256": "e740d5e168028e8ebfa97295e642dbe2750b4738adf8b4ebdb5978cc8fb139d0"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\verify-refresh.cjs",
+      "bytes": 13390,
+      "sha256": "2de5d9d48e01dd447a3065337174d8cdde737478ce2e2cd87763d02d7c29c6cf"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\verification-refresh-results.json",
+      "bytes": 1912,
+      "sha256": "288a2b1f71c0261a04410b9b360db17460a532fb688036b7584760d080521243"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\verification-refresh-attempt-01.json",
+      "bytes": 2342,
+      "sha256": "07c99a2d4839bb529c694dee56f22d2684b3c1935d9372a35fc25440dadfca06"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\refresh-test-dispatch.json",
+      "bytes": 1907,
+      "sha256": "901baf26a8822447e986e1a510b7656a64c339097bf2cc6dcaff2cbf453cab5e"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\refresh-test-dispatch-02.json",
+      "bytes": 2056,
+      "sha256": "66bf7f27f2e07e9d809931b0c4063d3089bcdf11af5b39afa971af8056c2316f"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\tracker-publication-20261030000419632.json",
+      "bytes": 665,
+      "sha256": "1bab9e9bf95dbc1fb747c530ef19dee8b2f0529601762e179355bba675c2abb6"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\r1-native-smoke-preflight.json",
+      "bytes": 1448,
+      "sha256": "baef8724d1b44bafa6292f96ff42ffba8253271823c29b68e3380e1f2b771880"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\r1-native-smoke-result.json",
+      "bytes": 1196,
+      "sha256": "9e02a245446a6836f596c77dcf6225bcf22cf188f0294a0b45b419cdfbf20487"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\r1-native-smoke-report.md",
+      "bytes": 2365,
+      "sha256": "47fad841de1255896de4e84f605b4388a213aa92ef0c01bc541e2c463446ec27"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\history\\submission-r1\\submission-pins-r1.json",
+      "bytes": 4180,
+      "sha256": "eb327547e0a0b1a37ec4e335467edfca0bee899c3d9643ddc5ebc9eb057d9d25"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\history\\submission-01\\submission-pins.json",
+      "bytes": 2829,
+      "sha256": "9f8424507c9e53e7536c7b265c41d2880d5232e36eded99d60c3c8d832fe1920"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\verification-r1-results.json",
+      "bytes": 1370,
+      "sha256": "f24c2e44482bb2b942cc2c3fc2d7dbdb213edcc4f37ffd7861fb40786f4f9e77"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\verification-results.json",
+      "bytes": 1861,
+      "sha256": "53e998a9d0e2e76aa53146ff602b6fe8731e7aab3599273f1dc74f41bfc26a2a"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\verification-cycle-01.json",
+      "bytes": 1861,
+      "sha256": "751df7a6eed6c148c352ead147e0da0e9e6cd24f1cae02604679ec857a1d2834"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\snapshot-evidence.json",
+      "bytes": 4438,
+      "sha256": "f8422ac6512aa38661dda5af96b2d8cafd5970e8d02bc79dc52d41408c64a911"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\preview.cjs",
+      "bytes": 736,
+      "sha256": "266cc6db3e1dc7c2f6a6b832e881fb738865e17c07ea186d715947f64f02672e"
+    }
+  ]
+}

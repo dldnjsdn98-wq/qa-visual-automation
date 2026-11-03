@@ -1,0 +1,7 @@
+{
+  "chunk_id": "6de755",
+  "wall_time_seconds": 1.7094344000000001,
+  "exit_code": 0,
+  "original_token_count": 236,
+  "output": "START_UTC=2026-10-30T13:39:07.8060630Z\r\nCOMMAND=npm.cmd test -- tests/desktop-request-id-binding.test.ts tests/desktop-ipc-preflight.test.ts tests/desktop-control-error.test.ts --testNamePattern \"desktop request-id binding\"; QA_API_BASE_URL=empty; NODE_OPTIONS=inherited-private + approved trace-r1 require\r\n\n> qa-visual-automation-web@0.1.0 test\n> vitest run tests/desktop-request-id-binding.test.ts tests/desktop-ipc-preflight.test.ts tests/desktop-control-error.test.ts --testNamePattern desktop request-id binding\n\nSPAWN_DIAGNOSTIC {\"event\":\"spawn-attempt\",\"pid\":33728,\"call\":1,\"executableClass\":\"WINDOWS_SYSTEM32_CMD\",\"commandSignature\":\"NET_USE_TOKEN_PRESENT\",\"argc\":5}\n\n RUN  v5.0.1 C:/Dev/qa-visual-automation/frontend\n\n\n Test Files  3 passed (3)\n      Tests  83 passed | 238 skipped (321)\n   Start at  22:39:08\n   Duration  744ms (setup 80%, tests 9%, transform 8%, import 2%, worker 1%)\n\nEND_UTC=2026-10-30T13:39:09.3779294Z\r\nEXIT=0\r\n"
+}

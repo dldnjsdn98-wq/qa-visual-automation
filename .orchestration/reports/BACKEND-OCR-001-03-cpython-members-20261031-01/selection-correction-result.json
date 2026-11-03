@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "task": "BACKEND-OCR-001",
+  "scope": "P2 CPython same-artifact selected-row bijection correction only",
+  "requested_model": "gpt-6.1-sol/high",
+  "actual_model": "unverified",
+  "review_sha256": "bcc014926e32b689ef6ac5cb39c2787d9ed7b8c857d0f33770f467b4666d733d",
+  "changed_sources": [
+    {
+      "path": "desktop/bootstrap/build_bootstrap.py",
+      "length": 48341,
+      "sha256": "e089761fcb4a00a0a218b486867477632ba00fbc6d9ec6036b10a27071a4578e"
+    },
+    {
+      "path": "tests/backend/test_desktop_builder_binding.py",
+      "length": 21008,
+      "sha256": "5dc570cf74a86e27389b777c302cfe71933328cdee0351567b09332c80e270bd"
+    }
+  ],
+  "fix": "Same-artifact selected count equals31 unique observations, each has exactly1 artifact/member/path/SHA/length match and eachPYD module matches basename. Thus every selected row is consumed; unrelated artifacts remain separate validation responsibility.",
+  "positive_fixture": "Structural metadata only, copied observations with fake signature-kind/module fields. No actual runtime/signature/publisher selection is made; canonical candidate runtime_files remains null.",
+  "candidate_sha256": "d4626c6adf1aca9da335148e08d0cc927fafa519e81a441d8810a6b48b0d0d2d",
+  "plan_sha256": "edd909c96350e0b4ed068a36c5c16d60ef86da2a10f89405c84154b24d50bb37",
+  "test": {
+    "passed": 9,
+    "failed": 0,
+    "skipped": 0,
+    "deselected": 62,
+    "duration_seconds": 5.66,
+    "attempt": 1,
+    "maximum": 2,
+    "first_sufficient_PASS_ended": true,
+    "actual_session": 36760,
+    "launch_chunk": "3064ac",
+    "terminal_chunk": "4f3342",
+    "wrapper_exit_code": 0,
+    "wrapper_pid": 2824,
+    "child_pid": 16068,
+    "executable": "C:\\Dev\\qa-visual-automation\\.venv\\Scripts\\python.exe",
+    "arguments": [
+      "-B",
+      "-m",
+      "pytest",
+      "-q",
+      "-p",
+      "no:cacheprovider",
+      "--noconftest",
+      "tests/backend/test_desktop_builder_binding.py",
+      "-k",
+      "cpython_selection_correction",
+      "--tb=short"
+    ],
+    "cwd": "C:\\Dev\\qa-visual-automation",
+    "environment": {
+      "PYTHONNOUSERSITE": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "PYTHONPYCACHEPREFIX": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-cpython-members-20261031-01\\unused-pycache",
+      "PYTEST_DISABLE_PLUGIN_AUTOLOAD": "1",
+      "PYTEST_ADDOPTS": "",
+      "PYTEST_PLUGINS": "",
+      "PYTHONHOME": null,
+      "PYTHONOPTIMIZE": null,
+      "PYTHONINSPECT": null,
+      "PYTHONPATH": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01\\crypto-target;C:\\Dev\\qa-visual-automation",
+      "TMP": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-cpython-members-20261031-01\\selection-correction-execution-1\\tmp",
+      "TEMP": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-cpython-members-20261031-01\\selection-correction-execution-1\\tmp"
+    },
+    "started_utc": "2026-10-31T06:04:54.0989190+00:00",
+    "child_completed_utc": "2026-10-31T06:05:00.5184830+00:00",
+    "post_completed_utc": "2026-10-31T06:05:06.8493803+00:00",
+    "post_completed_kst": "2026-10-31T15:05:06.8493803+09:00",
+    "stdout": {
+      "path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-cpython-members-20261031-01\\selection-correction-execution-1\\stdout.bin",
+      "length": 115,
+      "sha256": "d3af265a9385159ddd592b3b18812ba452aa3aa7a956e43676bd55b75cea728a"
+    },
+    "stderr": {
+      "path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-cpython-members-20261031-01\\selection-correction-execution-1\\stderr.bin",
+      "length": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "terminal_path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-cpython-members-20261031-01\\selection-correction-execution-1\\terminal.json",
+    "terminal_sha256": "a1ca20352247a8f4947e94b179cc44313540b58d724458e85ed75ec642bad78c",
+    "post_status": "INPUT_AND_TARGET_PINS_UNCHANGED",
+    "unknown_owned_session": false
+  },
+  "cases": "Normal31, normal31+otherartifact, extraSSLalias, extraDuplicate, replacementAlias, wrongPYDmodule, wrongDigest, missingRow, duplicateAfterOmission",
+  "post_pins": {
+    "artifacts_matched": 42,
+    "source_pins_matched": 12,
+    "raw_matched": 2,
+    "target_snapshot_files_unchanged": 297,
+    "drift": []
+  },
+  "preserved": "Old18PASS, all old44/67 evidence, original candidate/plan/source bytes and original submission preserved; correction-specific new names/pins only",
+  "readonly_support": {
+    "agent": "01a18fbc-15db-7871-b3ce-72a5e7b9b358",
+    "scope": "Only P2 count/bijection/module delta and nine cases",
+    "major_findings": 0,
+    "status": "COMPLETED_CLOSED",
+    "execution": 0
+  },
+  "operations": {
+    "new_pure_test": 1,
+    "old18_44_67_rerun": 0,
+    "download": 0,
+    "install": 0,
+    "filesystem_extract": 0,
+    "vendor_code_execute": 0,
+    "native_product": 0,
+    "build_compile_sign": 0,
+    "DB": 0,
+    "ACL": 0,
+    "delete": 0
+  },
+  "NOT_RUN": [
+    "Actual runtime/signature/publisher selection",
+    "Vendor CPython/PYD/stdlib execution",
+    "Prepare/build/compiler/sign/Authenticode/native product",
+    "Supply/import/toolchain/namespace qualification",
+    "Completed18/44/67 suites rerun"
+  ],
+  "remaining": "Current native/HOLD was not observed bypassed. Signature/publisher/module/import closure and all prior qualification UNKNOWNs unchanged.",
+  "next": "08 single P2 source+actual9-test delta re-review via PM; no further tests after sufficientPASS"
+}

@@ -1,0 +1,201 @@
+{
+  "schema_version": 1,
+  "task": "BACKEND-OCR-001",
+  "submission": "03-native-build-supply-byte-acquisition-20261031-01",
+  "status": "BYTE_IDENTITY_CONFIRMED_STATIC_RECEIPT_WITH_P2_STARTUP_ISOLATION_UNVERIFIED_FOR08",
+  "requested_model": "gpt-6.1-sol/high",
+  "actual_model": "unverified",
+  "sources_unchanged": [
+    {
+      "path": "desktop/bootstrap/build_bootstrap.py",
+      "length": 63277,
+      "sha256": "2ec95bf63761b907a89fac029abff512b1213322893a94a9182f2eb75d6290f6"
+    },
+    {
+      "path": "tests/backend/test_desktop_builder_binding.py",
+      "length": 38557,
+      "sha256": "459c5af2c1acb1fd8e02308f0a7fb31735c953e8ed6f9c580cfae2e9ae1a0ad9"
+    },
+    {
+      "path": "desktop/bootstrap/trust-policy.json",
+      "length": 457,
+      "sha256": "511f76c8b7b3dbe605791589e0c1662f6724c3b4df421479778d0fb1fd2b1bdf"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/acquire-package-once.ps1",
+      "length": 4912,
+      "sha256": "1b4d557d4541663a42fb1eba7ad299231dc618cb57e06aeaea6e97d1f6dd5f7e"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/acquisition-execution-1/intent.json",
+      "length": 565,
+      "sha256": "4900d59fdc001f825c744b4c6f01900dee12ba766eb6155154cea9eea1d7b730"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/acquisition-execution-1/post-check.json",
+      "length": 195,
+      "sha256": "e4753fe9a46d842d81a758de1bdd70b5ccd483759266db7394282f0805d29287"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/acquisition-execution-1/process.json",
+      "length": 107,
+      "sha256": "674b76e3cba5ada5b21b7114f8910a83ca01de1b4d1b11d3fd9391a4ecac242f"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/acquisition-execution-1/stderr.bin",
+      "length": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/acquisition-execution-1/stdout.bin",
+      "length": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/acquisition-execution-1/terminal.json",
+      "length": 436,
+      "sha256": "caf9708fb1afbaa2aa9caa217955e3bf99b7d10634e52177d8b43760c0ce83be"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/acquisition-plan.json",
+      "length": 3360,
+      "sha256": "8ece8c1e2f0140771ebe7206b602bd6822a79427ac4276dc1e1ffd8616f33408"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/byte-acquisition-handoff.md",
+      "length": 5090,
+      "sha256": "2c8437f23f75a666948e2f27d5b0b1b1838e39bd46d489c362269d6350d4e223"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/byte-acquisition-result.json",
+      "length": 4892,
+      "sha256": "28bc752703ad05fd46ebaf179921a25f0bd1640647bde175144ad5ca368692d4"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/byte-acquisition-review-addendum.json",
+      "length": 1782,
+      "sha256": "b794ea451670f1ac86ef830d16b57f4dbaf9a513a26e2efa3b756ea4cf3511d4"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/download-intent.json",
+      "length": 657,
+      "sha256": "5878480efd6c31ce91141947a15dd9f001ff813c65bd8209b20dda1e2ed194cb"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/download-response-headers.json",
+      "length": 1460,
+      "sha256": "4f7fec5c8da911e88ec74adf8dc6ca6a7df36c15d850b77d783ce34450cf4189"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/download-result.json",
+      "length": 672,
+      "sha256": "875d09d2b3b8b5f9c279737944462c80745ab53ccd4b8f934cceeedc5f919972"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/handoff.md",
+      "length": 7127,
+      "sha256": "f8a8278849a6659b8a83bc2a844c31a4c6f6d092fd37503ce035cea6b5494908"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/metadata-observation.json",
+      "length": 1751,
+      "sha256": "8df23acd966f19d8cc14125021f71df836cff618d3d4fc8906f90be208be66c3"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/nuget-python-3.12.10-metadata.xml",
+      "length": 2876,
+      "sha256": "32e0cba7c6a88a3384c3e46ee2e7b291993ba0d3fd83fc8d458c7286e56268d2"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/observe-package.py",
+      "length": 8319,
+      "sha256": "7fbbe959168821cc4965e7a01d74efc003be35dcd4ddb76ce3d63a67a0d7d449"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/package-head-observation.json",
+      "length": 398,
+      "sha256": "c6f872588a8177bc78f95cfd642900f2cee6c227011089d0aca7f293fc9a27f5"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/python.3.12.10.nupkg",
+      "length": 14515433,
+      "sha256": "0eb85c2dfccccf1b17352de4c397f69194035b7d37149eacc16f1147d93de3b8"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/run-acquisition.ps1",
+      "length": 4645,
+      "sha256": "77d749908368e82bdea37e90a8651134e515c0167528cba7b8080e51ec6038cc"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/run-static-observation.ps1",
+      "length": 4666,
+      "sha256": "d6e9d5cc56c34f5787edafee717dcc9d707e9b2aa639e53879201a2ab6b2d6d9"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/static-member-observations.json",
+      "length": 185092,
+      "sha256": "c60e464019478a593ffbdfac64bbcbfb925976b94677e57d106bf01aec2c42cd"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/static-observation-execution-1/intent.json",
+      "length": 451,
+      "sha256": "654e047b29b2e0f8b65382efcf154824d4c198fbcae95d6b336d0b711312bb0f"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/static-observation-execution-1/post-check.json",
+      "length": 195,
+      "sha256": "b9674ce6526ae9b6d3eff42b85f6df261bb9fffe44bb0ed1fd901f7a03a1c3a1"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/static-observation-execution-1/process.json",
+      "length": 108,
+      "sha256": "9fcb29c69a1d5ae3864e86d0429291aaa0f400baa824d7858ca245a0a9c188a1"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/static-observation-execution-1/stderr.bin",
+      "length": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/static-observation-execution-1/stdout.bin",
+      "length": 361,
+      "sha256": "75ad6b58467d29bb02b9a365c77fd723b753ab0405b250890553673891fde144"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/static-observation-execution-1/terminal.json",
+      "length": 437,
+      "sha256": "6fc155ea0f5b94d96d511ddda6be9a744366f61980a43d2dc8f3fd7b54850eda"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/static-observation-plan.json",
+      "length": 3971,
+      "sha256": "edad9e3fc656b50e7b4bec740910e7fc2f535bfa00112ecb1902d3cc7bd42d3f"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/submission-manifest.json",
+      "length": 4123,
+      "sha256": "520e258344651111cf048b0d9f3beb93f95fa24ec0e2095d943b060b19dc1f2e"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/supply-candidate-and-next-proposal.json",
+      "length": 4305,
+      "sha256": "ed80a35b0d836a0611326a7ac11a60a9e01ea6c92bb7bb3d69ce69177bf7ec28"
+    }
+  ],
+  "download_requests": 1,
+  "archive_length": 14515433,
+  "published_sha512_match": true,
+  "archive_sha256": "0eb85c2dfccccf1b17352de4c397f69194035b7d37149eacc16f1147d93de3b8",
+  "headers": 214,
+  "import_libs": 1,
+  "optionalDLLsameBytes": true,
+  "download_and_observer_exits": "0 with raw stream drain and postpins",
+  "startup_isolation": "UNVERIFIED; exact reviewer addendum takes precedence over broad process-wide no-effect interpretation",
+  "additional_invocations": 0,
+  "new_pytest": "NOT_RUN",
+  "qualification": "UNKNOWN_OPERATIONAL_HOLD",
+  "next": "PM necessary08 review then separate exact corrected isolated observer activation if needed; no GET retry/reset or native/consumer activation",
+  "owner_thread": "01a06f50-21ad-7d41-9c55-676bf7d3d4fd"
+}

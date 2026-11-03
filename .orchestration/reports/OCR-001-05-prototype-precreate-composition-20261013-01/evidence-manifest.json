@@ -1,0 +1,289 @@
+{
+  "revision": "prototype-precreate-composition-20261013-01",
+  "scope": "NAMED_FILES_ONLY_NEW_SOURCE_SYNTHETIC",
+  "count": 47,
+  "files": [
+    {
+      "path": "worker/ocr/preparation_composition.py",
+      "bytes": 13345,
+      "sha256": "9c123a7c37bc36a48c99794508cb82f790a6590904db5e4b5e94ad9813d32dbd",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": "tests/ocr/test_preparation_composition.py",
+      "bytes": 35594,
+      "sha256": "0df2e8e29cd6cfa6e9cf68d8b23be16f97913f7aab1fc2f3f12650e683eeac54",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 15721,
+      "sha256": "99145b016db5b87c3f37bddd9bda2d8118d57ec0a626b433773bc4b4c38e89be",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": "docs/prompts/05_ocr_verification.md",
+      "bytes": 2682,
+      "sha256": "564238023e5c7ae3de5c4f1fe76ee107394516d4a58b36540ee3e493ebfe8e17",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": ".orchestration/handoffs/PM-precreate-composition-activation-20261013-01.md",
+      "bytes": 5250,
+      "sha256": "aee5788c52f777217b57da1e42ce8b6ec2330ba6ee7f53541e99096f19b17da4",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": ".orchestration/handoffs/PM-probe-adapter-source-fake-closure-20261012-01.md",
+      "bytes": 3361,
+      "sha256": "8d471ad44dc9e847985260af2f92e7a75f64fb80ebfdcab595505d449a6ee788",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": "worker/ocr/preparation_collector.py",
+      "bytes": 10828,
+      "sha256": "2d5827037738657c9699491b09d61e2bead910e4e3cbd793aa2cd6b9687195e2",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": "worker/ocr/preparation_guard.py",
+      "bytes": 20910,
+      "sha256": "18bd7a2496a9122dd04e516cdb30dbbe7c2c981262804253949a2931e781a294",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": "worker/ocr/preparation_windows_binding.py",
+      "bytes": 27063,
+      "sha256": "9338f17a131131448faa6971c980d3dc6195fdc891dd4a0d9c6b05a91b7ba3be",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": "worker/ocr/preparation_probe_adapter.py",
+      "bytes": 26202,
+      "sha256": "1edf51b8c3904d345bb8de3b70cbaaed3a72e2a92f1d1f2a703682264f8fa0a2",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": "worker/ocr/preparation_probe_supervisor.py",
+      "bytes": 31356,
+      "sha256": "06d742e281e59697950d337411053c3d5c872bd37ad5e53e864bf71b7b44b728",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": "docs/architecture/ocr31210-candidate-preparation-20261009-01.md",
+      "bytes": 30357,
+      "sha256": "3dd2f191eed9288decfee9cf5975afc69bbb9287e998a7d677053ec7f37f1d0f",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": "docs/architecture/probe-receipt-adapter-20261011-01.md",
+      "bytes": 20647,
+      "sha256": "d87b2e2c4d7cb467106d9eb95fa6b0eb645a295f7af24600dd82abea621226c2",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": ".orchestration/handoffs/OCR-001-05-prototype-precreate-collector-20261009-01.md",
+      "bytes": 6085,
+      "sha256": "81be742afb0537b16252fca9c30e71e2dd3409143106f16f2ffd9a00db8b94a6",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": ".orchestration/handoffs/OCR-001-05-prototype-precreate-windows-binding-20261009-01.md",
+      "bytes": 7882,
+      "sha256": "aac01135c2968ed53a42ff5f795e7abc57a638243748b87b140d0324f668fecb",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": ".orchestration/handoffs/OCR-001-05-prototype-probe-receipt-adapter-20261012-01.md",
+      "bytes": 3937,
+      "sha256": "11d24f0836b6140f0b3e916ac4ed21bbc55c1b7c319f8889ba89e5940fefc27f",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": ".orchestration/handoffs/REVIEW-OCR-001-08-prototype-precreate-collector-20261009-01.md",
+      "bytes": 4480,
+      "sha256": "af8da093ce54a3fe5f22afe74d57bf71a61b191ae22d16f6ce857e0d7f7aa94c",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": ".orchestration/handoffs/TEMPLATE.md",
+      "bytes": 261,
+      "sha256": "c96c6986488e95cc0ef5042fdaa6f6568cfa37fafce4bc2de75ad595876d3b8f",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": "pyproject.toml",
+      "bytes": 1064,
+      "sha256": "55aff766409ac914d161f7c42ddfda7e8a8f8d80213791af6b23fe595423ce57",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": ".venv/Scripts/python.exe",
+      "bytes": 274424,
+      "sha256": "0b471133e110cfb53a061cad528ce8e517d7b9ac41a0a396c39ad795a487fc14",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-precreate-composition-20261013-01/AGENTS-before.md",
+      "bytes": 15721,
+      "sha256": "99145b016db5b87c3f37bddd9bda2d8118d57ec0a626b433773bc4b4c38e89be",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-precreate-composition-20261013-01/fixed-inputs-before.json",
+      "bytes": 3678,
+      "sha256": "2101611592d41d48eb93bcf3a0de97feb6c126a87b05afa7e8c0fabc4d98251a",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-precreate-composition-20261013-01/scope-and-feasibility.md",
+      "bytes": 4721,
+      "sha256": "05fceaf1e6eea40863242197bc497c004fd4c1423bb6bae320355590162f1d26",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-precreate-composition-20261013-01/runner-pin-before.json",
+      "bytes": 224,
+      "sha256": "f7b54a518ac091d55bca131e6efe68b28a463a76b2cd15b270f402559be0816d",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-precreate-composition-20261013-01/approved-wrapper-input.json",
+      "bytes": 300,
+      "sha256": "3f9068b82c7b8ad34717e70813386b9545927b597556fc0ce78df7ce2dbe255f",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-precreate-composition-20261013-01/run-fake-cycle.ps1",
+      "bytes": 6197,
+      "sha256": "5b337f117287c30e71049fc4b349f823342614941b049c173412e8296cc456fe",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-precreate-composition-20261013-01/cycle-preparation.json",
+      "bytes": 481,
+      "sha256": "90cd2b55a6009284785c41dadd67bfc791e0c6fd052655bb6192a1feec5c66e1",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-precreate-composition-20261013-01/verify-evidence.ps1",
+      "bytes": 6776,
+      "sha256": "eb2f651cb1174cf3f33c85706149d9b287a0f8e30bcbb027122a439697fc46af",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-precreate-composition-20261013-01/claim-record.json",
+      "bytes": 622,
+      "sha256": "d62fbf6a485ce5af1d132dcc02de33b8128279368a74af3373ac678b71ae8a78",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-precreate-composition-20261013-01/source-pretest-pin.json",
+      "bytes": 177,
+      "sha256": "57d4e2b6f87eb8cbae7c5054ce8d1f8952189e2eb20f6e8fae12b65d6d50cc76",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-precreate-composition-20261013-01/static-integration.md",
+      "bytes": 3544,
+      "sha256": "8b9ca08ed543cceb196baa4739cbefb288a42d3d85410c2aee9dc6e0a54c2ef0",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-precreate-composition-20261013-01/support-result.json",
+      "bytes": 560,
+      "sha256": "fa405bc1567c42f6be6e43b498157e0885752a12722c579cc8454eef543721a5",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-precreate-composition-20261013-01/test-source-support-final.py",
+      "bytes": 35594,
+      "sha256": "0df2e8e29cd6cfa6e9cf68d8b23be16f97913f7aab1fc2f3f12650e683eeac54",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-precreate-composition-20261013-01/support-final.json",
+      "bytes": 522,
+      "sha256": "d74b925794cda4165de0272ff0fce50d6eb642806494f5093d500e41d5195f1e",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-precreate-composition-20261013-01/run-inputs-before.json",
+      "bytes": 345,
+      "sha256": "f4b0ef03fed50b864b8dba85754a318c69dcffbd320cf974306e94f3543bcf80",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-precreate-composition-20261013-01/composition-source-attempt01.py",
+      "bytes": 13345,
+      "sha256": "9c123a7c37bc36a48c99794508cb82f790a6590904db5e4b5e94ad9813d32dbd",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-precreate-composition-20261013-01/test-source-attempt01.py",
+      "bytes": 35594,
+      "sha256": "0df2e8e29cd6cfa6e9cf68d8b23be16f97913f7aab1fc2f3f12650e683eeac54",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-precreate-composition-20261013-01/fixed-inputs-preflight.json",
+      "bytes": 3678,
+      "sha256": "2101611592d41d48eb93bcf3a0de97feb6c126a87b05afa7e8c0fabc4d98251a",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-precreate-composition-20261013-01/attempt01-start.json",
+      "bytes": 1352,
+      "sha256": "66a545b01ca0006e5a15de1c3668737353298b687988648cf36ceba1d909159f",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-precreate-composition-20261013-01/attempt01.json",
+      "bytes": 1418,
+      "sha256": "aee6dd410e504191f9f75d882aba64b473f479594cb3ddf3f8b6d46637793978",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-precreate-composition-20261013-01/pytest-01.stdout.log",
+      "bytes": 101,
+      "sha256": "3826414de8051d68906cd6e2dbb83276e43145ff5c4ce2fed8ef5b581046d592",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-precreate-composition-20261013-01/pytest-01.stderr.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-precreate-composition-20261013-01/pytest-01.xml",
+      "bytes": 10306,
+      "sha256": "280a4b8d31183c30018148bd6b22410fbee9914568fc10b520e06e17ec6f9ac2",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-precreate-composition-20261013-01/run-inputs-after.json",
+      "bytes": 345,
+      "sha256": "f4b0ef03fed50b864b8dba85754a318c69dcffbd320cf974306e94f3543bcf80",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-precreate-composition-20261013-01/fixed-inputs-after.json",
+      "bytes": 4086,
+      "sha256": "70359eae3dd374c022a2dcc56d46694967ee697d96ae3de95a1a49c3753a6e6e",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-precreate-composition-20261013-01/runner-pin-after.json",
+      "bytes": 205,
+      "sha256": "d7705f9024e7f6262e7d408d15e9ed6bbc308d921bcc1fb80e535408cbf9c46d",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-precreate-composition-20261013-01/verification.json",
+      "bytes": 3429,
+      "sha256": "ea3bea2fcdf7d58186263282bb08be71caddfdb2e7b0cfe78b4385f57a475291",
+      "ancestry_nonreparse": true
+    }
+  ]
+}

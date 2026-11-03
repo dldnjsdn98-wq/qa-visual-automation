@@ -1,0 +1,25 @@
+{
+  "scope": "API_READY_ACTUAL01_FINAL_PAIR_DELIVERY_ONLY",
+  "destination_thread_id": "01a06f36-8c18-7e01-8783-34f726415b9b",
+  "tool": "mcp__codex_app__send_message_to_thread",
+  "tool_response": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"threadId\":\"01a06f36-8c18-7e01-8783-34f726415b9b\"}"
+      }
+    ],
+    "isError": false
+  },
+  "state": "DELIVERED_ONLY",
+  "report_sha256": "68153a8a66c5a21a30b77fd067716088385061bb849ba7133d841b4f0c950a13",
+  "handoff_sha256": "dec29708c71ace57d2f4429b0d2b8d1e4abf2ceebf48c72d1b50f42e56f255ee",
+  "actual_result": "STOP_READY_PARTIAL",
+  "readiness": "FAIL",
+  "entry_invocations": 1,
+  "retry_invocations": 0,
+  "actual02_authorized": false,
+  "independent_actual_review": "PENDING",
+  "reviewer_start": "NOT_CONFIRMED",
+  "note": "Delivery only; no review acceptance, runtime promotion or further activation implied."
+}

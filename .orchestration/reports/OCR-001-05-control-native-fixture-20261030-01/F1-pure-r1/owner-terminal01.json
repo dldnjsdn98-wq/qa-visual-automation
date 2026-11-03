@@ -1,0 +1,22 @@
+{
+  "parent_pid": 58964,
+  "lifetime": "EXIT_OBSERVED",
+  "exit_code": 0,
+  "returned_process": true,
+  "pid": 23892,
+  "handle": 2344,
+  "pin_confirmed": true,
+  "pin_unknown": false,
+  "launch_unknown": false,
+  "started_utc": "2026-10-30T08:51:10.0706196Z",
+  "exit_observed_utc": "2026-10-30T08:51:10.7076465Z",
+  "deadline_missed": false,
+  "wait_unknown": false,
+  "evidence_failed": false,
+  "failure_count": 0,
+  "errors": [],
+  "dispose_attempted": true,
+  "dispose_confirmed": true,
+  "polls": 1,
+  "qualification": "NOT_ASSERTED_BY_SUPERVISION_SNAPSHOT"
+}

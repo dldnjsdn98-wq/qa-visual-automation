@@ -1,0 +1,65 @@
+{
+  "cutoffAt": "2026-10-31T13:55:34.271Z",
+  "reason": "New delivered user architecture evidence action",
+  "before": [
+    {
+      "path": "docs/progress-tracker-11/tracker-input.json",
+      "stored": "docs/progress-tracker-11/history/approval-refresh-20261031-135446/tracker-input.json",
+      "bytes": 41834,
+      "sha256": "0828908f0438905d900bc25c2ec253573d2a24aa0bb737b3fd1dd44d569e7390"
+    },
+    {
+      "path": "docs/progress-tracker-11/tracker-template.html",
+      "stored": "docs/progress-tracker-11/history/approval-refresh-20261031-135446/tracker-template.html",
+      "bytes": 77983,
+      "sha256": "0dec73fbbd152a72222a58efe807428964456d5622b5bac417c142e73d3b4a5f"
+    },
+    {
+      "path": "docs/progress-tracker-11/tracker-state.json",
+      "stored": "docs/progress-tracker-11/history/approval-refresh-20261031-135446/tracker-state.json",
+      "bytes": 42120,
+      "sha256": "e0669b386d1d70f7fc70d7cce194087ef893cd3653d8cafafb48e5e7900662f8"
+    },
+    {
+      "path": "docs/progress-tracker-11/index.html",
+      "stored": "docs/progress-tracker-11/history/approval-refresh-20261031-135446/index.html",
+      "bytes": 112078,
+      "sha256": "c4b0a5ef4dd71663d02782774dc7d625527d1f24831d9bd7d5c50e46c2550402"
+    }
+  ],
+  "sources": [
+    {
+      "path": ".orchestration/EXECUTION_BOARD.json",
+      "stored": "docs/progress-tracker-11/history/approval-refresh-20261031-135446/EXECUTION_BOARD.json",
+      "bytes": 91506,
+      "sha256": "89e5f4678b9dca4d72811fdc6c3358e38b270c0252bc88e998ee4676842fd1b7"
+    },
+    {
+      "path": "AGENTS.md",
+      "stored": "docs/progress-tracker-11/history/approval-refresh-20261031-135446/AGENTS.md",
+      "bytes": 43462,
+      "sha256": "5afc4b237e5b57b0736bf7559db8dab0397e97db38099935cf8cfd78f13bd749"
+    }
+  ],
+  "request": {
+    "thread": "01a0d49d-f040-7e93-954c-25fcebdae0a8",
+    "turn": "01a1923a-d4eb-7211-ad6b-fd68c0a932f3",
+    "message": "msg_0ed704ed69675e7e016ae5f27f8f648191949508eb634fd5f8",
+    "scope": "Same exact reported PowerShell5.1.26100.9711,one CSharp Add-Type compile,System32 GetCurrentProcess/IsWow64Process2 self query;60sec soft observation",
+    "effects": "Compiler process/temp artifacts possible;no install/download/product source invocation",
+    "response": "ARCH_EVIDENCE_BUDGET+ARCH_EVIDENCE_RETURNED and prompt-return status;no retry/no fallback/no kill on nonreturn"
+  },
+  "draft": [
+    {
+      "path": "docs/progress-tracker-11/tracker-input.json",
+      "bytes": 42710,
+      "sha256": "6442ce8b70a819e32d0f157901bbc850144d7348977da9b1d9aa18ef652ccb06"
+    },
+    {
+      "path": "docs/progress-tracker-11/tracker-template.html",
+      "bytes": 77964,
+      "sha256": "593bb911174a88e084bdd4e16d412d2e59aa6721713f9ecbd9e1ed9a71b5003a"
+    }
+  ],
+  "validation": "validateInput/baseline13 bindingPASS;pending1;tests/browser/publishNOT_RUN"
+}

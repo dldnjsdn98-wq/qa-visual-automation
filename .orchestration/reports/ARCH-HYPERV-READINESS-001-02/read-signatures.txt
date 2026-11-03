@@ -1,0 +1,3 @@
+Get-Service -Name vmms -ErrorAction Stop
+Get-CimClass -Namespace root/virtualization/v2 -ClassName Msvm_VirtualSystemManagementService -ErrorAction Stop
+Get-CimInstance -Namespace root/virtualization/v2 -ClassName Msvm_VirtualSystemManagementService -Filter "Name = 'vmms'" -Shallow -Property Name -ErrorAction Stop

@@ -1,0 +1,64 @@
+{
+  "owner": "11",
+  "requestedModel": "gpt-6.1-sol/medium",
+  "actualModel": "unverified",
+  "purpose": "New scoped progress denominator/classification, backward baseline binding, standalone DOM doubles; no old suite rerun",
+  "command": "node docs/progress-tracker-11/verify-session-progress.cjs",
+  "cwd": "C:/Dev/qa-visual-automation",
+  "maximumInvocations": 2,
+  "firstPassStop": true,
+  "secondOnlyAfterMeaningfulCorrection": true,
+  "currentlyInvoked": 0,
+  "expectedChecks": 12,
+  "sideEffects": "Named owned source reads, Node VM with injected DOM/localStorage; stdout only. No publisher CLI, browser, server, native, DB, host or child process.",
+  "files": [
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/session-progress.cjs",
+      "bytes": 4630,
+      "sha256": "3275fe147e2c99d0184f6ee2cd9ebc83ddea3440ee6ee0200a346cf97546f351"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/tracker-model.cjs",
+      "bytes": 11610,
+      "sha256": "b482cafcebd40333ba3e88362e6f0babad1062928b608b532a3a17bbd1b8f5ea"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/tracker-input.schema.json",
+      "bytes": 12444,
+      "sha256": "d22fc186b94d39ca1b9cf482788391b3119fecf57aa163827a53b6212c1a3b9d"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/tracker-state.schema.json",
+      "bytes": 13588,
+      "sha256": "6acfd9ab3b8e6caff9c43b46993532b849b6bda5ae684c647573114daaa9c6eb"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/tracker-input.json",
+      "bytes": 26771,
+      "sha256": "a9cfbc3dc0a0acbac88a3b56380f7f3eeff0b5fed1edd87e9f14d1b4441ed1a4"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/tracker-template.html",
+      "bytes": 74044,
+      "sha256": "e4caa711df1758fe49f1c08c3244ab147cc008b9db3a7db360a84b4421646af6"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/verify-session-progress.cjs",
+      "bytes": 9406,
+      "sha256": "5c9ebaec39b873aa73ed211479eb72367358790dd71887ffa475647f24a8b77d"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/index.html",
+      "bytes": 71583,
+      "sha256": "d528d047ba41df3c53a67a3a84684393f9dfa4d92400899d3f32b11adef481a3"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/tracker-state.json",
+      "bytes": 11377,
+      "sha256": "663f22b419c533782687427afbf76016daa2c63b144fa209638ed0049dd29922"
+    }
+  ],
+  "baselineHistory": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/history/session-progress-20261030-01",
+  "appRunningObserved": "UNKNOWN",
+  "scheduledHold": true
+}

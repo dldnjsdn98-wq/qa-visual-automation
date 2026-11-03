@@ -1,0 +1,7 @@
+{
+  "chunk_id": "5aaba6",
+  "wall_time_seconds": 2.432254,
+  "exit_code": 1,
+  "original_token_count": 42,
+  "output": "\n> qa-visual-automation-web@0.1.0 typecheck\n> tsc --noEmit --incremental false\n\ntests/poll-delay.test.tsx(59,122): error TS2554: Expected 3-6 arguments, but got 7.\r\n"
+}

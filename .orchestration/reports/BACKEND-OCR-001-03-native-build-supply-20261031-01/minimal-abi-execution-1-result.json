@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "task": "BACKEND-OCR-001",
+  "requested_model": "gpt-6.1-sol/high",
+  "actual_model": "unverified",
+  "status": "FAILED_STOP_DURING_INTEGRATED_PREFLIGHT",
+  "attempt": 1,
+  "grant": "CONSUMED_ONCE_NO_RETRY_NO_RESET_NO_ADDITIONAL_ACTIVATION",
+  "plan_sha256": "0a647bf59376af42848f767b67c7b5930904ca93f6d671cbc3f8afdb52cfca08",
+  "source_edits": 0,
+  "output_path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-native-build-supply-20261031-01\\compile-link-14-51-execution-1",
+  "actual_caller": {
+    "combined_tool_output": "STOP: FILE_SIZE_BOUND\r\n",
+    "pending_tool_promise": false,
+    "stdout_stderr_separation": "Not separately captured by outer tool;source uses Console.Error;no compiler child streams created",
+    "process_session_id": 99998,
+    "exit_code": 1,
+    "completion_chunk": "b9c0cd",
+    "launch_chunk": "31fe6c",
+    "wrapper_start_utc_from_saved_intent": "2026-10-31T15:54:49.7773760Z",
+    "wrapper_pid_from_saved_intent": 48700,
+    "session_completed": true
+  },
+  "saved_stop": {
+    "status": "FAILED_STOP",
+    "reason": "FILE_SIZE_BOUND",
+    "no_retry": true,
+    "no_overlap": true,
+    "termination_requests": 0,
+    "preserve_outputs": true,
+    "observation": "NO_PENDING_OWNED_LIFETIME"
+  },
+  "artifacts": [
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-native-build-supply-20261031-01\\compile-link-14-51-execution-1\\intent.json",
+      "length": 292,
+      "sha256": "6e39c15da4607698314671cbe13261fe8b20286e6adeb76b9c9f9161cb22687d"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-native-build-supply-20261031-01\\compile-link-14-51-execution-1\\stop.json",
+      "length": 215,
+      "sha256": "08cf75ce873fcbf566d254dcb00d2caa00bc87e6fde14698ee56b43207757abd"
+    }
+  ],
+  "post_approved_four_pins": [
+    {
+      "file": "minimal-abi-plan.json",
+      "length": 8513,
+      "sha256": "0a647bf59376af42848f767b67c7b5930904ca93f6d671cbc3f8afdb52cfca08",
+      "match": true
+    },
+    {
+      "file": "minimal-abi-submission.json",
+      "length": 6812,
+      "sha256": "0f0f98605bb8927122a12ce7774dec7ec9ad9ce937eadb681572114d80961789",
+      "match": true
+    },
+    {
+      "file": "run-minimal-abi.ps1",
+      "length": 24462,
+      "sha256": "94b18251e8fc33fe4f368e0713a4470f3c592fba5ff169420edcfed264895195",
+      "match": true
+    },
+    {
+      "file": "minimal-abi-preparation.md",
+      "length": 14155,
+      "sha256": "103f0173c9d06f8904ede5efe149dbc7743db80914113af6e63b4efb04c72100",
+      "match": true
+    }
+  ],
+  "post_plan_input_pins": {
+    "checked": 12,
+    "tool_chunk": "5a0b11",
+    "actual_caller_exit": 0,
+    "mismatches": 0
+  },
+  "boundary": {
+    "static_pe": "NOT_RUN_NO_OUTPUT_IMAGE",
+    "owned_lifetime": "NO_PENDING_OWNED_LIFETIME per stop;real caller completed exit1",
+    "link": "NOT_RUN",
+    "staging": "NOT_RUN;run root contains only intent.json/stop.json",
+    "native_or_produced_image_execution": 0,
+    "kill_cancel_retry": 0,
+    "preflight_manifest": "NOT_PRODUCED",
+    "compile": "NOT_RUN;compile-intent/process/capture absent;source requires intent before Start"
+  },
+  "uncertainty": "FILE_SIZE_BOUND does not record offending path,length,or which Max value;no additional host query attempted;do not guess culprit or installation defect",
+  "scope_result": "NO_COMPILE_LINK_PASS_NO_PRODUCT_OR_ABI_QUALIFICATION",
+  "next_owner": "PM review failed attempt1;any diagnostic/source correction or attempt2 requires separate exactscope/review/activation;do not reset output/grant",
+  "created_utc": "2026-10-31T15:57:23.8500496+00:00"
+}

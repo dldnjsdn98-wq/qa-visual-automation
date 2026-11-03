@@ -1,0 +1,24 @@
+{
+  "verdict": "ACCEPTED",
+  "pm_full_pair_read": true,
+  "completed_error_null_idle": true,
+  "turn": "01a10b7e-5e36-7811-9a7e-e3bee62891bb",
+  "cursor": "895e42e3-93e3-4dab-a3d8-3158e8aea10e:28",
+  "pins": [
+    {
+      "path": ".orchestration/reports/REVIEW-HYPERV-READINESS-001-08-native-result-20261005-01.md",
+      "sha256": "3b234561ce96c8b791de2c90536926ac297f0d77e5ca5d4895a572d47c568a89",
+      "bytes": 13857
+    },
+    {
+      "path": ".orchestration/handoffs/REVIEW-HYPERV-READINESS-001-08-native-result-20261005-01.md",
+      "sha256": "1f747730849c4a016585de81c247e1438a1896f67dbba8326a4406c223201ab0",
+      "bytes": 5348
+    },
+    {
+      "path": ".orchestration/reports/PM-hyperv-native-error-state-check-result-20261005-04.json",
+      "sha256": "3abc9e680e3a6f115d479345dddb20f3f5d91037151cf471a76f7e5a18a8e54a",
+      "bytes": 36973
+    }
+  ]
+}

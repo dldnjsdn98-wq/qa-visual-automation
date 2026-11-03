@@ -1,0 +1,64 @@
+{
+  "pins": [
+    {
+      "path": ".orchestration/reports/HYPERV-READINESS-001-03-native-one-shot-20261005-01/evidence.json",
+      "sha256": "44e28d3cd59d1cc628295c60550b23a2e18ab5fa9ab0119ecfe42a0ede4c6e88",
+      "bytes": 5414
+    },
+    {
+      "path": ".orchestration/reports/HYPERV-READINESS-001-03-native-one-shot-20261005-01.md",
+      "sha256": "03774c2ca9b9d52005f6edce94a60330e39602b1a78ffad33661c24a006c2ca5",
+      "bytes": 9717
+    },
+    {
+      "path": ".orchestration/handoffs/HYPERV-READINESS-001-03-native-one-shot-20261005-01.md",
+      "sha256": "64754b66f60eb592b63655ccfa59c797f6b1f03b74c92985723702046c6f4345",
+      "bytes": 6647
+    },
+    {
+      "path": ".orchestration/reports/HYPERV-READINESS-001-03-native-one-shot-20261005-01/publication-integrity.json",
+      "sha256": "c00d17dc53762ae28af4a1aab6661ba9756637648bbc65371ffe0a95b87fb160",
+      "bytes": 4296
+    },
+    {
+      "path": ".orchestration/reports/PM-hyperv-r5-native-admission-inputs-20261005-01.json",
+      "sha256": "d62472d66bb1230d1936c5d733a0c8681b7923710f0cb7e2a52312c4b1e32e89",
+      "bytes": 14176
+    },
+    {
+      "path": ".orchestration/handoffs/HYPERV-READINESS-001-native-one-shot-20261005-01.md",
+      "sha256": "89af6a6c2d9fdd8b0230a7a57a199c7e1bb8b0e028a44971b1c7447353370ad3",
+      "bytes": 8440
+    },
+    {
+      "path": "docs/architecture/hyperv-readiness-amendment.md",
+      "sha256": "f25122df0d90d03a76c9d64d7df216f8b90de048ea954738ce062864308da0a4",
+      "bytes": 35831
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/readiness.ps1",
+      "sha256": "165d01e64a931ae874ee4892aeda2cc7ac1343075a07b83846364f5c40e87670",
+      "bytes": 12167
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/agent-binding.js.txt",
+      "sha256": "a08c2045a52ea8b39e4e6ea8a357527f033f03c48033c13fd669fc6e531e9260",
+      "bytes": 20347
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r5-01/invocation-r5.json",
+      "sha256": "d8777d49ac381a6e29057df316faf4d9062a47682b7248231623feb8fa7096d6",
+      "bytes": 15166
+    },
+    {
+      "path": ".orchestration/reports/REVIEW-HYPERV-READINESS-001-08-r5-implementation-01.md",
+      "sha256": "a9c2e5c19ea6f90d8098bd42faf924f1ac2e03f21ca6e8ecc144831a5fc191d6",
+      "bytes": 22472
+    },
+    {
+      "path": ".orchestration/handoffs/REVIEW-HYPERV-READINESS-001-08-r5-implementation-01.md",
+      "sha256": "02ab49137bc1cd6b497fe66fbc98ced9157e78a792f93f951d7bd1aab5077b8a",
+      "bytes": 2059
+    }
+  ]
+}

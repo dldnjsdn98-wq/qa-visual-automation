@@ -1,0 +1,99 @@
+{
+  "purpose": "PRECREATE_NATIVE_ENTRY_FIXED_FAKE_01",
+  "attempt": 1,
+  "authorized_this_dispatch": 1,
+  "automatic_second": false,
+  "root": "C:/Dev/qa-visual-automation",
+  "writer_stopped": true,
+  "requested_model": "gpt-6.1-sol",
+  "requested_reasoning": "medium",
+  "actual_model": "unverified",
+  "interpreter": "C:/Dev/qa-visual-automation/.venv/Scripts/python.exe",
+  "interpreter_current_binary_pin": "UNKNOWN_NOT_READ",
+  "argv": [
+    "-B",
+    "-m",
+    "pytest",
+    "-q",
+    "-rs",
+    "-p",
+    "no:cacheprovider",
+    "--noconftest",
+    "--maxfail=1",
+    "tests/ocr/test_preparation_native_entry.py",
+    "--junitxml=.orchestration/reports/OCR-001-05-precreate-native-entry-source-20261030-01/pytest-01.xml"
+  ],
+  "environment": {
+    "PYTEST_ADDOPTS": "",
+    "PYTEST_PLUGINS": "",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "PYTEST_DISABLE_PLUGIN_AUTOLOAD": "1"
+  },
+  "risk_review": {
+    "bytes": 9145,
+    "sha256": "7e77f42946c348b3c5609e39076b4de940298e499e0f7b82012bbc4446baff2f",
+    "path": ".orchestration/reports/REVIEW-OCR-001-08-precreate-native-entry-fixed-fake-risk-20261030-01.md"
+  },
+  "inputs": [
+    {
+      "path": ".orchestration/handoffs/OCR-001-05-precreate-native-entry-source-20261030-01.md",
+      "bytes": 8551,
+      "sha256": "c3b5ced8a74b9bd1eff6f5316c3376775f9ab5bb034d84a86d37882382b0001e",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": "worker/ocr/preparation_native_entry.py",
+      "bytes": 48646,
+      "sha256": "f6b842381ade66e2140560f6e7358fc69ee24ad1fe5e333d5e899f4a23ef986e",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": "tests/ocr/test_preparation_native_entry.py",
+      "bytes": 44593,
+      "sha256": "457ae0ff277a9ec54d2a2702f2d116abee99db304cf46368278992430783ae12",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": "worker/ocr/preparation_guard.py",
+      "bytes": 20910,
+      "sha256": "18bd7a2496a9122dd04e516cdb30dbbe7c2c981262804253949a2931e781a294",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": "worker/ocr/preparation_windows_binding.py",
+      "bytes": 27063,
+      "sha256": "9338f17a131131448faa6971c980d3dc6195fdc891dd4a0d9c6b05a91b7ba3be",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": "worker/ocr/preparation_probe_supervisor.py",
+      "bytes": 31356,
+      "sha256": "06d742e281e59697950d337411053c3d5c872bd37ad5e53e864bf71b7b44b728",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": "pyproject.toml",
+      "bytes": 1064,
+      "sha256": "55aff766409ac914d161f7c42ddfda7e8a8f8d80213791af6b23fe595423ce57",
+      "ancestry_nonreparse": true
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 29346,
+      "sha256": "4ef46366c50c315319ec19c73a54951bc04db326f416f8531631ceedeb6f1e80",
+      "ancestry_nonreparse": true
+    }
+  ],
+  "started_utc": "2026-10-30T05:20:26.1472833Z",
+  "observed_utc": null,
+  "pid": null,
+  "started": false,
+  "completion": "NOT_STARTED",
+  "exit_code": null,
+  "error": null,
+  "wait_limit_seconds": 20,
+  "stdout_redirect_hardcap": false,
+  "real_probe_processes": 0,
+  "real_win32_calls": 0,
+  "source_edits": 0
+}

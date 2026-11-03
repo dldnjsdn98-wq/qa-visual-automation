@@ -1,0 +1,30 @@
+{
+  "revision": "prototype-ocr31210-guard-20261009-01",
+  "target_thread_id": "01a06f36-8c18-7e01-8783-34f726415b9b",
+  "delivery": "SEND_TOOL_SUCCESS",
+  "review_started": "UNVERIFIED",
+  "review_completed": "UNVERIFIED",
+  "no_acknowledgement_poll": true,
+  "report": {
+    "bytes": 10222,
+    "sha256": "5aeefadf5597dc3edb462964680e8b5a7b3333288dde2a669f7fd1fbc224756a"
+  },
+  "handoff": {
+    "bytes": 4916,
+    "sha256": "9ce45b44a8a802d0e119f311df393a2b0629e4d1e3eb28027049b3d3c2c64a11"
+  },
+  "evidence_manifest": {
+    "bytes": 3281,
+    "sha256": "465a63a6457dc65c3bea71e9ffedda775cf783bd284e3d3433841da95ef047cd"
+  },
+  "note": "Delivery receipt written after the immutable 14-file evidence manifest; not included in test evidence manifest.",
+  "tool_result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"threadId\":\"01a06f36-8c18-7e01-8783-34f726415b9b\"}"
+      }
+    ],
+    "isError": false
+  }
+}

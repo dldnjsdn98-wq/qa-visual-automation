@@ -1,0 +1,57 @@
+{
+  "task": "FRONTEND-OCR-001",
+  "owner": "04",
+  "requested_model": "gpt-6.1-sol",
+  "requested_reasoning": "high",
+  "actual_model": "unverified",
+  "cwd": "C:/Dev/qa-visual-automation/frontend",
+  "exact_command": "$env:QA_API_BASE_URL = ''\n$env:NODE_OPTIONS = ($env:NODE_OPTIONS + ' --require=C:/Dev/qa-visual-automation/frontend/scripts/trace-vitest-net-use.cjs').Trim()\n$observeStart = [DateTime]::UtcNow.ToString('o')\nWrite-Output \"START_UTC=$observeStart\"\nnpm.cmd test -- tests/image-recovery.test.tsx\n$observeExit = $LASTEXITCODE\nWrite-Output \"END_UTC=$([DateTime]::UtcNow.ToString('o'))\"\nWrite-Output \"EXIT_CODE=$observeExit\"\nexit $observeExit",
+  "env_delta": {
+    "QA_API_BASE_URL": "",
+    "NODE_OPTIONS": "Preserve inherited value privately; append only --require=C:/Dev/qa-visual-automation/frontend/scripts/trace-vitest-net-use.cjs",
+    "scope": "command process and inheriting npm/config/Vitest/Node descendants"
+  },
+  "launches": 1,
+  "max_launches": 1,
+  "start_utc": "2026-10-30T09:42:19.9101131Z",
+  "end_utc": "2026-10-30T09:42:42.9417464Z",
+  "initial_chunk": "ad466f",
+  "session_id": 90999,
+  "polls": [
+    {
+      "chunk": "ac0ec6",
+      "session_id": 90999,
+      "exit_code": 0
+    }
+  ],
+  "terminal_exit_code": 0,
+  "ongoing_session": false,
+  "app_lineage": [
+    {
+      "turn_id": "01a18c2f-8c22-7293-9058-9c674093a0ce",
+      "item_id": "exec-d7f47c78-0dce-445b-aca5-4c76eb40ea82",
+      "status": "completed",
+      "exitCode": 0,
+      "durationMs": 23205
+    }
+  ],
+  "source_edits": 0,
+  "pins": 15,
+  "pre_post_match": true,
+  "trace_records": [
+    {
+      "event": "spawn-attempt",
+      "pid": 45696,
+      "call": 1,
+      "executableClass": "WINDOWS_SYSTEM32_CMD",
+      "commandSignature": "NET_USE_TOKEN_PRESENT",
+      "argc": 5
+    }
+  ],
+  "capture": "COMPLETE_RETURNED_START_AND_FINAL_OUTPUT_NO_TRUNCATION_INDICATOR",
+  "display_budget_tokens_per_call": 4000,
+  "hard_aggregate_capture_bound_claimed": false,
+  "result": "ONE_IMAGE_RECOVERY_TEST_PASS",
+  "cause_or_enforcer": "UNKNOWN",
+  "preview_five_tests": "NOT_RUN"
+}

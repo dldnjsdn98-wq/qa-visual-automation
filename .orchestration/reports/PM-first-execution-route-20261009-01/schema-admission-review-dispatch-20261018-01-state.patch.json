@@ -1,0 +1,53 @@
+{
+  "operations": [
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "isolated_db_config",
+        "schema_admission",
+        "status"
+      ],
+      "expected": "IN_PROGRESS_SOURCE_PURE_PREPARATION",
+      "value": "SOURCE_PURE_SUBMITTED_INDEPENDENT_REVIEW_DISPATCHED"
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "isolated_db_config",
+        "schema_admission",
+        "review"
+      ],
+      "expected": "WAIT_OWNER_SUBMISSION",
+      "value": "08_SEND_SUCCEEDED_PENDING"
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "isolated_db_config",
+        "schema_admission",
+        "submission"
+      ],
+      "expected": null,
+      "value": {
+        "report": ".orchestration/reports/BACKEND-OCR-001-03-schema-admission-20261018-01.md",
+        "report_sha256": "e38801e285a7c5a4e864f1a255dfe79da78bd3be337dfb1cb061b384f58ff1cd",
+        "handoff_sha256": "e5cd9ac33edc551abb421a436b721879c2246ab0775adefc801e76fd7d9e5fa9",
+        "entry_sha256": "17fbc77971e16c67aba3bb29f3b5afcc112ce0a50976a27f4e7a0aeaec7f585d",
+        "manifest_sha256": "14c1f78fd12c85cf6b0ccd8072f6624418bd982a1ebd452e0024c0c92bf19ea1",
+        "PM_whole_read_pair": true,
+        "PM_five_pins_match": true,
+        "owner_pure_passed": 321,
+        "owner_pure_failed": 0,
+        "PM_tests_executed": 0,
+        "SQL_Python_runtime": "NOT_RUN",
+        "actual_schema": "UNKNOWN",
+        "review_requested_model": "gpt-6.1-sol/high",
+        "review_actual_model": "unverified",
+        "access_incident": "Owner broad rg touched seven historical denied evidence paths; reported no retry/bypass. Exact allowed paths only for review."
+      }
+    }
+  ]
+}

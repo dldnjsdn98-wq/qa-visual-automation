@@ -1,0 +1,46 @@
+{
+  "operations": [
+    {
+      "value": "IN_PROGRESS",
+      "expected": "READY",
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_ready_preparation_20261023",
+        "source_diagnosis_20261024",
+        "independent_review",
+        "status"
+      ]
+    },
+    {
+      "value": true,
+      "expected": false,
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_ready_preparation_20261023",
+        "source_diagnosis_20261024",
+        "independent_review",
+        "dispatch_delivered"
+      ]
+    },
+    {
+      "value": {
+        "turn_status": "inProgress",
+        "turn": "01a1697b-1049-7001-a213-7437a791378d",
+        "thread_status": "active",
+        "cursor": "7193ab99-1ceb-4cf5-9f82-2c7feb6bad83:23",
+        "thread": "01a06d9e-1f60-74e0-b8f2-c5af626c0f32"
+      },
+      "expected": null,
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_ready_preparation_20261023",
+        "source_diagnosis_20261024",
+        "independent_review",
+        "start_observation"
+      ]
+    }
+  ]
+}

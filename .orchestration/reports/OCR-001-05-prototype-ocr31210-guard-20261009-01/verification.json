@@ -1,0 +1,79 @@
+{
+  "revision": "prototype-ocr31210-guard-20261009-01",
+  "verified_at": "2026-10-09T22:15:24.0198866+09:00",
+  "attempts": [
+    {
+      "attempt": 1,
+      "status": "FAILED",
+      "exit_code": 1,
+      "owner_shell_pid": 53928,
+      "started_at": "2026-10-09T22:13:52.2182023+09:00",
+      "finished_at": "2026-10-09T22:13:54.0682565+09:00",
+      "synchronous_completion": true,
+      "tests": "202",
+      "failures": "1",
+      "errors": "0",
+      "skipped": "0",
+      "oracle_cases": 39,
+      "oracle_failures": 0
+    },
+    {
+      "attempt": 2,
+      "status": "PASS",
+      "exit_code": 0,
+      "owner_shell_pid": 43956,
+      "started_at": "2026-10-09T22:14:52.6806467+09:00",
+      "finished_at": "2026-10-09T22:14:53.85796+09:00",
+      "synchronous_completion": true,
+      "tests": "202",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "oracle_cases": 39,
+      "oracle_failures": 0
+    }
+  ],
+  "final_input_checks": [
+    {
+      "path": "worker/ocr/preparation_guard.py",
+      "bytes": 20910,
+      "sha256": "18bd7a2496a9122dd04e516cdb30dbbe7c2c981262804253949a2931e781a294",
+      "matches_attempt02": true
+    },
+    {
+      "path": "tests/ocr/test_preparation_guard.py",
+      "bytes": 30768,
+      "sha256": "ab925fb9df7f5affc7072dea9e535d44c4cbf6b2e221ce064f17f9540021f248",
+      "matches_attempt02": true
+    },
+    {
+      "path": "tests/ocr/preparation_guard_fixtures.py",
+      "bytes": 11065,
+      "sha256": "533c7457e8c4febe68253839d8aeddd2128ca08e4adfaf8169dd60f1be4cde3f",
+      "matches_attempt02": true
+    },
+    {
+      "path": "docs/architecture/ocr31210-candidate-preparation-20261009-01.md",
+      "bytes": 30357,
+      "sha256": "3dd2f191eed9288decfee9cf5975afc69bbb9287e998a7d677053ec7f37f1d0f",
+      "matches_attempt02": true
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 15721,
+      "sha256": "99145b016db5b87c3f37bddd9bda2d8118d57ec0a626b433773bc4b4c38e89be",
+      "matches_attempt02": true
+    },
+    {
+      "path": ".orchestration/handoffs/PM-ocr31210-guard-implementation-20261009-01.md",
+      "bytes": 5014,
+      "sha256": "a4fcd07c33225899f8005cdad864bfa4c17f8974020e5f70b9b1f9515f9421a6",
+      "matches_attempt02": true
+    }
+  ],
+  "maximum_attempts": 2,
+  "used_attempts": 2,
+  "further_invocations_authorized": false,
+  "native_or_live_evidence": "NOT_RUN",
+  "independent_review": "PENDING_PM_ASSIGNMENT"
+}

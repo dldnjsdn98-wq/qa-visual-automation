@@ -1,0 +1,23 @@
+{
+  "status": "DELIVERED",
+  "recipient": "01a0d49d-f040-7e93-954c-25fcebdae0a8",
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"threadId\":\"01a0d49d-f040-7e93-954c-25fcebdae0a8\"}"
+      }
+    ],
+    "isError": false
+  },
+  "scope": "Saved endpoint origin findings and next direction choice",
+  "recipientExecution": "UNVERIFIED",
+  "userChoice": "PENDING",
+  "activation": false,
+  "sharedSync": {
+    "status": "PASS",
+    "records_equal": true,
+    "task_count": 66,
+    "old_accepted_evidence_preserved": true
+  }
+}

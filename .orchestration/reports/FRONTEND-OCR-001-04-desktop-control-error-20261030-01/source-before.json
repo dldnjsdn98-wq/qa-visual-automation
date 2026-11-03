@@ -1,0 +1,7 @@
+{
+  "chunk_id": "10e8f9",
+  "wall_time_seconds": 0.2696059,
+  "exit_code": 0,
+  "original_token_count": 87,
+  "output": "[\r\n  {\r\n    \"path\": \"frontend/lib/desktop-control-error.ts\",\r\n    \"bytes\": 5714,\r\n    \"sha256\": \"2993E3610A834DD343CBE6B44C8011911E91981F27A0DB8782CE45F9D3254B4A\"\r\n  },\r\n  {\r\n    \"path\": \"frontend/tests/desktop-control-error.test.ts\",\r\n    \"bytes\": 14249,\r\n    \"sha256\": \"B9726CAFBC8C4AE585C5FCB1E31BD6B0DF05BF13972F26F44FC6C93F6C3F4193\"\r\n  }\r\n]\r\n"
+}

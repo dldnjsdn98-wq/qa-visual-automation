@@ -1,0 +1,139 @@
+{
+  "execution": {
+    "startedAt": "2026-10-30T11:23:16.991Z",
+    "finishedAt": "2026-10-30T11:23:17.458Z",
+    "command": "node docs/progress-tracker-11/verify-session-progress.cjs",
+    "cwd": "C:/Dev/qa-visual-automation",
+    "invocations": 1,
+    "result": {
+      "chunk_id": "a370e7",
+      "wall_time_seconds": 0.2872672,
+      "exit_code": 0,
+      "original_token_count": 480,
+      "output": "{\n  \"purpose\": \"Scoped session calculation, classification and standalone injected DOM only\",\n  \"checks\": [\n    {\n      \"name\": \"known scoped progress rounds item completion, not test-case totals\",\n      \"result\": \"PASS\"\n    },\n    {\n      \"name\": \"unknown and empty denominator never fabricate zero or NaN percent\",\n      \"result\": \"PASS\"\n    },\n    {\n      \"name\": \"blocked scope can have complete code items without product completion\",\n      \"result\": \"PASS\"\n    },\n    {\n      \"name\": \"review, environment, unknown UI wait and user action stay separate\",\n      \"result\": \"PASS\"\n    },\n    {\n      \"name\": \"user action requires a current exact user approval, not internal review or stale history\",\n      \"result\": \"PASS\"\n    },\n    {\n      \"name\": \"false completion, duplicate role, future observation, and unknown done evidence rejected\",\n      \"result\": \"PASS\"\n    },\n    {\n      \"name\": \"array or object enum and role id cannot pass via string coercion\",\n      \"result\": \"PASS\"\n    },\n    {\n      \"name\": \"safe local evidence links reject URLs, traversal, encoded pseudo-protocol and control characters\",\n      \"result\": \"PASS\"\n    },\n    {\n      \"name\": \"old published state stays valid while sessions participate in new content binding\",\n      \"result\": \"PASS\"\n    },\n    {\n      \"name\": \"schemas retain historical compatibility and declare optional session structure\",\n      \"result\": \"PASS\"\n    },\n    {\n      \"name\": \"full standalone UI renders scoped metrics, current blocker/next owner/evidence and never writes notes\",\n      \"result\": \"PASS\"\n    },\n    {\n      \"name\": \"shared browser calculation matches node and untrusted text stays text nodes\",\n      \"result\": \"PASS\"\n    },\n    {\n      \"name\": \"bad session data fails closed visibly, not as zero percent or a live state\",\n      \"result\": \"PASS\"\n    }\n  ],\n  \"passed\": 13,\n  \"failed\": 0,\n  \"native\": false,\n  \"browser\": false,\n  \"publication\": false\n}\n"
+    }
+  },
+  "dispatch": "session-progress-test-dispatch-20261030-01-r1.json",
+  "dispatchSha256": "d4726a0ef593380a037ac6799e27e0d18b557d20dc3cf26df8dea93e725f60ad",
+  "postInputs": [
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/session-progress.cjs",
+      "bytes": 4714,
+      "sha256": "b6002516d18a92a6e57ed4e769b8637b296d0b036fc577610b5a6435b8ba0268",
+      "match": true
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/tracker-model.cjs",
+      "bytes": 11610,
+      "sha256": "b482cafcebd40333ba3e88362e6f0babad1062928b608b532a3a17bbd1b8f5ea",
+      "match": true
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/tracker-input.schema.json",
+      "bytes": 12444,
+      "sha256": "d22fc186b94d39ca1b9cf482788391b3119fecf57aa163827a53b6212c1a3b9d",
+      "match": true
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/tracker-state.schema.json",
+      "bytes": 13588,
+      "sha256": "6acfd9ab3b8e6caff9c43b46993532b849b6bda5ae684c647573114daaa9c6eb",
+      "match": true
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/tracker-input.json",
+      "bytes": 26771,
+      "sha256": "a9cfbc3dc0a0acbac88a3b56380f7f3eeff0b5fed1edd87e9f14d1b4441ed1a4",
+      "match": true
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/tracker-template.html",
+      "bytes": 74128,
+      "sha256": "1cacc79017fa23a656ce738bbdd664f1e2eedac38d2a6b42e7908b25aa6fa03d",
+      "match": true
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/verify-session-progress.cjs",
+      "bytes": 9786,
+      "sha256": "46b3261ca0e05696f12908051a53e3e7f75d3acf0b351020de110cb9ddd6feb2",
+      "match": true
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/index.html",
+      "bytes": 71583,
+      "sha256": "d528d047ba41df3c53a67a3a84684393f9dfa4d92400899d3f32b11adef481a3",
+      "match": true
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/tracker-state.json",
+      "bytes": 11377,
+      "sha256": "663f22b419c533782687427afbf76016daa2c63b144fa209638ed0049dd29922",
+      "match": true
+    }
+  ],
+  "result": {
+    "purpose": "Scoped session calculation, classification and standalone injected DOM only",
+    "checks": [
+      {
+        "name": "known scoped progress rounds item completion, not test-case totals",
+        "result": "PASS"
+      },
+      {
+        "name": "unknown and empty denominator never fabricate zero or NaN percent",
+        "result": "PASS"
+      },
+      {
+        "name": "blocked scope can have complete code items without product completion",
+        "result": "PASS"
+      },
+      {
+        "name": "review, environment, unknown UI wait and user action stay separate",
+        "result": "PASS"
+      },
+      {
+        "name": "user action requires a current exact user approval, not internal review or stale history",
+        "result": "PASS"
+      },
+      {
+        "name": "false completion, duplicate role, future observation, and unknown done evidence rejected",
+        "result": "PASS"
+      },
+      {
+        "name": "array or object enum and role id cannot pass via string coercion",
+        "result": "PASS"
+      },
+      {
+        "name": "safe local evidence links reject URLs, traversal, encoded pseudo-protocol and control characters",
+        "result": "PASS"
+      },
+      {
+        "name": "old published state stays valid while sessions participate in new content binding",
+        "result": "PASS"
+      },
+      {
+        "name": "schemas retain historical compatibility and declare optional session structure",
+        "result": "PASS"
+      },
+      {
+        "name": "full standalone UI renders scoped metrics, current blocker/next owner/evidence and never writes notes",
+        "result": "PASS"
+      },
+      {
+        "name": "shared browser calculation matches node and untrusted text stays text nodes",
+        "result": "PASS"
+      },
+      {
+        "name": "bad session data fails closed visibly, not as zero percent or a live state",
+        "result": "PASS"
+      }
+    ],
+    "passed": 13,
+    "failed": 0,
+    "native": false,
+    "browser": false,
+    "publication": false
+  },
+  "cycle": "FIRST_PASS_STOP_1_OF_MAX2_NO_FURTHER_RUN",
+  "actualModel": "unverified",
+  "baselineUnchanged": true
+}

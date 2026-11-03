@@ -274,7 +274,10 @@ def _decode(source_bytes: bytes, width: int, height: int):
     try:
         import numpy as np
         from PIL import Image, UnidentifiedImageError
+    except ImportError as error:
+        raise AdapterError("ENGINE_UNAVAILABLE", "OCR") from error
 
+    try:
         with Image.open(io.BytesIO(source_bytes)) as source:
             if source.width != width or source.height != height:
                 raise AdapterError("INPUT_HASH_MISMATCH", "OCR")

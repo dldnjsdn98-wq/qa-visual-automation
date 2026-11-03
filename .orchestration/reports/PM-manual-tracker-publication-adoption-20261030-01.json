@@ -1,0 +1,34 @@
+{
+  "operations": [
+    {
+      "expected": null,
+      "keys": [
+        "manual_tracker_publication_20261030"
+      ],
+      "value": {
+        "receipt_sha256": "31a36ca1de837aaf6a59199511ca8bbc4dfa3d6aa82261c3b74290b563da6bd4",
+        "requested_model": "gpt-6.1-sol/medium",
+        "command": "node docs/progress-tracker-11/publish-tracker.cjs",
+        "review_handoff": ".orchestration/handoffs/REVIEW-PROGRESS-11-manual-session-refresh-20261030-01.md",
+        "receipt": "docs/progress-tracker-11/tracker-publication-20261030144633719.json",
+        "state_sha256": "2daea848d1f0906215163cb1a76332a4b6c17f95a15173a79ba31a2a107c1b64",
+        "published_at": "2026-10-30T14:46:33.719Z",
+        "scheduled": "UNKNOWN/3UNVERIFIED preserved",
+        "snapshot_at": "2026-10-30T14:33:06.605Z",
+        "status": "PUBLISHED_AND_PM_ADOPTED",
+        "tests": "NOT_RUN",
+        "artifact": "docs/progress-tracker-11/index.html",
+        "result": "docs/progress-tracker-11/manual-session-publication-result-20261030-01.json",
+        "publication_revision": 5,
+        "content_revision": 6,
+        "artifact_sha256": "118ef85037112b47b442ea0b57afe487254d835773abd15bb954f9c052159866",
+        "browser": "NOT_RUN",
+        "actual_model": "unverified",
+        "execution": "One invocation;26a870;exit0;no session;no repeat",
+        "verification": "PM read final result/receipt, six current hashes matched;owner canonical/sourceDigest readback matched",
+        "owner": "11",
+        "sessions": 11
+      }
+    }
+  ]
+}

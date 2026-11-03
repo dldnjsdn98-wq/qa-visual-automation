@@ -1,0 +1,35 @@
+{
+  "exe": "C:/Dev/qa-visual-automation/.venv/Scripts/python.exe",
+  "argv": [
+    "-B",
+    "-m",
+    "pytest",
+    "-q",
+    "-p",
+    "no:cacheprovider",
+    "--noconftest",
+    "tests/backend/test_desktop_builder_binding.py",
+    "-k",
+    "compile_only_slice",
+    "--basetemp=C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/pytest-1",
+    "--tb=short"
+  ],
+  "environment": {
+    "set": {
+      "PYTEST_DISABLE_PLUGIN_AUTOLOAD": "1",
+      "PYTHONDONTWRITEBYTECODE": "1"
+    },
+    "unset": [
+      "PYTEST_ADDOPTS",
+      "PYTEST_PLUGINS",
+      "PYTHONOPTIMIZE",
+      "PYTHONPATH",
+      "PYTHONHOME",
+      "PYTHONSTARTUP"
+    ],
+    "scope": "CHILD_ONLY;inheritedvaluesnotlogged"
+  },
+  "wait_ms": 60000,
+  "drain_ms": 10000,
+  "kill_permitted": false
+}

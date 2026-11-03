@@ -1,0 +1,251 @@
+{
+  "schema_version": 1,
+  "profile": "closed-startup/1",
+  "requested_model": "gpt-6.1-sol/high",
+  "actual_model": "unverified",
+  "closure_review_status": "DERIVATIVE_CANDIDATE_UNRESOLVED_NOT_BUILDABLE",
+  "bootstrap_version": 1,
+  "host_filename": "b_host.exe",
+  "host_publisher_sha256": null,
+  "selection_evidence": {
+    "dependency_selection_owner": "Reused prior exact supply observations; current accepted source pins and readonly dependency preparation",
+    "python_metadata": ".venv/pyvenv.cfg records Python 3.12.10. Public python.org Sigstore bundle message digest and artifact HEAD Content-Length observed 2026-10-31; no payload downloaded and no Sigstore signature qualification claimed",
+    "pypi": "Exact public wheel filename, length and SHA256 from installed_verifier.VERIFICATION_DEPENDENCIES, observed 2026-10-31; no download/install",
+    "npm": "Electron45.2.1 public npm registry metadata reported by04 via parent; npm wrapper integrity is NOT Electron runtime ZIP integrity"
+  },
+  "cpython": {
+    "implementation": "CPython",
+    "version": "3.12.10",
+    "architecture": "win_amd64",
+    "api": "Python.h CPython 3.12 PyConfig_InitIsolatedConfig/Py_InitializeFromConfig; delayed python312.dll",
+    "dll_path": "runtime/python312.dll",
+    "stdlib_zip_path": "runtime/python312.zip",
+    "distribution_artifact": {
+      "filename": "python-3.12.10-embed-amd64.zip",
+      "url": "https://www.python.org/ftp/python/3.12.10/python-3.12.10-embed-amd64.zip",
+      "sha256": "4acbed6dd1c744b0376e3b1cf57ce906f9dc9e95e68824584c8099a63025a3c3",
+      "length": 11133606,
+      "digest_metadata_url": "https://www.python.org/ftp/python/3.12.10/python-3.12.10-embed-amd64.zip.sigstore",
+      "digest_source": "messageSignature.messageDigest SHA2_256 SsvtbdHHRLA3bjsc9XzpBvncnpXmiCRYTICZpjAlo8M=; public metadata observation, not verified Sigstore identity",
+      "length_source": "HTTP HEAD Content-Length 11133606; response200",
+      "archive_members": []
+    },
+    "unresolved": "Exact unpacked DLL/stdlib/PYD/runtime dependency pins and supply qualification are missing. Do not infer them from the development interpreter or from the observed supply archive digest."
+  },
+  "packages": [
+    {
+      "distribution": "tuf",
+      "version": "6.0.0",
+      "filename": "tuf-6.0.0-py3-none-any.whl",
+      "sha256": "458f663a233d95cc76dde0e1a3d01796516a05ce2781fefafebe037f7729601a",
+      "length": 54774,
+      "metadata_url": "https://pypi.org/pypi/tuf/6.0.0/json",
+      "api": [
+        "tuf.ngclient._internal.trusted_metadata_set.TrustedMetadataSet",
+        "tuf.ngclient.config.EnvelopeType"
+      ],
+      "archive_members": null
+    },
+    {
+      "distribution": "securesystemslib",
+      "version": "1.3.1",
+      "filename": "securesystemslib-1.3.1-py3-none-any.whl",
+      "sha256": "2e5414bbdde33155a91805b295cbedc4ae3f12b48dccc63e1089093537f43c81",
+      "length": 871380,
+      "metadata_url": "https://pypi.org/pypi/securesystemslib/1.3.1/json",
+      "api": [
+        "securesystemslib.signer.SSlibKey"
+      ],
+      "archive_members": null
+    },
+    {
+      "distribution": "cryptography",
+      "version": "46.0.3",
+      "filename": "cryptography-46.0.3-cp311-abi3-win_amd64.whl",
+      "sha256": "a9a3008438615669153eb86b26b61e09993921ebdd75385ddd748702c5adfddb",
+      "length": 3514451,
+      "metadata_url": "https://pypi.org/pypi/cryptography/46.0.3/json",
+      "api": [
+        "cryptography.hazmat.primitives.asymmetric.ed25519.Ed25519PublicKey"
+      ],
+      "native_module": "cryptography.hazmat.bindings._rust",
+      "archive_members": null
+    },
+    {
+      "distribution": "cffi",
+      "version": "2.0.0",
+      "filename": "cffi-2.0.0-cp312-cp312-win_amd64.whl",
+      "sha256": "da68248800ad6320861f129cd9c1bf96ca849a2771a59e0344e88681905916f5",
+      "length": 183557,
+      "metadata_url": "https://pypi.org/pypi/cffi/2.0.0/json",
+      "native_module": "_cffi_backend",
+      "archive_members": null
+    },
+    {
+      "distribution": "pycparser",
+      "version": "2.23",
+      "filename": "pycparser-2.23-py3-none-any.whl",
+      "sha256": "e5c6e8d3fbad53479cab09ac03729e0a9faf2bee3db8208a550daf5af81a5934",
+      "length": 118140,
+      "metadata_url": "https://pypi.org/pypi/pycparser/2.23/json",
+      "archive_members": null
+    },
+    {
+      "distribution": "urllib3",
+      "version": "2.6.3",
+      "filename": "urllib3-2.6.3-py3-none-any.whl",
+      "sha256": "bf272323e553dfb2e87d9bfd225ca7b0f467b919d7bbd355436d3fd37cb0acd4",
+      "length": 131584,
+      "metadata_url": "https://pypi.org/pypi/urllib3/2.6.3/json",
+      "archive_members": null
+    },
+    {
+      "distribution": "rfc8785",
+      "version": "0.1.4",
+      "filename": "rfc8785-0.1.4-py3-none-any.whl",
+      "sha256": "520d690b448ecf0703691c76e1a34a24ddcd4fc5bc41d589cb7c58ec651bcd48",
+      "length": 9240,
+      "metadata_url": "https://pypi.org/pypi/rfc8785/0.1.4/json",
+      "api": [
+        "rfc8785.dumps(value) -> bytes"
+      ],
+      "archive_members": null
+    }
+  ],
+  "electron": {
+    "version": "45.2.1",
+    "architecture": "win32-x64",
+    "npm_metadata": {
+      "registry": "https://registry.npmjs.org/electron/45.2.1",
+      "dist_integrity": "sha512-t433yuo8Kh8WG/mTStnPRT/NtpWw8A+caNLJgeU0tS/FlfOkeNEntFsac4ViLgDxZOmDe7BeSkOANVqrqNHhDA==",
+      "purpose": "npm wrapper package metadata only; not a native runtime artifact pin"
+    },
+    "runtime_zip_sha256": null,
+    "runtime_zip_length": null,
+    "headers_sha256": null,
+    "headers_length": null,
+    "native_abi_qualified": false,
+    "installed_runtime_authority": "Signed installed component catalog verified by installed_verifier; M_RUNTIME artifact required; npm metadata confers no launch authority"
+  },
+  "native_build": {
+    "review_status": "UNRESOLVED_NOT_QUALIFIED",
+    "compiler_version": null,
+    "windows_sdk_version": null,
+    "headers_artifact": null,
+    "import_library_artifact": null,
+    "source_files": [
+      {
+        "path": "desktop/bootstrap/b_host_win.cc",
+        "sha256": "23a5b843799bb42bf3241c68f28b27f3adffab3dea8fcad55ee5251014080fc7",
+        "length": 119472
+      },
+      {
+        "path": "desktop/bootstrap/build_bootstrap.py",
+        "sha256": "e89e825b2b49e314d1144521480da8afcf655b3430d72d32fe3c85a0d34a333c",
+        "length": 34298
+      }
+    ],
+    "crt": "MT",
+    "delay_load": [
+      "python312.dll"
+    ],
+    "compile_sources": [
+      "desktop/bootstrap/b_host_win.cc",
+      "desktop/bootstrap/generated/qa_resources.rc"
+    ],
+    "include_generated": "desktop/bootstrap/generated/qa_bootstrap_manifest.h",
+    "after_signing_addon_input": "desktop/bootstrap/generated/b_build_pins.h",
+    "staged_headers": "desktop/bootstrap/generated/build/include/Python.h",
+    "staged_import_library": "desktop/bootstrap/generated/build/lib/python312.lib",
+    "addon_macros": [
+      "QA_B_IMAGE_SHA256",
+      "QA_B_PUBLISHER_SHA256"
+    ]
+  },
+  "source_files": [
+    {
+      "path": "backend/__init__.py",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "length": 1
+    },
+    {
+      "path": "backend/desktop/__init__.py",
+      "sha256": "659f34dfdd3c788a14056f1183fa93bf2de1b49f34c3eadd64eae3a62d9ef2c2",
+      "length": 77
+    },
+    {
+      "path": "backend/desktop/bootstrap.py",
+      "sha256": "849fb24feb3eeaf2d49fe1cfcc49324aac4708bcd47d49ad5af9cc1ae770f8a0",
+      "length": 2379
+    },
+    {
+      "path": "backend/desktop/coordinator.py",
+      "sha256": "bdd02461a07cf5f1453d333c02487a0746486d2f6f34eae5933611ac22d92d69",
+      "length": 6898
+    },
+    {
+      "path": "backend/desktop/launch_plan.py",
+      "sha256": "4f41f319ce44a5af0a79a27faf4f5ceb0a49e71ca6cbfbebc26f346a578094fa",
+      "length": 2058
+    },
+    {
+      "path": "backend/desktop/windows_owner.py",
+      "sha256": "f89843c794f075736898477aa2855c5baaa0a34252f7787a734f11a4598aa076",
+      "length": 92797
+    },
+    {
+      "path": "backend/desktop/startup_channel.py",
+      "sha256": "8a12c82780727cae48a834c567159a869766b25d7d07a35c315750bebcfc48dd",
+      "length": 19438
+    },
+    {
+      "path": "backend/desktop/api_supervisor.py",
+      "sha256": "0af82f51a3cabe64dc10f2a2e5b0983ab5fe269c4dcf641f2a3d9b6b2cd6756b",
+      "length": 3033
+    },
+    {
+      "path": "backend/desktop/installed_verifier.py",
+      "sha256": "669a5cc3ac1983ead5d0609d0bdde0503c9e630cfac1c1e77696c39558a026a3",
+      "length": 64530
+    },
+    {
+      "path": "backend/desktop/provision_control.py",
+      "sha256": "4825d25b78c570c049c65ef610eeeeea03c1bd2c0e228baf9fdf1368fbe16dde",
+      "length": 9115
+    }
+  ],
+  "runtime_files": null,
+  "member_schema": {
+    "archive_members": "Explicit [{member,archive_path,sha256,length}], including distribution METADATA; no wildcard/discovery",
+    "runtime_files": "Explicit [{artifact,member,path,sha256,length,publisher_sha256,module,signature_binding}]. module is null except exact PYD importer names; paths stay under runtime/",
+    "native_build_files": "headers_artifact/import_library_artifact each require explicit files:[{member,path,sha256,length}], staged only under build/include/ and build/lib/",
+    "signature_binding": "authenticode with selected publisher, or signed-host-resource-manifest for hash-authenticated supply members with no individual Authenticode signature"
+  },
+  "remaining_limitations": [
+    "UNCONFIGURED trust-policy/root/publisher/custodian remain unchanged; source adoption is not build/launch authority",
+    "Current source and native-source SHA256/length are resolved in this NEW candidate; historical live lock is not rewritten",
+    "Fresh selector/bundle are proposal names only; signed seed/component bytes and custodian selection remain UNKNOWN",
+    "All package archive_members and runtime_files/importer closure are UNKNOWN; known wheel hashes are supply metadata, not unpacked qualification",
+    "CPython unpacked DLL/stdlib/PYD closure, headers/import library, compiler/SDK and actual Electron runtime/headers remain UNKNOWN",
+    "namespace_durability_qualification is null; no recipe/evidence/build-binding/OS/NTFS/volume support is invented",
+    "Current owner readonly flush-rights and missing suffix-parent support remain operational HOLD",
+    "Existing builder has no candidate-lock parameter; fixed derivative consumption requires a separately activated source/input binding delta, preserving the historical file",
+    "No download/install/build/load/start/provision/pytest/DB/HTTP/ACL/deletion performed; this candidate intentionally fails reviewed-closure/build gates"
+  ],
+  "fresh_provision": {
+    "seed_target": "provision/seed.json",
+    "seed_bundle_relative": "provision"
+  },
+  "namespace_durability_qualification": null,
+  "preparation_binding": {
+    "status": "PROPOSAL_ONLY_EXECUTION_NOT_AUTHORIZED",
+    "historical_lock_path": "desktop/bootstrap/verification-lock.json",
+    "historical_lock_sha256": "73021aaa1dbed8a68ea1c4836965bb7abcdfd3236e666e72bf77fff8e42f4e4d",
+    "accepted_source_review_sha256": "1c4f7d08eacb219a84e6e23d9b351465c22ddcf2ea418aabff0f2bcdc1db6956",
+    "source_manifest": "source-binding.json",
+    "fresh_selector_status": "PROPOSED_NAMES_FROM_EXISTING_FIXTURES_NOT_SELECTED_CUSTODIAN_TARGETS",
+    "namespace_qualification_status": "UNKNOWN_NOT_SUPPLIED",
+    "consumer_status": "CURRENT_BUILDER_LOCK_CONSTANT_STILL_POINTS_TO_HISTORICAL_FILE",
+    "promotion_status": "NOT_PERFORMED_REQUIRES_SEPARATE_REVIEWED_FIXED_INPUT_BINDING_SOURCE_DELTA"
+  }
+}

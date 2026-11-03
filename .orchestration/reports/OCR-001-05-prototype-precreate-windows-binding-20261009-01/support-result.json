@@ -1,0 +1,104 @@
+{
+  "revision": "prototype-precreate-windows-binding-20261009-01",
+  "support": {
+    "id": "01a12117-531f-76e3-866e-524c4bcfd195",
+    "nickname": "Copernicus",
+    "status": "COMPLETED_CLOSED",
+    "difficulty": "HIGH",
+    "requested_model": "gpt-6.1-sol",
+    "reasoning": "high",
+    "actual_model": "unverified",
+    "test_functions": 49,
+    "python_pytest_native_invocations": "0 NOT_RUN",
+    "final_test": {
+      "bytes": 46462,
+      "sha256": "fd764fff146aa4171ab5dc19a77a56b517131707d63993209b5c722ff6b040d8"
+    },
+    "reviewed_final_source": {
+      "bytes": 27063,
+      "sha256": "9338f17a131131448faa6971c980d3dc6195fdc891dd4a0d9c6b05a91b7ba3be"
+    }
+  },
+  "pretest_alignment": "Parent shorthand treated uncertainty as identity change. Source now invalidates earlier fact to UNKNOWN, retains prior/recheck diagnostics and exact denial/unknown/invalid reason. IDENTITY_CHANGED only on typed successful state/identity differences. No accepted contract/source edits.",
+  "discovery_deviation": {
+    "evidence_source": "Completed support saved-output report; no blocked-target reread",
+    "cwd": "C:\\Dev\\qa-visual-automation",
+    "command": "rg --files --hidden -g '*role05*' -g 'PM-precreate-windows-binding-activation-20261009-01.md' -g '*accepted*contract*' -g '*collector*report*' -g 'preparation_windows_binding.py' -g 'test_preparation_windows_binding.py' -g 'preparation_windows_binding_fixtures.py' .orchestration worker/ocr tests/ocr",
+    "purpose": "Filename discovery; exceeded explicit named-path instruction",
+    "invocations": 1,
+    "exit_code": 1,
+    "blocked": [
+      {
+        "relative_path": ".orchestration\\reports\\BACKEND-OCR-001-native-diagnostic-evidence-03\\windows-identity-03-mokoyye2",
+        "absolute_path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-native-diagnostic-evidence-03\\windows-identity-03-mokoyye2",
+        "raw_reason": "rg: .orchestration\\reports\\BACKEND-OCR-001-native-diagnostic-evidence-03\\windows-identity-03-mokoyye2: 액세스가 거부되었습니다. (os error 5)"
+      },
+      {
+        "relative_path": ".orchestration\\reports\\backend-review-rework-03-full-final-tmp",
+        "absolute_path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\backend-review-rework-03-full-final-tmp",
+        "raw_reason": "rg: .orchestration\\reports\\backend-review-rework-03-full-final-tmp: 액세스가 거부되었습니다. (os error 5)"
+      },
+      {
+        "relative_path": ".orchestration\\reports\\backend-review-rework-03-risk-tmp",
+        "absolute_path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\backend-review-rework-03-risk-tmp",
+        "raw_reason": "rg: .orchestration\\reports\\backend-review-rework-03-risk-tmp: 액세스가 거부되었습니다. (os error 5)"
+      },
+      {
+        "relative_path": ".orchestration\\reports\\backend-review-rework-03-targeted-tmp",
+        "absolute_path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\backend-review-rework-03-targeted-tmp",
+        "raw_reason": "rg: .orchestration\\reports\\backend-review-rework-03-targeted-tmp: 액세스가 거부되었습니다. (os error 5)"
+      },
+      {
+        "relative_path": ".orchestration\\reports\\backend-review-rework-03-full-tmp",
+        "absolute_path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\backend-review-rework-03-full-tmp",
+        "raw_reason": "rg: .orchestration\\reports\\backend-review-rework-03-full-tmp: 액세스가 거부되었습니다. (os error 5)"
+      },
+      {
+        "relative_path": ".orchestration\\reports\\backend-review-rework-03-regression-tmp",
+        "absolute_path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\backend-review-rework-03-regression-tmp",
+        "raw_reason": "rg: .orchestration\\reports\\backend-review-rework-03-regression-tmp: 액세스가 거부되었습니다. (os error 5)"
+      },
+      {
+        "relative_path": ".orchestration\\reports\\REVIEW-UPLOAD-001-rereview-08-receipt-tmp",
+        "absolute_path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\REVIEW-UPLOAD-001-rereview-08-receipt-tmp",
+        "raw_reason": "rg: .orchestration\\reports\\REVIEW-UPLOAD-001-rereview-08-receipt-tmp: 액세스가 거부되었습니다. (os error 5)"
+      },
+      {
+        "relative_path": ".orchestration\\reports\\BACKEND-OCR-001-observer-validation-evidence-12\\primary\\basetemp",
+        "absolute_path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-observer-validation-evidence-12\\primary\\basetemp",
+        "raw_reason": "rg: .orchestration\\reports\\BACKEND-OCR-001-observer-validation-evidence-12\\primary\\basetemp: 액세스가 거부되었습니다. (os error 5)"
+      },
+      {
+        "relative_path": ".orchestration\\reports\\REVIEW-UPLOAD-001-rereview-08-receipt-final-tmp",
+        "absolute_path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\REVIEW-UPLOAD-001-rereview-08-receipt-final-tmp",
+        "raw_reason": "rg: .orchestration\\reports\\REVIEW-UPLOAD-001-rereview-08-receipt-final-tmp: 액세스가 거부되었습니다. (os error 5)"
+      },
+      {
+        "relative_path": ".orchestration\\reports\\REVIEW-UPLOAD-001-rereview-08-a-tmp",
+        "absolute_path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\REVIEW-UPLOAD-001-rereview-08-a-tmp",
+        "raw_reason": "rg: .orchestration\\reports\\REVIEW-UPLOAD-001-rereview-08-a-tmp: 액세스가 거부되었습니다. (os error 5)"
+      },
+      {
+        "relative_path": ".orchestration\\reports\\REVIEW-UPLOAD-001-rereview-08-b-win-tmp",
+        "absolute_path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\REVIEW-UPLOAD-001-rereview-08-b-win-tmp",
+        "raw_reason": "rg: .orchestration\\reports\\REVIEW-UPLOAD-001-rereview-08-b-win-tmp: 액세스가 거부되었습니다. (os error 5)"
+      },
+      {
+        "relative_path": ".orchestration\\reports\\REVIEW-UPLOAD-001-rereview-08-b-live-tmp",
+        "absolute_path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\REVIEW-UPLOAD-001-rereview-08-b-live-tmp",
+        "raw_reason": "rg: .orchestration\\reports\\REVIEW-UPLOAD-001-rereview-08-b-live-tmp: 액세스가 거부되었습니다. (os error 5)"
+      },
+      {
+        "relative_path": ".orchestration\\reports\\R08-WEB-002-review-08-tmp-20260912-a",
+        "absolute_path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\R08-WEB-002-review-08-tmp-20260912-a",
+        "raw_reason": "rg: .orchestration\\reports\\R08-WEB-002-review-08-tmp-20260912-a: 액세스가 거부되었습니다. (os error 5)"
+      }
+    ],
+    "repeated_lookup": false,
+    "blocked_target_reread": false,
+    "escalation": false,
+    "bypass": false,
+    "classification": "Unneeded broad project filename-discovery filesystem access block; not auto-review rejection, not test/native failure",
+    "disposition": "Lookup stopped. Exact authorized inputs suffice; no approval or repeat requested. Preserve affected other-owner evidence folders."
+  }
+}

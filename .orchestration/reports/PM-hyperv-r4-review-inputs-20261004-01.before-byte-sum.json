@@ -1,0 +1,323 @@
+{
+  "schema_version": 1,
+  "task_id": "REVIEW-HYPERV-READINESS-001",
+  "revision": "r4",
+  "root": "C:\\Dev\\qa-visual-automation",
+  "candidate_id": "PREP-HYPERV-READINESS-001/03/r4-01",
+  "candidate_sha256": "b4dae85f12d6440c0c6c4a2f90e1c3b49395d47114aa5ee5860d6d2f03215720",
+  "input_count": 62,
+  "input_bytes": null,
+  "runtime_pin_source": "Exact five before-after runtime rows in recorded receipt;PM separately verified current runtime pins;runtime binaries excluded from reviewer text-data input allocation",
+  "inputs": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "622d7b46d2f59b53205c11ce9261657f37e9651fbab2e6e57ce28f147e01eb2e",
+      "bytes": 9012
+    },
+    {
+      "path": "docs/prompts/03_backend.md",
+      "sha256": "2f522843b5ebfc04ae80c2dce2198382e445f397548c20b05f0d508bdd2ed079",
+      "bytes": 2618
+    },
+    {
+      "path": ".orchestration/handoffs/PREP-HYPERV-READINESS-001-r3-corrections-01.md",
+      "sha256": "b063ddd1f54f00d7f6eac093549cf5dbfbeace67827eccbb37d34e41f7e4d703",
+      "bytes": 8260
+    },
+    {
+      "path": ".orchestration/reports/REVIEW-HYPERV-READINESS-001-08-r3-implementation-01.md",
+      "sha256": "8afd93b7a77e4c825d37b483ccc6f95dee9cd09aa922d5d8fb9b6cecc46deb50",
+      "bytes": 24848
+    },
+    {
+      "path": ".orchestration/handoffs/REVIEW-HYPERV-READINESS-001-08-r3-implementation-01.md",
+      "sha256": "9bcd36bf3fefe69c16ac9e30cedef6a7ce83253ffa4b887e301b4c52a4680cc8",
+      "bytes": 7454
+    },
+    {
+      "path": ".orchestration/reports/PM-hyperv-implementation-review-inputs-20261004-01.json",
+      "sha256": "62d72866cceeafb1afe84efccc217bbe07c4e1248b2904fea8364ab3f999cf74",
+      "bytes": 4520
+    },
+    {
+      "path": ".orchestration/handoffs/PM-hyperv-internal-read-policy-20261004-01.md",
+      "sha256": "f2fcf62244007cd25d9038387e5c303a5842f053293b6d0b0f615501cf252cf7",
+      "bytes": 4305
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/readiness.ps1",
+      "sha256": "165d01e64a931ae874ee4892aeda2cc7ac1343075a07b83846364f5c40e87670",
+      "bytes": 12167
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/readiness_policy.py",
+      "sha256": "5b8fd3043a4bdd6fc40afb3824ba08b5d6c7c2bcc8fb074897df7bd593a1c2d5",
+      "bytes": 44600
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/payload_source_fake.py",
+      "sha256": "509af3b8a875682274dd5870bf252770bcd58daa071432bc4aea886be912a332",
+      "bytes": 36983
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/test_readiness_policy.py",
+      "sha256": "dcfc59ed2360a37509bad4acc6cb510d67ce48fb9149d5dc956efd7e9fb9f91c",
+      "bytes": 44824
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/agent-binding.js.txt",
+      "sha256": "a08c2045a52ea8b39e4e6ea8a357527f033f03c48033c13fd669fc6e531e9260",
+      "bytes": 20347
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/test_payload_stream_regression.py",
+      "sha256": "53e705e5e1cb067792981f8d01ad9a031320fdbfe2f96f0e9302a94d1036424e",
+      "bytes": 17482
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/test_evidence_regression.py",
+      "sha256": "f0b159bc8bc2073c1ff4bb5c24aebd844b78151f715ba06b751d9a26df4f2a94",
+      "bytes": 19075
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/agent_source_fake.py",
+      "sha256": "377cb018969d34b2698b8e1cfb41becfce28edb06342bb67f8748d6a9d3debfb",
+      "bytes": 31973
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/test_agent_source_regression.py",
+      "sha256": "d008bc55310f63d2e3bc450784494808090cb5c08d187c909eb01305e910c77c",
+      "bytes": 26134
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/before/readiness.ps1.txt",
+      "sha256": "3dea0d9e74810df766f4e089773471d4b15225ba2a8c6f7dcb0bab0f84ff5ca4",
+      "bytes": 12034
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/before/readiness_policy.py.txt",
+      "sha256": "3b849f0add477cb4dcb7156f943dfc38727ea2dcd845f99a8ba7b69759b518a8",
+      "bytes": 36307
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/before/payload_source_fake.py.txt",
+      "sha256": "a10e2e5d4fc48343e86146c54f691d24315e04a55190216a0f887eca9f6095e1",
+      "bytes": 10086
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/before/test_readiness_policy.py.txt",
+      "sha256": "0cee1488acb9a50f8163c504e973a51d9ee99439c8b43a820a8bc2e59dab56bf",
+      "bytes": 44209
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/before/agent-binding.js.txt.txt",
+      "sha256": "4be8eb83f481f127538d429cd9c5873c775b5314719f1258c6067f62207c08de",
+      "bytes": 20347
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/test-case-map-r4.json",
+      "sha256": "f00c7d44cbc36b6c2fd5bed1cda7264134bb32a842f1637fe7a0bc21e9dcf89f",
+      "bytes": 64211
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/source-diff-summary.json",
+      "sha256": "bea215162a37345526b362362a7d6033877057eab72f2297a040ea6a4a01c324",
+      "bytes": 6580
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/invocation-r4.json",
+      "sha256": "0cc559b2a9322e688e8eca22a214a9cd80b0738d7ffb5c63d555200eb3a95f6a",
+      "bytes": 13822
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/fake-results-r4.json",
+      "sha256": "299aff420d0472037bc0c60f46db2b882e4b8f2fb99a1e1814e59460d09ec377",
+      "bytes": 5829
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/integration-notes.md",
+      "sha256": "d9cf6b2e2ff42f70c8c0797e854989a1370142bd3344709b6cdfef8f1a30a467",
+      "bytes": 6406
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/lane-a-notes.md",
+      "sha256": "4339e26da76158fbd61fb1f3359f0edf76e41091db6278b49b7e7f040b861958",
+      "bytes": 7827
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/lane-b-notes.md",
+      "sha256": "45b66ec7427412a07347aaa68aaf1f3e83f1bfa60e82ea5dbee1de0416290d24",
+      "bytes": 6583
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/lane-c-notes.md",
+      "sha256": "29d77f4442f7ebb928a9c9e3e57939314ebcbea7901380f0b1395fb8e89b79b3",
+      "bytes": 7381
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/purepolicy-notes.md",
+      "sha256": "ca1d0383e041fde51f2a2bda7bbe60b4be5d3358a3dc0b6cb14ef4018232b91a",
+      "bytes": 5326
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/test-case-map.json",
+      "sha256": "774c7d9aeb7fe0e357f646beba59463e5932b922c6f38f170cc964d002ad1011",
+      "bytes": 6446
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/invocation.json",
+      "sha256": "472f820b590f5b24ab3903b3d3afad7d0c05c27cbc9c43fff95a8e892467520f",
+      "bytes": 10567
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/fake-results.json",
+      "sha256": "4ea7a8d0193779050bcc690886626a3e66e5fec5bec7dd8cd9c39cc10225984c",
+      "bytes": 7201
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/publication-integrity.json",
+      "sha256": "b5fbe2b97522ccf33143e61cca55ecb241c6fe75c85a19341781542817d14ecd",
+      "bytes": 6898
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03.md",
+      "sha256": "a3ab50b133898d025a0b295029cdac831630b99905f3c95cb892669b0256c456",
+      "bytes": 16310
+    },
+    {
+      "path": ".orchestration/handoffs/PREP-HYPERV-READINESS-001-03.md",
+      "sha256": "9411c621ca5dcf8f01e42da97266c71020f74d80a1f54eaed04b8f3bdd7427a6",
+      "bytes": 6894
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-pytest-id-01/test-before.py.txt",
+      "sha256": "a97afe3489dcf69155ec20f9dba92e739fc61628b5e59bce0377ccf9573b234a",
+      "bytes": 44085
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-pytest-id-01/staticdiff.txt",
+      "sha256": "71c6ab96d6ed79a163803f29e369c570ef5bed4091eb90ff6860dc5e34c6109e",
+      "bytes": 529
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-pytest-id-01.md",
+      "sha256": "1a5c8247b8d439b5ed9cb3cd21edb261cb77560c0a8112cbede4b4c412a91837",
+      "bytes": 6945
+    },
+    {
+      "path": ".orchestration/handoffs/PREP-HYPERV-READINESS-001-03-pytest-id-01.md",
+      "sha256": "85f5fe35eadb6035056cbd29d2ddeaae8c36180f83c7e220b199b43b47567c57",
+      "bytes": 4057
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-console186-01/user-console-receipt.json",
+      "sha256": "ccaf3a641853ad6bebd5e26f6cd6228fb2ad56ebab0a60c197f0cbd4486f3489",
+      "bytes": 1708
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-console186-01.md",
+      "sha256": "7d6416bfc90a9c842d0399e6c3e4e68109393c0ac40f43fdc556e837698e9aa6",
+      "bytes": 422
+    },
+    {
+      "path": ".orchestration/handoffs/PREP-HYPERV-READINESS-001-03-console186-01.md",
+      "sha256": "53f33b5ef58887ebbd57b22ad991d2f407be4cc01600425d6a8edbdd97092bd0",
+      "bytes": 465
+    },
+    {
+      "path": "docs/architecture/hyperv-readiness-amendment.md",
+      "sha256": "f25122df0d90d03a76c9d64d7df216f8b90de048ea954738ce062864308da0a4",
+      "bytes": 35831
+    },
+    {
+      "path": ".orchestration/reports/REVIEW-ARCH-HYPERV-READINESS-001-08-r3.md",
+      "sha256": "59dda481a01f75829464054053ab63f3bed589a81e65c7346e7a46c145a61793",
+      "bytes": 16433
+    },
+    {
+      "path": ".orchestration/handoffs/REVIEW-ARCH-HYPERV-READINESS-001-08-r3.md",
+      "sha256": "99ad87d48f8e6275c2dc34d744c1b32818ff67dd0881d4c30b671e86fc82ad93",
+      "bytes": 7514
+    },
+    {
+      "path": ".orchestration/reports/PM-hyperv-environment-diagnostic-20261004-01.md",
+      "sha256": "25fa6437b2c05e9687819dc6af2c71b1c118a1726273ce9309223509e230a4dc",
+      "bytes": 4111
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/candidate.json",
+      "sha256": "b4dae85f12d6440c0c6c4a2f90e1c3b49395d47114aa5ee5860d6d2f03215720",
+      "bytes": 19276
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/publication-integrity-r4.json",
+      "sha256": "ef150ae88ed4c64c24c274321ede7d5943bdc80a19112f3271ac4fd65e10a2b0",
+      "bytes": 10460
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01.md",
+      "sha256": "d0d0daa141798ea7897d23a033b365b38686b4036478b56b9f829a18f0471003",
+      "bytes": 14910
+    },
+    {
+      "path": ".orchestration/handoffs/PREP-HYPERV-READINESS-001-03-r4-01.md",
+      "sha256": "a51f232eac8b1f6f6d7e66c2d701679b905bb7a7006a2e9c4d7cf4391106d1e3",
+      "bytes": 8042
+    },
+    {
+      "path": ".orchestration/reports/PM-hyperv-r4-pure-verification-20261004-01/verify-r4-utf8.ps1",
+      "sha256": "460e605261ce5cae80e6f5c5cb3038075f086d277f9ec28b5938b7e7501bd0b7",
+      "bytes": 16586
+    },
+    {
+      "path": ".orchestration/reports/PM-hyperv-r4-pure-verification-20261004-01/verify-r4.ps1",
+      "sha256": "4b7503d97869d36fda8f6d66699f42ac07aa05210eb88d56414813d533133e14",
+      "bytes": 16479
+    },
+    {
+      "path": ".orchestration/reports/PM-hyperv-r4-successful-external-intake-20261004-01.py",
+      "sha256": "a646d502eb5d43b57ae37f522eededec7ef114672428867ab4094a1269c1fbf8",
+      "bytes": 13656
+    },
+    {
+      "path": ".orchestration/reports/PM-hyperv-r4-successful-external-intake-result-20261004-01.json",
+      "sha256": "aea7e76360e5a6d12c5ef82d3a27df086a649c7525810f6de0c2cba9b6f1cabe",
+      "bytes": 3388
+    },
+    {
+      "path": ".orchestration/reports/PM-hyperv-r4-junit-map-correspondence-20261004-01.md",
+      "sha256": "7e02e445f3c1cb3bdb2cd7a4f596221b1f9862d5ba6df4be1673f191e6d1f060",
+      "bytes": 3858
+    },
+    {
+      "path": "docs/prompts/08_reviewer.md",
+      "sha256": "28384182d4a24d51f09bc4b62809bdfae68889e9efd21c72b520abd72caab951",
+      "bytes": 2740
+    },
+    {
+      "path": ".orchestration/handoffs/REVIEW-HYPERV-READINESS-001-r4-implementation-01.md",
+      "sha256": "0036c9c59909205a6504ae83fb29b6db110aa752b0aea527a85e2bbaf1bd7243",
+      "bytes": 6515
+    },
+    {
+      "path": ".orchestration/reports/PM-hyperv-r4-pure-verification-20261004-01/run-20261004T134532716Z-cc838af614dd48bd91bd4f471fadd220/receipt.json",
+      "sha256": "a82393b556aaffa3f26b3c40ff30ba633d2e994f4ff8af159cb7a5a88e73821b",
+      "bytes": 42717
+    },
+    {
+      "path": ".orchestration/reports/PM-hyperv-r4-pure-verification-20261004-01/run-20261004T134532716Z-cc838af614dd48bd91bd4f471fadd220/stdout.txt",
+      "sha256": "c9b251085668fba94584e2ce6875175cd3ecd081e05f3927f563acdaa95f77f9",
+      "bytes": 588
+    },
+    {
+      "path": ".orchestration/reports/PM-hyperv-r4-pure-verification-20261004-01/run-20261004T134532716Z-cc838af614dd48bd91bd4f471fadd220/stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": ".orchestration/reports/PM-hyperv-r4-pure-verification-20261004-01/run-20261004T134532716Z-cc838af614dd48bd91bd4f471fadd220/pytest.xml",
+      "sha256": "328756b1eafa892f25a068ca441c3ec51d1da19536401bb4eadb9f7d27c48a87",
+      "bytes": 111362
+    }
+  ]
+}

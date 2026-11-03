@@ -1,0 +1,21 @@
+{
+  "target_thread": "01a06f36-8c18-7e01-8783-34f726415b9b",
+  "revision": "prototype-precreate-composition-20261013-01",
+  "delivery": "SEND_SUCCEEDED",
+  "retry_count": 0,
+  "raw_tool_result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"threadId\":\"01a06f36-8c18-7e01-8783-34f726415b9b\"}"
+      }
+    ],
+    "isError": false
+  },
+  "intake": "NOT_YET_OBSERVED",
+  "independent_review_start": "NOT_YET_OBSERVED",
+  "independent_review_completion": "PENDING",
+  "independent_acceptance": "PENDING",
+  "scope": "SOURCE_SYNTHETIC_ONLY",
+  "live_authorized": false
+}

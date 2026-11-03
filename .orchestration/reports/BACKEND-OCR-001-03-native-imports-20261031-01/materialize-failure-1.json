@@ -1,0 +1,9 @@
+{
+  "retry_same_source": false,
+  "tool_chunk": "2a3d14",
+  "error": "PE_IAT_TERMINATOR",
+  "native_execution": false,
+  "at": "build_bootstrap.py:633 delay auxiliary bound/unload table",
+  "exit_code": 1,
+  "candidate_created": false
+}

@@ -1,0 +1,6 @@
+{
+  "path": ".orchestration/reports/OCR-001-05-prototype-probe-supervisor-20261011-01/run-fake-cycle.ps1",
+  "bytes": 5270,
+  "sha256": "1185780b6bb91b7c6ed1b68f842f8862fae961ce32bbed0acafc1074e86dd281",
+  "use": "Read approved prior owned test mechanism only; no historical rerun"
+}

@@ -1,0 +1,63 @@
+{
+  "operations": [
+    {
+      "expected": "DESIGN_ADOPTED_CONNECTED_SOURCE_IMPLEMENTATION_RUNNING",
+      "value": "SOURCE_ADOPTED_DERIVATIVE_PREPARATION_RUNNING_OPERATIONAL_HOLD",
+      "keys": [
+        "desktop_B_boundary_preparation_20261031",
+        "status"
+      ]
+    },
+    {
+      "expected": "FRESH_SOURCE_UNDER_INDEPENDENT_REVIEW",
+      "value": "FRESH_SOURCE_PM_ADOPTED_OPERATIONAL_HOLD",
+      "keys": [
+        "desktop_B_boundary_preparation_20261031",
+        "seed_contract_review",
+        "status"
+      ]
+    },
+    {
+      "expected": null,
+      "value": {
+        "status": "PM_ADOPTED_SOURCE_AND_RECORDED_AST_ONLY",
+        "review": ".orchestration/handoffs/REVIEW-03-fresh-commit-source-20261031-01.md",
+        "bytes": 15675,
+        "sha256": "1c4f7d08eacb219a84e6e23d9b351465c22ddcf2ea418aabff0f2bcdc1db6956",
+        "findings": 0,
+        "operational": "HOLD",
+        "pytest": "NOT_RUN",
+        "native": "NOT_RUN",
+        "pm_tests": "NOT_RUN; stored review whole-read/hash only",
+        "actual": "unverified"
+      },
+      "keys": [
+        "desktop_B_boundary_preparation_20261031",
+        "fresh_source_adoption"
+      ]
+    },
+    {
+      "expected": null,
+      "value": {
+        "status": "RUNNING",
+        "owner": "03",
+        "task": "BACKEND-OCR-001",
+        "scope": "Derivative build binding candidate and minimal pure-test dependency preparation only",
+        "turn": "01a19012-e174-7ab0-b1be-87af607abaf8",
+        "delivery": "SUCCESS",
+        "start_observed": true,
+        "start_evidence": "wait_threads active/inProgress",
+        "difficulty": "HIGH",
+        "reason": "Supply closure and separation of historical/current bindings",
+        "requested_model": "gpt-6.1-sol/high",
+        "actual": "unverified",
+        "execution_authorized": false,
+        "output": ".orchestration/handoffs/BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01.md"
+      },
+      "keys": [
+        "desktop_B_boundary_preparation_20261031",
+        "derivative_preparation"
+      ]
+    }
+  ]
+}

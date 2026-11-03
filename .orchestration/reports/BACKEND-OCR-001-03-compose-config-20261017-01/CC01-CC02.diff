@@ -1,0 +1,91 @@
+--- compose-config.before-CC01-CC02.ps1.txt
++++ compose-config.ps1
+@@ -8,11 +8,13 @@
+ $receipt = $packetRoot + '/result.json'
+ $process = $null
+ $claimed = $false
++$monitorSucceeded = $false
+ $result = [ordered]@{
+     stage='compose-config'; status='STOP_NO_START'; reason='PRECHECK_FAILED'
+     claim_created=$false; start_attempts=0; started=$false; exit_code=$null
+     parent_exit_confirmed=$false; streams_drained=$false
+     timed_out=$false; output_limit=$false; cancel_requests=0
++    cleanup_failed=$false
+     stdout_chars_capped=0; stderr_chars_capped=0
+     elapsed_ms=0; diagnostics='RAW_OUTPUT_SUPPRESSED'
+     descendant_termination='UNKNOWN'; wrapper_exit=4
+@@ -46,14 +48,14 @@
+     # Only child environment changes. Parent value/presence is never read or changed.
+     $start.Environment['QA_ISOLATED_DB_PASSWORD'] = 'synthetic-config-validation-only'
+     $claimStream = [IO.File]::Open($claim, [IO.FileMode]::CreateNew, [IO.FileAccess]::Write, [IO.FileShare]::None)
++    $claimed = $true
++    $result.claim_created = $true
+     try {
+         $claimBytes = [Text.Encoding]::UTF8.GetBytes('CLAIMED_MAX1_NO_RESET')
+         $claimStream.Write($claimBytes, 0, $claimBytes.Length)
+         $claimStream.Flush($true)
+     }
+     finally { $claimStream.Dispose() }
+-    $claimed = $true
+-    $result.claim_created = $true
+     $process = [Diagnostics.Process]::new()
+     $process.StartInfo = $start
+     $result.start_attempts = 1
+@@ -92,16 +94,16 @@
+         [Threading.Thread]::Sleep(10)
+     }
+     $result.reason = 'CLI_NONZERO_OR_INCOMPLETE'
++    $result.status = 'STOP'
++    $result.wrapper_exit = 2
+     if ($result.parent_exit_confirmed) { $result.exit_code = $process.ExitCode }
+     if ($result.parent_exit_confirmed -and $result.streams_drained -and -not $result.timed_out -and -not $result.output_limit -and $result.exit_code -eq 0) {
++        $monitorSucceeded = $true
+-        $result.status = 'CONFIG_VALIDATED'
+-        $result.reason = 'EXACT_CONFIG_QUIET_EXIT0'
+-        $result.wrapper_exit = 0
+     }
+-    else { $result.status = 'STOP'; $result.wrapper_exit = 2 }
+ }
+ catch {
+     # Never relay exception messages, raw stdout/stderr, environment or credentials.
++    $monitorSucceeded = $false
+     $result.reason = 'PRECHECK_OR_OWNED_CHILD_ERROR'
+     if ($claimed) { $result.status = 'STOP_CLAIMED_NO_RETRY' }
+     $result.wrapper_exit = 4
+@@ -116,11 +118,32 @@
+             $result.parent_exit_confirmed = $process.WaitForExit(3000)
+             if ($result.parent_exit_confirmed) { $result.exit_code = $process.ExitCode }
+         }
++        catch {
++            $result.cleanup_failed = $true
++            $result.parent_exit_confirmed = $false
++            $result.exit_code = $null
++        }
++    }
++    if ($null -ne $process) {
++        try { $process.Dispose() }
++        catch { $result.cleanup_failed = $true }
++    }
++    try {
++        $clock.Stop()
++        $result.elapsed_ms = $clock.ElapsedMilliseconds
+-        catch { $result.parent_exit_confirmed = $false }
+     }
++    catch { $result.cleanup_failed = $true; $result.elapsed_ms = $null }
++}
++# Authoritative verdict only after guarded cleanup; no prior STOP is promoted.
++if ($result.cleanup_failed) {
++    $result.status = 'STOP_CLEANUP_ERROR'
++    $result.reason = 'OWNED_CHILD_FINALIZATION_ERROR'
++    $result.wrapper_exit = 4
++}
++elseif ($monitorSucceeded -and $result.wrapper_exit -eq 2 -and $result.parent_exit_confirmed -and $result.streams_drained -and -not $result.timed_out -and -not $result.output_limit -and $result.exit_code -eq 0) {
++    $result.status = 'CONFIG_VALIDATED'
++    $result.reason = 'EXACT_CONFIG_QUIET_EXIT0'
++    $result.wrapper_exit = 0
+-    if ($null -ne $process) { $process.Dispose() }
+-    $clock.Stop()
+-    $result.elapsed_ms = $clock.ElapsedMilliseconds
+ }
+ $json = $result | ConvertTo-Json -Compress
+ if ($claimed) {

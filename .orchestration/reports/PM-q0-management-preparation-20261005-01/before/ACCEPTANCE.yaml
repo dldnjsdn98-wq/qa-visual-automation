@@ -1,0 +1,1469 @@
+schema_version: 1
+temporary_model_policy_checkpoint_20261002:
+  authority: .orchestration/handoffs/PM-temporary-model-policy-20261002-01.md
+  effect: Temporaryrequestmodelonly,not findingclosure-phaseacceptance-or taskactivation
+  expiry_kst: '2026-10-03T01:50:00+09:00'
+  request_before_expiry: gpt-6-astra/high fornew-resumed role andsubagentcalls
+  request_from_expiry: Restore2026-09-30 gpt-6.1-sol difficulty map withoutinterruptingrunningwork
+  preserved: Phase1-2ACCEPTED;Phase3IN_PROGRESS;12ACNOT_RUN;3findingsOPEN;08r2BLOCKED
+permission_policy_checkpoint_20261001:
+  evidence: .orchestration/handoffs/PM-permission-policy-20261001-01.md
+  effect: Operational authorization only;no test result or acceptance change
+  preserved: Phase1/2 ACCEPTED;Phase3 IN_PROGRESS;AC-DESKTOP-01..08 and AC-P3-01..04 NOT_RUN
+  execution_gate: Copy/typecheck/export blocked pending corrected reviewed plan and explicit PM activation
+rules:
+  criterion_statuses:
+  - NOT_RUN
+  - PASS
+  - FAIL
+  - BLOCKED
+  phase_statuses:
+  - NOT_STARTED
+  - IN_PROGRESS
+  - ACCEPTED
+  gate: All required criteria PASS plus independent review ACCEPTED; never skip previous phase gates.
+architecture:
+- id: AC-ARCH-01
+  required: true
+  description: Reviewed domain cardinality, uniqueness, scoped API, error contract, storage and migration design.
+  status: PASS
+  evidence:
+  - .orchestration/reports/review.md
+  - .orchestration/reports/ARCH-001-01-readiness.md
+  note: Reviewer 08 accepted architecture revision 2; prior failure preserved in review.md. Architecture evidence remains distinct from the separately
+    accepted Web Phase 1 review.
+phases:
+- phase: 1
+  status: ACCEPTED
+  review_result: ACCEPTED
+  criteria:
+  - id: AC-WEB-01
+    required: true
+    description: Project CRUD
+    status: PASS
+    evidence:
+    - .orchestration/reports/REVIEW-WEB-001-08.md
+    note: PM records Reviewer 08 evidence matrix with original Owner/Reviewer attribution; original suites predate the storage correction.
+  - id: AC-WEB-02
+    required: true
+    description: Build CRUD
+    status: PASS
+    evidence:
+    - .orchestration/reports/REVIEW-WEB-001-08.md
+    note: PM records Reviewer 08 evidence matrix with original Owner/Reviewer attribution; original suites predate the storage correction.
+  - id: AC-WEB-03
+    required: true
+    description: Locale management
+    status: PASS
+    evidence:
+    - .orchestration/reports/REVIEW-WEB-001-08.md
+    note: PM records Reviewer 08 evidence matrix with original Owner/Reviewer attribution; original suites predate the storage correction.
+  - id: AC-WEB-04
+    required: true
+    description: Category management
+    status: PASS
+    evidence:
+    - .orchestration/reports/REVIEW-WEB-001-08.md
+    note: PM records Reviewer 08 evidence matrix with original Owner/Reviewer attribution; original suites predate the storage correction.
+  - id: AC-WEB-05
+    required: true
+    description: Situation management
+    status: PASS
+    evidence:
+    - .orchestration/reports/REVIEW-WEB-001-08.md
+    note: PM records Reviewer 08 evidence matrix with original Owner/Reviewer attribution; original suites predate the storage correction.
+  - id: AC-WEB-06
+    required: true
+    description: String ID based multilingual string management
+    status: PASS
+    evidence:
+    - .orchestration/reports/REVIEW-WEB-001-08.md
+    note: PM records Reviewer 08 evidence matrix with original Owner/Reviewer attribution; original suites predate the storage correction.
+  - id: AC-WEB-07
+    required: true
+    description: Manual screenshot upload
+    status: PASS
+    evidence:
+    - .orchestration/reports/REVIEW-WEB-001-08.md
+    - .orchestration/reports/R08-WEB-002-closure-08.md
+    - .orchestration/reports/R08-WEB-002-recheck-08.json
+    - .orchestration/reports/R08-WEB-002-recheck-08.xml
+    note: Designated Reviewer independently accepted corrected root, preserved originals/all references and original/new API identity/hash/metadata/Unicode
+      readback. Owner browser upload and controlled restart attribution retained; Compose mapping source-inspected.
+    history:
+    - date: '2026-09-12'
+      status: FAIL
+      evidence: .orchestration/reports/REVIEW-WEB-001-08.md
+      reason: R08-WEB-002 default storage-root defect; preservation and correction verification pending at that time.
+  - id: AC-WEB-08
+    required: true
+    description: Screenshot metadata
+    status: PASS
+    evidence:
+    - .orchestration/reports/REVIEW-WEB-001-08.md
+    note: PM records Reviewer 08 evidence matrix with original Owner/Reviewer attribution; original suites predate the storage correction.
+  - id: AC-WEB-09
+    required: true
+    description: Expected Strings display
+    status: PASS
+    evidence:
+    - .orchestration/reports/REVIEW-WEB-001-08.md
+    note: PM records Reviewer 08 evidence matrix with original Owner/Reviewer attribution; original suites predate the storage correction.
+  - id: AC-WEB-10
+    required: true
+    description: Project / Build / Locale / Situation filters
+    status: PASS
+    evidence:
+    - .orchestration/reports/REVIEW-WEB-001-08.md
+    note: PM records Reviewer 08 evidence matrix with original Owner/Reviewer attribution; original suites predate the storage correction.
+  - id: AC-WEB-11
+    required: true
+    description: Fresh database migrations reproduce domain schema
+    status: PASS
+    evidence:
+    - .orchestration/reports/REVIEW-WEB-001-08.md
+    note: PM records Reviewer 08 evidence matrix with original Owner/Reviewer attribution; original suites predate the storage correction.
+  - id: AC-WEB-12
+    required: true
+    description: Backend tests PASS
+    status: PASS
+    evidence:
+    - .orchestration/reports/REVIEW-WEB-001-08.md
+    note: PM records Reviewer 08 evidence matrix with original Owner/Reviewer attribution; original suites predate the storage correction.
+  - id: AC-WEB-13
+    required: true
+    description: Frontend build and behavior tests PASS
+    status: PASS
+    evidence:
+    - .orchestration/reports/REVIEW-WEB-001-08.md
+    note: PM records Reviewer 08 evidence matrix with original Owner/Reviewer attribution; original suites predate the storage correction.
+  review_history:
+  - date: '2026-09-12'
+    result: CHANGES_REQUESTED
+    evidence: .orchestration/reports/REVIEW-WEB-001-08.md
+  accepted_on: '2026-09-13'
+  review_evidence: .orchestration/reports/R08-WEB-002-closure-08.md
+  completion_evidence: .orchestration/handoffs/PHASE-1-acceptance-01.md
+- phase: 2
+  status: ACCEPTED
+  review_result: ACCEPTED
+  criteria:
+  - id: AC-P2-01
+    required: true
+    description: Durable offline queue preserves original screenshots
+    status: PASS
+    evidence:
+    - .orchestration/reports/REVIEW-UPLOAD-001-08.md
+    - .orchestration/reports/REVIEW-UPLOAD-001-rereview-08.md
+    verification_requirements:
+    - Offline/process restart retain originals and durable queue
+    - Partial image/manifest/temp items never ready
+    - Crash-safe producer publication and state recovery
+    verification_plan: .orchestration/handoffs/PHASE-2-activation-01.md
+  - id: AC-P2-02
+    required: true
+    description: Retry with backoff and logged terminal failures
+    status: PASS
+    evidence:
+    - .orchestration/reports/REVIEW-UPLOAD-001-08.md
+    - .orchestration/reports/REVIEW-UPLOAD-001-rereview-08.md
+    verification_requirements:
+    - Persisted backoff/Retry-After and terminal diagnostics
+    - Exhausted/failed originals preserved
+    - Only matching server response permits uploaded transition
+    verification_plan: .orchestration/handoffs/PHASE-2-activation-01.md
+  - id: AC-P2-03
+    required: true
+    description: Idempotency and duplicate prevention survive process restart
+    status: PASS
+    evidence:
+    - .orchestration/reports/REVIEW-UPLOAD-001-08.md
+    - .orchestration/reports/REVIEW-UPLOAD-001-rereview-08.md
+    verification_requirements:
+    - Lost response after commit replays without duplicate
+    - Same ID/same payload returns existing; different payload conflicts
+    - Same hash alone does not deduplicate different identity/context
+    - Concurrent reservation, lease takeover/fencing, interrupted commit and process restart
+    - Additive migration and receipt retention preserve existing data
+    verification_plan: .orchestration/handoffs/PHASE-2-activation-01.md
+  - id: AC-P2-04
+    required: true
+    description: Uploaded screenshots and metadata appear in Web
+    status: PASS
+    evidence:
+    - .orchestration/reports/REVIEW-UPLOAD-001-08.md
+    - .orchestration/reports/REVIEW-UPLOAD-001-rereview-08.md
+    verification_requirements:
+    - Actual agent-to-Backend-to-Web image/source/metadata display
+    - Existing manual upload and originals preserved
+    - Exact Unicode/context/bytes/hash readback
+    verification_plan: .orchestration/handoffs/PHASE-2-activation-01.md
+    owner_submission_note: 'Frontend implementation submitted: .orchestration/reports/FRONTEND-UPLOAD-001-04.md; owner unit/type/build checks
+      only. Actual agent/Backend/Web and independent implementation acceptance pending.'
+  activation_handoff: .orchestration/handoffs/PHASE-2-activation-01.md
+  note: PM accepted matching independent rereview and all four required criteria; historical owner/checkpoint notes retained below.
+  contract_review_checkpoint:
+    date: '2026-09-25'
+    revision: 1
+    result: CHANGES_REQUESTED
+    source: .orchestration/reports/REVIEW-ARCH-UPLOAD-001-08.md
+    product_tests: NOT_RUN
+  contract_revision2_review:
+    result: ACCEPTED
+    evidence: .orchestration/reports/REVIEW-ARCH-UPLOAD-001-revision-2-08.md
+    finding: R08-P2-ARCH-001 RESOLVED
+    scope: Contract only; product AC NOT_RUN
+  backend_submission_note: Owner Linux94 PASS submitted; no AC promotion. Response-loss/process restart/Web and independent review pending.
+  uploader_submission_note: Owner Windows63 includes real lost201/restart/200replay, not independent acceptance. Actual Web verification activated.
+  preflight_blockers:
+  - id: R08-P2-PREFLIGHT-001
+    severity: MAJOR
+    status: RESOLVED
+    type: PRODUCT_DEFECT
+    summary: Same-length committed-object corruption returned without hash check
+    owner: '03'
+    evidence: .orchestration/reports/REVIEW-UPLOAD-001-preflight-08.md
+    resolution_evidence: .orchestration/reports/REVIEW-UPLOAD-001-rereview-08.md
+  - id: R08-P2-PREFLIGHT-002
+    severity: MAJOR
+    status: RESOLVED
+    type: EVIDENCE_GAP
+    summary: Real receipt-aware reconcile/F14 transitions and deletion safety unexecuted
+    owner: '03'
+    evidence: .orchestration/reports/REVIEW-UPLOAD-001-preflight-08.md
+    resolution_evidence: .orchestration/reports/REVIEW-UPLOAD-001-rereview-08.md
+  - id: R08-P2-PREFLIGHT-003
+    severity: MAJOR
+    status: RESOLVED
+    type: EVIDENCE_GAP
+    summary: Populated migration/F21 complete facts Unicode and original-byte preservation unproven
+    owner: '03'
+    evidence: .orchestration/reports/REVIEW-UPLOAD-001-preflight-08.md
+    resolution_evidence: .orchestration/reports/REVIEW-UPLOAD-001-rereview-08.md
+  backend_rework_note: PM matched75 current files and corrected ordinal manifest; owner29 targeted/119 finalLinux PASS; independent finding closure
+    pending
+  independent_implementation_review_entry: .orchestration/handoffs/REVIEW-UPLOAD-001-activation-01.md
+  review_evidence: .orchestration/reports/REVIEW-UPLOAD-001-rereview-08.md
+  implementation_findings:
+  - id: R08-P2-REVIEW-004
+    severity: MAJOR
+    status: RESOLVED
+    owner: 08
+    type: EVIDENCE_GAP
+    evidence: .orchestration/reports/REVIEW-UPLOAD-001-08.md
+    resolution_evidence: .orchestration/reports/REVIEW-UPLOAD-001-rereview-08.md
+  - id: R08-P2-REVIEW-005
+    severity: MAJOR
+    status: RESOLVED
+    owner: '03'
+    type: PRODUCT_DEFECT
+    evidence: .orchestration/reports/REVIEW-UPLOAD-001-08.md
+    resolution_evidence: .orchestration/reports/REVIEW-UPLOAD-001-rereview-08.md
+  - id: R08-P2-REVIEW-006
+    severity: MAJOR
+    status: RESOLVED
+    owner: '06'
+    type: PRODUCT_DEFECT
+    evidence: .orchestration/reports/REVIEW-UPLOAD-001-08.md
+    resolution_evidence: .orchestration/reports/REVIEW-UPLOAD-001-rereview-08.md
+  - id: R08-P2-REVIEW-007
+    severity: MAJOR
+    status: RESOLVED
+    owner: '06'
+    type: PRODUCT_DEFECT
+    evidence: .orchestration/reports/REVIEW-UPLOAD-001-08.md
+    resolution_evidence: .orchestration/reports/REVIEW-UPLOAD-001-rereview-08.md
+  - id: R08-P2-REVIEW-008
+    severity: MAJOR
+    status: RESOLVED
+    owner: '04'
+    type: EVIDENCE_GAP
+    evidence: .orchestration/reports/REVIEW-UPLOAD-001-08.md
+    resolution_evidence: .orchestration/reports/REVIEW-UPLOAD-001-rereview-08.md
+  - id: R08-P2-REVIEW-009
+    severity: MEDIUM
+    status: RESOLVED
+    owner: '03'
+    type: PRODUCT_DEFECT
+    evidence: .orchestration/reports/REVIEW-UPLOAD-001-08.md
+    resolution_evidence: .orchestration/reports/REVIEW-UPLOAD-001-rereview-08.md
+  review_history:
+  - result: CHANGES_REQUESTED
+    evidence: .orchestration/reports/REVIEW-UPLOAD-001-08.md
+    criteria:
+      AC-P2-01: FAIL
+      AC-P2-02: NOT_RUN
+      AC-P2-03: FAIL
+      AC-P2-04: NOT_RUN
+  accepted_on: '2026-09-25'
+  acceptance_handoff: .orchestration/handoffs/PHASE-2-acceptance-01.md
+  execution_limits:
+  - check: Real PostgreSQL recovery/standby pg_is_in_recovery branch
+    status: NOT_RUN
+    blocking: false
+    reason: Reviewer accepted primary reconciliation matrix and static guard; no direct standby execution claimed
+- phase: 3
+  status: IN_PROGRESS
+  review_result: null
+  criteria:
+  - id: AC-P3-01
+    required: true
+    description: Multilingual OCR preserves text, bounding boxes and confidence
+    status: NOT_RUN
+    evidence: []
+  - id: AC-P3-02
+    required: true
+    description: Exact, normalized and fuzzy matching tested on multilingual fixtures
+    status: NOT_RUN
+    evidence: []
+  - id: AC-P3-03
+    required: true
+    description: 'Config thresholds: >=95 PASS, >=85 and <95 REVIEW, <85 FAIL'
+    status: NOT_RUN
+    evidence: []
+  - id: AC-P3-04
+    required: true
+    description: Verification results visible in Web with repeatable evidence
+    status: NOT_RUN
+    evidence: []
+  activation_handoff: .orchestration/handoffs/PHASE-3-activation-01.md
+  note: Native diagnostic owner checkpoint submitted;103source and current report/handoff/index hashes PM matched; recursive artifacts partly
+    inaccessible. Windows pause3 and shortpeak unproved. All4AC NOT_RUN, no production admission/Web/final review.
+  contract_review:
+    result: ACCEPTED
+    revision: 1
+    artifact_hashes:
+      docs/architecture/phase-3-ocr-contract.md: 46940dd1dd7775422213b2ba422b63650f4e83740e034cf29dc83f23970acb82
+      .orchestration/reports/REVIEW-ARCH-OCR-001-08.md: c9b723eca12e2f4df254e910c47fbf6104647301af9728c55d287760a5a268da
+      .orchestration/handoffs/REVIEW-ARCH-OCR-001-08.md: 6a7effb32d8990d7e1a3fb6b484de89fd76a1e8795ec49f25d30b057e11f7f91
+    scope: Contract only; no product or model qualification PASS
+  contract_review_revision2:
+    result: ACCEPTED
+    scope: Header/10.3 amendment only, rev1 unaffected clauses retained
+    evidence: .orchestration/reports/REVIEW-ARCH-OCR-001-revision-2-08.md
+    verified_hashes:
+      docs/architecture/phase-3-ocr-contract.md: 478fafdcf7d3876f9437137e382d41872f100dad40206a280da7551283e8dd44
+      .orchestration/reports/REVIEW-ARCH-OCR-001-revision-2-08.md: 8b525e4599188012d47d23368ef30cf4a41fc6a8fe6891f038d9e266f29024d0
+      .orchestration/handoffs/REVIEW-ARCH-OCR-001-revision-2-08.md: 554ff00ad67ceaddbe9b940b1b567f42e777a83359c370c2e2e40cce7a670e6e
+    runtime: Owner qualification submitted; independent implementation acceptance pending; runtime rework unresolved
+  runtime_rework_gate:
+    issue: P3-RUNTIME-001
+    status: OPEN
+    handoff: .orchestration/handoffs/PHASE-3-runtime-conformance-resume-01.md
+    child_authority: 'Clarified: parent owns all DB authority; corrected implementation evidence pending'
+    next: Contract-conforming owner submission, matching affected Web rerun, independent review
+- phase: 4
+  status: NOT_STARTED
+  review_result: null
+  criteria:
+  - id: AC-P4-01
+    required: true
+    description: ADB screenshot and allowed inputs only; no game internals
+    status: NOT_RUN
+    evidence: []
+  - id: AC-P4-02
+    required: true
+    description: Required / optional / forbidden anchors and uncertain states handled
+    status: NOT_RUN
+    evidence: []
+  - id: AC-P4-03
+    required: true
+    description: Bounded polling validates next state; fixed sleep is not core control
+    status: NOT_RUN
+    evidence: []
+  - id: AC-P4-04
+    required: true
+    description: Checkpoint files enter captures/pending and existing uploader handles delivery
+    status: NOT_RUN
+    evidence: []
+- phase: 5
+  status: NOT_STARTED
+  review_result: null
+  criteria:
+  - id: AC-P5-01
+    required: true
+    description: Persist tap/swipe/keyevent, timestamp, before/after and detected states
+    status: NOT_RUN
+    evidence: []
+  - id: AC-P5-02
+    required: true
+    description: Replay validates state and records failures
+    status: NOT_RUN
+    evidence: []
+  - id: AC-P5-03
+    required: true
+    description: Generate reviewable transition/template candidates and scenario drafts
+    status: NOT_RUN
+    evidence: []
+- phase: 6
+  status: NOT_STARTED
+  review_result: null
+  criteria:
+  - id: AC-P6-01
+    required: true
+    description: Cost-aware path search and unreachable targets tested
+    status: NOT_RUN
+    evidence: []
+  - id: AC-P6-02
+    required: true
+    description: Navigation validates actual state after each transition
+    status: NOT_RUN
+    evidence: []
+  - id: AC-P6-03
+    required: true
+    description: Unexpected state and bounded recovery produce diagnostic artifacts
+    status: NOT_RUN
+    evidence: []
+- phase: 7
+  status: NOT_STARTED
+  review_result: null
+  criteria:
+  - id: AC-P7-01
+    required: true
+    description: All required previous phases ACCEPTED
+    status: NOT_RUN
+    evidence: []
+  - id: AC-P7-02
+    required: true
+    description: Fresh deployment and schema migration reproducible
+    status: NOT_RUN
+    evidence: []
+  - id: AC-P7-03
+    required: true
+    description: Device-to-Web multilingual QA flow passes
+    status: NOT_RUN
+    evidence: []
+  - id: AC-P7-04
+    required: true
+    description: Network outage, duplicates, uncertain screens and worker failure recovery tested
+    status: NOT_RUN
+    evidence: []
+pm_resume_20260922:
+  date: '2026-09-22'
+  handoff: .orchestration/handoffs/PHASE-2-role-resume-20260922-01.md
+  delivery_status: DELIVERED_TO_FIVE_EXISTING_ROLES
+  execution: Fresh inProgress observed for 02/03/06/08; 04 delivery only; no completion inferred
+  actual_model: null
+  contract_hash: ab53b327517e6fd24bbff4b08c56a4d64f6dbda1a25f34a436e575858854ea4d
+  implementation_gate: BLOCKED_PENDING_INDEPENDENT_CONTRACT_REVIEW_AND_PM_FILE_CLAIMS
+  mobile_proposal_owner_thread: 01a0c924-3005-7061-8e1d-de18985586f4
+  mobile_exclusive_path: docs/architecture/mobile-platform-support-proposal.md
+
+pm_runtime_gap_disposition_20260927:
+  source: .orchestration/reports/ARCH-OCR-runtime-qualification-gap-02.md
+  phase3: IN_PROGRESS; AC-P3-01..04 NOT_RUN unchanged
+  available_gate: Contract10.3 Windows+Linux qualification remains mandatory; target-specific admission is not waiver
+  capture14: PASS scoped L1 only; not phase acceptance
+  current_work: Proposal17 lifecycle preparation/fake-only tests, no live Web/final review activation
+
+pm_publication_policy_adoption_20260927:
+  review_task: REVIEW-OCR-HARNESS-POLICY-001
+  policy: ACCEPTED and explicitly adopted for prospective design/review only
+  evidence: .orchestration/reports/REVIEW-OCR-HARNESS-POLICY-001-08.md
+  next: .orchestration/handoffs/PHASE-3-publication-adapter-design-01.md
+  phase3: IN_PROGRESS; AC-P3-01..04 NOT_RUN
+  product_application_build_runtime: HOLD
+  final_review_web: BLOCKED
+  tests: NOT_RUN; no historical test reclassified
+
+pm_publication18_disposition:
+  evidence: .orchestration/reports/BACKEND-OCR-001-publication-manifest-18.json
+  result: Exact23 static proposal files matched; immutable17 all25 retained
+  next: One separately activated pure-fake19 invocation; not yet executed
+  phase3: IN_PROGRESS; AC-P3-01..04 NOT_RUN
+  runtime: HOLD; missing concrete implementation and actual qualification
+
+pm_publication19_disposition_20260928:
+  evidence: .orchestration/reports/BACKEND-OCR-001-publication-fake-manifest-19.json
+  result: Saved single pure-policy39PASS matched; independent scoped review read
+  pm_checks: All11 sizes/hashes and saved39OK matched; tests not rerun
+  next: ARCH-OCR-HARNESS-001 concrete architecture only
+  phase3: IN_PROGRESS; AC-P3-01..04 NOT_RUN
+  runtime: HOLD; actual IPC/helper/executor/bridge remains unqualified
+
+pm_execution_architecture_review_20260928:
+  owner_submission: .orchestration/reports/ARCH-OCR-publication-execution-02.md
+  disposition: READY_FOR_REVIEW; host administrative topology amendment not adopted
+  review_task: REVIEW-ARCH-OCR-HARNESS-001
+  preservation: Current full17/18/19 inventory UNCONFIRMED; no blocked-check retry authorized
+  phase3: IN_PROGRESS; AC-P3-01..04 NOT_RUN
+  runtime_source_security_changes: HOLD
+
+pm_harness_design_rework_20260928:
+  review_task: REVIEW-ARCH-OCR-HARNESS-001
+  result: CHANGES_REQUESTED; exact final review hashes matched
+  evidence: .orchestration/reports/REVIEW-ARCH-OCR-HARNESS-001-08.md
+  findings: [R08-HARNESS-001, R08-HARNESS-002]
+  next: Architect02 versioned document correction then independent exact revision rereview
+  topology: PROPOSED_NOT_ADOPTED
+  phase3: IN_PROGRESS; AC-P3-01..04 NOT_RUN
+  tests: NOT_RUN; no historical verification repeated
+
+pm_harness_r2_review_activation:
+  evidence: .orchestration/reports/ARCH-OCR-publication-execution-02-r2.md
+  disposition: Exact submitted hashes matched; independent finding closure pending
+  last_review_result: CHANGES_REQUESTED
+  next: Existing Reviewer08 exact r2 reconsideration
+  phase3: IN_PROGRESS; AC-P3-01..04 NOT_RUN
+  topology: PROPOSED_NOT_ADOPTED
+
+pm_harness_r2_disposition:
+  evidence: .orchestration/reports/REVIEW-ARCH-OCR-HARNESS-001-08-r2.md
+  overall: CHANGES_REQUESTED
+  R08-HARNESS-001: ACCEPTED_DESIGN_ONLY
+  R08-HARNESS-002: Normal retirement and host terminal authority correction required
+  next: Architect02 narrow r3 then exact independent review
+  topology: PROPOSED_NOT_ADOPTED
+  phase3: IN_PROGRESS; AC-P3-01..04 NOT_RUN
+
+pm_harness_r3_review_activation_20260929:
+  evidence: .orchestration/reports/ARCH-OCR-publication-execution-02-r3.md
+  disposition: Exact r2+r3 submission hashes matched; independent002 reconsideration activated
+  last_review_result: CHANGES_REQUESTED;001 ACCEPTED_DESIGN_ONLY retained
+  topology: PROPOSED_NOT_ADOPTED
+  phase3: IN_PROGRESS; AC-P3-01..04 NOT_RUN
+
+pm_harness_design_final_20260929:
+  evidence: .orchestration/reports/REVIEW-ARCH-OCR-HARNESS-001-08-r3.md
+  result: Exact r2+r3 design ACCEPTED;001 and002 ACCEPTED_DESIGN_ONLY
+  topology: PM explicitly adopts exact intended harness design only; implementation not activated
+  next: Legitimate full preservation disposition before dependent implementation claims
+  preservation: UNCONFIRMED; no retry authorized
+  phase3: IN_PROGRESS; AC-P3-01..04 NOT_RUN
+  source_runtime_security: HOLD
+
+pm_preservation_resolution_20260929:
+  evidence: .orchestration/reports/PM-harness-preservation-20260929-01.md
+  result: User-authorized one read-only check PASS; full17/18/19 manifest entries match
+  scope: File preservation checkpoint only; no product test or native qualification
+  next: Pure core20 UNAPPLIED implementation/static review preparation
+  phase3: IN_PROGRESS; AC-P3-01..04 NOT_RUN
+
+desktop_transition:
+  change_request: CR-DESKTOP-001
+  status: NOT_STARTED
+  review_result: null
+  gate: Architect -> independent Reviewer08 -> PM adoption, then implementation and
+    acceptance; existing evidence only explicit reuse mapping
+  criteria:
+  - id: AC-DESKTOP-01
+    required: true
+    description: Install and launch application without requiring external browser;
+      approved platform and UI workflow evidence
+    status: NOT_RUN
+    evidence: []
+  - id: AC-DESKTOP-02
+    required: true
+    description: Eligible remote commit passes CI; immutable version/commit mapping
+      and signed artifact/metadata verified; local commit alone no remote update
+    status: NOT_RUN
+    evidence: []
+  - id: AC-DESKTOP-03
+    required: true
+    description: Bounded startup update check; offline/update failure starts existing
+      working version
+    status: NOT_RUN
+    evidence: []
+  - id: AC-DESKTOP-04
+    required: true
+    description: Interrupted download resumes safely; partial/corrupt/unsigned/tampered/wrong-platform
+      and unauthorized downgrade artifacts rejected
+    status: NOT_RUN
+    evidence: []
+  - id: AC-DESKTOP-05
+    required: true
+    description: Staged safe replacement/restart and failed-update rollback preserve
+      known-good executable
+    status: NOT_RUN
+    evidence: []
+  - id: AC-DESKTOP-06
+    required: true
+    description: DB schema compatibility and owned backup/recovery plan verified across
+      update/rollback; no automatic reset or incompatible downgrade
+    status: NOT_RUN
+    evidence: []
+  - id: AC-DESKTOP-07
+    required: true
+    description: Settings/original screenshots/multilingual metadata/persistent upload
+      queue survive update and rollback
+    status: NOT_RUN
+    evidence: []
+  - id: AC-DESKTOP-08
+    required: true
+    description: Capture/upload/OCR jobs reach safe checkpoint before replacement;
+      in-flight idempotency/recovery and multi-instance conflicts verified
+    status: NOT_RUN
+    evidence: []
+
+desktop_release_source_clarification:
+  repository: Existing origin GitHub project; no new repository
+  acceptance_note: Version trigger/branch and existing CI compatibility must be specified in architecture; no auto deploy of every commit
+  status: NOT_RUN
+
+desktop_dependency_review:
+  required: true
+  status: NOT_RUN
+  requirement: Selected reused components pin source/version/license and compatible distribution obligations; security/maintenance/OS/dependency rationale independently reviewed
+
+desktop_architecture_review_activation:
+  proposal: docs/architecture/desktop-transition-proposal.md
+  status: Independent design review activated; no adoption
+  input_check: Seven pinned artifacts match
+  criteria: AC-DESKTOP-01..08 NOT_RUN
+  existing_phase3: IN_PROGRESS; AC-P3-01..04 NOT_RUN
+
+desktop_planning_review_result:
+  evidence: .orchestration/reports/REVIEW-ARCH-DESKTOP-001-08.md
+  result: ACCEPTED_EXACT_PLANNING_ONLY
+  criteria: AC-DESKTOP-01..08 NOT_RUN; AC-P3-01..04 NOT_RUN
+  adoption_implementation: Pending user choices and explicit PM activation
+
+desktop_release_selected_interaction:
+  criterion: AC-DESKTOP-02
+  requirement: User-selected version-file change plus matching version tag pushed to existing repository; exact tag/file/commit identity and CI/signature gates required
+  unresolved: Exact file/tag prefix/branch/channel/signing/hosting configuration
+  status: NOT_RUN
+
+desktop_local_scope_acceptance_context:
+  selection: Independent local data per Windows PC; no shared server/sync MVP
+  preservation: Application replacement/rollback preserves local DB/originals/results/queue/settings; GitHub excludes user QA data and credentials
+  platform_limits: CPU/minimum Windows unknown; existing bothOS OCR contract retained
+  shell: Conditional Electron/React feasibility baseline
+  status: NOT_RUN
+  gate: Concrete contracts and feasibility -> independent review -> separate implementation activation
+
+desktop_concrete_input_checkpoint:
+  date: '2026-09-29'
+  evidence: .orchestration/handoffs/CR-DESKTOP-001-input-checkpoint-06.md
+  result: Initial saved failed-turn disposition retained; completed r2 closes001 design correction,002 blocks exact composition
+  acceptance: AC-DESKTOP-01..08 and AC-P3-01..04 remain NOT_RUN
+  phase_preservation: Phase1/2 acceptance retained; Phase3 IN_PROGRESS
+
+desktop_concrete_review_rework:
+  date: '2026-09-30'
+  finding: R08-DESKTOP-CONTRACT-001
+  status: ACCEPTED_DESIGN_CORRECTION_ONLY
+  evidence: .orchestration/reports/REVIEW-DESKTOP-CONTRACT-001-08.md
+  requirement: Close explicit non-paginated/aggregate JSON resource budgets while preserving maximum valid expected collections; exact revised independent review required
+  execution_limit: Saved design finding is actionable; failed reviewer turn is not completed approval
+  acceptance: AC-DESKTOP-01..08 and AC-P3-01..04 NOT_RUN
+  revised_evidence: docs/architecture/desktop-local-contract-r2.md
+  revised_sha256: 81255ea38e5ec639bbe4b66299be01d5881393056fb5203d305cb6fef001e494
+  independent_result: R08-DESKTOP-CONTRACT-001 ACCEPTED in completed exact r2 design review
+  independent_evidence: .orchestration/reports/REVIEW-DESKTOP-CONTRACT-001-08-r2.md
+
+desktop_verification_page_rework:
+  date: '2026-09-30'
+  finding: R08-DESKTOP-CONTRACT-002
+  status: ACCEPTED_DESIGN_CORRECTION_ONLY
+  evidence: .orchestration/reports/REVIEW-DESKTOP-CONTRACT-001-08-r2.md
+  requirement: Action-specific page/cap must accommodate four maximum valid Text fields under8MiB or revise all allocation budgets explicitly; complete row reachability preserved
+  author_assignment: .orchestration/handoffs/CR-DESKTOP-001-verification-page-rework-08.md
+  acceptance: All desktop/P3 AC NOT_RUN;001 design closure is not product/phase acceptance
+  revised_evidence: docs/architecture/desktop-local-contract-r3.md
+  revised_sha256: 2b4ee1f81fc877d074903ccbfea05afef164ea6e2e007031ef2023a78be2e0e3
+  independent_result: R08-DESKTOP-CONTRACT-002 ACCEPTED in completed exact r3 design review
+  independent_evidence: .orchestration/reports/REVIEW-DESKTOP-CONTRACT-001-08-r3.md
+
+desktop_complete_contract_disposition:
+  date: '2026-09-30'
+  result: ACCEPTED_EXACT_R3_DESIGN_ONLY
+  evidence: .orchestration/reports/REVIEW-DESKTOP-CONTRACT-001-08-r3.md
+  disposition: .orchestration/handoffs/CR-DESKTOP-001-contract-disposition-09.md
+  limitations: All actual parser/transport/installed-runtime/update/data-preservation and platform/release/native/rights proofs pending
+  next_scope: PROOF-DESKTOP-EXPORT-001 isolated existing-tool typecheck/static export;independent evidence review required
+  acceptance: AC-DESKTOP-01..08 andAC-P3-01..04 NOT_RUN;Phase3 IN_PROGRESS
+
+desktop_export_entry_blocker:
+  date: '2026-09-30'
+  status: BLOCKED
+  evidence: .orchestration/reports/PROOF-DESKTOP-EXPORT-001-04.md
+  observed: Filesystem preflight exit0;no copy/typecheck/export performed
+  conditions: Exact proof-only existing pnpm pin and independently reviewed complete link-free materialization plan before PM execution activation
+  limitation: npm-lock mismatch remains product/release reproducibility blocker;top-level matching versions not full closure
+  acceptance: Static export UNKNOWN;all desktop/P3 AC NOT_RUN
+
+desktop_copy_projection_gate:
+  date: '2026-09-30'
+  status: BLOCKED
+  evidence: .orchestration/reports/PLAN-DESKTOP-DEPENDENCY-COPY-001-04.md
+  candidate: NO-GO shared module identity/path preservation;no copied destination or runtime proof
+  review_scope: Independent correctness of blocked planning evidence only;not executable-copy acceptance
+  independent_result_20261001: CHANGES_REQUESTED
+  independent_report: .orchestration/reports/REVIEW-DESKTOP-DEPENDENCY-COPY-001-08.md
+  independent_report_sha256: d21af1107c0ffc7e1ec6911e9eaf73fd93cfe50639c1b4ea516638002008db77
+  open_findings: []
+  closed_document_findings: [R08-DESKTOP-DEPENDENCY-COPY-001, R08-DESKTOP-DEPENDENCY-COPY-002]
+  r2_result: ACCEPTED_EXACT_CORRECTED_BLOCKED_PLAN_ONLY
+  r2_review_report_sha256: a4afafd84278f2b8f9729f96f7601e4a485ae7d6e186873c7e7380b54609d2b1
+  r2_review_handoff_sha256: b4a934f11e6221770b2cc44abdbb50d268e5e923c9848b7f4d8ca617834c9cc3
+  correction_entry: PM scoped04 versioned document correction;not executable-copy activation
+  r2_correction: .orchestration/reports/PLAN-DESKTOP-DEPENDENCY-COPY-001-04-r2.md
+  r2_correction_sha256: 4919bb885fc0f661433fe7c3c19c68e053593b19e4ad3230b29d77c66a2aa5c9
+  r2_gate: Exact document correction independently ACCEPTED;unknown-slot closure and executable-copy gate unresolved
+  alternative_scope: Saved-graph fixture proposal only;any alias/constraint change unadopted until separately reviewed/PM disposition
+  acceptance: Copy/typecheck/export NOT_RUN;all desktop/P3 AC NOT_RUN
+
+desktop_isolation_alternative_gate_20261001:
+  evidence: .orchestration/reports/ARCH-DESKTOP-PROOF-ISOLATION-001-02.md
+  report_sha256: 4f620219fe35295b9be471ad272fc925c0e5ec943828505fe68dc1b56f5cb702
+  handoff_sha256: 3e5ce545c4f2c86e3b1f0139e5618b25884c3187da4d520032eb0aba7e2b7afe
+  status: ACCEPTED_EXACT_DESIGN_ONLY_JUNCTION_DELTA_UNADOPTED
+  review: REVIEW-DESKTOP-PROOF-ISOLATION-001;DONE scope-limited ACCEPTED
+  review_report_sha256: 442cbbf79f3f2d9548f22e3bad36a9225b14f9c3025b0b40e680c3cfe1187105
+  review_handoff_sha256: 04be7676e05380bcf27135568bf241fe52a8067bdb7bd9840048ee12c6f76611
+  required_findings: []
+  next_gate: Exact capability/admissibility and prospective manifest packages independently reviewed before native probes or fixture adoption
+  condition_delta: Same-clone manifest-listed directory junctions proposed;current no-link rule retained
+  limits: Algebra/path author reasoning only;full negative closure/Windows handle-race/native/resolver/write-confinement unqualified
+  acceptance: No copied fixture or product result;all desktop/P3 AC NOT_RUN;Phase3 IN_PROGRESS
+
+desktop_capability_preparation_intake_20261001:
+  evidence: .orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03.md
+  report_sha256: 02101fce1ac2ac92e32048c27e800c375d8fef8dc65a71fb58384d88d6e469dd
+  status: OWNER_READY_FOR_REVIEW_NOT_INDEPENDENTLY_ACCEPTED
+  outcome: Current evidenced complete route NO_ADMISSIBLE_ROUTE;alternative precise enforcement UNKNOWN
+  validation: Owner AST-JSON checks PASS;14 behavioral cases NOT_RUN;PM artifact-integrity PASS only
+  boundary: No fixture condition adoption or native/candidate/child execution;combined review waits04 exact submission
+  acceptance: Phase3 IN_PROGRESS and12 desktop/P3 NOT_RUN;PROOF remains BLOCKED
+
+desktop_combined_preparation_review_gate_20261001:
+  status: CHANGES_REQUESTED_STATIC_PREPARATION_ONLY
+  delivery: Initial existing08 delivery and same-scope resume succeeded;final exact CHANGES_REQUESTED received;completed-no-error/idle08 confirmed
+  continuity: Previous settings diagnostic and report-absence checkpoints preserved as historical;final report/handoff now received and matched
+  task: REVIEW-DESKTOP-ISOLATION-PREPARATION-001
+  owner03: Initial submission CHANGES_REQUESTED;fresh r2001-002 corrections READY_FOR_REVIEW,exactPMintake2026-10-02;independentclosurespending
+  owner04: Initial submission CHANGES_REQUESTED;fresh r2003 correction READY_FOR_REVIEW exactintake2026-10-02;NOT_MATERIALIZED andexecutionGo=false
+  owner04_report_sha256: 6eb7944c97957ac73b965bb9b20e6914947e0806c50ee904325b8eb75a0db24f
+  owner04_index_sha256: 42b97a5ebb72ce936b8123af3d73a07cc5845783b034583ad61ad730985d34c2
+  pm_validation: Primary12 hashes,26 leaf size/hash/path,25 saved input pins and fixed authority PASS_ARTIFACT_INTEGRITY_ONLY;no product execution
+  owner04_validation: Saved owner31 static cases PASS_STATIC_ONLY;not independent review or current PM test run
+  supersedes: Prior waits04 statement is historical,exact04 final package now received
+  remaining: Independent static verdict plus admissible protection/child-confinement route,unknown sharp/full runtime closure,reviewed materializer and separate PM activation
+  acceptance: Phase1/2 ACCEPTED;Phase3 IN_PROGRESS;all12 desktop-P3 NOT_RUN;PROOF BLOCKED
+
+desktop_preparation_required_corrections_20261001:
+  verdict: CHANGES_REQUESTED
+  report: .orchestration/reports/REVIEW-DESKTOP-ISOLATION-PREPARATION-001-08.md
+  report_sha256: 44ce670ef9db5f61221d1f7704d3e2a3746b01dd4d677ab81a4eb841cabb7478
+  handoff_sha256: 2bf273ec616bed1b70da16737a6022902a693f93e3c49b121d7bd2415ad29db2
+  findings_open: [R08-ISOLATION-PREP-001, R08-ISOLATION-PREP-002, R08-ISOLATION-PREP-003]
+  failure_type: Independent static failure-policy,allocation-claim andgenerated-prefix coverage findings;not observed native failure or artifact corruption
+  disposition: Fresh versioned03-04 owner rework;published bytes preserved;independent rereview blocked both exact outputs andPM activation
+  execution_limit: New pure policy simulation and04 ownr2 static cases allowed;native candidate/fixture/runtime/product validation NOT_RUN
+  route: Current evidenced complete clone-alias route scoped NO_ADMISSIBLE_ROUTE independently supported;otherpreciseenforcement UNKNOWN
+  acceptance: Three correction closures alone cannot establish admissible route or phase acceptance;12desktop-P3 NOT_RUN,Phase3 IN_PROGRESS
+
+desktop_capability_r2_preparation_intake_20261002:
+  evidence: .orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-r2.md
+  report_sha256: 48448eb750004aa58f964db891e4d4510fcd9097f478d563f36c52a6f5086f11
+  status: READY_FOR_REVIEW_NOT_INDEPENDENTLY_ACCEPTED
+  owner_record: Newpurefakecallback21PASS-0FAIL andAST-JSONPASS;candidate/native14cases NOT_RUN
+  pm_record: Explicit15newoutputs-16inputpins-9oldleaves integrity andsavedrawsummary match only;owner testsNOT_RERUN
+  corrections: Primary-cleanup separate records/at-most-once release and65536accepted-copiedlimit claims submitted;001-002 OPEN
+  review_entry: Bothfresh03-04exactRFR plusPMvalidation/availability/explicitactivation;04finalpackagepending
+  acceptance: Phase1-2ACCEPTED,Phase3IN_PROGRESS,12desktop-P3NOT_RUN,3findingsOPEN,PROOFBLOCKED;no runtimeorfixtureactivation
+
+desktop_r2_independent_review_gate_20261002:
+  status: ACCEPTED_EXACT_R2_STATIC_PREPARATION
+  delivery: DELIVERED existing08 after both exact r2 intakes
+  execution: COMPLETED_NO_ERROR/idle;independent scoped approval received and adopted by PM
+  observed_turn: 01a0fcb1-d227-76e1-a846-4da5d6b45e3b
+  observed_at_utc: '2026-10-02T13:02:45Z'
+  owner03: DONE scoped preparation;21ownerfakecases remain saved policy evidence,not native proof
+  owner04: DONE scoped preparation;76staticcases remain prior6.1-sol/medium execution;Astra resume publication only
+  owner04_report_sha256: 9518ec0e526da3ce05ab53f0e7151c586a5b70d70b601b46d20e02cb90e3194c
+  owner04_handoff_sha256: a7b676bc99eeacea5044fac812e55eadfa10183a8b102d0003915bcaf47e4926
+  pm_integrity: Prior owner intakes preserved;new exact08 report-handoff hashes and scoped verdict matched before state adoption
+  review_model: gpt-6-astra/high requestedundertemporarypolicy;actualunverified
+  findings: All3 CLOSED against exact r2 preparation only;no new mandatory findings
+  findings_closed: [R08-ISOLATION-PREP-001, R08-ISOLATION-PREP-002, R08-ISOLATION-PREP-003]
+  review_report: .orchestration/reports/REVIEW-DESKTOP-ISOLATION-PREPARATION-001-08-r2.md
+  review_report_sha256: 5fe5c69172f34a9ecefc72cdbef5103276304fddd7f96a96b17c751ed2020515
+  review_handoff_sha256: 450d7c28e0958d84f70f0eff680ea6f43d5be815d01942809358663aeabe8374
+  disposition: .orchestration/handoffs/PM-isolation-r2-closure-20261002-01.md
+  historical_checkpoints: Earlier initial review and intake entries retain their historical verdicts;this exact r2 disposition supersedes OPEN for the three findings
+  acceptance: Phase1-2ACCEPTED;Phase3IN_PROGRESS;12ACNOT_RUN;PROOFBLOCKED;no fixture-native-executionGO
+
+desktop_isolation_route_gate_20261002:
+  status: ACCEPTED_DESIGN_CONDITIONAL_DIRECTION_ONLY
+  task: ARCH-DESKTOP-ISOLATION-ROUTE-001
+  scope: Concrete alternative mechanisms and unknown qualification sequence,or minimum-policy user decision packet
+  preparation_acceptance: Exact r2 ACCEPTED and3findings CLOSED preserved
+  independent_review: REVIEW-DESKTOP-ISOLATION-ROUTE-001 DONE/ACCEPTED exact design-decision scope;no mandatory findings
+  owner_submission: Exact02 finite decision packet DONE/ACCEPTED design only;all11Q rows NOT_RUN and proposedD1-D5 UNADOPTED
+  owner_report_sha256: 8e75bb8631fde40148d114473fbe948804519177a2f652275173041a384d55c2
+  owner_handoff_sha256: 3d969a8e69c0d9c0782d7d69140e1634c1a370105cb0e76ff241d22f2a418be7
+  policy_adoption: DirectuserconditionallyadoptedD1-D5 direction andQ0spec preparation;noimmediatesecurity-junction-runtimeauthorization
+  execution_gate: Hostno-link retained;guestjunctionexecution NOT_AUTHORIZED;NOT_MATERIALIZED,executionGo=false,PROOF BLOCKED,12desktop-P3 NOT_RUN
+  completion_boundary: Independent design acceptance is not executable-route certification,policy adoption or Q0 activation
+  review_report_sha256: b9a31b49476374253b68c51318b42722dcc580e6817d51759b0a7f311fdbb490
+  review_handoff_sha256: d9cbef7a925a28236b9d056f9a56d7da8f18bdb4c2481e29dfca973f0c551e30
+  required_findings: []
+  user_decision: CONDITIONALLY_ADOPTED_FOR_Q0_SPEC_ONLY
+  decision_packet: .orchestration/handoffs/PM-isolation-route-policy-decision-20261002-01.md
+  decision_authority: .orchestration/handoffs/ARCH-DESKTOP-Q0-SPEC-001-01.md
+  q0_scope: Specificationpreparationonly;Q0-Q9plusQ4b runtime NOT_RUN
+  next_review: REVIEW-DESKTOP-Q0-SPEC-001 DONE/ACCEPTED exactspecscopeonly
+
+desktop_q0_spec_review_gate_20261003:
+  status: ACCEPTED_EXACT_SPECIFICATION_AND_FINITE_NO_GO_PACKET_ONLY
+  owner_task: ARCH-DESKTOP-Q0-SPEC-001 DONE/ACCEPTED
+  review_task: REVIEW-DESKTOP-Q0-SPEC-001 DONE/ACCEPTED
+  owner_report_sha256: a71c5cd6e97e468d1aac4554e10edb76a79be3273b7984577c3a93671c0bbafd
+  owner_handoff_sha256: 0f9e7a7279eb72253c059828251a2577be9990a30e5c8580a9e847cb0ff6d6ad
+  pm_intake: Fiveoutputpins/eightfixedinputs MATCH;fourPMobservations matched atintake butnotfrozen;artifactintegrityonly
+  owner_result: NO_GO_CURRENT_ADMISSION;N1authority/N2environmentinputs/N3reviewedbootstrap/N4whole-domainenforcement missing
+  policy: D1-D5 CONDITIONALLY_ADOPTED_FOR_Q0_SPEC_ONLY;no repeateddecision
+  runtime: Q0-Q9plusQ4b NOT_RUN;NOT_MATERIALIZED;executionGo=false;PROOF BLOCKED
+  acceptance: Phase1-2 ACCEPTED;Phase3 IN_PROGRESS;12desktop-P3 NOT_RUN
+  review_report_sha256: 9c7ea1865a8b1889a85c4184d6c33d6fe8d3c07b89b3239c4d80574f756480e1
+  review_handoff_sha256: 03fe7c52e5b42cd9702b68e47598b755bdfb94086afe5db6b8106cb3e469929a
+  required_findings: []
+  n1_review_component: SATISFIED;separateexecutiongrant remainsabsent
+  remaining: N2namedinputs,N3revieweddriver-preentrybinding,N4whole-domain32-time-memory-stop-evidenceproof
+  memory_semantics: 64MiBaggregatecommit proposal NOT_RATIFIED_FOR_EXECUTION
+  next: Collectonlynamedinputs-existingcertificate;absentnewconcreteevidence retainfiniteNO_GO;no additionalstaticspecloop
+  existing_certificate: User reports unknownownership-availability;UNKNOWN_NOT_SUPPLIED,not confirmedabsent
+
+initial_host_facts_exception_proposal_20261003:
+  status: APPROVED_ONE_INFORMATION_READ_EXCEPTION_ONLY
+  packet: .orchestration/handoffs/PM-initial-host-facts-decision-20261003-01.md
+  scope: OnefixedlocalOSregistry/service-registration/process-labelread;informationonly
+  proposed_change: Foronescope waiveprecertifieddriver/full-domainhard32-memory-guaranteedstop prerequisites;observed-orunknown withstoprequesttarget30s
+  assurance_reduction: Startup-runtime-provider/kernel mayexceedoldcaps;30sfull-domainstop notguaranteed
+  evidence: One information-only read exit0;PM final output pins matched;not host qualification or product PASS
+  full_q0: NO_GO/NOT_RUN andcurrentcontractretained
+  acceptance: Phase1-2ACCEPTED;Phase3IN_PROGRESS;12desktop-P3NOT_RUN;PROOFBLOCKED
+  human_authority: PMverifieddirectuser01a101be-ceba-7be1-a84b-991c3d8ede08 afterexactrisk/08-PM-03explanation
+  review: REVIEW-INITIAL-HOST-FACTS-001 DONE/ACCEPTED executablewithinexceptiononly
+  execution: INITIAL-HOST-FACTS-001 DONE;single attempt received;qualification NOT_ESTABLISHED
+  gate: Independentfixedcommandexecutableverdict thenPMexactoneattemptactivation;observationsnotexpectedauthority/fullQ0PASS
+  review_report_sha256: 8cc05d4994e2075f5b5d5191f1e5e677d7527c5e2c044c786156420e0d5b2f74
+  review_handoff_sha256: 02f8d6d2fd74e9b16f14c8a10e4ab857cc319859dc5d67e2796c1aed0566d210
+  command_sha256: 3a4b50d5ba2e25a6cebb6c948337432a25f64c25bb4a695d349a61ce71d39506
+  independent_review_gates: SATISFIED foronecommand/observationalprotocolonly;requiredcorrections0
+  result_report: .orchestration/reports/INITIAL-HOST-FACTS-001-03.md
+  result_report_sha256: 7cc076f415f5f7148b18292ad25eb5530676d95f38dc7cc8610138a0ebaadadb
+  result_evidence_sha256: 110170891dfcf7ad1dad6383bd6a27c888f29195dd4457f3121c2e4197bcd605
+  result_limits: vmms registration and OS labels only;HyperV availability/full-domain resource guarantees unverified
+  successor_gate: NOT_SATISFIED;no runtime-proof or affected Web activation from these observations
+  pm_closure: .orchestration/handoffs/PM-initial-host-facts-closure-20261003-01.md
+
+guest_setup_next_step_20261003:
+  historical_pre_native_status: APPROVED_EXACT_EXCEPTION_PREPARATION_ONLY;ACTUAL_READ_NOT_RUN
+  status: EXACT_ONE_SHOT_EXECUTED_TERMINAL_ERROR_CONSUMED;RECORD_ACCEPTED_READINESS_NOT_ESTABLISHED
+  packet: .orchestration/handoffs/PM-guest-setup-next-step-20261003-01.md
+  packet_sha256: 41eb4d909af78e39ece27ba905499d0a50e60e815c0cdd1fa728cf2cbf612cc1
+  scope: One read-only HyperV management readiness information session;fullQ0 contract unchanged
+  proposal_only: Approved only thissession named management observations/UNKNOWN and30s cancellation target;fullQ0hardcontract unchanged
+  limits: No HyperVavailability fromvmmsregistration;no VMprovision/featureenable/security/fixture/copy/build authority
+  acceptance: Phase1-2ACCEPTED;Phase3IN_PROGRESS;12desktop-P3NOT_RUN;PROOFBLOCKED;fullQ0NO_GO
+  review: Exactr2staticdocumentationACCEPTED;HYR08-001staticCLOSED;actualexecutionNOT_EXECUTABLE independentlyconfirmed;initialCHANGES_REQUESTED historypreserved
+  arch_submission: Final02r2DONE/ACCEPTED docscopeonly;5exacthash-sizeMATCH67338;initial6pins preservedinhistory/snapshot
+  arch_amendment_sha256: b924489c166b60386b360733fcee3db5c61afa4920f797980b2ed1d72a469977
+  historical_pre_native_current_gate: Exactr3contractACCEPTED;R5staticSOURCE_SUBMITTED_PM45inputMATCH_currentbehaviorNOT_RUN;fourpriorCLOSED_threeP2OPEN_actualreadBLOCKED
+  current_gate: Exactr3contractACCEPTED;R5_EXTERNAL492PASS_ACCEPTED_EXECUTABLE_ALL7CLOSED;NATIVE_TERMINAL_ERROR_CONSUMED_NO_RETRY
+  r2_review_turn: 01a10276-aa85-7ed1-bf87-352ab30b93a9
+  initial_review_result: CHANGES_REQUESTED
+  required_findings: []
+  closed_findings: [HYR08-001]
+  finding_closure_scope: CLOSED_FOR_STATIC_DOCUMENT_CORRECTION
+  r2_review_result: ACCEPTED_EXACT_R2_STATIC_DOCUMENT_CORRECTION
+  r2_review_report_sha256: 6a6f23ede0a8e7908e9af1a0f58469389dae45926c3483089c19ba084d00aaa1
+  r2_review_handoff_sha256: 03f8acac98a4dbd147931d966f9cd7f82a7fb416cf07f905320b4677947a8796
+  r2_review_intake: Twooutputs exacthash-sizeMATCH19216;turncompleted/errornull/idle
+  historical_r2_execution_admission: NOT_EXECUTABLE/PAYLOAD_ADMISSION_UNBOUND
+  actual_execution_admission: EXHAUSTED_NATIVE_ONE_SHOT_ERROR_NO_RETRY
+  historical_r2_pm_disposition: Keep03executorBLOCKED;puredata-slice recommendationnotactivated;noactualgrantconsumption
+  pm_disposition: vmms_Running_OBSERVED_R2_PermissionDenied_ENTRY_UNKNOWN_R3_NOT_RUN_NO_RETRY
+  initial_review_report_sha256: 9ab34fab64a9827995af38a260c5a435a8fa27f8462c920afcbb32cdba7ebb90
+  initial_review_handoff_sha256: 11f3fb9a441566ef01b51bcd2c4542a7d951f86a212367c9dad50254d775dbc9
+  r2_before_snapshot: .orchestration/reports/ARCH-HYPERV-READINESS-001-02-r2/amendment-before.md
+  r2_before_snapshot_intake: PM actualhash-size MATCH,cf3d19aa5dc4f383863d76d21edd9b19d2484126f7491660f8484d9906b7b0ef/19030;preservationonly
+  r2_review_draft: .orchestration/handoffs/REVIEW-ARCH-HYPERV-READINESS-001-r2-01.md;ACTIVE_INDEPENDENT_R2_REREVIEW_ONLY;final5inputpinsMATCH
+  r2_attention: Final02cursor31completederrornullidle;transientflags historical;noexactapprovalaction/grant inferred
+  review_resume_turn: 01a10234-e817-7a82-8473-093af1bca30c
+  review_resume_observation_utc: '2026-10-03T14:40:02Z'
+  approval_user_message: 01a10204-f7d6-7bd2-838d-dcdfe77f89d0
+  approval_question_message: msg_010eb4eb99683f68016ac10261d5bc87d0b423a87f20b76f12
+  actual_read_attempts: 1
+  current_delivery: NATIVE_TERMINAL_ERROR_RECORD_ACCEPTED_READINESS_BLOCKED_GRANT_EXHAUSTED
+  historical_pre_native_plan_only: R5_accepted_implementation_and_exact_one_shot_active;native_not_started;fullQ0_not_qualified
+  plan_only: NATIVE_ALREADY_TERMINAL_ERROR;SAVED_RESULT_RECORD_ACCEPTED;FULLQ0_NOT_QUALIFIED
+
+
+hyperv_internal_read_policy_r3_20261004:
+  console186_verification:
+    provenance: DIRECT_HUMAN_REPORT_PM_READ_THREAD
+    source_thread: 01a0d49d-f040-7e93-954c-25fcebdae0a8
+    result_user_message: 01a1069b-3d32-75d1-90b6-185c926fbbac
+    command_context_turn: 01a1069a-bf50-7831-9741-24729ff4056e
+    command: .venv/Scripts/python.exe -m pytest .orchestration/reports/PREP-HYPERV-READINESS-001-03/test_readiness_policy.py -q --tb=short
+    passed: 186
+    duration_seconds: 0.53
+    errors_reported: false
+    execution_source_sha256: null
+    execution_time_utc: null
+    exit_code: null
+    raw_tool_receipt: null
+    agent_test_execution: NOT_RUN
+    independent_acceptance: NOT_GRANTED
+    current_source_sha256: 0cee1488acb9a50f8163c504e973a51d9ee99439c8b43a820a8bc2e59dab56bf
+    current_source_bytes: 44209
+    current_source_mtime_utc_observed: '2026-10-04T10:29:56Z'
+    current16_intake_receipt: a6b1a7
+    current16_bytes: 238241
+    current16_manifest: .orchestration/reports/PM-hyperv-console186-current-intake-20261004-01.json
+    current16_result: .orchestration/reports/PM-hyperv-console186-current-intake-result-20261004-01.json
+    traceability: Samecurrentpinmatchesbefore-and-aftercontext;notretroactiverunhash
+    owner_supplement_status: DONE_EVIDENCE_ONLY_PM_INTAKE_PASS
+    owner_supplement_intake: df4451_MATCH3_FILES2595
+    owner_receipt_sha256: ccaf3a641853ad6bebd5e26f6cd6228fb2ad56ebab0a60c197f0cbd4486f3489
+    review_activation: .orchestration/handoffs/REVIEW-HYPERV-READINESS-001-r3-implementation-01.md
+    review_activation_sha256: 7ec15a616e62637dc8f0c13f07e32a91a91b6228604527c953251ba4d10477be
+    review_input_manifest: .orchestration/reports/PM-hyperv-implementation-review-inputs-20261004-01.json
+    review_input_manifest_sha256: 62d72866cceeafb1afe84efccc217bbe07c4e1248b2904fea8364ab3f999cf74
+    review_input_intake: d92d90_MATCH22_FILES300614
+    review_requested_model: gpt-6.1-sol/high
+    review_actual_model: unverified
+    review_delivery_status: DELIVERED_existing08_matchingthreadId_isErrorfalse
+    review_execution_status: COMPLETED_CHANGES_REQUESTED_NOT_EXECUTABLE
+    review_scope_recovery:
+      reason: ContextCompaction followed by historical transmission audit instead of current implementation verdict
+      drift_turn: 01a106a7-932f-7690-a6f6-91a9e605e715
+      drift_turn_status: COMPLETED_NO_CURRENT_REVIEW_VERDICT
+      observed_direct_human_scope_change: NONE_IN_CURRENT_TURN
+      delivery: DELIVERED_EXISTING_08_MATCHING_THREAD_ISERROR_FALSE
+      clock_observed_utc: '2026-10-04T11:31:46Z'
+      requested_model: gpt-6.1-sol/high
+      actual_model: unverified
+      execution: COMPLETED_NO_ERROR_CHANGES_REQUESTED
+      observed_turn: 01a106af-2fae-7461-b7ca-b04e1dfa6474
+      latest_cursor: '88859a06-f724-42d5-9105-d57593ac4cc0:16'
+      support_reuse: Existing_three_results_received_reuse_no_duplicate_assignments
+      acceptance: NOT_GRANTED_ACTUAL_READ_REMAINS_BLOCKED
+    review_observed_turn: 01a106a7-932f-7690-a6f6-91a9e605e715
+    review_latest_cursor: '88859a06-f724-42d5-9105-d57593ac4cc0:16'
+    review_dispatch_clock_observed_utc: '2026-10-04T11:23:28Z'
+    owner_supplement_turn: 01a1069f-4609-74d2-bd8a-669fa42469a1
+    owner_supplement_activation: .orchestration/handoffs/PREP-HYPERV-READINESS-001-console186-evidence-01.md
+    owner_requested_model: gpt-6.1-sol/medium
+    owner_actual_model: unverified
+    review_entry_assessment: SATISFIED_FOR_STATIC_INDEPENDENT_IMPLEMENTATION_REVIEW_ONLY;humanreportedactualcleanfullsuite_currentexactpins-ownertruthfulreceipt;traceabilitylimitationsaremandatoryreviewtopic
+    read_attempts: 0
+    next: Ownerlimitedreceiptsupplement->PMexactinputpins->08independentimplementationreview->PMexact1attemptgate
+  static_test_id_correction:
+    status: STATIC_CORRECTION_DONE_PM_INTAKE_PASS_NOT_TEST_ACCEPTANCE
+    owner_turn: 01a10675-9df4-7d90-ac20-a89695c32a9c
+    owner_execution: COMPLETED_NO_ERROR_IDLE
+    owner_cursor: '1ae3e4a5-13d6-41f7-b7fe-bf7633cc8067:15'
+    requested_model: gpt-6.1-sol
+    requested_reasoning_effort: medium
+    actual_model: unverified
+    source_sha256: 0cee1488acb9a50f8163c504e973a51d9ee99439c8b43a820a8bc2e59dab56bf
+    source_bytes: 44209
+    before_sha256: a97afe3489dcf69155ec20f9dba92e739fc61628b5e59bce0377ccf9573b234a
+    before_bytes: 44085
+    input_assertion_preservation: PM_EXACT_BYTE_RESTORATION_PASS_abfba2
+    change: SevenliteralASCIIcaseIDs_only_one124byteinsertion
+    actual_decorator_line: 605
+    pm_initial_line_reference: '603_approximate_coordinate_corrected_by_owner_named_hashmatched_scope'
+    intake_manifest: .orchestration/reports/PM-hyperv-pytest-id-intake-20261004-01.json
+    intake_result: .orchestration/reports/PM-hyperv-pytest-id-intake-result-20261004-01.json
+    intake_receipt: 72e1d1
+    intake_files: 5
+    intake_bytes: 99825
+    corrected_source_tests: NOT_RUN
+    user_console179pass14errors: HISTORICAL_UNVERIFIED_SOURCE_HASH_NOT_CORRECTED_SOURCE_RESULT
+    implementation_review: NOT_ACTIVATED
+    actual_management_reads: 0
+    next: Authorizedmeaningfulpuretestsofexactcorrectedsource->08independentimplementationreview->PMexactoneattemptactivation
+  user_console_verification:
+    provenance: DIRECT_HUMAN_REPORT_PM_READ_THREAD
+    source_thread: 01a0d49d-f040-7e93-954c-25fcebdae0a8
+    result_message: 01a1066e-bd1c-7113-ad57-ede947a94f65
+    base_version_message: 01a1066d-cc3d-7e22-8265-afb9f5e4e1db
+    venv_version_message: 01a1066e-05bb-7233-b5a4-14b4c5e62e21
+    pytest_version_message: 01a1066e-3bd1-74d0-bab4-baaaec127f33
+    console_base_version: [3, 12, 10]
+    console_venv_version: [3, 12, 10]
+    pytest_version: '9.1.1'
+    intended_command: .venv/Scripts/python.exe -m pytest .orchestration/reports/PREP-HYPERV-READINESS-001-03/test_readiness_policy.py -q
+    passed: 179
+    errors: 14
+    reported_duration_seconds: 1.08
+    reported_error: ValueError - the environment variable is longer than 32767 characters
+    full_traceback_received: false
+    error_test_names_received: false
+    executed_source_hash: null
+    execution_time_utc: null
+    exit_code: null
+    case_to_requirement_mapping: UNVERIFIED
+    independent_acceptance: NOT_GRANTED
+    app_launcher_failures: HISTORICAL_PRESERVED_d1c637_ca065f_NOT_RETRIED
+    installation_or_venv_repair: NOT_JUSTIFIED_BY_CURRENT_EVIDENCE
+    evidence_collection_limit: DIRECT_HUMAN_cannotprovidefulltraceback_dueescapedoutput;noadditionalcopyorrunrequested
+    limitation_message: 01a10670-123d-73c2-b577-5224d1720dec
+    next: PMstaticmetadataoverflowriskfound;existing03explicit7caseIDcorrectiononly->correctedsourcepins->separatetestactivation->08implementationreview
+  environment_start_diagnostic:
+    authority: DIRECT_HUMAN_ASYNC_REPLY_SINGLE_START_DIAGNOSTIC_APPROVED
+    command: ".venv\\Scripts\\python.exe -I -S -c 'import sys; print(sys.version_info[:3])'"
+    workdir: C:/Dev/qa-visual-automation
+    attempts: 1
+    result: ENVIRONMENT_FAILED_BEFORE_PYTHON_START
+    exit_code: 1
+    wall_time_seconds: 0.1794253
+    tool_receipt: ca065f
+    diagnostic: Unable to create process using configured base Python312;systempathredacted
+    python_started: false
+    versions_observed: null
+    retries: 0
+    pytest_runs: 0
+    file_modifications: 0
+    actual_management_reads: 0
+    permission_rejection_observed: false
+    authority_consumed: true
+    next: Noadditionalruntimeattempt;concreteenvironmentrepairdispositionrequiredbeforetestreactivation
+  implementation_submission:
+    status: SOURCE_SUBMISSION_WITH_ENVIRONMENT_FAILED_FAKE_VERIFICATION
+    owner_turn: 01a10653-a581-7771-bb0c-68ce52f73aed
+    owner_cursor: '1ae3e4a5-13d6-41f7-b7fe-bf7633cc8067:6'
+    launcher_receipt: d1c637
+    pytest_attempts: 1
+    pytest_exit_code: 1
+    pytest_wall_time_seconds: 0.2043378
+    suite_started: false
+    collected: null
+    passed: null
+    failed: null
+    case_count: 18
+    tests: NOT_RUN
+    retry_count: 0
+    final_source_tests: NOT_RUN
+    actual_management_reads: 0
+    grant: UNCONSUMED
+    pin_intake_status: PASS
+    pin_file_count: 12
+    pin_total_bytes: 182501
+    pin_manifest: .orchestration/reports/PM-hyperv-prep-intake-20261004-01.json
+    pin_result: .orchestration/reports/PM-hyperv-prep-intake-result-20261004-01.json
+    pin_intake_receipt: da5d73
+    environment_diagnosis: CONFIGURED_BASE_FILES_AND_PROJECT_PYTEST_VISIBLE_CAUSE_UNCONFIRMED
+    next: Staticenvironmentdisposition->authorizedremediation-and-realpurefakes->08independentimplementationreview->PMexactoneattemptactivation
+  status: APPROVED_LIMITED_POLICY_AND_IMPLEMENTATION_WITH_EXISTING_GATES
+  packet: .orchestration/handoffs/PM-hyperv-internal-read-policy-20261004-01.md
+  packet_sha256: f2fcf62244007cd25d9038387e5c303a5842f053293b6d0b0f615501cf252cf7
+  approval_user_message: 01a10286-9858-7331-9ee6-49793299a1d7
+  approval_initial_user_message: 01a10286-3cdc-71c0-a9be-8bbe37a542dc
+  approval_question_message: msg_0c83cb245ddae882016ac1286c4f1487d09b362d2281485b6d
+  actual_read_attempts: 1
+  current_execution_admission: EXHAUSTED_NATIVE_ONE_SHOT_ERROR_NO_RETRY
+  prior_r2: StaticdocumentationACCEPTED/HYR08-001CLOSED andactualNOT_EXECUTABLE preservedashistory
+  current_review: ACCEPTED_EXACT_R3_CONTRACT_ONLY;0requiredcontractfindings;implementation-executionUNVERIFIED
+  contract_review_report_sha256: 59dda481a01f75829464054053ab63f3bed589a81e65c7346e7a46c145a61793
+  contract_review_handoff_sha256: 99ad87d48f8e6275c2dc34d744c1b32818ff67dd0881d4c30b671e86fc82ad93
+  implementation_activation_sha256: ab2643150888a9cfa629aa80cb17d98a7d875c7d58f4e63affcf8cc08b966c0e
+  arch_r3_amendment_sha256: f25122df0d90d03a76c9d64d7df216f8b90de048ea954738ce062864308da0a4
+  contract_review_activation_sha256: 845869fd4014168f9abf9b983e9fb222c8ddfe60bc4b59a1ca1a9b9f68cfe9d2
+  retained: Phase1-2ACCEPTED;Phase3IN_PROGRESS;12ACNOT_RUN;PROOFBLOCKED;fullQ0NO_GO/NOT_RUN
+  current_implementation: R5_ACCEPTED_IMPLEMENTATION_HISTORY_NATIVE_TERMINAL_ERROR_ONE_ATTEMPT_CONSUMED
+
+
+hyperv_r3_implementation_review_20261004:
+  task_id: REVIEW-HYPERV-READINESS-001
+  result: CHANGES_REQUESTED
+  executable: NOT_EXECUTABLE
+  findings: [HYI08-001, HYI08-002, HYI08-003, HYI08-004, HYI08-005, HYI08-006, HYI08-007]
+  findings_status: OPEN_PENDING_INDEPENDENT_CLOSURE
+  report_sha256: 8afd93b7a77e4c825d37b483ccc6f95dee9cd09aa922d5d8fb9b6cecc46deb50
+  handoff_sha256: 9bcd36bf3fefe69c16ac9e30cedef6a7ce83253ffa4b887e301b4c52a4680cc8
+  report_bytes: 24848
+  handoff_bytes: 7454
+  pm_intake: e0f1fb_EXIT0_MATCH32302
+  completed_turn: 01a106af-2fae-7461-b7ca-b04e1dfa6474
+  completed_cursor: '88859a06-f724-42d5-9105-d57593ac4cc0:16'
+  contract: R3_ACCEPTED_UNCHANGED
+  management_reads: 0
+  owner_correction:
+    task_id: PREP-HYPERV-READINESS-001
+    owner: '03'
+    status: SOURCE_SUBMITTED_FULL_PREP_BLOCKED
+    activation: .orchestration/handoffs/PREP-HYPERV-READINESS-001-r3-corrections-01.md
+    activation_sha256: b063ddd1f54f00d7f6eac093549cf5dbfbeace67827eccbb37d34e41f7e4d703
+    requested_model: gpt-6.1-sol
+    requested_reasoning_effort: xhigh
+    difficulty: highest
+    actual_model: unverified
+    delivery: DELIVERED_MATCHING_THREAD_ISERROR_FALSE
+    dispatch_clock_observed_utc: '2026-10-04T11:44:04Z'
+    execution: COMPLETED_STATIC_SOURCE_SUBMITTED_FULL_PREP_BLOCKED
+    observed_turn: 01a106ba-71ef-7622-80f1-9d08d1f77236
+    latest_cursor: '1ae3e4a5-13d6-41f7-b7fe-bf7633cc8067:32'
+    owner_progress_report:
+      source_thread: 01a06f50-21ad-7d41-9c55-676bf7d3d4fd
+      observation_utc: '2026-10-04T11:50:42Z'
+      provenance: OWNER_ROLE_MESSAGE_NOT_NEW_PM_ARTIFACT_VERIFICATION
+      source_snapshots: OWNER_REPORTED_FIVE_EXACT_MATCH_0b78aa
+      historical_pins: OWNER_REPORTED_SEVENTEEN_MATCH_3115d2
+      payload_binding: Necessary_PAYLOAD_SHA256_only_update_after_PS_freeze;JS_control_unchanged
+      completion: SOURCE_SUBMITTED_NOT_INDEPENDENTLY_CLOSED
+    parallel_lanes: PS_admission_and_source_adapter;Python_projection_and_serializer;JS_pure_source_coupling
+    support_request: gpt-6.1-sol/high
+    support_assignments:
+    - {lane: A_PS_admission_source_adapter, agent: 01a106bd-02c1-7b30-8c03-d517f3d2a639, requested: gpt-6.1-sol/high, actual: unverified, status: SUBMITTED_CLOSED_OWNER_AND_CANDIDATE_REPORTED}
+    - {lane: B_Python_projection_serializer, agent: 01a106bd-03c6-7d50-a8d9-7cd76934c063, requested: gpt-6.1-sol/high, actual: unverified, status: SUBMITTED_CLOSED_OWNER_AND_CANDIDATE_REPORTED}
+    - {lane: C_JS_source_coupling, agent: 01a106bd-0504-70e3-96b7-d1c1515abf6f, requested: gpt-6.1-sol/high, actual: unverified, status: SUBMITTED_CLOSED_OWNER_AND_CANDIDATE_REPORTED}
+    behavioral_tests: NOT_RUN_NO_LAUNCHER_RETRY_FALLBACK_OR_RUNTIME_AUTHORITY
+    completion_gate: New_current_candidate_then_meaningful_pure_verification_then_independent_08_closure_then_PM_exact_once_activation
+
+hyperv_r4_submission_20261004:
+  task_id: PREP-HYPERV-READINESS-001
+  candidate_id: PREP-HYPERV-READINESS-001/03/r4-01
+  status: INDEPENDENTLY_REVIEWED_CHANGES_REQUESTED_NOT_EXECUTABLE
+  owner_turn: 01a106ba-71ef-7622-80f1-9d08d1f77236
+  owner_completion: COMPLETED_NO_ERROR_IDLE
+  owner_cursor: '1ae3e4a5-13d6-41f7-b7fe-bf7633cc8067:32'
+  report: .orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01.md
+  report_sha256: d0d0daa141798ea7897d23a033b365b38686b4036478b56b9f829a18f0471003
+  handoff: .orchestration/handoffs/PREP-HYPERV-READINESS-001-03-r4-01.md
+  handoff_sha256: a51f232eac8b1f6f6d7e66c2d701679b905bb7a7006a2e9c4d7cf4391106d1e3
+  candidate: .orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/candidate.json
+  candidate_sha256: b4dae85f12d6440c0c6c4a2f90e1c3b49395d47114aa5ee5860d6d2f03215720
+  candidate_bytes: 19276
+  integrity_sha256: ef150ae88ed4c64c24c274321ede7d5943bdc80a19112f3271ac4fd65e10a2b0
+  pm_delivery: RECEIVED_OWNER_ROLE_MESSAGE_ONLY
+  pm_intake: PASS_DATA_ONLY_324b26_EXIT0
+  pm_intake_result: .orchestration/reports/PM-hyperv-r4-intake-result-20261004-01.json
+  candidate_inputs: 47
+  unique_verified_files: 51
+  verified_bytes: 790654
+  published_files: 26
+  publication_bytes: 547895
+  pair_integrity_bytes: 33412
+  immutable_predecessor_files: 17
+  exact_before_snapshots: 5
+  current_code_test_adapter_files: 9
+  JS_single_payload_pin: EXACT_ORIGINAL_BYTE_RESTORATION_MATCH
+  fixed_launch_input_test_arguments: UNCHANGED
+  correction_proposals: 7
+  independent_findings: FOUR_CLOSED_THREE_OPEN
+  behavioral_requirements: R4_EXTERNAL_480PASS_BOUND_THREE_INDEPENDENT_FIDELITY_DEFECTS_R5_NOT_RUN
+  collected: null
+  passed: 480
+  failed: 0
+  execution_candidate_sha256: b4dae85f12d6440c0c6c4a2f90e1c3b49395d47114aa5ee5860d6d2f03215720
+  exit_code: 0
+  execution_time: {start_utc: '2026-10-04T13:45:32.9834823Z', end_utc: '2026-10-04T13:45:35.3583370Z'}
+  execution_receipt: .orchestration/reports/PM-hyperv-r4-pure-verification-20261004-01/run-20261004T134532716Z-cc838af614dd48bd91bd4f471fadd220/receipt.json
+  prior_human186: USER_REPORTED_PREDECESSOR_CONTEXT_NOT_CURRENT_PASS
+  verification_route: R4_EXTERNAL_480PASS_HISTORY_R5_STATIC_CORRECTION_PENDING_NEW_VERIFICATION
+  verification_proposal:
+    runner: .orchestration/reports/PM-hyperv-r4-pure-verification-20261004-01/verify-r4.ps1
+    runner_sha256: 4b7503d97869d36fda8f6d66699f42ac07aa05210eb88d56414813d533133e14
+    runner_bytes: 16479
+    authority: DIRECT_HUMAN_ASYNC_REPLY_EXTERNAL_ONE_RUN_ONLY
+    approval_answer: Ordinary_external_PowerShell_direct_one_run
+    approval_question_id: call_8sa9RBbjth5sYNvjWoflqvH6
+    action: HUMAN_EXTERNAL_WRAPPER_INVOKED_PRELAUNCH_JSON_FAILED
+    execution: WRAPPER_FAILED_BEFORE_PYTHON_START_TESTS_NOT_RUN
+    single_external_attempt: CONSUMED_BY_WRAPPER_INVOCATION_NO_AUTOMATIC_RETRY
+    actual_versions: UNKNOWN_NO_EXTRA_START_PROBE
+    source_feasibility: CONDITIONAL_NAMED_PURE_REGRESSIONS_REGISTERED_NOT_IMPLEMENTATION_ACCEPTANCE
+    advisory_support: Bacon01a106e3-f5c7-7860-a36c-2e4f8b4bd91c_sol_high_actual_unverified_COMPLETED_CLOSED
+    inputs: Frozen47_candidate_inputs_plus5_runtime_config_startup_pins_before_after
+    bounds: One_owned_projectPython_start;60s_timeout_one_owned_child_stop_request_no_retry
+    environment: Child_only_PYTHON_and_PYTEST_overrides_normalized;parent_global_unchanged
+    evidence: Prelaunch_failure_receipt_only_no_stdout_stderr_JUnit_or_execution_pins
+    app_retry: NOT_AUTHORIZED
+    native_review_activation: NOT_AUTHORIZED
+  external_prelaunch_receipt:
+    path: .orchestration/reports/PM-hyperv-r4-pure-verification-20261004-01/run-20261004T132442584Z-3f8bd994dc2648208eb059406fd3945c/receipt.json
+    sha256: da9d9fa47bc2215344b40b1eb3d99ad04b31e636c265cf137791cfac2069075f
+    bytes: 21684
+    status: FAILED_OR_INCOMPLETE_NO_RETRY_NO_ACCEPTANCE
+    channel: HUMAN_EXTERNAL_POWERSHELL
+    wrapper_invocations_observed: 1
+    python_start_attempts: 0
+    process_started: false
+    exit_code: null
+    suite_counts: null
+    start_utc: null
+    end_utc: '2026-10-04T13:24:42.7395447Z'
+    raw_test_outputs: ABSENT_STDOUT_STDERR_JUNIT
+    executed_runner_sha256: null
+    executed_runner_binding: Human_path_and_current_pin_context_only_not_recorded_in_failed_receipt
+    cause: Original_wrapper_default_JSON_text_decoding_no_explicit_UTF8;frozen_candidate_valid_UTF8;actual_shell_version_codepage_unknown
+    current_pin_intake: PASS_47_inputs_53files_828817bytes_POST_RECEIPT_ONLY_6ef220
+    current_pin_result: .orchestration/reports/PM-hyperv-r4-external-receipt-intake-result-20261004-02.json
+    retry: NOT_AUTHORIZED_NOT_PERFORMED
+  utf8_runner_correction:
+    status: ACTUAL_EXTERNAL_RUN_EXECUTED_CURRENT_EVIDENCE_VERIFIED
+    runner: .orchestration/reports/PM-hyperv-r4-pure-verification-20261004-01/verify-r4-utf8.ps1
+    runner_sha256: 460e605261ce5cae80e6f5c5cb3038075f086d277f9ec28b5938b7e7501bd0b7
+    runner_bytes: 16586
+    binding: Support_author_on_disk_pin060c84_and_parent_full_source_readca940d
+    scope: Only_strict_UTF8_candidate_byte_decoding_other_controls_preserved
+    report: .orchestration/reports/PM-hyperv-r4-pure-verification-utf8-correction-20261004-01.md
+    support_agent: 01a106e3-f5c7-7860-a36c-2e4f8b4bd91c
+    support_delivery: ACCEPTED_INPUT01a10719_COMPLETED_CLOSED_REUSED_AGENT
+    difficulty: high
+    difficulty_reason: Cross_shell_decoding_affects_exact_evidence_identity_and_admission
+    requested_model: gpt-6.1-sol
+    requested_reasoning_effort: high
+    actual_model: unverified
+    model_application: Resume_send_interface_cannot_override_or_verify_model
+    persisted_reversion_check: NOT_RUN_BLOCKED_SUPPORT_STEP_NOT_REPEATED
+    support_shell_failure: CreateProcessAsUserW_failed_5_access_denied_metadata_shell_start
+    failure_disposition: Stopped_no_retry_escalation_or_alternate_runtime_bypass;not_model_or_test_failure
+    execution: ACTUAL_HUMAN_EXTERNAL_PROCESS_COMPLETED_EXIT0
+    authority: DIRECT_HUMAN_ASYNC_REPLY_UTF8_RUNNER_EXTERNAL_ONE_RUN_ONLY
+    approval_question_id: call_exQ0GDvDnc9pg91bQBPKQ0f5
+    approval_answer: Corrected_wrapper_direct_one_run
+    action: HUMAN_EXTERNAL_EXECUTION_RECEIPT_VERIFIED_EXIT0
+  external_verification:
+    channel: HUMAN_EXTERNAL_POWERSHELL
+    receipt_sha256: a82393b556aaffa3f26b3c40ff30ba633d2e994f4ff8af159cb7a5a88e73821b
+    receipt_bytes: 42717
+    execution_attempts: 1
+    process_started: true
+    executed_testcases: 480
+    failures: 0
+    errors: 0
+    skipped: 0
+    before_after_candidate_pins: 47
+    before_after_runtime_pins: 5
+    evidence_total_bytes: 154667
+    exact_argv_and_child_controls: MATCH_AUTHORIZED_UTF8_RUNNER
+    powershell_version: 5.1.26100.9444
+    actual_python_version: null
+    actual_pytest_version: null
+    owned_stop_request: NOT_SENT
+    process_interval_seconds: 2.374855
+    collected_basis: No_collection_header_actual_JUnit_testcases_recorded_separately
+    pm_data_intake: acba08_EXIT0_PASS_61namedfiles_1241976bytes_NOT_AGENT_TEST_EXECUTION
+    pm_result: .orchestration/reports/PM-hyperv-r4-successful-external-intake-result-20261004-01.json
+    map_support: .orchestration/reports/PM-hyperv-r4-junit-map-correspondence-20261004-01.md
+    map_support_sha256: 7e02e445f3c1cb3bdb2cd7a4f596221b1f9862d5ba6df4be1673f191e6d1f060
+    map_correspondence: 137aliases480nodes_unique_18maps_union118aliases415nodes_19unlabelledaliases65nodes
+    map_limit: Names_and_labels_correspondence_only;independent08_adjudicated_four_closed_three_P2_open
+    snapshot_NOT_RUN_files: PRESERVED_SOURCE_SUBMISSION_HISTORY_CURRENT_EXECUTION_SEPARATE
+    independent_acceptance: NOT_GRANTED
+  review_dispatch:
+    status: COMPLETED_R4_CHANGES_REQUESTED_NOT_EXECUTABLE
+    delivery: Existing08_matching_threadId_isErrorfalse
+    observed_turn: 01a1073d-70f1-7c02-a9ce-09af8650ddc9
+    latest_cursor: '88859a06-f724-42d5-9105-d57593ac4cc0:28'
+    clock_observed_utc: '2026-10-04T14:07:09Z'
+    owner: '08'
+    thread: 01a06d9e-1f60-74e0-b8f2-c5af626c0f32
+    activation: .orchestration/handoffs/REVIEW-HYPERV-READINESS-001-r4-implementation-01.md
+    activation_sha256: 0036c9c59909205a6504ae83fb29b6db110aa752b0aea527a85e2bbaf1bd7243
+    input_manifest: .orchestration/reports/PM-hyperv-r4-review-inputs-20261004-01.json
+    input_manifest_sha256: f4ff6383e9c8b01a57affd5d2d67c8378b9be37459352c9c44eeec7fe2a4d7d0
+    input_manifest_bytes: 13945
+    input_count: 62
+    input_bytes: 1008543
+    input_plus_manifest_bytes: 1022488
+    requested_model: gpt-6.1-sol
+    requested_reasoning_effort: high
+    actual_model: unverified
+  independent_rereview: COMPLETED_R4_CHANGES_REQUESTED_NOT_EXECUTABLE
+  executable: NOT_EXECUTABLE
+  management_reads: 0
+  grant: UNCONSUMED
+  owner_requested_model: gpt-6.1-sol/xhigh
+  actual_model: unverified
+  supports: SUBMITTED_CLOSED_REUSED_A_B_C_sol_high_actual_unverified
+
+hyperv_r4_implementation_review_20261004:
+  task_id: REVIEW-HYPERV-READINESS-001
+  result: CHANGES_REQUESTED
+  executable: NOT_EXECUTABLE
+  report: .orchestration/reports/REVIEW-HYPERV-READINESS-001-08-r4-implementation-01.md
+  report_sha256: 665fa5e5c8fbe870e2abf61f5e424fbb77e38855b98bdb0e2be784f22e1aef3f
+  report_bytes: 19955
+  handoff: .orchestration/handoffs/REVIEW-HYPERV-READINESS-001-08-r4-implementation-01.md
+  handoff_sha256: 39609ba665091a36bde036993427e7c2f03bc9a698c2e85cb51a96f10a265da5
+  handoff_bytes: 4413
+  closed_findings: [HYI08-001, HYI08-003, HYI08-004, HYI08-007]
+  open_findings: [HYI08-002, HYI08-005, HYI08-006]
+  remaining_severity: P2
+  completed_turn: 01a1073d-70f1-7c02-a9ce-09af8650ddc9
+  completed_cursor: '88859a06-f724-42d5-9105-d57593ac4cc0:28'
+  pm_adoption: FULL_PAIRED_READ_AND_EXACT_HASH_SIZE_MATCH;FINAL_TURN_COMPLETED_ERROR_NULL_IDLE
+  management_reads: 0
+  prior_binding: HISTORICAL_NOT_RUN_SNAPSHOTS_PLUS_SEPARATE_BOUND_480PASS_ACCEPTED;NO_RELABEL_ONLY_REWORK
+
+hyperv_r5_correction_20261004:
+  task_id: PREP-HYPERV-READINESS-001
+  owner: '03'
+  status: DONE_INDEPENDENT_ACCEPTED_EXECUTABLE_EXACT_R5
+  finding_ids: [HYI08-002, HYI08-005, HYI08-006]
+  activation: .orchestration/handoffs/PREP-HYPERV-READINESS-001-r4-corrections-01.md
+  activation_sha256: 5674a1ccd882896411c66b39c5d4b07d05fdbec8b3f17cf3457fde8cbda34238
+  activation_bytes: 8258
+  difficulty: high
+  difficulty_reason: Three_localized_P2_cross_language_semantics_and_prior_incompleteness_defects;provenance_established
+  requested_model: gpt-6.1-sol
+  requested_reasoning_effort: high
+  actual_model: unverified
+  delivery_status: DELIVERED_EXISTING03_MATCHING_THREAD_ID_ISERROR_FALSE
+  execution_status: COMPLETED_STATIC_SOURCE_SUBSTEP_ERROR_NULL
+  observed_turn: 01a10762-90da-7b71-a0fa-79d5d085acd4
+  latest_cursor: '9b361c85-cd2f-4fd8-a896-ab2399c31357:1'
+  dispatch_clock_observed_utc: '2026-10-04T14:47:42Z'
+  owner_start_report:
+    provenance: EXISTING03_ROLE_MESSAGE_NOT_INDEPENDENT_PM_ARTIFACT_VERIFICATION
+    cwd: C:/Dev/qa-visual-automation
+    activation_and_review_pins: OWNER_REPORTED_MATCH
+    before_sources: OWNER_REPORTED_FOUR_MATCH_SNAPSHOTS_RECEIPT7611a4
+    lane_A_agent: 01a106bd-02c1-7b30-8c03-d517f3d2a639
+    lane_B_agent: 01a106bd-03c6-7d50-a8d9-7cd76934c063
+    support_delivery: OWNER_REPORTED_REUSED_AND_TWO_DISJOINT_INPUTS_DELIVERED
+    support_execution: OWNER_AND_PINNED_CANDIDATE_REPORTED_SUBMITTED_CLOSED_NOT_INDEPENDENT_TOOL_OBSERVATION
+    support_requested_model: gpt-6.1-sol/high
+    support_actual_model: unverified
+    support_model_application: Resume_interface_no_model_override;prior_sol_high_context_reused
+  lane_A: PS_fake_precedence;payload_source_fake.py_and_test_payload_stream_regression.py;sol_high
+  lane_B: Prior_event_and_raw_incompleteness;readiness_policy.py_and_test_evidence_regression.py;sol_high
+  parent_scope: Integration_main_test_registration_if_needed_and_new_r5_metadata_pair
+  preserved: Frozen_r4_metadata_receipts_and_reports;source_before_bytes;PS_JS_numeric_schema_binding_closures
+  tests: NOT_RUN
+  predecessor_tests: R4_HUMAN_EXTERNAL_480PASS_ONLY_NOT_R5_VERIFICATION
+  independent_rereview: COMPLETED_ACCEPTED_EXECUTABLE
+  management_reads: 0
+  grant: UNCONSUMED
+  next: Exact_PM_native_one_shot_activated_to_existing03;actual_results_require_separate_evidence_review
+  current_external_verification: HUMAN_EXTERNAL_492PASS_BOUND_R5_NOT_OWNER_TEST_EXECUTION
+
+
+hyperv_necessary_query_authority_20261004: {"source":"DIRECT_HUMAN_MESSAGE_CURRENT_PM_CHAT","instruction":"\uc2e4\uc81c \uc870\ud68c \ud544\uc694\ud558\uba74 \uc9c4\ud589\ud574\ub3c4 \uad1c\ucc2e\uc544","authorization":"Necessary_actual_queries_within_previously_approved_information_only_one_shot_scope","prerequisites":"Current_corrected_source_evidence_and_independent_EXECUTABLE_verdict_and_exact_PM_activation","no_repeat_permission":true,"actual_queries":null,"gate_waived":false,"prohibited":"Security_account_feature_VM_start_changes_and_unreviewed_expanded_commands","observed_native_attempts":1}
+
+hyperv_r5_submission_20261005:
+  task_id: PREP-HYPERV-READINESS-001
+  candidate_id: PREP-HYPERV-READINESS-001/03/r5-01
+  status: INDEPENDENTLY_ACCEPTED_EXECUTABLE_EXACT_INFORMATION_ONLY
+  owner_turn: 01a10762-90da-7b71-a0fa-79d5d085acd4
+  owner_completion: COMPLETED_ERROR_NULL
+  owner_cursor: '9b361c85-cd2f-4fd8-a896-ab2399c31357:1'
+  report: .orchestration/reports/PREP-HYPERV-READINESS-001-03-r5-01.md
+  report_sha256: cc647830849520e927681b3e8d959a1e3b19c7128667f49e5545f770c40c17c7
+  report_bytes: 16079
+  handoff: .orchestration/handoffs/PREP-HYPERV-READINESS-001-03-r5-01.md
+  handoff_sha256: 0cb5e8bb78824d4de24400318e6039ababe247902cdfdd8ed1c320721c594b6f
+  handoff_bytes: 8574
+  candidate: .orchestration/reports/PREP-HYPERV-READINESS-001-03-r5-01/candidate.json
+  candidate_sha256: 4ceba39e880fd8b6ed0f82af1f91788ad4b35c16110fd0a20c9723e82c82930f
+  candidate_bytes: 19345
+  integrity: .orchestration/reports/PREP-HYPERV-READINESS-001-03-r5-01/publication-integrity-r5.json
+  integrity_sha256: b39e1ccdcf2a1d8a5fde8cd7e4f4cca8cc61e32424f2174cf5538d5e5df9a2ad
+  integrity_bytes: 10439
+  invocation_sha256: d8777d49ac381a6e29057df316faf4d9062a47682b7248231623feb8fa7096d6
+  invocation_bytes: 15166
+  map_sha256: c0a7d5e6ca53bc5130bf0fef6eaed628bdad7ab7df867e7f974fc6407717030e
+  map_bytes: 56495
+  fake_results_sha256: 80c1bd020a59feb704f5cc308964822d00d67aa10509ab5e2e2eb170e3d4116e
+  fake_results_bytes: 3496
+  pm_delivery: RECEIVED_EXISTING03_ROLE_MESSAGE
+  pm_intake: PASS_DATA_ONLY_1e4ca5_EXIT0
+  pm_intake_result: .orchestration/reports/PM-hyperv-r5-intake-result-20261005-02.json
+  candidate_inputs: 45
+  unique_verified_files: 49
+  verified_bytes: 949347
+  publication_files: 24
+  publication_bytes: 527928
+  pair_integrity_bytes: 35092
+  immutable_history: 18
+  exact_before_snapshots: 4
+  unchanged_sources: 5
+  source_literal_definitions: 142
+  new_definitions: 5
+  inventory_limit: Literal_names_only_not_collected_parametrized_executed_or_assertion_acceptance
+  corrections: [HYI08-002, HYI08-005, HYI08-006]
+  owner_findings_status: CORRECTION_PROPOSED
+  independent_findings_status: ALL_SEVEN_CLOSED_ZERO_REQUIRED
+  behavior: HUMAN_EXTERNAL_492PASS_BOUND_EXECUTION_EVIDENCE
+  collected: null
+  passed: 492
+  failed: 0
+  exit_code: 0
+  execution_receipt: .orchestration/reports/PM-hyperv-r5-pure-verification-20261005-01/run-20261005T083921787Z-19fdd579510146cfa10ec073d6bbf93c/receipt.json
+  historical_r4_execution: Preserved_bound_external480PASS_only_not_r5PASS
+  requested_model: gpt-6.1-sol
+  requested_reasoning_effort: high
+  actual_model: unverified
+  difficulty: high
+  supports: OWNER_AND_PINNED_CANDIDATE_REPORTED_TWO_SUBMITTED_CLOSED;tool_execution_not_independently_observed
+  independent_rereview: COMPLETED_ACCEPTED_EXECUTABLE
+  management_reads: 0
+  grant: UNCONSUMED
+  executable: EXECUTABLE
+  verifier_preparation:
+    status: SCRIPT_PREPARED_NOT_RUN
+    previous_support: 01a106e3-f5c7-7860-a36c-2e4f8b4bd91c
+    previous_support_disposition: NOT_FOUND_EXPECTED_OUTPUTS_MISSING_AFTER_INTERRUPTION
+    replacement_support: 01a10b2a-a75a-75f1-80e0-80b55891795f
+    requested_model: gpt-6.1-sol
+    requested_reasoning_effort: high
+    actual_model: unverified
+    execution: NOT_RUN
+    authority: DIRECT_HUMAN_ASYNC_REPLY_EXTERNAL_R5_ONE_RUN_ONLY
+    support_status: AUTHOR_SUBMITTED_CLOSED
+    runner: .orchestration/reports/PM-hyperv-r5-pure-verification-20261005-01/verify-r5-utf8.ps1
+    runner_sha256: 2f64bd221f98b2c589c479fb77c049e723a40aae7c9e873c044fb71e0aaa14f4
+    runner_bytes: 17503
+    report: .orchestration/reports/PM-hyperv-r5-pure-verification-preparation-20261005-01.md
+    report_sha256: 96c671e200a300a4f2463191274819147f95a992ef0ee55817604a14937f03b4
+    report_bytes: 9327
+    handoff: .orchestration/handoffs/PM-hyperv-r5-pure-verification-20261005-01.md
+    parent_source_review: Whole_source_and_report_read_exact_hash_MATCH_9e3e4c
+    static_input_pins: Five_named_runtime_configuration_hash_size_MATCH_00c009_NO_START
+    decision_request: ANSWERED_DIRECT_HUMAN_EXTERNAL_R5_ONE_RUN
+    approval_question_id: call_NktabiN6LqgbzGko5847ndMm
+    approval_answer: 일반 PowerShell에서 직접 1회 실행 (추천)
+    action: HUMAN_PLANNED_EXECUTION_NOT_OBSERVED
+    scope_limit: ONE_HUMAN_EXTERNAL_WRAPPER_INVOCATION_NO_AUTOMATIC_RETRY
+    unavailable_versions: Python_pytest_unknown_no_extra_start
+    controls: Single_human_external_projectvenv_puretest;45plus5_before_after;strictUTF8;child_env_only;60s_owned_child_stop_once;rawstdout_stderr_JUnit_exit_UTC;no_retry
+    blocked_discovery: Support_rg_traversal_os_error5_in_old_unrelated_temp_directories;not_retried_not_auto_review_rejection
+  metadata_support:
+    agent: 01a10b2c-132d-7a10-a885-414b66987bd0
+    requested_model: gpt-6.1-sol
+    requested_reasoning_effort: medium
+    actual_model: unverified
+    scope: NEW_current_metadata_checker_authoring_only
+    status: AUTHOR_SUBMITTED_CLOSED_PARENT_FULL_SOURCE_READ
+    source: .orchestration/reports/PM-hyperv-r5-submission-state-check-20261005-02.py
+    original_source: .orchestration/reports/PM-hyperv-r5-submission-state-check-20261005-01.py
+    parent_source_correction: Before_first_execution_guard_only_verifier_preparation;real_source_intake_and_owner_completion_not_execution_claims
+    initial_parent_result: PASS_METADATA_ONLY_e05151_EXIT0
+  errors: 0
+  skipped: 0
+  execution_receipt_sha256: f1251da01dc39221e8777784fb7fc790af922b4a1126ef185d2e7e4d101af0be
+  execution_receipt_bytes: 42399
+  execution_start_utc: '2026-10-05T08:39:22.1717736Z'
+  execution_end_utc: '2026-10-05T08:39:25.1211325Z'
+  execution_attempts: 1
+  execution_testcases: 492
+  external_evidence_intake: PASS_DATA_ONLY_154193_EXIT0_59_FILES_1403923_BYTES
+  external_evidence_intake_result: .orchestration/reports/PM-hyperv-r5-successful-external-intake-result-20261005-01.json
+  current_map_summary: .orchestration/reports/PM-hyperv-r5-junit-map-summary-20261005-01.md
+  verifier_execution_disposition: ACTUAL_HUMAN_EXTERNAL_ONE_RUN_COMPLETED_EXIT0_INTAKE_PASS_NO_RETRY
+  verifier_preparation_semantics: Historical_preparation_fields_preserved_actual_execution_recorded_separately
+
+
+hyperv_r5_implementation_review_20261005: {"task_id":"REVIEW-HYPERV-READINESS-001","revision":"r5","owner":"08","status":"DONE","result":"ACCEPTED","executable":"EXECUTABLE","required_findings":[],"preserved_closed_findings":["HYI08-001","HYI08-003","HYI08-004","HYI08-007"],"input_manifest":".orchestration/reports/PM-hyperv-r5-review-inputs-20261005-01.json","input_manifest_sha256":"3fa9550ecb3a8e6335de3457de67781d810fa1964eefecdbc6a7b5f34e0615ed","input_manifest_bytes":10712,"input_count":47,"input_bytes":882622,"activation":".orchestration/handoffs/REVIEW-HYPERV-READINESS-001-r5-implementation-01.md","activation_sha256":"6d30c01797d959f926b906017c6062b9f090a96480d200c891a5492258e81355","activation_bytes":6452,"difficulty":"high","difficulty_reason":"Cross-language supported grammar and cumulative evidence loss affect one-shot admission","requested_model":"gpt-6.1-sol","requested_reasoning_effort":"high","actual_model":"unverified","delivery_status":"DELIVERED_EXISTING08_MATCHING_THREAD_ID_ISERROR_FALSE","execution_status":"COMPLETED_R5_REVIEW_ERROR_NULL_IDLE","observed_turn":"01a10b47-827b-7c91-817d-1aff438324b5","management_reads":0,"grant":"UNCONSUMED","latest_cursor":"895e42e3-93e3-4dab-a3d8-3158e8aea10e:11","dispatch_clock_observed_utc":"2026-10-05T08:56:38Z","report":".orchestration/reports/REVIEW-HYPERV-READINESS-001-08-r5-implementation-01.md","report_sha256":"a9c2e5c19ea6f90d8098bd42faf924f1ac2e03f21ca6e8ecc144831a5fc191d6","report_bytes":22472,"handoff":".orchestration/handoffs/REVIEW-HYPERV-READINESS-001-08-r5-implementation-01.md","handoff_sha256":"02ab49137bc1cd6b497fe66fbc98ced9157e78a792f93f951d7bd1aab5077b8a","handoff_bytes":2059,"closed_findings":["HYI08-001","HYI08-002","HYI08-003","HYI08-004","HYI08-005","HYI08-006","HYI08-007"],"remaining_required_findings":[],"reviewed_findings":["HYI08-002","HYI08-005","HYI08-006"],"completed_turn":"01a10b47-827b-7c91-817d-1aff438324b5","pm_adoption":"FULL_PAIR_SOURCE_READ_AND_EXACT_CURRENT_HASH_SIZE_MATCH_693a71","source_pins":{"policy":{"path":"docs/architecture/hyperv-readiness-amendment.md","sha256":"f25122df0d90d03a76c9d64d7df216f8b90de048ea954738ce062864308da0a4","bytes":35831},"payload":{"path":".orchestration/reports/PREP-HYPERV-READINESS-001-03/readiness.ps1","sha256":"165d01e64a931ae874ee4892aeda2cc7ac1343075a07b83846364f5c40e87670","bytes":12167},"agent":{"path":".orchestration/reports/PREP-HYPERV-READINESS-001-03/agent-binding.js.txt","sha256":"a08c2045a52ea8b39e4e6ea8a357527f033f03c48033c13fd669fc6e531e9260","bytes":20347},"invocation":{"path":".orchestration/reports/PREP-HYPERV-READINESS-001-03-r5-01/invocation-r5.json","sha256":"d8777d49ac381a6e29057df316faf4d9062a47682b7248231623feb8fa7096d6","bytes":15166}}}
+
+hyperv_native_one_shot_activation_20261005: {"task_id":"HYPERV-READINESS-001","identity":"HYPERV-READINESS-001/r3/one","attempt_id":"HYPERV-READINESS-001/r3/one","owner":"03","status":"EXECUTED_TERMINAL_ERROR_RECORD_ACCEPTED_NO_READINESS","purpose":"INFORMATION_ONLY","activation":".orchestration/handoffs/HYPERV-READINESS-001-native-one-shot-20261005-01.md","activation_sha256":"89af6a6c2d9fdd8b0230a7a57a199c7e1bb8b0e028a44971b1c7447353370ad3","activation_bytes":8440,"input_manifest":".orchestration/reports/PM-hyperv-r5-native-admission-inputs-20261005-01.json","input_manifest_sha256":"d62472d66bb1230d1936c5d733a0c8681b7923710f0cb7e2a52312c4b1e32e89","input_manifest_bytes":14176,"input_count":52,"input_bytes":932757,"input_intake":"PASS_DATA_ONLY_693a71_EXIT0_52_INPUTS_932757_BYTES","policy_sha256":"f25122df0d90d03a76c9d64d7df216f8b90de048ea954738ce062864308da0a4","payload_sha256":"165d01e64a931ae874ee4892aeda2cc7ac1343075a07b83846364f5c40e87670","agent_sha256":"a08c2045a52ea8b39e4e6ea8a357527f033f03c48033c13fd669fc6e531e9260","invocation_sha256":"d8777d49ac381a6e29057df316faf4d9062a47682b7248231623feb8fa7096d6","review_report_sha256":"3b234561ce96c8b791de2c90536926ac297f0d77e5ca5d4895a572d47c568a89","review_handoff_sha256":"1f747730849c4a016585de81c247e1438a1896f67dbba8326a4406c223201ab0","difficulty":"medium","difficulty_reason":"Fixed reviewed one-shot execution and conservative evidence recording;no design change","requested_model":"gpt-6.1-sol","requested_reasoning_effort":"medium","actual_model":"unverified","delivery_status":"DELIVERED_EXISTING03_MATCHING_THREAD_ID_ISERROR_FALSE","execution_status":"COMPLETED_TERMINAL_ERROR_NO_RETRY_DEPENDENT_READINESS_BLOCKED","observed_turn":"01a10b5f-944f-7711-9471-46f5e3762156","launch_observed":1,"actual_read_attempts":1,"management_reads":null,"grant":"CONSUMED_NO_RESET_NO_RETRY","store_population":"OWNER03_REPORTED_EXACT_PLAN_POPULATED_AND_RESERVED_TRUE_NOT_PM_STORE_ACCESS","independent_native_evidence_review":"ACCEPTED_ERROR_RECORD_ONLY","source_pins":{"policy":{"path":"docs/architecture/hyperv-readiness-amendment.md","sha256":"f25122df0d90d03a76c9d64d7df216f8b90de048ea954738ce062864308da0a4","bytes":35831},"payload":{"path":".orchestration/reports/PREP-HYPERV-READINESS-001-03/readiness.ps1","sha256":"165d01e64a931ae874ee4892aeda2cc7ac1343075a07b83846364f5c40e87670","bytes":12167},"agent":{"path":".orchestration/reports/PREP-HYPERV-READINESS-001-03/agent-binding.js.txt","sha256":"a08c2045a52ea8b39e4e6ea8a357527f033f03c48033c13fd669fc6e531e9260","bytes":20347},"invocation":{"path":".orchestration/reports/PREP-HYPERV-READINESS-001-03-r5-01/invocation-r5.json","sha256":"d8777d49ac381a6e29057df316faf4d9062a47682b7248231623feb8fa7096d6","bytes":15166}},"candidate_id":"PREP-HYPERV-READINESS-001/03/r5-01","candidate_sha256":"4ceba39e880fd8b6ed0f82af1f91788ad4b35c16110fd0a20c9723e82c82930f","latest_cursor":"9b361c85-cd2f-4fd8-a896-ab2399c31357:13","dispatch_clock_observed_utc":"2026-10-05T09:22:55Z","zero_count_basis":"SUPERSEDED_BY_SAVED_TERMINAL_EVIDENCE_R1_OBSERVED_R2_UNKNOWN_R3_NOT_RUN","actual_read_counts":{"R1":1,"R2":null,"R3":0},"reservation":true,"publication_pins":[{"path":".orchestration/reports/HYPERV-READINESS-001-03-native-one-shot-20261005-01/evidence.json","sha256":"44e28d3cd59d1cc628295c60550b23a2e18ab5fa9ab0119ecfe42a0ede4c6e88","bytes":5414},{"path":".orchestration/reports/HYPERV-READINESS-001-03-native-one-shot-20261005-01.md","sha256":"03774c2ca9b9d52005f6edce94a60330e39602b1a78ffad33661c24a006c2ca5","bytes":9717},{"path":".orchestration/handoffs/HYPERV-READINESS-001-03-native-one-shot-20261005-01.md","sha256":"64754b66f60eb592b63655ccfa59c797f6b1f03b74c92985723702046c6f4345","bytes":6647},{"path":".orchestration/reports/HYPERV-READINESS-001-03-native-one-shot-20261005-01/publication-integrity.json","sha256":"c00d17dc53762ae28af4a1aab6661ba9756637648bbc65371ffe0a95b87fb160","bytes":4296}]}
+
+hyperv_native_execution_result_20261005: {"task_id":"HYPERV-READINESS-001","identity":"HYPERV-READINESS-001/r3/one","status":"TERMINAL_ERROR_SAVED_EVIDENCE_ACCEPTED_RECORD_ONLY","overall":"ERROR","exit_code":1,"launch_attempts":1,"input_attempts":0,"poll_attempts":0,"controller_launch_count":1,"payload_intent_count":2,"reservation":true,"actual_read_counts":{"R1":1,"R2":null,"R3":0},"actual_management_read_total":null,"grant":"CONSUMED_NO_RESET_NO_RETRY","automatic_approval_review_rejection_observed":false,"evidence_completeness":"EVIDENCE_INCOMPLETE","readiness_qualified":false,"retry_eligible":false,"observations":{"R1":{"outcome":"OBSERVED","service_state":"Running"},"R2":{"outcome":"ERROR","native_entry":"UNKNOWN","error_code":"0x80041003","error_name":"PermissionDenied"},"R3":{"outcome":"NOT_RUN"}},"qualifications":{"memory_64MiB":false,"handles_32":false,"full_stop":false},"publication_pins":[{"path":".orchestration/reports/HYPERV-READINESS-001-03-native-one-shot-20261005-01/evidence.json","sha256":"44e28d3cd59d1cc628295c60550b23a2e18ab5fa9ab0119ecfe42a0ede4c6e88","bytes":5414},{"path":".orchestration/reports/HYPERV-READINESS-001-03-native-one-shot-20261005-01.md","sha256":"03774c2ca9b9d52005f6edce94a60330e39602b1a78ffad33661c24a006c2ca5","bytes":9717},{"path":".orchestration/handoffs/HYPERV-READINESS-001-03-native-one-shot-20261005-01.md","sha256":"64754b66f60eb592b63655ccfa59c797f6b1f03b74c92985723702046c6f4345","bytes":6647},{"path":".orchestration/reports/HYPERV-READINESS-001-03-native-one-shot-20261005-01/publication-integrity.json","sha256":"c00d17dc53762ae28af4a1aab6661ba9756637648bbc65371ffe0a95b87fb160","bytes":4296}],"pm_intake":".orchestration/reports/PM-hyperv-native-terminal-intake-result-20261005-01.json","pm_intake_receipt":"b11df7/exit0","owner_turn":"01a10b5f-944f-7711-9471-46f5e3762156","owner_execution":"COMPLETED_ERROR_NULL_IDLE","initial_chunk":"55d1f4","tests":"NOT_RUN_BY_PM_OR_OWNER_NATIVE_PUBLICATION","security_remedy":"UNESTABLISHED_OUTSIDE_CURRENT_SCOPE","independent_record_verdict":"ACCEPTED","independent_review":"hyperv_native_evidence_review_20261005"}
+
+hyperv_native_evidence_review_20261005: {"task_id":"REVIEW-HYPERV-READINESS-001","revision":"native-result-01","owner":"08","subject_task_id":"HYPERV-READINESS-001","subject_identity":"HYPERV-READINESS-001/r3/one","subject_record":"hyperv_native_execution_result_20261005","status":"DONE","result":"ACCEPTED","executable":"NOT_AUTHORIZED_GRANT_EXHAUSTED","difficulty":"medium","difficulty_reason":"Bound saved terminal evidence interpretation; no design or runtime changes","requested_model":"gpt-6.1-sol","requested_reasoning_effort":"medium","actual_model":"unverified","delivery_status":"DELIVERED_EXISTING08_MATCHING_THREAD_ID_ISERROR_FALSE","execution_status":"COMPLETED_NATIVE_RESULT_RECORD_REVIEW_ERROR_NULL_IDLE","activation":".orchestration/handoffs/REVIEW-HYPERV-READINESS-001-native-result-20261005-01.md","report":".orchestration/reports/REVIEW-HYPERV-READINESS-001-08-native-result-20261005-01.md","report_sha256":"3b234561ce96c8b791de2c90536926ac297f0d77e5ca5d4895a572d47c568a89","report_bytes":13857,"handoff":".orchestration/handoffs/REVIEW-HYPERV-READINESS-001-08-native-result-20261005-01.md","handoff_sha256":"1f747730849c4a016585de81c247e1438a1896f67dbba8326a4406c223201ab0","handoff_bytes":5348,"native_readiness":"NOT_ESTABLISHED","future_execution":"NOT_AUTHORIZED_GRANT_EXHAUSTED","input_manifest":".orchestration/reports/PM-hyperv-native-result-review-inputs-20261005-01.json","input_manifest_sha256":"071def92f12024caa62945becaef07676bdc36ead1ab8dc476096c6300d6564a","input_manifest_bytes":4765,"input_count":20,"input_bytes":271906,"activation_sha256":"80ccce0a4e0b1e3227c8206fce847533cdfbb65e5a3bdb75bf071a193f36e095","activation_bytes":5684,"dispatch_clock_observed_utc":"2026-10-05T09:56:33Z","observed_turn":"01a10b7e-5e36-7811-9a7e-e3bee62891bb","latest_cursor":"895e42e3-93e3-4dab-a3d8-3158e8aea10e:28","historical_initial_native_review_turn":"01a10b76-cc59-77c1-bccb-6efdf653ee19","human_audit_interruption":"OWNER_CONFIRMED_DIRECT_HUMAN_SEND_REJECTION_AUDIT_COMPLETED_NATIVE_RESULT_UNFINISHED","interruption_report_turn":"01a10b7d-5f69-73d1-a9bc-e916f0c0bffd","resume_scope":"FINAL_RECORD_VERDICT_AND_NEW_PAIR_ONLY_REUSE_COMPLETED20DATA_CHECKS","completed_turn":"01a10b7e-5e36-7811-9a7e-e3bee62891bb","required_findings":[],"scope":"ACCEPTED_TERMINAL_ERROR_RECORD_ONLY_NOT_READINESS_OR_NEW_EXECUTION","pm_adoption":"FULL_PAIR_READ_EXTERNAL_PINS_MATCH_DATA_ONLY"}
+
+hyperv_minimal_diagnosis_20261005: {"owner":"01","task_context":"HYPERV-READINESS-001","status":"SAVED_ANALYSIS_COMPLETED_USER_CONTEXT_PROPOSAL_PENDING_DECISION","scope":"New saved-only cause separation and exact minimal diagnostic proposal; not repeated implementation/result review","authority_source":".orchestration/reports/PM-hyperv-minimal-diagnosis-authority-20261005-01.json","human_message":"01a10b98-0fd7-70f3-ac38-385d601b769b","report":".orchestration/reports/PM-hyperv-minimal-diagnosis-20261005-01.md","handoff":".orchestration/handoffs/PM-hyperv-minimal-diagnosis-20261005-01.md","publication_pins":[{"path":".orchestration/reports/PM-hyperv-minimal-diagnosis-authority-20261005-01.json","bytes":5871,"sha256":"d2e7abc447cb756ca684c44877dff8ed2a7486f05e2515940083cdf9c70766b1"},{"path":".orchestration/reports/PM-hyperv-minimal-diagnosis-20261005-01.md","bytes":11999,"sha256":"540f1c44c9e82bb1b4da79d9a0e308f35e09fbd758cf68487ed22fe3f99451c3"},{"path":".orchestration/handoffs/PM-hyperv-minimal-diagnosis-20261005-01.md","bytes":3482,"sha256":"e88c8d6efe24e67bfdf116b2d5b4ef7203289a4f3b8a8f88001964b2279aadb4"},{"path":".orchestration/handoffs/PM-phase3-conditional-git-authority-20261005-01.md","bytes":2913,"sha256":"b6887cf7fb2c2582ca51b325938ec6066fe63de9bbf6d3803d9d3e9e47c24ac3"},{"path":".orchestration/reports/PM-hyperv-minimal-diagnosis-support-20261005-01.md","bytes":11324,"sha256":"3469c92d1c17ed97e2c0113e0e53a8569af0250b05af7a40c54faa9522cb2875"},{"path":".orchestration/reports/PM-hyperv-minimal-diagnosis-current-context-20261005-01.json","bytes":1955,"sha256":"c897b396795f6538bea8657dd67cba96edff1c516919521284235b2fc65897f5"}],"difficulty":"high","difficulty_reason":"Uncertain CIM permission cause and boundary between current token, account privileges and security remediation","requested_model":"gpt-6.1-sol","requested_reasoning_effort":"high","actual_model":"unverified","support_agent":"01a10b99-c6ef-70c2-860f-6cd4fa47d71c","support_request":"gpt-6.1-sol/high","support_actual_model":"unverified","facts":"R1Running;R2PermissionDeniedHRESULT0x80041003;R2entryUNKNOWN/countnull;R3NOT_RUN;totalnull;consumedgrant","current_context_evidence":".orchestration/reports/PM-hyperv-minimal-diagnosis-current-context-20261005-01.json","current_account":"wonwoo\\codexsandboxonline","current_integrity":"Medium","current_admin_sid_present":false,"registered_administrator":"wonwoo\\dldnj","historical_native_token":"NOT_ESTABLISHED","cause":"UNESTABLISHED","recommendation":"Decide on separately scoped non-elevated human dldnj single class-metadata read with context guards; no sandbox administrator change or consumed-grant retry","superseded_candidate":"Current sandbox token discriminator already observed elsewhere; do not repeat","new_query_authorized":false,"new_queries_run":0,"admin_retry_required":"UNESTABLISHED","security_change_authorized":false,"old_grant":"CONSUMED_NO_RESET_NO_RETRY","old_grant_reset":false,"owner_runtime_tests":"NOT_RUN","completed_review_reopened":false,"new_task_ids":0,"next_owner":"Existing coordination/user decision; PM controls any separately authorized reviewed activation"}
+
+phase3_conditional_git_authority_20261005: {"owner":"01","status":"RECORDED_FUTURE_CONDITION_NOT_MET","source":"PM_DIRECT_READ_THREAD_HUMAN_ORIGINAL","source_thread":"01a0d49d-f040-7e93-954c-25fcebdae0a8","human_message":"01a10b4a-e78f-71f0-87b3-755535a8927b","human_turn":"01a10b4a-e702-71a0-90cd-50904382f2fb","instruction":"\ud398\uc774\uc9883 \uc644\ub8cc\ub418\uba74 \ucee4\ubc0b/\ud478\uc2dc \ud55c\ubc88\ub9cc \uc9c4\ud589\ud574\uc918","response_message":"msg_0db9089e90c9f778016ac36728778487d08100db07109e8e5c","response":"\ub124. Phase 3\uac00 \ub3c5\ub9bd \uac80\ud1a0\uc640 \ucd5c\uc885 \uc2b9\uc778\uae4c\uc9c0 \uc644\ub8cc\ub418\uba74, \ud504\ub85c\uc81d\ud2b8 \ubcc0\uacbd\uc0ac\ud56d\uc744 \ud655\uc778\ud574 \ucee4\ubc0b\u00b7\ud478\uc2dc\ub97c \ud55c \ubc88\ub9cc \uc9c4\ud589\ud558\uaca0\uc2b5\ub2c8\ub2e4. \uc644\ub8cc \uc804\uc5d0\ub294 \ud558\uc9c0 \uc54a\uace0, \ubb34\uad00\ud55c \ubcc0\uacbd\uc774\ub098 \ubbfc\uac10\uc815\ubcf4\ub294 \uc81c\uc678\ud558\uaca0\uc2b5\ub2c8\ub2e4.","evidence":".orchestration/reports/PM-hyperv-minimal-diagnosis-authority-20261005-01.json","handoff":".orchestration/handoffs/PM-phase3-conditional-git-authority-20261005-01.md","condition":"Required Phase3 implementation, actual validation, independent reviews and final PM Phase3 ACCEPTED","scope":"One commit/push cycle for reviewed project-related changes only; unrelated/user/private data preserved","authorized_cycle_limit":1,"current_condition_met":false,"current_commit_authorized":false,"current_push_authorized":false,"cycles_executed":0,"deployment_authorized":false,"security_change_authorized":false,"data_deletion_authorized":false,"blanket_ban_relationship":"Current-scope prohibitions remain; directly authorized narrow future conditional Git cycle recorded separately; no present execution"}
+
+hyperv_user_class_probe_20261005: {"owner":"01","task_context":"HYPERV-READINESS-001","review_task_id":"REVIEW-HYPERV-READINESS-001","revision":"user-class-probe-result-01","identity":"PM-USER-CLASS-METADATA-20261005/one","status":"SAVED_RESULT_RECORD_ACCEPTED_NO_RETRY","authority":".orchestration/reports/PM-hyperv-user-class-probe-authority-20261005-01.json","human_message":"01a10baa-32a8-7413-b632-08575210e636","human_text":"\u3131\u3131","new_scope_authorized":true,"independent_verdict":"ACCEPTED","independent_executable":"EXECUTABLE_HUMAN_ONLY_ONE_RUN","execution_admission":"CONSUMED_NO_RESET_NO_RETRY","execution_by":"HUMAN_EXTERNAL_ORDINARY_DLDNJ_ONLY","native_queries":"SAVED_CLASS_NAME_OBSERVATION_ACTUAL_ENTRY_UNKNOWN","new_attempt_launches":null,"new_reservation":"PRESENT_VALID_IDENTITY_PINNED","old_grant":"CONSUMED_NO_RESET_NO_RETRY","old_native_reset":false,"worker":"01a10bac-5fa4-7150-8ff1-4054d891411a","worker_difficulty":"high","worker_requested_model":"gpt-6.1-sol","worker_requested_reasoning":"high","worker_actual_model":"unverified","review_difficulty":"high","review_difficulty_reason":"New execution-context boundary, durable one-shot admission and truthful interrupted evidence","review_requested_model":"gpt-6.1-sol","review_requested_reasoning":"high","review_actual_model":"unverified","review_delivery_status":"DELIVERED_EXISTING08_MATCHING_THREAD_ID_ISERROR_FALSE","review_execution_status":"COMPLETED_INDEPENDENT_STATIC_REVIEW_ERROR_NULL_IDLE","scope":"Exact class metadata, account/admin-role guards and named local reservation/evidence publication; no security changes/VM/runtime/Q0 qualification","cancel_boundary":"Human 30s cancellation request target; full stop/resources UNKNOWN; no retry","commit_push_now":false,"manifest":".orchestration/reports/PM-hyperv-user-class-plan-inputs-20261005-02.json","manifest_sha256":"ec61cc9cfd59c5ed9fb8dac9c0ac4faf0eb981da32a5e6fc744dc6c6b79ee8d7","manifest_bytes":2701,"activation":".orchestration/handoffs/REVIEW-HYPERV-READINESS-001-user-class-plan-activation-20261005-02.md","activation_sha256":"eb1fb4d45d686a99155918bc998a22f467ff67e9a010cada55ff1b77d9b24ca3","activation_bytes":2834,"input_count":12,"input_bytes":89709,"required_findings":[],"historical_user_class_plan_r1_record_snapshot_20261005":{"owner":"01","task_context":"HYPERV-READINESS-001","review_task_id":"REVIEW-HYPERV-READINESS-001","revision":"user-class-probe-plan-01","identity":"PM-USER-CLASS-METADATA-20261005/one","status":"CHANGES_REQUESTED","authority":".orchestration/reports/PM-hyperv-user-class-probe-authority-20261005-01.json","human_message":"01a10baa-32a8-7413-b632-08575210e636","human_text":"\u3131\u3131","new_scope_authorized":true,"independent_verdict":"CHANGES_REQUESTED","independent_executable":"NOT_EXECUTABLE","execution_admission":"BLOCKED_CHANGES_REQUESTED_NOT_EXECUTABLE","execution_by":"HUMAN_EXTERNAL_ORDINARY_DLDNJ_ONLY","native_queries":"NOT_RUN","new_attempt_launches":0,"new_reservation":"NOT_CREATED","old_grant":"CONSUMED_NO_RESET_NO_RETRY","old_native_reset":false,"worker":"01a10bac-5fa4-7150-8ff1-4054d891411a","worker_difficulty":"high","worker_requested_model":"gpt-6.1-sol","worker_requested_reasoning":"high","worker_actual_model":"unverified","review_difficulty":"high","review_difficulty_reason":"New execution-context boundary, durable one-shot admission and truthful interrupted evidence","review_requested_model":"gpt-6.1-sol","review_requested_reasoning":"high","review_actual_model":"unverified","review_delivery_status":"DELIVERED_EXISTING08_MATCHING_THREAD_ID_ISERROR_FALSE","review_execution_status":"COMPLETED_INDEPENDENT_STATIC_REVIEW_ERROR_NULL_IDLE","scope":"Exact class metadata, account/admin-role guards and named local reservation/evidence publication; no security changes/VM/runtime/Q0 qualification","cancel_boundary":"Human 30s cancellation request target; full stop/resources UNKNOWN; no retry","commit_push_now":false,"manifest":".orchestration/reports/PM-hyperv-user-class-plan-inputs-20261005-01.json","manifest_sha256":"ad5f216d5ab111c44061a7c8f46b8384d1007c2c10ca783a070112f4dae78892","manifest_bytes":2025,"activation":".orchestration/handoffs/REVIEW-HYPERV-READINESS-001-user-class-plan-activation-20261005-01.md","activation_sha256":"3dc5cf353652397f22cb720731dd24f6a983f8183fc05d506b265771cab1aa73","activation_bytes":2682,"input_count":9,"input_bytes":54533,"dispatch_clock_utc":"2026-10-05T10:58:10Z","observed_turn":"01a10bb6-c8cc-7d80-98b3-c12d83d8f665","latest_cursor":"895e42e3-93e3-4dab-a3d8-3158e8aea10e:37","report":".orchestration/reports/REVIEW-HYPERV-READINESS-001-08-user-class-plan-20261005-01.md","report_sha256":"b8a09788679e63682f4baf48d7500226bfd1e10b0ab7bdde13f79aec9ed3292d","report_bytes":15389,"handoff":".orchestration/handoffs/REVIEW-HYPERV-READINESS-001-08-user-class-plan-20261005-01.md","handoff_sha256":"abb99eae9fb886fb87ff1c047afd68f0e526af66868a6cc10a7ac04463cad345","handoff_bytes":5817,"required_findings":["R08-USERCLASS-001"]},"correction_directory":".orchestration/reports/PM-hyperv-user-class-probe-20261005-02","correction_ownership":"SAME_AUTHOR_EXCLUSIVE_NEW_R2_DIRECTORY","correction_runtime":"NOT_RUN","observed_turn":"01a10bc6-3bb3-7882-9f8a-fdd461845afe","latest_cursor":"895e42e3-93e3-4dab-a3d8-3158e8aea10e:45","dispatch_clock_utc":"2026-10-05T11:15:03Z","report":".orchestration/reports/REVIEW-HYPERV-READINESS-001-08-user-class-plan-20261005-02.md","report_sha256":"74f0fd411d06650abaf2a61b2da29aeac4102522c3e54a6c2bb211c8a731ea0c","report_bytes":12587,"handoff":".orchestration/handoffs/REVIEW-HYPERV-READINESS-001-08-user-class-plan-20261005-02.md","handoff_sha256":"4b4a1bf4603e67462a5bee04f147f33dc1307731982ebe54080682a9a4d7c37b","handoff_bytes":5715,"historical_user_class_plan_r2_record_snapshot_20261005":{"owner":"01","task_context":"HYPERV-READINESS-001","review_task_id":"REVIEW-HYPERV-READINESS-001","revision":"user-class-probe-plan-02","identity":"PM-USER-CLASS-METADATA-20261005/one","status":"APPROVED_EXACT_HUMAN_ONE_RUN_AWAITING_USER_EXECUTION","authority":".orchestration/reports/PM-hyperv-user-class-probe-authority-20261005-01.json","human_message":"01a10baa-32a8-7413-b632-08575210e636","human_text":"\u3131\u3131","new_scope_authorized":true,"independent_verdict":"ACCEPTED","independent_executable":"EXECUTABLE_HUMAN_ONLY_ONE_RUN","execution_admission":"EXACT_HUMAN_ONE_RUN_PM_ACTIVATED_NOT_AGENT_EXECUTION","execution_by":"HUMAN_EXTERNAL_ORDINARY_DLDNJ_ONLY","native_queries":"NOT_RUN","new_attempt_launches":0,"new_reservation":"NOT_CREATED","old_grant":"CONSUMED_NO_RESET_NO_RETRY","old_native_reset":false,"worker":"01a10bac-5fa4-7150-8ff1-4054d891411a","worker_difficulty":"high","worker_requested_model":"gpt-6.1-sol","worker_requested_reasoning":"high","worker_actual_model":"unverified","review_difficulty":"high","review_difficulty_reason":"New execution-context boundary, durable one-shot admission and truthful interrupted evidence","review_requested_model":"gpt-6.1-sol","review_requested_reasoning":"high","review_actual_model":"unverified","review_delivery_status":"DELIVERED_EXISTING08_MATCHING_THREAD_ID_ISERROR_FALSE","review_execution_status":"COMPLETED_INDEPENDENT_STATIC_REVIEW_ERROR_NULL_IDLE","scope":"Exact class metadata, account/admin-role guards and named local reservation/evidence publication; no security changes/VM/runtime/Q0 qualification","cancel_boundary":"Human 30s cancellation request target; full stop/resources UNKNOWN; no retry","commit_push_now":false,"manifest":".orchestration/reports/PM-hyperv-user-class-plan-inputs-20261005-02.json","manifest_sha256":"ec61cc9cfd59c5ed9fb8dac9c0ac4faf0eb981da32a5e6fc744dc6c6b79ee8d7","manifest_bytes":2701,"activation":".orchestration/handoffs/REVIEW-HYPERV-READINESS-001-user-class-plan-activation-20261005-02.md","activation_sha256":"eb1fb4d45d686a99155918bc998a22f467ff67e9a010cada55ff1b77d9b24ca3","activation_bytes":2834,"input_count":12,"input_bytes":89709,"required_findings":[],"historical_user_class_plan_r1_record_snapshot_20261005":{"owner":"01","task_context":"HYPERV-READINESS-001","review_task_id":"REVIEW-HYPERV-READINESS-001","revision":"user-class-probe-plan-01","identity":"PM-USER-CLASS-METADATA-20261005/one","status":"CHANGES_REQUESTED","authority":".orchestration/reports/PM-hyperv-user-class-probe-authority-20261005-01.json","human_message":"01a10baa-32a8-7413-b632-08575210e636","human_text":"\u3131\u3131","new_scope_authorized":true,"independent_verdict":"CHANGES_REQUESTED","independent_executable":"NOT_EXECUTABLE","execution_admission":"BLOCKED_CHANGES_REQUESTED_NOT_EXECUTABLE","execution_by":"HUMAN_EXTERNAL_ORDINARY_DLDNJ_ONLY","native_queries":"NOT_RUN","new_attempt_launches":0,"new_reservation":"NOT_CREATED","old_grant":"CONSUMED_NO_RESET_NO_RETRY","old_native_reset":false,"worker":"01a10bac-5fa4-7150-8ff1-4054d891411a","worker_difficulty":"high","worker_requested_model":"gpt-6.1-sol","worker_requested_reasoning":"high","worker_actual_model":"unverified","review_difficulty":"high","review_difficulty_reason":"New execution-context boundary, durable one-shot admission and truthful interrupted evidence","review_requested_model":"gpt-6.1-sol","review_requested_reasoning":"high","review_actual_model":"unverified","review_delivery_status":"DELIVERED_EXISTING08_MATCHING_THREAD_ID_ISERROR_FALSE","review_execution_status":"COMPLETED_INDEPENDENT_STATIC_REVIEW_ERROR_NULL_IDLE","scope":"Exact class metadata, account/admin-role guards and named local reservation/evidence publication; no security changes/VM/runtime/Q0 qualification","cancel_boundary":"Human 30s cancellation request target; full stop/resources UNKNOWN; no retry","commit_push_now":false,"manifest":".orchestration/reports/PM-hyperv-user-class-plan-inputs-20261005-01.json","manifest_sha256":"ad5f216d5ab111c44061a7c8f46b8384d1007c2c10ca783a070112f4dae78892","manifest_bytes":2025,"activation":".orchestration/handoffs/REVIEW-HYPERV-READINESS-001-user-class-plan-activation-20261005-01.md","activation_sha256":"3dc5cf353652397f22cb720731dd24f6a983f8183fc05d506b265771cab1aa73","activation_bytes":2682,"input_count":9,"input_bytes":54533,"dispatch_clock_utc":"2026-10-05T10:58:10Z","observed_turn":"01a10bb6-c8cc-7d80-98b3-c12d83d8f665","latest_cursor":"895e42e3-93e3-4dab-a3d8-3158e8aea10e:37","report":".orchestration/reports/REVIEW-HYPERV-READINESS-001-08-user-class-plan-20261005-01.md","report_sha256":"b8a09788679e63682f4baf48d7500226bfd1e10b0ab7bdde13f79aec9ed3292d","report_bytes":15389,"handoff":".orchestration/handoffs/REVIEW-HYPERV-READINESS-001-08-user-class-plan-20261005-01.md","handoff_sha256":"abb99eae9fb886fb87ff1c047afd68f0e526af66868a6cc10a7ac04463cad345","handoff_bytes":5817,"required_findings":["R08-USERCLASS-001"]},"correction_directory":".orchestration/reports/PM-hyperv-user-class-probe-20261005-02","correction_ownership":"SAME_AUTHOR_EXCLUSIVE_NEW_R2_DIRECTORY","correction_runtime":"NOT_RUN","observed_turn":"01a10bc6-3bb3-7882-9f8a-fdd461845afe","latest_cursor":"895e42e3-93e3-4dab-a3d8-3158e8aea10e:45","dispatch_clock_utc":"2026-10-05T11:15:03Z","report":".orchestration/reports/REVIEW-HYPERV-READINESS-001-08-user-class-plan-20261005-02.md","report_sha256":"74f0fd411d06650abaf2a61b2da29aeac4102522c3e54a6c2bb211c8a731ea0c","report_bytes":12587,"handoff":".orchestration/handoffs/REVIEW-HYPERV-READINESS-001-08-user-class-plan-20261005-02.md","handoff_sha256":"4b4a1bf4603e67462a5bee04f147f33dc1307731982ebe54080682a9a4d7c37b","handoff_bytes":5715},"independent_result_verdict":"ACCEPTED","new_attempt_launches_basis":"NO_INDEPENDENT_INVOCATION_COUNT_OR_LAUNCH_LOG","user_reported_status":"ADMISSION_FAILED_NO_QUERY","user_reported_output_sequence":["EVIDENCE_WRITTEN","ADMISSION_FAILED_NO_QUERY"],"console_report":".orchestration/reports/PM-hyperv-user-class-console-report-20261005-01.json","user_reported_command_basis":"PASTED_TEXT_ONLY_CALL_OPERATOR_OMITTED_ACTUAL_SYNTAX_UNKNOWN","invocation_sequence":"USER_REPORTED_SUCCESSFUL_PUBLICATION_THEN_ADMISSION_REFUSAL","invocation_sequence_basis":"DIRECT_HUMAN_RECALL_CORROBORATED_BY_SAVED_RECEIPT_NOT_INDEPENDENT_LAUNCH_LOG","receipt":{"attempt_identity":"PM-USER-CLASS-METADATA-20261005/one","reservation_status":"RESERVED_NO_RESET_NO_RETRY","status":"CLASS_NAME_OBSERVED","stage":"CLASS_NAME_OBSERVATION","failure_kind":"NONE","context_matches":true,"admin_role_enabled":false,"class_name_matches":true,"token_read_intent_count":1,"admin_role_check_intent_count":1,"query_intent_count":1,"actual_token_read_count":null,"actual_cim_call_count":null,"provider_entry":"UNKNOWN","error_fields_status":"NOT_APPLICABLE","error_id":null,"error_category":null,"exception_hresult":null,"error_id_truncated":null,"error_category_truncated":null},"receipt_path":".orchestration/reports/PM-hyperv-user-class-probe-20261005-02/evidence.json","receipt_sha256":"90e32a826fbe417511ed8d14ab4c2ed1301801261a1f3bac21e3a63c7c668b9d","receipt_bytes":602,"reservation_path":".orchestration/reports/PM-hyperv-user-class-probe-20261005-02/attempt-reservation.txt","reservation_sha256":"81b343174ba817e26cf2b3a1346db3419301afcea9bd9a84d9d23bae28fdfea3","reservation_bytes":35,"result_manifest":".orchestration/reports/PM-hyperv-user-class-result-inputs-20261005-01.json","result_manifest_sha256":"695fa221ed04f5d7a88397e79537e7eab4ac98eda9c619512b0919ff036d5832","result_manifest_bytes":2213,"result_activation":".orchestration/handoffs/REVIEW-HYPERV-READINESS-001-user-class-result-activation-20261005-01.md","result_activation_sha256":"1ca8f2c28ea29915ff07713cfd7b433476ed84eb8aee46c26801507669ec0367","result_activation_bytes":3587,"result_review_delivery_status":"DELIVERED_EXISTING08_MATCHING_THREAD_ID_ISERROR_FALSE","result_review_execution_status":"COMPLETED_EXISTING08_ERROR_NULL_IDLE","result_review_difficulty":"medium","result_review_difficulty_reason":"Bounded saved-data consistency and invocation provenance limits; no implementation","result_review_requested_model":"gpt-6.1-sol","result_review_requested_reasoning":"medium","result_review_actual_model":"unverified","readiness":"NOT_ESTABLISHED","new_query_or_retry_authorized":false,"result_review_observed_turn":"01a10bdc-92fd-7ee3-a846-3f83d4056afc","result_review_latest_cursor":"895e42e3-93e3-4dab-a3d8-3158e8aea10e:52","result_review_dispatch_clock_utc":"2026-10-05T11:39:27Z","result_report":".orchestration/reports/REVIEW-HYPERV-READINESS-001-08-user-class-result-20261005-01.md","result_report_sha256":"7f29dedf331c63e6480f1ae87c02fb760223ff86bb45043f921914a906bb99a1","result_report_bytes":10731,"result_handoff":".orchestration/handoffs/REVIEW-HYPERV-READINESS-001-08-user-class-result-20261005-01.md","result_handoff_sha256":"e82a0eec59b8e8a574d7738ec3cee470fc10fcc6995b0a8494bfce0ea3897098","result_handoff_bytes":4754,"result_verdict_scope":"FAITHFUL_SAVED_SELECTED_OBSERVATION_ONLY_NOT_READINESS_OR_NEW_EXECUTION"}
+phase3_resume_20261005: {"status":"FRONTEND_COVERAGE_RFR_Q0_PREPARATION_DECISION_PENDING","root":"C:/Dev/qa-visual-automation","authority":{"thread":"01a0d49d-f040-7e93-954c-25fcebdae0a8","user_message":"01a10bea-a2e6-7251-be10-07c22fd1f7bd","text":"재개 부탁할겡","verification":"PM directly read human message and matching PM continuation"},"milestone":"Phase1-2 ACCEPTED;Phase3 IN_PROGRESS;66IDs;12AC NOT_RUN;fullQ0 NO_GO;PROOF BLOCKED","scope_disposition":"Existing FRONTEND-OCR-001 approved coverage disclosure correction;PROOF config-only restrictions remain scoped to PROOF;no web feature expansion or new desktop/runtime stage","frontend_correction":{"task":"FRONTEND-OCR-001","owner":"04","revision":"coverage-correction-20261005-01","status":"READY_FOR_REVIEW","original_row_semantics":"Existing READY_FOR_REVIEW is prior owner submission;new correction progress is this explicit revision;no final acceptance","handoff":".orchestration/handoffs/FRONTEND-OCR-001-coverage-correction-20261005-01.md","source":"frontend/components/screenshots.tsx","before_sha256":"2f0dcddbf0be66eb8394219bee0a666d7727dacbf0b388f54f413dea41f203d4","contract_sha256":"478fafdcf7d3876f9437137e382d41872f100dad40206a280da7551283e8dd44","dependency":"Accepted disclosure requirement and existing04 source claim;static notice does not need qualified runtime","completion":"Only coverage notice added;EXIF notice and behaviors retained;new owner pair and before-after pins;RFR not approval","verification":"Named source read/hash/scoped diff-check;typecheck-build-browser-integration NOT_RUN until qualified isolation/runtime","difficulty":"low","reason":"Known JSX notice for existing requirement;no behavior or API change","requested_model":"gpt-6.1-sol","requested_reasoning_effort":"low","actual_model":"unverified","delivery":"Matching target threadId/isErrorfalse;2026-10-05T12:08:50Z observed","execution":"Owner04 turn01a10bf7-7ad3-7151-8768-e6c6cf18a420 completed/errornull/idle cursor5;source-only correction complete","review":"REVIEW-OCR-001 final remains BLOCKED","pm_intake":"Wholepair read50685e;four exactsource/snapshot/pair sizehash and singleaddition/before-byte restoration301eee exit0 PASS;not rendering or independent acceptance","after_sha256":"bffeb4fde6ff1afd03279bdbdb321e67a43919340f0a446396cfaeda3691c49b","after_bytes":28387,"report":".orchestration/reports/FRONTEND-OCR-001-04-coverage-20261005-01.md","report_sha256":"489eb408536f7187c61ac403a52adacda83b6de8a6ff655925b6b9f9e7cb036b","report_bytes":7503,"owner_handoff":".orchestration/handoffs/FRONTEND-OCR-001-04-coverage-20261005-01.md","owner_handoff_sha256":"71bd5baa08200667837a71c32d5a0cc64f29a77d558547e6339b0a7dbeea7e71","owner_handoff_bytes":4327,"review_result":null},"other_lanes":{"OCR_001":"READY_FOR_REVIEW prior submission;no new source correction","BACKEND_OCR_001":"BLOCKED corrected both-platform qualification/admission;core20 HOLD","FRONTEND_OCR_VERIFY_001":"BLOCKED corrected Backend/profile/source/image and explicit activation","REVIEW_OCR_001":"BLOCKED matching implementation and affected live evidence","PROOF_DESKTOP_EXPORT_001":"BLOCKED admissible namespace/child confinement/Q0;no copy-build activation","REVIEW_DESKTOP_EXPORT_001":"BLOCKED exact executable proof"},"support":[{"agent":"01a10bec-c3a8-7f92-869c-d54f0b78714c","name":"Socrates","scope":"Product eligibility/source-gap saved-data audit","difficulty":"high","requested_model":"gpt-6.1-sol","requested_reasoning_effort":"high","actual_model":"unverified","state":"COMPLETED_CLOSED","report":".orchestration/reports/PM-phase3-resume-product-eligibility-20261005-01.md","sha256":"45d954c9fa7b6d8c03a485c2347b28ef50f7b5b74713cb2eed6e46bb3ea44da6","bytes":11231},{"agent":"01a10bf1-6baa-7041-a40a-012453fa7d49","name":"Fermat","scope":"Disjoint saved-state comparison checker authoring","difficulty":"medium","requested_model":"gpt-6.1-sol","requested_reasoning_effort":"medium","actual_model":"unverified","state":"COMPLETED_CLOSED_SOURCE_ONLY_NOT_RUN","verification":"Original author source NOT_RUN;parent reviewed and authored r2 removing stat/fstat ctime mismatch;3a3f0a SAVED_DATA_EQUALITY_ONLY PASS"},{"agent":"01a10bf8-4e40-75e3-880d-46dff15cda4c","name":"Noether","scope":"Owner04 single JSX notice direct edit;04 report disjoint","difficulty":"low","requested_model":"gpt-6.1-sol","requested_reasoning_effort":"low","actual_model":"unverified","state":"OWNER_REPORTED_COMPLETED_CLOSED"}],"q0_option":{"packet":".orchestration/handoffs/PM-phase3-resume-minimum-decision-20261005-01.md","status":"PROPOSED_USER_DECISION_PENDING_NOT_ADOPTED","reason":"Independent source correction finished;remaining actual qualification requires N2/N3/N4;one prepared management-admission policy choice,not certificate availability question","authority":"No new grant,query,security,VM,copy,build activation","earlier_status":"DEFERRED_WHILE_SOURCE_CORRECTION_ACTIVE","question_delivery":"PRESENTED_ASYNC_UI_ACCEPTED_TRUE;HUMAN_ANSWER_NOT_OBSERVED;NOT_APPROVAL"},"tests":"PM saved state checker3a3f0a and source/pair301eee PASS;owner scoped diff-check PASS;build,typecheck,browser,integration/native/old37-492 NOT_RUN","next":"User exact Q0 preparation choice ->02 narrowamendment ->08review ->03 adapter implementation/fake ->08review;no actualquery activation until separate exact inputs/gates. Product final sequence remains Backend/profile -> affectedWeb ->08final","commit_push":"NOT_AUTHORIZED_CURRENTLY;futurePhase3conditionalGit authority unchanged","coordination_result":{"thread":"01a0d49d-f040-7e93-954c-25fcebdae0a8","delivery":"Matching targetthreadId/isErrorfalse observed2026-10-05T12:19:17Z","scope":"Result notice only,no new work or requiredreply","difficulty":"low","requested_model":"gpt-6.1-sol","requested_reasoning_effort":"low","actual_model":"unverified"}}

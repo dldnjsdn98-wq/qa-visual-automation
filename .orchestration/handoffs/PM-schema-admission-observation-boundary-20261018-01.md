@@ -1,0 +1,9 @@
+# Schema admission observation boundary clarification
+
+Existing03 reported that baseline_verified=false would force STOP_UNSUPPORTED_BASELINE because namespace/OID exclusions cannot prove builtin integrity. PM clarification during ongoing SOURCE/PURE work: the authorized single-owner fresh development DB check is an observation of application/user schema objects and migration/version state, not adversarial system-object integrity attestation.
+
+Do not label a clean observed application-object scope as proof that the entire database is empty or system objects untampered. Prefer an accurately bounded enum such as NO_APPLICATION_SCHEMA_OBJECTS_OBSERVED with explicit system_integrity=UNVERIFIED/baseline_verified=false. Unknown/malformed/incomplete catalog results, unexpected objects/version/schema/extension dependencies still conservatively stop. No runtime query or DDL activation follows from this clarification. Further DDL requires its separate reviewed target/transaction/fresh-guard contract.
+
+Builtin provenance limits remain disclosed. A trusted system baseline is not added as a blanket prerequisite without a specific existing requirement or concrete detected risk.08 must independently assess completeness within the stated scope and prevent false claims/automatic migration admission. No baseline collection, new host investigation, weakened secret/target/readonly guards or user approval question is authorized. Existing task continues without duplicate assignment/restart; fixed-revision test counts remain intact.
+
+This clarifies PM-schema-admission-preparation-20261018-01.md's 'explicitly defined user-object scope'; it does not grant physical identity/system integrity/full emptiness guarantees. Existing source/history/claims/resources remain preserved. Requested model for existing03 remains gpt-6.1-sol/high; actual unverified.

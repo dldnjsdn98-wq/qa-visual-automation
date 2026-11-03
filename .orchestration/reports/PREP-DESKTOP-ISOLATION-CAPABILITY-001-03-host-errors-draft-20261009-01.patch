@@ -1,0 +1,186 @@
+UNAPPLIED PLAINTEXT PROPOSAL ONLY. Never apply to immutable r2.
+Reference: .orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-pure-fake-trial-20261009-01-r2/wrapper.ps1
+Reference bytes/SHA256: 69305/f69225b5f7c146d7b242a22f15337a0062a0c6e1e3b564677006ec3c02672bde
+Both diff headers name ONLY the future writable target; old-side context assumes
+a separately authorized byte-exact r2 copy there, which is not created here.
+No target source/derivative/command/grant/seals/adoption created or activated.
+Historical authority text below the unconditional veto is dormant provenance.
+Mandatory future static-binding work is enumerated in the matching proposal report.
+
+--- a/.orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-host-errors-source-20261009-01/wrapper.ps1
++++ b/.orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-host-errors-source-20261009-01/wrapper.ps1
+@@ -7,2 +7,7 @@
+ )
++# PREPARATION ONLY: historical flags/seals/grant cannot bypass this veto.
++# No file/host/capability/process operation or helper declaration is reached.
++try { [Console]::Out.Write("PREPARATION_ONLY_EXECUTION_DISABLED`n") } catch {}
++return
++
+ $ErrorActionPreference = 'Stop'
+@@ -10,3 +15,3 @@
+ $Root = 'C:\Dev\qa-visual-automation'
+-$Package = Join-Path $Root '.orchestration\reports\PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-pure-fake-trial-20261009-01-r2'
++$Package = Join-Path $Root '.orchestration\reports\PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-host-errors-source-20261009-01'
+ $Evidence = Join-Path $Root '.orchestration\reports\PM-pure-fake-trial-execution-20261009-01'
+@@ -309,2 +314,78 @@
+ 
++$TrialStage = 'HOST'
++$ConsolePublished = $false
++$primary = $null
++
++function PublishTrialConsole([string]$token) {
++    if ($script:ConsolePublished) { return }
++    # Charge the one possible attempted publication even if its sink fails.
++    $script:ConsolePublished = $true
++    $allowed = @(
++        'TRIAL_STAGE_HOST_NO_RETRY',
++        'TRIAL_STAGE_INITIAL_GATE_NO_RETRY',
++        'TRIAL_STAGE_MANIFEST_HASH_NO_RETRY',
++        'TRIAL_STAGE_MANIFEST_JSON_NO_RETRY',
++        'TRIAL_STAGE_BINDINGS_NO_RETRY',
++        'TRIAL_STAGE_ADMISSION_NO_RETRY',
++        'TRIAL_STAGE_EVIDENCE_SETUP_NO_RETRY',
++        'TRIAL_STAGE_RESERVATION_NO_RETRY',
++        'TRIAL_STAGE_PRESTART_NO_RETRY',
++        'TRIAL_STAGE_START_INTENT_NO_RETRY',
++        'TRIAL_STAGE_CAPTURE_NO_RETRY',
++        'TRIAL_STAGE_FINALIZATION_NO_RETRY',
++        'TRIAL_STAGE_UNKNOWN_NO_RETRY',
++        'HOST_PREREQUISITE_UNSUPPORTED_NO_RETRY',
++        'TRIAL_PRIMARY_TIMEOUT_NO_RETRY',
++        'TRIAL_PRIMARY_LAUNCH_FAILURE_NO_RETRY',
++        'TRIAL_PRIMARY_PRIVACY_NO_RETRY',
++        'TRIAL_PRIMARY_PUBLICATION_NO_RETRY',
++        'TRIAL_PRIMARY_RETAINED_NO_RETRY',
++        'COMPLETE_EXACT_RESULT_CANDIDATE_PASS',
++        'COMPLETE_EXACT_RESULT_CANDIDATE_FAIL',
++        'INCOMPLETE_NO_RETRY',
++        'PARTIAL_PUBLICATION_UNKNOWN_NO_RETRY',
++        'RECEIPT_WITHHELD_CAP_UNKNOWN_NO_RETRY',
++        'PUBLICATION_PARTIAL_UNKNOWN_NO_RETRY',
++        'TRIAL_STATUS_WITHHELD_NO_RETRY')
++    if ($token -cnotin $allowed) { $token = 'TRIAL_STATUS_WITHHELD_NO_RETRY' }
++    # Fixed ASCII token + one LF; no encoder, ledger, raw exception or fallback.
++    try { [Console]::Out.Write($token + "`n") } catch {}
++}
++function PublishTrialRejection($primaryCode) {
++    $stageTokens = @{
++        HOST='TRIAL_STAGE_HOST_NO_RETRY'
++        INITIAL_GATE='TRIAL_STAGE_INITIAL_GATE_NO_RETRY'
++        MANIFEST_HASH='TRIAL_STAGE_MANIFEST_HASH_NO_RETRY'
++        MANIFEST_JSON='TRIAL_STAGE_MANIFEST_JSON_NO_RETRY'
++        BINDINGS='TRIAL_STAGE_BINDINGS_NO_RETRY'
++        ADMISSION='TRIAL_STAGE_ADMISSION_NO_RETRY'
++        EVIDENCE_SETUP='TRIAL_STAGE_EVIDENCE_SETUP_NO_RETRY'
++        RESERVATION='TRIAL_STAGE_RESERVATION_NO_RETRY'
++        PRESTART='TRIAL_STAGE_PRESTART_NO_RETRY'
++        START_INTENT='TRIAL_STAGE_START_INTENT_NO_RETRY'
++        CAPTURE='TRIAL_STAGE_CAPTURE_NO_RETRY'
++        FINALIZATION='TRIAL_STAGE_FINALIZATION_NO_RETRY'
++        UNKNOWN='TRIAL_STAGE_UNKNOWN_NO_RETRY'
++    }
++    $token = 'TRIAL_STAGE_UNKNOWN_NO_RETRY'
++    if ($stageTokens.ContainsKey($script:TrialStage)) {
++        $token = $stageTokens[$script:TrialStage]
++    }
++    if ($null -ne $primaryCode) {
++        # A prior primary wins over any later stage/publication failure.
++        # This mapping never changes the stored primary or prints its raw value.
++        switch -CaseSensitive ($primaryCode) {
++            'HOST_PREREQUISITE_UNSUPPORTED' { $token='HOST_PREREQUISITE_UNSUPPORTED_NO_RETRY'; break }
++            'TIMEOUT' { $token='TRIAL_PRIMARY_TIMEOUT_NO_RETRY'; break }
++            'LAUNCH_FAILURE' { $token='TRIAL_PRIMARY_LAUNCH_FAILURE_NO_RETRY'; break }
++            'DECODED_PRIVATE_PATH' { $token='TRIAL_PRIMARY_PRIVACY_NO_RETRY'; break }
++            'DECODED_PRIVACY_ENCODING' { $token='TRIAL_PRIMARY_PRIVACY_NO_RETRY'; break }
++            'DECODED_PRIVACY_BUDGET' { $token='TRIAL_PRIMARY_PRIVACY_NO_RETRY'; break }
++            'PUBLICATION_PARTIAL_UNCONFIRMED' { $token='TRIAL_PRIMARY_PUBLICATION_NO_RETRY'; break }
++            default { $token='TRIAL_PRIMARY_RETAINED_NO_RETRY' }
++        }
++    }
++    PublishTrialConsole $token
++}
++
+ function TrialCommand([string]$wrapperDigest, [string]$manifestDigest) {
+@@ -826,11 +907,25 @@
+     $raw = $StrictUTF8.GetBytes((ConvertTo-Json -InputObject $receipt -Depth 16 -Compress) + "`n")
+-    if ($raw.Length -gt 16384 -or $raw.Length -gt 32768) {
+-        Write-Output 'RECEIPT_WITHHELD_CAP_UNKNOWN_NO_RETRY'
+-        return
+-    }
+-    try { WriteNewBounded 'receipt.json' $raw 16384 }
+-    catch { Write-Output 'PUBLICATION_PARTIAL_UNKNOWN_NO_RETRY'; return }
+-    Write-Output $outcome
++    if ($raw.Length -gt 16384 -or $raw.Length -gt 32768) {
++        if ($null -ne $receipt.primaryError) { PublishTrialRejection $receipt.primaryError }
++        else { PublishTrialConsole 'RECEIPT_WITHHELD_CAP_UNKNOWN_NO_RETRY' }
++        return
++    }
++    try { WriteNewBounded 'receipt.json' $raw 16384 }
++    catch {
++        if ($null -ne $receipt.primaryError) { PublishTrialRejection $receipt.primaryError }
++        else { PublishTrialConsole 'PUBLICATION_PARTIAL_UNKNOWN_NO_RETRY' }
++        return
++    }
++    if ($null -ne $receipt.primaryError) { PublishTrialRejection $receipt.primaryError }
++    else { PublishTrialConsole $outcome }
+ }
+ try {
++# Baseline-compatible prerequisite check; passing is not runtime attestation.
++if (-not ($PSVersionTable.ContainsKey('PSEdition') -and
++          $PSVersionTable.PSEdition -ceq 'Core' -and
++          $PSVersionTable.PSVersion -ge [version]'7.5')) {
++    $primary = 'HOST_PREREQUISITE_UNSUPPORTED'
++    PublishTrialRejection $primary
++    return
++}
+ $Ledger = NewEvidenceLedger
+@@ -840,2 +935,3 @@
+ # Every default invocation stops before reads of runtime, process launch or writes.
++$TrialStage = 'INITIAL_GATE'
+ Demand $ExplicitReviewedActivation 'EXPLICIT_ACTIVATION_REQUIRED'
+@@ -850,2 +946,3 @@
+ Plain $manifestPath
++$TrialStage = 'MANIFEST_HASH'
+ $manifestRaw = [IO.File]::ReadAllBytes($manifestPath)
+@@ -854,2 +951,3 @@
+         (Get-FileHash -LiteralPath $manifestPath).Hash.ToLowerInvariant() -ceq $SealedManifestSha256) 'MANIFEST_SEAL'
++$TrialStage = 'MANIFEST_JSON'
+ $manifest = ReadJSON $manifestRaw
+@@ -860,2 +958,3 @@
+ Demand ($manifest.completeness.status -ceq 'UNVERIFIED' -and $manifest.completeness.caseIds -is [array] -and $manifest.completeness.caseIds.Count -eq 0) 'ACTUAL_PLACEHOLDER_DRIFT'
++$TrialStage = 'BINDINGS'
+ $seen = [Collections.Generic.HashSet[string]]::new([StringComparer]::Ordinal)
+@@ -914,2 +1013,3 @@
+ 
++$TrialStage = 'ADMISSION'
+ $Admission = ReadTrialAdmission $manifest
+@@ -918,2 +1018,3 @@
+ Demand ($manifest.runtime.interpreter -ceq (Join-Path $Root '.venv\Scripts\python.exe')) 'RUNTIME_INTERPRETER'
++$TrialStage = 'EVIDENCE_SETUP'
+ if (Test-Path -LiteralPath $Evidence) {
+@@ -933,2 +1034,3 @@
+ $process = $null; $tokens = $null
++$TrialStage = 'RESERVATION'
+ try {
+@@ -940,2 +1042,3 @@
+     ReserveTrial $reservationRaw
++$TrialStage = 'PRESTART'
+     $prestart = [ordered]@{schema='pure-fake-trial-prestart/1';mode=$TrialMode;grantId=$TrialGrant;
+@@ -948,2 +1051,3 @@
+     RecheckTrialPublication $manifest
++$TrialStage = 'START_INTENT'
+     $info = [Diagnostics.ProcessStartInfo]::new()
+@@ -974,2 +1078,3 @@
+     $process.StandardInput.Close()
++$TrialStage = 'CAPTURE'
+     $out = NewCapture $process.StandardOutput.BaseStream 196608; $out.ledgerLeaf = 'stdout-capture'
+@@ -1016,2 +1121,3 @@
+ }
++$TrialStage = 'FINALIZATION'
+ $TrialProgressOpen = $false
+@@ -1044,3 +1150,3 @@
+     if ($null -ne $Ledger) { try { ChargeEvidence 'console-status' 128 } catch {} }
+-    Write-Output 'WRAPPER_REJECTED_START0_OR_INCOMPLETE_NO_RETRY'
++    try { PublishTrialRejection $primary } catch {}
+ }
+

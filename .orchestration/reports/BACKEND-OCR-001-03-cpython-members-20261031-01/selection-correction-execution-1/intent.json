@@ -1,0 +1,40 @@
+{
+  "task": "BACKEND-OCR-001",
+  "scope": "Pure CPython selected-row bijection correction only",
+  "authority": "PM P2 CPython selection correction delegation 2026-10-31",
+  "plan_sha256": "edd909c96350e0b4ed068a36c5c16d60ef86da2a10f89405c84154b24d50bb37",
+  "attempt": 1,
+  "cycle_maximum": 2,
+  "automatic_retry": false,
+  "executable": "C:\\Dev\\qa-visual-automation\\.venv\\Scripts\\python.exe",
+  "arguments": [
+    "-B",
+    "-m",
+    "pytest",
+    "-q",
+    "-p",
+    "no:cacheprovider",
+    "--noconftest",
+    "tests/backend/test_desktop_builder_binding.py",
+    "-k",
+    "cpython_selection_correction",
+    "--tb=short"
+  ],
+  "cwd": "C:\\Dev\\qa-visual-automation",
+  "environment": {
+    "PYTHONNOUSERSITE": "1",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "PYTHONPYCACHEPREFIX": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-cpython-members-20261031-01\\unused-pycache",
+    "PYTEST_DISABLE_PLUGIN_AUTOLOAD": "1",
+    "PYTEST_ADDOPTS": "",
+    "PYTEST_PLUGINS": "",
+    "PYTHONHOME": null,
+    "PYTHONOPTIMIZE": null,
+    "PYTHONINSPECT": null,
+    "PYTHONPATH": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01\\crypto-target;C:\\Dev\\qa-visual-automation",
+    "TMP": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-cpython-members-20261031-01\\selection-correction-execution-1\\tmp",
+    "TEMP": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-cpython-members-20261031-01\\selection-correction-execution-1\\tmp"
+  },
+  "wrapper_pid": 2824,
+  "started_utc": "2026-10-31T06:04:54.0989190+00:00"
+}

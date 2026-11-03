@@ -1,0 +1,25 @@
+{
+  "purpose": "Two independent review findings only",
+  "command": "node docs/progress-tracker-11/verify-r1.cjs",
+  "cwd": "C:/Dev/qa-visual-automation",
+  "environment": "Existing Node v24.19.0, built-in modules, isolated DOM/storage/lock-contract doubles",
+  "sourceInputs": [
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\index.html",
+      "bytes": 48273,
+      "sha256": "cd756f218793446d6df5ce868c840b0437f26bdfaa062b75891c77c7af94046d"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\verify-r1.cjs",
+      "bytes": 11890,
+      "sha256": "eda32630be7373775055886bd258170c01bd79cb20ad145c9af2b754f57e5940"
+    }
+  ],
+  "attempt": 1,
+  "maximum": 2,
+  "processOwnership": "One direct tool-owned Node process; no subprocess/server/browser",
+  "termination": "Tool terminal exit required before follow-up; on denial no retry/workaround",
+  "oldTests": "Historical14PASS reused, not rerun",
+  "PMactivation": "Existing11 correction per direct PM delegation2026-10-30",
+  "recordedUtc": "2026-10-29T23:44:14.1561501Z"
+}

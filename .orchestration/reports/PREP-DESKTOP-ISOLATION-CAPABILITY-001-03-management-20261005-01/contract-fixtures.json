@@ -1,0 +1,1177 @@
+{
+  "provenance": "Static supplied examples from pinned r2; source fixture input, not runtime results",
+  "P01": {
+    "subjects": [
+      {
+        "id": "t:volume",
+        "kind": "PATH_COMPONENT",
+        "identity": "C:\\"
+      },
+      {
+        "id": "t:root",
+        "kind": "ROOT",
+        "identity": "C:\\q0"
+      },
+      {
+        "id": "t:otherRoot",
+        "kind": "ROOT",
+        "identity": "C:\\other"
+      },
+      {
+        "id": "t:leaf",
+        "kind": "EVIDENCE_LEAF",
+        "identity": "C:\\q0\\out.json"
+      },
+      {
+        "id": "t:writer",
+        "kind": "WRITER",
+        "identity": "fixture-writer"
+      }
+    ],
+    "sources": [
+      {
+        "id": "s:expected",
+        "mode": "SYNTHETIC_FIXTURE",
+        "sourceKind": "DECLARATION",
+        "issuer": "fixture-expectation",
+        "documentRef": "doc:expected",
+        "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "subjectRef": "t:leaf",
+        "coverageKeys": [
+          "rootRef",
+          "writerRef",
+          "pinSha256"
+        ],
+        "versionRef": "ver:fixture-1",
+        "observedAt": "2026-10-05T00:00:00Z",
+        "validUntil": "2026-10-06T00:00:00Z",
+        "validity": "QUALIFIED",
+        "fixtureId": "P01"
+      },
+      {
+        "id": "s:binding",
+        "mode": "SYNTHETIC_FIXTURE",
+        "sourceKind": "CERTIFICATE",
+        "issuer": "fixture-attestor",
+        "documentRef": "doc:binding",
+        "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "subjectRef": "t:leaf",
+        "coverageKeys": [
+          "pinSha256",
+          "rootRef",
+          "leafParentRef",
+          "nodes",
+          "writerRef",
+          "soleWriter",
+          "createMode",
+          "leafExists"
+        ],
+        "versionRef": "ver:fixture-1",
+        "observedAt": "2026-10-05T00:00:01Z",
+        "validUntil": "2026-10-06T00:00:00Z",
+        "validity": "QUALIFIED",
+        "fixtureId": "P01"
+      }
+    ],
+    "cases": [
+      {
+        "caseId": "P01-success",
+        "bindings": [
+          {
+            "id": "b:pin",
+            "mode": "SYNTHETIC_FIXTURE",
+            "subjectRef": "t:leaf",
+            "sourceRef": "s:binding",
+            "status": "QUALIFIED",
+            "kind": "PIN",
+            "coverageKeys": [
+              "pinSha256"
+            ],
+            "pinSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "id": "b:path",
+            "mode": "SYNTHETIC_FIXTURE",
+            "subjectRef": "t:leaf",
+            "sourceRef": "s:binding",
+            "status": "QUALIFIED",
+            "kind": "ANCESTRY",
+            "coverageKeys": [
+              "rootRef",
+              "leafParentRef",
+              "nodes"
+            ],
+            "rootRef": "t:root",
+            "leafParentRef": "t:root",
+            "nodes": [
+              {
+                "targetRef": "t:volume",
+                "parentRef": null,
+                "sealedIdentity": "volume-1",
+                "currentIdentity": "volume-1",
+                "reparseTag": 0,
+                "hardlinkCount": 1,
+                "status": "QUALIFIED"
+              },
+              {
+                "targetRef": "t:root",
+                "parentRef": "t:volume",
+                "sealedIdentity": "directory-1",
+                "currentIdentity": "directory-1",
+                "reparseTag": 0,
+                "hardlinkCount": 1,
+                "status": "QUALIFIED"
+              }
+            ]
+          },
+          {
+            "id": "b:writer",
+            "mode": "SYNTHETIC_FIXTURE",
+            "subjectRef": "t:leaf",
+            "sourceRef": "s:binding",
+            "status": "QUALIFIED",
+            "kind": "WRITER_CREATE",
+            "coverageKeys": [
+              "rootRef",
+              "writerRef",
+              "soleWriter",
+              "createMode",
+              "leafExists"
+            ],
+            "rootRef": "t:root",
+            "writerRef": "t:writer",
+            "soleWriter": true,
+            "createMode": "CREATE_NEW",
+            "leafExists": false
+          }
+        ],
+        "request": {
+          "subjectRef": "t:leaf",
+          "rootRef": "t:root",
+          "writerRef": "t:writer",
+          "expectedSourceRef": "s:expected",
+          "requiredPinSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "pinRef": "b:pin",
+          "ancestryRef": "b:path",
+          "writerOwnershipRef": "b:writer"
+        },
+        "expected": {
+          "status": "QUALIFIED",
+          "realStatus": "NO_GO_CURRENT_ADMISSION",
+          "gaps": []
+        }
+      },
+      {
+        "caseId": "P01-subject",
+        "bindings": [
+          {
+            "id": "b:pin",
+            "mode": "SYNTHETIC_FIXTURE",
+            "subjectRef": "t:root",
+            "sourceRef": "s:binding",
+            "status": "QUALIFIED",
+            "kind": "PIN",
+            "coverageKeys": [
+              "pinSha256"
+            ],
+            "pinSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "id": "b:path",
+            "mode": "SYNTHETIC_FIXTURE",
+            "subjectRef": "t:leaf",
+            "sourceRef": "s:binding",
+            "status": "QUALIFIED",
+            "kind": "ANCESTRY",
+            "coverageKeys": [
+              "rootRef",
+              "leafParentRef",
+              "nodes"
+            ],
+            "rootRef": "t:root",
+            "leafParentRef": "t:root",
+            "nodes": [
+              {
+                "targetRef": "t:volume",
+                "parentRef": null,
+                "sealedIdentity": "volume-1",
+                "currentIdentity": "volume-1",
+                "reparseTag": 0,
+                "hardlinkCount": 1,
+                "status": "QUALIFIED"
+              },
+              {
+                "targetRef": "t:root",
+                "parentRef": "t:volume",
+                "sealedIdentity": "directory-1",
+                "currentIdentity": "directory-1",
+                "reparseTag": 0,
+                "hardlinkCount": 1,
+                "status": "QUALIFIED"
+              }
+            ]
+          },
+          {
+            "id": "b:writer",
+            "mode": "SYNTHETIC_FIXTURE",
+            "subjectRef": "t:leaf",
+            "sourceRef": "s:binding",
+            "status": "QUALIFIED",
+            "kind": "WRITER_CREATE",
+            "coverageKeys": [
+              "rootRef",
+              "writerRef",
+              "soleWriter",
+              "createMode",
+              "leafExists"
+            ],
+            "rootRef": "t:root",
+            "writerRef": "t:writer",
+            "soleWriter": true,
+            "createMode": "CREATE_NEW",
+            "leafExists": false
+          }
+        ],
+        "request": {
+          "subjectRef": "t:leaf",
+          "rootRef": "t:root",
+          "writerRef": "t:writer",
+          "expectedSourceRef": "s:expected",
+          "requiredPinSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "pinRef": "b:pin",
+          "ancestryRef": "b:path",
+          "writerOwnershipRef": "b:writer"
+        },
+        "expected": {
+          "status": "REJECTED",
+          "realStatus": "NO_GO_CURRENT_ADMISSION",
+          "gaps": [
+            {
+              "code": "TARGET_MISMATCH",
+              "field": "bindings.PIN.subjectRef",
+              "owner": "03",
+              "reason": "Pin binding subject differs from the required subject."
+            }
+          ]
+        }
+      },
+      {
+        "caseId": "P01-pin",
+        "bindings": [
+          {
+            "id": "b:pin",
+            "mode": "SYNTHETIC_FIXTURE",
+            "subjectRef": "t:leaf",
+            "sourceRef": "s:binding",
+            "status": "QUALIFIED",
+            "kind": "PIN",
+            "coverageKeys": [
+              "pinSha256"
+            ],
+            "pinSha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+          },
+          {
+            "id": "b:path",
+            "mode": "SYNTHETIC_FIXTURE",
+            "subjectRef": "t:leaf",
+            "sourceRef": "s:binding",
+            "status": "QUALIFIED",
+            "kind": "ANCESTRY",
+            "coverageKeys": [
+              "rootRef",
+              "leafParentRef",
+              "nodes"
+            ],
+            "rootRef": "t:root",
+            "leafParentRef": "t:root",
+            "nodes": [
+              {
+                "targetRef": "t:volume",
+                "parentRef": null,
+                "sealedIdentity": "volume-1",
+                "currentIdentity": "volume-1",
+                "reparseTag": 0,
+                "hardlinkCount": 1,
+                "status": "QUALIFIED"
+              },
+              {
+                "targetRef": "t:root",
+                "parentRef": "t:volume",
+                "sealedIdentity": "directory-1",
+                "currentIdentity": "directory-1",
+                "reparseTag": 0,
+                "hardlinkCount": 1,
+                "status": "QUALIFIED"
+              }
+            ]
+          },
+          {
+            "id": "b:writer",
+            "mode": "SYNTHETIC_FIXTURE",
+            "subjectRef": "t:leaf",
+            "sourceRef": "s:binding",
+            "status": "QUALIFIED",
+            "kind": "WRITER_CREATE",
+            "coverageKeys": [
+              "rootRef",
+              "writerRef",
+              "soleWriter",
+              "createMode",
+              "leafExists"
+            ],
+            "rootRef": "t:root",
+            "writerRef": "t:writer",
+            "soleWriter": true,
+            "createMode": "CREATE_NEW",
+            "leafExists": false
+          }
+        ],
+        "request": {
+          "subjectRef": "t:leaf",
+          "rootRef": "t:root",
+          "writerRef": "t:writer",
+          "expectedSourceRef": "s:expected",
+          "requiredPinSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "pinRef": "b:pin",
+          "ancestryRef": "b:path",
+          "writerOwnershipRef": "b:writer"
+        },
+        "expected": {
+          "status": "REJECTED",
+          "realStatus": "NO_GO_CURRENT_ADMISSION",
+          "gaps": [
+            {
+              "code": "PROVENANCE_UNVERIFIED",
+              "field": "bindings.PIN.pinSha256",
+              "owner": "03",
+              "reason": "Supplied pin differs from the independent required pin."
+            }
+          ]
+        }
+      },
+      {
+        "caseId": "P01-root",
+        "bindings": [
+          {
+            "id": "b:pin",
+            "mode": "SYNTHETIC_FIXTURE",
+            "subjectRef": "t:leaf",
+            "sourceRef": "s:binding",
+            "status": "QUALIFIED",
+            "kind": "PIN",
+            "coverageKeys": [
+              "pinSha256"
+            ],
+            "pinSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "id": "b:path",
+            "mode": "SYNTHETIC_FIXTURE",
+            "subjectRef": "t:leaf",
+            "sourceRef": "s:binding",
+            "status": "QUALIFIED",
+            "kind": "ANCESTRY",
+            "coverageKeys": [
+              "rootRef",
+              "leafParentRef",
+              "nodes"
+            ],
+            "rootRef": "t:root",
+            "leafParentRef": "t:root",
+            "nodes": [
+              {
+                "targetRef": "t:volume",
+                "parentRef": null,
+                "sealedIdentity": "volume-1",
+                "currentIdentity": "volume-1",
+                "reparseTag": 0,
+                "hardlinkCount": 1,
+                "status": "QUALIFIED"
+              },
+              {
+                "targetRef": "t:root",
+                "parentRef": "t:volume",
+                "sealedIdentity": "directory-1",
+                "currentIdentity": "directory-1",
+                "reparseTag": 0,
+                "hardlinkCount": 1,
+                "status": "QUALIFIED"
+              }
+            ]
+          },
+          {
+            "id": "b:writer",
+            "mode": "SYNTHETIC_FIXTURE",
+            "subjectRef": "t:leaf",
+            "sourceRef": "s:binding",
+            "status": "QUALIFIED",
+            "kind": "WRITER_CREATE",
+            "coverageKeys": [
+              "rootRef",
+              "writerRef",
+              "soleWriter",
+              "createMode",
+              "leafExists"
+            ],
+            "rootRef": "t:otherRoot",
+            "writerRef": "t:writer",
+            "soleWriter": true,
+            "createMode": "CREATE_NEW",
+            "leafExists": false
+          }
+        ],
+        "request": {
+          "subjectRef": "t:leaf",
+          "rootRef": "t:root",
+          "writerRef": "t:writer",
+          "expectedSourceRef": "s:expected",
+          "requiredPinSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "pinRef": "b:pin",
+          "ancestryRef": "b:path",
+          "writerOwnershipRef": "b:writer"
+        },
+        "expected": {
+          "status": "REJECTED",
+          "realStatus": "NO_GO_CURRENT_ADMISSION",
+          "gaps": [
+            {
+              "code": "TARGET_MISMATCH",
+              "field": "bindings.WRITER_CREATE.rootRef",
+              "owner": "03",
+              "reason": "Supplied root differs from the approved root."
+            }
+          ]
+        }
+      },
+      {
+        "caseId": "P01-ancestry",
+        "bindings": [
+          {
+            "id": "b:pin",
+            "mode": "SYNTHETIC_FIXTURE",
+            "subjectRef": "t:leaf",
+            "sourceRef": "s:binding",
+            "status": "QUALIFIED",
+            "kind": "PIN",
+            "coverageKeys": [
+              "pinSha256"
+            ],
+            "pinSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "id": "b:path",
+            "mode": "SYNTHETIC_FIXTURE",
+            "subjectRef": "t:leaf",
+            "sourceRef": "s:binding",
+            "status": "QUALIFIED",
+            "kind": "ANCESTRY",
+            "coverageKeys": [
+              "rootRef",
+              "leafParentRef",
+              "nodes"
+            ],
+            "rootRef": "t:root",
+            "leafParentRef": "t:root",
+            "nodes": [
+              {
+                "targetRef": "t:volume",
+                "parentRef": null,
+                "sealedIdentity": "volume-1",
+                "currentIdentity": "volume-1",
+                "reparseTag": 0,
+                "hardlinkCount": 1,
+                "status": "QUALIFIED"
+              },
+              {
+                "targetRef": "t:root",
+                "parentRef": "t:volume",
+                "sealedIdentity": "directory-1",
+                "currentIdentity": "directory-1",
+                "reparseTag": 256,
+                "hardlinkCount": 1,
+                "status": "QUALIFIED"
+              }
+            ]
+          },
+          {
+            "id": "b:writer",
+            "mode": "SYNTHETIC_FIXTURE",
+            "subjectRef": "t:leaf",
+            "sourceRef": "s:binding",
+            "status": "QUALIFIED",
+            "kind": "WRITER_CREATE",
+            "coverageKeys": [
+              "rootRef",
+              "writerRef",
+              "soleWriter",
+              "createMode",
+              "leafExists"
+            ],
+            "rootRef": "t:root",
+            "writerRef": "t:writer",
+            "soleWriter": true,
+            "createMode": "CREATE_NEW",
+            "leafExists": false
+          }
+        ],
+        "request": {
+          "subjectRef": "t:leaf",
+          "rootRef": "t:root",
+          "writerRef": "t:writer",
+          "expectedSourceRef": "s:expected",
+          "requiredPinSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "pinRef": "b:pin",
+          "ancestryRef": "b:path",
+          "writerOwnershipRef": "b:writer"
+        },
+        "expected": {
+          "status": "REJECTED",
+          "realStatus": "NO_GO_CURRENT_ADMISSION",
+          "gaps": [
+            {
+              "code": "BINDING_ERROR",
+              "field": "bindings.ANCESTRY.nodes.reparseTag",
+              "owner": "03",
+              "reason": "A supplied ancestor has a nonzero reparse tag."
+            }
+          ]
+        }
+      },
+      {
+        "caseId": "P01-hardlink",
+        "bindings": [
+          {
+            "id": "b:pin",
+            "mode": "SYNTHETIC_FIXTURE",
+            "subjectRef": "t:leaf",
+            "sourceRef": "s:binding",
+            "status": "QUALIFIED",
+            "kind": "PIN",
+            "coverageKeys": [
+              "pinSha256"
+            ],
+            "pinSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "id": "b:path",
+            "mode": "SYNTHETIC_FIXTURE",
+            "subjectRef": "t:leaf",
+            "sourceRef": "s:binding",
+            "status": "QUALIFIED",
+            "kind": "ANCESTRY",
+            "coverageKeys": [
+              "rootRef",
+              "leafParentRef",
+              "nodes"
+            ],
+            "rootRef": "t:root",
+            "leafParentRef": "t:root",
+            "nodes": [
+              {
+                "targetRef": "t:volume",
+                "parentRef": null,
+                "sealedIdentity": "volume-1",
+                "currentIdentity": "volume-1",
+                "reparseTag": 0,
+                "hardlinkCount": 1,
+                "status": "QUALIFIED"
+              },
+              {
+                "targetRef": "t:root",
+                "parentRef": "t:volume",
+                "sealedIdentity": "directory-1",
+                "currentIdentity": "directory-1",
+                "reparseTag": 0,
+                "hardlinkCount": 2,
+                "status": "QUALIFIED"
+              }
+            ]
+          },
+          {
+            "id": "b:writer",
+            "mode": "SYNTHETIC_FIXTURE",
+            "subjectRef": "t:leaf",
+            "sourceRef": "s:binding",
+            "status": "QUALIFIED",
+            "kind": "WRITER_CREATE",
+            "coverageKeys": [
+              "rootRef",
+              "writerRef",
+              "soleWriter",
+              "createMode",
+              "leafExists"
+            ],
+            "rootRef": "t:root",
+            "writerRef": "t:writer",
+            "soleWriter": true,
+            "createMode": "CREATE_NEW",
+            "leafExists": false
+          }
+        ],
+        "request": {
+          "subjectRef": "t:leaf",
+          "rootRef": "t:root",
+          "writerRef": "t:writer",
+          "expectedSourceRef": "s:expected",
+          "requiredPinSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "pinRef": "b:pin",
+          "ancestryRef": "b:path",
+          "writerOwnershipRef": "b:writer"
+        },
+        "expected": {
+          "status": "REJECTED",
+          "realStatus": "NO_GO_CURRENT_ADMISSION",
+          "gaps": [
+            {
+              "code": "BINDING_ERROR",
+              "field": "bindings.ANCESTRY.nodes.hardlinkCount",
+              "owner": "03",
+              "reason": "A supplied node has a hardlink count other than one."
+            }
+          ]
+        }
+      },
+      {
+        "caseId": "P01-identity",
+        "bindings": [
+          {
+            "id": "b:pin",
+            "mode": "SYNTHETIC_FIXTURE",
+            "subjectRef": "t:leaf",
+            "sourceRef": "s:binding",
+            "status": "QUALIFIED",
+            "kind": "PIN",
+            "coverageKeys": [
+              "pinSha256"
+            ],
+            "pinSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "id": "b:path",
+            "mode": "SYNTHETIC_FIXTURE",
+            "subjectRef": "t:leaf",
+            "sourceRef": "s:binding",
+            "status": "QUALIFIED",
+            "kind": "ANCESTRY",
+            "coverageKeys": [
+              "rootRef",
+              "leafParentRef",
+              "nodes"
+            ],
+            "rootRef": "t:root",
+            "leafParentRef": "t:root",
+            "nodes": [
+              {
+                "targetRef": "t:volume",
+                "parentRef": null,
+                "sealedIdentity": "volume-1",
+                "currentIdentity": "volume-1",
+                "reparseTag": 0,
+                "hardlinkCount": 1,
+                "status": "QUALIFIED"
+              },
+              {
+                "targetRef": "t:root",
+                "parentRef": "t:volume",
+                "sealedIdentity": "directory-1",
+                "currentIdentity": "directory-changed",
+                "reparseTag": 0,
+                "hardlinkCount": 1,
+                "status": "QUALIFIED"
+              }
+            ]
+          },
+          {
+            "id": "b:writer",
+            "mode": "SYNTHETIC_FIXTURE",
+            "subjectRef": "t:leaf",
+            "sourceRef": "s:binding",
+            "status": "QUALIFIED",
+            "kind": "WRITER_CREATE",
+            "coverageKeys": [
+              "rootRef",
+              "writerRef",
+              "soleWriter",
+              "createMode",
+              "leafExists"
+            ],
+            "rootRef": "t:root",
+            "writerRef": "t:writer",
+            "soleWriter": true,
+            "createMode": "CREATE_NEW",
+            "leafExists": false
+          }
+        ],
+        "request": {
+          "subjectRef": "t:leaf",
+          "rootRef": "t:root",
+          "writerRef": "t:writer",
+          "expectedSourceRef": "s:expected",
+          "requiredPinSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "pinRef": "b:pin",
+          "ancestryRef": "b:path",
+          "writerOwnershipRef": "b:writer"
+        },
+        "expected": {
+          "status": "REJECTED",
+          "realStatus": "NO_GO_CURRENT_ADMISSION",
+          "gaps": [
+            {
+              "code": "BINDING_ERROR",
+              "field": "bindings.ANCESTRY.nodes.currentIdentity",
+              "owner": "03",
+              "reason": "Supplied current identity differs from the sealed identity."
+            }
+          ]
+        }
+      },
+      {
+        "caseId": "P01-writer",
+        "bindings": [
+          {
+            "id": "b:pin",
+            "mode": "SYNTHETIC_FIXTURE",
+            "subjectRef": "t:leaf",
+            "sourceRef": "s:binding",
+            "status": "QUALIFIED",
+            "kind": "PIN",
+            "coverageKeys": [
+              "pinSha256"
+            ],
+            "pinSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "id": "b:path",
+            "mode": "SYNTHETIC_FIXTURE",
+            "subjectRef": "t:leaf",
+            "sourceRef": "s:binding",
+            "status": "QUALIFIED",
+            "kind": "ANCESTRY",
+            "coverageKeys": [
+              "rootRef",
+              "leafParentRef",
+              "nodes"
+            ],
+            "rootRef": "t:root",
+            "leafParentRef": "t:root",
+            "nodes": [
+              {
+                "targetRef": "t:volume",
+                "parentRef": null,
+                "sealedIdentity": "volume-1",
+                "currentIdentity": "volume-1",
+                "reparseTag": 0,
+                "hardlinkCount": 1,
+                "status": "QUALIFIED"
+              },
+              {
+                "targetRef": "t:root",
+                "parentRef": "t:volume",
+                "sealedIdentity": "directory-1",
+                "currentIdentity": "directory-1",
+                "reparseTag": 0,
+                "hardlinkCount": 1,
+                "status": "QUALIFIED"
+              }
+            ]
+          },
+          {
+            "id": "b:writer",
+            "mode": "SYNTHETIC_FIXTURE",
+            "subjectRef": "t:leaf",
+            "sourceRef": "s:binding",
+            "status": "QUALIFIED",
+            "kind": "WRITER_CREATE",
+            "coverageKeys": [
+              "rootRef",
+              "writerRef",
+              "soleWriter",
+              "createMode",
+              "leafExists"
+            ],
+            "rootRef": "t:root",
+            "writerRef": "t:writer",
+            "soleWriter": false,
+            "createMode": "CREATE_NEW",
+            "leafExists": false
+          }
+        ],
+        "request": {
+          "subjectRef": "t:leaf",
+          "rootRef": "t:root",
+          "writerRef": "t:writer",
+          "expectedSourceRef": "s:expected",
+          "requiredPinSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "pinRef": "b:pin",
+          "ancestryRef": "b:path",
+          "writerOwnershipRef": "b:writer"
+        },
+        "expected": {
+          "status": "REJECTED",
+          "realStatus": "NO_GO_CURRENT_ADMISSION",
+          "gaps": [
+            {
+              "code": "BINDING_ERROR",
+              "field": "bindings.WRITER_CREATE.soleWriter",
+              "owner": "03",
+              "reason": "Exclusive writer ownership is not affirmed."
+            }
+          ]
+        }
+      },
+      {
+        "caseId": "P01-existing-leaf",
+        "bindings": [
+          {
+            "id": "b:pin",
+            "mode": "SYNTHETIC_FIXTURE",
+            "subjectRef": "t:leaf",
+            "sourceRef": "s:binding",
+            "status": "QUALIFIED",
+            "kind": "PIN",
+            "coverageKeys": [
+              "pinSha256"
+            ],
+            "pinSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "id": "b:path",
+            "mode": "SYNTHETIC_FIXTURE",
+            "subjectRef": "t:leaf",
+            "sourceRef": "s:binding",
+            "status": "QUALIFIED",
+            "kind": "ANCESTRY",
+            "coverageKeys": [
+              "rootRef",
+              "leafParentRef",
+              "nodes"
+            ],
+            "rootRef": "t:root",
+            "leafParentRef": "t:root",
+            "nodes": [
+              {
+                "targetRef": "t:volume",
+                "parentRef": null,
+                "sealedIdentity": "volume-1",
+                "currentIdentity": "volume-1",
+                "reparseTag": 0,
+                "hardlinkCount": 1,
+                "status": "QUALIFIED"
+              },
+              {
+                "targetRef": "t:root",
+                "parentRef": "t:volume",
+                "sealedIdentity": "directory-1",
+                "currentIdentity": "directory-1",
+                "reparseTag": 0,
+                "hardlinkCount": 1,
+                "status": "QUALIFIED"
+              }
+            ]
+          },
+          {
+            "id": "b:writer",
+            "mode": "SYNTHETIC_FIXTURE",
+            "subjectRef": "t:leaf",
+            "sourceRef": "s:binding",
+            "status": "QUALIFIED",
+            "kind": "WRITER_CREATE",
+            "coverageKeys": [
+              "rootRef",
+              "writerRef",
+              "soleWriter",
+              "createMode",
+              "leafExists"
+            ],
+            "rootRef": "t:root",
+            "writerRef": "t:writer",
+            "soleWriter": true,
+            "createMode": "CREATE_NEW",
+            "leafExists": true
+          }
+        ],
+        "request": {
+          "subjectRef": "t:leaf",
+          "rootRef": "t:root",
+          "writerRef": "t:writer",
+          "expectedSourceRef": "s:expected",
+          "requiredPinSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "pinRef": "b:pin",
+          "ancestryRef": "b:path",
+          "writerOwnershipRef": "b:writer"
+        },
+        "expected": {
+          "status": "REJECTED",
+          "realStatus": "NO_GO_CURRENT_ADMISSION",
+          "gaps": [
+            {
+              "code": "WRITER_ERROR",
+              "field": "bindings.WRITER_CREATE.leafExists",
+              "owner": "03",
+              "reason": "CREATE_NEW cannot admit an existing leaf."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "O01O05": {
+    "target": {
+      "id": "t:observer",
+      "mode": "SYNTHETIC_FIXTURE",
+      "kind": "OBSERVER",
+      "identity": "fixture-observer",
+      "expectedSourceRef": "s:archExpected"
+    },
+    "sources": [
+      {
+        "id": "s:archExpected",
+        "mode": "SYNTHETIC_FIXTURE",
+        "sourceKind": "DECLARATION",
+        "issuer": "fixture-expectation",
+        "documentRef": "doc:archExpected",
+        "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "subjectRef": "t:observer",
+        "coverageKeys": [
+          "nativeMachine"
+        ],
+        "versionRef": "ver:fixture-1",
+        "observedAt": "2026-10-05T00:00:00Z",
+        "validUntil": "2026-10-06T00:00:00Z",
+        "validity": "QUALIFIED",
+        "fixtureId": "O01-O05"
+      },
+      {
+        "id": "s:observed",
+        "mode": "SYNTHETIC_FIXTURE",
+        "sourceKind": "API_OBSERVATION",
+        "issuer": "fixture-observation",
+        "documentRef": "doc:observed",
+        "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "subjectRef": "t:observer",
+        "coverageKeys": [
+          "processMachine",
+          "nativeMachine",
+          "wow64Interpretation",
+          "error.code",
+          "error.category"
+        ],
+        "versionRef": "ver:fixture-1",
+        "observedAt": "2026-10-05T00:00:01Z",
+        "validUntil": "2026-10-06T00:00:00Z",
+        "validity": "QUALIFIED",
+        "fixtureId": "O01-O05"
+      }
+    ],
+    "operation": {
+      "id": "o:arch",
+      "kind": "OBSERVER_ARCH_RESULT",
+      "targetRef": "t:observer",
+      "expected": [
+        {
+          "key": "nativeMachine",
+          "type": "U16",
+          "value": 34404,
+          "sourceRef": "s:archExpected",
+          "requirement": "REQUIRED_FACT"
+        }
+      ],
+      "requiredKeys": [
+        "processMachine",
+        "nativeMachine",
+        "wow64Interpretation"
+      ],
+      "sourceRef": "s:observed",
+      "dependencyIds": []
+    },
+    "expectedOutputs": {
+      "O01": {
+        "operationId": "o:arch",
+        "kind": "OBSERVER_ARCH_RESULT",
+        "targetRef": "t:observer",
+        "mode": "SYNTHETIC_FIXTURE",
+        "execution": "ENTRY_OBSERVED",
+        "expected": [
+          {
+            "key": "nativeMachine",
+            "type": "U16",
+            "value": 34404,
+            "sourceRef": "s:archExpected",
+            "requirement": "REQUIRED_FACT"
+          }
+        ],
+        "provenance": [
+          {
+            "id": "s:archExpected",
+            "mode": "SYNTHETIC_FIXTURE",
+            "sourceKind": "DECLARATION",
+            "issuer": "fixture-expectation",
+            "documentRef": "doc:archExpected",
+            "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+            "subjectRef": "t:observer",
+            "coverageKeys": [
+              "nativeMachine"
+            ],
+            "versionRef": "ver:fixture-1",
+            "observedAt": "2026-10-05T00:00:00Z",
+            "validUntil": "2026-10-06T00:00:00Z",
+            "validity": "QUALIFIED",
+            "fixtureId": "O01-O05"
+          },
+          {
+            "id": "s:observed",
+            "mode": "SYNTHETIC_FIXTURE",
+            "sourceKind": "API_OBSERVATION",
+            "issuer": "fixture-observation",
+            "documentRef": "doc:observed",
+            "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "subjectRef": "t:observer",
+            "coverageKeys": [
+              "processMachine",
+              "nativeMachine",
+              "wow64Interpretation",
+              "error.code",
+              "error.category"
+            ],
+            "versionRef": "ver:fixture-1",
+            "observedAt": "2026-10-05T00:00:01Z",
+            "validUntil": "2026-10-06T00:00:00Z",
+            "validity": "QUALIFIED",
+            "fixtureId": "O01-O05"
+          }
+        ],
+        "facts": [
+          {
+            "key": "processMachine",
+            "type": "U16",
+            "status": "OBSERVED",
+            "valueOrNull": 0,
+            "sourceRef": "s:observed"
+          },
+          {
+            "key": "nativeMachine",
+            "type": "U16",
+            "status": "OBSERVED",
+            "valueOrNull": 34404,
+            "sourceRef": "s:observed"
+          },
+          {
+            "key": "wow64Interpretation",
+            "type": "WOW64",
+            "status": "OBSERVED",
+            "valueOrNull": "NOT_WOW64",
+            "sourceRef": "s:observed"
+          }
+        ],
+        "comparisons": [
+          {
+            "key": "nativeMachine",
+            "outcome": "MATCH"
+          }
+        ],
+        "primaryError": null,
+        "secondaryErrors": [],
+        "reasonCodes": []
+      },
+      "O05": {
+        "operationId": "o:arch",
+        "kind": "OBSERVER_ARCH_RESULT",
+        "targetRef": "t:observer",
+        "mode": "SYNTHETIC_FIXTURE",
+        "execution": "ENTRY_OBSERVED",
+        "expected": [
+          {
+            "key": "nativeMachine",
+            "type": "U16",
+            "value": 34404,
+            "sourceRef": "s:archExpected",
+            "requirement": "REQUIRED_FACT"
+          }
+        ],
+        "provenance": [
+          {
+            "id": "s:archExpected",
+            "mode": "SYNTHETIC_FIXTURE",
+            "sourceKind": "DECLARATION",
+            "issuer": "fixture-expectation",
+            "documentRef": "doc:archExpected",
+            "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+            "subjectRef": "t:observer",
+            "coverageKeys": [
+              "nativeMachine"
+            ],
+            "versionRef": "ver:fixture-1",
+            "observedAt": "2026-10-05T00:00:00Z",
+            "validUntil": "2026-10-06T00:00:00Z",
+            "validity": "QUALIFIED",
+            "fixtureId": "O01-O05"
+          },
+          {
+            "id": "s:observed",
+            "mode": "SYNTHETIC_FIXTURE",
+            "sourceKind": "API_OBSERVATION",
+            "issuer": "fixture-observation",
+            "documentRef": "doc:observed",
+            "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "subjectRef": "t:observer",
+            "coverageKeys": [
+              "processMachine",
+              "nativeMachine",
+              "wow64Interpretation",
+              "error.code",
+              "error.category"
+            ],
+            "versionRef": "ver:fixture-1",
+            "observedAt": "2026-10-05T00:00:01Z",
+            "validUntil": "2026-10-06T00:00:00Z",
+            "validity": "QUALIFIED",
+            "fixtureId": "O01-O05"
+          }
+        ],
+        "facts": [
+          {
+            "key": "processMachine",
+            "type": "U16",
+            "status": "ACCESS_DENIED",
+            "valueOrNull": null,
+            "sourceRef": "s:observed"
+          },
+          {
+            "key": "nativeMachine",
+            "type": "U16",
+            "status": "ACCESS_DENIED",
+            "valueOrNull": null,
+            "sourceRef": "s:observed"
+          },
+          {
+            "key": "wow64Interpretation",
+            "type": "WOW64",
+            "status": "ACCESS_DENIED",
+            "valueOrNull": null,
+            "sourceRef": "s:observed"
+          }
+        ],
+        "comparisons": [
+          {
+            "key": "nativeMachine",
+            "outcome": "UNESTABLISHED"
+          }
+        ],
+        "primaryError": {
+          "domain": "PROVIDER",
+          "operationId": "o:arch",
+          "codeKind": "HRESULT",
+          "codeOrNull": -2147024891,
+          "categoryOrNull": "PermissionDenied",
+          "messagePrefix": "Access denied.",
+          "messageComplete": true,
+          "sourceRef": "s:observed"
+        },
+        "secondaryErrors": [],
+        "reasonCodes": [
+          "ACCESS_DENIED"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "checks": [
+    {
+      "sha256": "78fbe774701a565d16ff5c66e5f1dea8676731a7cb9594327ec8a758bbeae2d0",
+      "bytes": 3759,
+      "path": ".orchestration/handoffs/PM-prototype-db-ownership-unknown-20261009-01.md"
+    },
+    {
+      "sha256": "6d981dad7ddce50c529efef35ca7b603f889d9608cf07c1e79abe140744122c1",
+      "bytes": 1325,
+      "path": "docker-compose.yml"
+    },
+    {
+      "sha256": "a2cb11dbd6772352a96086860fb2bfba30d54ef6b44dfd737f44466fa992ba28",
+      "bytes": 850,
+      "path": "backend/app/config.py"
+    },
+    {
+      "sha256": "9776c52ee3d17e31db98e41d910f075eb01cc0ceab8694d492f1ba06e5b6b2eb",
+      "bytes": 4154,
+      "path": ".orchestration/reports/ENV-P1-DB-001-03.md"
+    },
+    {
+      "sha256": "c9f8159a5973d73248bef1578d76bce818d21c9f6b452d8b77756524e76c9865",
+      "bytes": 7822,
+      "path": ".orchestration/reports/R08-WEB-002-closure-08.md"
+    }
+  ],
+  "operations": [
+    {
+      "value": "OWNERSHIP_UNKNOWN_ADDITIONAL_INTENT_RECORDED_NOT_ACTIVATED",
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "db_target_read",
+        "status"
+      ]
+    },
+    {
+      "value": 1,
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "db_target_read",
+        "total_script_invocations"
+      ]
+    },
+    {
+      "value": 1,
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "db_target_read",
+        "local_execution",
+        "total_invocations"
+      ]
+    },
+    {
+      "value": "UNKNOWN_DIRECT_USER_REPORT",
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "db_target_read",
+        "local_execution",
+        "server_ownership"
+      ]
+    },
+    {
+      "value": {
+        "additional_execution_activated": false,
+        "only_invocation_user_report": true,
+        "server_ownership": "UNKNOWN",
+        "PM_receipt": "$EVENT_RECEIPT_PIN",
+        "additional_one_intent": true,
+        "text": "넹 / 모름/ 네",
+        "handoff": ".orchestration/handoffs/PM-prototype-db-ownership-unknown-20261009-01.md",
+        "source_message": "01a1201e-ef9c-7e93-92b5-53156b491a5d",
+        "attribution": "DIRECT_USER_REPORT_NOT_RUNTIME_OBSERVATION"
+      },
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "db_target_read",
+        "user_followup"
+      ]
+    },
+    {
+      "value": {
+        "repeat_ownership_or_retry_question": false,
+        "handoff": ".orchestration/handoffs/PM-prototype-db-ownership-unknown-20261009-01.md",
+        "recommendation": "Prepare narrowly scoped readonly Docker identity/project-path/port mapping check only if user chooses that direction; no command or probe activated",
+        "status": "SAVED_ENDPOINT_ORIGIN_ESTABLISHED_CURRENT_SERVER_IDENTITY_UNKNOWN",
+        "additional_one_intent_recorded": true,
+        "new_attempt_activated": false,
+        "alternative": "Defer live DB integration; preserve completed source/synthetic results"
+      },
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "db_target_read",
+        "next_disposition"
+      ]
+    },
+    {
+      "value": "PREPARATION_ACCEPTED_DB_CURRENT_OWNERSHIP_UNKNOWN",
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "status"
+      ]
+    },
+    {
+      "value": "CHOOSE_NARROW_CONTAINER_IDENTITY_PREPARATION_OR_DEFER_DB",
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "next_user_choice",
+        "status"
+      ]
+    },
+    {
+      "value": "Only invocation and additional-one intent reported yes; ownership unknown. Project Compose and historic closure explain endpoint origin, not current identity. No DB rerun; prepare minimal next choice without repeating ownership or retry approval.",
+      "keys": [
+        "prototype_first_cut_20261009",
+        "next"
+      ]
+    },
+    {
+      "value": "PROTOTYPE_DB_SERVER_IDENTITY_UNKNOWN",
+      "keys": [
+        "project_state_updates",
+        "current_milestone"
+      ]
+    }
+  ],
+  "receipt": {
+    "host_probe": "NOT_RUN",
+    "source_message": "01a1201e-ef9c-7e93-92b5-53156b491a5d",
+    "DB_query_attribution": "USER_TRANSCRIPT_AND_GUARD_SOURCE",
+    "activation": false,
+    "status": "PASS_SAVED_EVIDENCE_INTAKE_ONLY",
+    "DB_queries": 0
+  },
+  "name": "prototype-db-ownership-unknown-intake"
+}

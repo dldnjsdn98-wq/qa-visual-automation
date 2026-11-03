@@ -1,0 +1,1477 @@
+{
+  "schema": "management-static-publication-integrity/2",
+  "revision": "management-implementation-20261006-02",
+  "status": "READY_FOR_REVIEW_SOURCE_WITH_BEHAVIOR_NOT_RUN",
+  "scope": "STATIC_CORRECTION_ONLY",
+  "root": "C:/Dev/qa-visual-automation",
+  "authority": {
+    "activationPath": ".orchestration/handoffs/PREP-DESKTOP-ISOLATION-CAPABILITY-001-management-source-corrections-20261006-02.md",
+    "activationSha256": "f8ebcc138dbb6b2b62b4d1218730d5e7e38d1ffffaae275a52cd5250447ab38b",
+    "activationBytes": 9222,
+    "manifestPath": ".orchestration/reports/PM-q0-management-preparation-20261005-01/correction-inputs-20261006-02.json",
+    "manifestSha256": "c1db4db71fde34246cd28523ae075dbd2697cf9e6773e11a02e431218a4b6303",
+    "manifestBytes": 10586,
+    "inputCount": 55,
+    "inputBytes": 800847,
+    "packetBytes": 811433
+  },
+  "inputPins": [
+    {
+      "path": "docs/architecture/q0-management-admission-amendment.md",
+      "bytes": 39043,
+      "sha256": "42a7cf1fcb296a5f84cdce26f39a04199f25885320c5c02fcdf910bbc87ec619",
+      "sequentialHashStable": true
+    },
+    {
+      "path": ".orchestration/reports/ARCH-DESKTOP-Q0-SPEC-001-02-management-20261005-01/input-pins.md",
+      "bytes": 4293,
+      "sha256": "9734e71facc1148ded7f6800f550cf706f6af133557f098c2842abb759ddc7a7",
+      "sequentialHashStable": true
+    },
+    {
+      "path": ".orchestration/reports/ARCH-DESKTOP-Q0-SPEC-001-02-management-20261005-01.md",
+      "bytes": 14300,
+      "sha256": "414b37a3013c7cfd1f848628f1be6161b6948f9f3853783bf899c34b197d5748",
+      "sequentialHashStable": true
+    },
+    {
+      "path": ".orchestration/handoffs/ARCH-DESKTOP-Q0-SPEC-001-02-management-20261005-01.md",
+      "bytes": 7987,
+      "sha256": "011060d25799c65439282b3c669448e143e45a0665f346cf65f725c73d1f5f39",
+      "sequentialHashStable": true
+    },
+    {
+      "path": ".orchestration/handoffs/ARCH-DESKTOP-Q0-SPEC-001-management-amendment-20261005-01.md",
+      "bytes": 6379,
+      "sha256": "9aa4e34997f172cb8b74f4c0ee457fa46008b0a2215219c4e4afcb4559c60669",
+      "sequentialHashStable": true
+    },
+    {
+      "path": ".orchestration/handoffs/PM-phase3-resume-minimum-decision-20261005-01.md",
+      "bytes": 8045,
+      "sha256": "a045d7aecbbea219bdc31a552170df42ad9b8aae5da16ee96dd225c5841d4520",
+      "sequentialHashStable": true
+    },
+    {
+      "path": ".orchestration/reports/ARCH-DESKTOP-Q0-SPEC-001-02.md",
+      "bytes": 43757,
+      "sha256": "a71c5cd6e97e468d1aac4554e10edb76a79be3273b7984577c3a93671c0bbafd",
+      "sequentialHashStable": true
+    },
+    {
+      "path": ".orchestration/handoffs/ARCH-DESKTOP-Q0-SPEC-001-02.md",
+      "bytes": 7393,
+      "sha256": "0f9e7a7279eb72253c059828251a2577be9990a30e5c8580a9e847cb0ff6d6ad",
+      "sequentialHashStable": true
+    },
+    {
+      "path": ".orchestration/reports/ARCH-DESKTOP-Q0-SPEC-001-02/input-pins.md",
+      "bytes": 2131,
+      "sha256": "c389eae51a2706e61ee6266fa3853762989792e09adbbdfdf034b871094c31d6",
+      "sequentialHashStable": true
+    },
+    {
+      "path": ".orchestration/reports/ARCH-DESKTOP-Q0-SPEC-001-02/bootstrap-notes.md",
+      "bytes": 12348,
+      "sha256": "561c623a509cccfad465fdae73646e3700b35e79604ee69c9361e1704a25ce28",
+      "sequentialHashStable": true
+    },
+    {
+      "path": ".orchestration/reports/ARCH-DESKTOP-Q0-SPEC-001-02/read-api-notes.md",
+      "bytes": 13476,
+      "sha256": "160d728c07989a2aa1bb411309525ffa1b10330e9a26adda3e8a98674c2d56bb",
+      "sequentialHashStable": true
+    },
+    {
+      "path": ".orchestration/reports/REVIEW-DESKTOP-Q0-SPEC-001-08.md",
+      "bytes": 21957,
+      "sha256": "9c7ea1865a8b1889a85c4184d6c33d6fe8d3c07b89b3239c4d80574f756480e1",
+      "sequentialHashStable": true
+    },
+    {
+      "path": ".orchestration/handoffs/REVIEW-DESKTOP-Q0-SPEC-001-08.md",
+      "bytes": 7404,
+      "sha256": "03fe7c52e5b42cd9702b68e47598b755bdfb94086afe5db6b8106cb3e469929a",
+      "sequentialHashStable": true
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 9012,
+      "sha256": "622d7b46d2f59b53205c11ce9261657f37e9651fbab2e6e57ce28f147e01eb2e",
+      "sequentialHashStable": true
+    },
+    {
+      "path": "docs/prompts/02_architect.md",
+      "bytes": 2679,
+      "sha256": "d33b2969a4bc38830f5b7c064643476dc014822306c95372bace810f165de8d9",
+      "sequentialHashStable": true
+    },
+    {
+      "path": ".orchestration/reports/PM-model-restoration-20261003-01/AGENTS-before.md",
+      "bytes": 7541,
+      "sha256": "dcc6fd7f63c2d1532454abbba7dd6350e6a29937fccb3d1f13fa22de1a08e55d",
+      "sequentialHashStable": true
+    },
+    {
+      "path": "docs/prompts/08_reviewer.md",
+      "bytes": 2740,
+      "sha256": "28384182d4a24d51f09bc4b62809bdfae68889e9efd21c72b520abd72caab951",
+      "sequentialHashStable": true
+    },
+    {
+      "path": ".orchestration/reports/REVIEW-DESKTOP-Q0-SPEC-001-08-management-20261005-01.md",
+      "bytes": 22631,
+      "sha256": "47517c3d6bac1d6d8fd004da9b4f193f303c370be9c9e3c171ae0c103d653af0",
+      "sequentialHashStable": true
+    },
+    {
+      "path": ".orchestration/handoffs/REVIEW-DESKTOP-Q0-SPEC-001-08-management-20261005-01.md",
+      "bytes": 7421,
+      "sha256": "0901a3ecf7db2fff5a7b62619f6ec96221b28fe442d75917d607840f1e9aa8a1",
+      "sequentialHashStable": true
+    },
+    {
+      "path": ".orchestration/handoffs/ARCH-DESKTOP-Q0-SPEC-001-management-corrections-20261005-02.md",
+      "bytes": 6679,
+      "sha256": "5720a531d44ee030f0028530f9baf8c73cdebf5b2ecf07ce332accb1abccf22d",
+      "sequentialHashStable": true
+    },
+    {
+      "path": ".orchestration/reports/PM-q0-management-preparation-20261005-01/review-inputs-01.json",
+      "bytes": 2871,
+      "sha256": "dc5f22d0907aba624dca439f677a8c048f1162d129be3563fd5eef723bb797df",
+      "sequentialHashStable": true
+    },
+    {
+      "path": "docs/architecture/q0-management-admission-amendment-r2.md",
+      "bytes": 75680,
+      "sha256": "7573fb3110d3a9b9cd1d596cf25cd65a191e19b24bd9a96d36a85a6085b157dc",
+      "sequentialHashStable": true
+    },
+    {
+      "path": ".orchestration/reports/ARCH-DESKTOP-Q0-SPEC-001-02-management-20261005-02/input-pins.md",
+      "bytes": 4903,
+      "sha256": "531c8df2cbe77cc8e8bec137fb922e9f2cff45fe0b2a756470b9e6bca633f0f1",
+      "sequentialHashStable": true
+    },
+    {
+      "path": ".orchestration/reports/ARCH-DESKTOP-Q0-SPEC-001-02-management-20261005-02.md",
+      "bytes": 11757,
+      "sha256": "88fbb9fbd3f378a242730d1f8a909c3280e6c8e0a0544e25eda2b8dfd350aa50",
+      "sequentialHashStable": true
+    },
+    {
+      "path": ".orchestration/handoffs/ARCH-DESKTOP-Q0-SPEC-001-02-management-20261005-02.md",
+      "bytes": 7308,
+      "sha256": "b7a5a86b0ef8874bd55e58183a99055b832a6a7a73ea41ecd44dc59b49a90c68",
+      "sequentialHashStable": true
+    },
+    {
+      "path": ".orchestration/reports/PM-q0-management-preparation-20261005-01/review-inputs-02.json",
+      "bytes": 4478,
+      "sha256": "dc77ee45d9ebee083b3807215803e79c70718b9062ad0bf6c570aa8610a712e2",
+      "sequentialHashStable": true
+    },
+    {
+      "path": ".orchestration/reports/REVIEW-DESKTOP-Q0-SPEC-001-08-management-20261005-02.md",
+      "bytes": 20132,
+      "sha256": "2285772b869274bc6538b7bdaf0c7a331363fc3c6211051d1fa9da8c61877c37",
+      "sequentialHashStable": true
+    },
+    {
+      "path": ".orchestration/handoffs/REVIEW-DESKTOP-Q0-SPEC-001-08-management-20261005-02.md",
+      "bytes": 7374,
+      "sha256": "141281424ee18a3376b8103a86c6303088b628a7836f32300cce0c09d2802b41",
+      "sequentialHashStable": true
+    },
+    {
+      "path": ".orchestration/handoffs/REVIEW-DESKTOP-Q0-SPEC-001-management-r2-20261005-02.md",
+      "bytes": 7831,
+      "sha256": "b49ec33d674f1330342812b91ee10deb9ab0e9eb0e70bf186c239fd6dd7c173d",
+      "sequentialHashStable": true
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261005-01/contract-fixtures.json",
+      "bytes": 36059,
+      "sha256": "14ff49e61b310c261cef58eb5bf40c61fcdfa88c2e90ae353fe0e06235309747",
+      "sequentialHashStable": true
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261005-01/control.py",
+      "bytes": 21352,
+      "sha256": "f26d34cdee4f906332cbeacda74f66a8e72e6936091336ddbe41e9fdb268d7a9",
+      "sequentialHashStable": true
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261005-01/core.py",
+      "bytes": 17262,
+      "sha256": "99efbb9c0591daceba932feb44cb5b5d5c5d12f3a36257ebb40243277637f2c9",
+      "sequentialHashStable": true
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261005-01/coverage.json",
+      "bytes": 66220,
+      "sha256": "c7638a68d6531e7c146bf54b71a9481b088c158bdab52b76ad6053e69627c05f",
+      "sequentialHashStable": true
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261005-01/fixtures.py",
+      "bytes": 4465,
+      "sha256": "e1bd863686b30361c42f755248c915c838d8c8357843ca293f997e0aeac1cdaf",
+      "sequentialHashStable": true
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261005-01/interfaces.md",
+      "bytes": 4561,
+      "sha256": "f1bbb5736eda8010294083113c20011a89c5a38757428f67e6277045cd4cdee6",
+      "sequentialHashStable": true
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261005-01/ledger.py",
+      "bytes": 19232,
+      "sha256": "09c0f6554ba4fc56abbc0c15dd21ecf94c9541d55b960c0ace66bd3a75e03305",
+      "sequentialHashStable": true
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261005-01/observation.py",
+      "bytes": 9191,
+      "sha256": "19fd84a72dd072e6b49b9fb2bcaddf55cf279d5efcddd7bb3d81a56032c7df4d",
+      "sequentialHashStable": true
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261005-01/raw-run-01.json",
+      "bytes": 707,
+      "sha256": "e155283b179a55e5ef91998c2c911073607dc1a2d5d17f22d4591a86ffec66c5",
+      "sequentialHashStable": true
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261005-01/README.md",
+      "bytes": 4156,
+      "sha256": "4ef709624ab04560821784b41133e2b4af4f33896844519b6023ce85845e937e",
+      "sequentialHashStable": true
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261005-01/run_fake.py",
+      "bytes": 5835,
+      "sha256": "44e8a962b1ff1de2dd8e65f02e06c8279a0b857c3c5711fb5aa4994d5caacc00",
+      "sequentialHashStable": true
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261005-01/shared.py",
+      "bytes": 3760,
+      "sha256": "d923dd539011a876e6d4e689fe81e51bb1b0dd4a166e113154270d2a32f2cfe3",
+      "sequentialHashStable": true
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261005-01/supports.json",
+      "bytes": 3664,
+      "sha256": "9a065d33d81429cb13acc136d56ef7dcb60382070b532810e389c174fc7f71eb",
+      "sequentialHashStable": true
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261005-01/test_control.py",
+      "bytes": 15995,
+      "sha256": "97ede963b6dd32701aa03513685f453e2025c6e161c5f8ba5601589b695d1184",
+      "sequentialHashStable": true
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261005-01/test_core.py",
+      "bytes": 10180,
+      "sha256": "4a2f90bd2f0deac9cfa0ae9a53637e9bec87cb95d1d1323e147cff4c169fbcbb",
+      "sequentialHashStable": true
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261005-01/test_ledger.py",
+      "bytes": 20790,
+      "sha256": "c2835355b378e92dea501c1715d2bf33922b36c9d9763f3184ed1adcd05eeab4",
+      "sequentialHashStable": true
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261005-01/test_validation.py",
+      "bytes": 27398,
+      "sha256": "274e3e41f1685033058ea8eee9c96025f64980b86d9a7a42e0102b4b81c671b1",
+      "sequentialHashStable": true
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261005-01/validation.py",
+      "bytes": 64957,
+      "sha256": "07857e52996f066011970a7385ea278f17102b34fd452fe224d717f342fd7682",
+      "sequentialHashStable": true
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261005-01.md",
+      "bytes": 12024,
+      "sha256": "7437646b7dbde4b6ce4caf589b291d7ba30c2d8abeff2dc0516a77ec0cbaa11d",
+      "sequentialHashStable": true
+    },
+    {
+      "path": ".orchestration/handoffs/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261005-01.md",
+      "bytes": 4480,
+      "sha256": "5a3ace991166d596a4630646788cb60300b031e3e0aba8cdca3a19346d26123c",
+      "sequentialHashStable": true
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261005-01/publication-integrity.json",
+      "bytes": 9577,
+      "sha256": "38da0771008957c4537814be2aa39c93fb7301c1189baca9449f970848985c4c",
+      "sequentialHashStable": true
+    },
+    {
+      "path": ".orchestration/reports/PM-q0-management-preparation-20261005-01/implementation-inputs-01.json",
+      "bytes": 5218,
+      "sha256": "859346de3b28fa3881fccc9b56f82b7ae924d7ed25fe77a0361451a46866d377",
+      "sequentialHashStable": true
+    },
+    {
+      "path": ".orchestration/handoffs/PREP-DESKTOP-ISOLATION-CAPABILITY-001-management-implementation-20261005-01.md",
+      "bytes": 10238,
+      "sha256": "3ebb1fc7324a8b69ba6a010c73bc9a7f844bac09c3373c932039dba086bd0fc4",
+      "sequentialHashStable": true
+    },
+    {
+      "path": ".orchestration/reports/PM-q0-management-preparation-20261005-01/user-python-evidence-20261005-01.json",
+      "bytes": 1317,
+      "sha256": "01e19b8f007fe10fc37e8a2e5b6b8682a479bae8ce6c79d4f459fcc465918d6e",
+      "sequentialHashStable": true
+    },
+    {
+      "path": ".orchestration/reports/REVIEW-DESKTOP-ISOLATION-PREPARATION-001-08-management-source-20261005-01.md",
+      "bytes": 28607,
+      "sha256": "d931e5929e2f15a4d2eb4a1552f8d42aaebffeb07bdf81095b25898a72952319",
+      "sequentialHashStable": true
+    },
+    {
+      "path": ".orchestration/handoffs/REVIEW-DESKTOP-ISOLATION-PREPARATION-001-08-management-source-20261005-01.md",
+      "bytes": 4052,
+      "sha256": "c63536a20fa5edd06ed6a097d08d8f987d6185c5f54326905c7f1e6ea1dd1801",
+      "sequentialHashStable": true
+    }
+  ],
+  "outputPins": [
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261006-02/contract-fixtures.json",
+      "bytes": 42426,
+      "sha256": "e3cbbfb72398a5f76c3a4633b889c16a58b03ad97fc570d55a734bdad43aa977",
+      "sequentialHashStable": true
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261006-02/control.py",
+      "bytes": 22016,
+      "sha256": "cd9127a790213f7e223bae14e2738e08c11174e81481c40e3f523e557e4115e6",
+      "sequentialHashStable": true
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261006-02/core.py",
+      "bytes": 18443,
+      "sha256": "69bd79b43c2245da746723359855338a0e31ecd84f5b8034ff243c94fd9bcbc0",
+      "sequentialHashStable": true
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261006-02/coverage.json",
+      "bytes": 148766,
+      "sha256": "ad5b4bbd677e924c79d9eea6fd7e2ecdb3e4b7da4af28754338517b6b50cf561",
+      "sequentialHashStable": true
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261006-02/fixtures.py",
+      "bytes": 6054,
+      "sha256": "917be54f0751eb3bb869b8268a960495ba18fae108dd4a0bd590b63075e365ad",
+      "sequentialHashStable": true
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261006-02/interfaces.md",
+      "bytes": 3272,
+      "sha256": "e41956e56d049535a5b50f4c3539e98b6e810df9bd8a43bc6f11527063bf1255",
+      "sequentialHashStable": true
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261006-02/ledger.py",
+      "bytes": 19232,
+      "sha256": "09c0f6554ba4fc56abbc0c15dd21ecf94c9541d55b960c0ace66bd3a75e03305",
+      "sequentialHashStable": true
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261006-02/observation.py",
+      "bytes": 18345,
+      "sha256": "a20d6bd8a586a57cfe39fa2b492835e0ad17f6c3b3b4251f43263aac2205e0a6",
+      "sequentialHashStable": true
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261006-02/raw-run-01.json",
+      "bytes": 1057,
+      "sha256": "8df2f8ae564c6b987fabc522eecb9227178b70b66c1ced8609eae54dc8215cd8",
+      "sequentialHashStable": true
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261006-02/README.md",
+      "bytes": 2993,
+      "sha256": "b409c3cca92c0acb85d4aa29e982d88b40373282e406da00ce2542fd63014dc0",
+      "sequentialHashStable": true
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261006-02/run_fake.py",
+      "bytes": 9443,
+      "sha256": "4d3af8ed50777655856013dc9eadc20bc4908090310d80289d50dd63cac8b607",
+      "sequentialHashStable": true
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261006-02/shared.py",
+      "bytes": 5001,
+      "sha256": "0ec06eaa66af3696b955a09be766a9a79cdbb7ee4584dbc1a60a36a863753a11",
+      "sequentialHashStable": true
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261006-02/supports.json",
+      "bytes": 3197,
+      "sha256": "b0eabdf2aefd05980a39cc3798cb65b2bce67a24eb43ec2c0354a08025aa560c",
+      "sequentialHashStable": true
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261006-02/test_control.py",
+      "bytes": 26249,
+      "sha256": "0768c57b9e83ad02bf45fa886e64862facabb86cd1efa4ba32eb005b84dadc80",
+      "sequentialHashStable": true
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261006-02/test_core.py",
+      "bytes": 17430,
+      "sha256": "74ec80b9a1c604ec5023f9c9529d300d67acf82401470043914b0c493ac26492",
+      "sequentialHashStable": true
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261006-02/test_ledger.py",
+      "bytes": 20790,
+      "sha256": "c2835355b378e92dea501c1715d2bf33922b36c9d9763f3184ed1adcd05eeab4",
+      "sequentialHashStable": true
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261006-02/test_observation.py",
+      "bytes": 18859,
+      "sha256": "37f04c00127fe7d198e1da22befbc002d02324b537158954edb216285146e4d5",
+      "sequentialHashStable": true
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261006-02/test_validation.py",
+      "bytes": 31856,
+      "sha256": "44ccbd3c964a63e34900ebe110ba565d60c3cea7891cceb6b2810fce04b69644",
+      "sequentialHashStable": true
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261006-02/validation.py",
+      "bytes": 67357,
+      "sha256": "14ef39350a72233545a5361d5c2ab923d774940b654a69a72cb16f65f36b6da9",
+      "sequentialHashStable": true
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261006-02.md",
+      "bytes": 11090,
+      "sha256": "79ce7a15e83e1413da4572b52fcc3e5ee25ee4cfa5c295d1f0152d8f402810d4",
+      "sequentialHashStable": true
+    },
+    {
+      "path": ".orchestration/handoffs/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261006-02.md",
+      "bytes": 5496,
+      "sha256": "46435b8d5fcb969b0fc0878ba669f66a899e2ad051ce1d57273ec703156388e4",
+      "sequentialHashStable": true
+    }
+  ],
+  "accounting": {
+    "packageLeavesExcludingSelf": 19,
+    "documentPairFiles": 2,
+    "outputFilesExcludingSelf": 21,
+    "outputBytesExcludingSelf": 499372,
+    "packageBytesExcludingSelf": 482786,
+    "pairBytes": 16586,
+    "requiredPackageLeafCountIncludingSelf": 20,
+    "packagePlusPairLimit": 1048576,
+    "pairLimit": 32768,
+    "integritySelfHash": "EXTERNAL_DELIVERY_ONLY",
+    "integritySelfBytes": "EXTERNAL_DELIVERY_ONLY",
+    "finalTotalIncludingSelf": "EXTERNAL_DELIVERY_ONLY"
+  },
+  "staticChecks": {
+    "initialPinsAndClaimAbsenceReceipt": "3030e3",
+    "sourceInitializationReceipt": "4bebc6",
+    "currentHashSizeNonreparseSequentialReceipt": "388906",
+    "namedInputOutputCountBeforeSelf": 76,
+    "inputPinMismatchCount": 0,
+    "nonreparseOrContainmentIssueCount": 0,
+    "sequentialHashMismatchCount": 0,
+    "strictUTF8Status": "PASS_STATIC_METADATA_ONLY",
+    "strictUTF8Files": 76,
+    "strictUTF8Bytes": 1300219,
+    "utf8Method": "Native Get-Content -AsByteStream byte chunks; finite byte-only UTF8 validity check in orchestration JS. No reviewed parser, source evaluation, imports or test execution.",
+    "utf8Receipts": [
+      {
+        "path": ".orchestration/reports/ARCH-DESKTOP-Q0-SPEC-001-02-management-20261005-01/input-pins.md",
+        "bytes": 4293,
+        "status": "PASS_STATIC_UTF8_BYTES",
+        "receipts": [
+          "259e91"
+        ]
+      },
+      {
+        "path": ".orchestration/handoffs/ARCH-DESKTOP-Q0-SPEC-001-management-amendment-20261005-01.md",
+        "bytes": 6379,
+        "status": "PASS_STATIC_UTF8_BYTES",
+        "receipts": [
+          "11c5d1"
+        ]
+      },
+      {
+        "path": ".orchestration/handoffs/PM-phase3-resume-minimum-decision-20261005-01.md",
+        "bytes": 8045,
+        "status": "PASS_STATIC_UTF8_BYTES",
+        "receipts": [
+          "d6c5b4"
+        ]
+      },
+      {
+        "path": ".orchestration/handoffs/ARCH-DESKTOP-Q0-SPEC-001-02-management-20261005-01.md",
+        "bytes": 7987,
+        "status": "PASS_STATIC_UTF8_BYTES",
+        "receipts": [
+          "58c363"
+        ]
+      },
+      {
+        "path": ".orchestration/handoffs/ARCH-DESKTOP-Q0-SPEC-001-02.md",
+        "bytes": 7393,
+        "status": "PASS_STATIC_UTF8_BYTES",
+        "receipts": [
+          "ba1b77"
+        ]
+      },
+      {
+        "path": ".orchestration/reports/ARCH-DESKTOP-Q0-SPEC-001-02/input-pins.md",
+        "bytes": 2131,
+        "status": "PASS_STATIC_UTF8_BYTES",
+        "receipts": [
+          "56eab9"
+        ]
+      },
+      {
+        "path": ".orchestration/reports/ARCH-DESKTOP-Q0-SPEC-001-02-management-20261005-01.md",
+        "bytes": 14300,
+        "status": "PASS_STATIC_UTF8_BYTES",
+        "receipts": [
+          "24e3e8",
+          "3f7c18"
+        ]
+      },
+      {
+        "path": ".orchestration/handoffs/REVIEW-DESKTOP-Q0-SPEC-001-08.md",
+        "bytes": 7404,
+        "status": "PASS_STATIC_UTF8_BYTES",
+        "receipts": [
+          "eda2f1"
+        ]
+      },
+      {
+        "path": "docs/prompts/02_architect.md",
+        "bytes": 2679,
+        "status": "PASS_STATIC_UTF8_BYTES",
+        "receipts": [
+          "82ab28"
+        ]
+      },
+      {
+        "path": ".orchestration/reports/ARCH-DESKTOP-Q0-SPEC-001-02/bootstrap-notes.md",
+        "bytes": 12348,
+        "status": "PASS_STATIC_UTF8_BYTES",
+        "receipts": [
+          "45a7b4",
+          "3f896e"
+        ]
+      },
+      {
+        "path": ".orchestration/reports/ARCH-DESKTOP-Q0-SPEC-001-02/read-api-notes.md",
+        "bytes": 13476,
+        "status": "PASS_STATIC_UTF8_BYTES",
+        "receipts": [
+          "b10dbe",
+          "0d20e6"
+        ]
+      },
+      {
+        "path": ".orchestration/reports/PM-model-restoration-20261003-01/AGENTS-before.md",
+        "bytes": 7541,
+        "status": "PASS_STATIC_UTF8_BYTES",
+        "receipts": [
+          "06c4a5"
+        ]
+      },
+      {
+        "path": "AGENTS.md",
+        "bytes": 9012,
+        "status": "PASS_STATIC_UTF8_BYTES",
+        "receipts": [
+          "fd210d",
+          "99abb9"
+        ]
+      },
+      {
+        "path": "docs/prompts/08_reviewer.md",
+        "bytes": 2740,
+        "status": "PASS_STATIC_UTF8_BYTES",
+        "receipts": [
+          "f494d6"
+        ]
+      },
+      {
+        "path": ".orchestration/handoffs/REVIEW-DESKTOP-Q0-SPEC-001-08-management-20261005-01.md",
+        "bytes": 7421,
+        "status": "PASS_STATIC_UTF8_BYTES",
+        "receipts": [
+          "3a19a9"
+        ]
+      },
+      {
+        "path": ".orchestration/handoffs/ARCH-DESKTOP-Q0-SPEC-001-management-corrections-20261005-02.md",
+        "bytes": 6679,
+        "status": "PASS_STATIC_UTF8_BYTES",
+        "receipts": [
+          "dea06b"
+        ]
+      },
+      {
+        "path": ".orchestration/reports/REVIEW-DESKTOP-Q0-SPEC-001-08.md",
+        "bytes": 21957,
+        "status": "PASS_STATIC_UTF8_BYTES",
+        "receipts": [
+          "52673f",
+          "a267a5",
+          "20387f"
+        ]
+      },
+      {
+        "path": ".orchestration/reports/PM-q0-management-preparation-20261005-01/review-inputs-01.json",
+        "bytes": 2871,
+        "status": "PASS_STATIC_UTF8_BYTES",
+        "receipts": [
+          "99e6cb"
+        ]
+      },
+      {
+        "path": ".orchestration/reports/ARCH-DESKTOP-Q0-SPEC-001-02-management-20261005-02/input-pins.md",
+        "bytes": 4903,
+        "status": "PASS_STATIC_UTF8_BYTES",
+        "receipts": [
+          "388f34"
+        ]
+      },
+      {
+        "path": "docs/architecture/q0-management-admission-amendment.md",
+        "bytes": 39043,
+        "status": "PASS_STATIC_UTF8_BYTES",
+        "receipts": [
+          "f5ca67",
+          "64da84",
+          "a5799f",
+          "8cceb6",
+          "4006f2"
+        ]
+      },
+      {
+        "path": ".orchestration/handoffs/ARCH-DESKTOP-Q0-SPEC-001-02-management-20261005-02.md",
+        "bytes": 7308,
+        "status": "PASS_STATIC_UTF8_BYTES",
+        "receipts": [
+          "16d641"
+        ]
+      },
+      {
+        "path": ".orchestration/reports/PM-q0-management-preparation-20261005-01/review-inputs-02.json",
+        "bytes": 4478,
+        "status": "PASS_STATIC_UTF8_BYTES",
+        "receipts": [
+          "04aed1"
+        ]
+      },
+      {
+        "path": ".orchestration/reports/REVIEW-DESKTOP-Q0-SPEC-001-08-management-20261005-01.md",
+        "bytes": 22631,
+        "status": "PASS_STATIC_UTF8_BYTES",
+        "receipts": [
+          "5ac6c1",
+          "2dc867",
+          "775fbe"
+        ]
+      },
+      {
+        "path": ".orchestration/reports/ARCH-DESKTOP-Q0-SPEC-001-02-management-20261005-02.md",
+        "bytes": 11757,
+        "status": "PASS_STATIC_UTF8_BYTES",
+        "receipts": [
+          "afe1cc",
+          "e2dfad"
+        ]
+      },
+      {
+        "path": ".orchestration/reports/ARCH-DESKTOP-Q0-SPEC-001-02.md",
+        "bytes": 43757,
+        "status": "PASS_STATIC_UTF8_BYTES",
+        "receipts": [
+          "66984e",
+          "c874c1",
+          "702f51",
+          "31814c",
+          "d073e3",
+          "0b85ce"
+        ]
+      },
+      {
+        "path": ".orchestration/handoffs/REVIEW-DESKTOP-Q0-SPEC-001-08-management-20261005-02.md",
+        "bytes": 7374,
+        "status": "PASS_STATIC_UTF8_BYTES",
+        "receipts": [
+          "e0355d"
+        ]
+      },
+      {
+        "path": ".orchestration/handoffs/REVIEW-DESKTOP-Q0-SPEC-001-management-r2-20261005-02.md",
+        "bytes": 7831,
+        "status": "PASS_STATIC_UTF8_BYTES",
+        "receipts": [
+          "3b60e9"
+        ]
+      },
+      {
+        "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261005-01/fixtures.py",
+        "bytes": 4465,
+        "status": "PASS_STATIC_UTF8_BYTES",
+        "receipts": [
+          "e7d54c"
+        ]
+      },
+      {
+        "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261005-01/interfaces.md",
+        "bytes": 4561,
+        "status": "PASS_STATIC_UTF8_BYTES",
+        "receipts": [
+          "406c59"
+        ]
+      },
+      {
+        "path": ".orchestration/reports/REVIEW-DESKTOP-Q0-SPEC-001-08-management-20261005-02.md",
+        "bytes": 20132,
+        "status": "PASS_STATIC_UTF8_BYTES",
+        "receipts": [
+          "a07c54",
+          "f8fb35",
+          "28ef5f"
+        ]
+      },
+      {
+        "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261005-01/control.py",
+        "bytes": 21352,
+        "status": "PASS_STATIC_UTF8_BYTES",
+        "receipts": [
+          "9a136f",
+          "c11c7f",
+          "061298"
+        ]
+      },
+      {
+        "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261005-01/raw-run-01.json",
+        "bytes": 707,
+        "status": "PASS_STATIC_UTF8_BYTES",
+        "receipts": [
+          "c46313"
+        ]
+      },
+      {
+        "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261005-01/observation.py",
+        "bytes": 9191,
+        "status": "PASS_STATIC_UTF8_BYTES",
+        "receipts": [
+          "a087a7",
+          "d33971"
+        ]
+      },
+      {
+        "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261005-01/core.py",
+        "bytes": 17262,
+        "status": "PASS_STATIC_UTF8_BYTES",
+        "receipts": [
+          "79b07c",
+          "207b7b",
+          "fa21bf"
+        ]
+      },
+      {
+        "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261005-01/README.md",
+        "bytes": 4156,
+        "status": "PASS_STATIC_UTF8_BYTES",
+        "receipts": [
+          "8c91b4"
+        ]
+      },
+      {
+        "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261005-01/run_fake.py",
+        "bytes": 5835,
+        "status": "PASS_STATIC_UTF8_BYTES",
+        "receipts": [
+          "997206"
+        ]
+      },
+      {
+        "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261005-01/ledger.py",
+        "bytes": 19232,
+        "status": "PASS_STATIC_UTF8_BYTES",
+        "receipts": [
+          "1a05a8",
+          "1b85b2",
+          "539192"
+        ]
+      },
+      {
+        "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261005-01/shared.py",
+        "bytes": 3760,
+        "status": "PASS_STATIC_UTF8_BYTES",
+        "receipts": [
+          "34e0a8"
+        ]
+      },
+      {
+        "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261005-01/supports.json",
+        "bytes": 3664,
+        "status": "PASS_STATIC_UTF8_BYTES",
+        "receipts": [
+          "28056f"
+        ]
+      },
+      {
+        "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261005-01/contract-fixtures.json",
+        "bytes": 36059,
+        "status": "PASS_STATIC_UTF8_BYTES",
+        "receipts": [
+          "ac7544",
+          "b4f5dd",
+          "af445c",
+          "bcaae6",
+          "4cd932"
+        ]
+      },
+      {
+        "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261005-01/test_control.py",
+        "bytes": 15995,
+        "status": "PASS_STATIC_UTF8_BYTES",
+        "receipts": [
+          "df6bd1",
+          "27f779"
+        ]
+      },
+      {
+        "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261005-01/test_core.py",
+        "bytes": 10180,
+        "status": "PASS_STATIC_UTF8_BYTES",
+        "receipts": [
+          "b6efdd",
+          "30d2cb"
+        ]
+      },
+      {
+        "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261005-01.md",
+        "bytes": 12024,
+        "status": "PASS_STATIC_UTF8_BYTES",
+        "receipts": [
+          "c74b67",
+          "9139d5"
+        ]
+      },
+      {
+        "path": ".orchestration/handoffs/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261005-01.md",
+        "bytes": 4480,
+        "status": "PASS_STATIC_UTF8_BYTES",
+        "receipts": [
+          "351247"
+        ]
+      },
+      {
+        "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261005-01/test_ledger.py",
+        "bytes": 20790,
+        "status": "PASS_STATIC_UTF8_BYTES",
+        "receipts": [
+          "455038",
+          "267bb4",
+          "b221ff"
+        ]
+      },
+      {
+        "path": ".orchestration/reports/PM-q0-management-preparation-20261005-01/implementation-inputs-01.json",
+        "bytes": 5218,
+        "status": "PASS_STATIC_UTF8_BYTES",
+        "receipts": [
+          "45d3c0"
+        ]
+      },
+      {
+        "path": "docs/architecture/q0-management-admission-amendment-r2.md",
+        "bytes": 75680,
+        "status": "PASS_STATIC_UTF8_BYTES",
+        "receipts": [
+          "8a22aa",
+          "6e3c61",
+          "f0d09a",
+          "41cd2a",
+          "7068c6",
+          "a8bf3b",
+          "64a25c",
+          "071b17",
+          "1f3b13",
+          "681aed"
+        ]
+      },
+      {
+        "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261005-01/publication-integrity.json",
+        "bytes": 9577,
+        "status": "PASS_STATIC_UTF8_BYTES",
+        "receipts": [
+          "7b8e69",
+          "77d6cd"
+        ]
+      },
+      {
+        "path": ".orchestration/reports/PM-q0-management-preparation-20261005-01/user-python-evidence-20261005-01.json",
+        "bytes": 1317,
+        "status": "PASS_STATIC_UTF8_BYTES",
+        "receipts": [
+          "c854e8"
+        ]
+      },
+      {
+        "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261005-01/test_validation.py",
+        "bytes": 27398,
+        "status": "PASS_STATIC_UTF8_BYTES",
+        "receipts": [
+          "030ef6",
+          "9ad310",
+          "f46d77",
+          "3cd3fd"
+        ]
+      },
+      {
+        "path": ".orchestration/handoffs/PREP-DESKTOP-ISOLATION-CAPABILITY-001-management-implementation-20261005-01.md",
+        "bytes": 10238,
+        "status": "PASS_STATIC_UTF8_BYTES",
+        "receipts": [
+          "f56b8a",
+          "2f8963"
+        ]
+      },
+      {
+        "path": ".orchestration/handoffs/REVIEW-DESKTOP-ISOLATION-PREPARATION-001-08-management-source-20261005-01.md",
+        "bytes": 4052,
+        "status": "PASS_STATIC_UTF8_BYTES",
+        "receipts": [
+          "6a0300"
+        ]
+      },
+      {
+        "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261005-01/coverage.json",
+        "bytes": 66220,
+        "status": "PASS_STATIC_UTF8_BYTES",
+        "receipts": [
+          "8ef7ea",
+          "c9da57",
+          "1e115e",
+          "25b902",
+          "e26518",
+          "d1e57c",
+          "f2c693",
+          "510e8b",
+          "45163f"
+        ]
+      },
+      {
+        "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261006-02/fixtures.py",
+        "bytes": 6054,
+        "status": "PASS_STATIC_UTF8_BYTES",
+        "receipts": [
+          "fa6569"
+        ]
+      },
+      {
+        "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261006-02/interfaces.md",
+        "bytes": 3272,
+        "status": "PASS_STATIC_UTF8_BYTES",
+        "receipts": [
+          "f21de3"
+        ]
+      },
+      {
+        "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261006-02/control.py",
+        "bytes": 22016,
+        "status": "PASS_STATIC_UTF8_BYTES",
+        "receipts": [
+          "07f7d6",
+          "840e0e",
+          "f1b0d5"
+        ]
+      },
+      {
+        "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261006-02/core.py",
+        "bytes": 18443,
+        "status": "PASS_STATIC_UTF8_BYTES",
+        "receipts": [
+          "6bc8e6",
+          "1385ac",
+          "77032c"
+        ]
+      },
+      {
+        "path": ".orchestration/reports/REVIEW-DESKTOP-ISOLATION-PREPARATION-001-08-management-source-20261005-01.md",
+        "bytes": 28607,
+        "status": "PASS_STATIC_UTF8_BYTES",
+        "receipts": [
+          "784c1e",
+          "c2008b",
+          "43f82a",
+          "164ebd"
+        ]
+      },
+      {
+        "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261006-02/raw-run-01.json",
+        "bytes": 1057,
+        "status": "PASS_STATIC_UTF8_BYTES",
+        "receipts": [
+          "f83f0f"
+        ]
+      },
+      {
+        "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261006-02/README.md",
+        "bytes": 2993,
+        "status": "PASS_STATIC_UTF8_BYTES",
+        "receipts": [
+          "ff5077"
+        ]
+      },
+      {
+        "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261005-01/validation.py",
+        "bytes": 64957,
+        "status": "PASS_STATIC_UTF8_BYTES",
+        "receipts": [
+          "009966",
+          "828dcc",
+          "4e4591",
+          "5de2c9",
+          "2bbf62",
+          "926fe1",
+          "b68970",
+          "ca8bfd"
+        ]
+      },
+      {
+        "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261006-02/ledger.py",
+        "bytes": 19232,
+        "status": "PASS_STATIC_UTF8_BYTES",
+        "receipts": [
+          "d19642",
+          "3c62d6",
+          "f53830"
+        ]
+      },
+      {
+        "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261006-02/shared.py",
+        "bytes": 5001,
+        "status": "PASS_STATIC_UTF8_BYTES",
+        "receipts": [
+          "6ebc61"
+        ]
+      },
+      {
+        "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261006-02/supports.json",
+        "bytes": 3197,
+        "status": "PASS_STATIC_UTF8_BYTES",
+        "receipts": [
+          "ec33f8"
+        ]
+      },
+      {
+        "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261006-02/observation.py",
+        "bytes": 18345,
+        "status": "PASS_STATIC_UTF8_BYTES",
+        "receipts": [
+          "4d88b7",
+          "dc5ecd",
+          "e3c23a"
+        ]
+      },
+      {
+        "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261006-02/run_fake.py",
+        "bytes": 9443,
+        "status": "PASS_STATIC_UTF8_BYTES",
+        "receipts": [
+          "7e237e",
+          "e7b958"
+        ]
+      },
+      {
+        "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261006-02/contract-fixtures.json",
+        "bytes": 42426,
+        "status": "PASS_STATIC_UTF8_BYTES",
+        "receipts": [
+          "66ba25",
+          "772d47",
+          "f749a9",
+          "cfdeb5",
+          "41c3c6",
+          "103fdc"
+        ]
+      },
+      {
+        "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261006-02/test_core.py",
+        "bytes": 17430,
+        "status": "PASS_STATIC_UTF8_BYTES",
+        "receipts": [
+          "f66398",
+          "a9725a",
+          "92ef5d"
+        ]
+      },
+      {
+        "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261006-02.md",
+        "bytes": 11090,
+        "status": "PASS_STATIC_UTF8_BYTES",
+        "receipts": [
+          "47736d",
+          "8789ca"
+        ]
+      },
+      {
+        "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261006-02/test_ledger.py",
+        "bytes": 20790,
+        "status": "PASS_STATIC_UTF8_BYTES",
+        "receipts": [
+          "f3ec01",
+          "5711cc",
+          "e9e8fa"
+        ]
+      },
+      {
+        "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261006-02/test_control.py",
+        "bytes": 26249,
+        "status": "PASS_STATIC_UTF8_BYTES",
+        "receipts": [
+          "13304e",
+          "03a494",
+          "e41c9a",
+          "191af7"
+        ]
+      },
+      {
+        "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261006-02/test_observation.py",
+        "bytes": 18859,
+        "status": "PASS_STATIC_UTF8_BYTES",
+        "receipts": [
+          "4992ab",
+          "390f38",
+          "b05f24"
+        ]
+      },
+      {
+        "path": ".orchestration/handoffs/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261006-02.md",
+        "bytes": 5496,
+        "status": "PASS_STATIC_UTF8_BYTES",
+        "receipts": [
+          "534166"
+        ]
+      },
+      {
+        "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261006-02/test_validation.py",
+        "bytes": 31856,
+        "status": "PASS_STATIC_UTF8_BYTES",
+        "receipts": [
+          "4978bc",
+          "427087",
+          "4dca45",
+          "0cd4d5"
+        ]
+      },
+      {
+        "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261006-02/validation.py",
+        "bytes": 67357,
+        "status": "PASS_STATIC_UTF8_BYTES",
+        "receipts": [
+          "295e6a",
+          "17875c",
+          "b12645",
+          "6896b7",
+          "8a3d73",
+          "c7b87b",
+          "cb0f54",
+          "4bfc43",
+          "45ee56"
+        ]
+      },
+      {
+        "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261006-02/coverage.json",
+        "bytes": 148766,
+        "status": "PASS_STATIC_UTF8_BYTES",
+        "receipts": [
+          "086c9d",
+          "63cfad",
+          "b173e2",
+          "f1bbdf",
+          "58ee4e",
+          "4ff50e",
+          "ef747f",
+          "61b247",
+          "296ca1",
+          "c88a90",
+          "2d276a",
+          "1f9798",
+          "f987f2",
+          "2f277e",
+          "3771e1",
+          "b3a6a5",
+          "57e342",
+          "ca8684",
+          "016641"
+        ]
+      }
+    ],
+    "sourceTextIndexReceipt": "2e8948/ae124c",
+    "sourceSiteCounts": {
+      "literalCheckSites": 170,
+      "dynamicCheckSites": 31,
+      "optionalUninvokedCheckSites": 1,
+      "literalMutationSites": 36,
+      "dynamicMutationSites": 43,
+      "scope": "Textual source declarations, including helper callback sites. Not expanded runtime tests or executed coverage."
+    },
+    "finalReadbackAndSelfMetadata": "EXTERNAL_DELIVERY_RECEIPT_REQUIRED"
+  },
+  "findings": [
+    {
+      "findingId": "R08-MGMT-IMPL-001",
+      "priority": "P1",
+      "owner": "A",
+      "sourceFiles": [
+        "observation.py"
+      ],
+      "oracleFiles": [
+        "test_observation.py"
+      ],
+      "oracleExpressions": "R001-*",
+      "closureRequirement": "Complete typed retained output and independent omission/malformed/outcome mutations",
+      "sourceDisposition": "ADDRESSED_PENDING_INDEPENDENT08",
+      "reviewStatus": "OPEN_PENDING_INDEPENDENT08",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "findingId": "R08-MGMT-IMPL-002",
+      "priority": "P1",
+      "owner": "Parent",
+      "sourceFiles": [
+        "core.py"
+      ],
+      "oracleFiles": [
+        "test_core.py"
+      ],
+      "oracleExpressions": "R002-*",
+      "closureRequirement": "Required null/stopped/unknown retains reason and provenance; zero remains available",
+      "sourceDisposition": "ADDRESSED_PENDING_INDEPENDENT08",
+      "reviewStatus": "OPEN_PENDING_INDEPENDENT08",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "findingId": "R08-MGMT-IMPL-003",
+      "priority": "P1",
+      "owner": "Parent+C",
+      "sourceFiles": [
+        "validation.py",
+        "core.py",
+        "fixtures.py"
+      ],
+      "oracleFiles": [
+        "test_validation.py",
+        "test_core.py",
+        "run_fake.py"
+      ],
+      "oracleExpressions": "R003-*,schema-retained-GUEST_EFFECTIVE_RESULT",
+      "closureRequirement": "Selected qualified guest/subject/effective/channel/lifecycle; incomplete/missing/wrong subject; unselected real-only null",
+      "sourceDisposition": "ADDRESSED_PENDING_INDEPENDENT08",
+      "reviewStatus": "OPEN_PENDING_INDEPENDENT08",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "findingId": "R08-MGMT-IMPL-004",
+      "priority": "P1",
+      "owner": "Parent",
+      "sourceFiles": [
+        "validation.py",
+        "core.py"
+      ],
+      "oracleFiles": [
+        "test_validation.py",
+        "test_core.py"
+      ],
+      "oracleExpressions": "R004-*",
+      "closureRequirement": "Every compared actual source authority expiry/order/subject; in-window and expiry boundary",
+      "sourceDisposition": "ADDRESSED_PENDING_INDEPENDENT08",
+      "reviewStatus": "OPEN_PENDING_INDEPENDENT08",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "findingId": "R08-MGMT-IMPL-005",
+      "priority": "P2",
+      "owner": "Parent",
+      "sourceFiles": [
+        "shared.py",
+        "validation.py",
+        "core.py"
+      ],
+      "oracleFiles": [
+        "test_validation.py",
+        "test_core.py"
+      ],
+      "oracleExpressions": "R005-*",
+      "closureRequirement": "Exact UTC ordering with aliases/equal instants/fractions beyond six digits",
+      "sourceDisposition": "ADDRESSED_PENDING_INDEPENDENT08",
+      "reviewStatus": "OPEN_PENDING_INDEPENDENT08",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "findingId": "R08-MGMT-IMPL-006",
+      "priority": "P2",
+      "owner": "Parent",
+      "sourceFiles": [
+        "shared.py",
+        "validation.py"
+      ],
+      "oracleFiles": [
+        "test_validation.py"
+      ],
+      "oracleExpressions": "R006-*",
+      "closureRequirement": "Bounded total SCHEMA_INVALID raw-key/nesting diagnostics with useful admitted coordinate",
+      "sourceDisposition": "ADDRESSED_PENDING_INDEPENDENT08",
+      "reviewStatus": "OPEN_PENDING_INDEPENDENT08",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "findingId": "R08-MGMT-IMPL-007",
+      "priority": "P2",
+      "owner": "B+Parent",
+      "sourceFiles": [
+        "control.py",
+        "core.py"
+      ],
+      "oracleFiles": [
+        "test_control.py",
+        "test_core.py"
+      ],
+      "oracleExpressions": "T05-return-*,T05-ontime-cancel-late-return-onecancel,T06-missed-cancel-primary-retained,R007-*",
+      "closureRequirement": "Owned deadline before pending clear; timely/late/primary/onecancel; no fabricated cancel",
+      "sourceDisposition": "ADDRESSED_PENDING_INDEPENDENT08",
+      "reviewStatus": "OPEN_PENDING_INDEPENDENT08",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "findingId": "R08-MGMT-IMPL-008",
+      "priority": "P2",
+      "owner": "Parent+B",
+      "sourceFiles": [
+        "control.py",
+        "core.py"
+      ],
+      "oracleFiles": [
+        "test_control.py",
+        "test_core.py"
+      ],
+      "oracleExpressions": "T01-return-*,T02-return-regression,R008-*",
+      "closureRequirement": "Accepted-return bool before append/usability; duplicate/no-entry/regression/seal",
+      "sourceDisposition": "ADDRESSED_PENDING_INDEPENDENT08",
+      "reviewStatus": "OPEN_PENDING_INDEPENDENT08",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "findingId": "R08-MGMT-IMPL-009",
+      "priority": "P2",
+      "owner": "C",
+      "sourceFiles": [
+        "run_fake.py",
+        "contract-fixtures.json"
+      ],
+      "oracleFiles": [
+        "run_fake.py"
+      ],
+      "oracleExpressions": "r2-P01-*,fix009-*",
+      "closureRequirement": "Nine entire expected objects; independent realStatus/field/owner/reason/extra key mutations",
+      "sourceDisposition": "ADDRESSED_PENDING_INDEPENDENT08",
+      "reviewStatus": "OPEN_PENDING_INDEPENDENT08",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "findingId": "R08-MGMT-IMPL-010",
+      "priority": "P2",
+      "owner": "C",
+      "sourceFiles": [
+        "run_fake.py",
+        "fixtures.py",
+        "contract-fixtures.json"
+      ],
+      "oracleFiles": [
+        "run_fake.py"
+      ],
+      "oracleExpressions": "schema-retained-*,fix010-*",
+      "closureRequirement": "Full positive observation equality plus proper arm/aggregate/dispatch/binding/supplied facts; rejection/lost/misbound mutations",
+      "sourceDisposition": "ADDRESSED_PENDING_INDEPENDENT08",
+      "reviewStatus": "OPEN_PENDING_INDEPENDENT08",
+      "actual": null,
+      "status": "NOT_RUN"
+    }
+  ],
+  "supportCompletion": "All three explicit gpt-6.1-sol/high supports completed and closed; previous_status completed tool confirmation. actualModel unverified; coding results not independent review.",
+  "behavior": {
+    "attempts": 0,
+    "launches": 0,
+    "tests": 0,
+    "passed": 0,
+    "failed": 0,
+    "actual": null,
+    "status": "NOT_RUN"
+  },
+  "history": {
+    "receipt": "395970",
+    "launches": 1,
+    "exit": 1,
+    "behaviorTests": 0,
+    "underlyingCause": "UNKNOWN",
+    "automaticApprovalReviewRejectionObserved": false,
+    "retried": false,
+    "rawReferencePath": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261005-01/raw-run-01.json",
+    "rawReferenceSha256": "e155283b179a55e5ef91998c2c911073607dc1a2d5d17f22d4591a86ffec66c5",
+    "rawReferenceBytes": 707
+  },
+  "gates": {
+    "independentSourceReview": "PENDING_EXISTING08_AFTER_PM_INTAKE",
+    "findingReviewStatus": "OPEN_PENDING_INDEPENDENT08",
+    "sourceFakeAcceptance": "CLOSED_BEHAVIOR_NOT_RUN",
+    "userFakeGuide": "NO_GO_PENDING_REVIEW_AND_SEPARATE_WRAPPER_USER_CHOICE",
+    "actualQ0": "NO_GO_NOT_RUN",
+    "executionGo": false,
+    "acceptanceIds": 66,
+    "requiredAcNotRun": 12,
+    "proof": "BLOCKED",
+    "phases": "1/2 ACCEPTED,3 IN_PROGRESS",
+    "grants": "CONSUMED_NO_RESET_NO_RETRY",
+    "gitCycles": 0
+  },
+  "limits": [
+    "Sequential hashes/bytes/ordinary reparse metadata do not prove atomic identity, hardlink exclusion, exclusive ownership or continuous containment.",
+    "Integrity excludes itself to avoid cycles. External final delivery must provide own SHA256/bytes and final inventory/accounting.",
+    "Static source indices are neither syntax/parser/type/behavior checks nor evaluated dynamic test counts.",
+    "No reviewed code import/AST/compile/parser/evaluation/runtime/test/native/host/probe/alternate runtime/repair/install/security/VM/copy/build/commit/push/deploy occurred."
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "attempt": 1,
+  "inputs_stable": true,
+  "before": [
+    {
+      "path": "C:/Dev/qa-visual-automation/worker/ocr/preparation_control_reader.py",
+      "bytes": 9228,
+      "sha256": "4f73f7b92e76e91be82d9f89a3a58d6c31ca5e66f273f0e63f51be90a459c3d3",
+      "snapshot": "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-preparation-control-reader-20261030-01/input-00.snapshot"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/tests/ocr/test_preparation_control_reader.py",
+      "bytes": 16635,
+      "sha256": "b365dd9f476449d8894fac0565b1e0a60943ed7aed581d0325e48c878dfc2ca2",
+      "snapshot": "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-preparation-control-reader-20261030-01/input-01.snapshot"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/worker/ocr/preparation_native_entry.py",
+      "bytes": 48646,
+      "sha256": "f6b842381ade66e2140560f6e7358fc69ee24ad1fe5e333d5e899f4a23ef986e",
+      "snapshot": "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-preparation-control-reader-20261030-01/input-02.snapshot"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/handoffs/PM-ocr-control-reader-implementation-20261030-01.md",
+      "bytes": 4108,
+      "sha256": "f2ae242c5fd04261992918ba2fb4b2dd3103fc8b8a664d5114e6d22eccc7d752",
+      "snapshot": "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-preparation-control-reader-20261030-01/input-03.snapshot"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/AGENTS.md",
+      "bytes": 31192,
+      "sha256": "15ddc765757fd28b7a0436747cb31b6b47cd706a3b635d5649881161597ad057",
+      "snapshot": "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-preparation-control-reader-20261030-01/input-04.snapshot"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/pyproject.toml",
+      "bytes": 1064,
+      "sha256": "55aff766409ac914d161f7c42ddfda7e8a8f8d80213791af6b23fe595423ce57",
+      "snapshot": "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-preparation-control-reader-20261030-01/input-05.snapshot"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/prompts/05_ocr_verification.md",
+      "bytes": 2682,
+      "sha256": "564238023e5c7ae3de5c4f1fe76ee107394516d4a58b36540ee3e493ebfe8e17",
+      "snapshot": "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-preparation-control-reader-20261030-01/input-06.snapshot"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-preparation-control-reader-20261030-01/run01.ps1",
+      "bytes": 5594,
+      "sha256": "71cffeb730eeb314d41e0380fb9b48eabe9476c497d964c5be8e26de7a208335",
+      "snapshot": "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-preparation-control-reader-20261030-01/input-07.snapshot"
+    }
+  ],
+  "after": [
+    {
+      "path": "C:/Dev/qa-visual-automation/worker/ocr/preparation_control_reader.py",
+      "bytes": 9228,
+      "sha256": "4f73f7b92e76e91be82d9f89a3a58d6c31ca5e66f273f0e63f51be90a459c3d3"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/tests/ocr/test_preparation_control_reader.py",
+      "bytes": 16635,
+      "sha256": "b365dd9f476449d8894fac0565b1e0a60943ed7aed581d0325e48c878dfc2ca2"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/worker/ocr/preparation_native_entry.py",
+      "bytes": 48646,
+      "sha256": "f6b842381ade66e2140560f6e7358fc69ee24ad1fe5e333d5e899f4a23ef986e"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/handoffs/PM-ocr-control-reader-implementation-20261030-01.md",
+      "bytes": 4108,
+      "sha256": "f2ae242c5fd04261992918ba2fb4b2dd3103fc8b8a664d5114e6d22eccc7d752"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/AGENTS.md",
+      "bytes": 31192,
+      "sha256": "15ddc765757fd28b7a0436747cb31b6b47cd706a3b635d5649881161597ad057"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/pyproject.toml",
+      "bytes": 1064,
+      "sha256": "55aff766409ac914d161f7c42ddfda7e8a8f8d80213791af6b23fe595423ce57"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/prompts/05_ocr_verification.md",
+      "bytes": 2682,
+      "sha256": "564238023e5c7ae3de5c4f1fe76ee107394516d4a58b36540ee3e493ebfe8e17"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-preparation-control-reader-20261030-01/run01.ps1",
+      "bytes": 5594,
+      "sha256": "71cffeb730eeb314d41e0380fb9b48eabe9476c497d964c5be8e26de7a208335"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-preparation-control-reader-20261030-01/stdout-01.txt",
+      "bytes": 101,
+      "sha256": "f9379ac33f83f5ab2ba8c5a8cb375a5c8c7162752be71aac6b85b37d4b0509de"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-preparation-control-reader-20261030-01/stderr-01.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-preparation-control-reader-20261030-01/pytest-01.xml",
+      "bytes": 27507,
+      "sha256": "03bf56a60ec64c49452f46a965541e95a8f0e67acfb5aa67b14f9e60a6029762"
+    }
+  ],
+  "termination": {
+    "attempt": 1,
+    "started_utc": "2026-10-30T06:58:41.4070010Z",
+    "observed_utc": "2026-10-30T06:58:42.2910423Z",
+    "pid": 9040,
+    "handle": 2316,
+    "returned_process": true,
+    "exit_observed": true,
+    "exit_code": 0,
+    "error": null,
+    "termination": "EXIT_OBSERVED",
+    "stdout": "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-preparation-control-reader-20261030-01/stdout-01.txt",
+    "stderr": "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-preparation-control-reader-20261030-01/stderr-01.txt"
+  },
+  "xml_tests": 43,
+  "xml_failures": 0,
+  "xml_errors": 0,
+  "xml_skipped": 0,
+  "xml_seconds": "0.434",
+  "pass": true,
+  "output_capture": "Actual redirected file sizes/hashes only; no hard cap claimed",
+  "native": "NOT_RUN",
+  "real_packet": "NOT_READ"
+}

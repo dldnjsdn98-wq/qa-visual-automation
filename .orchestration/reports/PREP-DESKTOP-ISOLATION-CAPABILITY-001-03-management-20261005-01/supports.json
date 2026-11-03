@@ -1,0 +1,100 @@
+{
+  "schema": "management-supports/1",
+  "parent": {
+    "difficulty": "high",
+    "requestedModel": "gpt-6.1-sol",
+    "requestedReasoning": "high",
+    "actualModel": "unverified"
+  },
+  "supports": [
+    {
+      "agent_id": "01a10c71-4953-7ce2-af8a-743d39ed08ca",
+      "nickname": "Peirce",
+      "role": "validation/ref/error/codec",
+      "files": [
+        "validation.py",
+        "test_validation.py"
+      ],
+      "requestedModel": "gpt-6.1-sol",
+      "requestedReasoning": "high",
+      "actualModel": "unverified",
+      "status": "COMPLETED_CLOSED",
+      "behavioralTests": "NOT_RUN",
+      "scopeException": {
+        "command": "rg --files .orchestration | rg 'interfaces\\.md$|PREP-DESKTOP-ISOLATION-CAPABILITY-001-management-implementation-20261005-01\\.md$|r1|r2'",
+        "receipt": "f0929d",
+        "exit": 1,
+        "errorPaths": [
+          ".orchestration\\reports\\REVIEW-UPLOAD-001-rereview-08-receipt-tmp",
+          ".orchestration\\reports\\REVIEW-UPLOAD-001-rereview-08-receipt-final-tmp",
+          ".orchestration\\reports\\REVIEW-UPLOAD-001-rereview-08-b-win-tmp",
+          ".orchestration\\reports\\REVIEW-UPLOAD-001-rereview-08-b-live-tmp",
+          ".orchestration\\reports\\REVIEW-UPLOAD-001-rereview-08-a-tmp",
+          ".orchestration\\reports\\R08-WEB-002-review-08-tmp-20260912-a"
+        ],
+        "originalError": "액세스가 거부되었습니다. (os error 5)",
+        "retried": false,
+        "bypass": false
+      }
+    },
+    {
+      "agent_id": "01a10c71-4a36-7d70-bdfd-fb4af2dcfa11",
+      "nickname": "Boole",
+      "role": "ledger/budget/serializer",
+      "files": [
+        "ledger.py",
+        "test_ledger.py"
+      ],
+      "requestedModel": "gpt-6.1-sol",
+      "requestedReasoning": "high",
+      "actualModel": "unverified",
+      "status": "COMPLETED_CLOSED",
+      "behavioralTests": "NOT_RUN",
+      "scopeException": {
+        "command": "rg --files -g 'interfaces.md' -g '*r1*' -g '*r2*' -g 'AGENTS.md' .orchestration",
+        "receipt": "90c44e",
+        "exit": 1,
+        "errorPaths": [
+          ".orchestration\\reports\\REVIEW-UPLOAD-001-rereview-08-receipt-tmp",
+          ".orchestration\\reports\\REVIEW-UPLOAD-001-rereview-08-receipt-final-tmp",
+          ".orchestration\\reports\\REVIEW-UPLOAD-001-rereview-08-b-win-tmp",
+          ".orchestration\\reports\\REVIEW-UPLOAD-001-rereview-08-b-live-tmp",
+          ".orchestration\\reports\\REVIEW-UPLOAD-001-rereview-08-a-tmp",
+          ".orchestration\\reports\\R08-WEB-002-review-08-tmp-20260912-a"
+        ],
+        "originalError": "액세스가 거부되었습니다. (os error 5)",
+        "retried": false,
+        "bypass": false
+      }
+    },
+    {
+      "agent_id": "01a10c71-4b4f-73f0-bce3-9ed16d080869",
+      "nickname": "Nietzsche",
+      "role": "modeled control/transport",
+      "files": [
+        "control.py",
+        "test_control.py"
+      ],
+      "requestedModel": "gpt-6.1-sol",
+      "requestedReasoning": "high",
+      "actualModel": "unverified",
+      "status": "COMPLETED_CLOSED",
+      "behavioralTests": "NOT_RUN",
+      "scopeException": null
+    }
+  ],
+  "integration": {
+    "parentOwnsFinal": true,
+    "disjointFiles": true,
+    "changes": [
+      "Exact reason enum restored",
+      "Late postseal results ignored",
+      "ACK source matched to exact owned subject",
+      "Worst-case escaped terminal variants preflighted",
+      "Counted input/observation/pending-terminal publisher added",
+      "Shared structural operation-result validator reused",
+      "Static ValueError-subclass test correction after launch failure; not rerun"
+    ]
+  },
+  "independent08Acceptance": false
+}

@@ -1,0 +1,31 @@
+{
+  "source_binding_sha256": "4ae7bfb5e9d770e55316932c6c11a0f76d4cc01da5ab99ad66c4e95995fc6e21",
+  "pre_pins": 23,
+  "known_owned_conflict": false,
+  "basis_absent_before_start": true,
+  "argv": [
+    "-B",
+    "-m",
+    "pytest",
+    "-q",
+    "-p",
+    "no:cacheprovider",
+    "--noconftest",
+    "tests/backend/test_desktop_builder_binding.py",
+    "-k",
+    "compile_only_slice",
+    "--basetemp=C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-compile-only-20261101-01/pytest-1",
+    "--tb=short"
+  ],
+  "executable": "C:/Dev/qa-visual-automation/.venv/Scripts/python.exe",
+  "cwd": "C:/Dev/qa-visual-automation",
+  "attempt": 1,
+  "cycle_maximum": 2,
+  "authorized_invocations": 1,
+  "wrapper_pid": 22772,
+  "wrapper_start_utc": "2026-11-01T11:17:20.5526737Z",
+  "native_grants": "2of2 plus extra1 exhausted unchanged",
+  "no_kill": true,
+  "no_retry": true,
+  "capture_model": "5declaredfunctions from83aca8...;onlycwdrootandsecretfreeintentrecordadapted"
+}

@@ -1,0 +1,63 @@
+{
+  "operations": [
+    {
+      "value": "REV03_SOURCE_ACCEPTED_PM_EXACT_EXECUTION_ACTIVATED",
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "isolated_db_config",
+        "schema_apply",
+        "status"
+      ],
+      "expected": "SOURCE_PURE_REV03_SUBMITTED_INDEPENDENT_DELTA_REVIEW_DISPATCHED"
+    },
+    {
+      "value": "REV03_SOURCE_COMMAND_ACCEPTED_PM_ADOPTED_APL01_CLOSED",
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "isolated_db_config",
+        "schema_apply",
+        "review"
+      ],
+      "expected": "08_REV03_DELTA_SEND_SUCCEEDED_PENDING"
+    },
+    {
+      "value": true,
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "isolated_db_config",
+        "schema_apply",
+        "execution_activated"
+      ],
+      "expected": false
+    },
+    {
+      "value": {
+        "review_handoff_sha256": "8d4f1375fe62fee17a5d9fbc948e83054d0110c1f80d8eb1f22ac165ac18b98c",
+        "actual_execution": "NOT_CONFIRMED",
+        "PM_whole_read_pair": true,
+        "next": "03 one exact apply then08 actual result independent review",
+        "handoff": ".orchestration/handoffs/PM-schema-apply-rev03-exact-activation-20261018-01.md",
+        "PM_review_entry_manifest_pins_match": true,
+        "requested_reasoning": "medium",
+        "delivery": "PENDING",
+        "max_invocations": 1,
+        "acceptance_scope": "SOURCE_COMMAND_ONLY",
+        "actual_model": "unverified",
+        "requested_model": "gpt-6.1-sol",
+        "retry": false,
+        "review_report_sha256": "1e7bcf18892a47eb0ba04a84847e8a01376db192ac7aae4fa4be9f2b4285f0ab"
+      },
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "isolated_db_config",
+        "schema_apply",
+        "exact_activation_rev03"
+      ],
+      "expected": null
+    }
+  ]
+}

@@ -101,6 +101,16 @@ export function certifyGraph(graph,binding) {
   requireThat(binding.skipped.length===57&&binding.skipped.every(s=>typeof s.observedAbsent==='boolean'&&s.optional===true&&map.byId.has(s.from)),'SKIP_EXACT_PARTITION');
   return map;
 }
+export function certifyUIDeltas(deltas) {
+  requireThat(Array.isArray(deltas)&&deltas.length===3,'DELTA_EXACT_COUNT');
+  const targets=new Map(deltas.map(d=>[d.file,d]));
+  requireThat(targets.size===3&&['next.config.ts','next-env.d.ts','tsconfig.json'].every(t=>targets.has(t)),'DELTA_TARGET_BIJECTION');
+  requireThat(deltas.every(d=>d.status==='PROPOSED_NOT_APPLIED'),'DELTA_STATUS');
+  requireThat(targets.get('tsconfig.json').set?.['compilerOptions.tsBuildInfoFile']==='./.proof-cache/tsc.tsbuildinfo','DELTA_CACHE_CATEGORY');
+  requireThat(JSON.stringify(targets.get('next-env.d.ts').removeExactLines)===JSON.stringify(['import "./.next/types/routes.d.ts";','import "./.next/types/root-params.d.ts";']),'DELTA_GENERATED_INPUT_EXACT');
+  const config=targets.get('next.config.ts');
+  requireThat(typeof config.before==='string'&&config.after===config.before.replace('output: "standalone"','output: "export"')&&config.before.includes('output: "standalone"'),'DELTA_EXPORT_ONLY');
+}
 // A new generic JSON syntax/duplicate-key guard, not the historical lock scalar parser.
 export function parseSavedJSON(text) {
   let i=0;

@@ -1,0 +1,19 @@
+# Static integration record
+
+Owner05, OCR-001, prototype-probe-receipt-adapter-20261012-01. HIGH requested gpt-6.1-sol/high; actual unverified. This is source inspection, not a separate behavioral execution or independent08 acceptance.
+
+The parent read the accepted contract/review, relevant accepted dependencies, whole new adapter and whole test source, including support's final added primitive-token, individual-timeout, composite-priority and maximum-cap cases. No accepted input changed. Support authored only the new test file, executed nothing, returned ownership, and was closed after completion. Its exact final test bytes are preserved and match the invoked test snapshot.
+
+Adapter is separate and default-disabled. It has no imports; enabled use requires an explicit exact fake bridge with accepted supervisor/services and unchanged reader. Same-call API wrapper captures the new_session object identity and exact request/cycle without supervisor private-session/native-handle reads. Driver takes direct begin/poll returns without extra snapshot(), consumes the instance latch and witness before begin, and stops on terminal conversion/exception. It only requests begin, bounded poll and one reader call on eligible success. No automatic cancel/release/retry/sleep or native factory is used.
+
+Converter enforces bounded exact built-in shapes, typed fixed request, session identity, incremental history/observations/stdout/time freshness and stated primary-issue precedence. Invalid frames cannot replace prior validated diagnostics or recover by feeding a valid COMPLETE later. Detached failure receipts stay private beside tagged fake context. Sealed runner consumes only one identical request. Reader shape/ref and actual runner consumption are checked; integer pointer mismatch semantics remain those of the unchanged reader.
+
+Every public result preserves the exact fake outer schema, UNBOUND, live/real/execute/admission false, cleanup NONE, partial KEEP_IF_PRESENT, and current-runtime/current-quiescence/current-child-termination UNKNOWN. Only the nested tagged fake result may contain an OBSERVED Fact. Outer validator rejects envelope loss. These trusted Python seams are not authentication or a hostile-code sandbox; no physical freshness, global termination or real runtime qualification is claimed.
+
+C1 oracles explicitly use first b'{' then J[1:], CLOSE_FAILED as issue rather than stage, and clean ACTIVE/RUNNING/UNKNOWN root-exited-with-active-child partial state. EOF-after-termination and last-permitted-poll success are represented. Raw retained stdout4097 is INPUT_INVALID; retained4096 plus observed sentinel4097 is OUTPUT_LIMIT. Literal expectations are copied from the accepted contract, not produced by converter output.
+
+The focused harness directly evaluates only the three named source files; required stdlib json is the only dependency import allowed. Native factories/classes, dangerous source builtins and supervisor snapshot/cancel/release are trapped; fake API/clock/lock are inert and forbidden-callback attempts are checked during fixture teardown. This provides fake path evidence only. Actual Windows/API/Job/probe/native/host/installation/model/archive/DB/Docker/automation/settings/security/Git/deletion remain NOT_RUN/0; no environment changes were needed.
+
+Supplemental PM MCP retry notice was received and read. No outstanding call denied with the exact specified error exists in this task; retries0. Notice did not change accepted pins, execution scope, effective-setting claims or historical consumed counts.
+
+Known implementation blocker: none identified by owner/static support/focused run. Required next gate: PM intake and existing08 independent implementation review. Historical supervisor149/148 and binding/collector trials, NB01 preservation uncertainty, UNKNOWN/live0/DB ownership UNKNOWN, Phase3 IN_PROGRESS/fullQ0 NO_GO/product12AC NOT_RUN remain unchanged.

@@ -1,0 +1,7 @@
+{
+  "chunk_id": "a3e5fd",
+  "wall_time_seconds": 3.7574458,
+  "exit_code": 0,
+  "original_token_count": 83,
+  "output": "\n> qa-visual-automation-web@0.1.0 test\n> vitest run tests/pending-ocr-request.test.tsx tests/prototype.test.tsx\n\n\n RUN  v5.0.1 C:/Dev/qa-visual-automation/frontend\n\n\n Test Files  2 passed (2)\n      Tests  112 passed (112)\n   Start at  23:30:13\n   Duration  2.77s (environment 43%, tests 37%, setup 13%, transform 5%, import 1%)\n\n"
+}

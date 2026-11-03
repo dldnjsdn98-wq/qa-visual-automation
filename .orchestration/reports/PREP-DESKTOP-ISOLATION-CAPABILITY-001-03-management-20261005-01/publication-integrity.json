@@ -1,0 +1,229 @@
+{
+  "schema": "management-publication-integrity/1",
+  "task": "PREP-DESKTOP-ISOLATION-CAPABILITY-001",
+  "revision": "management-implementation-20261005-01",
+  "contractRevision": "management-admission-20261005-02",
+  "status": "READY_FOR_REVIEW_SOURCE_WITH_BEHAVIOR_NOT_RUN",
+  "requestedModel": "gpt-6.1-sol",
+  "requestedReasoning": "high",
+  "actualModel": "unverified",
+  "artifacts": [
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261005-01/contract-fixtures.json",
+      "bytes": 36059,
+      "sha256": "14ff49e61b310c261cef58eb5bf40c61fcdfa88c2e90ae353fe0e06235309747"
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261005-01/control.py",
+      "bytes": 21352,
+      "sha256": "f26d34cdee4f906332cbeacda74f66a8e72e6936091336ddbe41e9fdb268d7a9"
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261005-01/core.py",
+      "bytes": 17262,
+      "sha256": "99efbb9c0591daceba932feb44cb5b5d5c5d12f3a36257ebb40243277637f2c9"
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261005-01/coverage.json",
+      "bytes": 66220,
+      "sha256": "c7638a68d6531e7c146bf54b71a9481b088c158bdab52b76ad6053e69627c05f"
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261005-01/fixtures.py",
+      "bytes": 4465,
+      "sha256": "e1bd863686b30361c42f755248c915c838d8c8357843ca293f997e0aeac1cdaf"
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261005-01/interfaces.md",
+      "bytes": 4561,
+      "sha256": "f1bbb5736eda8010294083113c20011a89c5a38757428f67e6277045cd4cdee6"
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261005-01/ledger.py",
+      "bytes": 19232,
+      "sha256": "09c0f6554ba4fc56abbc0c15dd21ecf94c9541d55b960c0ace66bd3a75e03305"
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261005-01/observation.py",
+      "bytes": 9191,
+      "sha256": "19fd84a72dd072e6b49b9fb2bcaddf55cf279d5efcddd7bb3d81a56032c7df4d"
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261005-01/raw-run-01.json",
+      "bytes": 707,
+      "sha256": "e155283b179a55e5ef91998c2c911073607dc1a2d5d17f22d4591a86ffec66c5"
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261005-01/README.md",
+      "bytes": 4156,
+      "sha256": "4ef709624ab04560821784b41133e2b4af4f33896844519b6023ce85845e937e"
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261005-01/run_fake.py",
+      "bytes": 5835,
+      "sha256": "44e8a962b1ff1de2dd8e65f02e06c8279a0b857c3c5711fb5aa4994d5caacc00"
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261005-01/shared.py",
+      "bytes": 3760,
+      "sha256": "d923dd539011a876e6d4e689fe81e51bb1b0dd4a166e113154270d2a32f2cfe3"
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261005-01/supports.json",
+      "bytes": 3664,
+      "sha256": "9a065d33d81429cb13acc136d56ef7dcb60382070b532810e389c174fc7f71eb"
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261005-01/test_control.py",
+      "bytes": 15995,
+      "sha256": "97ede963b6dd32701aa03513685f453e2025c6e161c5f8ba5601589b695d1184"
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261005-01/test_core.py",
+      "bytes": 10180,
+      "sha256": "4a2f90bd2f0deac9cfa0ae9a53637e9bec87cb95d1d1323e147cff4c169fbcbb"
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261005-01/test_ledger.py",
+      "bytes": 20790,
+      "sha256": "c2835355b378e92dea501c1715d2bf33922b36c9d9763f3184ed1adcd05eeab4"
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261005-01/test_validation.py",
+      "bytes": 27398,
+      "sha256": "274e3e41f1685033058ea8eee9c96025f64980b86d9a7a42e0102b4b81c671b1"
+    },
+    {
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261005-01/validation.py",
+      "bytes": 64957,
+      "sha256": "07857e52996f066011970a7385ea278f17102b34fd452fe224d717f342fd7682"
+    },
+    {
+      "bytes": 12024,
+      "path": ".orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261005-01.md",
+      "sha256": "7437646b7dbde4b6ce4caf589b291d7ba30c2d8abeff2dc0516a77ec0cbaa11d"
+    },
+    {
+      "bytes": 4480,
+      "path": ".orchestration/handoffs/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261005-01.md",
+      "sha256": "5a3ace991166d596a4630646788cb60300b031e3e0aba8cdca3a19346d26123c"
+    }
+  ],
+  "provenance": {
+    "namedPins": [
+      {
+        "sha256": "3ebb1fc7324a8b69ba6a010c73bc9a7f844bac09c3373c932039dba086bd0fc4",
+        "bytes": 10238,
+        "path": ".orchestration/handoffs/PREP-DESKTOP-ISOLATION-CAPABILITY-001-management-implementation-20261005-01.md"
+      },
+      {
+        "sha256": "859346de3b28fa3881fccc9b56f82b7ae924d7ed25fe77a0361451a46866d377",
+        "bytes": 5218,
+        "path": ".orchestration/reports/PM-q0-management-preparation-20261005-01/implementation-inputs-01.json"
+      },
+      {
+        "sha256": "105b80924da90a9db4628d1ee6a6e7cf3518243aca2c39d2301db9aa6a93d1ca",
+        "bytes": 319,
+        "path": ".venv/pyvenv.cfg"
+      }
+    ],
+    "inputCount": 29,
+    "inputBytes": 389550,
+    "manifestBytes": 5218,
+    "packetBytes": 394768,
+    "inputShaSizeNoLinkReceipt": "cc3200",
+    "readFullR2StaticReceipt": "ccdf63",
+    "currentNamedSourceRuntimeNoLinkReceipt": "53ca5a",
+    "beforeAttemptSourcePinReceipt": "84afba",
+    "sourceReadConsistencyJsonAndTextScanReceipt": "2b1da0",
+    "all29PreservationReceipt": "c3e7e9",
+    "provenanceReceipt": "543d56",
+    "launcherSha256": "0b471133e110cfb53a061cad528ce8e517d7b9ac41a0a396c39ad795a487fc14",
+    "savedCfgVersion": "3.12.10",
+    "strictUTF8RunnerCheck": "NOT_RUN",
+    "metadataLimit": "Sequential named metadata is not hardlink/atomic/continuous runtime confinement proof"
+  },
+  "execution": {
+    "command": "& '.venv/Scripts/python.exe' -I -S -B '.orchestration/reports/PREP-DESKTOP-ISOLATION-CAPABILITY-001-03-management-20261005-01/run_fake.py'",
+    "cwd": "C:/Dev/qa-visual-automation",
+    "receipt": "395970",
+    "exit": 1,
+    "launcherAttemptCount": 1,
+    "interpreterSourceStartup": "NOT_OBSERVED_PROCESS_CREATION_FAILED",
+    "executedBehavioralTests": 0,
+    "assertionPassCount": 0,
+    "assertionFailCount": 0,
+    "allBehavioralStatus": "NOT_RUN",
+    "classification": "INTERPRETER_PROCESS_CREATION_FAILURE",
+    "underlyingPermissionCause": "UNKNOWN",
+    "automaticApprovalReviewRejectionObserved": false,
+    "rawTransportFile": "raw-run-01.json",
+    "rawDuplication": false,
+    "retry": false,
+    "alternateRuntime": false,
+    "repair": false,
+    "postFailureStaticTestFix": {
+      "path": "test_core.py",
+      "beforeSha256": "ab732e0544df5f1edb1fb5bed9c318b312b48f2564ca9df07f04ae5627869c06",
+      "beforeBytes": 10128,
+      "afterSha256": "4a2f90bd2f0deac9cfa0ae9a53637e9bec87cb95d1d1323e147cff4c169fbcbb",
+      "afterBytes": 10180,
+      "reason": "Accept ValueError subclass in malformed-result assertion",
+      "rerun": false
+    }
+  },
+  "coverage": {
+    "originalGroups": 20,
+    "literalSourceAssertions": 133,
+    "unevaluatedDynamicCalls": 14,
+    "r2P01Cases": 9,
+    "r2CompleteOperationCases": 2,
+    "actual": null,
+    "status": "NOT_RUN",
+    "runtimeExpansionOmission": true
+  },
+  "supports": {
+    "record": "supports.json",
+    "count": 3,
+    "allCompletedClosed": true,
+    "allRequested": "gpt-6.1-sol/high",
+    "actual": "unverified",
+    "tests": "NOT_RUN",
+    "scopeExceptions": [
+      "A f0929d exit1 broad discovery denied unrelated legacy directories",
+      "B 90c44e exit1 broad discovery denied unrelated legacy directories"
+    ],
+    "deniedPathsRetried": false,
+    "bypass": false
+  },
+  "preserved": {
+    "realQ0": "NO_GO_NOT_RUN",
+    "realDispatch": 0,
+    "realCancelAttempts": 0,
+    "confirmationPolls": 0,
+    "executionGo": false,
+    "grants": "CONSUMED_NO_RESET_NO_RETRY",
+    "Phase1_2": "ACCEPTED",
+    "Phase3": "IN_PROGRESS",
+    "AC12": "NOT_RUN",
+    "PROOF": "BLOCKED",
+    "productAcceptedHistorySharedStateEdits": false,
+    "CommitPush": false
+  },
+  "accounting": {
+    "sourceAndStaticFixtureBytes": 265193,
+    "knownArtifactBytes": 352288,
+    "integrityBytes": 9577,
+    "allPackageAndPairBytes": 361865,
+    "allPackageAndPairCap": 1048576,
+    "publicationEvidenceBytes": 96672,
+    "publicationOrdinaryCap": 1032192,
+    "terminalAllocatedReserve": 16384,
+    "terminalPublishedBytes": 0,
+    "modelLedgerExecution": "NOT_RUN",
+    "interpretation": "Conservative external artifact bytes, not confirmation by the unexecuted modeled writer; include raw failure/coverage/support/report/handoff/integrity",
+    "newFileCount": 21
+  },
+  "selfHash": "Supplied externally after saved-file verification; excluded here to avoid cycles",
+  "next": "PM exact intake then separate existing08 source/fake review disposition. No runtime retry or other-role activation by this artifact."
+}

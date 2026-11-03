@@ -1,0 +1,390 @@
+{
+  "owner": "11",
+  "userRequest": {
+    "thread": "01a189f4-f527-7280-b1c6-ced6e8798be1",
+    "message": "01a18d38-5a9e-7363-ad8a-b0d456e99252",
+    "text": "갱신 한번만",
+    "ambientExcluded": true
+  },
+  "requestedModel": "gpt-6.1-sol/medium",
+  "actualModel": "unverified",
+  "snapshotAt": "2026-10-30T14:33:06.605Z",
+  "atomic": false,
+  "sources": [
+    {
+      "path": "AGENTS.md",
+      "readStartedAt": "2026-10-30T14:33:06.593Z",
+      "readFinishedAt": "2026-10-30T14:33:06.594Z",
+      "bytes": 35926,
+      "sha256": "01209977bbbaa5bf2ad4e9b0f1890695b9d1e384e593be996aa46fe5794ae0a4",
+      "savedCopy": "history/manual-session-refresh-20261030-01/evidence/01-AGENTS.md"
+    },
+    {
+      "path": ".orchestration/reports/PM-q0-management-preparation-20261005-01/record.json",
+      "readStartedAt": "2026-10-30T14:33:06.594Z",
+      "readFinishedAt": "2026-10-30T14:33:06.595Z",
+      "bytes": 617887,
+      "sha256": "e87a46ad12bc7fed5c56b65f25d6ce1b590228e5c2e203bc5862a3faa5161663",
+      "savedCopy": "history/manual-session-refresh-20261030-01/evidence/02-record.json"
+    },
+    {
+      "path": ".orchestration/handoffs/REVIEW-DESKTOP-QUEUE-001-checkpoint-stop-20261030-01.md",
+      "readStartedAt": "2026-10-30T14:33:06.596Z",
+      "readFinishedAt": "2026-10-30T14:33:06.597Z",
+      "bytes": 3089,
+      "sha256": "1b0f72ecc94aa2f7dfca813cb295cee407fb06ac2759936a3a6b80c5916cfe0f",
+      "savedCopy": "history/manual-session-refresh-20261030-01/evidence/03-REVIEW-DESKTOP-QUEUE-001-checkpoint-stop-20261030-01.md"
+    },
+    {
+      "path": ".orchestration/handoffs/REVIEW-DESKTOP-QUEUE-001-producer-lease-20261030-01.md",
+      "readStartedAt": "2026-10-30T14:33:06.598Z",
+      "readFinishedAt": "2026-10-30T14:33:06.599Z",
+      "bytes": 3081,
+      "sha256": "499d2283f7209923d5ba36232ea95b1b65a3b41534722e13d6674dc4c34d6cad",
+      "savedCopy": "history/manual-session-refresh-20261030-01/evidence/04-REVIEW-DESKTOP-QUEUE-001-producer-lease-20261030-01.md"
+    },
+    {
+      "path": ".orchestration/handoffs/REVIEW-FRONTEND-OCR-001-desktop-ipc-preflight-20261030-01.md",
+      "readStartedAt": "2026-10-30T14:33:06.600Z",
+      "readFinishedAt": "2026-10-30T14:33:06.600Z",
+      "bytes": 2614,
+      "sha256": "6af1cf7d6018cf6169ef7bb6a54b00d0dac75588b43c93b9457938035afc0785",
+      "savedCopy": "history/manual-session-refresh-20261030-01/evidence/05-REVIEW-FRONTEND-OCR-001-desktop-ipc-preflight-20261030-01.md"
+    },
+    {
+      "path": ".orchestration/handoffs/REVIEW-FRONTEND-OCR-001-desktop-control-error-20261030-01.md",
+      "readStartedAt": "2026-10-30T14:33:06.601Z",
+      "readFinishedAt": "2026-10-30T14:33:06.601Z",
+      "bytes": 2833,
+      "sha256": "218324089eed75e99c22ffb3d1d9417f21d669e290cacd6b89ef99bbe3a1cb71",
+      "savedCopy": "history/manual-session-refresh-20261030-01/evidence/06-REVIEW-FRONTEND-OCR-001-desktop-control-error-20261030-01.md"
+    },
+    {
+      "path": ".orchestration/handoffs/REVIEW-FRONTEND-OCR-001-request-id-binding-result-20261030-01.md",
+      "readStartedAt": "2026-10-30T14:33:06.602Z",
+      "readFinishedAt": "2026-10-30T14:33:06.602Z",
+      "bytes": 3041,
+      "sha256": "17209018f48ca9f4f56d10bc68960751b3bc6e705b2182d6ef464864df4eefe6",
+      "savedCopy": "history/manual-session-refresh-20261030-01/evidence/07-REVIEW-FRONTEND-OCR-001-request-id-binding-result-20261030-01.md"
+    },
+    {
+      "path": ".orchestration/handoffs/REVIEW-DESKTOP-sender-integrated-preparation-20261030-01.md",
+      "readStartedAt": "2026-10-30T14:33:06.603Z",
+      "readFinishedAt": "2026-10-30T14:33:06.603Z",
+      "bytes": 4726,
+      "sha256": "bab350ef2185ee9df2b9acfb558b7506f8ad56a465ce8eca63e631b94e902223",
+      "savedCopy": "history/manual-session-refresh-20261030-01/evidence/08-REVIEW-DESKTOP-sender-integrated-preparation-20261030-01.md"
+    },
+    {
+      "path": ".orchestration/handoffs/REVIEW-DESKTOP-D1-invoke-evidence-20261030-01.md",
+      "readStartedAt": "2026-10-30T14:33:06.603Z",
+      "readFinishedAt": "2026-10-30T14:33:06.603Z",
+      "bytes": 4797,
+      "sha256": "a67e09278a23d90d3c2e0e0fe392720db00ba8d7ceaf5a26f0e843518524596b",
+      "savedCopy": "history/manual-session-refresh-20261030-01/evidence/09-REVIEW-DESKTOP-D1-invoke-evidence-20261030-01.md"
+    },
+    {
+      "path": "docs/progress-tracker-11/SESSION_PROGRESS_PUBLICATION_RESULT-20261030-01.md",
+      "readStartedAt": "2026-10-30T14:33:06.604Z",
+      "readFinishedAt": "2026-10-30T14:33:06.605Z",
+      "bytes": 2550,
+      "sha256": "833fb0033d6b16d3f0b7ebca2106c2709f2b4cc0c039add5cc94c9cd8b400caf",
+      "savedCopy": "history/manual-session-refresh-20261030-01/evidence/10-SESSION_PROGRESS_PUBLICATION_RESULT-20261030-01.md"
+    }
+  ],
+  "history": [
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/history/manual-session-refresh-20261030-01/index.html",
+      "bytes": 94112,
+      "sha256": "ae963fa44f5ef7cda58a51cf158e9f2b1abf954b42accff0c32366d929fbc757"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/history/manual-session-refresh-20261030-01/tracker-state.json",
+      "bytes": 27056,
+      "sha256": "84839a675984c3b0c965e07cd1784af758afbc3174b31386189b827720d6f435"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/history/manual-session-refresh-20261030-01/tracker-input.json",
+      "bytes": 26771,
+      "sha256": "a9cfbc3dc0a0acbac88a3b56380f7f3eeff0b5fed1edd87e9f14d1b4441ed1a4"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/history/manual-session-refresh-20261030-01/tracker-template.html",
+      "bytes": 74128,
+      "sha256": "1cacc79017fa23a656ce738bbdd664f1e2eedac38d2a6b42e7908b25aa6fa03d"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/history/manual-session-refresh-20261030-01/submission-pins-session-progress-publication-20261030-01.json",
+      "bytes": 1890,
+      "sha256": "2a67f97ec669b5aa6a399559a227290ee23d1ff0093d32a1a98c47a1c7fafc88"
+    }
+  ],
+  "selections": {
+    "desktop_checkpoint_stop_20261030": {
+      "status": "ACCEPTED_SOURCE_AND_RECORDED_MEMORY_TEST_RESULT",
+      "task": "CONTRACT-DESKTOP-QUEUE-001 follow-up source slice",
+      "owner": "06",
+      "review_handoff": ".orchestration/handoffs/REVIEW-DESKTOP-QUEUE-001-checkpoint-stop-20261030-01.md",
+      "owner_handoff": ".orchestration/handoffs/DESKTOP-QUEUE-001-06-checkpoint-stop-20261030-01.md",
+      "required_fixes": 0,
+      "source": {
+        "worker": "581031fc6d59370f9a6e95eaa9c301e6522300ccd58f43d0f142ad1650abb9c6",
+        "runtime": "252bd5c5b7d32212f879c69431e832400e6122914a7726ccac00770ac2889b3c",
+        "test": "6e4c6217c063fd522c4e3600315aca62df17ca29075a95927b75515e76c87b72"
+      },
+      "behavior": "Optional cooperative stop before entry/load/lock/discovery and between attempts/items;interruptible retry waits;active durable ACK/outcome sequence retained;predicate errors separated from quarantine",
+      "actual_test": ".venv/Scripts/python.exe -B -m pytest tests/upload/test_checkpoint_stop.py -q -p no:cacheprovider",
+      "result": "15PASS;one launch;exit0;no session;firstPASSstop",
+      "started_utc": "2026-10-30T12:18:02.9383199Z",
+      "ended_utc": "2026-10-30T12:18:03.9716083Z",
+      "pins": "16 before/after/current MATCH independently reviewed",
+      "not_qualified": [
+        "native135s deadline",
+        "actual process exit",
+        "OS spool lock custody",
+        "admission IPC/auth/TLS",
+        "real spool/HTTP/DB",
+        "desktop product acceptance"
+      ],
+      "preserved": "Phase2 accepted;E7/DBclosureUNKNOWN/consumed rights;actual02NOT_AUTHORIZED;Phase3BLOCKED",
+      "requested_model": "gpt-6.1-sol/high",
+      "actual_model": "unverified"
+    },
+    "desktop_producer_lease_20261030": {
+      "reviewer": "08",
+      "review_sha256": "499d2283f7209923d5ba36232ea95b1b65a3b41534722e13d6674dc4c34d6cad",
+      "started_utc": "2026-10-30T12:44:13.4482604Z",
+      "ended_utc": "2026-10-30T12:44:13.9263028Z",
+      "pins": "10 before/after/current MATCH; executed sources MATCH",
+      "task": "DESKTOP-QUEUE-001 producer lease memory slice",
+      "actual_test": ".venv/Scripts/python.exe -B -m pytest -q -rs -p no:cacheprovider --noconftest tests/upload/test_producer_lease_state.py --tb=short",
+      "owner": "06",
+      "result": "61PASS;attempt1;exit0;no session;firstPASSstop;reviewer rerun0",
+      "owner_handoff": ".orchestration/handoffs/DESKTOP-QUEUE-001-06-producer-lease-20261030-01.md",
+      "test_sha256": "211356cb0572dc0c6772ea9d38eca6d9ae8a60bf1adb3f2ac90fdf04eb3924f4",
+      "behavior": "Caller-serialized single-epoch local lease accounting; permanent close retains handles; exact issued active identity release once; detached immutable snapshot",
+      "source_sha256": "de9c263b8e1f1825316b013e1678da08e1b5c1a251c244bd85f4f25a89301c63",
+      "not_qualified": [
+        "actual B/P admission or IPC",
+        "durable epoch and restart recovery",
+        "producer publish wiring",
+        "global freeze/drain",
+        "OS process exit and lock custody",
+        "DB/native/desktop acceptance"
+      ],
+      "actual_model": "unverified",
+      "pm_requested_model": "gpt-6-astra/medium",
+      "requested_model": "gpt-6.1-sol/high",
+      "preserved": "Phase2 accepted;E7/DBclosureUNKNOWN/consumed grants;actual02NOT_AUTHORIZED;Phase3BLOCKED",
+      "review_handoff": ".orchestration/handoffs/REVIEW-DESKTOP-QUEUE-001-producer-lease-20261030-01.md",
+      "status": "ACCEPTED_SOURCE_AND_RECORDED_MEMORY_RESULT",
+      "required_fixes": 0
+    },
+    "desktop_ipc_preflight_20261030": {
+      "status": "ACCEPTED_PARTIAL_PURE_PREFLIGHT_AND_RECORDED_RESULTS",
+      "owner": "04",
+      "reviewer": "08",
+      "design": ".orchestration/handoffs/ARCH-OCR-001-02-desktop-ipc-preflight-slice-20261030-01.md",
+      "submission": ".orchestration/handoffs/FRONTEND-OCR-001-04-desktop-ipc-preflight-20261030-01.md",
+      "scope": "Two new pure frontend preflight/test files;all outcomes dispatchAllowed=false",
+      "owner_results": "First123PASS6fixtureFAIL preserved;corrected final129PASS;separate typecheckPASS",
+      "independent_acceptance": true,
+      "requested_model": "gpt-6.1-sol/high",
+      "actual_model": "unverified",
+      "review_adoption": {
+        "handoff": ".orchestration/handoffs/REVIEW-FRONTEND-OCR-001-desktop-ipc-preflight-20261030-01.md",
+        "report": ".orchestration/reports/REVIEW-FRONTEND-OCR-001-desktop-ipc-preflight-20261030-01.md",
+        "required_fixes": 0,
+        "module_sha256": "57193d96c53ddfa4eb2ba8b889604f0242f2c8f8e57593dbdf248e99d9e4e4ec",
+        "test_sha256": "a9e42043e11e3aa74ecc8f5f23d3956d406752d4bf1eae07f5f2625967cc2b5a",
+        "accepted_scope": "35-action closed registry;bounded raw UTF8/duplicate keys/depth12;closed envelope;64KiB and mapping.set256KiB;four empty control shapes;all outcomes dispatchAllowed=false",
+        "test_history": "First123PASS6fixtureFAIL preserved;named-record fixture-only correction;final129PASS exit0;cycle2/2closed",
+        "typecheck": "Separate firstPASS exit0",
+        "final_test_utc": "2026-10-30T12:20:04.0333232Z/2026-10-30T12:20:05.8869451Z",
+        "evidence": "Original three tool outputs match saved raw;no ongoing sessions;13 protected inputs match;module unchanged through fixture correction",
+        "not_qualified": [
+          "Electron transport",
+          "main/preload/renderer wiring",
+          "dispatch or sender authority",
+          "request-ID codec",
+          "domain schemas",
+          "32-request ledger/global memory",
+          "native OS/TLS/readiness",
+          "build/browser/DB/product acceptance"
+        ],
+        "preserved": "E7;Phase3BLOCKED;actual02NOT_AUTHORIZED;historical UNKNOWN/failures/consumed rights",
+        "requested_model": "gpt-6.1-sol/high",
+        "actual_model": "unverified"
+      }
+    },
+    "desktop_control_error_20261030": {
+      "required_fixes": 0,
+      "behavior": "Pure bounded closed CONTROL error parser; exact correlation; immutable DTO; UNKNOWN/retryable preserved; unusable never synthesizes NOT_SENT or retry permission",
+      "preserved": "E7/DBclosureUNKNOWN/consumed grants;actual02NOT_AUTHORIZED;Phase3BLOCKED",
+      "requested_model": "gpt-6.1-sol/high",
+      "review_handoff": ".orchestration/handoffs/REVIEW-FRONTEND-OCR-001-desktop-control-error-20261030-01.md",
+      "source_sha256": "2993e3610a834dd343cbe6b44c8011911e91981f27a0db8782ce45f9d3254b4a",
+      "typecheck_utc": [
+        "2026-10-30T13:01:05.2042551Z",
+        "2026-10-30T13:01:07.8294502Z"
+      ],
+      "reviewer": "08",
+      "task": "FRONTEND-OCR-001 Desktop control-error inspector",
+      "actual_tests": [
+        "npm.cmd test -- tests/desktop-control-error.test.ts",
+        "npm.cmd run typecheck -- --incremental false"
+      ],
+      "pins": "17protected+2new before/after/current MATCH independently reviewed",
+      "pm_requested_model": "gpt-6-astra/medium",
+      "not_qualified": [
+        "sender authenticity/redaction",
+        "actual operation outcome",
+        "main/preload routing",
+        "ID codec/domain success schemas",
+        "retry integration/admission",
+        "Electron/native/DB/desktop acceptance"
+      ],
+      "test_utc": [
+        "2026-10-30T13:00:57.1717874Z",
+        "2026-10-30T13:00:58.5457995Z"
+      ],
+      "actual_model": "unverified",
+      "owner": "04",
+      "results": "First144PASS exit0;first separate typecheckPASS exit0;no sessions;no reruns",
+      "owner_handoff": ".orchestration/handoffs/FRONTEND-OCR-001-04-desktop-control-error-20261030-01.md",
+      "review_sha256": "218324089eed75e99c22ffb3d1d9417f21d669e290cacd6b89ef99bbe3a1cb71",
+      "status": "ACCEPTED_PARTIAL_PURE_CONTROL_ERROR_AND_RECORDED_RESULTS",
+      "cwd": "C:/Dev/qa-visual-automation/frontend",
+      "test_sha256": "b9726cafbc8c4ae585c5fcb1e31bd6b0df05bf13972f26f44fc6c93f6c3f4193"
+    },
+    "desktop_request_id_binding_20261030": {
+      "contract_record": "desktop_request_id_contract_20261030",
+      "typecheck_utc": [
+        "2026-10-30T13:39:20.4928341Z",
+        "2026-10-30T13:39:23.3421060Z"
+      ],
+      "owner": "04",
+      "limits": "Default reporter aggregate, no per-case trace;skipped shared-fixture cases static review only;not full suite qualification",
+      "pins": "16protected+5executed MATCH;four originals preserved",
+      "actual_test": "npm.cmd test -- tests/desktop-request-id-binding.test.ts tests/desktop-ipc-preflight.test.ts tests/desktop-control-error.test.ts --testNamePattern \"desktop request-id binding\"",
+      "task": "FRONTEND-OCR-001 request-ID binding",
+      "test_utc": [
+        "2026-10-30T13:39:07.8060630Z",
+        "2026-10-30T13:39:09.3779294Z"
+      ],
+      "preserved": "E7DBclosureUNKNOWN/consumed grants/actual02NOT_AUTHORIZED/Phase3BLOCKED",
+      "pm_requested_model": "gpt-6-astra/medium",
+      "required_fixes": 0,
+      "not_qualified": [
+        "sender/auth/admission",
+        "runtime/generator",
+        "domain-success/lifetime ledger",
+        "native/DB/Desktop/Phase3"
+      ],
+      "requested_model": "gpt-6.1-sol/high",
+      "result": "83PASS(48new+24pre+11error);238SKIP=NOT_RUN;first exit0;separate typecheck firstPASS exit0;no session/rerun",
+      "source": {
+        "error_test": "7c3566acd132ce5ae42c33573770b04abe16d692eb8c8a97038709e4fd8c6845",
+        "preflight": "97cecf3279a04b6a2b1a19a303b900f1b602f90d506f191f7a28883197917f31",
+        "error": "333d2f4975356088b176a89b2f205be3e9ce056117ac927cd0ca414e66be0ab4",
+        "binding_test": "e1859a5e56e97b6bda312f60bf7b47f5db683c8fb8caa87373e18de8768830d0",
+        "preflight_test": "f13425e40bdd1dda8140857205bf1d30437ee33c791799f172b425c5e91dd169"
+      },
+      "behavior": "Actual request and error paths share canonical UUIDv4 predicate; codec pending removed only; scanners unchanged; dispatchfalse UNKNOWN retained",
+      "owner_handoff": ".orchestration/handoffs/FRONTEND-OCR-001-04-desktop-request-id-binding-20261030-01.md",
+      "status": "ACCEPTED_COUPLED_SOURCE_AND_RECORDED_SELECTED_RESULTS",
+      "actual_model": "unverified",
+      "review_handoff": ".orchestration/handoffs/REVIEW-FRONTEND-OCR-001-request-id-binding-result-20261030-01.md",
+      "review_sha256": "17209018f48ca9f4f56d10bc68960751b3bc6e705b2182d6ef464864df4eefe6",
+      "reviewer": "08"
+    },
+    "desktop_sender_preparation_20261030": {
+      "required_preparation_fixes": 0,
+      "source_subset": "No currently useful genuinely connected sender subset;no isolated matcher/fake-ID/all-deny shell activation",
+      "status": "ACCEPTED_PREPARATION_ONLY",
+      "frontend_input": ".orchestration/handoffs/FRONTEND-OCR-001-04-desktop-sender-preparation-20261030-01.md",
+      "next_scope": "One version-pinned native mechanism evidence chain;no native probe;stop with exact missing link if no new evidence",
+      "review_handoff": ".orchestration/handoffs/REVIEW-DESKTOP-sender-integrated-preparation-20261030-01.md",
+      "requested_model": "gpt-6.1-sol/high",
+      "architect_input": ".orchestration/handoffs/ARCH-OCR-001-02-electron-sender-feasibility-20261030-01.md",
+      "unresolved": [
+        "D1 initial and per-delivery originating-document binding across replacement/queued delivery/rearm",
+        "B authenticated startup/private-context producer",
+        "verified immutable assets/resolver/MIME/CSP/renderer adapter producer",
+        "exact dependency/build lock qualification",
+        "original bounded raw bytes transport"
+      ],
+      "runtime_candidate": "Electron45.1.0 evidence only,not installed/adopted/qualified",
+      "preserved": "E7DBclosureUNKNOWN/consumed grants/actual02NOT_AUTHORIZED/Phase3BLOCKED",
+      "review_sha256": "bab350ef2185ee9df2b9acfb558b7506f8ad56a465ce8eca63e631b94e902223",
+      "implementation_status": "NOT_READY",
+      "pm_requested_model": "gpt-6-astra/medium",
+      "actual_model": "unverified",
+      "tests": "NOT_RUN preparation only;prior83PASS/238NOT_RUN/typePASS preserved",
+      "next_owner": "02 sole D1 evidence producer"
+    },
+    "desktop_D1_invoke_terminal_20261030": {
+      "source_limit": "Pinned Chromium156.0.8078.49 RFH source unavailable via tool;no account/ACL/approval diagnosis",
+      "other_prerequisites": [
+        "B authenticated startup",
+        "verified assets/resolver/MIME/CSP/renderer adapter",
+        "exact build dependency lock"
+      ],
+      "required_document_fixes": 0,
+      "requested_model": "gpt-6.1-sol/high",
+      "pm_requested_model": "gpt-6-astra/medium",
+      "review_handoff": ".orchestration/handoffs/REVIEW-DESKTOP-D1-invoke-evidence-20261030-01.md",
+      "tests": "NOT_RUN evidence only",
+      "implementation": "NOT_READY",
+      "stop_rule": "No same investigation repeat absent new verifiable version-pinned evidence;no failed URL retry/mirror/runtime workaround",
+      "missing_M1": "Old queued invoke originating-document attribution/rejection across context-release receiver-disconnect enqueued-dispatch RFH delivery and same-origin trusted rearm",
+      "D1": "UNKNOWN",
+      "owner_handoff": ".orchestration/handoffs/ARCH-OCR-001-02-D1-invoke-evidence-20261030-01.md",
+      "owner": "02",
+      "review_sha256": "a67e09278a23d90d3c2e0e0fe392720db00ba8d7ceaf5a26f0e843518524596b",
+      "positive_evidence": "Current context associated remote;RFH binder;context release reset;post-reset guard;invoke serialization/deserialization",
+      "reviewer": "08",
+      "actual_model": "unverified",
+      "preserved": "sender/admission/domain pending;dispatchfalse;E7DBclosureUNKNOWN;actual02NOT_AUTHORIZED;Phase3BLOCKED;consumed grants",
+      "investigation_status": "TERMINAL_MISSING_LINK_AND_PINNED_SOURCE_UNAVAILABLE",
+      "status": "ACCEPTED_EVIDENCE_DELTA_ONLY",
+      "raw_bytes": "Typed-array subview/offset/backing ownership unqualified;transport envelope size is not application JSON byteLength"
+    },
+    "session_progress_publication_20261030": {
+      "status": "PUBLISHED_SUCCESS_PM_RECEIPT_AND_CURRENT_HASH_MATCH",
+      "path": "docs/progress-tracker-11/index.html",
+      "publication_revision": 4,
+      "content_revision": 5,
+      "session_count": 11,
+      "snapshot_utc": "2026-10-30T11:18:05.093Z",
+      "operation_utc": "2026-10-30T11:37:01.252Z",
+      "command": "node docs/progress-tracker-11/publish-tracker.cjs",
+      "launch_count": 1,
+      "exit_code": 0,
+      "ongoing_session": false,
+      "artifact_sha256": "ae963fa44f5ef7cda58a51cf158e9f2b1abf954b42accff0c32366d929fbc757",
+      "state_sha256": "84839a675984c3b0c965e07cd1784af758afbc3174b31386189b827720d6f435",
+      "input_sha256": "a9cfbc3dc0a0acbac88a3b56380f7f3eeff0b5fed1edd87e9f14d1b4441ed1a4",
+      "receipt": "docs/progress-tracker-11/tracker-publication-20261030113701252.json",
+      "owner_result": "docs/progress-tracker-11/SESSION_PROGRESS_PUBLICATION_RESULT-20261030-01.md",
+      "independent_review": ".orchestration/handoffs/REVIEW-PROGRESS-11-session-progress-F1-delta-20261030-01.md",
+      "tests": "First13PASS;second14PASS;cycle2/2closed;VM/DOM doubles only",
+      "F1": "WITHDRAWN_REVIEWER_INTERPRETATION_ERROR;not product defect fix",
+      "preflight_metadata_correction": "One snapshotAt field used old in-memory cutoff;original preserved;accepted input pins and actual published snapshot match11:18:05.093Z;no republish",
+      "progress_semantics": "Defined scope numerator/denominator only;unknown uncalculated;no role-average project percentage;code/execution/acceptance separated;not real-time",
+      "limitations": "Browser/layout/native/file-origin/full schema-engine validation NOT_RUN;scheduledUNKNOWN/hold;Phase3 gates unchanged",
+      "requested_model": "gpt-6.1-sol/medium",
+      "actual_model": "unverified"
+    }
+  },
+  "sourceVerifiedMeaning": "Exact saved PM/reviewer source reads; current app active/idle and app-running are not inferred",
+  "percentBasis": {
+    "role04": "New explicitly named Desktop three bounded bundles, 3/3; earlier regression scope preserved in history",
+    "role06": "Existing checkpoint source/test-review-PM adoption same three stages, 0/3 to3/3; producer lease accepted separately",
+    "role11": "This new manual refresh draft-review-publication three stages1/3; previous feature publication is historical completed scope"
+  },
+  "appRunningObserved": "UNKNOWN",
+  "scheduledHold": true,
+  "tests": "NOT_RUN",
+  "publication": "NOT_RUN_AWAITING_DELTA_REVIEW_AND_PM_ACTIVATION"
+}

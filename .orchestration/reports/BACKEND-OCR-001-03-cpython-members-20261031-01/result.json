@@ -1,0 +1,158 @@
+{
+  "schema_version": 1,
+  "task": "BACKEND-OCR-001",
+  "scope": "CPython embedded archive member byte intake and consumer boundary",
+  "requested_model": "gpt-6.1-sol/high",
+  "actual_model": "unverified",
+  "changed_sources": [
+    {
+      "path": "desktop/bootstrap/build_bootstrap.py",
+      "length": 48097,
+      "sha256": "909312e5f4bf6bb6888f7730367cb5424b95c49fa5f5467b5713bc2a2b1367dd"
+    },
+    {
+      "path": "tests/backend/test_desktop_builder_binding.py",
+      "length": 18658,
+      "sha256": "814d1b5dd2abdbc8fbbf069a217b498511c94f748911803fff2617eeba924045"
+    }
+  ],
+  "download": {
+    "exact_url": "https://www.python.org/ftp/python/3.12.10/python-3.12.10-embed-amd64.zip",
+    "attempts": 1,
+    "http_status": 200,
+    "length": 11133606,
+    "sha256": "4acbed6dd1c744b0376e3b1cf57ce906f9dc9e95e68824584c8099a63025a3c3",
+    "pid": 53436,
+    "started_utc": "2026-10-31T14:37:32.0553441+09:00",
+    "completed_utc": "2026-10-31T14:37:32.4324147+09:00",
+    "tool_chunk": "3f186d",
+    "exit_code": 0,
+    "redirects": 0,
+    "automatic_retry": 0,
+    "body_cap": 11133606,
+    "timeout_seconds": 90,
+    "sigstore_identity": "NOT_VERIFIED",
+    "publisher": "UNKNOWN"
+  },
+  "mapping": {
+    "outer_members": 35,
+    "runtime_candidates": 31,
+    "dll": 8,
+    "pyd": 21,
+    "stdlib_zip": 1,
+    "data": 1,
+    "excluded_exe": 2,
+    "excluded_startup_config": 1,
+    "excluded_catalog": 1,
+    "stdlib_members": 599,
+    "stdlib_pyc_names": 589,
+    "stdlib_ancillary_names": 10,
+    "qualification": "OBSERVATIONS_ONLY",
+    "runtime_files": null,
+    "candidate_sha256": "2fed34ebdbe8457976b7b6ef89e6f6af32c1838825eb26b37e114c7c056c9b6e",
+    "candidate_length": 148387
+  },
+  "test": {
+    "passed": 18,
+    "failed": 0,
+    "skipped": 0,
+    "deselected": 44,
+    "reported_duration_seconds": 6.6,
+    "attempt": 1,
+    "maximum": 2,
+    "first_sufficient_PASS_ended": true,
+    "actual_session": 57187,
+    "launch_chunk": "742b92",
+    "terminal_chunk": "959d54",
+    "wrapper_exit_code": 0,
+    "wrapper_pid": 16108,
+    "child_pid": 25920,
+    "executable": "C:\\Dev\\qa-visual-automation\\.venv\\Scripts\\python.exe",
+    "arguments": [
+      "-B",
+      "-m",
+      "pytest",
+      "-q",
+      "-p",
+      "no:cacheprovider",
+      "--noconftest",
+      "tests/backend/test_desktop_builder_binding.py",
+      "-k",
+      "cpython",
+      "--tb=short"
+    ],
+    "cwd": "C:\\Dev\\qa-visual-automation",
+    "environment": {
+      "PYTHONNOUSERSITE": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "PYTHONPYCACHEPREFIX": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-cpython-members-20261031-01\\unused-pycache",
+      "PYTEST_DISABLE_PLUGIN_AUTOLOAD": "1",
+      "PYTEST_ADDOPTS": "",
+      "PYTEST_PLUGINS": "",
+      "PYTHONHOME": null,
+      "PYTHONOPTIMIZE": null,
+      "PYTHONINSPECT": null,
+      "PYTHONPATH": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01\\crypto-target;C:\\Dev\\qa-visual-automation",
+      "TMP": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-cpython-members-20261031-01\\execution-1\\tmp",
+      "TEMP": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-cpython-members-20261031-01\\execution-1\\tmp"
+    },
+    "started_utc": "2026-10-31T14:49:04.3689501+09:00",
+    "child_completed_utc": "2026-10-31T14:49:11.7189791+09:00",
+    "post_completed_utc": "2026-10-31T14:49:18.3755388+09:00",
+    "post_completed_kst": "2026-10-31T14:49:18.0000000+09:00",
+    "stdout": {
+      "path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-cpython-members-20261031-01\\execution-1\\stdout.bin",
+      "length": 116,
+      "sha256": "6116519d0f920d3ebd393d96a067a9864ec678b0de18aa1631bdddde88ba3c7a"
+    },
+    "stderr": {
+      "path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-cpython-members-20261031-01\\execution-1\\stderr.bin",
+      "length": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "terminal_path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-cpython-members-20261031-01\\execution-1\\terminal.json",
+    "terminal_sha256": "f7e7f20bc9f5a88943ad5288d526245ef155acb452f10b45d920351bce044133",
+    "post_status": "INPUT_AND_TARGET_PINS_UNCHANGED",
+    "unconfirmed_owned_session": false,
+    "plan_sha256": "f8f96f9803b8dc4fbcdf8258adf61f732d7abbaab7b60bc06680a07480039e0e"
+  },
+  "post_pins": {
+    "artifacts_matched": 31,
+    "source_pins_matched": 12,
+    "raw_streams_matched": 2,
+    "target_snapshot_files_unchanged": 297,
+    "drift": []
+  },
+  "readonly_support": {
+    "agent": "01a18fbc-15db-7871-b3ce-72a5e7b9b358",
+    "scope": "Read-only exact outer/nested ZIP inventory, category counts and path/type/boundary notes; no full old-package audit",
+    "status": "COMPLETED_CLOSED",
+    "execution": 0
+  },
+  "operations": {
+    "download": 1,
+    "pure_materialization": 1,
+    "new_pure_pytest": 1,
+    "old44_rerun": 0,
+    "old67_rerun": 0,
+    "retry": 0,
+    "installation": 0,
+    "filesystem_extraction": 0,
+    "downloaded_code_import_or_execute": 0,
+    "product_prepare_build_compile_sign": 0,
+    "product_native_runtime": 0,
+    "DB": 0,
+    "ACL": 0,
+    "delete": 0
+  },
+  "NOT_RUN": [
+    "Embedded CPython runtime/stdlib/extension import or execution",
+    "Unpickle/unmarshal/batch execution of vendor members",
+    "Actual prepare/compiler/sign/Authenticode/native product",
+    "Sigstore identity/publisher/signature verification",
+    "Full import/DLL dependency closure, toolchain and namespace qualification",
+    "Old44/67 completed suites rerun"
+  ],
+  "remaining": "All member byte observations are explicit. Native signatures/publishers and PYD module selection/import closure remain UNKNOWN, runtime_files remains null. EXE/startup/catalog and nested ancillary members cannot be individually selected by the consumer. Product readiness HOLD.",
+  "next": "08 single bounded implementation+actual18-test review through PM; no further execution after sufficient PASS"
+}

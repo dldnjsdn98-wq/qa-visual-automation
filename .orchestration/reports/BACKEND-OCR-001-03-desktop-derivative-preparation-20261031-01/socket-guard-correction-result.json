@@ -1,0 +1,148 @@
+{
+  "schema_version": 1,
+  "kind": "ACTUAL_SOCKET_GUARD_CORRECTION_RESULT",
+  "task": "BACKEND-OCR-001",
+  "owner": "03",
+  "requested_model": "gpt-6.1-sol/high",
+  "actual_model": "unverified",
+  "activation_id": "PM-CRYPTO-CORRECTION-20261031-01",
+  "caller_correlation_tag": "PM03-CRYPTO-CORRECTION-20261031-01",
+  "binding_sha256": "003161d0ba22673ff09c651e664ce7c74fad0abbbd4b9165db2924acd7753834",
+  "corrected_test": {
+    "path": "tests/backend/test_desktop_bootstrap_entry.py",
+    "length": 46030,
+    "sha256": "572f5b6ec5c36db88fe01f57bc473a437f98345a72dbc6101500feeb6216473b"
+  },
+  "review_path": "C:/Dev/qa-visual-automation/.orchestration/handoffs/REVIEW-03-socket-guard-correction-20261031-01.md",
+  "review_sha256": "f6eb2730ec452da74d99b9a8afb9333ae7c7ccc4b22b9866ef46fcc47363ca58",
+  "approval_path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\PM-socket-guard-correction-activation-20261031-01.json",
+  "approval_sha256": "08a97abcf43203ba56c42e2fe571eba3f1db2284123c18e027e4c5fdf9a4075d",
+  "exact_launch": {
+    "executable": "C:/Users/dldnj/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/powershell/pwsh.exe",
+    "cwd": "C:/Dev/qa-visual-automation",
+    "argv": [
+      "-NoLogo",
+      "-NoProfile",
+      "-NonInteractive",
+      "-File",
+      "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01/run-socket-guard-correction.ps1",
+      "-BindingSha256",
+      "003161d0ba22673ff09c651e664ce7c74fad0abbbd4b9165db2924acd7753834",
+      "-ActivationId",
+      "PM-CRYPTO-CORRECTION-20261031-01",
+      "-ReviewEvidencePath",
+      "C:/Dev/qa-visual-automation/.orchestration/handoffs/REVIEW-03-socket-guard-correction-20261031-01.md",
+      "-ReviewSha256",
+      "f6eb2730ec452da74d99b9a8afb9333ae7c7ccc4b22b9866ef46fcc47363ca58",
+      "-CallerCorrelationTag",
+      "PM03-CRYPTO-CORRECTION-20261031-01"
+    ]
+  },
+  "tool": {
+    "actual_session_id": 93613,
+    "launch_chunk": "dceb2d",
+    "terminal_chunk": "dd01ae",
+    "stage_terminal_chunk": "d36471",
+    "wrapper_exit_code": 0,
+    "wrapper_pid": 47692,
+    "child_pid": 39856,
+    "actual_terminal_confirmed": true,
+    "unconfirmed_owned_session": false
+  },
+  "activation_started_utc": "2026-10-31T13:53:44.8072872+09:00",
+  "pytest_started_utc": "2026-10-31T13:53:51.3298788+09:00",
+  "pytest_completed_utc": "2026-10-31T13:53:52.4572541+09:00",
+  "wrapper_completed_utc": "2026-10-31T13:53:58.9832677+09:00",
+  "wrapper_completed_kst": "2026-10-31T13:53:58.0000000+09:00",
+  "pytest": {
+    "passed": 67,
+    "failed": 0,
+    "skipped": 0,
+    "reported_duration_seconds": 0.39,
+    "exit_code": 0,
+    "total_problem_attempt": 2,
+    "maximum_total_problem_attempts": 2,
+    "exact_executable": "C:\\Dev\\qa-visual-automation\\.venv\\Scripts\\python.exe",
+    "exact_arguments": [
+      "-B",
+      "-m",
+      "pytest",
+      "-q",
+      "-p",
+      "no:cacheprovider",
+      "--noconftest",
+      "tests/backend/test_desktop_bootstrap_entry.py",
+      "--tb=short"
+    ],
+    "cwd": "C:\\Dev\\qa-visual-automation",
+    "environment_overrides": {
+      "PYTHONNOUSERSITE": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "PYTHONPYCACHEPREFIX": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01\\unused-pycache",
+      "PYTEST_DISABLE_PLUGIN_AUTOLOAD": "1",
+      "PYTEST_ADDOPTS": "",
+      "PYTEST_PLUGINS": "",
+      "PYTHONHOME": null,
+      "PYTHONOPTIMIZE": null,
+      "PYTHONINSPECT": null,
+      "PYTHONPATH": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01\\crypto-target;C:\\Dev\\qa-visual-automation",
+      "TMP": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01\\pip-tmp",
+      "TEMP": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01\\pip-tmp"
+    },
+    "intent_path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01\\socket-guard-correction-evidence\\pytest-2\\intent.json",
+    "intent_sha256": "1d30923f90f51447bc88c425cf27b3a8218edb98a80efdbc60176ac5af89a2de",
+    "stdout": {
+      "path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01\\socket-guard-correction-evidence\\pytest-2\\stdout.bin",
+      "length": 101,
+      "sha256": "601d81c9e5427abe4b55090c5d9bd0e29f0fd4f599448317817373e94b64e665"
+    },
+    "stderr": {
+      "path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01\\socket-guard-correction-evidence\\pytest-2\\stderr.bin",
+      "length": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "terminal_path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01\\socket-guard-correction-evidence\\pytest-2\\terminal.json",
+    "terminal_sha256": "922e3888714460a8cb45655dc5efff5ee20029700ac1f30eaf4dab41b4d20c37"
+  },
+  "regression": {
+    "status": "REACHED_AND_PASSED_IN_FIXED_EXISTING_TEST",
+    "evidence": "All67 tests passed, no skips; unchanged declarations and pinned test_same_real_verifier_accepts_valid_signed_fixture_and_rejects_tamper unconditionally runs signed-current assertions/tamper rejection followed by SSL class identity and Python/native/SSL constructor-denial plus socket.connect audit assertions.",
+    "limits": "No per-line instrumentation or forced cold-import assertion. Connect regression is a synthetic sys.audit event, not an actual network connection attempt. Native/product startup and durability remain NOT_RUN."
+  },
+  "overall": {
+    "status": "CORRECTION_EXIT0_READ_ACTUAL_COUNTS",
+    "terminal_path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01\\socket-guard-correction-evidence\\correction-terminal.json",
+    "terminal_sha256": "ab1c148736be5cb620045305051f095241363468c843a49eec7117ed8ef2fdad"
+  },
+  "post_run": {
+    "binding_artifacts_matched": 16,
+    "remaining_original_source_extra_pins_matched": 20,
+    "corrected_test_pin_matched": true,
+    "raw_stream_pins_matched": 2,
+    "target_snapshot_files": 297,
+    "target_snapshot_validation": "Reviewed capture post-pytest Assert-FixedInputs/Assert-TargetSnapshot succeeded before wrapper exit0",
+    "target_snapshot_sha256": "4869b2a558a1c7f2990e679a20e86562d00144714c44046dc81498667eae0b3d",
+    "original_failure_preserved": true,
+    "unused_pycache_present": false,
+    "environment": "Reviewed child-only environment disposed; parent process never modified",
+    "drift": []
+  },
+  "operations_this_activation": {
+    "corrected_pytest": 1,
+    "original_plus_corrected_total": 2,
+    "download": 0,
+    "install": 0,
+    "retry": 0,
+    "repair": 0,
+    "source_modification": 0,
+    "native_product": 0,
+    "build": 0,
+    "DB": 0,
+    "ACL": 0,
+    "delete": 0,
+    "third_run_authorized": false
+  },
+  "next": "Sufficient PASS ended execution. PM result intake/necessary independent review -> next existing implementation. No further test or input change.",
+  "product_readiness": "HOLD",
+  "phase3": "BLOCKED"
+}

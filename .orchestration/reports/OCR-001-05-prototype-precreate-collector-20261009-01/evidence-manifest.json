@@ -1,0 +1,85 @@
+{
+  "revision": "prototype-precreate-collector-20261009-01",
+  "files": [
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-precreate-collector-20261009-01/preparation_collector.py",
+      "bytes": 10896,
+      "sha256": "b993a0c8bcbf7b2aa56e309c50450405b804ed90c5e45626ceb03b952c1c4c95"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-precreate-collector-20261009-01/preparation_guard.py",
+      "bytes": 20910,
+      "sha256": "18bd7a2496a9122dd04e516cdb30dbbe7c2c981262804253949a2931e781a294"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-precreate-collector-20261009-01/contract.md",
+      "bytes": 30357,
+      "sha256": "3dd2f191eed9288decfee9cf5975afc69bbb9287e998a7d677053ec7f37f1d0f"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-precreate-collector-20261009-01/AGENTS.md",
+      "bytes": 15721,
+      "sha256": "99145b016db5b87c3f37bddd9bda2d8118d57ec0a626b433773bc4b4c38e89be"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-precreate-collector-20261009-01/activation.md",
+      "bytes": 6205,
+      "sha256": "0034c9aa91970e913696199c96d9973ef075204e1545975ebcbe0e81c8c29f0f"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-precreate-collector-20261009-01/role05.md",
+      "bytes": 2682,
+      "sha256": "564238023e5c7ae3de5c4f1fe76ee107394516d4a58b36540ee3e493ebfe8e17"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-precreate-collector-20261009-01/pyproject.toml",
+      "bytes": 1064,
+      "sha256": "55aff766409ac914d161f7c42ddfda7e8a8f8d80213791af6b23fe595423ce57"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-precreate-collector-20261009-01/ocr-init.py",
+      "bytes": 697,
+      "sha256": "4c407a0ab19db1821c7327aed0b206c3d6e36adca896d4fa3af2b844f008ce91"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-precreate-collector-20261009-01/cycle-plan.json",
+      "bytes": 2717,
+      "sha256": "b4c8034f4b251b7245f52a8bebc416becab4fbb33fe4134187b824a2b1692a39"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-precreate-collector-20261009-01/preparation_collector-attempt01.py",
+      "bytes": 10828,
+      "sha256": "2d5827037738657c9699491b09d61e2bead910e4e3cbd793aa2cd6b9687195e2"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-precreate-collector-20261009-01/test_preparation_collector.py",
+      "bytes": 32394,
+      "sha256": "d48ee0fd8b0d0fde1c9f703d8f4f4559d00eafe979b57e583acb51f1475ad61b"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-precreate-collector-20261009-01/attempt-01.json",
+      "bytes": 3443,
+      "sha256": "01dbffa7223a90e436536d9ea8e1e9e5581962bd0335c1cccfebf5e2dbd9364a"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-precreate-collector-20261009-01/pytest-01.log",
+      "bytes": 183,
+      "sha256": "389b935be3fc0f04c32855d9d94bd16365b2da23005849f2e86e167351336e68"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-precreate-collector-20261009-01/pytest-01.xml",
+      "bytes": 19980,
+      "sha256": "e8e6973f3f7d5040e4f660d56a5936ab1aaeb72c8b2441b0c7af9b822f7ce3dc"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-precreate-collector-20261009-01/verification.json",
+      "bytes": 2753,
+      "sha256": "a64bab37a519882dd397a635cd4216be77a8d1866dd1ae90b3e55b646671fbb2"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-precreate-collector-20261009-01/support-result.json",
+      "bytes": 966,
+      "sha256": "343d71edc26d18ecfc7544e84d3340904e44d58f92acf06c5086a05441c0f8aa"
+    }
+  ]
+}

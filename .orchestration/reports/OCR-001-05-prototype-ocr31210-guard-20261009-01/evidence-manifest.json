@@ -1,0 +1,75 @@
+{
+  "revision": "prototype-ocr31210-guard-20261009-01",
+  "files": [
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-ocr31210-guard-20261009-01/preparation_guard.py",
+      "bytes": 20910,
+      "sha256": "18bd7a2496a9122dd04e516cdb30dbbe7c2c981262804253949a2931e781a294"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-ocr31210-guard-20261009-01/test_preparation_guard.py",
+      "bytes": 30492,
+      "sha256": "5d4446355ecdae9218f842cb6f99fb3e8d04f314593ed3417849f68e4ba88de6"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-ocr31210-guard-20261009-01/test_preparation_guard-attempt02.py",
+      "bytes": 30768,
+      "sha256": "ab925fb9df7f5affc7072dea9e535d44c4cbf6b2e221ce064f17f9540021f248"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-ocr31210-guard-20261009-01/preparation_guard_fixtures.py",
+      "bytes": 11065,
+      "sha256": "533c7457e8c4febe68253839d8aeddd2128ca08e4adfaf8169dd60f1be4cde3f"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-ocr31210-guard-20261009-01/contract.md",
+      "bytes": 30357,
+      "sha256": "3dd2f191eed9288decfee9cf5975afc69bbb9287e998a7d677053ec7f37f1d0f"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-ocr31210-guard-20261009-01/AGENTS.md",
+      "bytes": 15721,
+      "sha256": "99145b016db5b87c3f37bddd9bda2d8118d57ec0a626b433773bc4b4c38e89be"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-ocr31210-guard-20261009-01/activation.md",
+      "bytes": 5014,
+      "sha256": "a4fcd07c33225899f8005cdad864bfa4c17f8974020e5f70b9b1f9515f9421a6"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-ocr31210-guard-20261009-01/attempt-01.json",
+      "bytes": 2353,
+      "sha256": "46b9a0d61ab7c146743eb036e0db12045023feaaaffb5ce2e77f4447e8240ef9"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-ocr31210-guard-20261009-01/attempt-02.json",
+      "bytes": 2583,
+      "sha256": "8cbab0c9736717d743b5f25fdb6dc91f89fc9762f5846178e5b9eaa7064ae204"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-ocr31210-guard-20261009-01/pytest-01.log",
+      "bytes": 2025,
+      "sha256": "fb23612c76358a2c05874d7268a567839a2c763bfa8d1b2f76c31a22409908fb"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-ocr31210-guard-20261009-01/pytest-02.log",
+      "bytes": 264,
+      "sha256": "0277489b53fe657ef3cbca7f6913f9aaf288f024bdc453d2f3a4c84ff7dd2fa2"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-ocr31210-guard-20261009-01/pytest-01.xml",
+      "bytes": 30198,
+      "sha256": "50fa086e571f581e888057fcd9808f7212e0a9ec6df15c95120d6ce132898dc4"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-ocr31210-guard-20261009-01/pytest-02.xml",
+      "bytes": 28484,
+      "sha256": "d93cee132e262ded554d3b08000e53e5870949bac89bfa5c0adf7e8dd7c5aa6b"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-ocr31210-guard-20261009-01/verification.json",
+      "bytes": 2490,
+      "sha256": "b9c91cde026c8e30e94128d023964a2b74f65cb6439ea664be1411c4c9a1eb78"
+    }
+  ]
+}

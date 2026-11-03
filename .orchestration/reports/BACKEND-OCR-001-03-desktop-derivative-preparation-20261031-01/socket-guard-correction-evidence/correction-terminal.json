@@ -1,0 +1,10 @@
+{
+  "status": "CORRECTION_EXIT0_READ_ACTUAL_COUNTS",
+  "binding_sha256": "003161d0ba22673ff09c651e664ce7c74fad0abbbd4b9165db2924acd7753834",
+  "activation_id": "PM-CRYPTO-CORRECTION-20261031-01",
+  "total_problem_executions": 2,
+  "completed_at": "2026-10-31T04:53:58.9832677+00:00",
+  "native": "NOT_RUN",
+  "readiness": "HOLD",
+  "environment": "Only reviewed child environment overrides; parent process never changed"
+}

@@ -1,0 +1,10 @@
+...............................F............                             [100%]
+================================== FAILURES ===================================
+_ test_unsafe_zip_paths_or_loader_effects_are_rejected[pkg\\escape.py-RELATIVE_PATH] _
+tests\backend\test_desktop_builder_binding.py:207: in test_unsafe_zip_paths_or_loader_effects_are_rejected
+    with pytest.raises(builder.BuildBlocked, match="^" + reason + "$"):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE BuildBlocked
+=========================== short test summary info ===========================
+FAILED tests/backend/test_desktop_builder_binding.py::test_unsafe_zip_paths_or_loader_effects_are_rejected[pkg\\escape.py-RELATIVE_PATH]
+1 failed, 43 passed in 13.65s

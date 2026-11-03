@@ -1,0 +1,141 @@
+{
+  "schema_version": 1,
+  "candidate_id": "PREP-HYPERV-READINESS-001/03/r4-01",
+  "scope": "STATIC_DATA_DIFF_SUMMARY_NOT_BEHAVIORAL_VERIFICATION",
+  "modified": [
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/readiness.ps1",
+      "before": {
+        "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/before/readiness.ps1.txt",
+        "sha256": "3dea0d9e74810df766f4e089773471d4b15225ba2a8c6f7dcb0bab0f84ff5ca4",
+        "bytes": 12034,
+        "source_path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/readiness.ps1",
+        "role": "HISTORICAL_ADMISSION_COUNTEREXAMPLE"
+      },
+      "current": {
+        "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/readiness.ps1",
+        "sha256": "165d01e64a931ae874ee4892aeda2cc7ac1343075a07b83846364f5c40e87670",
+        "bytes": 12167
+      },
+      "description": "Separate readAdmitted scalar control, standalone Enter-Read output forwarding and caller reset/gate."
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/readiness_policy.py",
+      "before": {
+        "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/before/readiness_policy.py.txt",
+        "sha256": "3b849f0add477cb4dcb7156f943dfc38727ea2dcd845f99a8ba7b69759b518a8",
+        "bytes": 36307,
+        "source_path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/readiness_policy.py",
+        "role": "EXACT_PRE_EDIT_PRESERVATION"
+      },
+      "current": {
+        "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/readiness_policy.py",
+        "sha256": "5b8fd3043a4bdd6fc40afb3824ba08b5d6c7c2bcc8fb074897df7bd593a1c2d5",
+        "bytes": 44600
+      },
+      "description": "Safe integers, strict selected evidence,64 event allocation, scoped cumulative loss and visible ERROR preservation."
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/payload_source_fake.py",
+      "before": {
+        "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/before/payload_source_fake.py.txt",
+        "sha256": "a10e2e5d4fc48343e86146c54f691d24315e04a55190216a0f887eca9f6095e1",
+        "bytes": 10086,
+        "source_path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/payload_source_fake.py",
+        "role": "EXACT_PRE_EDIT_PRESERVATION"
+      },
+      "current": {
+        "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/payload_source_fake.py",
+        "sha256": "509af3b8a875682274dd5870bf252770bcd58daa071432bc4aea886be912a332",
+        "bytes": 36983
+      },
+      "description": "Complete supported predicate/admission/support/caller recognition and injected success-stream/control interpretation."
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/test_readiness_policy.py",
+      "before": {
+        "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/before/test_readiness_policy.py.txt",
+        "sha256": "0cee1488acb9a50f8163c504e973a51d9ee99439c8b43a820a8bc2e59dab56bf",
+        "bytes": 44209,
+        "source_path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/test_readiness_policy.py",
+        "role": "EXACT_PRE_EDIT_PRESERVATION"
+      },
+      "current": {
+        "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/test_readiness_policy.py",
+        "sha256": "dcfc59ed2360a37509bad4acc6cb510d67ce48fb9149d5dc956efd7e9fb9f91c",
+        "bytes": 44824
+      },
+      "description": "Safe integers, strict selected evidence,64 event allocation, scoped cumulative loss and visible ERROR preservation."
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/agent-binding.js.txt",
+      "before": {
+        "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-r4-01/before/agent-binding.js.txt.txt",
+        "sha256": "4be8eb83f481f127538d429cd9c5873c775b5314719f1258c6067f62207c08de",
+        "bytes": 20347,
+        "source_path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/agent-binding.js.txt",
+        "role": "IMMUTABLE_REVIEWED_REFERENCE_FOR_FINITE_JS_GRAMMAR"
+      },
+      "current": {
+        "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/agent-binding.js.txt",
+        "sha256": "a08c2045a52ea8b39e4e6ea8a357527f033f03c48033c13fd669fc6e531e9260",
+        "bytes": 20347
+      },
+      "description": "Exactly one PAYLOAD_SHA25664hex replacement to bind corrected PS; no confirmed JS control defect or other source edit."
+    }
+  ],
+  "created_source": [
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/test_payload_stream_regression.py",
+      "sha256": "53e705e5e1cb067792981f8d01ad9a031320fdbfe2f96f0e9302a94d1036424e",
+      "bytes": 17482
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/test_evidence_regression.py",
+      "sha256": "f0b159bc8bc2073c1ff4bb5c24aebd844b78151f715ba06b751d9a26df4f2a94",
+      "bytes": 19075
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/agent_source_fake.py",
+      "sha256": "377cb018969d34b2698b8e1cfb41becfce28edb06342bb67f8748d6a9d3debfb",
+      "bytes": 31973
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/test_agent_source_regression.py",
+      "sha256": "d008bc55310f63d2e3bc450784494808090cb5c08d187c909eb01305e910c77c",
+      "bytes": 26134
+    }
+  ],
+  "js_exact_original_byte_restoration": {
+    "receipt": "ab4d4a",
+    "restoration_equal": true,
+    "new_pin_occurrences": 1,
+    "current_ps_sha256": "165d01e64a931ae874ee4892aeda2cc7ac1343075a07b83846364f5c40e87670",
+    "original_ps_sha256": "3dea0d9e74810df766f4e089773471d4b15225ba2a8c6f7dcb0bab0f84ff5ca4",
+    "method": "Reverse sole new payload pin in UTF8 text, encode, compare full restored bytes with exact before snapshot. Data operation only."
+  },
+  "fixed_future_arguments": {
+    "receipt": "ab4d4a",
+    "launch_equal": true,
+    "input_equal": true,
+    "attempt_identity": "HYPERV-READINESS-001/r3/one"
+  },
+  "preservation": {
+    "named_manifest": {
+      "path": ".orchestration/reports/PM-hyperv-implementation-review-inputs-20261004-01.json",
+      "sha256": "62d72866cceeafb1afe84efccc217bbe07c4e1248b2904fea8364ab3f999cf74",
+      "bytes": 4520
+    },
+    "immutable_entries": 17,
+    "all17_match": true,
+    "source_snapshots": 5,
+    "all5_match": true,
+    "receipt": "7ed1a8"
+  },
+  "not_run": [
+    "pytest/import/collection",
+    "owner PS/JS/agent/parser/runtime",
+    "native/host/management/input/PTY probes"
+  ],
+  "no_full_diff_or_runtime_certificate": true
+}

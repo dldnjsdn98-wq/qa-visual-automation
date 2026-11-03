@@ -1,0 +1,58 @@
+{
+  "operations": [
+    {
+      "expected": null,
+      "value": {
+        "scope": "Necessary exact project files current user minimal read/write only",
+        "expiry": "NOT_SPECIFIED",
+        "AGENTS_before_sha256": "c8dbb9935b3af6a208ecf212d29c9f5d5df57f6a4403e870421c959a3f53d6a7",
+        "question": "msg_0a7595bd0244eed2016adb70bf47e88191b08859cf6854e599",
+        "PM_direct_read": true,
+        "human_consent": "01a16930-ba0e-79e1-a496-bfde975791fe",
+        "actual_acl_changes": 0,
+        "human_request": "01a16930-6229-7631-b7a8-2f45f95f9ebe"
+      },
+      "keys": [
+        "narrow_file_acl_authority_20261023"
+      ]
+    },
+    {
+      "expected": "DISPATCH_DELIVERED",
+      "value": "INTAKEN_DESIGN_REVIEW_FOLDED_IN_SOURCE_REVIEW",
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "next_slice_design_20261023",
+        "status"
+      ]
+    },
+    {
+      "expected": null,
+      "value": {
+        "PM_whole_read_pair": true,
+        "design_handoff_sha256": "aebb7ebf5fd46faa888504dda39aa68af02ab1959f92c28ae9b95c86199b7236",
+        "review_strategy": "Independent new-source/command review includes design delta",
+        "requested_reasoning": "xhigh",
+        "actual_runtime_authorized": false,
+        "owner": "03",
+        "pure_cycle_max": 2,
+        "requested_model": "gpt-6.1-sol",
+        "task": "BACKEND-OCR-001",
+        "actual_model": "unverified",
+        "next": "03 code/focused pure evidence ->08 source/command ->PM exact runtime ->03 ->08 results",
+        "pure_validation_authorized": true,
+        "purpose": "Authenticated unchanged real ready route isolated5434 committed0004 integration",
+        "design_report_sha256": "b53b88052dc374d09b7e11fd92a8eaeac7109cea69ce7a27478c9c8ce2dce4d9",
+        "pins_match": true,
+        "difficulty": "high",
+        "status": "SOURCE_SYNTHETIC_IMPLEMENTATION_DISPATCHED",
+        "health_dependency": "ACCEPTED_SCOPE_ONLY_CONSUMED"
+      },
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_ready_preparation_20261023"
+      ]
+    }
+  ]
+}

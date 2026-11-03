@@ -1,0 +1,1 @@
+{"step":"host_tcp","reserved":true,"status":"CONFIRMED_TCP_ONLY","process":null,"decision":{"attempted":1,"completed":true,"failed":false,"connected":true,"disposed":true,"authenticated":"NOT_TESTED","pending_completion":"UNKNOWN_IF_INCOMPLETE"}}

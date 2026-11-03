@@ -1,0 +1,67 @@
+{
+  "cutoffAt": "2026-11-02T12:46:42.977Z",
+  "savedBoardUpdatedAt": "2026-11-01T22:32:49.6849843+09:00",
+  "before": [
+    {
+      "path": "docs/progress-tracker-11/tracker-input.json",
+      "bytes": 50945,
+      "sha256": "bf90a235b2ac66485e7dfe4f33ec93d92fa4aa7e598198faa8d9de87e933f39b",
+      "stored": "docs/progress-tracker-11/history/hourly-refresh-20261102-214611/tracker-input.json"
+    },
+    {
+      "path": "docs/progress-tracker-11/tracker-template.html",
+      "bytes": 78053,
+      "sha256": "27bc7e36cfaaa4857bdbfdbe6baacd9cd9bf085b83ed7aea5e799f7a3d23d375",
+      "stored": "docs/progress-tracker-11/history/hourly-refresh-20261102-214611/tracker-template.html"
+    },
+    {
+      "path": "docs/progress-tracker-11/tracker-state.json",
+      "bytes": 51231,
+      "sha256": "bb675504d25c06ffc0fb96c3a9b0cfbbbd03ef8827173b2e45681f1692649c4e",
+      "stored": "docs/progress-tracker-11/history/hourly-refresh-20261102-214611/tracker-state.json"
+    },
+    {
+      "path": "docs/progress-tracker-11/index.html",
+      "bytes": 120583,
+      "sha256": "463d4f7788083dcd23f64683355ab7a92685a0ca82c124910f7799044fd90e7c",
+      "stored": "docs/progress-tracker-11/history/hourly-refresh-20261102-214611/index.html"
+    }
+  ],
+  "sources": [
+    {
+      "path": ".orchestration/EXECUTION_BOARD.json",
+      "bytes": 180742,
+      "sha256": "be02da39da5319a9697c057f68200f9a928d96430ca0c108d5b644140a9055ab",
+      "stored": "docs/progress-tracker-11/history/hourly-refresh-20261102-214611/EXECUTION_BOARD.json"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 43462,
+      "sha256": "5afc4b237e5b57b0736bf7559db8dab0397e97db38099935cf8cfd78f13bd749",
+      "stored": "docs/progress-tracker-11/history/hourly-refresh-20261102-214611/AGENTS.md"
+    }
+  ],
+  "baselinePublication": 26,
+  "scope": "01/03/08/11 cards and SNAPSHOT only;events/06/10/denominators preserved;one refresh without catchup",
+  "pmObservation": {
+    "thread": "01a06f36-8c18-7e01-8783-34f726415b9b",
+    "turn": "01a19754-d637-71d2-bed9-591d1f73d10f",
+    "message": "msg_003840d048b19cc1016ae740c0df808191923bc6d0181e6e34",
+    "text": "종료 상태가 UNKNOWN일 때 참조 보존을 건너뛸 수 있다는 문제를 접수했습니다. 03의 기존 턴에서 보완 범위와 실행 도달점을 확인하고, 컴파일 시작 전에 해당 변경의 최소 독립 검토를 연결하겠습니다.",
+    "status": "interrupted/notLoaded observed;completion not established"
+  },
+  "draft": [
+    {
+      "path": "docs/progress-tracker-11/tracker-input.json",
+      "bytes": 50564,
+      "sha256": "e581273a6e7deb1405902faee503ef20c8f816ad41a368790309f5540d85f1ac"
+    },
+    {
+      "path": "docs/progress-tracker-11/tracker-template.html",
+      "bytes": 78024,
+      "sha256": "5431d9f9e0a017f90eb06833e715f0c23fcc338c8be23a90cf62bf5e726d07e1"
+    }
+  ],
+  "validation": "validateInput/baselineBinding PASS;tests/browser/publication NOT_RUN",
+  "pendingApprovals": 0
+}

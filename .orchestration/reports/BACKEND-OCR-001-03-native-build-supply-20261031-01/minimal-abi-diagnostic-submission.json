@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "task": "BACKEND-OCR-001",
+  "scope": "STATIC_DIAGNOSTIC_CONTEXT_MINIMAL_DERIVATIVE_ONLY",
+  "requested_model": "gpt-6.1-sol/medium",
+  "actual_model": "unverified",
+  "independent08": "MINIMAL_DELTA_REVIEW_PENDING",
+  "attempt2": "NOT_AUTHORIZED_NOT_RUN",
+  "pins": [
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/run-minimal-abi-diagnostic.ps1",
+      "length": 25652,
+      "sha256": "3894375c6ea04525dff57f17410268de8f6d2c3416881e2d54ba5a338dc59db4"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/minimal-abi-diagnostic-plan.json",
+      "length": 13910,
+      "sha256": "043c0dc5ebbb1cdf0101ef7966994db7f90997690fb7e96436892cde5bf38b3d"
+    }
+  ],
+  "new_files": [
+    "run-minimal-abi-diagnostic.ps1",
+    "minimal-abi-diagnostic-plan.json",
+    "minimal-abi-diagnostic-submission.json"
+  ],
+  "original_edits": 0,
+  "change_delta": [
+    "Hold-File captures the same open handle Length once;unchanged<=0/>Max rejection records metadata before throwing unchanged FILE_SIZE_BOUND",
+    "Existing stop.json gains file_size_bound metadata;Console.Error context also available when failure occurs before run creation",
+    "Only exact verified localC path<=4096chars is logged;otherwise explicit null/omission flag,never truncate/fabricate path;length/Max/cause remain exact",
+    "Derivative plan/runner bind candidate attempt2/new output path2 only;no reset/reuse of failed attempt1"
+  ],
+  "context_fields": [
+    "path",
+    "path_recorded_exactly",
+    "path_chars",
+    "path_chars_max",
+    "path_omission",
+    "measured_length",
+    "minimum_exclusive",
+    "maximum_inclusive",
+    "cause",
+    "measurement",
+    "extra_path_queries",
+    "file_content_dumped"
+  ],
+  "diagnostic_bounds": {
+    "only_fixed_metadata_fields": true,
+    "causes": [
+      "zero",
+      "negative_length_unexpected",
+      "oversize"
+    ],
+    "contents_dumped": 0,
+    "path_chars_max": 4096,
+    "new_host_queries": 0,
+    "exception_allowances": 0,
+    "size_caps_changed": 0,
+    "path_control_or_ADS": "OMIT_PATH_NOT_ACCEPT_AS_VERIFIED"
+  },
+  "future_command_candidate": {
+    "authorization": "NOT_AUTHORIZED_REQUIRES08_DELTA_REVIEW_AND_PM_EXACT_ACTIVATION",
+    "cwd": "C:/Dev/qa-visual-automation",
+    "executable": "C:/Users/dldnj/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/powershell/pwsh.exe",
+    "output_path": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/compile-link-14-51-execution-2",
+    "argv": [
+      "-NoProfile",
+      "-NonInteractive",
+      "-File",
+      "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/run-minimal-abi-diagnostic.ps1",
+      "-PlanSha256",
+      "043c0dc5ebbb1cdf0101ef7966994db7f90997690fb7e96436892cde5bf38b3d"
+    ],
+    "exec_yield_time_ms": 1000,
+    "session": "retain actualprocesssession;no automatic cancel/kill/closure;F1/P2 unchanged"
+  },
+  "actual_validation": {
+    "cwd": "C:/Dev/qa-visual-automation",
+    "unchanged_static_blocks": [
+      "Local-ToolRoot P2",
+      "Capture-Phase+Invoke-Owned+Wait-UncertainOwned F1",
+      "Hold-Tree+Confirm-Stability bounds"
+    ],
+    "frozen_evidence_files": 7,
+    "exact_command": "$qaRoot='C:/Dev/qa-visual-automation'; $qaOwn=Join-Path $qaRoot '.orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01'; $qaFile=Join-Path $qaOwn 'run-minimal-abi-diagnostic.ps1'; $qaTokens=$null; $qaErrors=$null; [void][Management.Automation.Language.Parser]::ParseFile($qaFile,[ref]$qaTokens,[ref]$qaErrors); $qaOld=[IO.File]::ReadAllText((Join-Path $qaOwn 'run-minimal-abi.ps1')); $qaNew=[IO.File]::ReadAllText($qaFile); $qaBlocks=@(foreach($qaPair in @(@('function Local-ToolRoot(','function Safe-Path('),@('function Capture-Phase(','$qaExit=1'),@('function Hold-Tree(','function Capture-Phase('))){$qaA=$qaOld.IndexOf($qaPair[0]);$qaB=$qaNew.IndexOf($qaPair[0]);$qaOldBlock=$qaOld.Substring($qaA,$qaOld.IndexOf($qaPair[1],$qaA)-$qaA);$qaNewBlock=$qaNew.Substring($qaB,$qaNew.IndexOf($qaPair[1],$qaB)-$qaB);[ordered]@{block=$qaPair[0];unchanged=($qaOldBlock -ceq $qaNewBlock)}}); $qaPlan=Get-Content -LiteralPath (Join-Path $qaOwn 'minimal-abi-diagnostic-plan.json') -Raw|ConvertFrom-Json; $qaBad=@(foreach($qaPin in $qaPlan.pins){$qaFull=Join-Path $qaRoot $qaPin.path;if((Get-Item -LiteralPath $qaFull).Length -ne $qaPin.length -or (Get-FileHash -LiteralPath $qaFull).Hash.ToLowerInvariant() -cne $qaPin.sha256){$qaPin.path}}); $qaExpected=@{'run-minimal-abi.ps1'='94b18251e8fc33fe4f368e0713a4470f3c592fba5ff169420edcfed264895195';'minimal-abi-plan.json'='0a647bf59376af42848f767b67c7b5930904ca93f6d671cbc3f8afdb52cfca08';'minimal-abi-submission.json'='0f0f98605bb8927122a12ce7774dec7ec9ad9ce937eadb681572114d80961789';'minimal-abi-preparation.md'='103f0173c9d06f8904ede5efe149dbc7743db80914113af6e63b4efb04c72100';'minimal-abi-execution-1-result.json'='8103138c2edb27e1c981e758fdbc5bbaadbd7d4749d60155077026be836f2bc8';'compile-link-14-51-execution-1/intent.json'='6e39c15da4607698314671cbe13261fe8b20286e6adeb76b9c9f9161cb22687d';'compile-link-14-51-execution-1/stop.json'='08cf75ce873fcbf566d254dcb00d2caa00bc87e6fde14698ee56b43207757abd'}; $qaFrozenBad=@(foreach($qaName in $qaExpected.Keys){if((Get-FileHash -LiteralPath (Join-Path $qaOwn $qaName)).Hash.ToLowerInvariant() -cne $qaExpected[$qaName]){$qaName}}); [ordered]@{purpose='DIAGNOSTIC_DERIVATIVE_PARSE_AND_STATIC_PINS_ONLY';invocation=1;parse_errors=$qaErrors.Count;errors=@($qaErrors|ForEach-Object{$_.Message});checked_pins=$qaPlan.pins.Count;pin_mismatches=$qaBad;frozen_originals_checked=7;frozen_mismatches=$qaFrozenBad;protected_blocks=$qaBlocks;runner_or_function_execution=$false}|ConvertTo-Json -Depth 5 -Compress; if($qaErrors.Count -or $qaBad.Count -or $qaFrozenBad.Count -or @($qaBlocks|Where-Object{-not $_.unchanged}).Count){exit 1}",
+    "runner_or_functions_invoked": false,
+    "frozen_mismatches": 0,
+    "tool_chunk": "a831fb",
+    "pin_mismatches": 0,
+    "invocations": 1,
+    "parse_errors": 0,
+    "input_pins": 19,
+    "caller_exit": 0
+  },
+  "not_run": [
+    "derivative or context branch behavior",
+    "preflight or hostfile query",
+    "staging or cl/link",
+    "staticPE/native/image execution",
+    "attempt2"
+  ],
+  "remaining": [
+    "Actual attempt1 offendingpath/length/activeMax/cause remains unknown;repository source proves missing error context only",
+    "No evidence supports cap widening or input exemptions;current caps retained",
+    "08 minimal derivative source/plan review;PM decides whether any exactnewexecution is justified;attempt1 remains consumed and preserved",
+    "No product/TU/checker/sharedboard/security/install/delete/commit/push changes"
+  ],
+  "created_utc": "2026-10-31T16:03:27.9724360+00:00"
+}

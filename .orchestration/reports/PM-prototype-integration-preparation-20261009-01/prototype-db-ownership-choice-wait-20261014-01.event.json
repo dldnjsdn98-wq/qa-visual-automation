@@ -1,0 +1,57 @@
+{
+  "operations": [
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "user_action_wait",
+        "status"
+      ],
+      "value": "PAUSED_PENDING_DB_OWNERSHIP_FACT"
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "user_action_wait",
+        "logical_pause"
+      ],
+      "value": true
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "user_action_wait",
+        "next"
+      ],
+      "value": "Await one coordinator-relayed user ownership fact for existing127.0.0.1:5433 development DB; no commands/retries/role activation until reply."
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "user_action_wait",
+        "db_ownership_choice"
+      ],
+      "value": {
+        "user_answer": "PENDING",
+        "execution_authorized": false,
+        "handoff": ".orchestration/handoffs/PM-prototype-db-ownership-choice-20261014-01.md",
+        "receipt": "$EVENT_RECEIPT_PIN",
+        "delivery": "NOT_SENT"
+      }
+    }
+  ],
+  "name": "prototype-db-ownership-choice-wait-20261014-01",
+  "checks": [
+    {
+      "sha256": "d55c44d8697ec6f9f5a88135258539f44905dfb9af7faa2fe4f2d7a6120e3ea9",
+      "path": ".orchestration/handoffs/PM-prototype-db-ownership-choice-20261014-01.md",
+      "bytes": 3342
+    }
+  ],
+  "receipt": {
+    "status": "PAUSED_PENDING_DB_OWNERSHIP_FACT",
+    "new_runtime_runs": 0,
+    "requested_reasoning": "medium",
+    "actual_model": "unverified",
+    "requested_model": "gpt-6-astra"
+  }
+}

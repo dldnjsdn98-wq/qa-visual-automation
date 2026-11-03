@@ -1,0 +1,105 @@
+{
+  "purpose": "Installed base pytest metadata consistency; NOT wheel supply or interpreter qualification",
+  "base_pytest": [
+    {
+      "distribution": "pytest",
+      "version": "9.1.1",
+      "metadata_path": "C:\\Dev\\qa-visual-automation\\.venv\\Lib\\site-packages\\pytest-9.1.1.dist-info\\METADATA",
+      "metadata_sha256": "c5d032518012789cabc870d46589aca3aeda36cf9fa4399ee88bda3d10438451",
+      "record_path": "C:\\Dev\\qa-visual-automation\\.venv\\Lib\\site-packages\\pytest-9.1.1.dist-info\\RECORD",
+      "record_sha256": "1b54bbd81137c8aa3269556eaba6489837e693dd9e190dad74d9b623cd78dba5",
+      "hashed_entries_previously_checked": 91,
+      "prior_mismatches": 0,
+      "requires_dist": [
+        "Requires-Dist: colorama>=0.4; sys_platform == \"win32\"",
+        "Requires-Dist: exceptiongroup>=1; python_version < \"3.11\"",
+        "Requires-Dist: iniconfig>=1.0.1",
+        "Requires-Dist: packaging>=22",
+        "Requires-Dist: pluggy<2,>=1.5",
+        "Requires-Dist: pygments>=2.7.2",
+        "Requires-Dist: tomli>=1; python_version < \"3.11\"",
+        "Requires-Dist: argcomplete; extra == \"dev\"",
+        "Requires-Dist: attrs>=19.2; extra == \"dev\"",
+        "Requires-Dist: hypothesis>=3.56; extra == \"dev\"",
+        "Requires-Dist: mock; extra == \"dev\"",
+        "Requires-Dist: requests; extra == \"dev\"",
+        "Requires-Dist: setuptools; extra == \"dev\"",
+        "Requires-Dist: xmlschema; extra == \"dev\""
+      ]
+    },
+    {
+      "distribution": "colorama",
+      "version": "0.4.6",
+      "metadata_path": "C:\\Dev\\qa-visual-automation\\.venv\\Lib\\site-packages\\colorama-0.4.6.dist-info\\METADATA",
+      "metadata_sha256": "7baed29eb50c3b29bdb33ff84e3177bf1bc05784f7685ecdcaa4471c7dd810cc",
+      "record_path": "C:\\Dev\\qa-visual-automation\\.venv\\Lib\\site-packages\\colorama-0.4.6.dist-info\\RECORD",
+      "record_sha256": "24ecf55e9e177d90edaf7e688cc0d1944d32d35027e53f2c51d076cb9f4e103d",
+      "hashed_entries_previously_checked": 17,
+      "prior_mismatches": 0,
+      "requires_dist": []
+    },
+    {
+      "distribution": "iniconfig",
+      "version": "2.3.0",
+      "metadata_path": "C:\\Dev\\qa-visual-automation\\.venv\\Lib\\site-packages\\iniconfig-2.3.0.dist-info\\METADATA",
+      "metadata_sha256": "40d773f84e4e112f495bbf4f1be9cbd2d456c0aeb6ef5311f75d1bf322f2165b",
+      "record_path": "C:\\Dev\\qa-visual-automation\\.venv\\Lib\\site-packages\\iniconfig-2.3.0.dist-info\\RECORD",
+      "record_sha256": "35ac7262caa2981ee781f2072c5052a0f729d4a59929e1dcf444b1e4fa3a6036",
+      "hashed_entries_previously_checked": 10,
+      "prior_mismatches": 0,
+      "requires_dist": []
+    },
+    {
+      "distribution": "packaging",
+      "version": "26.3",
+      "metadata_path": "C:\\Dev\\qa-visual-automation\\.venv\\Lib\\site-packages\\packaging-26.3.dist-info\\METADATA",
+      "metadata_sha256": "70fdb89fc4d4a9a043bf7372b8972bcc883fddff34ab55e9cf80d73875384763",
+      "record_path": "C:\\Dev\\qa-visual-automation\\.venv\\Lib\\site-packages\\packaging-26.3.dist-info\\RECORD",
+      "record_sha256": "a2cd431afc6ca596c9bf35faf2b902709cad9c48a55d264a71c71e70c6cb2e7a",
+      "hashed_entries_previously_checked": 29,
+      "prior_mismatches": 0,
+      "requires_dist": []
+    },
+    {
+      "distribution": "pluggy",
+      "version": "1.6.0",
+      "metadata_path": "C:\\Dev\\qa-visual-automation\\.venv\\Lib\\site-packages\\pluggy-1.6.0.dist-info\\METADATA",
+      "metadata_sha256": "7438c35ee25a095eb7416f84b461c2d74425c5e734ad54c3912453c65244e01c",
+      "record_path": "C:\\Dev\\qa-visual-automation\\.venv\\Lib\\site-packages\\pluggy-1.6.0.dist-info\\RECORD",
+      "record_sha256": "6bb7a9d0ece8e716b9b2d61c5656639449d6408e413e5ba2526119bfc4f629f6",
+      "hashed_entries_previously_checked": 14,
+      "prior_mismatches": 0,
+      "requires_dist": [
+        "Requires-Dist: pre-commit; extra == \"dev\"",
+        "Requires-Dist: tox; extra == \"dev\"",
+        "Requires-Dist: pytest; extra == \"testing\"",
+        "Requires-Dist: pytest-benchmark; extra == \"testing\"",
+        "Requires-Dist: coverage; extra == \"testing\""
+      ]
+    },
+    {
+      "distribution": "pygments",
+      "version": "2.21.0",
+      "metadata_path": "C:\\Dev\\qa-visual-automation\\.venv\\Lib\\site-packages\\pygments-2.21.0.dist-info\\METADATA",
+      "metadata_sha256": "1dde075570136774c706bf0009183a793fe0ee262e4a5590cc6eff8453eedd43",
+      "record_path": "C:\\Dev\\qa-visual-automation\\.venv\\Lib\\site-packages\\pygments-2.21.0.dist-info\\RECORD",
+      "record_sha256": "f073523d58c7e021724d99b3db465a21fb6b0fa55865dbd7fb0c7d2e138c9c0a",
+      "hashed_entries_previously_checked": 350,
+      "prior_mismatches": 0,
+      "requires_dist": [
+        "Requires-Dist: colorama>=0.4.6; extra == 'windows-terminal'"
+      ]
+    }
+  ],
+  "pip": {
+    "version": "26.2.1",
+    "metadata_path": "C:\\Dev\\qa-visual-automation\\.venv\\Lib\\site-packages\\pip-26.2.1.dist-info\\METADATA",
+    "metadata_sha256": "3a561005822841f2c45f442f6c7a7505172c8c376c9fe274d876c8ac912968cb",
+    "record_path": "C:\\Dev\\qa-visual-automation\\.venv\\Lib\\site-packages\\pip-26.2.1.dist-info\\RECORD",
+    "record_sha256": "84e21b8d0b11afd68ba18ae63d8f92290f4e8fe5b1770a99d63d27d736dda568",
+    "record_members_verified_now": false
+  },
+  "readonly_agent": "01a18fbc-15db-7871-b3ce-72a5e7b9b358",
+  "no_import_or_execution": true,
+  "qualification": "NOT_A_RELEASE_RUNTIME_CLOSURE"
+}

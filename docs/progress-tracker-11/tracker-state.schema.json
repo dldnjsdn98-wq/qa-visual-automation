@@ -1,0 +1,522 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:qa-visual:progress11:tracker-state:v1",
+  "title": "Role11 machine-readable publication and observed approval state",
+  "description": "Operational data only, not a permission grant. ID/revision monotonic history and known-source pending gates are additionally checked by tracker-model.cjs. Optional sessions supports scoped item progress; historical published v1 inputs without sessions remain valid. Semantic model enforces unique roles, known nonzero denominator, cutoff and verified user-action linkage.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "contentRevision",
+    "projectSnapshotAt",
+    "approvalEvidenceCutoffAt",
+    "policy",
+    "events",
+    "refresh",
+    "publication"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "contentRevision": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "projectSnapshotAt": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}\\.\\d{3}Z$"
+    },
+    "approvalEvidenceCutoffAt": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}\\.\\d{3}Z$"
+    },
+    "policy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "dueAfterMinutes",
+        "heartbeatMinutes",
+        "mechanism",
+        "schedulerOwner",
+        "appRunningDetection",
+        "instantApprovalSubscription",
+        "noCatchupSupport",
+        "evidence"
+      ],
+      "properties": {
+        "dueAfterMinutes": {
+          "enum": [
+            60,
+            120
+          ]
+        },
+        "heartbeatMinutes": {
+          "const": 5
+        },
+        "mechanism": {
+          "const": "coordinator_observed_heartbeat"
+        },
+        "schedulerOwner": {
+          "const": "coordinator"
+        },
+        "appRunningDetection": {
+          "const": "UNVERIFIED"
+        },
+        "instantApprovalSubscription": {
+          "const": "UNVERIFIED"
+        },
+        "noCatchupSupport": {
+          "const": "UNVERIFIED"
+        },
+        "evidence": {
+          "type": "string"
+        }
+      }
+    },
+    "events": {
+      "type": "array",
+      "maxItems": 500,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "revision",
+          "kind",
+          "status",
+          "observedAt",
+          "action",
+          "target",
+          "command",
+          "reason",
+          "risk",
+          "sourceThread",
+          "responsePath",
+          "sourceVerified",
+          "evidence"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{2,119}$"
+          },
+          "revision": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "kind": {
+            "enum": [
+              "user_approval",
+              "internal_review"
+            ]
+          },
+          "status": {
+            "enum": [
+              "awaiting",
+              "resolved",
+              "superseded",
+              "unknown"
+            ]
+          },
+          "observedAt": {
+            "type": "string",
+            "format": "date-time",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}\\.\\d{3}Z$"
+          },
+          "action": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 2000
+          },
+          "target": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 2000
+          },
+          "command": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 2000
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 2000
+          },
+          "risk": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 2000
+          },
+          "sourceThread": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 2000
+          },
+          "responsePath": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 2000
+          },
+          "sourceVerified": {
+            "type": "boolean"
+          },
+          "evidence": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 2000
+          }
+        }
+      }
+    },
+    "refresh": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "pending",
+        "completed"
+      ],
+      "properties": {
+        "pending": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "request",
+                "coalescedIds"
+              ],
+              "properties": {
+                "request": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "id",
+                    "observedAt",
+                    "reason",
+                    "appRunningObserved",
+                    "approvalKey"
+                  ],
+                  "properties": {
+                    "id": {
+                      "type": "string",
+                      "pattern": "^[a-zA-Z0-9_.-]{3,120}$"
+                    },
+                    "observedAt": {
+                      "type": "string",
+                      "format": "date-time",
+                      "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}\\.\\d{3}Z$"
+                    },
+                    "reason": {
+                      "enum": [
+                        "interval_observation",
+                        "approval_event"
+                      ]
+                    },
+                    "appRunningObserved": {
+                      "type": [
+                        "boolean",
+                        "null"
+                      ]
+                    },
+                    "approvalKey": {
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    }
+                  }
+                },
+                "coalescedIds": {
+                  "type": "array",
+                  "maxItems": 500,
+                  "uniqueItems": true,
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "completed": {
+          "type": "array",
+          "maxItems": 500,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "requestIds",
+              "completedAt",
+              "publicationRevision"
+            ],
+            "properties": {
+              "requestIds": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "completedAt": {
+                "type": "string",
+                "format": "date-time",
+                "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}\\.\\d{3}Z$"
+              },
+              "publicationRevision": {
+                "type": "integer",
+                "minimum": 1
+              }
+            }
+          }
+        }
+      }
+    },
+    "publication": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "revision",
+        "lastSuccessfulContentUpdateAt",
+        "artifactSha256",
+        "sourceDigest"
+      ],
+      "properties": {
+        "revision": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "lastSuccessfulContentUpdateAt": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "string",
+              "format": "date-time",
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}\\.\\d{3}Z$"
+            }
+          ]
+        },
+        "artifactSha256": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "string",
+              "pattern": "^[a-f0-9]{64}$"
+            }
+          ]
+        },
+        "sourceDigest": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "string",
+              "pattern": "^[a-f0-9]{64}$"
+            }
+          ]
+        }
+      }
+    },
+    "sessions": {
+      "type": "array",
+      "minItems": 11,
+      "maxItems": 11,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "name",
+          "scope",
+          "denominatorKnown",
+          "items",
+          "workflow",
+          "activity",
+          "currentTask",
+          "blocker",
+          "nextStep",
+          "nextOwner",
+          "verifiedAt",
+          "dimensions",
+          "sources",
+          "approvalEventKey"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^(0[1-9]|10|11)$"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 2000
+          },
+          "scope": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 2000
+          },
+          "denominatorKnown": {
+            "type": "boolean"
+          },
+          "items": {
+            "type": "array",
+            "maxItems": 40,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "label",
+                "done",
+                "evidence"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9-]{1,80}$"
+                },
+                "label": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 2000
+                },
+                "done": {
+                  "type": "boolean"
+                },
+                "evidence": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 2000
+                }
+              }
+            }
+          },
+          "workflow": {
+            "enum": [
+              "active",
+              "internal_review",
+              "environment_blocked",
+              "user_action",
+              "unconfirmed_wait",
+              "dependency_wait",
+              "complete",
+              "idle",
+              "unknown"
+            ]
+          },
+          "activity": {
+            "enum": [
+              "delivered",
+              "active",
+              "submitted",
+              "completed",
+              "idle",
+              "unknown"
+            ]
+          },
+          "currentTask": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 2000
+          },
+          "blocker": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 2000
+          },
+          "nextStep": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 2000
+          },
+          "nextOwner": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 2000
+          },
+          "verifiedAt": {
+            "type": "string",
+            "format": "date-time",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}\\.\\d{3}Z$"
+          },
+          "dimensions": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "code",
+              "execution",
+              "acceptance"
+            ],
+            "properties": {
+              "code": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 2000
+              },
+              "execution": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 2000
+              },
+              "acceptance": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 2000
+              }
+            }
+          },
+          "sources": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 12,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "path",
+                "label",
+                "kind"
+              ],
+              "properties": {
+                "path": {
+                  "type": "string",
+                  "maxLength": 1000,
+                  "pattern": "^(docs|[.]orchestration)/"
+                },
+                "label": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 2000
+                },
+                "kind": {
+                  "enum": [
+                    "saved_file",
+                    "pm_assignment",
+                    "owner_snapshot"
+                  ]
+                }
+              }
+            }
+          },
+          "approvalEventKey": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

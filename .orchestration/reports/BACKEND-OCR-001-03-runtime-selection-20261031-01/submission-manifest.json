@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "task": "BACKEND-OCR-001",
+  "submission": "03-runtime-selection-20261031-01",
+  "status": "READY_FOR_PM_SINGLE08_DELTA_REVIEW",
+  "sources": [
+    {
+      "path": "desktop/bootstrap/build_bootstrap.py",
+      "length": 63277,
+      "sha256": "2ec95bf63761b907a89fac029abff512b1213322893a94a9182f2eb75d6290f6"
+    },
+    {
+      "path": "tests/backend/test_desktop_builder_binding.py",
+      "length": 38557,
+      "sha256": "459c5af2c1acb1fd8e02308f0a7fb31735c953e8ed6f9c580cfae2e9ae1a0ad9"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-runtime-selection-20261031-01/build_bootstrap-before.py",
+      "length": 59796,
+      "sha256": "8d23576c8317204a674c542945a4c2480ba97ed73ea1af087894caaf11cb942d"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-runtime-selection-20261031-01/candidate-verification-lock.json",
+      "length": 381960,
+      "sha256": "b43edd2ef130b89ed8c32925043b86b417ce583ba77b6bdab7766c6979b5f905"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-runtime-selection-20261031-01/execution-1/intent.json",
+      "length": 1787,
+      "sha256": "fc7290bdb1c4707f878c718f8ffacdbb923b7e0233b52bc79801bd60be0194de"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-runtime-selection-20261031-01/execution-1/post-check.json",
+      "length": 311,
+      "sha256": "68ebf8bb19cc15f160a362617f80a987c978f8802b342a394d77f297e4676b3c"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-runtime-selection-20261031-01/execution-1/process.json",
+      "length": 108,
+      "sha256": "2cecc041226dd1331511034bbb3b51dc9ad72ef2e809c53bb3c006845d95a100"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-runtime-selection-20261031-01/execution-1/stderr.bin",
+      "length": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-runtime-selection-20261031-01/execution-1/stdout.bin",
+      "length": 118,
+      "sha256": "3338b1de48301f267c4b4148668d294cbfc8c653ede11e06c920b8c61476960f"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-runtime-selection-20261031-01/execution-1/terminal.json",
+      "length": 749,
+      "sha256": "e646df496ee3229a6b164a20c245ee11f678f431293726130e6dd7256c00e947"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-runtime-selection-20261031-01/handoff.md",
+      "length": 4639,
+      "sha256": "57b9e39a230dcd0ae97f9eeec5ad9c621abe69c534f753f2f3e4e3bd09d1ded2"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-runtime-selection-20261031-01/materialize-input.py",
+      "length": 1780,
+      "sha256": "70273850ea8da0266567c107c25b88e8c3b1441267b5645a724e26f83bac1ff7"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-runtime-selection-20261031-01/materialize-plan.json",
+      "length": 1007,
+      "sha256": "0eef74ecba7c977695f351b375a45aad2f409e98b76a9d338f319ec6d6213339"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-runtime-selection-20261031-01/materialize-result.json",
+      "length": 517,
+      "sha256": "40fca477daaa25724564607e3c510c620b238d1922f36c3a86fa0dd4e1bc0a2f"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-runtime-selection-20261031-01/post-test-expectation-correction.json",
+      "length": 821,
+      "sha256": "c423eba80f19f0bca0cfdfe59a344510935295f58355a72fbe6685670f5b264e"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-runtime-selection-20261031-01/result.json",
+      "length": 6788,
+      "sha256": "ba92c17265df5b2a705720be8130e70f9dd38ea0bdee09b9615884761fdcecec"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-runtime-selection-20261031-01/run-pure-runtime-selection-tests.ps1",
+      "length": 7285,
+      "sha256": "b4a37844720d0511ef6025246bf556d32ee48fa87ece1e6faac15545cf5a9aad"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-runtime-selection-20261031-01/source-binding.json",
+      "length": 2598,
+      "sha256": "b37148bb9201fef707d2f35f98c0636b4945f3a7c0e8aaaf88d16c68f479a1f8"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-runtime-selection-20261031-01/subagent-review.json",
+      "length": 592,
+      "sha256": "a60daf1c5ac7310550364b16ba8cc45aa27a9de11eecae41d7cbf0d47eb594ee"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-runtime-selection-20261031-01/test_desktop_builder_binding-before.py",
+      "length": 31146,
+      "sha256": "e238e4350a599d739aea6ff2296a3f50501ff6e533cf8483b586d87a0718f7bc"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-runtime-selection-20261031-01/test_desktop_builder_binding-tested.py",
+      "length": 38540,
+      "sha256": "63d80de64b089af5b2a43750b3fec5e77a2948fd6b8c2b3de058cd6371ee8738"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-runtime-selection-20261031-01/test-plan.json",
+      "length": 11584,
+      "sha256": "eeba170970d41f61e81210834ae15b30fe3aef78563ff2676958b3f90e0e7a06"
+    }
+  ],
+  "runtime": 33,
+  "native": 31,
+  "passed": 26,
+  "deselected": 115,
+  "tested_test_source": "test_desktop_builder_binding-tested.py",
+  "final_test_only_delta": "One deselected expected-reason correction after PASS; no rerun; selected26 unchanged",
+  "execution": "NATIVE_NOT_RUN_OPERATIONAL_HOLD",
+  "historical_authority": "UNCHANGED",
+  "requested_model": "gpt-6.1-sol/high",
+  "actual_model": "unverified",
+  "owner_thread": "01a06f50-21ad-7d41-9c55-676bf7d3d4fd"
+}

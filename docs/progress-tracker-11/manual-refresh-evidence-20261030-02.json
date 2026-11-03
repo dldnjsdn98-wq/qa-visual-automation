@@ -1,0 +1,172 @@
+{
+  "owner": "11",
+  "mode": "USER_REQUESTED_MANUAL_REFRESH",
+  "requestedModel": "gpt-6.1-sol/medium",
+  "actualModel": "unverified",
+  "cutoff": "2026-10-30T04:46:24.641Z",
+  "atomic": false,
+  "sources": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 29346,
+      "sha256": "4ef46366c50c315319ec19c73a54951bc04db326f416f8531631ceedeb6f1e80",
+      "readStartedAt": "2026-10-30T04:46:24.635Z",
+      "readFinishedAt": "2026-10-30T04:46:24.635Z",
+      "savedCopy": "history/manual-refresh-20261030-02/evidence/01-AGENTS.md"
+    },
+    {
+      "path": ".orchestration/reports/PM-q0-management-preparation-20261005-01/record.json",
+      "bytes": 561039,
+      "sha256": "5a0c018b6c66905f05a4817b0aaf3ec17e5e2e102ad94e0e43ebd027eaef5496",
+      "readStartedAt": "2026-10-30T04:46:24.636Z",
+      "readFinishedAt": "2026-10-30T04:46:24.636Z",
+      "savedCopy": "history/manual-refresh-20261030-02/evidence/02-record.json"
+    },
+    {
+      "path": ".orchestration/reports/PM-upload-preview-adoption-20261030-01.json",
+      "bytes": 1204,
+      "sha256": "bd3ddd11ca4d250f036d4cae130a4071655ab4cac81a86e519c00074eb7d0989",
+      "readStartedAt": "2026-10-30T04:46:24.637Z",
+      "readFinishedAt": "2026-10-30T04:46:24.638Z",
+      "savedCopy": "history/manual-refresh-20261030-02/evidence/03-PM-upload-preview-adoption-20261030-01.json"
+    },
+    {
+      "path": ".orchestration/reports/REVIEW-OCR-001-08-upload-preview-20261030-01.md",
+      "bytes": 6509,
+      "sha256": "f6e0db7c25dc3971399c2f9668fce612c6b46a5609fb22901a87037af5a0d42c",
+      "readStartedAt": "2026-10-30T04:46:24.638Z",
+      "readFinishedAt": "2026-10-30T04:46:24.639Z",
+      "savedCopy": "history/manual-refresh-20261030-02/evidence/04-REVIEW-OCR-001-08-upload-preview-20261030-01.md"
+    },
+    {
+      "path": ".orchestration/handoffs/REVIEW-OCR-001-08-upload-preview-20261030-01.md",
+      "bytes": 2316,
+      "sha256": "26ab39d4b303907d1d93eb82af2bced5948ae3170f92049bfa7895e797f51185",
+      "readStartedAt": "2026-10-30T04:46:24.639Z",
+      "readFinishedAt": "2026-10-30T04:46:24.639Z",
+      "savedCopy": "history/manual-refresh-20261030-02/evidence/05-REVIEW-OCR-001-08-upload-preview-20261030-01.md"
+    },
+    {
+      "path": ".orchestration/reports/REVIEW-OCR-001-08-precreate-native-entry-mapping-r1-20261030-01.md",
+      "bytes": 6467,
+      "sha256": "7e3a12034fd38ba5e8983c98641501137d4b0b27f635cf68077d6954c8f0ac94",
+      "readStartedAt": "2026-10-30T04:46:24.640Z",
+      "readFinishedAt": "2026-10-30T04:46:24.640Z",
+      "savedCopy": "history/manual-refresh-20261030-02/evidence/06-REVIEW-OCR-001-08-precreate-native-entry-mapping-r1-20261030-01.md"
+    },
+    {
+      "path": ".orchestration/handoffs/REVIEW-OCR-001-08-precreate-native-entry-mapping-r1-20261030-01.md",
+      "bytes": 2626,
+      "sha256": "e7fd0e3a98dca379b7a31bbb57bb97ff2281c389807f1849daffcaa2cedec827",
+      "readStartedAt": "2026-10-30T04:46:24.641Z",
+      "readFinishedAt": "2026-10-30T04:46:24.641Z",
+      "savedCopy": "history/manual-refresh-20261030-02/evidence/07-REVIEW-OCR-001-08-precreate-native-entry-mapping-r1-20261030-01.md"
+    },
+    {
+      "path": ".orchestration/handoffs/REVIEW-PROGRESS-11-maintenance-draft-20261030-01.md",
+      "bytes": 3027,
+      "sha256": "6db33074936ca0581b2611bc2db3fe61e63f948e3a35693942d68e02a9da49c1",
+      "readStartedAt": "2026-10-30T04:46:24.641Z",
+      "readFinishedAt": "2026-10-30T04:46:24.641Z",
+      "savedCopy": "history/manual-refresh-20261030-02/evidence/08-REVIEW-PROGRESS-11-maintenance-draft-20261030-01.md"
+    }
+  ],
+  "previous": [
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/history/manual-refresh-20261030-02/tracker-input.json",
+      "bytes": 5896,
+      "sha256": "dfc5f682f2601d7bbe7232583ea9823295d270ef4d35726f0badb37679b760b1"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/history/manual-refresh-20261030-02/tracker-template.html",
+      "bytes": 59638,
+      "sha256": "3b7d9f1967af7827b9ecbde2c5837395cdd1789692fe36aa79d8839f479d09a1"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/history/manual-refresh-20261030-02/index.html",
+      "bytes": 57914,
+      "sha256": "1284adf3c0790d0bd5758d42c734cb5e2afb81e175fd18238e0018e07eb7ec48"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/history/manual-refresh-20261030-02/tracker-state.json",
+      "bytes": 2664,
+      "sha256": "f2ef9ad8e5a9d0006b6a47b6eef08b806b6c41687c24be820886310e74cdfa9e"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/history/manual-refresh-20261030-02/submission-pins-maintenance-draft-20261030-01.json",
+      "bytes": 2353,
+      "sha256": "73c136ede438b235c7328fef210c685f2e5d2d21542a4d1e1f522244f837b7f6"
+    }
+  ],
+  "previewAdoption": {
+    "PM_pair_whole_read_hash_match": true,
+    "current_source_test_pins_match": true,
+    "verdict": "ACCEPTED_SOURCE_AND_TYPECHECK_ONLY",
+    "report_sha256": "f6e0db7c25dc3971399c2f9668fce612c6b46a5609fb22901a87037af5a0d42c",
+    "handoff_sha256": "26ab39d4b303907d1d93eb82af2bced5948ae3170f92049bfa7895e797f51185",
+    "new_findings": 0,
+    "typecheck": "PASS_INDEPENDENTLY_ACCEPTED",
+    "behavior": "NOT_RUN_VALIDATION_INCOMPLETE",
+    "prepared_cases": 5,
+    "limitations": [
+      "Late old-image error not behavior-tested",
+      "Native file-picker same-file reselection/reset not browser-verified"
+    ],
+    "vitest_build_retry_authorized": false,
+    "typecheck_cycle": "2/2_CONSUMED",
+    "historical_failure_preserved": true,
+    "product_complete": false,
+    "phase3": "BLOCKED",
+    "actual02_authorized": false,
+    "next": "Preserve accepted source/type evidence; await valid behavior execution path without bypass;05 continues existing source work"
+  },
+  "ocrMappingAdoption": {
+    "PM_pair_whole_read_hash_match": true,
+    "verdict": "ACCEPTED_MAPPING_DELTA_FOR_SOURCE_FAKE_PREPARATION_ONLY",
+    "report_sha256": "7e3a12034fd38ba5e8983c98641501137d4b0b27f635cf68077d6954c8f0ac94",
+    "handoff_sha256": "e7fd0e3a98dca379b7a31bbb57bb97ff2281c389807f1849daffcaa2cedec827",
+    "findings": "001/002 CLOSED_MAPPING_SCOPE",
+    "owner": "05",
+    "scope": [
+      "worker/ocr/preparation_native_entry.py",
+      "tests/ocr/test_preparation_native_entry.py"
+    ],
+    "source_preparation_authorized": true,
+    "fake_execution_authorized": false,
+    "native_execution_authorized": false,
+    "dispatch_delivered": true,
+    "difficulty": "high",
+    "requested_model": "gpt-6.1-sol",
+    "requested_reasoning": "high",
+    "actual_model": "unverified",
+    "completion_confirmed": false,
+    "next": "05 implementation and fixed fake preparation -> exact test safety gate -> focused fake -> independent08; actual read separate",
+    "observed_start": {
+      "turn": "01a18b0c-d0ec-75e0-8bfe-47ba68bce14f",
+      "status": "inProgress",
+      "completion_confirmed": false
+    }
+  },
+  "previousDraftAdoption": {
+    "PM_pair_whole_read_hash_match": true,
+    "verdict": "ACCEPTED_MAINTENANCE_DRAFT_AND_PINNED_EVIDENCE_ONLY",
+    "report_sha256": "7ffd5077442821a94a7d6a5b3cb14d97db1c1da3c45c3495662683bf9f4272ed",
+    "handoff_sha256": "6db33074936ca0581b2611bc2db3fe61e63f948e3a35693942d68e02a9da49c1",
+    "publish_authorized": false,
+    "publish_count": 0,
+    "appRunningObserved": "UNKNOWN",
+    "scheduled_hold": true
+  },
+  "featurePolicy": "Feature implementation plus focused validation then risk-based independent review; concise delta evidence; preserve risk gates and denied-command boundaries",
+  "sourceVerifiedMeaning": "Read saved PM/reviewer exact bytes; not role11 direct human-message reread or native/runtime observation",
+  "appRunningObserved": "UNKNOWN",
+  "scheduledHold": true,
+  "tests": "NOT_RUN",
+  "publication": "AWAITING_NEW_DELTA_REVIEW_AND_PM_EXACT_ACTIVATION",
+  "staticBaseline": {
+    "artifactSha256": "1284adf3c0790d0bd5758d42c734cb5e2afb81e175fd18238e0018e07eb7ec48",
+    "stateSha256": "f2ef9ad8e5a9d0006b6a47b6eef08b806b6c41687c24be820886310e74cdfa9e",
+    "canonicalInlineMatch": true
+  },
+  "accessDenial": "Broad rg file-listing hit existing reports temp access denied; stopped broad scope; no retry/bypass. No related ACL change."
+}

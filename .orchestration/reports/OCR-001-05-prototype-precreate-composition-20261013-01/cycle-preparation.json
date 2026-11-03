@@ -1,0 +1,14 @@
+{
+  "old_scope_executions": 0,
+  "new_wrapper_prepared": true,
+  "new_test_status": "NOT_RUN",
+  "attempts_used": 0,
+  "maximum": 2,
+  "new_purpose": "NEW_SYNTHETIC_PRECREATE_COMPOSITION",
+  "previous_adapter_process_completion": "EXIT_OBSERVED",
+  "previous_adapter_exit_code": 0,
+  "owner_shell_reads": "SUCCEEDED_INDEPENDENT_COMMANDS",
+  "pm_environment_incident": "ATTRIBUTED_PM_STARTUP_EXIT_-1073741502_DURATION0_CAUSE_UNKNOWN",
+  "deletion": 0,
+  "native": 0
+}

@@ -1,0 +1,13 @@
+{
+  "scope": "NEW_OBSERVATION_SOURCE_FAKE_SUBMISSION_DELIVERY_ONLY",
+  "destination_thread_id": "01a06f36-8c18-7e01-8783-34f726415b9b",
+  "tool_isError": false,
+  "state": "DELIVERED_ONLY",
+  "report_sha256": "9696982ce148dccd872472fefa9d7b90b822ee62611e10e62d74823fe2f59fc2",
+  "handoff_sha256": "089d740acc27270d6af088c25571b5a9b34c38836950a96b15efbabc29372326",
+  "independent_review": "PENDING",
+  "review_start": "NOT_CONFIRMED",
+  "actual02_authorized": false,
+  "additional_test_invocations": 0,
+  "note": "Successful message delivery does not establish review start, acceptance or actual readiness activation."
+}

@@ -1,0 +1,28 @@
+{
+  "scope": "R2_ONLY_ORIGINAL_VALIDATION_TOOLS",
+  "python": {
+    "chunk_id": "b9cff9",
+    "wall_time_seconds": 0.823915,
+    "exit_code": 0,
+    "original_token_count": 199,
+    "output": "{\"scope\":\"R2_NEW_TRANSPORT_WIRE_FAKE_ONLY\",\"component\":\"Python\",\"status\":\"PASS\",\"harness_invocations\":1,\"python_starts\":1,\"additional_PS_children\":0,\"wire_cases\":0,\"transport_cases\":0,\"complete_public_outcomes_compared\":0,\"predecessor_rejected\":false,\"monitor\":{\"attempted\":1,\"started\":true,\"native_exit\":0,\"parent_exit_confirmed\":true,\"streams_drained\":true,\"failed\":false,\"timed_out\":false,\"output_limit\":false,\"cleanup_failed\":false,\"cancel_requests\":0,\"stdout_chars_capped\":100,\"stderr_chars_capped\":0,\"elapsed_ms\":430,\"descendant_termination\":\"UNKNOWN\"},\"stdout\":\"........                                                                 [100%]\\r\\n8 passed in 0.06s\\r\\n\",\"stderr\":\"\",\"error\":null,\"start_utc\":\"2026-10-25T14:31:26.6085518+00:00\",\"end_utc\":\"2026-10-25T14:31:27.3141684+00:00\"}\r\n"
+  },
+  "powershell": {
+    "chunk_id": "bc0f2a",
+    "wall_time_seconds": 0.7354236,
+    "exit_code": 0,
+    "original_token_count": 100,
+    "output": "{\"scope\":\"R2_NEW_TRANSPORT_WIRE_FAKE_ONLY\",\"component\":\"PS\",\"status\":\"PASS\",\"harness_invocations\":1,\"python_starts\":0,\"additional_PS_children\":0,\"wire_cases\":49,\"transport_cases\":71,\"complete_public_outcomes_compared\":120,\"predecessor_rejected\":true,\"monitor\":null,\"stdout\":\"\",\"stderr\":\"\",\"error\":null,\"start_utc\":\"2026-10-25T14:31:44.8174950+00:00\",\"end_utc\":\"2026-10-25T14:31:45.4116806+00:00\"}\r\n"
+  },
+  "counts": {
+    "tool_outer_PS": 2,
+    "Python_child": 1,
+    "additional_PS_children": 0,
+    "validation_total_starts": 3,
+    "exit_fixture_replays": 0,
+    "retries": 0,
+    "actual_ready_API_DB_HTTP": 0
+  },
+  "actual01": "CONSUMED_READINESS_FAIL_DB_COMPLETION_UNKNOWN",
+  "actual02_authorized": false
+}

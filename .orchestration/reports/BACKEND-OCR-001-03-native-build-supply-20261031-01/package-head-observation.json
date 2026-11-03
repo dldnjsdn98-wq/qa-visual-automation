@@ -1,0 +1,12 @@
+{
+  "method": "HEAD",
+  "url": "https://api.nuget.org/v3-flatcontainer/python/3.12.10/python.3.12.10.nupkg",
+  "status": 200,
+  "content_type": "application/octet-stream",
+  "content_length": 14515433,
+  "etag": "",
+  "last_modified": "04/08/2025 14:02:13 +00:00",
+  "redirects_allowed": false,
+  "archive_payload_bytes_read": 0,
+  "observed_utc": "2026-10-31T09:52:18.4397913+00:00"
+}

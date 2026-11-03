@@ -1,0 +1,19 @@
+{
+  "status": "NOT_MATERIALIZED",
+  "task": "PREP-DESKTOP-ISOLATION-MANIFEST-001",
+  "finding": "R08-ISOLATION-PREP-003",
+  "authority": {
+    "path": "C:/Dev/qa-visual-automation/.orchestration/handoffs/REVIEW-DESKTOP-ISOLATION-PREPARATION-001-rework-r2-01.md",
+    "sha256": "4bc92bf1507d2fa2781a2288b374130436634ce94b37b868bd56cb766d6d2d02"
+  },
+  "review": {
+    "path": "C:/Dev/qa-visual-automation/.orchestration/reports/REVIEW-DESKTOP-ISOLATION-PREPARATION-001-08.md",
+    "sha256": "44ce670ef9db5f61221d1f7704d3e2a3746b01dd4d677ab81a4eb841cabb7478"
+  },
+  "outputRoot": "C:/Dev/qa-visual-automation/.orchestration/reports/PREP-DESKTOP-ISOLATION-MANIFEST-001-04-r2",
+  "difficulty": "medium",
+  "requested": "gpt-6.1-sol/medium",
+  "actual": "unverified",
+  "closure": "PENDING_INDEPENDENT_REVIEW",
+  "executionGo": false
+}

@@ -1,0 +1,48 @@
+{
+  "purpose": "R08-PROGRESS11-REFRESH-001 binding/failure correction only",
+  "scope": "Pure binding checks and actual publisher control flow with injected in-memory I/O; production files read only, no browser/preview/native/filesystem-write simulation claimed as OS proof",
+  "attempt": 1,
+  "maximum": 2,
+  "node": "v24.19.0",
+  "time": "2026-10-30T00:25:48.433Z",
+  "publishedHtmlSha256": "1284adf3c0790d0bd5758d42c734cb5e2afb81e175fd18238e0018e07eb7ec48",
+  "publishedStateSha256": "f2ef9ad8e5a9d0006b6a47b6eef08b806b6c41687c24be820886310e74cdfa9e",
+  "checks": [
+    {
+      "name": "Matching published binding and unchanged drafts: NO_CHANGE preserves exact time/revision, zero writes and no clock call",
+      "result": "FAIL",
+      "error": "Error: STATE_TIMES\n    at need (C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\tracker-model.cjs:6:44)\n    at validateState (C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\tracker-model.cjs:27:118)\n    at validateInput (C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\tracker-model.cjs:45:195)\n    at Object.publish (C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\publish-tracker.cjs:10:168)\n    at C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\verify-publication-binding.cjs:16:60\n    at check (C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\verify-publication-binding.cjs:14:29)\n    at Object.<anonymous> (C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\verify-publication-binding.cjs:15:1)\n    at Module._compile (node:internal/modules/cjs/loader:1872:14)\n    at Object..js (node:internal/modules/cjs/loader:2003:10)\n    at Module.load (node:internal/modules/cjs/loader:1594:32)"
+    },
+    {
+      "name": "Valid-ISO timestamp-only and revision-only/digest metadata tampering reject before any draft read or write",
+      "result": "PASS"
+    },
+    {
+      "name": "External content mismatch, artifact hash mismatch and missing/duplicate/invalid JSON markers cannot trigger repair publication",
+      "result": "PASS"
+    },
+    {
+      "name": "Only separate valid content/template drafts can publish from a verified baseline; final marker and input bind to exact HTML",
+      "result": "FAIL",
+      "error": "Error: STATE_TIMES\n    at need (C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\tracker-model.cjs:6:44)\n    at validateState (C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\tracker-model.cjs:27:118)\n    at validateInput (C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\tracker-model.cjs:45:195)\n    at Object.publish (C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\publish-tracker.cjs:10:168)\n    at C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\verify-publication-binding.cjs:29:102\n    at check (C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\verify-publication-binding.cjs:14:29)\n    at Object.<anonymous> (C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\verify-publication-binding.cjs:28:1)\n    at Module._compile (node:internal/modules/cjs/loader:1872:14)\n    at Object..js (node:internal/modules/cjs/loader:2003:10)\n    at Module.load (node:internal/modules/cjs/loader:1594:32)"
+    },
+    {
+      "name": "HTML/draft/state/result write failures and all changed-file readback failures never return SUCCESS or create success report",
+      "result": "FAIL",
+      "error": "AssertionError [ERR_ASSERTION]: Missing expected exception.\n    at C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\verify-publication-binding.cjs:38:221\n    at check (C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\verify-publication-binding.cjs:14:29)\n    at Object.<anonymous> (C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\verify-publication-binding.cjs:33:1)\n    at Module._compile (node:internal/modules/cjs/loader:1872:14)\n    at Object..js (node:internal/modules/cjs/loader:2003:10)\n    at Module.load (node:internal/modules/cjs/loader:1594:32)\n    at Module._load (node:internal/modules/cjs/loader:1396:12)\n    at wrapModuleLoad (node:internal/modules/cjs/loader:255:19)\n    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)\n    at node:internal/main/run_main_module:33:47"
+    },
+    {
+      "name": "Read-only inspector refuses unknown baseline and successful-time trust is bound to content, including self-hash exclusion",
+      "result": "FAIL",
+      "error": "AssertionError [ERR_ASSERTION]: The input did not match the regular expression /CLOCK_BEFORE/. Input:\n\n'Error: STATE_TIMES'\n\n    at C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\verify-publication-binding.cjs:43:47\n    at check (C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\verify-publication-binding.cjs:14:29)\n    at Object.<anonymous> (C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\verify-publication-binding.cjs:41:1)\n    at Module._compile (node:internal/modules/cjs/loader:1872:14)\n    at Object..js (node:internal/modules/cjs/loader:2003:10)\n    at Module.load (node:internal/modules/cjs/loader:1594:32)\n    at Module._load (node:internal/modules/cjs/loader:1396:12)\n    at wrapModuleLoad (node:internal/modules/cjs/loader:255:19)\n    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)\n    at node:internal/main/run_main_module:33:47"
+    },
+    {
+      "name": "Escaped delimiter text in a future approved draft cannot create marker ambiguity; published artifact/state in this project remain unchanged",
+      "result": "FAIL",
+      "error": "Error: STATE_TIMES\n    at need (C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\tracker-model.cjs:6:44)\n    at validateState (C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\tracker-model.cjs:27:118)\n    at validateInput (C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\tracker-model.cjs:45:195)\n    at Object.publish (C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\publish-tracker.cjs:10:168)\n    at C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\verify-publication-binding.cjs:46:156\n    at check (C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\verify-publication-binding.cjs:14:29)\n    at Object.<anonymous> (C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\verify-publication-binding.cjs:45:1)\n    at Module._compile (node:internal/modules/cjs/loader:1872:14)\n    at Object..js (node:internal/modules/cjs/loader:2003:10)\n    at Module.load (node:internal/modules/cjs/loader:1594:32)"
+    }
+  ],
+  "passed": 2,
+  "failed": 5,
+  "oldSuitesRerun": false
+}

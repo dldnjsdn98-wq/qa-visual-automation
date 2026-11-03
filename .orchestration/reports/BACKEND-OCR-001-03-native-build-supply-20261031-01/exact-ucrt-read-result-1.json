@@ -1,0 +1,52 @@
+{
+  "status": "EXACT_UCRT_BYTES_RECORDED_AWAIT_FINAL_CALLER_EXIT0",
+  "purpose": "EXACT_ONE_UCRT_LENGTH_ROLE_BYTEIDENTITY_OBSERVATION",
+  "target": "C:\\Program Files (x86)\\Windows Kits\\10\\Lib\\10.0.26100.0\\ucrt\\x64\\libucrt.lib",
+  "role": "RELEASE_SDK_UCRT",
+  "measured_length": 43370172,
+  "expected_length": 43370172,
+  "sha256": "c3a20426b5142bfd0848468a3b95c47440759f0391ef2764e5020672811803cb",
+  "completed_hash_passes": 3,
+  "hash_read_upper_bytes": 130110516,
+  "held_and_named_stability": "NORMAL_RETURN",
+  "cache_unique_count": 1,
+  "authenticity_abi_compile_authority": "NOT_ESTABLISHED",
+  "plan_sha256": "d6f7b428af86769e4ef1639701e5dfa32d824cb47d9de52ff5ed42ae7d97f72c",
+  "owned_pid": 13372,
+  "original_native_cycle": "2_OF_2_EXHAUSTED_NO_ATTEMPT3",
+  "elapsed_ms": 466.4003,
+  "known_non_result_handles_released": true,
+  "ownership_attested_before_result": true,
+  "known_dispose_error": false,
+  "known_owner_states_before_result_close": [
+    {
+      "label": "control-exact-ucrt-read-plan.json",
+      "path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-native-build-supply-20261031-01\\exact-ucrt-read-plan.json",
+      "dispose_attempted": true,
+      "handle_closed_confirmed": true,
+      "error": null
+    },
+    {
+      "label": "control-read-exact-ucrt-identity.ps1",
+      "path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-native-build-supply-20261031-01\\read-exact-ucrt-identity.ps1",
+      "dispose_attempted": true,
+      "handle_closed_confirmed": true,
+      "error": null
+    },
+    {
+      "label": "control-minimal-abi-size-policy-source.ps1",
+      "path": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-native-build-supply-20261031-01\\minimal-abi-size-policy-source.ps1",
+      "dispose_attempted": true,
+      "handle_closed_confirmed": true,
+      "error": null
+    },
+    {
+      "label": "exact-ucrt-read",
+      "path": "C:\\Program Files (x86)\\Windows Kits\\10\\Lib\\10.0.26100.0\\ucrt\\x64\\libucrt.lib",
+      "dispose_attempted": true,
+      "handle_closed_confirmed": true,
+      "error": null
+    }
+  ],
+  "result_finalization": "ACTUAL_CALLER_EXIT0_AND_FINAL_STDOUT_REQUIRED_JSON_ALONE_NOT_PASS"
+}

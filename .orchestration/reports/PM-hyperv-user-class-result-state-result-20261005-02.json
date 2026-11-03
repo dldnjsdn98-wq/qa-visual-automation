@@ -1,0 +1,21 @@
+{
+  "result": "PASS_SAVED_RESULT_REVIEW_METADATA_AND_HISTORY_READBACK",
+  "stage": "STARTED",
+  "record_status": "SAVED_RESULT_INDEPENDENT_REVIEW_IN_PROGRESS",
+  "result_verdict": null,
+  "review_delivery": "DELIVERED_EXISTING08_MATCHING_THREAD_ID_ISERROR_FALSE",
+  "review_execution": "STARTED_EXISTING08_SAVED_DATA_RESULT_REVIEW",
+  "execution_admission": "CONSUMED_NO_RESET_NO_RETRY",
+  "task_ids": 66,
+  "phases": [
+    "ACCEPTED",
+    "ACCEPTED",
+    "IN_PROGRESS"
+  ],
+  "ac_not_run": 12,
+  "full_q0": "NO_GO",
+  "proof": "BLOCKED",
+  "new_queries": "NOT_RUN_BY_PM",
+  "runtime_tests": "NOT_RUN_BY_PM",
+  "commit_push": "NOT_RUN"
+}

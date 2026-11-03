@@ -1,0 +1,11 @@
+{
+  "requested_url": "https://visualstudio.microsoft.com/wp-content/uploads/2024/03/Visual-Studio-2022-Diagnostic-Build-Tools-Agent-License_Update-March-2024_EN.docx",
+  "final_url": "https://visualstudio.microsoft.com/wp-content/uploads/2024/03/Visual-Studio-2022-Diagnostic-Build-Tools-Agent-License_Update-March-2024_EN.docx",
+  "retrieved_utc": "2026-10-31T14:24:01.803953+00:00",
+  "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+  "length": 34395,
+  "sha256": "2f66b86a00e8d9833789897ce23d05a4a2dbea370cf39c8c1098dbc17d0e7bdc",
+  "archive_members": 15,
+  "active_parts": [],
+  "read_method": "Bounded in-memory ZIP and document.xml text only; no extraction, Office, macro, embedded code or external relationship execution"
+}

@@ -1,0 +1,59 @@
+{
+  "cutoffAt": "2026-11-01T09:23:43.144Z",
+  "reason": "One hourly snapshot",
+  "before": [
+    {
+      "path": "docs/progress-tracker-11/tracker-input.json",
+      "stored": "docs/progress-tracker-11/history/hourly-refresh-20261101-182303/tracker-input.json",
+      "bytes": 48284,
+      "sha256": "171bfc12182a8797266da8770b216d6ba3c72f124fb256129c69d10e10dbce18"
+    },
+    {
+      "path": "docs/progress-tracker-11/tracker-template.html",
+      "stored": "docs/progress-tracker-11/history/hourly-refresh-20261101-182303/tracker-template.html",
+      "bytes": 78000,
+      "sha256": "bba17f8a48ba67395819162e8ea10d3a8a984fedc13579047206b74a5628ed27"
+    },
+    {
+      "path": "docs/progress-tracker-11/tracker-state.json",
+      "stored": "docs/progress-tracker-11/history/hourly-refresh-20261101-182303/tracker-state.json",
+      "bytes": 48570,
+      "sha256": "30690e1545762bb07bc559404265bdda29669e25200cb4cc6d902b2b009921d7"
+    },
+    {
+      "path": "docs/progress-tracker-11/index.html",
+      "stored": "docs/progress-tracker-11/history/hourly-refresh-20261101-182303/index.html",
+      "bytes": 118058,
+      "sha256": "1c99d31cba64557dd18a7d33c70f622c171910a5d8bd646b4156ac8894400334"
+    }
+  ],
+  "sources": [
+    {
+      "path": ".orchestration/EXECUTION_BOARD.json",
+      "stored": "docs/progress-tracker-11/history/hourly-refresh-20261101-182303/EXECUTION_BOARD.json",
+      "bytes": 136491,
+      "sha256": "f851c4dcb932b0ebffef78f7ec3189d752f24dc7883c54b102c6749e9baee269"
+    },
+    {
+      "path": "AGENTS.md",
+      "stored": "docs/progress-tracker-11/history/hourly-refresh-20261101-182303/AGENTS.md",
+      "bytes": 43462,
+      "sha256": "5afc4b237e5b57b0736bf7559db8dab0397e97db38099935cf8cfd78f13bd749"
+    }
+  ],
+  "boardUpdatedAt": "2026-11-01T18:20:18.7064975+09:00",
+  "waitUser": [],
+  "draft": [
+    {
+      "path": "docs/progress-tracker-11/tracker-input.json",
+      "bytes": 48283,
+      "sha256": "83a4cb1f9e360167598ee790a367cd6dc005d9accc5709cbd9b06efe601c3606"
+    },
+    {
+      "path": "docs/progress-tracker-11/tracker-template.html",
+      "bytes": 77983,
+      "sha256": "97c96365e98d455c0fe5a50bf9aebd9782fb1e4c6ae7ec066d3ea7eb358eeb1f"
+    }
+  ],
+  "validation": "validateInput/baseline20 bindingPASS;pending0;tests/browser/publishNOT_RUN"
+}

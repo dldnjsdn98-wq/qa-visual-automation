@@ -1,0 +1,13 @@
+{
+  "status": "SUCCESS",
+  "operationAt": "2026-11-02T13:55:14.631Z",
+  "timeSemantics": "Timestamp of the operation whose HTML/draft writes, exact readbacks and published marker completed; not a browser load or scheduler observation",
+  "artifact": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\index.html",
+  "artifactSha256": "fbcfb1e8879edac05c1cd2aa825f5d509029cc521d8c2c8732e6699c4f1c30ae",
+  "statePath": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\tracker-state.json",
+  "inputPath": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\tracker-input.json",
+  "stateSha256": "9a65bdf2153486bc1f1f2656240fe98c4e35eb1a67c8a7e8c94f2765858617ce",
+  "publicationRevision": 28,
+  "schedulerChanged": false,
+  "nativeExecuted": false
+}

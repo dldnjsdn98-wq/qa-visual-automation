@@ -1,0 +1,29 @@
+{
+  "operations": [
+    {
+      "expected": "08_INDEPENDENT_BOUNDARY_REVIEW_RUNNING",
+      "value": "F1_LIFETIME_CORRECTION_RUNNING",
+      "keys": [
+        "desktop_B_boundary_preparation_20261031",
+        "status"
+      ]
+    },
+    {
+      "expected": null,
+      "value": {
+        "sha256": "92db9af9ada425b0c0fe815a98eca7dda2e0a5a58a3ab782d649718f17340350",
+        "product_activation": false,
+        "turn": "01a18fa5-6dfb-7773-9aa3-0af1ded24d99",
+        "actual": "unverified",
+        "path": ".orchestration/handoffs/REVIEW-desktop-B-boundary-20261031-01.md",
+        "requested_model": "gpt-6.1-sol/high",
+        "count": 1,
+        "start_observed": true
+      },
+      "keys": [
+        "desktop_B_boundary_preparation_20261031",
+        "review_findings"
+      ]
+    }
+  ]
+}

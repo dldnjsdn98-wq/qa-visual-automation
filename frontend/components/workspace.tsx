@@ -31,7 +31,7 @@ export default function Workspace() {
     selectedRunId: state.run,
   };
   const lookups = [builds, locales, categories, situations];
-  return <div className="workspace"><a className="skip" href="#main-content">본문 바로가기</a><aside><div className="brand">GAME QA<span>Multilingual workspace</span></div><nav aria-label="주 메뉴">{(Object.keys(titles) as View[]).filter(view => view !== "detail").map(view => <a key={view} href={navigationUrl({ ...state, view, id: "" })} aria-current={state.view === view ? "page" : undefined}>{titles[view]}</a>)}</nav><p className="sidebar-note">PHASE 1 · 수동 검수</p></aside>
+  return <div className="workspace"><a className="skip" href="#main-content">본문 바로가기</a><aside><div className="brand">GAME QA<span>Multilingual workspace</span></div><nav aria-label="주 메뉴">{(Object.keys(titles) as View[]).filter(view => view !== "detail").map(view => <a key={view} href={navigationUrl({ ...state, view, id: "" })} aria-current={state.view === view ? "page" : undefined}>{titles[view]}</a>)}</nav><p className="sidebar-note">이미지 · Expected Strings · OCR 검수</p></aside>
     <div className="content"><header><div><span className="eyebrow">GAME MULTILINGUAL QA</span><h1>{titles[state.view]}</h1></div><Select label="Project" value={state.project} onChange={value => selection("project", value)} items={options.project_id} disabled={projects.loading} /></header>
       <ErrorBox error={projects.error} retry={projects.reload} />{projects.loading && <Loading />}
       {state.project && <>{lookups.map((lookup, index) => <ErrorBox key={index} error={lookup.error} retry={lookup.reload} />)}{lookups.some(lookup => lookup.loading) && <p role="status" className="muted">프로젝트 선택 항목을 불러오는 중…</p>}</>}

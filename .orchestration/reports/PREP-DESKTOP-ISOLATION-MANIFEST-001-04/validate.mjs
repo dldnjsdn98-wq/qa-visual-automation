@@ -3,11 +3,14 @@ import fs from 'node:fs';
 import crypto from 'node:crypto';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
-import {CAPS,relative,rootArgument,below,fold,mapping,registerNamespace,budgetPath,parseSavedJSON,requireThat as check} from './model.mjs';
-const start=Date.now(),own=path.dirname(fileURLToPath(import.meta.url));
+import {performance} from 'node:perf_hooks';
+import {readBounded} from './io.mjs';
+import {CAPS,relative,rootArgument,below,fold,mapping,certifyGraph,certifyUIDeltas,registerNamespace,budgetPath,parseSavedJSON,requireThat as check} from './model.mjs';
+const start=performance.now(),own=path.dirname(fileURLToPath(import.meta.url));
 const repo='C:/Dev/qa-visual-automation',base=repo+'/.orchestration/reports/PLAN-DESKTOP-DEPENDENCY-COPY-001-04/';
 const hash=b=>crypto.createHash('sha256').update(b).digest('hex');
-const read=p=>{const stat=fs.lstatSync(p);check(stat.isFile()&&!stat.isSymbolicLink()&&stat.size<=CAPS.inputBytes,'VERIFY_INPUT_CAP');return fs.readFileSync(p);};
+let readBytes=0;const readCache=new Map();
+const read=p=>{const key=p.replaceAll('\\','/');if(readCache.has(key))return readCache.get(key);const bytes=readBounded(p,CAPS.inputBytes-readBytes);readBytes+=bytes.length;readCache.set(key,bytes);return bytes;};
 const json=p=>parseSavedJSON(read(p).toString('utf8'));
 const schema=json(own+'/schema.json'),manifest=json(own+'/manifest.json');
 const graph=json(base+'graph.json'),sourceFiles=json(base+'files.json'),binding=json(base+'lock-binding.json'),ui=json(own+'/ui-inputs.json');
@@ -29,7 +32,7 @@ function shape(value,s,label='$'){
 }
 const originalFiles=new Map(sourceFiles.map(f=>[f.path,f]));
 check(originalFiles.size===sourceFiles.length,'SAVED_SOURCE_DUPLICATE');
-const m=mapping(graph.nodes,graph.roots),ctx=new Map(binding.contexts.map(c=>[c.node,c]));
+const m=certifyGraph(graph,binding),ctx=new Map(binding.contexts.map(c=>[c.node,c]));
 function certify(v){
  shape(v,schema);rootArgument(v.root.exact);check(same(v.caps,CAPS),'CAPS_CHANGED');
  const entries=[],nodeIds=new Set(),seenFiles=new Set();
@@ -60,13 +63,13 @@ function certify(v){
  for(const e of graph.edges.filter(e=>e.target))check(v.aliases.some(a=>a.sourceEntry===e.entry&&a.targetNode===e.target),'MISSING_PRESENT_ALIAS');
  for(const r of graph.roots)check(v.aliases.some(a=>a.sourceEntry===r.entry&&a.targetNode===r.node),'MISSING_IMPORTER_ALIAS');
  for(let i=0;i<v.uiInputs.length;i++){const input=v.uiInputs[i];check(same(input,{...ui.inputs[i],category:'UI_CONFIG_INPUT',status:'NOT_MATERIALIZED'}),'UI_SAVED_MAPPING');budgetPath(v.root.exact,input.destinationSuffix);entries.push([input.destinationSuffix,'file']);}
- check(same(v.copyOnlyDeltas,ui.copyOnlyDeltas),'UI_DELTA_CHANGED');
+ check(same(v.copyOnlyDeltas,ui.copyOnlyDeltas),'UI_DELTA_CHANGED');certifyUIDeltas(v.copyOnlyDeltas);
  const namespaceObjects=registerNamespace(entries);
  const graphNegatives=graph.edges.map((e,i)=>[e,i]).filter(([e])=>!e.target);
  check(v.negativeWitnesses.length===graphNegatives.length,'NEGATIVE_SET');
  for(let i=0;i<v.negativeWitnesses.length;i++){const w=v.negativeWitnesses[i],[e,index]=graphNegatives[i];
   check(w.edgeIndex===index&&w.from===e.from&&w.slot===e.name&&same(w.preservedRecord,e),'NEGATIVE_WITNESS_SCOPE');
-  const candidates=e.candidates.map(source=>{try{return {source,translatedSuffix:m.translate(source),status:'DECLARATIVE_PATH_ONLY'};}catch(err){return {source,status:'UNBOUND_NAMESPACE_UNKNOWN',reason:err.message};}});
+  const candidates=e.candidates.map(source=>{try{const translatedSuffix=m.translate(source);budgetPath(v.root.exact,translatedSuffix);return {source,translatedSuffix,status:'DECLARATIVE_PATH_ONLY'};}catch(err){return {source,status:'UNBOUND_NAMESPACE_UNKNOWN',reason:err.message};}});
   check(same(w.prospectiveCandidates,candidates),'NEGATIVE_TRANSLATION_STATUS');
  }
  check(same(v.snapshotSkips.observed,binding.skipped.filter(s=>s.observedAbsent===true))&&same(v.snapshotSkips.unknown,binding.skipped.filter(s=>s.observedAbsent===false)),'UNKNOWN_RECLASSIFICATION');
@@ -86,7 +89,8 @@ function certify(v){
  for(const name of ['GENERATED_OUTPUT','EXPORT_OUTPUT','CACHE','TEMP','JOURNAL','LOG']){const category=c.get(name);relative(category.prefix);check(category.maxAdditionalSuffixUtf16===CAPS.path-v.root.exact.length-category.prefix.length-2&&category.certificate==='UNKNOWN_NOT_ENUMERATED','GENERATED_UNKNOWN_CAP');}
  check(c.get('NATIVE_PAYLOAD').count===v.files.filter(f=>f.category==='NATIVE_PAYLOAD').length,'NATIVE_SAVED_COUNT');
  check(new Set(v.blockers.map(b=>b.code)).size===10,'BLOCKER_SET');
- check(Date.now()-start<=CAPS.generatorMs,'VERIFY_DEADLINE');return sums;
+ check(sums.files+sums.uiFiles<=CAPS.files&&sums.bytes+sums.uiBytes<=CAPS.bytes,'AGGREGATE_BUDGET');
+ check(performance.now()-start<=CAPS.generatorMs,'VERIFY_DEADLINE');return sums;
 }
 const originalEvidenceManifest=json(base+'evidence-manifest.json');
 const allowedPins=new Set([
@@ -124,6 +128,20 @@ mutated('missing alias is not absence',v=>{v.aliases.pop();});
 mutated('alias wrong provider',v=>{v.aliases[0].targetNode='n008';});
 mutated('unknown skip promoted to absence',v=>{v.snapshotSkips.unknown[0].observedAbsent=true;});
 mutated('wrong summary',v=>{v.totals.bytes++;});
+rejectCase('source case ambiguity despite compact IDs',()=>mapping([{id:'n200',name:'a',virtualInstance:'Ctx',source:'frontend/node_modules/.pnpm/Ctx/node_modules/a'},
+ {id:'n199',name:'a',virtualInstance:'ctx',source:'frontend/node_modules/.pnpm/ctx/node_modules/a'}]),'SOURCE_CASE_AMBIGUITY');
+const duplicateChecks=structuredClone(binding);duplicateChecks.checks[1]=structuredClone(duplicateChecks.checks[0]);
+rejectCase('duplicate positive binding drops another edge',()=>certifyGraph(graph,duplicateChecks),'CHECK_EDGE_BIJECTION');
+const wrongConsumer=structuredClone(graph);wrongConsumer.edges[0].from='n001';
+rejectCase('consumer changed with original slot',()=>certifyGraph(wrongConsumer,binding),'CONSUMER_FIRST_CANDIDATE');
+const wrongNegative=structuredClone(graph);wrongNegative.edges.find(e=>e.target===null).target=false;
+rejectCase('false target is not observed null negative',()=>certifyGraph(wrongNegative,binding),'POSITIVE_EXACT_SHAPE');
+const badSkips=structuredClone(binding);badSkips.skipped[0].observedAbsent='true';
+rejectCase('nonboolean skip cannot disappear from partition',()=>certifyGraph(graph,badSkips),'SKIP_EXACT_PARTITION');
+const duplicateDeltas=structuredClone(ui.copyOnlyDeltas);duplicateDeltas[1]=structuredClone(duplicateDeltas[0]);
+rejectCase('duplicate delta target',()=>certifyUIDeltas(duplicateDeltas),'DELTA_TARGET_BIJECTION');
+const overwritePayloadDelta=structuredClone(ui.copyOnlyDeltas);overwritePayloadDelta.find(d=>d.file==='tsconfig.json').set['compilerOptions.tsBuildInfoFile']='./app/page.tsx';
+rejectCase('cache delta overwrites UI',()=>certifyUIDeltas(overwritePayloadDelta),'DELTA_CACHE_CATEGORY');
 const synthetic=mapping([{id:'n200',name:'a',virtualInstance:'v',source:'frontend/node_modules/.pnpm/v/node_modules/a'},
  {id:'n199',name:'b',virtualInstance:'v',source:'frontend/node_modules/.pnpm/v/node_modules/b'}]);
 check(synthetic.contexts.get('v')==='n199'&&synthetic.canonical.get('n200')!==synthetic.canonical.get('n199'),'MULTIPACKAGE_CONTEXT');
@@ -133,6 +151,7 @@ check(shared.every(n=>n==='n013')&&new Set(shared.map(n=>m.canonical.get(n))).si
 for(const[a,b]of [['n014','n067'],['n047','n100'],['n040','n080']])check(m.canonical.get(a)!==m.canonical.get(b),'DISTINCT_INSTANCES');
 const result={status:'PASS_STATIC_ONLY',manifestSha256:hash(read(own+'/manifest.json')),schemaSha256:hash(read(own+'/schema.json')),
  counts:totals,cases,sourceAndInputPins:'PRESERVED_SAVED_BYTES_ONLY',schemaValidation:'Built-in-only interpreter of the schema keywords used here; no external validator or package imported',
- runtime:'NOT_RUN',materialization:'NOT_RUN',independentReview:'PENDING',executionGo:false,elapsedMs:Date.now()-start};
-fs.writeFileSync(own+'/validation.json',JSON.stringify(result,null,2)+'\n',{flag:'wx'});
+ runtime:'NOT_RUN',materialization:'NOT_RUN',independentReview:'PENDING',executionGo:false,elapsedMs:Math.ceil(performance.now()-start)};
+const output=JSON.stringify(result,null,2)+'\n';check(Buffer.byteLength(output)<=CAPS.outputBytes&&performance.now()-start<=CAPS.generatorMs,'VALIDATION_PUBLICATION_BUDGET');
+fs.writeFileSync(own+'/validation.json',output,{flag:'wx'});check(performance.now()-start<=CAPS.generatorMs,'VALIDATION_POSTWRITE_DEADLINE');
 process.stdout.write(JSON.stringify({status:result.status,counts:totals,rejectionCases:cases.length,elapsedMs:result.elapsedMs})+'\n');

@@ -1,0 +1,41 @@
+{
+  "operations": [
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_ready_preparation_20261023",
+        "status"
+      ],
+      "value": "SOURCE_PURE_SUBMITTED_INDEPENDENT_REVIEW_DISPATCHED",
+      "expected": "SOURCE_SYNTHETIC_IMPLEMENTATION_DISPATCHED"
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_ready_preparation_20261023",
+        "submission"
+      ],
+      "value": {
+        "review_delivered": true,
+        "owner_pytest_subtests_pass": 521,
+        "owner_PS_assertions_pass": 63,
+        "review_reasoning": "high",
+        "review_requested_model": "gpt-6.1-sol",
+        "PM_whole_read_pair": true,
+        "review_actual": "unverified",
+        "owner_exit": 0,
+        "handoff_sha256": "aec512ad836afc739b3d8f7020690e57b9d1d3b0ef7f67bdd7a349007b455235",
+        "actual_ready_runs": 0,
+        "owner_pure_runs": 1,
+        "review_thread": "01a06d9e-1f60-74e0-b8f2-c5af626c0f32",
+        "pins_match": true,
+        "independent_verdict": "PENDING",
+        "report_sha256": "bba5d5e3e454059fc223db9accfc2f59a18a76ae852799e6bcbfc5b0813ffd7c",
+        "owner_pytest_tests_pass": 36
+      },
+      "expected": null
+    }
+  ]
+}

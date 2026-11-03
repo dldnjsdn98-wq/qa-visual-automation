@@ -1,0 +1,13 @@
+{
+  "source": "DIRECT_HUMAN_REPLY_IN_CURRENT_PM_CHAT",
+  "reported_status": "ADMISSION_FAILED_NO_QUERY",
+  "reported_command_text": "'C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\PM-hyperv-user-class-probe-20261005-02\\probe-user-context.ps1' -Run",
+  "command_text_limit": "User pasted text omits call operator; actual dispatch syntax/context/history are not independently known",
+  "reported_output_sequence": ["EVIDENCE_WRITTEN", "ADMISSION_FAILED_NO_QUERY"],
+  "invocation_sequence": "USER_REPORTED_SUCCESSFUL_PUBLICATION_THEN_ADMISSION_REFUSAL",
+  "invocation_sequence_basis": "DIRECT_HUMAN_RECALL;NO_INDEPENDENT_LAUNCH_LOG_OR_UNIQUE_CAUGHT_ERROR",
+  "saved_evidence_found": true,
+  "evidence_interpretation": "Selected CLASS_NAME_OBSERVED/class_name_matches true evidence corroborates first EVIDENCE_WRITTEN report; later admission refusal is consistent with existing evidence guard; actual launch count and caught exception not independently observed",
+  "execution_admission": "CONSUMED_NO_RESET_NO_RETRY",
+  "new_query_or_retry_authorized": false
+}

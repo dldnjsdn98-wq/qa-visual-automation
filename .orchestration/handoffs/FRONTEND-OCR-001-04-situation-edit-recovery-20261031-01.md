@@ -1,0 +1,13 @@
+# FRONTEND-OCR-001 /04 Situation edit recovery checkpoint
+
+2026-10-31 KST / READY_FOR_INDEPENDENT_SOURCE_RESULT_REVIEW. Root C:/Dev/qa-visual-automation.04thread01a070d8-d6fd-7773-bb3b-64813e89e1d8;PM01a06f36-8c18-7e01-8783-34f726415b9b. Requestedsol/high,actualunverified;branch/commitnull. Explicit new delta activation; no self-acceptance.
+
+Source-confirmed distinct gap: SituationTranslations uses accepted shared Editor without onBusyChange; enabled row Edit/Register can replace a pending PATCH/POST editor whose older onSaved clears parent edit. Exact original strings8578/7eb5e71719d4ed101f85c4ae47f458e5b73538e3d8feeb7cc18addccbebad12a preserved before editing; no original-source runtime claim. Three minimal connections only: local editorBusy,existing Editor callback,disabled row action. No Catalog/sharedEditor/API/oldtest modification or replay.
+
+Final/executed strings8684/ba03df0a5f8b2772c9138b06e3c82343b88af239ab399fed6d5c78587fe47b09;NEW frontend/tests/situation-edit-recovery.test.tsx7996/179715b0faa945f434153eec9d32533ed2dbbbe6489bb17d4df30cf2e79c8eb4. Accepted Catalog9531/68171ba591441c47503026429f7ea1f22afef21642b0345af589460aa5f22eb5 unchanged.18protected pins and executed source/test/dependency match afterward; no post-check edits/version gap.
+
+Public Strings->Situation tests2(PATCHexisting/POSTmissing),deferred API doubles: pending same-table Edit/Register blocked,target/draft retained;typed422 error/requestID/Unicode preserved,no auto-retry;explicit same-body save succeeds with changed once/existing expected readback/order/missing-count preserved. Catalog list/mapping/setMapping/delete/fetch0. Mock settled before cleanup.
+
+Actual frontendcwd sequential: npm.cmd run typecheck -- --incremental false firstPASSexit0/raw3a536e,UTC2026-10-30T15:05:27.0159313Z→15:05:30.5541889Z; npm.cmd test -- tests/situation-edit-recovery.test.tsx first2PASS/1fileexit0/raw40605f,15:05:38.1218882Z→15:05:42.0723951Z(KSTOct31). Terminal/no sessions,no retry/no overlap. QA_API_BASE_URLempty,inheritedNODE_OPTIONSprivate+approvedtrace-r1only/restored. Actualdanger-full-access/never vsrepoworkspace-write/never,sandbox_permissions0/no block/setting change.
+
+Report .orchestration/reports/FRONTEND-OCR-001-04-situation-edit-recovery-20261031-01.md and sibling raw/baselines/comparison/originalbytes. PM start notification delivered; finalpair->current08 review remains next. Only strings.tsx/new test/own artifacts written. Globaltab/navigation/delete races excluded;oldtests/Catalog/codec/sender/fullsuite/build/DBHTTP/OCR/native NOT_RUN. API/config/shared4/otherrole/install/ACL/delete/Git/push0. E7UNKNOWN/actual02NOT_AUTHORIZED/Phase3BLOCKED/history/consumed rights unchanged.04 stops edits/runs pending findings.

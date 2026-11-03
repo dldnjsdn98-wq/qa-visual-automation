@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "task": "BACKEND-OCR-001",
+  "role": "03",
+  "status": "IMPLEMENTED_AND_48PASS_READY_FOR08_DELTA_REVIEW",
+  "difficulty": "HIGH",
+  "reason": "Bounded PE/RVA parsing and exact supply-to-selected-input binding",
+  "requested_model": "gpt-6.1-sol/high",
+  "actual_model": "unverified",
+  "changes": [
+    "Bounded pure AMD64 PE32+ normal and RVA-delay import observation from pinned CPython29/wheel2 native members",
+    "Exact static-import metadata and native selected-row correspondence before builder staging",
+    "Fixed actual _wmi stamp0 reserved all-zero bound delay IAT rejection; unload/termination/backing checks retained",
+    "Fixed derivative lock uses immutable d462 basis/current builder self-pin without overwriting historical lock"
+  ],
+  "sources": [
+    {
+      "path": "desktop/bootstrap/build_bootstrap.py",
+      "length": 59796,
+      "sha256": "8d23576c8317204a674c542945a4c2480ba97ed73ea1af087894caaf11cb942d"
+    },
+    {
+      "path": "tests/backend/test_desktop_builder_binding.py",
+      "length": 31146,
+      "sha256": "e238e4350a599d739aea6ff2296a3f50501ff6e533cf8483b586d87a0718f7bc"
+    }
+  ],
+  "candidate": {
+    "path": ".orchestration/reports/BACKEND-OCR-001-03-native-imports-20261031-01/candidate-verification-lock.json",
+    "length": 369630,
+    "sha256": "8ae5bdb23e5af5c3e5a6fe90cb01fe6063f46e7ce0e6ea9865de3d555aae6b5d"
+  },
+  "materialization": {
+    "first": {
+      "tool_chunk": "2a3d14",
+      "exit_code": 1,
+      "reason": "PE_IAT_TERMINATOR",
+      "candidate_created": false,
+      "record": "materialize-failure-1.json"
+    },
+    "correction": {
+      "tool_chunk": "240f24",
+      "exit_code": 0,
+      "native_members": 31,
+      "normal_dll_rows": 236,
+      "delay_dll_rows": 1,
+      "record": "materialize-delay-correction-result.json"
+    },
+    "same_source_retry": false,
+    "attempts": 2
+  },
+  "test": {
+    "command": ".venv/Scripts/python.exe -B -m pytest -q -p no:cacheprovider --noconftest tests/backend/test_desktop_builder_binding.py -k pe_imports --tb=short",
+    "attempt": 1,
+    "cycle_maximum": 2,
+    "passed": 48,
+    "deselected": 71,
+    "failed": 0,
+    "duration_seconds": 10.77,
+    "child_pid": 22116,
+    "exec_session": 87217,
+    "start_tool_chunk": "2e5811",
+    "completion_tool_chunk": "f9345e",
+    "wrapper_exit_code": 0,
+    "child_exit_code": 0,
+    "stderr_bytes": 0,
+    "plan": {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-imports-20261031-01/test-plan.json",
+      "length": 12376,
+      "sha256": "a0d2dd971ef2f3c76f1235beba47123764f1dad91c73c451b0d34a28381c1b53"
+    },
+    "terminal": {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-imports-20261031-01/execution-1/terminal.json",
+      "length": 743,
+      "sha256": "7b3474376708ef6af83e9f5db0b4f3b3cb5c645667dd3082b2380bb9bc4a2abb"
+    },
+    "stdout": {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-imports-20261031-01/execution-1/stdout.bin",
+      "length": 117,
+      "sha256": "83dbf47e2150c89100f27b6663e5f32446f48434e502647a366a9b0ecd02b105"
+    },
+    "stderr": {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-imports-20261031-01/execution-1/stderr.bin",
+      "length": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "post_check": {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-imports-20261031-01/execution-1/post-check.json",
+      "length": 311,
+      "sha256": "ff8e78a579c7a3769af41aa4f69d7eb844bdbafde92fc667a86ecacecb381e81"
+    },
+    "first_sufficient_pass_stop": true,
+    "old_9_18_44_67": "NO_RERUN",
+    "new_passing_cases_include": "Four fixed real members including _wmi delay; synthetic malformed/termination/bounds, native selected metadata mismatch; no native execution"
+  },
+  "review": {
+    "agent": "01a18fbc-15db-7871-b3ce-72a5e7b9b358",
+    "result": "NO_ACTIONABLE_FINDING_SOURCE_ONLY",
+    "record": {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-imports-20261031-01/subagent-delay-review.json",
+      "length": 704,
+      "sha256": "2fa06172f3247af05ffddfb6078b329cc315f1819a2e50ce1546efc160a7dc36"
+    },
+    "independent08": "PENDING_PM_DISPATCH"
+  },
+  "not_run": [
+    "vendor member import or native runtime/LoadLibrary",
+    "builder collect/prepare/staging/compiler/signing",
+    "DB/HTTP/service/platform/desktop/product acceptance",
+    "API-set/OS/dynamic/forwarded-export dependency resolution"
+  ],
+  "remaining": [
+    "full import closure UNKNOWN",
+    "signature/publisher/runtime selection/toolchain UNKNOWN/HOLD",
+    "trust policy UNCONFIGURED and runtime_files null retained"
+  ],
+  "historical_lock": {
+    "path": "desktop/bootstrap/verification-lock.json",
+    "length": 10152,
+    "sha256": "73021aaa1dbed8a68ea1c4836965bb7abcdfd3236e666e72bf77fff8e42f4e4d"
+  },
+  "shared_task_board_writes": "NONE_PM_OWNER",
+  "shared_sync": "Prior WINERROR5 not retried",
+  "next_action": "PM submit exact delta to08; no old suite rerun and no native activation",
+  "completed_utc": "2026-10-31T07:34:24.9011097+00:00"
+}

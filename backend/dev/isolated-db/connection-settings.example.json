@@ -1,0 +1,21 @@
+{
+  "driver": "postgresql+psycopg",
+  "api_origin": "http://127.0.0.1:8003",
+  "availability": "UNKNOWN",
+  "targets": {
+    "host": {
+      "POSTGRES_DB": "qa_visual_proto_isolated",
+      "POSTGRES_USER": "qa_visual",
+      "DATABASE_HOST": "127.0.0.1",
+      "DATABASE_PORT": "5434",
+      "STORAGE_ROOT": "C:/Dev/qa-visual-automation/storage/prototype-isolated-20261014"
+    },
+    "container": {
+      "POSTGRES_DB": "qa_visual_proto_isolated",
+      "POSTGRES_USER": "qa_visual",
+      "DATABASE_HOST": "isolated-postgres",
+      "DATABASE_PORT": "5432",
+      "STORAGE_ROOT": "/app/storage/prototype-isolated-20261014"
+    }
+  }
+}

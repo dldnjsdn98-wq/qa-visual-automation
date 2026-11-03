@@ -1,0 +1,42 @@
+{
+  "operations": [
+    {
+      "expected": "GATE_ACCEPTED_WAITING_FOR_EXACT_RUNTIME_AUTHORITY",
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_health_preparation",
+        "runtime_gate_preparation_20261023",
+        "status"
+      ],
+      "value": "EXACT_RUNTIME_ONE_AUTHORIZED_PENDING_PREFLIGHT"
+    },
+    {
+      "expected": null,
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_health_preparation",
+        "exact_runtime_one_20261023"
+      ],
+      "value": {
+        "scope": "Instrumented owned API health one entry; no DB/credential/Docker",
+        "execution_authorized": true,
+        "actual_model": "unverified",
+        "requested_model": "gpt-6.1-sol",
+        "activation_sha256": "4e6a781f2486e609fcb642431d46f069ffbc60dc774c8110806a482082925823",
+        "actual_entry_invocations": 0,
+        "question_message": "msg_072b9bd34abf82d6016ada296f8bc48191acccb48ea0dc7925",
+        "no_retry": true,
+        "grant_id": "96e7d782019d41d1a8fafb0fe72612e7",
+        "next": "Owner fresh named preflight then exact entry once, independent08 actual-result review",
+        "human_message": "01a1643f-bbf1-7a60-8a1f-2162553cc6fa",
+        "difficulty": "high",
+        "status": "AUTHORIZED_NOT_DISPATCHED",
+        "PM_direct_read": true,
+        "activation": ".orchestration/handoffs/PM-api-health-exact-runtime-activation-20261023-01.json",
+        "requested_reasoning": "high"
+      }
+    }
+  ]
+}

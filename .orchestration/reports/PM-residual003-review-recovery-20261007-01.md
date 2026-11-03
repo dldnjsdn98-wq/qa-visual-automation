@@ -1,0 +1,43 @@
+# PM01 — residual003 R3 review recovery / 2026-10-07
+
+Root C:/Dev/qa-visual-automation. Existing Task REVIEW-DESKTOP-ISOLATION-PREPARATION-001, management-implementation-20261006-03. PM owns state; no new chat/Task ID. Recovery difficulty high, requested gpt-6.1-sol/high, actual unverified.
+
+## Verified current coordination evidence
+
+Final compact snapshot confirmed08 turn01a11685-74b0-70f1-9a3b-1aa2ac8dc390 completed/errornull/idle, cursor804bb2a0-fc71-4af3-8397-bfe297f0d310:5. Its finalmsg_0ed01457ad20d3c6016ac6473dd8c087d0ad8f8b879bb8461b states environment-blocked named read, no verdict/pair, NOT_RUN; completed PM notification markerexec-3c792348-e57f-4beb-a02c-8d6072c95eb7. Turn completion here is a blocker report completion, not successful R3 review completion.
+
+Current recovery result: BLOCKED_NAMED_FILE_READ_ENVIRONMENT, no fresh review verdict. Existing08 notified PM once that its fresh named-file read launch failed BEFORE execution with the same raw CreateProcess/setup refresh error recorded below. No same-command retry/alternate runtime/repair/probe/source execution/publication was attempted. Current input pins, output absence and recovery handoff read are NOT_VERIFIED. No new ACCEPTED/CHANGES_REQUESTED or003 disposition; no NEW08 pair created by this recovery, pre-existing pair state unverified. Hubble's existing completed oracle result was reused as historical support only. The owner's one close_agent call returned `agent with id 01a1119d-9910-7411-8eff-d3d344e1778d not found`; actual lifecycle closure is unverified, no retry. That failure prevented a notification in the same script; the subsequent PM notification was its first actual notification call, not a repeated blocked send. No shared state or phase changes. Recovery delivery/start succeeded, completion/publication/PM adoption did not.
+
+Current next action: await an externally changed exec-helper environment before any new approved remaining named-file read/review/publication/intake attempt. Do not repeatedly wake08 with the same unchanged blocker or turn this into permission/security/model-policy changes. PM dedicated recovery report/handoff were recorded with purpose-built apply_patch; this does not confirm fresh read/hash validation or safely permit replacing unread shared common records. SharedYAML/common-record reconciliation remains PENDING_ENVIRONMENT; the older IN_PROGRESS execution description is stale and this recovery report identifies the actual BLOCKED state.
+
+Recovery delivery observation: ONE continuation was delivered to existing08; returned matching threadId01a06d9e-1f60-74e0-b8f2-c5af626c0f32/isErrorfalse. New turn01a11685-74b0-70f1-9a3b-1aa2ac8dc390 inProgress/errornull/active, cursor804bb2a0-fc71-4af3-8397-bfe297f0d310:2. This confirms turn start only; actual resumed review work/final verdict/artifact publication/PM intake are not yet observed. Request gpt-6.1-sol/high, actualunverified. No second continuation or new support was sent.
+
+PM read existing 「지시」 directly: turn01a11680-7fc0-75e2-bf19-b2b553f5538c, actual userMessage01a11680-816e-7d50-a27a-b11fbfd3724c, exact human text `진행부탁할게!`. This is continuing the already approved static work, not any runtime/VM/security authorization. Existing Reviewer 「리뷰」 01a06d9e-1f60-74e0-b8f2-c5af626c0f32 remains at turn01a1119a-cea7-73d2-9e4e-ce90b4cfa9f9 completed/errornull/notLoaded; no newer review turn or new cancellation/pause observed in latest role history. Historical pause was superseded by directly verified 2026-10-06 `재개 부탁할게` and current human continuation.
+
+That completed turn initially performed R3 static reads/pin intake and spawned an independent support, then after a contextCompaction marker ended in a historical permission-diagnostic answer. The final answer describes a 2026-09-25 error, `MCP tool call requires approval, but approval policy is never`. It is not a residual003 disposition and does not prove a current blocked coordination call. Root cause of the scope drift is UNKNOWN; temporal proximity to compaction is an observation, not a causal finding. No observed failed current send_message_to_thread call in that R3 turn; do not repeat historical permission diagnosis.
+
+Independent support01a1119d-9910-7411-8eff-d3d344e1778d turn01a1119d-99ee-76d3-9261-f834e9ead3fb completed/errornull. Final message msg_0066830388262283016ac505fc1a5487d0ad5effb97a58a054: CLOSED_SOURCE_ONLY support, no residual003 OPEN within assigned oracle/metadata slice. 9 sites/12 finite rows; fixed expected values and independently constructed forged INFORMATION_ONLY/MATCH; current59 metadata and named10 pins checked; 330 primary metadata records all actual=null/NOT_RUN. No behavior execution. Requested6.1-sol/medium, actualunverified. Parent final judgment and output pair are still missing; agent reports completion, lifecycle close must be checked by its owner rather than assumed.
+
+Historical PM738cf1 source publication intake and original activation9991d5c655ef696b04ef6a1ec3765289139e1337f8bd0e59c3b85797bed1ed59/7131 remain prior evidence. Frozen58 manifest a734cece2840e10f04f5e502b7f5dd78e1ed1ecf6003ce2950ffbaf429232e88/11485 and packet1046176; future runner binds current59, not58. These are not freshly rehashed on2026-10-07.
+
+## Current environment blocker and limits
+
+Exact attempted PM file-read command started with `$pmRecoveryRecord=Get-Content -LiteralPath '.orchestration/reports/PM-q0-management-preparation-20261005-01/record.json' -Raw -Encoding UTF8 | ConvertFrom-Json`, selected current status/stage/reviewer labels, then Get-Item on the original R3 activation and frozen58 manifest. It failed before command execution:
+
+`CreateProcess { message: "Rejected(\"Failed to create unified exec process: helper_unknown_error: setup refresh had errors\")" }`
+
+No process or target-file read is confirmed. Target file permission rejection and Auto-review involvement are unverified; this is an exec-helper setup failure. No same-command retry, alternate interpreter/runtime, repair, probe, elevated execution or account/security changes. Earlier resumed write_stdin returned Unknown process id37745; no receipt recovered, no repeat. An intermediate functions output summarizer raised TypeError on a missing JSON output field; that is PM formatting error, not source execution or permission evidence. Its file-read result was not recovered and is not a PASS.
+
+The current shell cannot freshly read liveAGENTS/shared3 YAML/latestreport/activation or perform PM exact intake. Last verified file reads and shared-state updater PASS were2026-10-06; coordinator also reported this same setup failure. The three shared common records' last observed IN_PROGRESS is stale relative to the completed-without-R3-verdict turn. Do not silently mark source review DONE or ACCEPTED. Shared-record reconciliation and final artifact intake are PENDING_ENVIRONMENT; no blind overwrite of full saved JSON or other writers' changes.
+
+## Narrow recovery action
+
+After confirming existing08 is inactive, send ONE continuation to that same role with gpt-6.1-sol/high. Reuse original R3 activation, existing helper/consumer reads and completed independent oracle result. Complete only residual003 actual impact helper/oracle/current59 wiring judgment and the existing named NEW08 report/handoff, combined<=32768, then deliver exact hashes/bytes. Do not recreate supports or re-audit closed9/C01/accepted architecture. If current named-pin reads or output publication are blocked, record exact failure and stop that blocked operation; no retry/bypass. Partial remembered source reasoning cannot become a fresh approval.
+
+Original output paths:
+- .orchestration/reports/REVIEW-DESKTOP-ISOLATION-PREPARATION-001-08-management-source-20261006-03.md
+- .orchestration/handoffs/REVIEW-DESKTOP-ISOLATION-PREPARATION-001-08-management-source-20261006-03.md
+
+Latest fresh existence/hash checks are unavailable. Owner must check absence before CREATE_NEW; preserve any already-created pair. Delivery, new turn start, actual review, final verdict, publication and PM exact adoption are separate observations. PM must independently intake the final exact pair and update the shared records only when safe reads/validation are available; never use another role to bypass the PM environment blocker.
+
+Retain source behavior0/PASS0/FAIL0/NOT_RUN, historical Python395970 causeUNKNOWN/noRetry, sourcefakegateCLOSED_BEHAVIOR_NOT_RUN/fullQ0NO_GO/PROOFBLOCKED/12ACNOT_RUN/grantsCONSUMED, Phase1/2ACCEPTED3IN_PROGRESS. Wrapper/user-choice/actualquery/VM/build/runtime gates remain inactive. No commit/push/deploy/delete/DB reset/security changes.

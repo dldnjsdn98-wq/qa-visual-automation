@@ -1,0 +1,25 @@
+{
+  "name": "qa-visual-proto-isolated-20261014",
+  "services": {
+    "isolated-postgres": {
+      "image": "postgres:17-alpine",
+      "restart": "no",
+      "environment": {
+        "POSTGRES_DB": "qa_visual_proto_isolated",
+        "POSTGRES_USER": "qa_visual",
+        "POSTGRES_PASSWORD": "${QA_ISOLATED_DB_PASSWORD:?Provide a nonempty isolated development DB password in the process environment}"
+      },
+      "ports": ["127.0.0.1:5434:5432"],
+      "volumes": ["isolated_pgdata:/var/lib/postgresql/data"],
+      "networks": ["isolated_db"],
+      "healthcheck": {
+        "test": ["CMD-SHELL", "pg_isready -U \"$$POSTGRES_USER\" -d \"$$POSTGRES_DB\""],
+        "interval": "5s",
+        "timeout": "5s",
+        "retries": 15
+      }
+    }
+  },
+  "volumes": {"isolated_pgdata": {"external": false}},
+  "networks": {"isolated_db": {"driver": "bridge", "external": false}}
+}

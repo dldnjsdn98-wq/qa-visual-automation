@@ -1,0 +1,24 @@
+{
+  "status": "UNKNOWN_STOP_NO_OVERLAP",
+  "plan_sha256": "5dcb4babfa326c69ca681f1f36c7e975e582495adabd18422b29d003a760409c",
+  "child": null,
+  "wrapper": {
+    "pid": 56404,
+    "start_utc": "2026-10-31T11:21:09.4845201Z",
+    "invocation": "1c4c71ba-f109-4119-8870-ef8c8869b9a5"
+  },
+  "exit_code": null,
+  "child_exit_confirmed": false,
+  "io_drained": false,
+  "timed_out": false,
+  "termination_requests": 0,
+  "termination_error": false,
+  "collector_exit_code": 1,
+  "failure_code": "HOST_PATH_ABSENT_UNKNOWN",
+  "failure_stage": "VSWHERE_FILE",
+  "raw_stream_digests": [],
+  "raw_body_storage": "NONE; incomplete capture hashes cover completed chunks only",
+  "post_input_pins": false,
+  "no_retry": true,
+  "no_overlap": true
+}

@@ -1,0 +1,19 @@
+# CONTROL request_id supplement 독립08 인계
+
+2026-10-30 / ACCEPTED_NARROW_CONTRACT_SUPPLEMENT_AND_BINDING_PLAN / 필수수정0.
+상requestedgpt-6.1-sol/high actualunverified/branchcommitnull/rootC:/Dev/qa-visual-automation.
+Original08 01a06d9e-1f60-74e0-b8f2-c5af626c0f32 → PM01a06f36-8c18-7e01-8783-34f726415b9b.
+Report C:/Dev/qa-visual-automation/.orchestration/reports/REVIEW-DESKTOP-request-id-binding-supplement-20261030-01.md.
+
+02proposalwhole-read9249/8da565a5688fe1389cd5fff2b7aae55121cb96ef0de93a8aa8acda25454affd6와현재2module·IDtest부분/패키지/r3관련correlation-lifetime만대조. r3기존UUID문법주장금지:새좁은supplement로PM선택가능. 구현/시험PASS아님/채택·실행활성화0.
+정확decoded36ASCIIlowercasehyphenUUIDv4/variant[89ab],exacttype+length+fullmatch/newline37차단/no trimlowernormalizegenerate/escapeddecoded동일값만상관. error반드시sameexpectedcanonicalID/다른validID거부. 미래success/cancel/resultalias같은규칙일관이나이번payload·generator미구현. businessupload/run/root/transaction/handles/privatesessionID·persistedintent불변/UNKNOWNretryable·unusable/dispatchfalse·senderadmissiondomainpending유지.
+
+현재named근거상purehelper+synthetictests/privateNextpackage/실deployedexternal·persistedCONTROLconsumerbinding증거없음. 전체외부소비자부재증명아님/향후실호환성의존발견시별도처분/자동ID변환pending재작성·newIDretry금지. 기존opaquepositive129/144는옛의도적partial수락역사유지/미래sourcePASS승계0.
+
+Claim4existing(preflightmodule·error-module·각test)+NEWbindingtest만/productionhelper추가0. preflight에서exportsinglepredicate→errorimportpureacyclic/양실제inspector연결필수/복제regex0/기존rawparser·codes/limits리팩터0. error.safe_messageUnicode검사유지.
+
+선택명령3testfiles --testNamePattern 'desktop request-id binding'는향후해당prefix로모든신규·변경IDbehavior그룹을명명하면타당. 현재NEWtest없음/옛ID이름prefix없음이므로실제포함·실행수검증은미완료(설계제출결함아님). 후속리뷰에서선택counts/names와변경그룹대조/oldskipNOT_RUN/전체oldsuiteprefix재명명금지. Canonical기본fixture로unrelatedparserprobe의early-ID거부vacuity방지;멀티바이트검사는허용field/payload로의미보존. code-onlyexport단독검사부족/sameIDrequest→error·다른validID·allinvalidtypes/length/version/variant/newline/escapes/pending/UNKNOWNnoeffects필수. 이번추가시험0/별도PMactivation후1max2·type1.
+
+Named5pinsreport표/현source57193d96·2993e361/현testa9e42043·b9726caf불변/newbindingtestabsent. ownNEWpair만/source·shared4master변경0/시험runtimeDBnativeHTTPbrowserbuild설치ACL삭제commitpush0/Backenddeniedtemp·권한조사재개0/nevercontextsandbox_permissions0. 과거완료source리뷰/DB정책감사재개0/E7DBclosureUNKNOWN·소진·actual02미승인Phase3BLOCKED유지.
+PM내부채택→정확04claim/구현시험별도활성화→영향부source+기록결과리뷰. 이문서구현수락·새feature·권한활성화아님.
+

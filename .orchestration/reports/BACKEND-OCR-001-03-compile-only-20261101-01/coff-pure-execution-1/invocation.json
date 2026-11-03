@@ -1,0 +1,23 @@
+{
+  "fixture_packet_sha256": "54001ec332e55f698c9c9162997038c9f1240c1c8d708ed90a3ccab0cb85bbae",
+  "fix_packet_sha256": "1da43dd31b8c69fde50141c9334af918d7145c826a2c81a6cd6b378d79c172c0",
+  "basis_sha256": "90289f5a5ecf1450a531df679af9cebd918010c81b6ae06f1b23713917aa0bd0",
+  "observer_sha256": "72411cdff3e3a4067a785eed28af0aa4a76d79d9c4ded02df55bd5137058defb",
+  "matrix_sha256": "b757c6a7856693b200072a54a515a02d39ed0f41089407cb8da3451df09bb72d",
+  "script_utf8_length": 5350,
+  "script_sha256": "b23a0a818e8f32610fabdfdbf3452cc59b4fadef4e3c2760da130dc1befad720",
+  "single_command_argument": true,
+  "argv_count": 4,
+  "executable": "C:/Users/dldnj/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/powershell/pwsh.exe",
+  "cwd": "C:/Dev/qa-visual-automation",
+  "pre_pinned_and_held": 5,
+  "parent_streams_file_share": "Read only,no write/delete sharing",
+  "known_owned_conflict": false,
+  "capture_absent_before_start": true,
+  "authorized_invocations": 1,
+  "wrapper_pid": 30700,
+  "wrapper_start_utc": "2026-11-01T12:11:41.3135360Z",
+  "native_grants": "2of2 plus extra1 exhausted",
+  "no_retry": true,
+  "no_kill": true
+}

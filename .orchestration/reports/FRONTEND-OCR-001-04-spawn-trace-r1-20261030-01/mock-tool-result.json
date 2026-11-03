@@ -1,0 +1,7 @@
+{
+  "chunk_id": "9098c9",
+  "wall_time_seconds": 0.6211416,
+  "exit_code": 0,
+  "original_token_count": 227,
+  "output": "START_UTC=2026-10-30T09:29:45.6266187Z\r\nPASS identical receiver, options, extra args and return; bounded safe projection\nPASS identical synchronous error object rethrown; only allowlisted error class\nPASS synchronous fd sink failure cannot prevent spawn or replace return/error\nPASS unrelated commands pass through without logging\nPASS adjacent synthetic credentials and secret file/error values never log\nPASS unexpected file/error objects never serialize or coerce\nPASS throwing metadata getters do not replace the original result/error\nPASS record/call budget bounds output without limiting original calls\nPASS oversized argument vectors pass unchanged with no observation\nPASS no environment, child stream or asynchronous process stream access\nPASS default asynchronous child error behavior unchanged; no listener or emit patch\nMOCK_CHECKS_PASSED=11\nEND_UTC=2026-10-30T09:29:46.0454131Z\r\nEXIT_CODE=0\r\n"
+}

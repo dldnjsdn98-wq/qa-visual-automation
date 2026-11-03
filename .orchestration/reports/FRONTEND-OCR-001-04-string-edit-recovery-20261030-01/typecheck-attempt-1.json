@@ -1,0 +1,7 @@
+{
+  "chunk_id": "d5b1ce",
+  "wall_time_seconds": 3.7932011,
+  "exit_code": 2,
+  "original_token_count": 349,
+  "output": "START_UTC=2026-10-30T14:43:25.8473583Z\r\nCOMMAND=npm.cmd run typecheck -- --incremental false; QA_API_BASE_URL=empty; NODE_OPTIONS=inherited-private + approved trace-r1 require\r\n\n> qa-visual-automation-web@0.1.0 typecheck\n> tsc --noEmit --incremental false\n\ntests/string-edit-recovery.test.tsx(45,65): error TS2769: No overload matches this call.\r\n  Overload 1 of 2, '(role: ByRoleMatcher, options?: ByRoleOptions | undefined): HTMLElement', gave the following error.\r\n    Object literal may only specify known properties, and 'exact' does not exist in type 'ByRoleOptions'.\r\n  Overload 2 of 2, '(role: ByRoleMatcher, options?: ByRoleOptions | undefined): HTMLElement', gave the following error.\r\n    Object literal may only specify known properties, and 'exact' does not exist in type 'ByRoleOptions'.\r\ntests/string-edit-recovery.test.tsx(72,65): error TS2769: No overload matches this call.\r\n  Overload 1 of 2, '(role: ByRoleMatcher, options?: ByRoleOptions | undefined): HTMLElement', gave the following error.\r\n    Object literal may only specify known properties, and 'exact' does not exist in type 'ByRoleOptions'.\r\n  Overload 2 of 2, '(role: ByRoleMatcher, options?: ByRoleOptions | undefined): HTMLElement', gave the following error.\r\n    Object literal may only specify known properties, and 'exact' does not exist in type 'ByRoleOptions'.\r\nEND_UTC=2026-10-30T14:43:29.4579542Z\r\nEXIT=2\r\n"
+}

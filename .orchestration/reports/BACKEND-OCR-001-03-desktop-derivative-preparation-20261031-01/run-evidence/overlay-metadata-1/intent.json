@@ -1,0 +1,40 @@
+{
+  "status": "INTENT_BUDGET_CONSUMED",
+  "stage": "overlay-metadata-1",
+  "task": "BACKEND-OCR-001",
+  "owner": "03",
+  "purpose": "Fixed current Fresh crypto fixture validation; no native/product qualification",
+  "attempt": 1,
+  "maximum_attempts": 1,
+  "activation_id": "PM-CRYPTO-INITIAL-20261031-01",
+  "mode": "Initial",
+  "manifest_sha256": "f9b894276da1e50eef6e0c6e0dd708344dfc1b1a61aafb7051373cdb9a5b856d",
+  "review_path": "C:\\Dev\\qa-visual-automation\\.orchestration\\handoffs\\REVIEW-03-fixed-crypto-execution-20261031-01.md",
+  "review_sha256": "1b2dfefda0b44414e91f410c970878a30e56f868d924de0e2f9064eb5f73483e",
+  "caller_correlation_tag": "PM03-CRYPTO-INITIAL-20261031-01",
+  "wrapper_pid": 23204,
+  "executable": "C:\\Dev\\qa-visual-automation\\.venv\\Scripts\\python.exe",
+  "arguments": [
+    "-B",
+    "-c",
+    "import importlib.metadata as md, json, sys\nif sys.flags.optimize != 0:\n    raise RuntimeError(\"Audit requires optimization disabled\")\nfrom pathlib import Path\np = Path(sys.argv[1]).resolve()\npins = json.loads((p / \"candidate-verification-lock.json\").read_text(encoding=\"utf-8-sig\"))[\"packages\"]\ntarget = p / \"crypto-target\"\nexpected = {x[\"distribution\"].lower().replace(\"_\",\"-\"): x[\"version\"] for x in pins}\nfound = list(md.distributions(path=[str(target)]))\nassert len(found) == 7\nactual = {}\nfor d in found:\n    name = d.metadata[\"Name\"].lower().replace(\"_\",\"-\")\n    assert name not in actual and name in expected and d.version == expected[name]\n    assert Path(d.locate_file(\"\")).resolve() == target.resolve()\n    assert md.distribution(d.metadata[\"Name\"]).version == d.version\n    assert Path(md.distribution(d.metadata[\"Name\"]).locate_file(\"\")).resolve() == target.resolve()\n    actual[name] = d.version\nassert actual == expected\nprint(\"OVERLAY_METADATA_PASS packages=7; no product or crypto import\")\n",
+    "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01"
+  ],
+  "cwd": "C:\\Dev\\qa-visual-automation",
+  "environment_overrides": {
+    "PYTHONNOUSERSITE": "1",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "PYTHONPYCACHEPREFIX": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01\\unused-pycache",
+    "PYTEST_DISABLE_PLUGIN_AUTOLOAD": "1",
+    "PYTEST_ADDOPTS": "",
+    "PYTEST_PLUGINS": "",
+    "PYTHONHOME": null,
+    "PYTHONOPTIMIZE": null,
+    "PYTHONINSPECT": null,
+    "PYTHONPATH": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01\\crypto-target;C:\\Dev\\qa-visual-automation",
+    "TMP": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01\\pip-tmp",
+    "TEMP": "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01\\pip-tmp"
+  },
+  "started_at": "2026-10-31T04:35:38.5494688+00:00",
+  "tool_session": "Record actual exec tool session externally against caller_correlation_tag; this tag is not an actual tool session id"
+}

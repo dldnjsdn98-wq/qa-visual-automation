@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "task": "BACKEND-OCR-001",
+  "scope": "F1_P2_STATIC_CORRECTION_ONLY_NO_EXECUTION_ACTIVATION",
+  "requested_model": "gpt-6.1-sol/high",
+  "actual_model": "unverified",
+  "independent08": "F1_P2_DELTA_REREVIEW_PENDING",
+  "pm_exact_execution": "NOT_ACTIVATED",
+  "pins": [
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/minimal-abi-plan.json",
+      "length": 8513,
+      "sha256": "0a647bf59376af42848f767b67c7b5930904ca93f6d671cbc3f8afdb52cfca08"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/minimal-abi-preparation.md",
+      "length": 14155,
+      "sha256": "103f0173c9d06f8904ede5efe149dbc7743db80914113af6e63b4efb04c72100"
+    }
+  ],
+  "future_command": {
+    "cwd": "C:/Dev/qa-visual-automation",
+    "executable": "C:/Users/dldnj/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/powershell/pwsh.exe",
+    "argv": [
+      "-NoProfile",
+      "-NonInteractive",
+      "-File",
+      "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/run-minimal-abi.ps1",
+      "-PlanSha256",
+      "0a647bf59376af42848f767b67c7b5930904ca93f6d671cbc3f8afdb52cfca08"
+    ]
+  },
+  "actual_validation": {
+    "parsefile_tool_chunk": "c04621",
+    "parsefile_exit": 0,
+    "runner_errors": 0,
+    "parsefile_invocations": 1,
+    "pin_tool_chunk": "28389f",
+    "pin_check_exit": 0,
+    "pin_check_invocations": 1,
+    "current_pins": 12,
+    "pin_mismatches": 0,
+    "other_pins_unchanged": 11,
+    "preserved_files": 4,
+    "preserved_mismatches": 0,
+    "preflight_staging_compiler_link_native": "NOT_RUN",
+    "lifetime_fault_path_and_lexical_function_behavior": "NOT_RUN",
+    "checker": "UNCHANGED_NO_NEW_EXECUTION"
+  },
+  "new_files": [
+    ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/minimal-abi.cc",
+    ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/run-minimal-abi.ps1",
+    ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/assert-minimal-abi-pe.ps1",
+    ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/minimal-abi-plan.json",
+    ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/minimal-abi-preparation.md",
+    ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/minimal-abi-submission.json"
+  ],
+  "residual": "08 F1/P2 delta rereview then PM exactactivation;no runner/preflight execution now;outer real caller completion remains required",
+  "created_utc": "2026-11-01T00:36:57.2331071+09:00",
+  "prior_validation": {
+    "parsefile_exit": 0,
+    "pin_check": "12 MATCHED",
+    "runner_errors": 0,
+    "checker_errors": 0,
+    "pe_checker_runtime": "NOT_RUN",
+    "parsefile_tool_chunk": "ccef8d",
+    "compiler_preflight_staging_build": "NOT_RUN"
+  },
+  "static_correction": {
+    "requested_model": "gpt-6.1-sol/high",
+    "actual": "unverified",
+    "review_turn": "01a1929c-d72f-7d10-8375-a529863f1865",
+    "findings": [
+      "F1 P1 same-live-caller lifetime/IO retention including uncertain Start",
+      "P2 lexical local root before any raw-path I/O"
+    ],
+    "changed_files": [
+      "run-minimal-abi.ps1",
+      "minimal-abi-plan.json",
+      "minimal-abi-submission.json",
+      "minimal-abi-preparation.md"
+    ],
+    "preserved": "minimal-abi-before-review-F1-P2/ four byte-exact originals",
+    "parsefile_exact_command": "$qaFile='C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/run-minimal-abi.ps1'; $qaTokens=$null; $qaErrors=$null; [void][Management.Automation.Language.Parser]::ParseFile($qaFile,[ref]$qaTokens,[ref]$qaErrors); [ordered]@{purpose='F1_P2_STATIC_SYNTAX_ONLY';attempt=1;file=$qaFile;sha256=(Get-FileHash -LiteralPath $qaFile).Hash.ToLowerInvariant();error_count=$qaErrors.Count;errors=@($qaErrors|ForEach-Object{$_.Message});runner_invoked=$false}|ConvertTo-Json -Depth 3 -Compress; if($qaErrors.Count){exit 1}",
+    "pin_check_exact_command": "$qaRoot='C:/Dev/qa-visual-automation'; $qaOwn=Join-Path $qaRoot '.orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01'; $qaPlan=Get-Content -LiteralPath (Join-Path $qaOwn 'minimal-abi-plan.json') -Raw|ConvertFrom-Json; $qaBefore=Get-Content -LiteralPath (Join-Path $qaOwn 'minimal-abi-before-review-F1-P2/minimal-abi-plan.json') -Raw|ConvertFrom-Json; $qaBad=@(foreach($qaPin in $qaPlan.pins){$qaFile=Join-Path $qaRoot $qaPin.path; if((Get-Item -LiteralPath $qaFile).Length -ne $qaPin.length -or (Get-FileHash -LiteralPath $qaFile).Hash.ToLowerInvariant() -cne $qaPin.sha256){$qaPin.path}}); $qaChanged=@(foreach($qaPin in $qaPlan.pins){$qaOld=$qaBefore.pins|Where-Object path -ceq $qaPin.path; if($qaOld.sha256 -cne $qaPin.sha256 -or $qaOld.length -ne $qaPin.length){$qaPin.path}}); $qaOriginal=@{ 'minimal-abi-plan.json'='2f64d90a45be25335c28352083f30b7a8f332496bf7870a6a5c638af8a89514f'; 'minimal-abi-submission.json'='0df804cbdc7f6406676edff1d5b76ccfbf67db459a5f75a31dc15c11969aefee'; 'minimal-abi-preparation.md'='7d6a874bbfc02e38770a0200b873bf66611687158e3c58fb953c537bd88f0da2'; 'run-minimal-abi.ps1'=($qaBefore.pins|Where-Object path -like '*/run-minimal-abi.ps1').sha256 }; $qaBackupBad=@(foreach($qaName in $qaOriginal.Keys){if((Get-FileHash -LiteralPath (Join-Path $qaOwn ('minimal-abi-before-review-F1-P2/'+$qaName))).Hash.ToLowerInvariant() -cne $qaOriginal[$qaName]){$qaName}}); [ordered]@{purpose='F1_P2_STATIC_PINS_AND_PRESERVED_EVIDENCE_ONLY';attempt=1;checked_pins=$qaPlan.pins.Count;mismatches=$qaBad;changed_pinned_inputs=$qaChanged;other_pinned_inputs_unchanged=11;preserved_files=4;preserved_mismatches=$qaBackupBad;runner_or_functions_invoked=$false}|ConvertTo-Json -Depth 4 -Compress; if($qaBad.Count -or $qaBackupBad.Count -or $qaChanged.Count -ne 1){exit 1}",
+    "cwd": "C:/Dev/qa-visual-automation",
+    "syntax_and_pin_invocations_each": 1,
+    "outer_executor_contract": "Future exec_command yield_time_ms1000;retain returned session,observe samecaller,no auto timeout cancellation/kill/closure;not execution authority",
+    "lifetime_exit": "exit1 only after ownedexit+exitcode and COPY/FLUSH/asyncDISPOSE success;unresolvable start/capturefault keeps samecaller alive;externalinterrupt destroys guarantee and remainsUNKNOWN",
+    "installation_status": "Later coordinator completion already exists per PM correction;no additional notification wait;installerexit/reboot/globalquiescence remainUNKNOWN",
+    "sidecar": "One sol/medium read-only lexical checklist;no tool calls/writes,actualunverified;closed",
+    "corrected_utc": "2026-10-31T15:51:38.8646710+00:00"
+  }
+}

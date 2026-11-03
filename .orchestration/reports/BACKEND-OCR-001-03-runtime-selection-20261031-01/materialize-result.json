@@ -1,0 +1,16 @@
+{
+  "status": "STRUCTURAL_SELECTION_ONLY",
+  "exit_code": 0,
+  "tool_chunk": "645252",
+  "candidate": {
+    "path": ".orchestration/reports/BACKEND-OCR-001-03-runtime-selection-20261031-01/candidate-verification-lock.json",
+    "length": 381960,
+    "sha256": "b43edd2ef130b89ed8c32925043b86b417ce583ba77b6bdab7766c6979b5f905"
+  },
+  "runtime_members": 33,
+  "native": 31,
+  "stdlib_members": 599,
+  "collect_staging_build": "NOT_RUN",
+  "runtime_execution": "NOT_RUN",
+  "qualification": "UNKNOWN"
+}

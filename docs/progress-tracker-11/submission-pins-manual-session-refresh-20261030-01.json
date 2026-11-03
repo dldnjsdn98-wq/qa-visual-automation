@@ -1,0 +1,103 @@
+{
+  "owner": "11",
+  "status": "READY_FOR_MANUAL_DATA_TEXT_REVIEW",
+  "requestedModel": "gpt-6.1-sol/medium",
+  "actualModel": "unverified",
+  "snapshotAt": "2026-10-30T14:33:06.605Z",
+  "files": [
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/tracker-input.json",
+      "bytes": 32222,
+      "sha256": "5df70859e6c596fb0f1639e414092d95b2de95a7ccfe285cb93e15fdcda3385a"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/tracker-template.html",
+      "bytes": 76620,
+      "sha256": "558d9b1b84afeac3a0ac5eea4009909b3e3ded29df2a9e4a82da1865db6e59c6"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/manual-session-refresh-evidence-20261030-01.json",
+      "bytes": 22479,
+      "sha256": "512fdfd44e0aa5230b2af8d87ed983bdb41823f8f53004d05e7198dc1d70270a"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/MANUAL_SESSION_REFRESH_HANDOFF-20261030-01.md",
+      "bytes": 3891,
+      "sha256": "c446b2182a20ee18147364587c2eef716eba3b28777277c45b8ce858173a3c31"
+    }
+  ],
+  "history": [
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/history/manual-session-refresh-20261030-01/index.html",
+      "bytes": 94112,
+      "sha256": "ae963fa44f5ef7cda58a51cf158e9f2b1abf954b42accff0c32366d929fbc757"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/history/manual-session-refresh-20261030-01/tracker-state.json",
+      "bytes": 27056,
+      "sha256": "84839a675984c3b0c965e07cd1784af758afbc3174b31386189b827720d6f435"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/history/manual-session-refresh-20261030-01/tracker-input.json",
+      "bytes": 26771,
+      "sha256": "a9cfbc3dc0a0acbac88a3b56380f7f3eeff0b5fed1edd87e9f14d1b4441ed1a4"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/history/manual-session-refresh-20261030-01/tracker-template.html",
+      "bytes": 74128,
+      "sha256": "1cacc79017fa23a656ce738bbdd664f1e2eedac38d2a6b42e7908b25aa6fa03d"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/history/manual-session-refresh-20261030-01/submission-pins-session-progress-publication-20261030-01.json",
+      "bytes": 1890,
+      "sha256": "2a67f97ec669b5aa6a399559a227290ee23d1ff0093d32a1a98c47a1c7fafc88"
+    }
+  ],
+  "protectedSources": [
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/session-progress.cjs",
+      "bytes": 4714,
+      "sha256": "b6002516d18a92a6e57ed4e769b8637b296d0b036fc577610b5a6435b8ba0268"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/tracker-model.cjs",
+      "bytes": 11610,
+      "sha256": "b482cafcebd40333ba3e88362e6f0babad1062928b608b532a3a17bbd1b8f5ea"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/publish-tracker.cjs",
+      "bytes": 3802,
+      "sha256": "71aa013e6b5f526bfdd3fc086f89740afc58e831f6caf6b51f1054e708a322d4"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/tracker-input.schema.json",
+      "bytes": 12444,
+      "sha256": "026a4069534eb2adbaa2a59102d3f6b94bf5a020918e30317fc76cade08cd469"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/docs/progress-tracker-11/tracker-state.schema.json",
+      "bytes": 13588,
+      "sha256": "ce073ff22bdcc1e5cf65a91912a2e97ce7a05f833c09d5aa5e7adc060bf64966"
+    }
+  ],
+  "preservation": {
+    "priorEventsPreserved": true,
+    "priorLogsPreserved": true,
+    "policyPreserved": true,
+    "refreshPreserved": true,
+    "sharedCodeUnchanged": true,
+    "renderCodeUnchanged": true,
+    "publishedHtmlUnchanged": true,
+    "publishedStateUnchanged": true,
+    "priorEventCount": 12,
+    "priorLogCount": 26
+  },
+  "currentPublication": 4,
+  "expectedPublication": 5,
+  "currentContent": 5,
+  "draftContent": 6,
+  "command": "node docs/progress-tracker-11/publish-tracker.cjs",
+  "maximumPublicationInvocations": 1,
+  "tests": "NOT_RUN",
+  "publication": "NOT_RUN"
+}

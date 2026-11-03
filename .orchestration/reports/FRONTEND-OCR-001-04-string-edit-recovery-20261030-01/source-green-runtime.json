@@ -1,0 +1,7 @@
+{
+  "chunk_id": "98f527",
+  "wall_time_seconds": 0.253488,
+  "exit_code": 0,
+  "original_token_count": 126,
+  "output": "[\r\n  {\r\n    \"path\": \"frontend/components/catalog.tsx\",\r\n    \"bytes\": 9531,\r\n    \"sha256\": \"68171BA591441C47503026429F7EA1F22AFEF21642B0345AF589460AA5F22EB5\"\r\n  },\r\n  {\r\n    \"path\": \"frontend/components/strings.tsx\",\r\n    \"bytes\": 8578,\r\n    \"sha256\": \"7EB5E71719D4ED101F85C4AE47F458E5B73538E3D8FEEB7CC18ADDCCBEBAD12A\"\r\n  },\r\n  {\r\n    \"path\": \"frontend/tests/string-edit-recovery.test.tsx\",\r\n    \"bytes\": 5775,\r\n    \"sha256\": \"B5B2EAABD06BF2F7F14256312A515ACD4119EFB8F0C27F7F4A69B77CDF97CA63\"\r\n  }\r\n]\r\n"
+}

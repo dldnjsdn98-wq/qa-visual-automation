@@ -1,0 +1,11 @@
+{
+  "permission": {
+    "actualSession": "danger-full-access / never (developer context); sandbox_permissions omitted",
+    "repositoryRequested": "workspace-write / never (.codex/config.toml); no override/hotreload assertion"
+  },
+  "claimsAbsentRaw": "37c636",
+  "discoveryDenial": "e14ece: filename search mistakenly included .orchestration/reports and received seven AccessDenied(os error5) paths. No reaccess/bypass; continued exact owned paths only.",
+  "sharedProjection": "5168bc: relevant shared-state search produced oversized single-line JSON; output PARTIAL/truncated, not a complete shared-state audit. No re-dump or mutation.",
+  "metadataFailure": "4a10d4: hash-only PowerShell foreach piped directly produced ParserError: An empty pipe element is not allowed. No tests executed. Corrected expression via assignment, source pins captured10e8f9.",
+  "authorizations": "Exact PM feature/test activation; requested gpt-6.1-sol/high, actual unverified; no new Postman/API/runtime execution"
+}

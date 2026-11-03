@@ -1,0 +1,60 @@
+{
+  "cutoffAt": "2026-11-01T08:17:00.115Z",
+  "reason": "One current refresh after elapsed interval;no accumulated catch-up executions",
+  "before": [
+    {
+      "path": "docs/progress-tracker-11/tracker-input.json",
+      "stored": "docs/progress-tracker-11/history/hourly-refresh-20261101-162601/tracker-input.json",
+      "bytes": 48266,
+      "sha256": "0e18bede0e50e96ff97eb9105d540454903bb7ee14dccf36f162f56961a09f9a"
+    },
+    {
+      "path": "docs/progress-tracker-11/tracker-template.html",
+      "stored": "docs/progress-tracker-11/history/hourly-refresh-20261101-162601/tracker-template.html",
+      "bytes": 77992,
+      "sha256": "1f928a19bce62be6943c046076572f713893a5147664cbafba6697ed026ec198"
+    },
+    {
+      "path": "docs/progress-tracker-11/tracker-state.json",
+      "stored": "docs/progress-tracker-11/history/hourly-refresh-20261101-162601/tracker-state.json",
+      "bytes": 48552,
+      "sha256": "3859cc66bb0b4b4177b3c142cccf36474e412118ca19cdaed17cc59e94bba3ca"
+    },
+    {
+      "path": "docs/progress-tracker-11/index.html",
+      "stored": "docs/progress-tracker-11/history/hourly-refresh-20261101-162601/index.html",
+      "bytes": 118027,
+      "sha256": "68af0ef75453ea7b55f05e9d32aa04df479ddbc9725d2b8c809566243ab37e76"
+    }
+  ],
+  "sources": [
+    {
+      "path": ".orchestration/EXECUTION_BOARD.json",
+      "stored": "docs/progress-tracker-11/history/hourly-refresh-20261101-162601/EXECUTION_BOARD.json",
+      "bytes": 128785,
+      "sha256": "9504f2629c589009780496034c31e1691750602eac22967c8c12f6cf2d60a37e"
+    },
+    {
+      "path": "AGENTS.md",
+      "stored": "docs/progress-tracker-11/history/hourly-refresh-20261101-162601/AGENTS.md",
+      "bytes": 43462,
+      "sha256": "5afc4b237e5b57b0736bf7559db8dab0397e97db38099935cf8cfd78f13bd749"
+    }
+  ],
+  "boardUpdatedAt": "2026-11-01T02:10:53.6709953+09:00",
+  "waitUser": [],
+  "policyDelta": "Compared previous captured AGENTS;only added newline,no instruction delta",
+  "draft": [
+    {
+      "path": "docs/progress-tracker-11/tracker-input.json",
+      "bytes": 48284,
+      "sha256": "171bfc12182a8797266da8770b216d6ba3c72f124fb256129c69d10e10dbce18"
+    },
+    {
+      "path": "docs/progress-tracker-11/tracker-template.html",
+      "bytes": 78000,
+      "sha256": "bba17f8a48ba67395819162e8ea10d3a8a984fedc13579047206b74a5628ed27"
+    }
+  ],
+  "validation": "validateInput/baseline19 bindingPASS;pending0;tests/browser/publishNOT_RUN"
+}

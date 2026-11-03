@@ -1,0 +1,23 @@
+{
+  "scope": "11 cutoff data/text local publication only",
+  "review": ".orchestration/handoffs/REVIEW-11-board-session-refresh-20261031-01.md",
+  "review_sha256": "297338795748aaa4b4a3f71cb417dc42909267c37bba404c6dce748082d801ee",
+  "disposition": "DATA_TEXT_ADOPTED; PM_EXPLICIT_PROSPECTIVE_AGENTS_BINDING",
+  "historical_agents_sha256": "c8c5e9e9ef27f19090c6e206dbcc14eaf7e0d73f111f5af30b2cb0b219c3f739",
+  "live_agents_sha256": "a628402ec1550d7526e38929342842b93f160e4fa28da77d60d5eaf5e7a17696",
+  "live_agents_bytes": 41799,
+  "drift_assessment": "Only PM short-cycle policy added; prior instructions suffix compared equal. Historical cutoff snapshot remains unchanged. New policy preserves publication ownership/review/one-shot/exit/UNKNOWN gates.",
+  "preflight": "Stored source9 preserve original pins. Live AGENTS compare new explicit pin; other live8 and submission/history/protected/baseline compare original pins. Any further mismatch launch0; no repair.",
+  "command": "node docs/progress-tracker-11/publish-tracker.cjs",
+  "cwd": "C:/Dev/qa-visual-automation",
+  "maximum_invocations": 1,
+  "owner": "11",
+  "expected_content": 7,
+  "expected_publication": 6,
+  "status": "AUTHORIZED_NOT_EXECUTED",
+  "failure": "STOP; no retry/repair; preserve partial evidence",
+  "allowed_writes": "index.html/tracker-input.json/tracker-state.json/new publication receipt plus own result only",
+  "evidence": "UTC command/cwd/raw output/terminal exit; receipt/output hashes/canonical binding/sourceDigest/cutoff",
+  "tests": "NOT_RUN",
+  "historical_grants": "UNCHANGED"
+}

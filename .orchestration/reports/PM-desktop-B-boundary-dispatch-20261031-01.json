@@ -1,0 +1,25 @@
+{
+  "operations": [
+    {
+      "keys": [
+        "desktop_B_boundary_preparation_20261031"
+      ],
+      "expected": null,
+      "value": {
+        "status": "02_BOUNDARY_DESIGN_RUNNING",
+        "consumer_sha256": "bda2b40eeb536ef0ea8afaaf0f525dd6fa302d850d56a7ce220149eee4a5e303",
+        "tests": "NOT_RUN",
+        "runtime_authorized": false,
+        "actual": "unverified",
+        "E7_dependency": false,
+        "consumer": ".orchestration/handoffs/FRONTEND-OCR-001-04-desktop-B-consumer-20261031-01.md",
+        "turn": "01a18f93-f37f-7f61-b16c-0864f4424c84",
+        "owner_decision": "03 proposed backend7/native2/test1 reserved;04 existing nine main/preload/package/build claims retained; no product activation",
+        "producer": ".orchestration/handoffs/BACKEND-OCR-001-03-desktop-B-producer-20261031-01.md",
+        "requested_model": "gpt-6.1-sol/xhigh",
+        "producer_sha256": "25569435a349ce6882855c1c6ea6195301a330e75af167a9280c382120e0d01f",
+        "start_observed": true
+      }
+    }
+  ]
+}

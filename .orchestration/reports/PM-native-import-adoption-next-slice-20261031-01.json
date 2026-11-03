@@ -1,0 +1,13 @@
+{
+  "actual": "unverified",
+  "execution": "NOT_AUTHORIZED",
+  "scope": "Minimal existing runtime selection/signature boundary decision for next concrete implementation; no broad redesign",
+  "turn": "01a190e8-0b4a-7511-9a71-5ed2f6fe7396",
+  "review_sha256": "f6af8651270d2ab7cfded44eda11ea2d1ba743ec8094a8e00fc08829f1f8e41e",
+  "adoption": "STATIC_NATIVE_IMPORT_SOURCE_AND_48PASS_ONLY",
+  "start_observed": true,
+  "owner": "02",
+  "shared_sync": "WINERROR5_NOT_RETRIED",
+  "requested_model": "gpt-6.1-sol/high",
+  "status": "RUNNING"
+}

@@ -2,6 +2,61 @@
 
 Run all commands from the repository root. Python >=3.12,<3.13 is required; use the project .venv. If absent, create it with py -3.12 -m venv .venv (or a verified Python 3.12 interpreter). Do not copy a virtual environment from another location.
 
+## Windows prototype connection/setup (2026-10-09)
+
+This prototype uses the repository-root `.venv` with Python 3.12. The commands
+below are operator instructions; they do not imply an installed or qualified
+environment. Startup does not install dependencies, migrate or start the runner.
+Use the hash-locked installation below; create a missing environment explicitly
+as described above. Database provisioning and credentials remain operator setup.
+
+From the repository root, start the API explicitly:
+
+    .\.venv\Scripts\python.exe -m uvicorn backend.app.main:app --host 127.0.0.1 --port 8001
+
+For the existing frontend development setup, set
+`NEXT_PUBLIC_API_BASE_URL=http://127.0.0.1:8001` in its local environment and run
+`npm.cmd run dev` from `frontend/` when dependencies are already installed.
+The development UI is at `http://localhost:3001` (or `http://127.0.0.1:3001`);
+both origins are allowed by the API. API schema is at `/docs` and `/openapi.json`.
+
+- `/health` is application liveness: `{"status":"ok"}` does not check the DB.
+- Prototype `/ready` requires DB connectivity and a migration revision matching
+  the current repository migration head, retaining `{"status":"ready"}` on
+  success and `503` with `{"detail":"Database unavailable"}` otherwise.
+  Apply `alembic upgrade head` explicitly only to the intended operator-approved
+  database; startup never applies migrations automatically.
+- DB readiness never means actual OCR is qualified. List
+  `/api/v1/projects/{project_id}/ocr-profiles` and inspect availability separately.
+  Only the exact qualified production profile/digest and deployment admission
+  gate described below can permit execution; fixtures cannot establish it.
+  A listed `AVAILABLE` profile is an admission projection, not proof that this
+  environment's native dependencies, models or inference are currently ready.
+
+Keep the existing schema and request/poll/result contract: POST to
+`/api/v1/projects/{project_id}/screenshots/{screenshot_id}/verification-runs`,
+then poll the returned `Location` (respect `Retry-After`). Read `/{run_id}/ocr`,
+`/{run_id}/ocr/regions` and `/{run_id}/verification` under that collection;
+results remain unavailable until atomic publication. See the OCR section below
+for creation/replay semantics and profile prerequisites.
+
+The runner is a separate, explicitly supervised process, never started by API
+startup. Once its DB, storage, runtime and exact profile gate are prepared:
+
+    .\.venv\Scripts\python.exe -m backend.app.workers.ocr
+
+API and runner need the same `POSTGRES_DB`, `POSTGRES_USER`, `POSTGRES_PASSWORD`,
+`DATABASE_HOST`, `DATABASE_PORT` and `STORAGE_ROOT` settings (defaults below).
+For admitted OCR they also need `QA_OCR_ADMISSION_PATH`,
+`QA_OCR_ADMISSION_SHA256`, `QA_OCR_WORKER_TARGET` and `QA_OCR_RELEASE_ID` as
+specified below. These are key names only; keep real credentials and assertion
+contents out of version control. Missing admission keeps profiles unavailable.
+`QA_OCR_*` keys are read directly from the process environment, rather than the
+DB/storage `.env` settings loader; set admission keys in both API and runner
+shells. The runner additionally needs `QA_OCR_MODEL_ROOT` for the immutable model
+root required by the exact registered profile. Real native readiness must be
+verified separately in the intended environment; this section claims no OCR run.
+
 ## Reproducible installation and startup
 
     .\.venv\Scripts\python.exe -m pip install --require-hashes -r backend/requirements.lock

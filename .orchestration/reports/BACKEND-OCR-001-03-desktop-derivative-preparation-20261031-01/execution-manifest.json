@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "kind": "FIXED_CRYPTO_EXECUTION_PREPARATION_NOT_AUTHORITY",
+  "owner": "03",
+  "task": "BACKEND-OCR-001",
+  "requested_model": "gpt-6.1-sol/high",
+  "actual_model": "unverified",
+  "created_at": "2026-10-31T13:20:19.8222810+09:00",
+  "root": "C:/Dev/qa-visual-automation",
+  "artifacts": [
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01/source-binding.json",
+      "length": 4366,
+      "sha256": "d68680f80a5686915ebd3eb5b22d197c3b0687fae7bdf3da07d0e5887db3df3c"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01/candidate-verification-lock.json",
+      "length": 11759,
+      "sha256": "ec7bc81ce61bf7ebedf711e78c87cbcb9a49f0769540ec1db44ed095e8b8ea5d"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01/build-input-map.json",
+      "length": 4962,
+      "sha256": "25d4b922aa846e0775b77aaa0f1728f0c66f1d689473efce9b34b7360c0c66b6"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01/crypto-requirements.txt",
+      "length": 667,
+      "sha256": "e5d1ccb9609182ed54bd35d8b7ef63ee503bedd46f7c2e0b0687d2b7b73edb93"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01/base-pytest-metadata.json",
+      "length": 5537,
+      "sha256": "04a5183ebcbbae75b2d5ee44ebc8039fb10128cef2d4e6d02ba65af823082b26"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01/dependency-plan.json",
+      "length": 16155,
+      "sha256": "755db20e4f48fd69c3bca0fad057371f5f4646c71a38498400bafa6c4ee4f50d"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01/run-fixed-crypto-test.ps1",
+      "length": 22049,
+      "sha256": "d53806d0fe8c6c1c53ebd1d360e991623c36e73320c2ce82b93d15c77a3f1740"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01/execution-handoff.md",
+      "length": 5455,
+      "sha256": "da7e53637bbe5b48147eae26dbf2277fcf305626f2427c69f99ca79624ff9146"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01/preparation-manifest.json",
+      "length": 3592,
+      "sha256": "627f04a68a741b9ba2133fd0f7e54696ba7b1473041008157c2ee9e3ccb5cd09"
+    },
+    {
+      "path": ".orchestration/handoffs/BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01.md",
+      "length": 6998,
+      "sha256": "9164f2f66db703f54621821d453f9dd5fcde7b6b7cfb89c2e3cb5ba0175bd80d"
+    }
+  ],
+  "checkpoint_manifest_sha256": "627f04a68a741b9ba2133fd0f7e54696ba7b1473041008157c2ee9e3ccb5cd09",
+  "checkpoint_handoff_sha256": "9164f2f66db703f54621821d453f9dd5fcde7b6b7cfb89c2e3cb5ba0175bd80d",
+  "exact_executable": "C:/Users/dldnj/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/powershell/pwsh.exe",
+  "exact_script": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01/run-fixed-crypto-test.ps1",
+  "initial_arguments": [
+    "-NoLogo",
+    "-NoProfile",
+    "-NonInteractive",
+    "-File",
+    "<exact_script>",
+    "-Mode",
+    "Initial",
+    "-ManifestSha256",
+    "<submitted final SHA256>",
+    "-ActivationId",
+    "<exact new PM activation ID>",
+    "-ReviewEvidencePath",
+    "<actual accepted08 handoff absolute path>",
+    "-ReviewSha256",
+    "<exact review SHA256>",
+    "-CallerCorrelationTag",
+    "<unique caller correlation; actual exec session retained externally>"
+  ],
+  "scope": "Prospective Initial full-chain activation after one independent review; each stage conditional on successful predecessor. No authority exists from this manifest.",
+  "stages": [
+    "interpreter-1",
+    "download-1",
+    "wheel-audit-1",
+    "offline-install-1",
+    "overlay-metadata-1",
+    "pytest-1"
+  ],
+  "maximum_stage_invocations": 1,
+  "pytest_maximum_invocations": 2,
+  "second": "Separate exact PM activation, confirmed first nonzero test terminal and successful dependency stages; no rerun after first exit0; no unknown terminal/cleanup/reset",
+  "verification": {
+    "powershell_parse_errors": 0,
+    "original_artifacts_matched": 6,
+    "checkpoint_pins_matched": 2,
+    "source_extra_pins_matched": 21,
+    "record_schema_supported": true,
+    "wrapper_and_python_execution": 0,
+    "execution_artifacts_present": 0,
+    "source_hash_check_command": "47aee7 before failed manifest assembly; no manifest written by that failed assembly"
+  },
+  "actual_operations": {
+    "download": 0,
+    "HTTP": 0,
+    "install": 0,
+    "wrapper_execution": 0,
+    "Python_execution": 0,
+    "package_import": 0,
+    "pytest": 0,
+    "build": 0,
+    "native": 0,
+    "load": 0,
+    "start": 0,
+    "provision": 0,
+    "DB": 0,
+    "ACL": 0,
+    "delete": 0
+  },
+  "unresolved_execution_sessions": "NONE_CREATED; all preparation exec calls completed. No wrapper/child/test/install was launched.",
+  "independent_review": "PENDING minimal crypto path only; product build/native derivative completion not a prerequisite",
+  "next": "PM ->08 minimal final path review -> exact PM activation -> actual fixture results/necessary review -> next existing implementation",
+  "self_hash": "Excluded to avoid cycle; externally supplied ManifestSha256 binds this whole final manifest"
+}

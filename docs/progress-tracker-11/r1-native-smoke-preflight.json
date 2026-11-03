@@ -1,0 +1,30 @@
+{
+  "timeUtc": "2026-10-29T23:55:01.6519586Z",
+  "scope": "One exact PM native smoke",
+  "activation": "C:/Dev/qa-visual-automation/.orchestration/handoffs/PM-progress11-r1-native-smoke-20261030-01.md",
+  "all17PinsMatch": true,
+  "manifestSha256": "eb327547e0a0b1a37ec4e335467edfca0bee899c3d9643ddc5ebc9eb057d9d25",
+  "htmlSha256": "cd756f218793446d6df5ce868c840b0437f26bdfaa062b75891c77c7af94046d",
+  "previewSha256": "266cc6db3e1dc7c2f6a6b832e881fb738865e17c07ea186d715947f64f02672e",
+  "expectedRecord": {
+    "id": "note-fbfc4cfa-3553-4290-8a70-c33985604434",
+    "date": "2026-10-30T08:26",
+    "role": "11",
+    "status": "done",
+    "title": "11 로컬 페이지 브라우저 동작 확인",
+    "body": "실제 브라우저에서 기록 추가·저장·재열기·수정·검색을 확인했습니다. <img src=x onerror=alert(1)> 는 텍스트로 표시하는 검증 입력입니다. 제품 runtime/API/DB 시험은 NOT_RUN.",
+    "evidence": "docs/progress-tracker-11/verification.md · 실제 UI 확인 후 결과 기록",
+    "updatedAt": "2026-10-29T23:26:47.421Z"
+  },
+  "command": "node docs/progress-tracker-11/preview.cjs",
+  "cwd": "C:/Dev/qa-visual-automation",
+  "nodeStarts": 1,
+  "reloads": 1,
+  "saves": 1,
+  "settlementLimitSeconds": 30,
+  "ownedStopRequests": 1,
+  "terminalLimitSeconds": 30,
+  "retryAllowed": false,
+  "requestedModel": "gpt-6.1-sol/medium",
+  "actualModel": "unverified"
+}

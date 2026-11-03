@@ -1,0 +1,15 @@
+# PREP-HYPERV-READINESS-001 — human console evidence supplement
+
+ACTIVE_EVIDENCE_SUPPLEMENT_ONLY;existing03/root C:/Dev/qa-visual-automation. Medium/gpt-6.1-sol/medium requested actualunverified: attribution and bounded publication, no code logic. SameTaskID;done7IDfix/02/08contract not reopened. Read liveAGENTS/docs/prompts/03_backend.md.
+
+PM directlyread source「지시」01a0d49d-f040-7e93-954c-25fcebdae0a8 turn01a1069a-bf50-7831-9741-24729ff4056e: exact root and .venv/Scripts/python.exe -m pytest .orchestration/reports/PREP-HYPERV-READINESS-001-03/test_readiness_policy.py -q --tb=short instructed. Next human01a1069b-3d32-75d1-90b6-185c926fbbac says186passedin0.53s. Provenance DIRECT_HUMAN_REPORT, not03/PMtool execution. Fullsuite clean summary reported;exit/rawreceipt/runtime executionhash/exacttime unknown. Message timestamp is report context, not execution time. Do not infer F/T per-case results or independent ACCEPTED.
+
+PM current16explicit artifact hash-size intake matches238241bytes;manifest .orchestration/reports/PM-hyperv-console186-current-intake-20261004-01.json/result paired. Correctedtest0cee1488acb9a50f8163c504e973a51d9ee99439c8b43a820a8bc2e59dab56bf/44209 stillmatches priorcorrection/intake;mtime observed2026-10-04T10:29:56Z. This is contextual continuity, not retroactive run hash. All originalfailure/oldfake-results and7IDcorrection evidence remain protected.
+
+Own ONLY NEW .orchestration/reports/PREP-HYPERV-READINESS-001-03-console186-01/user-console-receipt.json (UTF8<=2048bytes) and NEW paired reports/PREP-HYPERV-READINESS-001-03-console186-01.md andhandoffs/PREP-HYPERV-READINESS-001-03-console186-01.md (eachUTF8<=600bytes). Write concise references, not duplicate transcripts or allcodepins. Currentrole summaries63972;newpaired<=1200 keeps<=65536. JSON is separately attributed evidence, not summary;record actualpublication accounting. No cycles/selfhash. Submit3freshpins.
+
+JSON mustrecord humanID/source/context command,186/0.53, USER_REPORTED, agent_executionNOT_RUN, executed_source_sha256null/exitnull/timeunknown, current_source_sha2560cee...56bf clearly separate, noindependentacceptance, current source continuity anchoredtoPMnamedmanifest, earlierappfailures historical. Current requirement mapping verification remains08 responsibility. Traceability gaps remain explicit, not claimed repaired.
+
+No source/test/helper/agent/payload/code/legacyreport/manifests/fake-results/invocation edits. No pytest/collection/start/hostprobe/runtimefallback/installation/venv/security/ACL/network/native/parser/management execution or newhumanrequests. StaticGet-Content/Get-FileHash/Get-Item/newdatawrite allowed. This supplements already completed implementation evidence; no rerun/reimplementation or duplicate subagent work.
+
+Completion:3exactpins/bytes andpaired submission, truthfulprovenance andbudget. AfterPMintake, independent08 mayreview currentcode/fixedinvocation/fakemapping andadjudicate human-evidence limitations;notPREPDONE/independentPASS. Actualqueryneeds08executableverdict+PMexact1attempt gate. Read0/grantUNCONSUMED/Phase1-2ACCEPTED3IN_PROGRESS/fullQ0NO_GO/12ACNOT_RUN/PROOFBLOCKED. NoCommitPush.

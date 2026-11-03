@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "task": "BACKEND-OCR-001",
+  "authority": "Current PM exact byte-acquisition plus memory-only static observation activation",
+  "builder_sha256": "2ec95bf63761b907a89fac029abff512b1213322893a94a9182f2eb75d6290f6",
+  "pins": [
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/observe-package.py",
+      "length": 8319,
+      "sha256": "7fbbe959168821cc4965e7a01d74efc003be35dcd4ddb76ce3d63a67a0d7d449"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/run-static-observation.ps1",
+      "length": 4666,
+      "sha256": "d6e9d5cc56c34f5787edafee717dcc9d707e9b2aa639e53879201a2ab6b2d6d9"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/python.3.12.10.nupkg",
+      "length": 14515433,
+      "sha256": "0eb85c2dfccccf1b17352de4c397f69194035b7d37149eacc16f1147d93de3b8"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/download-result.json",
+      "length": 672,
+      "sha256": "875d09d2b3b8b5f9c279737944462c80745ab53ccd4b8f934cceeedc5f919972"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/acquisition-execution-1/terminal.json",
+      "length": 436,
+      "sha256": "caf9708fb1afbaa2aa9caa217955e3bf99b7d10634e52177d8b43760c0ce83be"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-native-build-supply-20261031-01/supply-candidate-and-next-proposal.json",
+      "length": 4305,
+      "sha256": "ed80a35b0d836a0611326a7ac11a60a9e01ea6c92bb7bb3d69ce69177bf7ec28"
+    },
+    {
+      "path": "desktop/bootstrap/build_bootstrap.py",
+      "length": 63277,
+      "sha256": "2ec95bf63761b907a89fac029abff512b1213322893a94a9182f2eb75d6290f6"
+    },
+    {
+      "path": "tests/backend/test_desktop_builder_binding.py",
+      "length": 38557,
+      "sha256": "459c5af2c1acb1fd8e02308f0a7fb31735c953e8ed6f9c580cfae2e9ae1a0ad9"
+    },
+    {
+      "path": "desktop/bootstrap/trust-policy.json",
+      "length": 457,
+      "sha256": "511f76c8b7b3dbe605791589e0c1662f6724c3b4df421479778d0fb1fd2b1bdf"
+    },
+    {
+      "path": ".venv/Scripts/python.exe",
+      "length": 274424,
+      "sha256": "0b471133e110cfb53a061cad528ce8e517d7b9ac41a0a396c39ad795a487fc14"
+    },
+    {
+      "path": ".venv/pyvenv.cfg",
+      "length": 319,
+      "sha256": "105b80924da90a9db4628d1ee6a6e7cf3518243aca2c39d2301db9aa6a93d1ca"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-runtime-selection-20261031-01/candidate-verification-lock.json",
+      "length": 381960,
+      "sha256": "b43edd2ef130b89ed8c32925043b86b417ce583ba77b6bdab7766c6979b5f905"
+    }
+  ],
+  "executable": "C:/Dev/qa-visual-automation/.venv/Scripts/python.exe",
+  "arguments": [
+    "-B",
+    "C:\\Dev\\qa-visual-automation\\.orchestration\\reports\\BACKEND-OCR-001-03-native-build-supply-20261031-01\\observe-package.py"
+  ],
+  "network_requests": 0,
+  "maximum_invocations": 1,
+  "zip_entries_max": 10000,
+  "expanded_aggregate_max": 134217728,
+  "header_member_max": 4194304,
+  "lib_member_max": 8388608,
+  "actual_read_bounds": true,
+  "paths": "Existing builder.checked_zip/relative with exact safe OPC root [Content_Types].xml metadata exception; selected paths unchanged strict profile; reject duplicate/casefold/prefix/encryption/nonregular",
+  "purpose": "Member/hash/version observations only, optional prior DLL hash comparison",
+  "no_effects": "No package code/props import/execute, no extract/staging/collect/native/install/build/hostprobe/pytest/product/shared writes",
+  "capture": "Owned process PID/real exit/drained raw streams/postpins",
+  "stop": "Any failure/denial/unsupported input or unknown termination STOP no retry/fallback/delete",
+  "created_utc": "2026-10-31T09:59:47.0888834+00:00"
+}

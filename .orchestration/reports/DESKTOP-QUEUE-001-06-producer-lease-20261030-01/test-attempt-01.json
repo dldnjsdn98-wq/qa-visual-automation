@@ -1,0 +1,11 @@
+{
+  "attempt": 1,
+  "exit_code": 0,
+  "environment_delta": "PYTEST_DISABLE_PLUGIN_AUTOLOAD=1; PYTEST_ADDOPTS/PYTEST_PLUGINS/PYTEST_DEBUG/PYTEST_CURRENT_TEST empty; -B no bytecode; originals restored privately",
+  "command": ".venv/Scripts/python.exe -B -m pytest -q -rs -p no:cacheprovider --noconftest tests/upload/test_producer_lease_state.py --tb=short",
+  "started_utc": "2026-10-30T12:44:13.4482604Z",
+  "cwd": "C:/Dev/qa-visual-automation",
+  "ended_utc": "2026-10-30T12:44:13.9263028Z",
+  "execution": "synchronous foreground test; no test-created child process or live spool",
+  "status": "COMPLETED"
+}

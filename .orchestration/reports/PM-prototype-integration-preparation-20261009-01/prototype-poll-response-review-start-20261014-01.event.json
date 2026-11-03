@@ -1,0 +1,62 @@
+{
+  "operations": [
+    {
+      "value": "IN_PROGRESS",
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "poll_response_ui",
+        "review",
+        "status"
+      ]
+    },
+    {
+      "value": "SEND_SUCCEEDED",
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "poll_response_ui",
+        "review",
+        "delivery"
+      ]
+    },
+    {
+      "value": "ACTIVE_TURN_OBSERVED",
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "poll_response_ui",
+        "review",
+        "execution"
+      ]
+    },
+    {
+      "value": "01a135d6-d0d3-7632-ab54-df7b1c329ab3",
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "poll_response_ui",
+        "review",
+        "turn"
+      ]
+    },
+    {
+      "value": "$EVENT_RECEIPT_PIN",
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "poll_response_ui",
+        "review",
+        "receipt"
+      ]
+    }
+  ],
+  "checks": [],
+  "name": "prototype-poll-response-review-start-20261014-01",
+  "receipt": {
+    "actual_model": "unverified",
+    "turn": "01a135d6-d0d3-7632-ab54-df7b1c329ab3",
+    "delivery": "SEND_SUCCEEDED",
+    "execution": "ACTIVE_TURN_OBSERVED"
+  }
+}

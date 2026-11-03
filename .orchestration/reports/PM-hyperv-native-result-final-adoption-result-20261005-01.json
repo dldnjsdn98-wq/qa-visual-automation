@@ -1,0 +1,40 @@
+{
+  "result": "PASS_FINAL_NATIVE_ERROR_RECORD_PAIR_INTAKE_ADOPTION_AND_METADATA",
+  "independent_record_verdict": "ACCEPTED",
+  "review_pins": [
+    {
+      "path": ".orchestration/reports/REVIEW-HYPERV-READINESS-001-08-native-result-20261005-01.md",
+      "sha256": "3b234561ce96c8b791de2c90536926ac297f0d77e5ca5d4895a572d47c568a89",
+      "bytes": 13857
+    },
+    {
+      "path": ".orchestration/handoffs/REVIEW-HYPERV-READINESS-001-08-native-result-20261005-01.md",
+      "sha256": "1f747730849c4a016585de81c247e1438a1896f67dbba8326a4406c223201ab0",
+      "bytes": 5348
+    }
+  ],
+  "review_turn": "01a10b7e-5e36-7811-9a7e-e3bee62891bb",
+  "history_preserved": true,
+  "task_ids": 66,
+  "phase_statuses": [
+    "ACCEPTED",
+    "ACCEPTED",
+    "IN_PROGRESS"
+  ],
+  "ac_not_run": 12,
+  "full_q0": "NO_GO",
+  "proof": "BLOCKED",
+  "overall": "ERROR",
+  "actual_read_counts": {
+    "R1": 1,
+    "R2": null,
+    "R3": 0
+  },
+  "actual_management_read_total": null,
+  "grant": "CONSUMED_NO_RESET_NO_RETRY",
+  "readiness": "NOT_ESTABLISHED",
+  "future_execution": "NOT_AUTHORIZED_GRANT_EXHAUSTED",
+  "native_queries": "NOT_RUN_BY_PM",
+  "tests": "NOT_RUN_BY_PM",
+  "limits": "Sequential bounded DATA checks; record approval only; no source/runtime/provider readiness qualification"
+}

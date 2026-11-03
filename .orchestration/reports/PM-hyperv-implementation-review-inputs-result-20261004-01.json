@@ -1,0 +1,117 @@
+{
+  "status": "PASS",
+  "files": [
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/readiness.ps1",
+      "sha256": "3dea0d9e74810df766f4e089773471d4b15225ba2a8c6f7dcb0bab0f84ff5ca4",
+      "bytes": 12034
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/agent-binding.js.txt",
+      "sha256": "4be8eb83f481f127538d429cd9c5873c775b5314719f1258c6067f62207c08de",
+      "bytes": 20347
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/readiness_policy.py",
+      "sha256": "3b849f0add477cb4dcb7156f943dfc38727ea2dcd845f99a8ba7b69759b518a8",
+      "bytes": 36307
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/test_readiness_policy.py",
+      "sha256": "0cee1488acb9a50f8163c504e973a51d9ee99439c8b43a820a8bc2e59dab56bf",
+      "bytes": 44209
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/payload_source_fake.py",
+      "sha256": "a10e2e5d4fc48343e86146c54f691d24315e04a55190216a0f887eca9f6095e1",
+      "bytes": 10086
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/purepolicy-notes.md",
+      "sha256": "ca1d0383e041fde51f2a2bda7bbe60b4be5d3358a3dc0b6cb14ef4018232b91a",
+      "bytes": 5326
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/test-case-map.json",
+      "sha256": "774c7d9aeb7fe0e357f646beba59463e5932b922c6f38f170cc964d002ad1011",
+      "bytes": 6446
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/invocation.json",
+      "sha256": "472f820b590f5b24ab3903b3d3afad7d0c05c27cbc9c43fff95a8e892467520f",
+      "bytes": 10567
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/fake-results.json",
+      "sha256": "4ea7a8d0193779050bcc690886626a3e66e5fec5bec7dd8cd9c39cc10225984c",
+      "bytes": 7201
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03/publication-integrity.json",
+      "sha256": "b5fbe2b97522ccf33143e61cca55ecb241c6fe75c85a19341781542817d14ecd",
+      "bytes": 6898
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03.md",
+      "sha256": "a3ab50b133898d025a0b295029cdac831630b99905f3c95cb892669b0256c456",
+      "bytes": 16310
+    },
+    {
+      "path": ".orchestration/handoffs/PREP-HYPERV-READINESS-001-03.md",
+      "sha256": "9411c621ca5dcf8f01e42da97266c71020f74d80a1f54eaed04b8f3bdd7427a6",
+      "bytes": 6894
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-pytest-id-01/test-before.py.txt",
+      "sha256": "a97afe3489dcf69155ec20f9dba92e739fc61628b5e59bce0377ccf9573b234a",
+      "bytes": 44085
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-pytest-id-01/staticdiff.txt",
+      "sha256": "71c6ab96d6ed79a163803f29e369c570ef5bed4091eb90ff6860dc5e34c6109e",
+      "bytes": 529
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-pytest-id-01.md",
+      "sha256": "1a5c8247b8d439b5ed9cb3cd21edb261cb77560c0a8112cbede4b4c412a91837",
+      "bytes": 6945
+    },
+    {
+      "path": ".orchestration/handoffs/PREP-HYPERV-READINESS-001-03-pytest-id-01.md",
+      "sha256": "85f5fe35eadb6035056cbd29d2ddeaae8c36180f83c7e220b199b43b47567c57",
+      "bytes": 4057
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-console186-01/user-console-receipt.json",
+      "sha256": "ccaf3a641853ad6bebd5e26f6cd6228fb2ad56ebab0a60c197f0cbd4486f3489",
+      "bytes": 1708
+    },
+    {
+      "path": ".orchestration/reports/PREP-HYPERV-READINESS-001-03-console186-01.md",
+      "sha256": "7d6416bfc90a9c842d0399e6c3e4e68109393c0ac40f43fdc556e837698e9aa6",
+      "bytes": 422
+    },
+    {
+      "path": ".orchestration/handoffs/PREP-HYPERV-READINESS-001-03-console186-01.md",
+      "sha256": "53f33b5ef58887ebbd57b22ad991d2f407be4cc01600425d6a8edbdd97092bd0",
+      "bytes": 465
+    },
+    {
+      "path": "docs/architecture/hyperv-readiness-amendment.md",
+      "sha256": "f25122df0d90d03a76c9d64d7df216f8b90de048ea954738ce062864308da0a4",
+      "bytes": 35831
+    },
+    {
+      "path": ".orchestration/reports/REVIEW-ARCH-HYPERV-READINESS-001-08-r3.md",
+      "sha256": "59dda481a01f75829464054053ab63f3bed589a81e65c7346e7a46c145a61793",
+      "bytes": 16433
+    },
+    {
+      "path": ".orchestration/handoffs/REVIEW-ARCH-HYPERV-READINESS-001-08-r3.md",
+      "sha256": "99ad87d48f8e6275c2dc34d744c1b32818ff67dd0881d4c30b671e86fc82ad93",
+      "bytes": 7514
+    }
+  ],
+  "total_bytes": 300614,
+  "source_receipt": "d92d90"
+}

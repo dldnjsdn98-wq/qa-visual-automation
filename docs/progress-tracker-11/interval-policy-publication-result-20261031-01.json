@@ -1,0 +1,37 @@
+{
+  "status": "SUCCESS",
+  "command": "node docs/progress-tracker-11/publish-tracker.cjs",
+  "attempts": 1,
+  "exitCode": 0,
+  "rawToolChunk": "5eb5d1",
+  "ownedProcess": "completed; no session",
+  "operationAt": "2026-10-31T10:07:04.008Z",
+  "snapshotAt": "2026-10-31T09:54:23.165Z",
+  "contentRevision": 9,
+  "publicationRevision": 8,
+  "currentPolicyMinutes": 60,
+  "verification": "HTML-state-inline-sourceDigest/input/receipt match; source7 unchanged",
+  "notRun": "tests/browser/scheduler/app detector/subscription/native",
+  "files": [
+    {
+      "path": "docs/progress-tracker-11/index.html",
+      "bytes": 106754,
+      "sha256": "a38ff1d280dd0d18c0d9f6308c014d5a87235a1b65e509625a160869a1fbcf52"
+    },
+    {
+      "path": "docs/progress-tracker-11/tracker-state.json",
+      "bytes": 36268,
+      "sha256": "6af6a7077a6863afe5f4b62c4a31c976db63af99300a6b3582436a6ad9061c47"
+    },
+    {
+      "path": "docs/progress-tracker-11/tracker-input.json",
+      "bytes": 35983,
+      "sha256": "a7f551b4ca7a58f9a26e546b1a1855d83ef198b0359e4dedfd58aff2fc9353a0"
+    },
+    {
+      "path": "docs/progress-tracker-11/tracker-publication-20261031100704008.json",
+      "bytes": 770,
+      "sha256": "33e038568b5381fa3ed79ff4303968f12b505dcb180d4c6cc12bd74b7ad34a29"
+    }
+  ]
+}

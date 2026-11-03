@@ -1,0 +1,44 @@
+{
+  "operations": [
+    {
+      "value": "IN_PROGRESS",
+      "expected": "READY",
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_ready_preparation_20261023",
+        "source_diagnosis_20261024",
+        "status"
+      ]
+    },
+    {
+      "value": true,
+      "expected": false,
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_ready_preparation_20261023",
+        "source_diagnosis_20261024",
+        "dispatch_delivered"
+      ]
+    },
+    {
+      "value": {
+        "turn": "01a1696d-67b2-7313-849b-98f069af2cd1",
+        "message": "msg_09f7da613b3c0beb016adb806009e08191979e4eff6b1dbfd6",
+        "cursor": "9daf457f-7236-43fb-99aa-ce26116d07f8:30",
+        "subagent_split": "Owner plans separate read-only exit propagation analysis; helper actual start not yet verified",
+        "thread": "01a06f50-21ad-7d41-9c55-676bf7d3d4fd",
+        "status": "inProgress"
+      },
+      "expected": null,
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_ready_preparation_20261023",
+        "source_diagnosis_20261024",
+        "start_observation"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "path": ".orchestration/handoffs/OCR-001-05-precreate-native-entry-source-20261030-01.md",
+    "bytes": 8551,
+    "sha256": "c3b5ced8a74b9bd1eff6f5316c3376775f9ab5bb034d84a86d37882382b0001e",
+    "ancestry_nonreparse": true
+  },
+  {
+    "path": "worker/ocr/preparation_native_entry.py",
+    "bytes": 48646,
+    "sha256": "f6b842381ade66e2140560f6e7358fc69ee24ad1fe5e333d5e899f4a23ef986e",
+    "ancestry_nonreparse": true
+  },
+  {
+    "path": "tests/ocr/test_preparation_native_entry.py",
+    "bytes": 44593,
+    "sha256": "457ae0ff277a9ec54d2a2702f2d116abee99db304cf46368278992430783ae12",
+    "ancestry_nonreparse": true
+  },
+  {
+    "path": "worker/ocr/preparation_guard.py",
+    "bytes": 20910,
+    "sha256": "18bd7a2496a9122dd04e516cdb30dbbe7c2c981262804253949a2931e781a294",
+    "ancestry_nonreparse": true
+  },
+  {
+    "path": "worker/ocr/preparation_windows_binding.py",
+    "bytes": 27063,
+    "sha256": "9338f17a131131448faa6971c980d3dc6195fdc891dd4a0d9c6b05a91b7ba3be",
+    "ancestry_nonreparse": true
+  },
+  {
+    "path": "worker/ocr/preparation_probe_supervisor.py",
+    "bytes": 31356,
+    "sha256": "06d742e281e59697950d337411053c3d5c872bd37ad5e53e864bf71b7b44b728",
+    "ancestry_nonreparse": true
+  },
+  {
+    "path": "pyproject.toml",
+    "bytes": 1064,
+    "sha256": "55aff766409ac914d161f7c42ddfda7e8a8f8d80213791af6b23fe595423ce57",
+    "ancestry_nonreparse": true
+  },
+  {
+    "path": "AGENTS.md",
+    "bytes": 29346,
+    "sha256": "4ef46366c50c315319ec19c73a54951bc04db326f416f8531631ceedeb6f1e80",
+    "ancestry_nonreparse": true
+  }
+]

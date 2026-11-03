@@ -1,0 +1,48 @@
+{
+  "operations": [
+    {
+      "keys": [
+        "desktop_B_boundary_preparation_20261031",
+        "consumer_review",
+        "status"
+      ],
+      "value": "PM_ADOPTED_SOURCE_AND_RECORDED_RESULTS_ONLY",
+      "expected": "04_SOURCE_RESULTS_UNDER_REVIEW"
+    },
+    {
+      "keys": [
+        "desktop_B_boundary_preparation_20261031",
+        "consumer_adoption"
+      ],
+      "value": {
+        "historical_intake_sha256": "4570cd52874ecdb5ee1d1dcc249b5a855388057a036073347f9d9941618ccb21",
+        "producer": "PARTIAL_IN_PROGRESS",
+        "finding_count": 0,
+        "transcription": "04 original report bridge hash65chars typo;current/raw/reviewer64chars match;source/test unchanged",
+        "native": "NOT_RUN",
+        "sha256": "92dd26f062bb0bdd1f08c56f7277768df7c80c93cedf1a0012404e1933c5fe7a",
+        "scope": "04 source plus recorded53PASS/frontendtypePASS only",
+        "review": ".orchestration/handoffs/REVIEW-04-closed-startup-source-20261031-01.md"
+      },
+      "expected": null
+    },
+    {
+      "keys": [
+        "desktop_B_boundary_preparation_20261031",
+        "seed_contract_review"
+      ],
+      "value": {
+        "path": ".orchestration/handoffs/ARCH-OCR-001-02-provision-seed-contract-20261031-01.md",
+        "provision_authorized": false,
+        "start_evidence": "explicit reviewer seed commentary after04 record-correction boundary",
+        "actual": "unverified",
+        "start_observed": true,
+        "status": "REVIEW_RUNNING",
+        "requested_model": "gpt-6.1-sol/high",
+        "turn": "01a18fc1-9762-7c71-988e-5baa5f2e6083",
+        "sha256": "e2d04cc6fd0b4ee22ae020a40d0aeea231c26ebc712c17a6bbbba1e07d10680e"
+      },
+      "expected": null
+    }
+  ]
+}

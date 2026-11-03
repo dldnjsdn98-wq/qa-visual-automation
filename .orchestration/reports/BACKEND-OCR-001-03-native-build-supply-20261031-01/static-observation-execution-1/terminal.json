@@ -1,0 +1,11 @@
+{
+  "status": "EXITED",
+  "exit_code": 0,
+  "child_pid": 52068,
+  "wrapper_pid": 56576,
+  "plan_sha256": "edad9e3fc656b50e7b4bec740910e7fc2f535bfa00112ecb1902d3cc7bd42d3f",
+  "stdout_sha256": "75ad6b58467d29bb02b9a365c77fd723b753ab0405b250890553673891fde144",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "io_drained": true,
+  "completed_utc": "2026-10-31T09:59:57.4540637+00:00"
+}

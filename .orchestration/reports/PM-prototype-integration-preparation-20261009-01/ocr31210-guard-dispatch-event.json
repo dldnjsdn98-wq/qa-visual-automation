@@ -1,0 +1,180 @@
+{
+  "checks": [
+    {
+      "bytes": 4586,
+      "path": ".orchestration/reports/REVIEW-ARCH-OCR-001-08-prototype-ocr31210-candidate-20261009-01-r1.md",
+      "sha256": "d09a7e0292c14832050c67d400a637edc8ab64dbddbf7fa59fdd72997b740467"
+    },
+    {
+      "bytes": 2080,
+      "path": ".orchestration/handoffs/REVIEW-ARCH-OCR-001-08-prototype-ocr31210-candidate-20261009-01-r1.md",
+      "sha256": "52631d1671cb1f32bc19fb2ee8f05f51d5067a8b92769b83ad92c785de39317f"
+    },
+    {
+      "bytes": 30357,
+      "path": "docs/architecture/ocr31210-candidate-preparation-20261009-01.md",
+      "sha256": "3dd2f191eed9288decfee9cf5975afc69bbb9287e998a7d677053ec7f37f1d0f"
+    },
+    {
+      "bytes": 5014,
+      "path": ".orchestration/handoffs/PM-ocr31210-guard-implementation-20261009-01.md",
+      "sha256": "a4fcd07c33225899f8005cdad864bfa4c17f8974020e5f70b9b1f9515f9421a6"
+    }
+  ],
+  "name": "prototype-ocr31210-contract-adopted-guard-dispatch",
+  "operations": [
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "ocr31210_candidate",
+        "status"
+      ],
+      "value": "CONTRACT_ADOPTED_PURE_GUARD_READY_DISPATCHED"
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "ocr31210_candidate",
+        "contract_adoption"
+      ],
+      "value": {
+        "oracle_status": "NOT_RUN",
+        "closed_finding": "R08-ARCH-OCR31210-001",
+        "pin": {
+          "bytes": 30357,
+          "path": "docs/architecture/ocr31210-candidate-preparation-20261009-01.md",
+          "sha256": "3dd2f191eed9288decfee9cf5975afc69bbb9287e998a7d677053ec7f37f1d0f"
+        },
+        "verdict": "ACCEPTED_CONTRACT_PREPARATION_ONLY",
+        "PM_receipt": "$EVENT_RECEIPT_PIN",
+        "review_pins": [
+          {
+            "bytes": 4586,
+            "path": ".orchestration/reports/REVIEW-ARCH-OCR-001-08-prototype-ocr31210-candidate-20261009-01-r1.md",
+            "sha256": "d09a7e0292c14832050c67d400a637edc8ab64dbddbf7fa59fdd72997b740467"
+          },
+          {
+            "bytes": 2080,
+            "path": ".orchestration/handoffs/REVIEW-ARCH-OCR-001-08-prototype-ocr31210-candidate-20261009-01-r1.md",
+            "sha256": "52631d1671cb1f32bc19fb2ee8f05f51d5067a8b92769b83ad92c785de39317f"
+          }
+        ],
+        "oracle_rows": 39,
+        "findings": []
+      }
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "ocr31210_candidate",
+        "tasks",
+        "ARCH-OCR-001",
+        "status"
+      ],
+      "value": "DONE_ACCEPTED_CONTRACT_ONLY"
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "ocr31210_candidate",
+        "tasks",
+        "REVIEW-ARCH-OCR-001",
+        "status"
+      ],
+      "value": "DONE_ACCEPTED_CONTRACT_ONLY"
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "ocr31210_candidate",
+        "tasks",
+        "REVIEW-ARCH-OCR-001",
+        "rereview",
+        "finding_status"
+      ],
+      "value": "CLOSED"
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "ocr31210_candidate",
+        "tasks",
+        "REVIEW-ARCH-OCR-001",
+        "rereview",
+        "execution"
+      ],
+      "value": "SAVED_FINAL_PAIR_PM_INTAKEN_ACCEPTED"
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "ocr31210_candidate",
+        "tasks",
+        "OCR-001",
+        "status"
+      ],
+      "value": "READY_DISPATCHED"
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "ocr31210_candidate",
+        "tasks",
+        "OCR-001",
+        "activation"
+      ],
+      "value": {
+        "verification": "Selected pure tests fixedcycle needed1max2 no native/provider",
+        "execution": "NOT_YET_OBSERVED",
+        "requested_reasoning_effort": "high",
+        "difficulty": "high",
+        "actual_model": "unverified",
+        "claims_absent_check": "998d03",
+        "claims": [
+          "worker/ocr/preparation_guard.py",
+          "tests/ocr/test_preparation_guard.py",
+          "tests/ocr/preparation_guard_fixtures.py"
+        ],
+        "handoff": {
+          "bytes": 5014,
+          "path": ".orchestration/handoffs/PM-ocr31210-guard-implementation-20261009-01.md",
+          "sha256": "a4fcd07c33225899f8005cdad864bfa4c17f8974020e5f70b9b1f9515f9421a6"
+        },
+        "completion": "Pure source/39oracle evidence/pins and ownpair",
+        "requested_model": "gpt-6.1-sol",
+        "reason": "Nested hostile data, phase precedence and preservation boundaries",
+        "delivery": "SEND_SUCCEEDED",
+        "dependency": "Exact independent accepted contract adopted",
+        "revision": "prototype-ocr31210-guard-20261009-01"
+      }
+    },
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "next"
+      ],
+      "value": "Saved08r1 contract accepted/P2closed,exact30357pin adopted;05pureguard/tests dispatched with exclusive claims;08implementation review waits owner submission.No live authority."
+    },
+    {
+      "keys": [
+        "project_state_updates",
+        "current_milestone"
+      ],
+      "value": "PROTOTYPE_OCR31210_PURE_GUARD_IMPLEMENTATION"
+    }
+  ],
+  "receipt": {
+    "finding": "R08-ARCH-OCR31210-001_CLOSED",
+    "pure_tests_run_by_PM": 0,
+    "status": "PASS_SAVED_INDEPENDENT_ACCEPTANCE_ADOPTED_AND_05_DISPATCHED",
+    "delivery": "SEND_SUCCEEDED"
+  }
+}

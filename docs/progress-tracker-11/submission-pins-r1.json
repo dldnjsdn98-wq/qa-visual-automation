@@ -1,0 +1,97 @@
+{
+  "owner": "11",
+  "revision": "r1",
+  "status": "OWNER_READY_FOR_REREVIEW_NOT_SELF_ACCEPTED",
+  "requestedModel": "gpt-6.1-sol/high",
+  "actualModel": "unverified",
+  "capturedUtc": "2026-10-29T23:46:49.1642140Z",
+  "history": "Original12files verified against preserved old manifest in history/submission-01; no oldresult rewrite",
+  "tests": "New6focusedPASS only, old14PASS reused, r1nativebrowser NOT_RUN",
+  "files": [
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\index.html",
+      "bytes": 48273,
+      "sha256": "cd756f218793446d6df5ce868c840b0437f26bdfaa062b75891c77c7af94046d"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\HANDOFF.md",
+      "bytes": 15043,
+      "sha256": "1cb64c1f248431f45a3c1d5325b81b61d8f32ca3d89e2fa3d1b7c3c1237e2526"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\verification-r1.md",
+      "bytes": 4748,
+      "sha256": "e5f09ab91db152883423aff261c8c7de5aa780ab763619a0b144fc20d880a265"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\verify-r1.cjs",
+      "bytes": 11890,
+      "sha256": "eda32630be7373775055886bd258170c01bd79cb20ad145c9af2b754f57e5940"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\verification-r1-results.json",
+      "bytes": 1370,
+      "sha256": "f24c2e44482bb2b942cc2c3fc2d7dbdb213edcc4f37ffd7861fb40786f4f9e77"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\r1-test-dispatch.json",
+      "bytes": 1118,
+      "sha256": "6a61898597330d9b4ec4cc43a9e725413aaf6fa0f047c6e71ecec30e1457bda2"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\snapshot-evidence.json",
+      "bytes": 4438,
+      "sha256": "f8422ac6512aa38661dda5af96b2d8cafd5970e8d02bc79dc52d41408c64a911"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\verification.md",
+      "bytes": 7439,
+      "sha256": "6bc46c81dcbabd51535d146647fcb33442b10c663882348b63e22d9b15536506"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\verification-results.json",
+      "bytes": 1861,
+      "sha256": "53e998a9d0e2e76aa53146ff602b6fe8731e7aab3599273f1dc74f41bfc26a2a"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\verification-cycle-01.json",
+      "bytes": 1861,
+      "sha256": "751df7a6eed6c148c352ead147e0da0e9e6cd24f1cae02604679ec857a1d2834"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\preview.cjs",
+      "bytes": 736,
+      "sha256": "266cc6db3e1dc7c2f6a6b832e881fb738865e17c07ea186d715947f64f02672e"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\preview-desktop.jpg",
+      "bytes": 81907,
+      "sha256": "747384aedb3c11e7fc25b94d003bed22a45eb984c8ed56ee7a80cc5f29dc7632"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\preview-mobile.jpg",
+      "bytes": 35027,
+      "sha256": "c1b822889cd71769f3d962a40b1935a0f2e24fac48ca2f6dc848ca20016b071f"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\browser-backup-fixture.json",
+      "bytes": 10383,
+      "sha256": "66b86e4ee851e618b98a140a7a36b7d61ffa2770f1bc5859c97c0b8afce5d3ca"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\browser-handoff-fixture.md",
+      "bytes": 4180,
+      "sha256": "7e72866b2dd381568161021292b996656ed3d3a79c0ba17e33080c259aace330"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\history\\submission-01\\submission-pins.json",
+      "bytes": 2829,
+      "sha256": "9f8424507c9e53e7536c7b265c41d2880d5232e36eded99d60c3c8d832fe1920"
+    },
+    {
+      "path": "C:\\Dev\\qa-visual-automation\\docs\\progress-tracker-11\\history\\submission-01\\README.md",
+      "bytes": 604,
+      "sha256": "837f7a693d7017b857b7946edf5d6fc73abbea17b01b607f0da05e6dc9685cd1"
+    }
+  ]
+}

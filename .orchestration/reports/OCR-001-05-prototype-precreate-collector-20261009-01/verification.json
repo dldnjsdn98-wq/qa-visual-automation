@@ -1,0 +1,83 @@
+{
+  "revision": "prototype-precreate-collector-20261009-01",
+  "verified_at": "2026-10-09T22:57:30.4180714+09:00",
+  "attempt": 1,
+  "maximum_attempts": 2,
+  "used_attempts": 1,
+  "second_invocation": "NOT_NEEDED_NOT_RUN",
+  "status": "PASS",
+  "exit_code": 0,
+  "owner_shell_pid": 52012,
+  "started_at": "2026-10-09T22:56:33.2476562+09:00",
+  "finished_at": "2026-10-09T22:56:35.1672703+09:00",
+  "synchronous_completion": true,
+  "tests": "122",
+  "failures": "0",
+  "errors": "0",
+  "skipped": "0",
+  "suite_seconds": "1.378",
+  "test_cases": 122,
+  "final_input_checks": [
+    {
+      "path": "worker/ocr/preparation_collector.py",
+      "bytes": 10828,
+      "sha256": "2d5827037738657c9699491b09d61e2bead910e4e3cbd793aa2cd6b9687195e2",
+      "matches_attempt01": true
+    },
+    {
+      "path": "worker/ocr/preparation_guard.py",
+      "bytes": 20910,
+      "sha256": "18bd7a2496a9122dd04e516cdb30dbbe7c2c981262804253949a2931e781a294",
+      "matches_attempt01": true
+    },
+    {
+      "path": "docs/architecture/ocr31210-candidate-preparation-20261009-01.md",
+      "bytes": 30357,
+      "sha256": "3dd2f191eed9288decfee9cf5975afc69bbb9287e998a7d677053ec7f37f1d0f",
+      "matches_attempt01": true
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 15721,
+      "sha256": "99145b016db5b87c3f37bddd9bda2d8118d57ec0a626b433773bc4b4c38e89be",
+      "matches_attempt01": true
+    },
+    {
+      "path": ".orchestration/handoffs/PM-precreate-collector-activation-20261009-01.md",
+      "bytes": 6205,
+      "sha256": "0034c9aa91970e913696199c96d9973ef075204e1545975ebcbe0e81c8c29f0f",
+      "matches_attempt01": true
+    },
+    {
+      "path": "docs/prompts/05_ocr_verification.md",
+      "bytes": 2682,
+      "sha256": "564238023e5c7ae3de5c4f1fe76ee107394516d4a58b36540ee3e493ebfe8e17",
+      "matches_attempt01": true
+    },
+    {
+      "path": "pyproject.toml",
+      "bytes": 1064,
+      "sha256": "55aff766409ac914d161f7c42ddfda7e8a8f8d80213791af6b23fe595423ce57",
+      "matches_attempt01": true
+    },
+    {
+      "path": "worker/ocr/__init__.py",
+      "bytes": 697,
+      "sha256": "4c407a0ab19db1821c7327aed0b206c3d6e36adca896d4fa3af2b844f008ce91",
+      "matches_attempt01": true
+    },
+    {
+      "path": "tests/ocr/test_preparation_collector.py",
+      "bytes": 32394,
+      "sha256": "d48ee0fd8b0d0fde1c9f703d8f4f4559d00eafe979b57e583acb51f1475ad61b",
+      "matches_attempt01": true
+    }
+  ],
+  "live_binding": "UNBOUND",
+  "live_authority": 0,
+  "current_quiescence": "UNKNOWN",
+  "current_child_termination": "UNKNOWN",
+  "native_or_live_collector": "NOT_RUN",
+  "independent_review": "PENDING_PM_INTAKE",
+  "optional_fixture": "NOT_CREATED"
+}

@@ -1,0 +1,27 @@
+{
+  "operations": [
+    {
+      "expected": null,
+      "value": {
+        "requested_model": "gpt-6.1-sol",
+        "thread": "01a06d9e-1f60-74e0-b8f2-c5af626c0f32",
+        "requested_reasoning": "high",
+        "owner_report_sha256": "6f923b158b5fbf8f3610144c691d5ac7234362e8e53d3ee1707342f752a9a663",
+        "new_target_execution_authorized": false,
+        "delivered": true,
+        "pins_match": true,
+        "actual_model": "unverified",
+        "owner_handoff_sha256": "bdab3d11d2791f741fe515aa90cd5327ed68e1bbf7c658ec365b00c931770791",
+        "status": "DELIVERED_PENDING_INDEPENDENT_VERDICT",
+        "PM_whole_read_pair": true
+      },
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "api_health_preparation",
+        "exact_runtime_one_20261023",
+        "runtime_result_review_dispatch"
+      ]
+    }
+  ]
+}

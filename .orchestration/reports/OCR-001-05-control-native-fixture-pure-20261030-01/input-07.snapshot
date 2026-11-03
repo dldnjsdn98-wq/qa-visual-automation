@@ -1,0 +1,137 @@
+{
+  "status": "PREPARED_NOT_AUTHORIZED",
+  "purpose": "Exact benign control provider fixture ABI boundary only",
+  "actual_native_runs": 0,
+  "proposed_attempts": 1,
+  "cycle_maximum": 2,
+  "second_attempt": "Only after meaningful source correction, observed prior termination and a newly fixed separately reviewed/activated exact candidate; no overwrite/reset/reuse of old attempt",
+  "parent": {
+    "command": "& C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-control-native-fixture-20261030-01/run-native01.ps1 -ActivateNativeFixture",
+    "cwd": "C:/Dev/qa-visual-automation",
+    "default": "DISABLED before all file/DLL/process effects",
+    "authorization": "External PM decision after independent08 review; switch/manifest is not authority"
+  },
+  "child": {
+    "executable": "C:/Dev/qa-visual-automation/.venv/Scripts/python.exe",
+    "interpreter_sha256": "UNKNOWN_NOT_READ",
+    "arguments": [
+      "-I",
+      "-S",
+      "-B",
+      "C:/Dev/qa-visual-automation/worker/ocr/preparation_control_native_fixture.py",
+      "--native-benign-fixture-v1"
+    ],
+    "cwd": "C:/Dev/qa-visual-automation",
+    "environment": {
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "PYTHONPATH": "",
+      "PYTHONHOME": ""
+    }
+  },
+  "fixture": {
+    "path": "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-control-native-fixture-20261030-01/fixture.md",
+    "bytes": 87,
+    "sha256": "09bdca282d1ea42f4b23f6ec8aebf0508aea75454b16077baed41a6ecf7c36d9",
+    "base64": "T0NSLTAwMSBjb250cm9sIHByb3ZpZGVyIGJlbmlnbiBmaXh0dXJlIHYxDQpObyBhcHBsaWNhdGlvbiBkYXRhLiBSZWFkLW9ubHkgQUJJIHByb2JlLg0K",
+    "creation": "Parent FileMode.CreateNew, exact immutable bytes, flush+dispose; keep file, never overwrite/delete"
+  },
+  "negative": {
+    "path": "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-control-native-fixture-20261030-01/missing-fixture.md",
+    "creation": "NEVER_CREATE",
+    "expected_api": "CreateFileW OPEN_EXISTING",
+    "expected_invalid_handle": "18446744073709551615",
+    "expected_winerror": 2,
+    "uncertainty": "Provider UNCERTAIN lease remains; no reset/adoption/close on invalid return",
+    "unexpected_existing": "No read; close returned definitely owned lease once, mark failure"
+  },
+  "inputs": [
+    {
+      "path": "C:/Dev/qa-visual-automation/worker/ocr/preparation_control_native_fixture.py",
+      "bytes": 12538,
+      "sha256": "4299a408ad31b386a69b5704993a7e5806b5214ae2419682129345ddbfeb1d0c"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/worker/ocr/preparation_native_entry.py",
+      "bytes": 48646,
+      "sha256": "f6b842381ade66e2140560f6e7358fc69ee24ad1fe5e333d5e899f4a23ef986e"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/worker/ocr/preparation_windows_binding.py",
+      "bytes": 27063,
+      "sha256": "9338f17a131131448faa6971c980d3dc6195fdc891dd4a0d9c6b05a91b7ba3be"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/worker/ocr/preparation_control_os_provider.py",
+      "bytes": 13475,
+      "sha256": "8f017ad596acbb77080594b386ff1cc0549290ce8e03e69a9e98b6e793ba1ea8"
+    },
+    {
+      "path": "C:/Dev/qa-visual-automation/.orchestration/reports/OCR-001-05-control-native-fixture-20261030-01/run-native01.ps1",
+      "bytes": 7577,
+      "sha256": "556bb66c84cb53f4178bb4cb1c76d708e6bcfa67e816eb9e13f9406f0acdf84f"
+    }
+  ],
+  "expected_api_counts": {
+    "CreateFileW": 2,
+    "GetFileInformationByHandle": 2,
+    "GetFileInformationByHandleEx": 2,
+    "GetFinalPathNameByHandleW": 2,
+    "GetFileSizeEx": 2,
+    "ReadFile": 2,
+    "CloseHandle": 1
+  },
+  "expected_api_total": 13,
+  "failure_api_maximum": {
+    "CreateFileW": 2,
+    "GetFileInformationByHandle": 2,
+    "GetFileInformationByHandleEx": 2,
+    "GetFinalPathNameByHandleW": 2,
+    "GetFileSizeEx": 2,
+    "ReadFile": 2,
+    "CloseHandle": 2
+  },
+  "failure_api_total_maximum": 14,
+  "diagnostic_accessors": "One immediate injected ctypes.get_last_error on expected negative failure; counted separately from provider seven APIs",
+  "dll": {
+    "loader": "ctypes.WinDLL",
+    "target": "kernel32.dll",
+    "use_last_error": true,
+    "qualification": "Known-name explicit loader binding only; no DLL binary identity/ancestor discovery or qualification claimed"
+  },
+  "termination": {
+    "owned_wait_ms": 10000,
+    "timeout": "UNKNOWN/failure; retain returned Process/handle in interactive parent, no overlap",
+    "kill_proposed": false,
+    "discovery": "NONE",
+    "normal": "WaitForExit observed, captured ExitCode, dispose only returned Process handle"
+  },
+  "output": {
+    "child_json_max_bytes": 16384,
+    "parent_stdout_parse_max_bytes": 32768,
+    "parent_stderr_parse_max_bytes": 8192,
+    "redirect_hard_cap": false,
+    "future_files": [
+      "native-invocation01.json",
+      "native-attempt01.json",
+      "native-launch-error01.json",
+      "native-stdout01.txt",
+      "native-stderr01.txt",
+      "native-verification01.json"
+    ]
+  },
+  "effects": [
+    "Future one exclusive benign fixture creation; never negative creation",
+    "Read five exact source/wrapper pins and manifest, exact ancestor metadata; no recursive discovery",
+    "Launch one owned stdlib-only child; explicit ctypes/implicit stdlib native dependencies and one explicit kernel32 load",
+    "Only fixture.md and missing-fixture.md provider opens; 13 normal or at most14 failure-close APIs",
+    "Write new own native evidence only; no delete, security change or process discovery/kill"
+  ],
+  "not_established": [
+    "native app readiness/authority",
+    "trusted issuer/current packet/reviewed native source inclusion",
+    "current environment/content identities",
+    "ancestor/name continuity",
+    "writable mapping exclusion",
+    "synchronous API hard wall latency"
+  ]
+}

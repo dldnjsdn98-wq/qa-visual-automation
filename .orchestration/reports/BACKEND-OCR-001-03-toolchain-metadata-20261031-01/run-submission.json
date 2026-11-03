@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "task": "BACKEND-OCR-001",
+  "status": "FIXED_PATH_PREFLIGHT_UNKNOWN_CALLER_EXIT1_FOR08_RESULT_REVIEW",
+  "requested_model": "gpt-6.1-sol/high",
+  "actual_model": "unverified",
+  "artifacts": [
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-toolchain-metadata-20261031-01/run-result.json",
+      "length": 3642,
+      "sha256": "52a3b76d768a84b68a3f2835b39820cf84d96ddab9ca8fd2231ede003b163bdd"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-toolchain-metadata-20261031-01/run-handoff.md",
+      "length": 2458,
+      "sha256": "bf4534686f48dbaf12af7df45e2d0afff328b90b23a68eef413e80b1816f5e91"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-toolchain-metadata-20261031-01/execution-1/intent.json",
+      "length": 602,
+      "sha256": "a619c8051e4ac6782b37519181a085ed5ca870c6fc51f4e46a8d48d0a0f3f469"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-toolchain-metadata-20261031-01/execution-1/terminal.json",
+      "length": 762,
+      "sha256": "02d2c94ff24c6638a1de50c1e5c99c779374d379ff1c8e40e237c421677f44a4"
+    }
+  ],
+  "fixed_inputs": [
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-toolchain-metadata-20261031-01/collect-fixed-toolchain-metadata.ps1",
+      "length": 19696,
+      "sha256": "c0c42921ecfdcbb8d68943abdf7046f251561354cf3333f7c4020dceec644b34"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-toolchain-metadata-20261031-01/collector-plan.json",
+      "length": 7804,
+      "sha256": "5dcb4babfa326c69ca681f1f36c7e975e582495adabd18422b29d003a760409c"
+    }
+  ],
+  "review": {
+    "path": ".orchestration/handoffs/REVIEW-03-toolchain-metadata-preparation-20261031-01.md",
+    "length": 9371,
+    "sha256": "416bac8562114eeba7db29341522f800d97cafa69686b844040a3abea46c2ae0"
+  },
+  "exact_caller_attempts": 1,
+  "caller_tool_chunk": "a41918",
+  "caller_exit": 1,
+  "wrapper_pid": 56404,
+  "failure_stage": "VSWHERE_FILE",
+  "failure_code": "HOST_PATH_ABSENT_UNKNOWN",
+  "child_starts": 0,
+  "registry_reads": 0,
+  "MSVC_cl_link_reads": 0,
+  "candidate_exists": false,
+  "raw_streams_established": false,
+  "collector_postpins": false,
+  "owner_workspace_postaudit": "a894ce:6pinsunchanged; not collector postpin success",
+  "grant": "CONSUMED_NO_RETRY_NO_RESET_NO_FALLBACK",
+  "meaning": "Fixed path/ancestor absence only; not uninstalled",
+  "shared_source_policy_changes": 0,
+  "compiler_sdk": "UNCHANGED_NULL",
+  "native_qualification": "UNKNOWN_OPERATIONAL_HOLD",
+  "next": "PM08 exact failed-result review; PM/02 next explicit input decision without automatic host probing",
+  "completed_utc": "2026-10-31T11:23:38.6518598+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "scope": "USER_SUBMITTED_ENVIRONMENT_EVIDENCE_ONLY",
+  "source_thread": "01a0d49d-f040-7e93-954c-25fcebdae0a8",
+  "source_thread_title": "지시",
+  "pm_verification": "PM directly read original human messages via read_thread; no commands reproduced",
+  "messages": [
+    {"id": "01a10c8c-e7e9-7c11-800d-185499d535c7", "kind": "user_help_request", "text": "내가 할수있는방법 있어?"},
+    {"id": "01a10c8d-8e15-7af1-9ef0-c3dd8b8f7c99", "kind": "user_powershell_saved_output", "configured_python_test_path": true, "project_pyvenv_cfg_version": "3.12.10", "configured_home_and_executable_family": "Python312"},
+    {"id": "01a10c8d-f46f-7123-9ebe-898f9867eaf9", "kind": "user_powershell_saved_output", "user_powershell_cwd": "C:/WINDOWS/System32", "base_python_version_output": "Python 3.12.10", "project_venv_python_version_output": "Python 3.12.10"}
+  ],
+  "agent_context_interpreter_startup_success": "NOT_ESTABLISHED",
+  "fake_tests": "NOT_RUN",
+  "permission_or_underlying_cause": "UNKNOWN",
+  "automatic_approval_rejection": "NOT_ESTABLISHED",
+  "new_runtime_or_retry_authorized": false,
+  "external_user_fake_command": "NOT_YET_PREPARED_OR_APPROVED; exact frozen source and harness scope requires independent review first",
+  "actual_q0": "NO_GO_NOT_RUN",
+  "consumed_grants": "NO_RESET_NO_RETRY"
+}

@@ -1,0 +1,1 @@
+{"scope":"APL01_FOCUSED_SOURCE_PURE_ONLY","passed":56,"failed":0,"coverage":{"original_functions":8,"expected_functions":8,"sql":1,"plpgsql":7},"runtime":"NOT_RUN","python_import":"NOT_RUN","sql_execution":"NOT_RUN","driver_dpapi_child_database_migration":"NOT_RUN"}

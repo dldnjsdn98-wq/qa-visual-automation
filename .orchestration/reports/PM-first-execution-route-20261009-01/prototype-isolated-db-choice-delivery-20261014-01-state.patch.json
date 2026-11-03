@@ -1,0 +1,14 @@
+{
+  "operations": [
+    {
+      "keys": [
+        "prototype_first_cut_20261009",
+        "user_action_wait",
+        "isolated_db_choice",
+        "delivery"
+      ],
+      "value": "SEND_SUCCEEDED",
+      "expected": "NOT_SENT"
+    }
+  ]
+}

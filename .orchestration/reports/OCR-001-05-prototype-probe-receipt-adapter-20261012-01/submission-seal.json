@@ -1,0 +1,28 @@
+{
+  "status": "READY_FOR_REVIEW",
+  "independent_review": "PENDING",
+  "manifest_entries_verified": 41,
+  "sealed_utc": "2026-10-12T14:15:26.0142975Z",
+  "files": [
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-probe-receipt-adapter-20261012-01.md",
+      "bytes": 8948,
+      "sha256": "21632970606cb3ed198fb9e47a00376818b5eb3ba7a6a2c20c2b3b9eb309d603"
+    },
+    {
+      "path": ".orchestration/handoffs/OCR-001-05-prototype-probe-receipt-adapter-20261012-01.md",
+      "bytes": 3937,
+      "sha256": "11d24f0836b6140f0b3e916ac4ed21bbc55c1b7c319f8889ba89e5940fefc27f"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-probe-receipt-adapter-20261012-01/evidence-manifest.json",
+      "bytes": 10692,
+      "sha256": "14ce90ea650522880c8350ce4d6909bfe1db2686b16d2908345cfe2f191ed8da"
+    },
+    {
+      "path": ".orchestration/reports/OCR-001-05-prototype-probe-receipt-adapter-20261012-01/verification.json",
+      "bytes": 9176,
+      "sha256": "12f58ba0e43c2cda6c02c2c58485db7a8f950491108ee83c02a3996dbe82ffdc"
+    }
+  ]
+}

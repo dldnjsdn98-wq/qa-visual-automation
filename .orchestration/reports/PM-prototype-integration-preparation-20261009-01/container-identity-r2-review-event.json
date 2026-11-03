@@ -1,0 +1,156 @@
+{
+  "operations": [
+    {
+      "value": "READY_FOR_REVIEW_PREPARATION_ONLY",
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "container_identity",
+        "r2",
+        "status"
+      ]
+    },
+    {
+      "value": {
+        "actual_model": "unverified",
+        "status": "OWNER_SUBMISSION_RECEIVED",
+        "completion": "PREPARATION_SUBMITTED_NOT_ACCEPTED"
+      },
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "container_identity",
+        "r2",
+        "execution"
+      ]
+    },
+    {
+      "value": {
+        "attribution": "OWNER_EXECUTION_SAVED_EVIDENCE_PM_READ_NOT_RERUN",
+        "PM_receipt": "$EVENT_RECEIPT_PIN",
+        "parser_errors": 0,
+        "engine": "7.6.5",
+        "owner_cases_passed": 21,
+        "PS51": "NOT_RUN",
+        "PM_static_comparison": "PASS_46d693",
+        "live_queries": "NOT_RUN",
+        "owner_failed_attempts": 0,
+        "pins": [
+          {
+            "bytes": 5463,
+            "sha256": "a2211eb97e8d9dcd8520d81ad425354a0fee0141f28a473316af96de8e725d50",
+            "path": ".orchestration/reports/BACKEND-OCR-001-03-prototype-container-identity-r2-20261009-01/container-identity.ps1"
+          },
+          {
+            "bytes": 5632,
+            "sha256": "35c38bae6a04f6068dcb3f9c33ec240a450adf06d49dda747730e6c0c62cab46",
+            "path": ".orchestration/reports/BACKEND-OCR-001-03-prototype-container-identity-r2-20261009-01/test-reducer.ps1"
+          },
+          {
+            "bytes": 2036,
+            "sha256": "5cd9be0c59d156f7613f240200cb78d6b3bb50da41116e87fa2998c5c5e1135a",
+            "path": ".orchestration/reports/BACKEND-OCR-001-03-prototype-container-identity-r2-20261009-01/pure-test-results.json"
+          },
+          {
+            "bytes": 5739,
+            "sha256": "ced28c0c2715f66ece6f31ce4779f4686fdcdf6b0301cf07f3481268f41ccf74",
+            "path": ".orchestration/reports/BACKEND-OCR-001-03-prototype-container-identity-r2-20261009-01.md"
+          },
+          {
+            "bytes": 2120,
+            "sha256": "3b2e438d4d37a5085ae532a7d6cd508eb91273e254dac2ccee41a630565d6c79",
+            "path": ".orchestration/handoffs/BACKEND-OCR-001-03-prototype-container-identity-r2-20261009-01.md"
+          }
+        ],
+        "owner_pure_cycle": 1
+      },
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "container_identity",
+        "r2",
+        "submission"
+      ]
+    },
+    {
+      "value": {
+        "delivery": "SEND_SUCCEEDED",
+        "status": "READY_DISPATCHED",
+        "owner": "08",
+        "requested_reasoning_effort": "medium",
+        "actual_model": "unverified",
+        "requested_model": "gpt-6.1-sol",
+        "execution": "NOT_YET_OBSERVED",
+        "task": "REVIEW-OCR-001",
+        "difficulty": "medium",
+        "handoff": {
+          "bytes": 3036,
+          "sha256": "e1855fa1ad23cb3a8a1d3318dc655965b2190be7076ae5ca5457ba63a8a09ff7",
+          "path": ".orchestration/handoffs/PM-prototype-container-identity-r2-review-20261009-01.md"
+        }
+      },
+      "keys": [
+        "prototype_first_cut_20261009",
+        "integration_preparation",
+        "container_identity",
+        "r2",
+        "review"
+      ]
+    },
+    {
+      "value": "r2 sanitized reducer delta owner submitted,5pins and provider invariance checked;08 independent narrow review dispatched,no live query authority.",
+      "keys": [
+        "prototype_first_cut_20261009",
+        "next"
+      ]
+    },
+    {
+      "value": "PROTOTYPE_CONTAINER_IDENTITY_R2_REVIEW",
+      "keys": [
+        "project_state_updates",
+        "current_milestone"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "bytes": 5463,
+      "sha256": "a2211eb97e8d9dcd8520d81ad425354a0fee0141f28a473316af96de8e725d50",
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-prototype-container-identity-r2-20261009-01/container-identity.ps1"
+    },
+    {
+      "bytes": 5632,
+      "sha256": "35c38bae6a04f6068dcb3f9c33ec240a450adf06d49dda747730e6c0c62cab46",
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-prototype-container-identity-r2-20261009-01/test-reducer.ps1"
+    },
+    {
+      "bytes": 2036,
+      "sha256": "5cd9be0c59d156f7613f240200cb78d6b3bb50da41116e87fa2998c5c5e1135a",
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-prototype-container-identity-r2-20261009-01/pure-test-results.json"
+    },
+    {
+      "bytes": 5739,
+      "sha256": "ced28c0c2715f66ece6f31ce4779f4686fdcdf6b0301cf07f3481268f41ccf74",
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-prototype-container-identity-r2-20261009-01.md"
+    },
+    {
+      "bytes": 2120,
+      "sha256": "3b2e438d4d37a5085ae532a7d6cd508eb91273e254dac2ccee41a630565d6c79",
+      "path": ".orchestration/handoffs/BACKEND-OCR-001-03-prototype-container-identity-r2-20261009-01.md"
+    },
+    {
+      "bytes": 3036,
+      "sha256": "e1855fa1ad23cb3a8a1d3318dc655965b2190be7076ae5ca5457ba63a8a09ff7",
+      "path": ".orchestration/handoffs/PM-prototype-container-identity-r2-review-20261009-01.md"
+    }
+  ],
+  "name": "prototype-container-identity-r2-review-dispatch",
+  "receipt": {
+    "provider_suffix_unchanged": true,
+    "old_packet_pin_preserved": true,
+    "delivery": "SEND_SUCCEEDED",
+    "status": "PASS_PM_OWNER_INTAKE_AND_REVIEW_DISPATCH",
+    "full_files_read": 5,
+    "pure_test_executed_by_PM": false
+  }
+}

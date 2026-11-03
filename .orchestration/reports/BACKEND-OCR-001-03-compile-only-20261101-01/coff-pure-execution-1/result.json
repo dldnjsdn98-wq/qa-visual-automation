@@ -1,0 +1,10 @@
+{
+  "status": "PURE_COFF_CHILD_AND_CASES_RECORDED_REQUIRES_ACTUAL_OUTER_CALLER_EXIT",
+  "succeeded": true,
+  "failure": null,
+  "attempt": 1,
+  "authorized_invocations": 1,
+  "post_pin_mismatches": [],
+  "actual_compiler_SDK_OBJ": 0,
+  "qualification": "NOT_ESTABLISHED"
+}

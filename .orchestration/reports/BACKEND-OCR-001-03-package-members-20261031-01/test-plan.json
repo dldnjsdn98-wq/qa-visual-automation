@@ -1,0 +1,223 @@
+{
+  "schema_version": 1,
+  "task": "BACKEND-OCR-001",
+  "scope": "44 affected builder/package-member pure cases",
+  "authority": "PM direct package-members delegation 2026-10-31 routine bounded pure test, post-test08 review",
+  "created_at": "2026-10-31T14:22:07.2222440+09:00",
+  "requested_model": "gpt-6.1-sol/high",
+  "actual_model": "unverified",
+  "artifacts": [
+    {
+      "path": "desktop/bootstrap/build_bootstrap.py",
+      "length": 41616,
+      "sha256": "3f7c1b5cfeef1dd2cbcacd6974c5786b3b0d4dcaaa0f7e3556d0037b8c9994a7"
+    },
+    {
+      "path": "tests/backend/test_desktop_builder_binding.py",
+      "length": 12728,
+      "sha256": "9bd1640aa13a10a97d510c41ba49a65507d7b9ad68cf0f5bbe90122a7f9d1353"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-package-members-20261031-01/candidate-verification-lock.json",
+      "length": 64108,
+      "sha256": "3024a11cacff79e9f0f873f1c420a62a1f4cdc7d22076d75d3abf33b7f7dc36f"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-package-members-20261031-01/source-binding.json",
+      "length": 2814,
+      "sha256": "ee745b9003fb903584f59a67ae301f8e9ca98b458552ccd40c034c4ae8fabc2b"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-package-members-20261031-01/run-pure-package-tests.ps1",
+      "length": 7114,
+      "sha256": "6d985002a119716729176a4317755cbef99ded9b72eb6750d5ca0454eed5716c"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-package-members-20261031-01/build_bootstrap-before.py",
+      "length": 36267,
+      "sha256": "10b2a4d0cf0ab62a616a21c028831d152ecfbb20fc7c043ede8a2bb8435357e3"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-package-members-20261031-01/test_desktop_builder_binding-before.py",
+      "length": 6516,
+      "sha256": "a6dd425f353f86798ba3047d63ec3dde71278324fed1e15b685eb6676dab65b4"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-builder-binding-20261031-01/candidate-verification-lock.json",
+      "length": 9999,
+      "sha256": "ad3554cbde910d1df56512754f976bf65d2a0786c242b7ff01e1f7ae3fa67450"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01/run-fixed-crypto-test.ps1",
+      "length": 22049,
+      "sha256": "d53806d0fe8c6c1c53ebd1d360e991623c36e73320c2ce82b93d15c77a3f1740"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01/base-pytest-metadata.json",
+      "length": 5537,
+      "sha256": "04a5183ebcbbae75b2d5ee44ebc8039fb10128cef2d4e6d02ba65af823082b26"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01/run-evidence/target-snapshot.json",
+      "length": 52678,
+      "sha256": "4869b2a558a1c7f2990e679a20e86562d00144714c44046dc81498667eae0b3d"
+    },
+    {
+      "path": ".venv/Scripts/python.exe",
+      "length": 274424,
+      "sha256": "0b471133e110cfb53a061cad528ce8e517d7b9ac41a0a396c39ad795a487fc14"
+    },
+    {
+      "path": ".venv/pyvenv.cfg",
+      "length": 319,
+      "sha256": "105b80924da90a9db4628d1ee6a6e7cf3518243aca2c39d2301db9aa6a93d1ca"
+    },
+    {
+      "path": "desktop/bootstrap/verification-lock.json",
+      "length": 10152,
+      "sha256": "73021aaa1dbed8a68ea1c4836965bb7abcdfd3236e666e72bf77fff8e42f4e4d"
+    },
+    {
+      "path": "desktop/bootstrap/trust-policy.json",
+      "length": 457,
+      "sha256": "511f76c8b7b3dbe605791589e0c1662f6724c3b4df421479778d0fb1fd2b1bdf"
+    },
+    {
+      "path": "tests/backend/test_desktop_bootstrap_entry.py",
+      "length": 46030,
+      "sha256": "572f5b6ec5c36db88fe01f57bc473a437f98345a72dbc6101500feeb6216473b"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01/wheelhouse/tuf-6.0.0-py3-none-any.whl",
+      "length": 54774,
+      "sha256": "458f663a233d95cc76dde0e1a3d01796516a05ce2781fefafebe037f7729601a"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01/wheelhouse/securesystemslib-1.3.1-py3-none-any.whl",
+      "length": 871380,
+      "sha256": "2e5414bbdde33155a91805b295cbedc4ae3f12b48dccc63e1089093537f43c81"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01/wheelhouse/cryptography-46.0.3-cp311-abi3-win_amd64.whl",
+      "length": 3514451,
+      "sha256": "a9a3008438615669153eb86b26b61e09993921ebdd75385ddd748702c5adfddb"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01/wheelhouse/cffi-2.0.0-cp312-cp312-win_amd64.whl",
+      "length": 183557,
+      "sha256": "da68248800ad6320861f129cd9c1bf96ca849a2771a59e0344e88681905916f5"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01/wheelhouse/pycparser-2.23-py3-none-any.whl",
+      "length": 118140,
+      "sha256": "e5c6e8d3fbad53479cab09ac03729e0a9faf2bee3db8208a550daf5af81a5934"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01/wheelhouse/urllib3-2.6.3-py3-none-any.whl",
+      "length": 131584,
+      "sha256": "bf272323e553dfb2e87d9bfd225ca7b0f467b919d7bbd355436d3fd37cb0acd4"
+    },
+    {
+      "path": ".orchestration/reports/BACKEND-OCR-001-03-desktop-derivative-preparation-20261031-01/wheelhouse/rfc8785-0.1.4-py3-none-any.whl",
+      "length": 9240,
+      "sha256": "520d690b448ecf0703691c76e1a34a24ddcd4fc5bc41d589cb7c58ec651bcd48"
+    }
+  ],
+  "source_pins": [
+    {
+      "length": 1,
+      "path": "backend/__init__.py",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "length": 77,
+      "path": "backend/desktop/__init__.py",
+      "sha256": "659f34dfdd3c788a14056f1183fa93bf2de1b49f34c3eadd64eae3a62d9ef2c2"
+    },
+    {
+      "length": 2379,
+      "path": "backend/desktop/bootstrap.py",
+      "sha256": "849fb24feb3eeaf2d49fe1cfcc49324aac4708bcd47d49ad5af9cc1ae770f8a0"
+    },
+    {
+      "length": 6898,
+      "path": "backend/desktop/coordinator.py",
+      "sha256": "bdd02461a07cf5f1453d333c02487a0746486d2f6f34eae5933611ac22d92d69"
+    },
+    {
+      "length": 2058,
+      "path": "backend/desktop/launch_plan.py",
+      "sha256": "4f41f319ce44a5af0a79a27faf4f5ceb0a49e71ca6cbfbebc26f346a578094fa"
+    },
+    {
+      "length": 92797,
+      "path": "backend/desktop/windows_owner.py",
+      "sha256": "f89843c794f075736898477aa2855c5baaa0a34252f7787a734f11a4598aa076"
+    },
+    {
+      "length": 19438,
+      "path": "backend/desktop/startup_channel.py",
+      "sha256": "8a12c82780727cae48a834c567159a869766b25d7d07a35c315750bebcfc48dd"
+    },
+    {
+      "length": 3033,
+      "path": "backend/desktop/api_supervisor.py",
+      "sha256": "0af82f51a3cabe64dc10f2a2e5b0983ab5fe269c4dcf641f2a3d9b6b2cd6756b"
+    },
+    {
+      "length": 64530,
+      "path": "backend/desktop/installed_verifier.py",
+      "sha256": "669a5cc3ac1983ead5d0609d0bdde0503c9e630cfac1c1e77696c39558a026a3"
+    },
+    {
+      "length": 9115,
+      "path": "backend/desktop/provision_control.py",
+      "sha256": "4825d25b78c570c049c65ef610eeeeea03c1bd2c0e228baf9fdf1368fbe16dde"
+    },
+    {
+      "length": 119472,
+      "path": "desktop/bootstrap/b_host_win.cc",
+      "sha256": "23a5b843799bb42bf3241c68f28b27f3adffab3dea8fcad55ee5251014080fc7"
+    },
+    {
+      "length": 41616,
+      "path": "desktop/bootstrap/build_bootstrap.py",
+      "sha256": "3f7c1b5cfeef1dd2cbcacd6974c5786b3b0d4dcaaa0f7e3556d0037b8c9994a7"
+    }
+  ],
+  "executable": "C:/Users/dldnj/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/powershell/pwsh.exe",
+  "script": "C:/Dev/qa-visual-automation/.orchestration/reports/BACKEND-OCR-001-03-package-members-20261031-01/run-pure-package-tests.ps1",
+  "argv": [
+    "-NoLogo",
+    "-NoProfile",
+    "-NonInteractive",
+    "-File",
+    "<fixedscript>",
+    "-PlanSha256",
+    "<external exact plan hash>"
+  ],
+  "cwd": "C:/Dev/qa-visual-automation",
+  "pytest": [
+    "-B",
+    "-m",
+    "pytest",
+    "-q",
+    "-p",
+    "no:cacheprovider",
+    "--noconftest",
+    "tests/backend/test_desktop_builder_binding.py",
+    "--tb=short"
+  ],
+  "attempt": 1,
+  "cycle_maximum": 2,
+  "automatic_retry": false,
+  "old67_authorized": false,
+  "download_install_extract": false,
+  "native_build_runtime": false,
+  "effect_guard": "Tests forbid process/network/native libraries and build/prepare/output entrypoints; ZIP reads and synthetic ZIP writes are memory-only",
+  "environment": "Child-only same existing overlay; no user site/plugins/bytecode/optimize/home/inspect; own tmp; parent unchanged",
+  "terminal": "Owned child WaitForExit; drained raw streams + exit/hash; actual exec session retained; post input/target pin checks",
+  "stop": "Guard/drift/denial/nonzero/UNKNOWN STOP; no fallback/reset/deletion/automatic retry. First sufficient PASS ends cycle.",
+  "status": "FIXED_BEFORE_FIRST_TEST",
+  "test_execution_so_far": 0
+}
