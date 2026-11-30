@@ -132,6 +132,25 @@ def test_child_rejects_authority_field_before_read(monkeypatch):
     assert json.loads(error[1:])["code"] == "SNAPSHOT_INTEGRITY_ERROR"
 
 
+def test_disable_child_subprocesses_skipped_on_non_windows(monkeypatch):
+    import subprocess
+    original = subprocess.Popen._execute_child
+    original_system, original_popen = source.os.system, source.os.popen
+    monkeypatch.setattr(source.os, "name", "posix")
+    source._disable_child_subprocesses()
+    assert subprocess.Popen._execute_child is original
+    assert source.os.system is original_system
+    assert source.os.popen is original_popen
+
+
+def test_child_subprocess_block_never_maps_to_input_storage_unavailable():
+    exc = source._ChildSubprocessDisabledError("blocked")
+    assert isinstance(exc, OSError)  # libraries catching OSError still tolerate it
+    assert source._error_code(exc) == "ENGINE_INTERNAL_ERROR"
+    assert source._error_code(PermissionError("x")) == "INPUT_STORAGE_UNAVAILABLE"
+    assert source._error_code(MemoryError()) == "ENGINE_RESOURCE_LIMIT"
+
+
 def test_utf8_snapshot_near_8mib_uses_separate_input_envelope(monkeypatch, record_property):
     text = "한" * ((source.MAX_RESULT_BYTES - 32) // 3)
     snapshot = {"text": text}

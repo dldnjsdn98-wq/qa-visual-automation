@@ -36,4 +36,4 @@ include = ["backend*", "agent*", "worker*"]
 "worker.ocr.profiles" = ["registered/*.json", "fixtures/*.json"]
 
 [tool.pytest.ini_options]
-testpaths = ["tests/backend", "tests/integration", "tests/ocr"]
+testpaths = ["tests/backend", "tests/integration", "tests/ocr", "tests/upload", "tests/automation"]

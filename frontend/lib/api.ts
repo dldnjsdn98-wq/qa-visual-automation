@@ -38,9 +38,60 @@ export function resourcePath(resource: Resource | "screenshots", project = ""): 
 export function changedPatch(original: Record<string, unknown>, values: Record<string, unknown>, mutable: string[]): Record<string, unknown> {
   return Object.fromEntries(mutable.filter(key => values[key] !== undefined && values[key] !== original[key]).map(key => [key, values[key]]));
 }
+export interface DesktopAppStatus {
+  readonly mode: "desktop-app";
+  readonly frontendUrl: string;
+  readonly apiBaseUrl: string;
+  readonly backendReady: boolean;
+  readonly backendState: "ready" | "unavailable";
+  readonly backendStatusCode: number | null;
+  readonly backendError: string | null;
+  readonly checkedAt: string;
+}
+
+export interface QaDesktopBridge {
+  readonly apiBaseUrl: string;
+  getStatus(): Promise<DesktopAppStatus>;
+}
+
+declare global {
+  interface Window {
+    qaDesktop?: QaDesktopBridge;
+  }
+}
+
+export function getDesktopBridge(): QaDesktopBridge | undefined {
+  if (typeof window === "undefined") return undefined;
+  const candidate = window.qaDesktop;
+  if (!candidate || typeof candidate.apiBaseUrl !== "string" || typeof candidate.getStatus !== "function") return undefined;
+  return candidate;
+}
+
+function parseSafeHttpOrigin(raw: string | undefined): string | null {
+  if (!raw || !raw.trim()) return null;
+  try {
+    const parsed = new URL(raw.trim());
+    if ((parsed.protocol !== "http:" && parsed.protocol !== "https:") || parsed.username || parsed.password) return null;
+    return parsed.origin;
+  } catch {
+    return null;
+  }
+}
+
+export function resolveDefaultApiOrigin(): string {
+  const desktopOrigin = parseSafeHttpOrigin(getDesktopBridge()?.apiBaseUrl);
+  if (desktopOrigin) return desktopOrigin;
+  return new URL(process.env.NEXT_PUBLIC_API_BASE_URL || "http://127.0.0.1:8001").origin;
+}
+
 export class ApiClient {
-  readonly origin: string;
-  constructor(origin = process.env.NEXT_PUBLIC_API_BASE_URL || "http://127.0.0.1:8001", private fetcher: typeof fetch = (...args) => fetch(...args)) { this.origin = new URL(origin).origin; }
+  private readonly explicitOrigin: string | null;
+  constructor(origin?: string, private fetcher: typeof fetch = (...args) => fetch(...args)) {
+    this.explicitOrigin = origin ? new URL(origin).origin : null;
+  }
+  get origin(): string {
+    return this.explicitOrigin ?? resolveDefaultApiOrigin();
+  }
   contentUrl(path: string): string {
     const url = new URL(path, this.origin);
     if (url.origin !== this.origin || !url.pathname.startsWith("/api/v1/projects/")) throw new Error("잘못된 Screenshot content URL입니다.");

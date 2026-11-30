@@ -1,10 +1,64 @@
 "use client";
 import { useEffect, useState } from "react";
+import { getDesktopBridge, type DesktopAppStatus, type QaDesktopBridge } from "../lib/api";
 import { changeSelection, initialNavigation, navigationTransition, navigationUrl, parseNavigation, type Navigation, type View } from "../lib/navigation";
 import { Catalog, type Options } from "./catalog";
 import { Empty, ErrorBox, Loading, Select, useLookup } from "./common";
 import { Strings } from "./strings";
 import { ScreenshotDetail, ScreenshotList, Upload } from "./screenshots";
+
+function DesktopConnectionStatus() {
+  const [bridge, setBridge] = useState<QaDesktopBridge>();
+  const [status, setStatus] = useState<DesktopAppStatus>();
+  const [loading, setLoading] = useState(false);
+  const [failed, setFailed] = useState(false);
+  const [tick, setTick] = useState(0);
+
+  useEffect(() => {
+    setBridge(getDesktopBridge());
+  }, []);
+
+  useEffect(() => {
+    if (!bridge) return;
+    let cancelled = false;
+    setLoading(true);
+    setFailed(false);
+    bridge.getStatus()
+      .then(result => {
+        if (cancelled) return;
+        setStatus(result);
+        setFailed(false);
+      })
+      .catch(() => {
+        if (cancelled) return;
+        setStatus(undefined);
+        setFailed(true);
+      })
+      .finally(() => {
+        if (!cancelled) setLoading(false);
+      });
+    return () => { cancelled = true; };
+  }, [bridge, tick]);
+
+  if (!bridge) return null;
+
+  const tone = loading ? "checking" : failed || !status?.backendReady ? "unavailable" : "ready";
+  const label = loading
+    ? "Desktop · Backend 확인 중…"
+    : failed
+      ? "Desktop · 상태 확인 실패"
+      : status?.backendReady
+        ? "Desktop · Backend 연결됨"
+        : `Desktop · Backend 대기 중${status?.backendError ? ` (${status.backendError})` : ""}`;
+
+  return (
+    <div className={`desktop-status desktop-status-${tone}`} role="status" aria-live="polite">
+      <span className="desktop-status-label">{label}</span>
+      <code className="desktop-status-url">{status?.apiBaseUrl || bridge.apiBaseUrl}</code>
+      <button type="button" onClick={() => setTick(value => value + 1)} disabled={loading}>상태 새로고침</button>
+    </div>
+  );
+}
 
 const titles: Record<View, string> = { dashboard: "Dashboard", projects: "Projects", builds: "Builds", locales: "Locales", categories: "Categories", situations: "Situations", strings: "Strings", screenshots: "Screenshots", upload: "Screenshot Upload", detail: "Screenshot Detail" };
 export default function Workspace() {
@@ -32,7 +86,7 @@ export default function Workspace() {
   };
   const lookups = [builds, locales, categories, situations];
   return <div className="workspace"><a className="skip" href="#main-content">본문 바로가기</a><aside><div className="brand">GAME QA<span>Multilingual workspace</span></div><nav aria-label="주 메뉴">{(Object.keys(titles) as View[]).filter(view => view !== "detail").map(view => <a key={view} href={navigationUrl({ ...state, view, id: "" })} aria-current={state.view === view ? "page" : undefined}>{titles[view]}</a>)}</nav><p className="sidebar-note">이미지 · Expected Strings · OCR 검수</p></aside>
-    <div className="content"><header><div><span className="eyebrow">GAME MULTILINGUAL QA</span><h1>{titles[state.view]}</h1></div><Select label="Project" value={state.project} onChange={value => selection("project", value)} items={options.project_id} disabled={projects.loading} /></header>
+    <div className="content"><header><div><span className="eyebrow">GAME MULTILINGUAL QA</span><h1>{titles[state.view]}</h1><DesktopConnectionStatus /></div><Select label="Project" value={state.project} onChange={value => selection("project", value)} items={options.project_id} disabled={projects.loading} /></header>
       <ErrorBox error={projects.error} retry={projects.reload} />{projects.loading && <Loading />}
       {state.project && <>{lookups.map((lookup, index) => <ErrorBox key={index} error={lookup.error} retry={lookup.reload} />)}{lookups.some(lookup => lookup.loading) && <p role="status" className="muted">프로젝트 선택 항목을 불러오는 중…</p>}</>}
       <main id="main-content" tabIndex={-1}>

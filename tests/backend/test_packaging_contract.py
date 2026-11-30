@@ -107,7 +107,13 @@ def test_existing_base_dev_and_pytest_scopes_are_preserved():
         "RapidFuzz==3.14.6",
     } <= dependencies
     assert {"pytest>=8,<10", "httpx>=0.28,<1", "pyyaml>=6,<7"} <= set(extras["dev"])
-    assert pytest_config["testpaths"] == ["tests/backend", "tests/integration", "tests/ocr"]
+    assert pytest_config["testpaths"] == [
+        "tests/backend",
+        "tests/integration",
+        "tests/ocr",
+        "tests/upload",
+        "tests/automation",
+    ]
 
 
 def test_backend_lock_pins_rfc8785_to_the_approved_wheel_hash():

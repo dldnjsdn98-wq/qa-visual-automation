@@ -173,7 +173,8 @@ def _real_runner_case(client, catalog, record_property, target_os, expected_dige
         assert verification.ocr_result_id == ocr.id
         assert ocr.profile_digest == profile["profile_digest"]
         assert ocr.runtime_manifest["profile_id"] == profile["profile_id"]
-        assert len(ocr.runtime_manifest["native_packages"]) == 3
+        expected_native_packages = 3 if target_os == "linux" else 0
+        assert len(ocr.runtime_manifest["native_packages"]) == expected_native_packages
         assert ocr.region_count == len(regions) > 0
         assert verification.verification_status == "UNVERIFIED"
         assert verification.evaluation_reason == "NO_EXPECTATIONS"

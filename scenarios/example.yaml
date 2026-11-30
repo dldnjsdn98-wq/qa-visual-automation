@@ -1,0 +1,27 @@
+# Example Phase 4 scenario (loaded by `load_scenario`; JSON and YAML are both supported).
+#   python -m agent validate-scenario scenarios/example.yaml --matcher pillow
+#   python -m agent run-scenario scenarios/example.yaml --serial <adb-serial>
+#
+# NOTE: `templates/lobby_play_button.png` is a PLACEHOLDER path relative to this file.
+# The file is not shipped; validation only parses the schema, but detection/run requires
+# a real cropped PNG template at that location (see `python -m agent generate-draft`).
+name: example_lobby_check
+ambiguity_margin: 0.05
+
+states:
+  - name: lobby
+    min_optional_matches: 0
+    anchors:
+      - name: play_button
+        role: required          # required | optional | forbidden
+        kind: template          # template | ocr
+        template_path: templates/lobby_play_button.png
+        threshold: 0.9
+        weight: 1.0
+        region: {x: 0, y: 0, width: 400, height: 200}
+
+steps:
+  - name: verify_lobby
+    action: {kind: noop}        # tap | swipe | keyevent | text | noop
+    expected_after_states: [lobby]
+    polling: {timeout_s: 5.0, interval_s: 0.5, max_attempts: 10}

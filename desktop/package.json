@@ -6,6 +6,8 @@
   "main": "dist/main/index.cjs",
   "scripts": {
     "build": "node scripts/build.mjs",
+    "build:app": "node scripts/build-app.mjs",
+    "start": "electron dist/main/app.cjs",
     "typecheck": "node ../frontend/node_modules/typescript/bin/tsc --project tsconfig.json --noEmit --incremental false"
   },
   "qaRuntime": {

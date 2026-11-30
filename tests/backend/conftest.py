@@ -6,10 +6,6 @@ from sqlalchemy.orm import sessionmaker
 from alembic import command
 from alembic.config import Config
 from fastapi.testclient import TestClient
-from backend.app.config import get_settings
-from backend.app.main import app
-from backend.app.api.dependencies import get_session, get_storage
-from backend.app.storage.local import LocalStorage
 
 ROOT = Path(__file__).resolve().parents[2]
 
@@ -24,6 +20,8 @@ def migrate(engine, revision="head", downgrade=False):
 
 @pytest.fixture(scope="session")
 def database():
+    from backend.app.config import get_settings
+
     name = "qa_backend_test_" + uuid4().hex
     url = get_settings().database_url
     admin = create_engine(url.set(database="postgres"), isolation_level="AUTOCOMMIT", connect_args={"connect_timeout": 5})
@@ -43,6 +41,10 @@ def database():
 
 @pytest.fixture
 def client(database, tmp_path):
+    from backend.app.api.dependencies import get_session, get_storage
+    from backend.app.main import app
+    from backend.app.storage.local import LocalStorage
+
     factory = sessionmaker(database, expire_on_commit=False)
     def sessions():
         with factory() as session:

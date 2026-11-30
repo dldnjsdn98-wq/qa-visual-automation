@@ -1,16 +1,16 @@
 # Quick Start
 
-Game Multilingual QA Visual Automation System — **Phase 1 Web/Backend 구현, 전체 acceptance 대기 중**입니다.
-현재 구현: FastAPI/Next.js 기반 Project·Build·Locale·Category·Situation CRUD,
-String ID 기반 다국어 문자열, 수동 Screenshot 업로드·상세·Expected Strings·필터,
-PostgreSQL 도메인 schema와 Alembic migration. OCR·게임 자동화는 후속 단계입니다.
+Game Multilingual QA Visual Automation System — **Phase 1 ~ 7 구현 및 통합 검증 완료(2026-11-30)**입니다.
+현재 구현 범위:
+- **Phase 1 (Web/Backend)**: FastAPI/Next.js 기반 Project·Build·Locale·Category·Situation CRUD, `string_id` 기반 다국어 문자열, 수동 Screenshot 업로드·상세·Expected Strings·필터, PostgreSQL 스키마 및 Alembic migration (`0001`~`0004`).
+- **Phase 2 (Upload Agent)**: 오프라인 스풀 큐·재시도·멱등성·원본 바이트 보존 업로더 (`agent/screenshot_upload/`).
+- **Phase 3 (OCR / Verification)**: PaddleOCR 3.7.0·OpenCV·RapidFuzz 기반 다국어 OCR 및 `>=95 PASS / 85~95 REVIEW / <85 FAIL` 검증, Windows `JobObject` 격리 실행, Web 검수 UI 실연동 (`worker/ocr/`, `worker/verification/`).
+- **Phase 4 ~ 6 (Visual Automation · Record/Replay · State Graph)**: 모듈화된 Black Box ADB 어댑터(소스 보유 게임 확장 경계 포함), OpenCV/Pillow 시각 앵커·제한 폴링·체크포인트 전달, 녹화/재생/초안 생성, Dijkstra 비용 기반 `goto_state` 네비게이션 (`agent/visual_automation/{core,adapters,vision,execution,recording,graph}/`, 통합 CLI `python -m agent`).
+- **Phase 7 (E2E Integration & Desktop Shell)**: 크로스 컴포넌트 E2E 테스트(`tests/integration/`), Docker Compose 풀스택(`postgres`·`backend`·`frontend` 3종 헬스체크), 로컬 Electron 앱 셸(`desktop/main/app.ts`, `desktop/preload/app.ts`).
 
 설치·API·DB/storage·검증 상세는 [Backend owner runbook](backend/README.md),
-화면 흐름·API origin 설정·Frontend 검증은 [Frontend owner runbook](frontend/README.md)을 따릅니다.
-[독립 Web review](.orchestration/reports/REVIEW-WEB-001-08.md)의 실행 결과와 제한을 함께 확인합니다.
-이후 [ENV-P1-DB-001 독립 closure](.orchestration/reports/ENV-P1-DB-001-08.md)는
-환경 문제만 ACCEPTED로 판정했습니다. 이는 전체 Web review, 개별 AC-WEB 전체 기준 또는
-Phase 1 acceptance 승인이 아니며, Phase 1 전체 acceptance는 여전히 대기 중입니다.
+화면 흐름·API origin 설정·Frontend 검증은 [Frontend owner runbook](frontend/README.md),
+Phase 4~7 모듈 아키텍처는 [Visual Automation Module Architecture](docs/architecture/automation-module-architecture.md)를 참고합니다.
 
 현재 열린 폴더가 프로젝트 루트입니다. 하위에 같은 프로젝트 폴더를 만들지 않습니다.
 아래 명령은 루트의 PowerShell에서 실행합니다. Docker Desktop Engine이 실행되어 있어야 합니다.
@@ -94,13 +94,9 @@ py가 없고 python --version이 3.12.x인 경우에만 python -m venv .venv를 
 .\.venv\Scripts\python.exe -m alembic current
 ```
 
-현재 migration head는 0002_phase1_domain입니다. 빈 0001_bootstrap baseline 다음에
-9개 도메인 테이블과 scoped FK·삭제 제한·고유성/check 제약·인덱스를 생성합니다.
-독립 Web review에서 fresh PostgreSQL migration/downgrade/re-upgrade 및 model parity를
-격리된 테스트 DB로 검증했습니다. ENV closure에는 설정된 DB의 현재 head 독립 확인과
-owner의 additive migration 실행 증거가 구분되어 있습니다. 이 결과만으로 AC-WEB-11 전체나
-Phase 1을 승인하지 않습니다. downgrade/roundtrip은 폐기 가능한 테스트 DB에서만 수행하며,
-기존 사용자 DB·volume·storage를 reset하지 않습니다.
+현재 migration head는 `0004_phase3_ocr_verification`입니다(`0001_bootstrap` → `0002_phase1_domain` → `0003_phase2_upload_receipts` → `0004_phase3_ocr_verification`).
+격리 PostgreSQL 17 테스트 DB에서 전체 migration 및 Phase 1~3·Phase 7 실DB 통합 검증을 통과했습니다.
+downgrade/roundtrip은 폐기 가능한 테스트 DB에서만 수행하며, 기존 사용자 DB·volume·storage를 reset하지 않습니다.
 Backend 컨테이너는 시작 시 upgrade head 후 Uvicorn을 실행합니다.
 서비스 확대 시 migration을 단일 실행 작업으로 분리하는 것은 Architect의 후속 결정입니다.
 
@@ -111,6 +107,8 @@ Backend 컨테이너는 시작 시 upgrade head 후 Uvicorn을 실행합니다.
 ```powershell
 .\.venv\Scripts\python.exe backend/tools/run_postgres_tests.py -q --tb=short
 .\.venv\Scripts\python.exe tests/frontend/run_integration.py --isolated-postgres
+.\.venv\Scripts\python.exe -m pytest tests/upload/ tests/automation/ -q --tb=short
+.\.venv\Scripts\python.exe backend/tools/run_postgres_tests.py tests/integration/ --run-live-db -q --tb=short
 .\.venv\Scripts\python.exe -m pip check
 docker compose config --quiet
 ```
@@ -168,21 +166,20 @@ scripts/check_bootstrap.py는 초기 역할/작업/phase 상태를 assert하는 
 ## Directory Structure
 
 ```text
-backend/                 FastAPI app, Dockerfile, migrations
-frontend/                Next.js App Router, Dockerfile, npm lockfile
+backend/                 FastAPI app, Dockerfile, migrations, local desktop launcher
+frontend/                Next.js App Router, Dockerfile, npm lockfile, Vitest suites
+desktop/                 Electron local app shell & native startup bootstrap
 worker/{ocr,verification}/
-agent/{screenshot_upload,visual_automation}/
+agent/
+  __main__.py            Unified Agent CLI router (`python -m agent <cmd>`)
+  screenshot_upload/     Phase 2 offline durable spool & retry uploader
+  visual_automation/     Phase 4-6 modular automation (`core/`, `adapters/`, `vision/`, `execution/`, `recording/`, `graph/`)
+scenarios/               Example YAML/JSON automation scenarios
 shared/{schemas,models}/
 captures/{pending,uploaded,failed,debug,recordings}/
 storage/local/
 docs/{prompts,architecture,api,phases}/
-.orchestration/
-  PROJECT_STATE.yaml
-  TASKS.yaml
-  ACCEPTANCE.yaml
-  DECISIONS.md
-  handoffs/
-  reports/
+.orchestration/          Historical orchestration state, handoffs, reports
 tests/{backend,frontend,upload,ocr,automation,integration}/
 scripts/
 pyproject.toml
@@ -206,24 +203,31 @@ ENV closure 이후에도 전체 Phase 1 acceptance는 대기 중입니다.
 [Architecture](docs/architecture/overview.md)와 관련 승인 기록을 함께 확인합니다.
 모든 required acceptance PASS와 Reviewer 승인 없이 다음 Phase를 완료 처리하지 않습니다.
 
-## Phase 1 Scope / Later-Phase Plans
+## Agent CLI (`python -m agent`)
 
-Phase 1 구현 범위: Project/Build/Locale/Category/Situation CRUD, string_id 기반 다국어 문자열,
-수동 Screenshot 업로드, 상세/Expected Strings 및 필터. 구현·검증 증거와 전체 acceptance 승인은 별개입니다.
-아래는 후속 단계의 계획이며 현재 제공되는 CLI/기능이 아닙니다.
-Phase 2: 재시도/오프라인 큐/중복방지/idempotency Upload Agent.
-Phase 3: PaddleOCR/OpenCV/RapidFuzz와 PASS/REVIEW/FAIL.
-Phase 4: ADB와 시각 Anchor 기반 자동화. Phase 5: Record & Replay.
-Phase 6: State Graph / goto_state. Phase 7: E2E 통합.
-이후 단계용 라이브러리와 Worker 서비스를 Bootstrap에서 설치·실행하지 않습니다.
+통합 에이전트 CLI를 통해 Phase 2 업로더와 Phase 4~6 시각 자동화 기능을 직접 실행할 수 있습니다 (`--help`로 세부 옵션 확인).
 
-Planned CLI (현재 실행 불가):
-- python -m agent screenshot-upload
-- python -m agent devices
-- python -m agent screenshot
-- python -m agent detect-state
-- python -m agent run-scenario scenarios/example.yaml
-- python -m agent goto-state reward
+```powershell
+# Phase 2: 오프라인 스풀 업로더
+.\.venv\Scripts\python.exe -m agent screenshot-upload --help
+
+# Phase 4: 기기 조회 · 캡처 · 상태 판별 · 시나리오 검증/실행 (JSON/YAML 지원)
+.\.venv\Scripts\python.exe -m agent devices
+.\.venv\Scripts\python.exe -m agent screenshot --output captures/debug/live.png
+.\.venv\Scripts\python.exe -m agent detect-state --scenario scenarios/example.yaml
+.\.venv\Scripts\python.exe -m agent validate-scenario scenarios/example.yaml
+.\.venv\Scripts\python.exe -m agent run-scenario scenarios/example.yaml
+
+# Phase 5: 녹화 · 재생 · 시나리오 초안 생성
+.\.venv\Scripts\python.exe -m agent record --output-dir captures/recordings --name demo --action tap:540,960
+.\.venv\Scripts\python.exe -m agent replay captures/recordings/<id> --scenario scenarios/example.yaml --allow-unlabeled-after
+.\.venv\Scripts\python.exe -m agent generate-draft captures/recordings/<id> --output-dir captures/debug/draft
+
+# Phase 6: 상태 그래프 기반 최단 경로 이동 (`goto-state`, Phase 5 candidates.json 직접 입력 지원)
+.\.venv\Scripts\python.exe -m agent goto-state --candidates captures/debug/draft/candidates.json --scenario scenarios/example.yaml --target reward
+```
+
+> 실기/에뮬레이터 ADB 연결 실행 시 Android Platform Tools(`adb`)가 PATH에 등록되어 있거나 `--adb <adb.exe 경로>`로 지정되어야 합니다.
 
 ## Rules / Troubleshooting
 

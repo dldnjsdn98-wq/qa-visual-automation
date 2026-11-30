@@ -87,6 +87,49 @@ def read_source(spec):
     return source
 
 
+class _ChildSubprocessDisabledError(PermissionError):
+    """Raised by the Python-level subprocess block.
+
+    Subclasses PermissionError (an OSError) so library probes that catch OSError
+    still tolerate it, but it is classified before the generic OSError mapping
+    so it is never reported as INPUT_STORAGE_UNAVAILABLE.
+    """
+
+
+def _error_code(exc):
+    if isinstance(exc, MemoryError):
+        return "ENGINE_RESOURCE_LIMIT"
+    if isinstance(exc, _ChildSubprocessDisabledError):
+        return "ENGINE_INTERNAL_ERROR"
+    if isinstance(exc, OSError):
+        return "INPUT_STORAGE_UNAVAILABLE"
+    code = getattr(exc, "code", str(exc))
+    return code if code in SAFE_CODES else "ENGINE_INTERNAL_ERROR"
+
+
+def _disable_child_subprocesses():
+    """Block Python-level subprocess probes in the Windows OCR child.
+
+    This is only a best-effort convenience: it stops benign library import
+    probes (e.g. PaddlePaddle's ``where ccache`` / ``where nvcc``) from tripping
+    JOB_OBJECT_MSG_ACTIVE_PROCESS_LIMIT containment denials. It is NOT a
+    security boundary; the kernel Job Object (``ocr_containment.py``,
+    ActiveProcessLimit) remains the real OS enforcement. Skipped on non-Windows
+    so Linux engine checks (e.g. ``dpkg-query`` package verification) work.
+    """
+    if os.name != "nt":
+        return
+    import subprocess
+
+    def _blocked(*_args, **_kwargs):
+        raise _ChildSubprocessDisabledError("Subprocess execution is disabled in OCR child")
+
+    # Preserve the Popen class itself so isinstance/subclass checks remain valid.
+    subprocess.Popen._execute_child = _blocked  # type: ignore[method-assign]
+    os.system = _blocked  # type: ignore[assignment]
+    os.popen = _blocked  # type: ignore[assignment]
+
+
 def child_main(connection, package_paths=()):
     try:
         frame = connection.recv_bytes()
@@ -107,6 +150,8 @@ def child_main(connection, package_paths=()):
                 raise RuntimeError("ENGINE_UNAVAILABLE")
             sys.path.insert(0, directory)
         sys.path.insert(0, str(Path(__file__).resolve().parents[3]))
+        if __name__ == "__main__":
+            _disable_child_subprocesses()
         from worker.ocr import ocr_execute
         from worker.verification import verify_execute
         import rfc8785
@@ -123,11 +168,7 @@ def child_main(connection, package_paths=()):
         if connection.recv_bytes(1) != b"Q":
             raise RuntimeError("ENGINE_OUTPUT_INVALID")
     except BaseException as exc:
-        code = ("ENGINE_RESOURCE_LIMIT" if isinstance(exc, MemoryError) else
-                "INPUT_STORAGE_UNAVAILABLE" if isinstance(exc, OSError) else
-                getattr(exc, "code", str(exc)))
-        if code not in SAFE_CODES:
-            code = "ENGINE_INTERNAL_ERROR"
+        code = _error_code(exc)
         try:
             connection.send_bytes(b"E" + json.dumps({"code": code}).encode("ascii"))
         except BaseException:

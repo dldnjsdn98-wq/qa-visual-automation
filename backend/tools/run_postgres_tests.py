@@ -43,7 +43,15 @@ def main():
             report.write_text(result.stdout, encoding="utf-8")
             return result.returncode
         temporary = ".pytest_cache/" + name
-        result = subprocess.run([sys.executable, "-m", "pytest", "tests/backend", f"--basetemp={temporary}", *args], cwd=ROOT, env=env)
+        has_target = any(not a.startswith("-") and (a.startswith("tests/") or a.startswith("tests\\")) for a in args)
+        has_basetemp = any(a == "--basetemp" or a.startswith("--basetemp=") for a in args)
+        cmd = [sys.executable, "-m", "pytest"]
+        if not has_target:
+            cmd.append("tests/backend")
+        if not has_basetemp:
+            cmd.append(f"--basetemp={temporary}")
+        cmd.extend(args)
+        result = subprocess.run(cmd, cwd=ROOT, env=env)
         return result.returncode
     finally:
         if started:

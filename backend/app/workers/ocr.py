@@ -4,6 +4,7 @@ import json
 import os
 from pathlib import Path
 import queue
+import stat
 import sys
 import sysconfig
 import tempfile
@@ -29,6 +30,143 @@ MAX_RESULT_BYTES = MAX_MESSAGE_BYTES - 1
 CONTAINMENT_TAIL_SECONDS = 2.0
 DB_SETTLEMENT_SECONDS = 15.0
 SAFE_ADAPTER_CODES = SAFE_CODES
+
+
+_MAX_PYVENV_CFG_BYTES = 64 * 1024
+
+
+def _assert_safe_local_path(path: Path, *, expect_dir: bool) -> None:
+    """Reject relative/traversal/UNC paths, symlinks and Windows reparse points."""
+    raw = str(path)
+    if not raw or "\x00" in raw or raw.startswith(("\\\\", "//")):
+        raise RuntimeError("ENGINE_UNAVAILABLE")
+    if not path.is_absolute() or ".." in path.parts:
+        raise RuntimeError("ENGINE_UNAVAILABLE")
+    reparse_flag = getattr(stat, "FILE_ATTRIBUTE_REPARSE_POINT", 0)
+    current = Path(path.anchor)
+    try:
+        root_stat = os.lstat(current)
+    except OSError:
+        raise RuntimeError("ENGINE_UNAVAILABLE") from None
+    if stat.S_ISLNK(root_stat.st_mode) or (reparse_flag and (getattr(root_stat, "st_file_attributes", 0) & reparse_flag)):
+        raise RuntimeError("ENGINE_UNAVAILABLE")
+    final_stat = root_stat
+    for part in path.parts[1:]:
+        current = current / part
+        try:
+            final_stat = os.lstat(current)
+        except OSError:
+            raise RuntimeError("ENGINE_UNAVAILABLE") from None
+        if stat.S_ISLNK(final_stat.st_mode):
+            raise RuntimeError("ENGINE_UNAVAILABLE")
+        if reparse_flag and (getattr(final_stat, "st_file_attributes", 0) & reparse_flag):
+            raise RuntimeError("ENGINE_UNAVAILABLE")
+    if expect_dir:
+        if not stat.S_ISDIR(final_stat.st_mode):
+            raise RuntimeError("ENGINE_UNAVAILABLE")
+    else:
+        if not stat.S_ISREG(final_stat.st_mode):
+            raise RuntimeError("ENGINE_UNAVAILABLE")
+        if os.name != "nt" and not os.access(path, os.X_OK):
+            raise RuntimeError("ENGINE_UNAVAILABLE")
+
+
+def _parse_pyvenv_home(cfg_path: Path) -> str | None:
+    _assert_safe_local_path(cfg_path, expect_dir=False)
+    try:
+        with cfg_path.open("rb") as handle:
+            raw = handle.read(_MAX_PYVENV_CFG_BYTES + 1)
+    except OSError:
+        raise RuntimeError("ENGINE_UNAVAILABLE") from None
+    if len(raw) > _MAX_PYVENV_CFG_BYTES:
+        raise RuntimeError("ENGINE_UNAVAILABLE")
+    try:
+        text = raw.decode("utf-8")
+    except UnicodeDecodeError:
+        raise RuntimeError("ENGINE_UNAVAILABLE") from None
+    for line in text.splitlines():
+        key, sep, value = line.partition("=")
+        if sep and key.strip().lower() == "home":
+            home = value.strip()
+            return home or None
+    return None
+
+
+def _posix_venv_site_packages(venv_root: Path) -> tuple[str, ...]:
+    lib_dir = venv_root / "lib"
+    _assert_safe_local_path(lib_dir, expect_dir=True)
+    candidates = []
+    try:
+        for entry in sorted(lib_dir.iterdir(), key=lambda p: p.name):
+            if entry.name.startswith("python"):
+                sp = entry / "site-packages"
+                if sp.exists():
+                    _assert_safe_local_path(sp, expect_dir=True)
+                    candidates.append(str(sp))
+    except OSError:
+        raise RuntimeError("ENGINE_UNAVAILABLE") from None
+    if not candidates:
+        raise RuntimeError("ENGINE_UNAVAILABLE")
+    return tuple(dict.fromkeys(candidates))
+
+
+def resolve_ocr_python(env=None) -> tuple[str, tuple[str, ...]]:
+    """Resolve child Python interpreter and site-packages (fail-closed on QA_OCR_PYTHON)."""
+    source = os.environ if env is None else env
+    if "QA_OCR_PYTHON" not in source:
+        interpreter = getattr(sys, "_base_executable", sys.executable) if os.name == "nt" else sys.executable
+        site_packages = tuple(
+            directory
+            for directory in dict.fromkeys((sysconfig.get_path("purelib"), sysconfig.get_path("platlib")))
+            if directory
+        )
+        return interpreter, site_packages
+
+    raw = source["QA_OCR_PYTHON"]
+    if type(raw) is not str or not raw or "\x00" in raw or raw.startswith(("\\\\", "//")):
+        raise RuntimeError("ENGINE_UNAVAILABLE")
+    python_path = Path(raw)
+    _assert_safe_local_path(python_path, expect_dir=False)
+
+    venv_root = python_path.parent.parent
+    cfg_path = venv_root / "pyvenv.cfg"
+    is_venv = False
+    if python_path.parent.name.lower() in {"scripts", "bin"}:
+        try:
+            os.lstat(cfg_path)
+            is_venv = True
+        except FileNotFoundError:
+            is_venv = False
+        except OSError:
+            raise RuntimeError("ENGINE_UNAVAILABLE") from None
+
+    if is_venv:
+        home = _parse_pyvenv_home(cfg_path)
+        if os.name == "nt":
+            if not home:
+                raise RuntimeError("ENGINE_UNAVAILABLE")
+            site_dir = venv_root / "Lib" / "site-packages"
+            _assert_safe_local_path(site_dir, expect_dir=True)
+            base_interpreter = Path(home) / python_path.name
+            _assert_safe_local_path(base_interpreter, expect_dir=False)
+            return str(base_interpreter), (str(site_dir),)
+        return str(python_path), _posix_venv_site_packages(venv_root)
+
+    # Standalone base interpreter: include Lib/site-packages if present and safe.
+    site_dirs: list[str] = []
+    if os.name == "nt":
+        candidate = python_path.parent / "Lib" / "site-packages"
+        try:
+            os.lstat(candidate)
+            has_candidate = True
+        except FileNotFoundError:
+            has_candidate = False
+        except OSError:
+            raise RuntimeError("ENGINE_UNAVAILABLE") from None
+        if has_candidate:
+            _assert_safe_local_path(candidate, expect_dir=True)
+            site_dirs.append(str(candidate))
+    return str(python_path), tuple(site_dirs)
 
 
 class OCRRunner:
@@ -75,14 +213,14 @@ class OCRRunner:
 
     def _launch(self, deadline):
         from backend.app.workers.ocr_containment import ContainmentUnavailable
+        interpreter, site_packages = resolve_ocr_python()
         def launch():
             from backend.app.workers.ocr_containment import launch_contained, ContainmentUnavailable
             scratch = tempfile.TemporaryDirectory(prefix="qa-ocr-child-")
             self._scratch = scratch
             try:
-                interpreter = getattr(sys, "_base_executable", sys.executable) if os.name == "nt" else sys.executable
                 argv = [interpreter, "-I", "-S", str(Path(__file__).with_name("ocr_source.py"))]
-                for directory in dict.fromkeys((sysconfig.get_path("purelib"), sysconfig.get_path("platlib"))):
+                for directory in site_packages:
                     argv.extend(("--site-packages", directory))
                 handle = launch_contained(
                     argv,

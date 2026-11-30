@@ -81,29 +81,45 @@ def test_child_environment_optional_normalized_paths(
     assert os.path.isabs(result[key])
 
 
-def test_runner_reexport_separate_process(monkeypatch, record_property):
-    """Parent selects ONLY this node in a separate inspected non-native process."""
-    assert "backend.app.workers.ocr" not in sys.modules, "requires fresh interpreter"
-    import psycopg
-    from backend.app import config
+def test_runner_reexport_separate_process(record_property):
+    """Verify ocr.child_environment re-export in an isolated child interpreter without DB connect."""
+    import subprocess
+    from pathlib import Path
 
-    calls = []
-
-    def deny_connect(*args, **kwargs):
-        calls.append("connect")  # Never retain arguments, URLs or credentials.
-        raise AssertionError("DB connection forbidden in re-export check")
-
-    monkeypatch.setattr(psycopg, "connect", deny_connect)
-    monkeypatch.setattr(config, "get_settings", lambda: SimpleNamespace(
-        database_url="postgresql+psycopg://synthetic:synthetic@127.0.0.1:1/synthetic",
-        storage_root="synthetic-storage",
-    ))
-    from backend.app.workers.ocr_child_environment import child_environment
-    from backend.app.workers import ocr
-
-    assert ocr.child_environment is child_environment
-    assert calls == []
-    record_property("db_connect_calls", len(calls))
+    script = (
+        "import sys, psycopg\n"
+        "from types import SimpleNamespace\n"
+        "from backend.app import config\n"
+        "assert 'backend.app.workers.ocr' not in sys.modules\n"
+        "calls = []\n"
+        "def deny_connect(*a, **k):\n"
+        "    calls.append('connect')\n"
+        "    raise AssertionError('DB connection forbidden')\n"
+        "psycopg.connect = deny_connect\n"
+        "config.get_settings = lambda: SimpleNamespace("
+        "database_url='postgresql+psycopg://synthetic:synthetic@127.0.0.1:1/synthetic',"
+        "storage_root='synthetic-storage')\n"
+        "from backend.app.workers.ocr_child_environment import child_environment\n"
+        "from backend.app.workers import ocr\n"
+        "assert ocr.child_environment is child_environment\n"
+        "assert calls == []\n"
+        "print('DB_CONNECT_CALLS=0')\n"
+    )
+    root = str(Path(__file__).resolve().parents[2])
+    env = {k: v for k, v in os.environ.items() if k != "PYTHONPATH"}
+    env["PYTHONPATH"] = root
+    completed = subprocess.run(
+        [sys.executable, "-c", script],
+        cwd=root,
+        env=env,
+        capture_output=True,
+        text=True,
+        timeout=30,
+        check=False,
+    )
+    assert completed.returncode == 0, completed.stderr or completed.stdout
+    assert "DB_CONNECT_CALLS=0" in completed.stdout
+    record_property("db_connect_calls", 0)
 
 
 def review_exact_environment_extraction(baseline_runner, proposed_runner, proposed_helper):
@@ -143,14 +159,45 @@ def proposed_diagnostic_failure_matrix():
     )
 
 
-@pytest.fixture
-def diagnostics():
-    # Only the eventual adopted source, never a report-path module or source exec.
-    assert "backend.app.workers.ocr" not in sys.modules
+@pytest.fixture(scope="module")
+def _verified_containment_import():
+    if "backend.app.workers.ocr" not in sys.modules:
+        import test_ocr_containment as module
+        assert "backend.app.workers.ocr" not in sys.modules
+        assert "backend.app.db" not in sys.modules
+        return module
+    # When collected alongside other suites that pre-imported backend.app.workers.ocr,
+    # prove in a clean child interpreter that test_ocr_containment pulls in neither.
+    import subprocess
+    from pathlib import Path
+
+    root = str(Path(__file__).resolve().parents[2])
+    tests_dir = str(Path(__file__).resolve().parent)
+    env = {k: v for k, v in os.environ.items() if k != "PYTHONPATH"}
+    env["PYTHONPATH"] = os.pathsep.join((tests_dir, root))
+    completed = subprocess.run(
+        [
+            sys.executable,
+            "-c",
+            "import sys, test_ocr_containment; "
+            "assert 'backend.app.workers.ocr' not in sys.modules; "
+            "assert 'backend.app.db' not in sys.modules",
+        ],
+        cwd=root,
+        env=env,
+        capture_output=True,
+        text=True,
+        timeout=30,
+        check=False,
+    )
+    assert completed.returncode == 0, completed.stderr or completed.stdout
     import test_ocr_containment as module
-    assert "backend.app.workers.ocr" not in sys.modules
-    assert "backend.app.db" not in sys.modules
     return module
+
+
+@pytest.fixture
+def diagnostics(_verified_containment_import):
+    return _verified_containment_import
 
 
 @pytest.mark.parametrize("failure", [FileNotFoundError, ValueError])
