@@ -22,11 +22,14 @@ dependencies = [
   "opencv-contrib-python==4.10.0.84",
   "RapidFuzz==3.14.6",
   "rfc8785==0.1.4",
+  "pyyaml>=6,<7",
 ]
 
 [project.optional-dependencies]
 dev = ["pytest>=8,<10", "httpx>=0.28,<1", "pyyaml>=6,<7"]
 agent = ["httpx>=0.28,<1"]
+mobile = ["adbutils>=2.8,<3", "facebook-wda>=1.4,<2"]
+reports = ["jinja2>=3.1,<4"]
 
 [tool.setuptools.packages.find]
 include = ["backend*", "agent*", "worker*"]

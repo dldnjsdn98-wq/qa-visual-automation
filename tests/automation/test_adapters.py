@@ -185,3 +185,27 @@ def test_external_adapter_black_box_policy_boundary() -> None:
 
     bb_custom = _OptionalSourceAdapter(black_box_only=True)
     enforce_black_box_adapter(bb_custom)
+
+
+def test_slow_swipe_rests_before_lifting_so_a_list_does_not_glide() -> None:
+    runner = _RecordingRunner()
+    AdbBlackBoxAdapter(adb_executable="adb", runner=runner).swipe(100, 900, 100, 300, duration_ms=500)
+    (command, _), = runner.calls
+    assert command[:2] == ["adb", "shell"] and len(command) == 3
+    gesture, lift = command[2].split("; r=$?; ")
+    parts = gesture.split(" && ")
+    assert parts[0] == "input motionevent DOWN 100 900"
+    assert parts[-3:] == ["input motionevent MOVE 100 300", "sleep 0.15", "input motionevent MOVE 100 300"]
+    assert lift == "input motionevent UP 100 300; exit $r"
+
+
+def test_slow_swipe_falls_back_when_motion_events_are_missing() -> None:
+    class _OldDevice(_RecordingRunner):
+        def __call__(self, cmd: list[str], **kwargs: object) -> subprocess.CompletedProcess[bytes]:
+            self.returncode = 1 if "motionevent" in cmd[-1] else 0
+            return super().__call__(cmd, **kwargs)
+
+    runner = _OldDevice()
+    AdbBlackBoxAdapter(adb_executable="adb", runner=runner).swipe(1, 2, 3, 4, duration_ms=800)
+    assert runner.calls[-1][0] == ["adb", "shell", "input", "swipe", "1", "2", "3", "4", "800"]
+    assert len(runner.calls) == 2

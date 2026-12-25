@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>별숲 원정대 (QA 더미)</title>
+<style>
+*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none}
+html,body{height:100%;overflow:hidden;background:#0d1522;color:#eef3fb;font:600 2.5vmin/1.35 "Noto Sans KR","Apple SD Gothic Neo",sans-serif}
+button{font:inherit;color:inherit;border:0;background:none}
+#app{position:fixed;inset:0;display:grid;grid-template-rows:9vmin 1fr 11vmin}
+header{display:flex;align-items:center;gap:2vmin;padding:0 3vmin;background:#16233a}
+header .lv{background:#3f7de0;border-radius:1vmin;padding:.5vmin 1.4vmin}
+header .cur{margin-left:auto;display:flex;gap:2vmin}
+header .cur b{color:#ffd36a}header .cur i{font-style:normal;color:#8fe0ff}
+#clock{color:#9fb0c8;font-variant-numeric:tabular-nums}
+main{position:relative;overflow:hidden}
+nav{display:grid;grid-template-columns:repeat(5,1fr);background:#16233a}
+nav button{color:#9fb0c8;border-top:.5vmin solid transparent}
+nav button.on{color:#fff;border-color:#ffd36a;background:#1f3152}
+.view{position:absolute;inset:0;padding:2.5vmin 3vmin;display:none}.view.on{display:block}
+.btn{background:#ffcb4d;color:#2a1c00;border-radius:1.4vmin;padding:1.4vmin 3vmin}
+.btn.alt{background:#34486b;color:#fff}.btn:disabled{background:#4a5468;color:#a9b3c4}
+h2{font-size:3.6vmin;margin-bottom:1.6vmin}
+#banner{height:24vmin;border-radius:2vmin;background:linear-gradient(100deg,#235a7c,#5b3f8f,#a84f6d);position:relative;overflow:hidden;padding:3vmin}
+#banner h1{font-size:5.4vmin}
+#spark{position:absolute;top:0;width:12vmin;height:100%;background:#fff3;transform:skewX(-20deg);animation:sp 3s linear infinite}
+@keyframes sp{from{left:-15%}to{left:110%}}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:2vmin;margin-top:2.5vmin}
+.tiles button{height:22vmin;background:#1f3152;border-radius:2vmin;font-size:3vmin;position:relative}
+.tiles .ic{display:block;font-size:6.5vmin;margin-bottom:1vmin}
+.dot{position:absolute;top:1.4vmin;right:1.4vmin;background:#e5484d;border-radius:9vmin;padding:.2vmin 1.4vmin;font-size:2.1vmin}
+.tabs{display:flex;gap:1.4vmin;margin-bottom:2vmin}.tabs button{background:#1f3152;border-radius:9vmin;padding:1.1vmin 3.2vmin;color:#9fb0c8}.tabs .on{background:#3f7de0;color:#fff}
+.goods{display:grid;grid-template-columns:repeat(4,1fr);gap:2vmin}
+.good{background:#1f3152;border-radius:2vmin;padding:2vmin;text-align:center}
+.good .ic{font-size:7vmin;line-height:1.3}.good b{display:block;color:#ffd36a;margin:.8vmin 0 1.2vmin}
+#bag{height:calc(100% - 7vmin);overflow-y:auto;display:grid;grid-template-columns:repeat(6,1fr);gap:1.6vmin;align-content:start;scrollbar-width:none}
+#bag::-webkit-scrollbar{display:none}
+#bag button{height:19vmin;background:#1f3152;border-radius:1.6vmin;border:.4vmin solid #34486b;font-size:2.2vmin}
+#bag .ic{display:block;font-size:5vmin}#bag .r3{border-color:#ffcb4d}#bag .r2{border-color:#a77bea}
+.q{display:grid;grid-template-columns:1fr 34vmin auto;gap:3vmin;align-items:center;background:#1f3152;border-radius:1.6vmin;padding:1.8vmin 2.5vmin;margin-bottom:1.5vmin}
+.bar{height:2vmin;background:#0d1522;border-radius:9vmin;overflow:hidden}.bar i{display:block;height:100%;background:#5bd38b}
+#pull{display:grid;grid-template-columns:repeat(5,1fr);gap:1.6vmin;margin:2vmin 0}
+.card{height:20vmin;border-radius:1.6vmin;background:#34486b;display:grid;place-content:center;text-align:center;font-size:2.3vmin}
+.card .ic{font-size:6vmin}.card.r3{background:#8a6413}.card.r2{background:#573a8a}.card.flip{animation:fl .5s}
+@keyframes fl{from{transform:rotateY(90deg)}to{transform:none}}
+#dim{position:fixed;inset:0;background:#000a;display:none;place-items:center}#dim.on{display:grid}
+.pop{background:#f5f7fb;color:#1b2536;border-radius:2.4vmin;padding:3.5vmin 4vmin;width:86vmin;text-align:center}
+.pop h3{font-size:3.8vmin;margin-bottom:1.6vmin}.pop p{color:#526077;margin-bottom:2.4vmin}
+.pop .row{display:flex;gap:2vmin;justify-content:center;align-items:center;margin-top:2vmin}
+.step button{background:#dfe5ef;border-radius:1.2vmin;width:8vmin;height:7vmin;font-size:4vmin}.step b{min-width:12vmin;font-size:4vmin}
+#toast{position:fixed;left:50%;bottom:15vmin;transform:translateX(-50%);background:#0d1522ee;border:.3vmin solid #5bd38b;border-radius:9vmin;padding:1.4vmin 4vmin;display:none}
+#title{position:fixed;inset:0;background:radial-gradient(circle at 50% 30%,#28527a,#0d1522 70%);display:grid;place-content:center;justify-items:center;gap:2.5vmin;text-align:center}
+#title h1{font-size:9vmin}#title .bar{width:60vmin}
+.bugs{display:flex;gap:1.2vmin;font-size:2vmin;align-items:center}.bugs button{background:#1f3152;border-radius:1vmin;padding:1vmin 1.8vmin}.bugs .on{background:#e5484d}
+</style></head><body>
+<div id="app">
+ <header><span class="lv">Lv.27</span><span>별숲지기</span><span id="clock"></span><span class="cur"><span>골드 <b id="gold"></b></span><span>보석 <i id="gem"></i></span></span></header>
+ <main>
+  <section class="view" id="v-home"><div id="banner"><span id="spark"></span><h1>겨울 원정 이벤트</h1><p id="evt">12월 31일까지 · 보상 2배</p></div>
+   <div class="tiles"><button data-go="shop"><span class="ic">🛒</span>상점</button><button data-go="bag"><span class="ic">🎒</span>가방</button><button data-go="quest"><span class="ic">📜</span>퀘스트<span class="dot" id="qdot"></span></button><button data-go="gacha"><span class="ic">✨</span>소환</button></div></section>
+  <section class="view" id="v-shop"><div class="tabs" id="stabs"></div><div class="goods" id="goods"></div></section>
+  <section class="view" id="v-bag"><h2>가방 <small id="bagn"></small></h2><div id="bag"></div></section>
+  <section class="view" id="v-quest"><h2>오늘의 퀘스트</h2><div id="quests"></div></section>
+  <section class="view" id="v-gacha"><h2>별빛 소환</h2><div id="pull"></div><button class="btn" id="do10">10회 소환 · 보석 300</button></section>
+ </main>
+ <nav id="nav"></nav>
+</div>
+<div id="dim"><div class="pop" id="pop"></div></div><div id="toast"></div>
+<div id="title"><h1>별숲 원정대</h1><p id="ltxt">데이터를 불러오는 중…</p><div class="bar"><i id="lbar" style="width:0"></i></div>
+ <button class="btn" id="start" style="visibility:hidden">게임 시작</button>
+ <div class="bugs" id="bugs"><span>QA 버그</span></div></div>
+<script>
+const $=s=>document.querySelector(s),won=n=>n.toLocaleString("ko-KR");
+const S={gold:12500,gem:900,view:"home",tab:"weapon",bug:new URLSearchParams(location.search).get("bug")||"none",
+ bag:Array.from({length:42},(_,i)=>({ic:"🗡🛡🏹💍🧪📿🪓🧤".match(/\p{Extended_Pictographic}/gu)[i%8],n:["단검","방패","활","반지","물약","목걸이","도끼","장갑"][i%8]+" "+(i+1),r:i%11==0?3:i%4==0?2:1})),
+ q:[{t:"몬스터 30마리 처치",a:30,m:30,g:800},{t:"상점에서 물건 사기",a:0,m:1,g:500},{t:"소환 10회 하기",a:0,m:10,g:1200},{t:"친구에게 선물 보내기",a:2,m:5,g:300}]};
+const G={weapon:[["🗡","은빛 장검",1200],["🏹","바람의 활",1850],["🪓","화염 도끼",2400],["🔱","파도의 창",3100]],potion:[["🧪","회복 물약",150],["⚗️","마나 물약",180],["🍯","활력 꿀",260],["🍵","집중의 차",320]],pack:[["🎁","초보 꾸러미",990],["📦","모험 상자",2900],["💎","보석 주머니",4900],["👑","왕의 보물",9900]]};
+const V=[["home","🏠 로비"],["shop","🛒 상점"],["bag","🎒 가방"],["quest","📜 퀘스트"],["gacha","✨ 소환"]];
+const bug=b=>S.bug===b;
+function toast(t){const e=$("#toast");e.textContent=t;e.style.display="block";clearTimeout(toast.t);toast.t=setTimeout(()=>e.style.display="none",1500)}
+function pop(h){$("#pop").innerHTML=h;$("#dim").classList.add("on")}function shut(){$("#dim").classList.remove("on")}
+function draw(){
+ $("#gold").textContent=won(S.gold);$("#gem").textContent=won(S.gem);
+ $("#nav").innerHTML=V.map(v=>`<button data-go="${v[0]}" class="${S.view==v[0]?"on":""}">${v[1]}</button>`).join("");
+ document.querySelectorAll(".view").forEach(v=>v.classList.toggle("on",v.id=="v-"+S.view));
+ $("#stabs").innerHTML=[["weapon","무기"],["potion","물약"],["pack","꾸러미"]].map(t=>`<button data-tab="${t[0]}" class="${S.tab==t[0]?"on":""}">${t[1]}</button>`).join("");
+ $("#goods").innerHTML=G[S.tab].map((g,i)=>`<div class="good"><div class="ic">${bug("icon")&&i==1?"":g[0]}</div>${bug("typo")&&i==0?g[1].slice(0,-1)+g[1].slice(-1).repeat(2):g[1]}<b>${won(bug("price")&&i==0?g[2]*10:g[2])} G</b><button class="btn" data-buy="${i}" style="${bug("layout")&&i==2?"transform:translate(5vmin,3vmin)":""}">구매</button></div>`).join("");
+ $("#bagn").textContent=`${S.bag.length} / 60`;
+ const top=$("#bag").scrollTop;$("#bag").innerHTML=S.bag.map((b,i)=>`<button class="r${b.r}" data-item="${i}"><span class="ic">${b.ic}</span>${b.n}</button>`).join("");$("#bag").scrollTop=top;
+ $("#quests").innerHTML=S.q.map((q,i)=>`<div class="q"><span>${q.t}<br><small>${q.a} / ${q.m} · 골드 ${q.g}</small></span><div class="bar"><i style="width:${q.a/q.m*100}%"></i></div><button class="btn" data-claim="${i}" ${q.a<q.m||q.done?"disabled":""}>${q.done?"완료":"받기"}</button></div>`).join("");
+ const n=S.q.filter(q=>q.a>=q.m&&!q.done).length;$("#qdot").textContent=n;$("#qdot").style.display=n?"":"none";
+ $("#bugs").innerHTML="<span>QA 버그</span>"+[["none","없음"],["typo","오타"],["price","가격"],["icon","아이콘"],["layout","배치"],["freeze","먹통"]].map(b=>`<button data-bug="${b[0]}" class="${S.bug==b[0]?"on":""}">${b[1]}</button>`).join("");
+}
+let buy=null;
+function askBuy(){const g=G[S.tab][buy.i];pop(`<h3>${g[0]} ${g[1]}</h3><p>몇 개 살까요?</p><div class="row step"><button data-n="-1">−</button><b>${buy.n}</b><button data-n="1">＋</button></div><p style="margin-top:2vmin">합계 ${won(g[2]*buy.n)} G</p><div class="row"><button class="btn alt" data-x>취소</button><button class="btn" data-ok>구매하기</button></div>`)}
+document.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const d=b.dataset;
+ if(d.bug!==undefined){S.bug=d.bug;draw()}
+ else if(b.id=="start"){$("#title").style.display="none";pop(`<h3>📢 공지</h3><p>겨울 원정 이벤트가 시작됐어요.<br>매일 접속하고 보상을 받아 가세요.</p><button class="btn" data-x>확인</button>`)}
+ else if(d.x!==undefined)shut();
+ else if(d.go){S.view=d.go;draw()}
+ else if(d.tab){S.tab=d.tab;draw()}
+ else if(d.buy){buy={i:+d.buy,n:1};askBuy()}
+ else if(d.n){buy.n=Math.max(1,Math.min(9,buy.n+ +d.n));askBuy()}
+ else if(d.ok!==undefined){if(bug("freeze"))return;const g=G[S.tab][buy.i],c=g[2]*buy.n;if(c>S.gold){shut();return toast("골드가 부족해요")}S.gold-=c;for(let i=0;i<buy.n;i++)S.bag.unshift({ic:g[0],n:g[1],r:3});S.q[1].a=1;shut();draw();toast(`${g[1]} ${buy.n}개를 샀어요`)}
+ else if(d.item){const i=S.bag[d.item];pop(`<h3>${i.ic} ${i.n}</h3><p>등급 ${"★".repeat(i.r)} · 공격력 +${i.r*35}</p><div class="row"><button class="btn alt" data-x>닫기</button><button class="btn" data-x>장착</button></div>`)}
+ else if(d.claim){const q=S.q[d.claim];q.done=1;S.gold+=q.g;draw();toast(`골드 ${won(q.g)}을 받았어요`)}
+ else if(b.id=="do10"){if(S.gem<300)return toast("보석이 부족해요");S.gem-=300;S.q[2].a=10;draw();b.disabled=true;const p=$("#pull");p.innerHTML="";const r=[1,1,2,1,1,3,1,2,1,1];r.forEach((x,i)=>setTimeout(()=>{p.insertAdjacentHTML("beforeend",`<div class="card flip r${x}"><span class="ic">${["","🌿","🌙","🌟"][x]}</span>${["","풀잎 정령","달빛 여우","별의 수호자"][x]}</div>`);if(i==9)b.disabled=false},180*i))}
+});
+draw();setInterval(()=>{$("#clock").textContent=new Date().toLocaleTimeString("ko-KR",{hour12:false})},1000);
+let l=0;const lt=setInterval(()=>{l+=4;$("#lbar").style.width=l+"%";if(l>=100){clearInterval(lt);$("#ltxt").textContent="준비됐어요";$("#start").style.visibility="visible"}},60);
+</script></body></html>

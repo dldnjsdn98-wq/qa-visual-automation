@@ -20,6 +20,7 @@ RUN mkdir -p /models/ocr /var/cache/paddle \
 
 COPY pyproject.toml ./
 COPY backend ./backend
+COPY agent ./agent
 COPY worker ./worker
 RUN python -m pip install --no-cache-dir --require-hashes -r backend/requirements.lock \
     && python -m pip install --no-cache-dir --no-deps --no-build-isolation . \

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ko-KR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>별빛 탭 퀘스트</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage" data-active-screen="lobby" data-ui-lang="ko" data-bug-mode="none">
+
+  <!-- 1) LOBBY -->
+  <section class="screen" data-screen="lobby">
+    <div class="topbar">
+      <div class="seg" role="group" aria-label="Language">
+        <button class="seg-btn" data-lang="ko">KO</button>
+        <button class="seg-btn" data-lang="en">EN</button>
+        <button class="seg-btn" data-lang="ja">JA</button>
+      </div>
+    </div>
+    <div class="banner"><h1 data-i18n="lobby.title"></h1></div>
+    <div class="nav-grid">
+      <button class="btn big" data-go="play" data-i18n="lobby.play"></button>
+      <button class="btn big" data-go="shop" data-i18n="lobby.shop"></button>
+      <button class="btn big" data-go="reward" data-i18n="lobby.reward"></button>
+      <button class="btn big" data-go="settings" data-i18n="lobby.settings"></button>
+    </div>
+    <div class="qa-row">
+      <span class="qa-label">QA BUG MODE</span>
+      <div class="seg" role="group" aria-label="QA Bug Mode">
+        <button class="seg-btn" data-bug="none">Normal</button>
+        <button class="seg-btn" data-bug="typo">Typo (REVIEW)</button>
+        <button class="seg-btn" data-bug="broken">Broken (FAIL)</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2) PLAY -->
+  <section class="screen play" data-screen="play">
+    <div class="hud">
+      <button class="btn small secondary" data-go="lobby" data-i18n="common.back"></button>
+      <div class="hud-item"><span data-i18n="play.score"></span><b id="hud-score">0</b></div>
+      <div class="hud-item"><span data-i18n="play.time"></span><b id="hud-time">20</b></div>
+      <div class="hud-item"><span data-i18n="play.lives"></span><b id="hud-lives">3</b></div>
+      <div class="hud-item"><span data-i18n="play.combo"></span><b id="hud-combo">0</b></div>
+    </div>
+    <canvas id="cv" width="960" height="536"></canvas>
+    <div id="over" class="overlay" hidden>
+      <div class="over-box">
+        <h2 data-i18n="play.over"></h2>
+        <p class="over-score"><span data-i18n="play.score"></span> <b id="over-score">0</b></p>
+        <p class="over-gold">+<b id="over-gold">0</b> G</p>
+        <div class="over-btns">
+          <button class="btn" id="retry" data-i18n="play.retry"></button>
+          <button class="btn secondary" data-go="lobby" data-i18n="play.lobby"></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3) SHOP -->
+  <section class="screen" data-screen="shop">
+    <header class="hdr">
+      <h2 data-i18n="shop.title"></h2>
+      <div class="gold"><span data-i18n="shop.gold"></span> <b data-gold>0</b> G</div>
+    </header>
+    <div class="cards">
+      <article class="card c1">
+        <h3 data-i18n="shop.item1"></h3>
+        <p class="price"><span>150</span> G</p>
+        <button class="btn" data-buy="0"></button>
+      </article>
+      <article class="card c2">
+        <h3 data-i18n="shop.item2"></h3>
+        <p class="price"><span>80</span> G</p>
+        <button class="btn" data-buy="1"></button>
+      </article>
+      <article class="card c3">
+        <h3 data-i18n="shop.item3"></h3>
+        <p class="price"><span>120</span> G</p>
+        <button class="btn" data-buy="2"></button>
+      </article>
+    </div>
+    <footer class="ftr"><button class="btn secondary" data-go="lobby" data-i18n="common.back"></button></footer>
+  </section>
+
+  <!-- 4) REWARD -->
+  <section class="screen" data-screen="reward">
+    <header class="hdr">
+      <h2 data-i18n="reward.title"></h2>
+      <div class="gold"><span data-i18n="shop.gold"></span> <b data-gold>0</b> G</div>
+    </header>
+    <div class="reward-box">
+      <p class="reward-banner" data-i18n="reward.banner"></p>
+      <p class="reward-amount">+100 G</p>
+      <button class="btn big" id="claim"></button>
+    </div>
+    <footer class="ftr"><button class="btn secondary" data-go="lobby" data-i18n="common.back"></button></footer>
+  </section>
+
+  <!-- 5) SETTINGS -->
+  <section class="screen" data-screen="settings">
+    <header class="hdr"><h2 data-i18n="settings.title"></h2></header>
+    <div class="rows">
+      <div class="row">
+        <span class="row-label" data-i18n="settings.language"></span>
+        <div class="seg">
+          <button class="seg-btn wide" data-lang="ko">한국어</button>
+          <button class="seg-btn wide" data-lang="en">English</button>
+          <button class="seg-btn wide" data-lang="ja">日本語</button>
+        </div>
+      </div>
+      <div class="row">
+        <span class="row-label" data-i18n="settings.sound"></span>
+        <div class="seg"><button class="seg-btn wide" id="sound-toggle"></button></div>
+      </div>
+      <div class="row">
+        <span class="row-label">QA BUG MODE</span>
+        <div class="seg">
+          <button class="seg-btn" data-bug="none">Normal</button>
+          <button class="seg-btn" data-bug="typo">Typo (REVIEW)</button>
+          <button class="seg-btn" data-bug="broken">Broken (FAIL)</button>
+        </div>
+      </div>
+    </div>
+    <footer class="ftr"><button class="btn secondary" data-go="lobby" data-i18n="common.back"></button></footer>
+  </section>
+
+  <div id="toast" class="toast" hidden></div>
+</div>
+<script src="game.js"></script>
+</body>
+</html>

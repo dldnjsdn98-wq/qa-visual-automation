@@ -91,7 +91,7 @@ describe("QA workflows", () => {
   it("clears dependent filters when changing Project", async () => {
     window.location.hash = "#/screenshots?project=p&build=b&locale=l&category=c&situation=s";
     vi.spyOn(api, "list").mockImplementation(async kind => ({ items: kind === "projects" ? [project, { ...project, id: "p2", slug: "qa2", name: "QA2" }] : [], total: kind === "projects" ? 2 : 0, limit: 100, offset: 0 }) as never);
-    const shots = vi.spyOn(api, "screenshots").mockResolvedValue({ items: [], total: 0, limit: 50, offset: 0 }); render(<Workspace />); await waitFor(() => expect(screen.getByLabelText("Project")).not.toBeDisabled()); fireEvent.change(screen.getByLabelText("Project"), { target: { value: "p2" } });
+    const shots = vi.spyOn(api, "screenshots").mockResolvedValue({ items: [], total: 0, limit: 50, offset: 0 }); render(<Workspace />); await waitFor(() => expect(screen.getByLabelText("프로젝트")).not.toBeDisabled()); fireEvent.change(screen.getByLabelText("프로젝트"), { target: { value: "p2" } });
     await waitFor(() => expect(shots).toHaveBeenLastCalledWith("p2", { build_id: "", locale_id: "", category_id: "", situation_id: "", offset: 0, limit: 50 }, expect.any(AbortSignal))); for (const label of ["Build", "Locale", "Category", "Situation"]) expect(screen.getByLabelText(label)).toHaveValue("");
   });
   it("retains upload input and requires list inspection after ambiguous failure", async () => {

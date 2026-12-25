@@ -1,8 +1,13 @@
+from sqlalchemy import func, select
+from sqlalchemy.dialects.postgresql import insert as pg_insert
 from sqlalchemy.exc import SQLAlchemyError
-from backend.app.models import Project, Build, Locale, Category, Situation, StringEntry
+from backend.app.models import Project, Build, Locale, Category, Situation, StringEntry, ProjectProfile
 from backend.app.repositories import catalog as repo
 from backend.app.repositories.strings import key_by_string_id
 from backend.app.errors import database_error, DomainError
+from backend.app.schemas.catalog import PROJECT_PROFILE_PRESETS
+
+_DEFAULT_PROFILE_PRESET = "landscape_game"
 
 
 def validate_references(session, project_id, values, field_prefix="body", lock=False):
@@ -52,6 +57,51 @@ def patch(session, model, identity, values, project_id=None):
         result = serialize(session, row)
         session.commit()
         return result
+    except SQLAlchemyError as exc:
+        session.rollback()
+        raise database_error(exc) from None
+
+
+def get_project_profile(session, project_id):
+    """Return the stored profile, or the unsaved preset default (exists=False).
+
+    The default is computed on read and never written, so GET stays side-effect free.
+    """
+    repo.project(session, project_id)
+    row = session.scalar(select(ProjectProfile).where(ProjectProfile.project_id == project_id))
+    if row is not None:
+        return {**serialize(session, row), "exists": True}
+    return {
+        "project_id": project_id,
+        "preset": _DEFAULT_PROFILE_PRESET,
+        **PROJECT_PROFILE_PRESETS[_DEFAULT_PROFILE_PRESET],
+        "android_package": None,
+        "ios_bundle_id": None,
+        "app_artifact_path": None,
+        "notes": None,
+        "created_at": None,
+        "updated_at": None,
+        "exists": False,
+    }
+
+
+def upsert_project_profile(session, project_id, values):
+    """Full-replace PUT. A single INSERT .. ON CONFLICT DO UPDATE keeps concurrent
+    first-time PUTs from racing into a duplicate-key 409."""
+    values = {key: value for key, value in values.items() if key not in ("project_id", "created_at", "updated_at", "exists")}
+    try:
+        session.connection(execution_options={"isolation_level": "READ COMMITTED"})
+        # KEY SHARE blocks a concurrent project DELETE until this transaction ends.
+        repo.project(session, project_id, key_share=True)
+        statement = (
+            pg_insert(ProjectProfile)
+            .values(project_id=project_id, **values)
+            .on_conflict_do_update(index_elements=[ProjectProfile.project_id], set_={**values, "updated_at": func.now()})
+            .returning(*ProjectProfile.__table__.c)
+        )
+        result = dict(session.execute(statement).mappings().one())
+        session.commit()
+        return {**result, "exists": True}
     except SQLAlchemyError as exc:
         session.rollback()
         raise database_error(exc) from None

@@ -7,7 +7,12 @@ from .checkpoint import (
     assert_debug_dir_outside_spool,
     assert_path_outside_spool,
 )
-from .runner import ScenarioRunner
+from .popups import (
+    MAX_POPUP_DISMISSALS_PER_STEP,
+    PopupDismissalBudget,
+    try_dismiss_popups,
+)
+from .runner import CANCELLED_REASON, ScenarioRunner
 from .scenario_loader import (
     load_scenario,
     load_scenario_json,
@@ -16,6 +21,10 @@ from .scenario_loader import (
 )
 
 __all__ = [
+    "CANCELLED_REASON",
+    "MAX_POPUP_DISMISSALS_PER_STEP",
+    "PopupDismissalBudget",
+    "try_dismiss_popups",
     "CheckpointSink",
     "DebugContextWriter",
     "ScenarioRunner",

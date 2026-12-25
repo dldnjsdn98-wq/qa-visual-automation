@@ -82,6 +82,12 @@ def parse_adb_devices_output(raw_output: bytes | str) -> list[DeviceInfo]:
     return devices
 
 
+# From this duration a swipe is a drag (scrolling a list), below it a flick (turning a page).
+DRAG_MIN_DURATION_MS = 400
+DRAG_MOVES = 12
+DRAG_REST_S = 0.15
+
+
 class AdbBlackBoxAdapter:
     """Default Black Box Android adapter using strictly allowlisted ADB commands."""
 
@@ -201,13 +207,48 @@ class AdbBlackBoxAdapter:
     def input_text(self, value: str) -> None:
         self.perform_action(InputAction.input_text(value))
 
+    def _drag(self, action: InputAction) -> bool:
+        """Slow swipe that rests before lifting; ``False`` when the device lacks ``input motionevent``.
+
+        ``input swipe`` lifts at full speed, so a list keeps gliding and stops somewhere else on
+        every replay. Resting first ends the scroll exactly where the finger is.
+        """
+        x1, y1, x2, y2 = (int(v) for v in (action.x, action.y, action.x2, action.y2))
+        points = [
+            (round(x1 + (x2 - x1) * i / DRAG_MOVES), round(y1 + (y2 - y1) * i / DRAG_MOVES))
+            for i in range(1, DRAG_MOVES + 1)
+        ]
+        script = " && ".join([
+            f"input motionevent DOWN {x1} {y1}",
+            *(f"input motionevent MOVE {x} {y}" for x, y in points),
+            f"sleep {DRAG_REST_S}",
+            f"input motionevent MOVE {x2} {y2}",
+        ])
+        # The finger is lifted even when a step failed; the exit code still reports the failure.
+        try:
+            self._run_adb([*self._base_cmd(), "shell", f"{script}; r=$?; input motionevent UP {x2} {y2}; exit $r"])
+        except AdbCommandError as exc:
+            if exc.returncode is None:  # timeout or adb missing: a second gesture would not help
+                raise
+            return False
+        return True
+
     def perform_action(self, action: InputAction) -> None:
         if action.kind is ActionKind.NOOP:
             return
+        if action.is_normalized:
+            # Never emit ``input tap None None``: normalized coordinates are only
+            # meaningful once resolved against the live frame resolution.
+            raise AdapterError(
+                "Normalized InputAction must be resolved to pixels via "
+                "resolve_for_resolution() before dispatch"
+            )
         if action.kind is ActionKind.TAP:
             self._run_adb([*self._base_cmd(), "shell", "input", "tap", str(action.x), str(action.y)])
             return
         if action.kind is ActionKind.SWIPE:
+            if (action.duration_ms or 0) >= DRAG_MIN_DURATION_MS and self._drag(action):
+                return
             cmd = [
                 *self._base_cmd(),
                 "shell",

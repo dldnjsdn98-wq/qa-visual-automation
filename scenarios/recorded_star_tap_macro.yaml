@@ -1,0 +1,73 @@
+name: StarTap_Shop_Macro
+ambiguity_margin: 0.02
+states:
+- name: screen_01
+  anchors:
+  - name: anchor_01
+    role: required
+    template_path: templates/rec_e4734b12_step_01.png
+    threshold: 0.78
+    region:
+      x: 1292
+      y: 218
+      width: 456
+      height: 276
+- name: screen_02
+  anchors:
+  - name: anchor_02
+    role: required
+    template_path: templates/rec_e4734b12_step_02.png
+    threshold: 0.78
+    region:
+      x: 1292
+      y: 218
+      width: 456
+      height: 276
+- name: screen_03
+  anchors:
+  - name: anchor_03
+    role: required
+    template_path: templates/rec_e4734b12_step_03.png
+    threshold: 0.78
+    region:
+      x: 1292
+      y: 218
+      width: 456
+      height: 276
+steps:
+- name: open_shop
+  action:
+    kind: tap
+    x: 2030
+    y: 810
+  expected_after_states:
+  - screen_01
+  delay_before_s: 1.16
+  polling:
+    timeout_s: 8.0
+    interval_s: 0.5
+    max_attempts: 12
+- name: buy_sword
+  action:
+    kind: tap
+    x: 725
+    y: 1070
+  expected_after_states:
+  - screen_02
+  delay_before_s: 1.31
+  polling:
+    timeout_s: 8.0
+    interval_s: 0.5
+    max_attempts: 12
+- name: back_lobby
+  action:
+    kind: tap
+    x: 540
+    y: 1570
+  expected_after_states:
+  - screen_03
+  delay_before_s: 1.2
+  polling:
+    timeout_s: 8.0
+    interval_s: 0.5
+    max_attempts: 12

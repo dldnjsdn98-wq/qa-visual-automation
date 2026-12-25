@@ -2,7 +2,7 @@ from typing import Annotated
 from uuid import UUID
 from fastapi import APIRouter, Query, Response
 from backend.app.models import Project as Model
-from backend.app.schemas.catalog import Project, ProjectCreate, ProjectPatch
+from backend.app.schemas.catalog import Project, ProjectCreate, ProjectPatch, ProjectProfile, ProjectProfileUpsert
 from backend.app.schemas.common import Page
 from backend.app.api.dependencies import DB
 from backend.app.repositories import catalog as repo
@@ -33,6 +33,16 @@ def get_project(project_id: UUID, session: DB):
 @router.patch("/{project_id}", response_model=Project, dependencies=[query_guard()])
 def patch_project(project_id: UUID, body: ProjectPatch, session: DB):
     return service.patch(session, Model, project_id, body.model_dump(exclude_unset=True))
+
+
+@router.get("/{project_id}/profile", response_model=ProjectProfile, dependencies=[query_guard()])
+def get_project_profile(project_id: UUID, session: DB):
+    return service.get_project_profile(session, project_id)
+
+
+@router.put("/{project_id}/profile", response_model=ProjectProfile, dependencies=[query_guard()])
+def put_project_profile(project_id: UUID, body: ProjectProfileUpsert, session: DB):
+    return service.upsert_project_profile(session, project_id, body.model_dump())
 
 
 @router.delete("/{project_id}", status_code=204, dependencies=[query_guard()])

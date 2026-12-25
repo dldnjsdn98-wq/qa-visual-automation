@@ -1,5 +1,6 @@
 import asyncio
 import logging
+import os
 from urllib.parse import unquote_to_bytes, parse_qsl
 from uuid import uuid4
 from fastapi.exceptions import RequestValidationError
@@ -13,6 +14,35 @@ log = logging.getLogger(__name__)
 
 MAX_CONCURRENT_BUFFERED_REQUESTS = 4
 OVERLOAD_RETRY_AFTER_SECONDS = 1
+_DEFAULT_ALLOWED_HOSTS = frozenset({"localhost", "127.0.0.1", "::1", "testserver", "test"})
+
+
+def _parse_host_name(raw_host: str) -> str:
+    value = raw_host.strip().lower()
+    if not value:
+        return ""
+    if value.startswith("["):
+        end = value.find("]")
+        if end == -1:
+            return ""
+        rest = value[end + 1 :]
+        if rest and (not rest.startswith(":") or not rest[1:].isdigit()):
+            return ""
+        inner = value[1:end]
+        # Bracketed form is only valid for IPv6 literals (must contain ':').
+        return inner if ":" in inner else ""
+    if value.count(":") == 1:
+        host, port = value.split(":", 1)
+        return host if port.isdigit() else ""
+    return value
+
+
+def _allowed_hosts() -> frozenset[str]:
+    extra = os.environ.get("QA_ALLOWED_HOSTS", "").strip()
+    if not extra:
+        return _DEFAULT_ALLOWED_HOSTS
+    custom = {_parse_host_name(part) for part in extra.split(",") if part.strip()}
+    return _DEFAULT_ALLOWED_HOSTS | {h for h in custom if h}
 
 
 def validation_error(exc, prefix=None):
@@ -81,6 +111,20 @@ class BoundaryMiddleware:
                 message["headers"] = [(k, v) for k, v in message.get("headers", []) if k.lower() != b"x-request-id"] + [(b"x-request-id", request_id.encode())]
             await send(message)
         try:
+            raw_host_bytes = next((v for k, v in scope.get("headers", []) if k.lower() == b"host"), None)
+            if raw_host_bytes is not None:
+                try:
+                    host_name = _parse_host_name(raw_host_bytes.decode("ascii", "strict"))
+                except UnicodeError:
+                    host_name = ""
+                if host_name not in _allowed_hosts():
+                    raise DomainError(
+                        403,
+                        "HOST_NOT_ALLOWED",
+                        "Host header is not an allowed loopback address",
+                        field="host",
+                        reason="host_not_allowed",
+                    )
             if scope["path"].startswith("/api/v1"):
                 try:
                     path = unquote_to_bytes(scope.get("raw_path", scope["path"].encode())).decode("utf-8", "strict")
@@ -93,6 +137,7 @@ class BoundaryMiddleware:
                     validate_unicode({key: value}, "query")
                 headers = dict(scope["headers"])
                 is_upload = scope["method"] == "POST" and scope["path"].rstrip("/").endswith("/screenshots")
+                is_strings_import = scope["method"] == "POST" and scope["path"].rstrip("/").endswith("/strings/import")
                 is_verification_create = (
                     scope["method"] == "POST"
                     and scope["path"].rstrip("/").endswith("/verification-runs")
@@ -126,6 +171,11 @@ class BoundaryMiddleware:
                     if is_upload:
                         if media != b"multipart/form-data":
                             raise DomainError(415, "UNSUPPORTED_MEDIA_TYPE", "Use multipart/form-data")
+                    elif is_strings_import:
+                        if media == b"application/json":
+                            decode_json(bytes(body))
+                        elif media != b"multipart/form-data":
+                            raise DomainError(415, "UNSUPPORTED_MEDIA_TYPE", "Use multipart/form-data or application/json")
                     else:
                         if media != b"application/json":
                             raise DomainError(415, "UNSUPPORTED_MEDIA_TYPE", "Use application/json")

@@ -1,22 +1,30 @@
 // @vitest-environment node
 import { execFileSync } from "node:child_process";
-import { existsSync, readFileSync } from "node:fs";
+import { existsSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { createRequire } from "node:module";
-import { resolve } from "node:path";
+import { tmpdir } from "node:os";
+import { join, resolve } from "node:path";
 import vm from "node:vm";
 import { describe, expect, it, vi } from "vitest";
 import {
   API_BASE_URL_ARG_PREFIX,
+  attachWindowBoundsPersistence,
   attachWindowNavigationGuards,
   checkBackendReady,
+  clampWindowBounds,
   createBrowserWindowOptions,
   createStatusHandler,
   DEFAULT_API_BASE_URL,
   DEFAULT_FRONTEND_URL,
   isAllowedNavigationUrl,
+  loadWindowBounds,
+  MIN_WINDOW_HEIGHT,
+  MIN_WINDOW_WIDTH,
   QA_STATUS_CHANNEL,
   resolveAppConfig,
+  saveWindowBounds,
   startDesktopApp,
+  windowBoundsPath,
   type ElectronBrowserWindow,
   type ElectronBrowserWindowOptions,
   type ElectronIpcInvokeEvent,
@@ -196,6 +204,7 @@ describe("desktop local Electron app shell (main)", () => {
       preloadPath: "C:\\preload\\app.cjs",
       fetcher,
       platform: "win32",
+      windowBoundsFile: null,
     });
 
     expect(started.config.apiBaseUrl).toBe("http://127.0.0.1:8005");
@@ -306,5 +315,122 @@ describe("desktop local Electron preload bridge", () => {
     const required = nodeRequire(preloadCjs) as Record<string, unknown>;
     expect(typeof required.resolveApiBaseUrl).toBe("function");
     expect(typeof required.installDesktopAppBridge).toBe("function");
+  });
+
+  it("saves, clamps, restores, and maximizes BrowserWindow bounds safely (M4-4c)", async () => {
+    const dir = mkdtempSync(join(tmpdir(), "qa-desktop-bounds-"));
+    try {
+      const boundsFile = windowBoundsPath(dir);
+      const primaryDisplay = { workArea: { x: 0, y: 0, width: 1920, height: 1040 } };
+
+      // Clamping enforces minimum dimensions and drops off-screen monitor coordinates.
+      expect(clampWindowBounds({ x: 120, y: 80, width: 500, height: 400 }, [primaryDisplay])).toEqual({
+        x: 120,
+        y: 80,
+        width: MIN_WINDOW_WIDTH,
+        height: MIN_WINDOW_HEIGHT,
+      });
+      expect(clampWindowBounds({ x: 3500, y: 100, width: 1280, height: 800 }, [primaryDisplay])).toEqual({
+        width: 1280,
+        height: 800,
+      });
+
+      // Corrupt JSON falls back cleanly to null without throwing.
+      writeFileSync(boundsFile, "{not-valid-json", "utf8");
+      expect(loadWindowBounds(boundsFile, [primaryDisplay])).toBeNull();
+
+      // Atomic save + reload roundtrip.
+      expect(saveWindowBounds(boundsFile, { x: 80, y: 60, width: 1120, height: 760, maximized: true })).toBe(true);
+      expect(loadWindowBounds(boundsFile, [primaryDisplay])).toEqual({
+        x: 80,
+        y: 60,
+        width: 1120,
+        height: 760,
+        maximized: true,
+      });
+
+      // Full startDesktopApp wiring: restores saved geometry, calls maximize(), and persists on close.
+      const windowListeners = new Map<string, () => void>();
+      let capturedOptions: ElectronBrowserWindowOptions | undefined;
+      let maximizeCalled = false;
+      let currentBounds = { x: 80, y: 60, width: 1120, height: 760 };
+      let maximized = true;
+      let minimized = false;
+
+      class FakeWindow implements ElectronBrowserWindow {
+        readonly webContents: ElectronWebContents = {
+          on: vi.fn(),
+          setWindowOpenHandler: vi.fn(),
+        };
+        constructor(options: ElectronBrowserWindowOptions) {
+          capturedOptions = options;
+        }
+        loadURL = vi.fn().mockResolvedValue(undefined);
+        getBounds = () => currentBounds;
+        getNormalBounds = () => ({ x: 200, y: 120, width: 1024, height: 720 });
+        isMaximized = () => maximized;
+        isMinimized = () => minimized;
+        maximize = () => { maximizeCalled = true; };
+        on = (event: "resize" | "move" | "close", listener: () => void) => {
+          windowListeners.set(event, listener);
+        };
+      }
+
+      const fakeElectron: ElectronModule = {
+        app: {
+          whenReady: () => Promise.resolve(),
+          on: vi.fn(),
+          quit: vi.fn(),
+        },
+        ipcMain: { handle: vi.fn() },
+        BrowserWindow: FakeWindow,
+        screen: { getAllDisplays: () => [primaryDisplay] },
+      };
+
+      await startDesktopApp(fakeElectron, {
+        env: { QA_FRONTEND_URL: "http://127.0.0.1:3001", QA_API_BASE_URL: "http://127.0.0.1:8001" },
+        windowBoundsFile: boundsFile,
+      });
+
+      expect(capturedOptions).toMatchObject({ x: 80, y: 60, width: 1120, height: 760 });
+      expect(maximizeCalled).toBe(true);
+
+      // Minimizing from maximized and closing retains both normal geometry and maximized: true.
+      minimized = true;
+      currentBounds = { x: -32000, y: -32000, width: 160, height: 28 };
+      windowListeners.get("close")?.();
+      expect(loadWindowBounds(boundsFile, [primaryDisplay])).toEqual({
+        x: 80,
+        y: 60,
+        width: 1120,
+        height: 760,
+        maximized: true,
+      });
+
+      // Unmaximize, move/resize, then minimize before closing — minimized coords must NOT overwrite normal bounds.
+      minimized = false;
+      maximized = false;
+      currentBounds = { x: 200, y: 120, width: 1024, height: 720 };
+      windowListeners.get("resize")?.();
+      minimized = true;
+      currentBounds = { x: -32000, y: -32000, width: 160, height: 28 };
+      windowListeners.get("close")?.();
+
+      expect(loadWindowBounds(boundsFile, [primaryDisplay])).toEqual({
+        x: 200,
+        y: 120,
+        width: 1024,
+        height: 720,
+      });
+
+      // Helper cleanup check when window lacks optional hooks.
+      const noopCleanup = attachWindowBoundsPersistence(
+        { webContents: { on: vi.fn(), setWindowOpenHandler: vi.fn() }, loadURL: vi.fn().mockResolvedValue(undefined) },
+        boundsFile,
+      );
+      expect(() => noopCleanup()).not.toThrow();
+    } finally {
+      rmSync(dir, { recursive: true, force: true });
+    }
   });
 });

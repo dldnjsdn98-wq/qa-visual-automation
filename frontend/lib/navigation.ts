@@ -1,4 +1,4 @@
-export const views = ["dashboard", "projects", "builds", "locales", "categories", "situations", "strings", "screenshots", "upload", "detail"] as const;
+export const views = ["dashboard", "live", "projects", "builds", "locales", "categories", "situations", "strings", "screenshots", "upload", "scenarios", "diagnostics", "detail"] as const;
 export type View = typeof views[number];
 export interface Navigation {
   view: View;

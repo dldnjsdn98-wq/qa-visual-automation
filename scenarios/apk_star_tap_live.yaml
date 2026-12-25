@@ -1,0 +1,39 @@
+name: apk_star_tap_live
+ambiguity_margin: 0.05
+states:
+  - name: lobby
+    anchors:
+      - name: lobby_title
+        role: required
+        template_path: templates/apk_lobby_title.png
+        threshold: 0.85
+        region: { x: 940, y: 390, width: 1160, height: 280 }
+  - name: shop
+    anchors:
+      - name: shop_back
+        role: required
+        template_path: templates/apk_shop_back.png
+        threshold: 0.85
+        region: { x: 330, y: 1440, width: 420, height: 270 }
+steps:
+  - name: open_shop_and_check_rois
+    expected_before_states: [lobby]
+    action: { kind: tap, x: 2030, y: 810 }
+    expected_after_states: [shop]
+    polling: { timeout_s: 8, interval_s: 0.5, max_attempts: 10 }
+    watch_regions:
+      - name: shop_gold
+        region: { x: 2180, y: 250, width: 520, height: 160 }
+        check_visual: true
+        visual_threshold: 0.98
+        check_ocr: true
+      - name: shop_item1_title
+        region: { x: 520, y: 580, width: 420, height: 150 }
+        check_visual: true
+        visual_threshold: 0.98
+        check_ocr: true
+      - name: shop_item1_button
+        region: { x: 450, y: 970, width: 550, height: 210 }
+        check_visual: true
+        visual_threshold: 0.98
+        check_ocr: true

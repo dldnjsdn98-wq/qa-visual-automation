@@ -1,0 +1,65 @@
+{
+  "effortLevel": "high",
+  "permissions": {
+    "defaultMode": "acceptEdits",
+    "allow": [
+      "Read",
+      "Grep",
+      "Glob",
+      "Edit",
+      "Write",
+      "Bash",
+      "PowerShell",
+      "WebFetch",
+      "WebSearch",
+      "NotebookEdit",
+      "Agent",
+      "Task",
+      "Skill"
+    ],
+    "deny": [
+      "Edit(.orchestration/**)",
+      "Write(.orchestration/**)",
+      "NotebookEdit(.orchestration/**)",
+      "Edit(.git/**)",
+      "Write(.git/**)",
+      "Bash(git push *)",
+      "Bash(git push)",
+      "PowerShell(git push *)",
+      "PowerShell(git push)",
+      "Bash(rm *)",
+      "Bash(rmdir *)",
+      "Bash(del *)",
+      "Bash(erase *)",
+      "Bash(rd *)",
+      "Bash(unlink *)",
+      "Bash(shred *)",
+      "Bash(Remove-Item *)",
+      "Bash(ri *)",
+      "Bash(git rm *)",
+      "Bash(git clean *)",
+      "PowerShell(Remove-Item *)",
+      "PowerShell(rm *)",
+      "PowerShell(del *)",
+      "PowerShell(ri *)",
+      "PowerShell(rd *)",
+      "PowerShell(rmdir *)",
+      "PowerShell(erase *)",
+      "PowerShell(git rm *)",
+      "PowerShell(git clean *)"
+    ]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash|PowerShell",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node C:/Dev/qa-visual-automation/.agents/mcp/claude-delegate/block-delete-hook.mjs"
+          }
+        ]
+      }
+    ]
+  }
+}

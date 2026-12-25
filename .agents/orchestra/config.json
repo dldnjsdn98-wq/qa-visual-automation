@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "name": "qa-visual-automation-orchestra",
+  "mode": "hybrid",
+  "workspace_root": "C:/Dev/qa-visual-automation",
+  "work_settings_path": ".agents/mcp/claude-delegate/work-settings.json",
+  "board_path": ".agents/orchestra/board.json",
+  "worktrees_dir": ".agents/orchestra/worktrees",
+  "runs_dir": ".agents/orchestra/runs",
+  "logs_dir": ".agents/orchestra/logs",
+  "defaults": {
+    "implementation_provider": "claude",
+    "implementation_model": "claude-opus-5-6",
+    "implementation_effort": "high",
+    "reviewer_provider": "claude",
+    "reviewer_model": "claude-fable-5-2",
+    "reviewer_effort": "high",
+    "max_verify_cycles": 2,
+    "timeout_seconds": 900,
+    "max_turns": 80,
+    "strip_anthropic_api_key": true,
+    "quota_cooldown_seconds": 300
+  },
+  "guardrails": {
+    "no_delete": true,
+    "no_git_push": true,
+    "no_deploy": true,
+    "preserve_legacy_orchestration": true,
+    "protected_paths": [
+      ".orchestration/**",
+      ".git/**"
+    ],
+    "auto_worktree_on_parallel_writers": false
+  },
+  "roles": {
+    "conductor": {
+      "label": "지휘자 (Conductor / PM)",
+      "provider": "antigravity",
+      "model": "gemini-4-neon",
+      "effort": "high",
+      "permission_mode": "coordinator",
+      "read_only": false,
+      "prompt_file": ".agents/orchestra/roles/conductor.md",
+      "owned_paths": [
+        ".agents/orchestra/**"
+      ],
+      "legacy_mapping": [
+        "01_pm",
+        "11_tracker"
+      ],
+      "description": "작업 분해, 파일 소유권 배분, 경량 보드 단일 writer, 실행/리뷰 결과 채택"
+    },
+    "backend": {
+      "label": "백엔드·OCR·워커 (Backend / Worker)",
+      "provider": "claude",
+      "model": "claude-opus-5-6",
+      "effort": "high",
+      "permission_mode": "acceptEdits",
+      "read_only": false,
+      "prompt_file": ".agents/orchestra/roles/backend.md",
+      "owned_paths": [
+        "backend/**",
+        "worker/**",
+        "shared/**",
+        "alembic.ini",
+        "pyproject.toml",
+        "docker-compose.yml",
+        "scripts/prepare-portable-pg.ps1",
+        "scripts/prepare-go-ios.ps1"
+      ],
+      "legacy_mapping": [
+        "02_architect",
+        "03_backend",
+        "05_ocr_verification"
+      ],
+      "description": "FastAPI API, DB/임베디드 PostgreSQL, OCR/워커 파이프라인, 공유 계약 구현"
+    },
+    "frontend": {
+      "label": "프론트·데스크톱 (Frontend / Desktop)",
+      "provider": "claude",
+      "model": "claude-opus-5-6",
+      "effort": "high",
+      "permission_mode": "acceptEdits",
+      "read_only": false,
+      "prompt_file": ".agents/orchestra/roles/frontend.md",
+      "owned_paths": [
+        "frontend/**",
+        "desktop/**",
+        "scripts/build-desktop-bundle.ps1",
+        "scripts/start-app.ps1"
+      ],
+      "legacy_mapping": [
+        "04_frontend",
+        "desktop"
+      ],
+      "description": "Next.js 웹 UI, Electron 메인/프리로드/런타임 슈퍼바이저, 데스크톱 패키징 구현"
+    },
+    "qa": {
+      "label": "자동화 에이전트·QA 검증 (Agent / QA)",
+      "provider": "claude",
+      "model": "claude-opus-5-6",
+      "effort": "high",
+      "permission_mode": "acceptEdits",
+      "read_only": false,
+      "prompt_file": ".agents/orchestra/roles/qa.md",
+      "owned_paths": [
+        "agent/**",
+        "scenarios/**",
+        "demo_game/**",
+        "tests/**"
+      ],
+      "legacy_mapping": [
+        "06_screenshot_agent",
+        "07_visual_automation",
+        "09_integration"
+      ],
+      "description": "ADB/iOS 블랙박스 디바이스 어댑터, 시각 매칭·녹화·재실행, 통합/회귀 테스트 구현"
+    },
+    "fullstack": {
+      "label": "기능 단위 수직 구현 (Fullstack Feature)",
+      "provider": "claude",
+      "model": "claude-opus-5-6",
+      "effort": "high",
+      "permission_mode": "acceptEdits",
+      "read_only": false,
+      "prompt_file": ".agents/orchestra/roles/fullstack.md",
+      "owned_paths": [
+        "backend/**",
+        "worker/**",
+        "shared/**",
+        "frontend/**",
+        "desktop/**",
+        "agent/**",
+        "scenarios/**",
+        "demo_game/**",
+        "tests/**",
+        "scripts/**",
+        "alembic.ini",
+        "pyproject.toml",
+        "docker-compose.yml"
+      ],
+      "legacy_mapping": [
+        "02_architect",
+        "03_backend",
+        "04_frontend",
+        "06_screenshot_agent",
+        "07_visual_automation",
+        "09_integration"
+      ],
+      "description": "기능 하나를 백엔드·프론트·테스트까지 한 세션에서 수직 구현·검증 (Option B 기본 실행 단위)"
+    },
+    "reviewer": {
+      "label": "독립 리뷰어 (Independent Reviewer)",
+      "provider": "claude",
+      "model": "claude-fable-5-2",
+      "effort": "high",
+      "permission_mode": "plan",
+      "read_only": true,
+      "allowed_tools": [
+        "Read",
+        "Grep",
+        "Glob"
+      ],
+      "prompt_file": ".agents/orchestra/roles/reviewer.md",
+      "owned_paths": [],
+      "legacy_mapping": [
+        "08_reviewer"
+      ],
+      "description": "읽기 전용 독립 코드 리뷰·보안/회귀/소유권/검증 증거 감사 (Fable 5.2 High)"
+    }
+  }
+}

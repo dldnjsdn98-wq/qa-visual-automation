@@ -5,10 +5,25 @@ import type { Navigation } from "../lib/navigation";
 import type { ExpectedMapping, StringEntry } from "../lib/types";
 import { Catalog, Editor, type Options } from "./catalog";
 import { Empty, ErrorBox, ExpectedTable, Field, Loading, TextValue, useRequest } from "./common";
+import { StringsIoPanel } from "./strings-io-panel";
 
-function MappingEditor({ initial, project, changed }: { initial: ExpectedMapping; project: string; changed: () => void }) {
+function MappingEditor({ initial, project, revision, changed }: { initial: ExpectedMapping; project: string; revision: number; changed: () => void }) {
   const [text, setText] = useState(initial.items.map(item => item.string_id).join("\n"));
+  const [keySearch, setKeySearch] = useState("");
   const [error, setError] = useState<unknown>(); const [busy, setBusy] = useState(false); const [confirm, setConfirm] = useState(false); const [saved, setSaved] = useState(false);
+  const availableKeys = useRequest(`expected-key-picker/${project}/${revision}`, signal => api.list("string-keys", project, { limit: 100, offset: 0 }, signal));
+  const totalKeys = availableKeys.data?.total ?? 0;
+  const loadedKeys = availableKeys.data?.items.length ?? 0;
+  const currentIds = new Set(text.split(/\r?\n/).map(id => id.trim()).filter(Boolean));
+  const filteredKeys = (availableKeys.data?.items ?? [])
+    .filter(k => !keySearch.trim() || `${k.string_id} ${k.description ?? ""}`.toLocaleLowerCase().includes(keySearch.trim().toLocaleLowerCase()))
+    .slice(0, 20);
+  function addKeyId(id: string) {
+    if (currentIds.has(id)) return;
+    setText(prev => (prev.trim() ? `${prev.trimEnd()}\n${id}` : id));
+    setConfirm(false);
+    setSaved(false);
+  }
   async function save() {
     setError(undefined); setBusy(true);
     try {
@@ -19,7 +34,28 @@ function MappingEditor({ initial, project, changed }: { initial: ExpectedMapping
     } catch (issue) { setError(issue); } finally { setBusy(false); }
   }
   return <section className="editor"><h2>Expected String ID 지정</h2><p>먼저 String Keys에 ID를 등록하세요. 한 줄에 하나씩 입력한 순서로 이 Build / Situation의 전체 목록을 교체합니다. 빈 목록은 연결을 모두 해제합니다.</p>
-    <ErrorBox error={error} /><Field label="String IDs (순서대로)" name="string_ids" error={error}>{props => <textarea {...props} rows={7} value={text} disabled={busy} onChange={e => { setText(e.target.value); setConfirm(false); setSaved(false); }} />}</Field>
+    <ErrorBox error={error} />
+    <div className="key-picker" role="group" aria-label="String Key 검색 추가">
+      <Field label="등록된 String Key 검색 후 클릭 추가" name="key_search">
+        {props => <input {...props} type="search" placeholder="예: SHOP_BUY, TITLE_" value={keySearch} onChange={e => setKeySearch(e.target.value)} disabled={busy} />}
+      </Field>
+      {totalKeys > loadedKeys && (
+        <small className="muted">상위 {loadedKeys}개 중 검색 (전체 {totalKeys}개; 목록에 없는 ID는 아래 입력란에 직접 입력하세요.)</small>
+      )}
+      {filteredKeys.length > 0 && (
+        <div className="key-picker-chips">
+          {filteredKeys.map(k => {
+            const added = currentIds.has(k.string_id);
+            return (
+              <button key={k.id} type="button" className="key-chip" disabled={busy || added} onClick={() => addKeyId(k.string_id)} title={k.description || undefined}>
+                {added ? "✓ " : "+ "}<code>{k.string_id}</code>
+              </button>
+            );
+          })}
+        </div>
+      )}
+    </div>
+    <Field label="String IDs (순서대로)" name="string_ids" error={error}>{props => <textarea {...props} rows={7} value={text} disabled={busy} onChange={e => { setText(e.target.value); setConfirm(false); setSaved(false); }} />}</Field>
     {saved && <p role="status">목록을 저장했습니다.</p>}
     {confirm ? <div className="confirm"><p>이 Build / Situation의 전체 연결을 교체하시겠습니까?</p><button disabled={busy} onClick={save}>{busy ? "저장 중…" : "교체 확인"}</button><button disabled={busy} onClick={() => setConfirm(false)}>취소</button></div> : <button onClick={() => setConfirm(true)}>목록 교체</button>}
   </section>;
@@ -47,9 +83,10 @@ export function Strings({ state, options, revision, changed }: { state: Navigati
   const { project, build, locale, situation } = state;
   const mapping = useRequest(tab === "expected" && build && situation ? `mapping/${project}/${build}/${situation}/${revision}` : null, signal => api.mapping(project, situation, build, signal));
   const expected = useRequest(tab === "expected" && build && situation && locale ? `expected/${project}/${build}/${situation}/${locale}/${revision}` : null, signal => api.expected(project, situation, build, locale, signal));
-  return <><div className="tabs" aria-label="Strings 보기">{[["translations", "Translations"], ["keys", "String Keys"], ["expected", "Expected 설정"]].map(([value, label]) => <button key={value} aria-pressed={tab === value} onClick={() => setTab(value)}>{label}</button>)}</div>
+  return <><div className="tabs" role="group" aria-label="Strings 보기">{[["translations", "Translations"], ["keys", "String Keys"], ["expected", "Expected 설정"]].map(([value, label]) => <button key={value} aria-pressed={tab === value} onClick={() => setTab(value)}>{label}</button>)}</div>
+    <StringsIoPanel projectId={project} buildId={build} localeId={locale} options={options} onImported={changed} />
     {tab === "keys" && <><p>프로젝트의 고유 String ID를 등록한 뒤 Build / Locale별 번역을 추가하세요.</p><Catalog key={`keys/${project}`} kind="string-keys" project={project} options={options} revision={revision} onChanged={changed} /></>}
     {tab === "translations" && <>{situation ? (!build || !locale ? <Empty>Situation별 문자열을 보려면 Build와 Locale을 선택하세요.</Empty> : <SituationTranslations key={`${project}/${build}/${locale}/${situation}`} state={state} options={options} revision={revision} changed={changed} />) : <><p className="muted">전체 번역 목록입니다. 상단에서 Situation을 선택하면 해당 Situation의 문자열과 누락 번역을 확인할 수 있습니다.</p><form className="toolbar" onSubmit={e => { e.preventDefault(); setFilter(stringId); }}><Field label="String ID 정확히 검색 (전체 페이지)" name="string_id">{props => <input {...props} value={stringId} onChange={e => setStringId(e.target.value)} />}</Field><button>적용</button><button type="button" onClick={() => { setStringId(""); setFilter(""); }}>초기화</button></form><Catalog key={`${project}/${build}/${locale}/${filter}`} kind="strings" project={project} query={{ build_id: build, locale_id: locale, string_id: filter }} options={options} defaults={{ build_id: build, locale_id: locale }} revision={revision} onChanged={changed} /></>}</>}
-    {tab === "expected" && <>{!build || !situation ? <Empty>Build와 Situation을 선택하세요.</Empty> : <><ErrorBox error={mapping.error} retry={mapping.reload} />{mapping.loading && <Loading />}{mapping.data && <MappingEditor key={`${project}/${build}/${situation}`} initial={mapping.data} project={project} changed={changed} />}{!locale ? <Empty>Locale을 선택하면 번역 미리보기를 표시합니다.</Empty> : <><ErrorBox error={expected.error} retry={expected.reload} />{expected.loading && <Loading />}{expected.data && <ExpectedTable data={expected.data} />}</>}</>}</>}
+    {tab === "expected" && <>{!build || !situation ? <Empty>Build와 Situation을 선택하세요.</Empty> : <><ErrorBox error={mapping.error} retry={mapping.reload} />{mapping.loading && <Loading />}{mapping.data && <MappingEditor key={`${project}/${build}/${situation}`} initial={mapping.data} project={project} revision={revision} changed={changed} />}{!locale ? <Empty>Locale을 선택하면 번역 미리보기를 표시합니다.</Empty> : <><ErrorBox error={expected.error} retry={expected.reload} />{expected.loading && <Loading />}{expected.data && <ExpectedTable data={expected.data} />}</>}</>}</>}
   </>;
 }

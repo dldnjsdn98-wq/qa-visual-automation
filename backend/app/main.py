@@ -20,11 +20,11 @@ install_handlers(app)
 app.include_router(router)
 app.add_middleware(BoundaryMiddleware)
 app.add_middleware(CORSMiddleware,
-    allow_origins=["http://localhost:3001", "http://127.0.0.1:3001"],
+    allow_origin_regex=r"^http://(localhost|127\.0\.0\.1|\[::1\]):[0-9]+$",
     allow_credentials=False,
     allow_methods=["GET", "POST", "PATCH", "PUT", "DELETE", "OPTIONS"],
     allow_headers=["Content-Type"],
-    expose_headers=["X-Request-ID", "Location", "Retry-After", "Idempotency-Replayed"],
+    expose_headers=["X-Request-ID", "Location", "Retry-After", "Idempotency-Replayed", "X-Screen-Width", "X-Screen-Height", "Content-Disposition"],
 )
 
 

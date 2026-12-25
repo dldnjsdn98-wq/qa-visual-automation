@@ -25,11 +25,12 @@ def test_readiness_returns_unavailable_without_exposing_db_error(monkeypatch):
 
 
 @pytest.mark.parametrize("current_heads,expected_status", [
-    (("0004_phase3_ocr_verification",), 200),
+    (("0005_project_profiles",), 200),
     ((), 503),
     (("0003_phase2_upload_receipts",), 503),
+    (("0004_phase3_ocr_verification",), 503),
     (("unexpected-private-revision",), 503),
-    (("0004_phase3_ocr_verification", "unexpected-private-revision"), 503),
+    (("0005_project_profiles", "unexpected-private-revision"), 503),
 ])
 def test_readiness_requires_current_schema_heads(monkeypatch, current_heads, expected_status):
     statements = []

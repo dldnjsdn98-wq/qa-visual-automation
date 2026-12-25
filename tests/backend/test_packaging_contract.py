@@ -105,6 +105,7 @@ def test_existing_base_dev_and_pytest_scopes_are_preserved():
         "Pillow>=12.3,<13",
         "python-multipart>=0.0.32,<1",
         "RapidFuzz==3.14.6",
+        "pyyaml>=6,<7",
     } <= dependencies
     assert {"pytest>=8,<10", "httpx>=0.28,<1", "pyyaml>=6,<7"} <= set(extras["dev"])
     assert pytest_config["testpaths"] == [
@@ -196,6 +197,7 @@ def test_backend_images_copy_only_declared_source_roots_without_model_binaries()
         "Dockerfile": {
             "COPY pyproject.toml ./",
             "COPY backend ./backend",
+            "COPY agent ./agent",
             "COPY worker ./worker",
             "COPY alembic.ini ./",
         },
@@ -203,6 +205,7 @@ def test_backend_images_copy_only_declared_source_roots_without_model_binaries()
             "COPY backend/requirements.lock /app/backend/requirements.lock",
             "COPY pyproject.toml alembic.ini ./",
             "COPY backend ./backend",
+            "COPY agent ./agent",
             "COPY worker ./worker",
             "COPY tests/backend ./tests/backend",
             "COPY tests/ocr/fixtures/runtime ./tests/ocr/fixtures/runtime",
@@ -219,7 +222,7 @@ def test_backend_images_copy_only_declared_source_roots_without_model_binaries()
     model_suffixes = {".onnx", ".pdmodel", ".pdiparams", ".pdparams"}
     assert not [
         path
-        for source_root in (ROOT / "backend", ROOT / "worker")
+        for source_root in (ROOT / "backend", ROOT / "agent", ROOT / "worker")
         for path in source_root.rglob("*")
         if path.is_file() and path.suffix.lower() in model_suffixes
     ]
@@ -251,3 +254,17 @@ def test_registered_production_profiles_load_with_exact_digests_and_platform_ava
 def test_generated_openapi_matches_the_current_application():
     generated = json.loads((ROOT / "backend" / "openapi.json").read_text(encoding="utf-8"))
     assert generated == app.openapi()
+
+
+def test_pyproject_dependencies_are_covered_by_backend_lock():
+    """Prevent Docker `pip check` failures when a dependency is added without locking it."""
+    deps = _project_config()["project"]["dependencies"]
+    lock = _lock_records(ROOT / "backend" / "requirements.lock")
+    missing: list[str] = []
+    for raw in deps:
+        match = re.match(r"^([A-Za-z0-9_.-]+)", raw.strip())
+        assert match is not None, f"Unparseable dependency spec: {raw!r}"
+        pkg = match.group(1).lower().replace("_", "-")
+        if pkg not in lock:
+            missing.append(pkg)
+    assert missing == [], f"Dependencies missing from backend/requirements.lock: {missing}"

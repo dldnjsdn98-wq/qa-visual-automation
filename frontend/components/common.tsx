@@ -37,6 +37,7 @@ export function ErrorBox({ error, retry }: { error?: unknown; retry?: () => void
   const issue = error instanceof Error ? error : new Error("알 수 없는 오류입니다.");
   return <div role="alert" className="error"><strong>{issue.message}</strong>
     {error instanceof ApiError && <><div>{error.code}{error.requestId && <> · Request ID: <code>{error.requestId}</code></>}</div>
+      {error.code === "GO_IOS_COMMAND_FAILED" && error.message.includes("'launch'") && <p>iPhone·iPad에서 앱을 열지 못했어요. 이 기기에 설치된 앱인지, 기기 연결 단계의 앱 이름이 맞는지 확인해 주세요.</p>}
       {error.code === "RESOURCE_IN_USE" && <p>참조 중인 데이터가 있어 삭제할 수 없습니다. 연결된 문자열·매핑을 확인하세요. Screenshot이 참조하는 항목은 PHASE 1에서 삭제할 수 없습니다.</p>}
       {error.details.length > 0 && <ul>{error.details.map((detail, i) => <li key={i}><code>{detail.field || "request"}</code>: {detail.reason}</li>)}</ul>}</>}
     {retry && <button type="button" onClick={retry}>다시 불러오기</button>}
@@ -44,6 +45,15 @@ export function ErrorBox({ error, retry }: { error?: unknown; retry?: () => void
 }
 export function Loading() { return <p role="status" className="state">불러오는 중…</p>; }
 export function Empty({ children = "표시할 데이터가 없습니다." }: { children?: ReactNode }) { return <p className="state">{children}</p>; }
+const isoFormatter = typeof Intl !== "undefined" ? new Intl.DateTimeFormat("ko-KR", { dateStyle: "medium", timeStyle: "medium" }) : null;
+export function formatIsoTimestamp(value: string): string {
+  const parsed = new Date(value);
+  if (Number.isNaN(parsed.getTime()) || !isoFormatter) return value;
+  try { return isoFormatter.format(parsed); } catch { return value; }
+}
+export function IsoTime({ value }: { value: string }) {
+  return <time dateTime={value} title={value}>{formatIsoTimestamp(value)}</time>;
+}
 export function Field({ label, name, error, children }: { label: string; name: string; error?: unknown; children: (props: { id: string; "aria-invalid": boolean; "aria-describedby"?: string }) => ReactNode }) {
   const id = useId();
   const messages = error instanceof ApiError ? error.details.filter(detail => [name, `body.${name}`, `metadata.${name}`].includes(detail.field || "")).map(detail => detail.reason) : [];

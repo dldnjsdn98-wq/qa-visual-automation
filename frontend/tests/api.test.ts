@@ -147,4 +147,30 @@ describe("approved contract client", () => {
   it("rejects invalid query Unicode without silently replacing it", () => {
     expect(() => queryString({ string_id: "bad\ud800" })).toThrow(ApiError);
   });
+  it("routes live device, crop-template and QA run endpoints with encoded segments", async () => {
+    const fetcher = vi.fn<typeof fetch>().mockImplementation(async () => Response.json({}));
+    const client = new ApiClient("http://127.0.0.1:8001", fetcher);
+    await client.listDevices();
+    await client.listDevicePackages("OPD 1");
+    await client.launchDeviceApp("OPD 1", "com.qavisual.startapquest", "start");
+    await client.installDeviceApk("OPD 1", "demo_game/android/build/star-tap-quest.apk");
+    await client.sendDeviceInput("OPD 1", { kind: "tap", x: 10, y: 20 });
+    await client.cropScenarioTemplate("OPD 1", "btn", { x: 1, y: 2, width: 30, height: 40 });
+    await client.executeQaRun({ serial: "OPD 1", scenario_filename: "demo.yaml", mode: "baseline" });
+    await client.listQaRuns();
+    await client.getQaRun("a".repeat(32));
+    expect(client.deviceScreenUrl("OPD 1", 9)).toBe("http://127.0.0.1:8001/api/v1/devices/OPD%201/screen?t=9");
+    expect(client.qaRunArtifactUrl("a".repeat(32), "diff.png")).toBe(`http://127.0.0.1:8001/api/v1/qa-runs/${"a".repeat(32)}/artifacts/diff.png`);
+    expect(fetcher.mock.calls.map(call => String(call[0]))).toEqual([
+      "http://127.0.0.1:8001/api/v1/devices",
+      "http://127.0.0.1:8001/api/v1/devices/OPD%201/packages",
+      "http://127.0.0.1:8001/api/v1/devices/OPD%201/launch",
+      "http://127.0.0.1:8001/api/v1/devices/OPD%201/install-apk",
+      "http://127.0.0.1:8001/api/v1/devices/OPD%201/input",
+      "http://127.0.0.1:8001/api/v1/scenarios/crop-template",
+      "http://127.0.0.1:8001/api/v1/qa-runs/execute",
+      "http://127.0.0.1:8001/api/v1/qa-runs",
+      `http://127.0.0.1:8001/api/v1/qa-runs/${"a".repeat(32)}`,
+    ]);
+  });
 });

@@ -13,12 +13,18 @@ from ..core.models import (
     AnchorRole,
     AnchorSpec,
     CheckpointSpec,
+    DismissPopupSpec,
+    ExpectedOrientation,
     InputAction,
+    NormalizedRegion,
     PollingPolicy,
     Region,
+    Resolution,
     ScenarioSpec,
     ScenarioStep,
     StateSpec,
+    UiScaleMode,
+    WatchRegionSpec,
 )
 
 
@@ -47,6 +53,96 @@ def _parse_region(raw: Any, label: str) -> Region | None:
         )
     except KeyError as exc:
         raise ScenarioConfigError(f"{label} is missing required key {exc}") from exc
+
+
+def _parse_normalized_region(raw: Any, label: str) -> NormalizedRegion | None:
+    if raw is None:
+        return None
+    _require_mapping(raw, label)
+    try:
+        return NormalizedRegion.from_dict(raw)
+    except ScenarioConfigError as exc:
+        raise ScenarioConfigError(f"{label}: {exc}") from exc
+
+
+def _parse_reference_resolution(raw: Any, label: str) -> Resolution | None:
+    if raw is None:
+        return None
+    _require_mapping(raw, label)
+    try:
+        return Resolution.from_dict(raw)
+    except ScenarioConfigError as exc:
+        raise ScenarioConfigError(f"{label}: {exc}") from exc
+
+
+def _parse_expected_orientation(raw: Any, label: str) -> ExpectedOrientation:
+    if raw is None:
+        return ExpectedOrientation.ANY
+    if not isinstance(raw, str):
+        raise ScenarioConfigError(f"{label} must be one of {[o.value for o in ExpectedOrientation]}")
+    try:
+        return ExpectedOrientation(raw)
+    except ValueError as exc:
+        raise ScenarioConfigError(
+            f"{label} must be one of {[o.value for o in ExpectedOrientation]}, got {raw!r}"
+        ) from exc
+
+
+_REGION_KEYS = ("x", "y", "width", "height")
+
+
+def _parse_ignore_region(raw: Any, label: str) -> Region | NormalizedRegion:
+    """Parse one ignore region in one of three explicit forms.
+
+    - ``{"normalized_region": {x, y, width, height}}`` -> :class:`NormalizedRegion`
+    - ``{"region": {x, y, width, height}}`` -> pixel :class:`Region`
+    - ``{x, y, width, height[, "normalized": bool]}`` -> ``NormalizedRegion`` when
+      ``normalized`` is ``true``, otherwise pixel ``Region`` (no implicit float sniffing).
+    """
+    obj = _require_mapping(raw, label)
+    wrapper_keys = [key for key in ("normalized_region", "region") if key in obj]
+    if wrapper_keys:
+        if len(wrapper_keys) > 1:
+            raise ScenarioConfigError(f"{label} must not define both region and normalized_region")
+        extra = sorted(str(key) for key in obj if key not in wrapper_keys)
+        if extra:
+            raise ScenarioConfigError(f"{label} has unexpected keys {extra}")
+        key = wrapper_keys[0]
+        if obj[key] is None:
+            # Explicit null wrappers would otherwise yield None and be dropped/misused.
+            raise ScenarioConfigError(f"{label}.{key} must be an object, not null")
+        if key == "normalized_region":
+            normalized = _parse_normalized_region(obj[key], f"{label}.normalized_region")
+            assert normalized is not None
+            return normalized
+        region = _parse_region(obj[key], f"{label}.region")
+        assert region is not None
+        return region
+
+    unknown = sorted(str(key) for key in obj if key not in (*_REGION_KEYS, "normalized"))
+    if unknown:
+        raise ScenarioConfigError(f"{label} has unknown keys {unknown}")
+    normalized = obj.get("normalized", False)
+    if type(normalized) is not bool:
+        raise ScenarioConfigError(f"{label}.normalized must be a boolean")
+    coords = {key: obj[key] for key in _REGION_KEYS if key in obj}
+    if normalized:
+        return _parse_normalized_region(coords, label)  # type: ignore[return-value]
+    if any(isinstance(value, float) for value in coords.values()):
+        raise ScenarioConfigError(
+            f"{label} has float coordinates; set \"normalized\": true for a normalized region "
+            "or use integer pixel coordinates"
+        )
+    region = _parse_region(coords, label)
+    assert region is not None
+    return region
+
+
+def _parse_ignore_regions(raw: Any, label: str) -> tuple[Region | NormalizedRegion, ...]:
+    if raw is None:
+        return ()
+    items = _require_list(raw, label)
+    return tuple(_parse_ignore_region(item, f"{label}[{idx}]") for idx, item in enumerate(items))
 
 
 def _resolve_template_path(
@@ -116,6 +212,9 @@ def _parse_anchor(
         kind=kind,
         threshold=obj.get("threshold", 0.85),
         region=_parse_region(obj.get("region"), f"{label}.region"),
+        normalized_region=_parse_normalized_region(
+            obj.get("normalized_region"), f"{label}.normalized_region"
+        ),
         template_path=template_path,
         ocr_text=obj.get("ocr_text"),
         ocr_regex=obj.get("ocr_regex"),
@@ -167,6 +266,12 @@ def _parse_action(raw: Any, label: str) -> InputAction:
         duration_ms=obj.get("duration_ms"),
         keycode=keycode,
         text=obj.get("text"),
+        # Normalized TAP (nx, ny) / SWIPE (nx, ny, nx2, ny2); InputAction enforces
+        # "pixel XOR normalized" and rejects normalized fields on other kinds.
+        nx=obj.get("nx"),
+        ny=obj.get("ny"),
+        nx2=obj.get("nx2"),
+        ny2=obj.get("ny2"),
     )
 
 
@@ -200,7 +305,48 @@ def _parse_checkpoint(raw: Any, label: str) -> CheckpointSpec | None:
     )
 
 
-def _parse_step(raw: Any, label: str) -> ScenarioStep:
+def _parse_watch_regions(raw: Any, label: str) -> tuple[WatchRegionSpec, ...]:
+    if raw is None:
+        return ()
+    items = _require_list(raw, label)
+    specs: list[WatchRegionSpec] = []
+    seen: set[str] = set()
+    for idx, item in enumerate(items):
+        item_label = f"{label}[{idx}]"
+        obj = _require_mapping(item, item_label)
+        region = _parse_region(obj.get("region"), f"{item_label}.region")
+        normalized_region = _parse_normalized_region(
+            obj.get("normalized_region"), f"{item_label}.normalized_region"
+        )
+        if region is None and normalized_region is None:
+            raise ScenarioConfigError(f"{item_label}.region or normalized_region is required")
+        for key in ("check_visual", "check_ocr", "expect_change"):
+            if key in obj and type(obj[key]) is not bool:
+                raise ScenarioConfigError(f"{item_label}.{key} must be a boolean")
+        spec = WatchRegionSpec(
+            name=obj.get("name", ""),
+            region=region,
+            normalized_region=normalized_region,
+            check_visual=obj.get("check_visual", True),
+            visual_threshold=obj.get("visual_threshold", 0.98),
+            check_ocr=obj.get("check_ocr", True),
+            expected_text=obj.get("expected_text"),
+            expect_change=obj.get("expect_change", False),
+        )
+        if spec.name in seen:
+            raise ScenarioConfigError(f"{label} has duplicate watch region name '{spec.name}'")
+        seen.add(spec.name)
+        specs.append(spec)
+    return tuple(specs)
+
+
+def _parse_step(
+    raw: Any,
+    label: str,
+    *,
+    base_dir: Path | None = None,
+    allow_external_templates: bool = False,
+) -> ScenarioStep:
     obj = _require_mapping(raw, label)
     after = _require_list(obj.get("expected_after_states"), f"{label}.expected_after_states")
     before = obj.get("expected_before_states", [])
@@ -211,6 +357,21 @@ def _parse_step(raw: Any, label: str) -> ScenarioStep:
         if obj.get("precondition_polling") is not None
         else None
     )
+    ties = obj.get("tie_states", [])
+    if not isinstance(ties, list):
+        raise ScenarioConfigError(f"{label}.tie_states must be a list")
+    delay_raw = obj.get("delay_before_s", 0.0)
+    if isinstance(delay_raw, bool) or not isinstance(delay_raw, (int, float)):
+        raise ScenarioConfigError(f"{label}.delay_before_s must be a number")
+    tap_target_raw = obj.get("tap_target")
+    tap_target: AnchorSpec | None = None
+    if tap_target_raw is not None:
+        tap_target = _parse_anchor(
+            tap_target_raw,
+            base_dir=base_dir,
+            allow_external_templates=allow_external_templates,
+            label=f"{label}.tap_target",
+        )
     return ScenarioStep(
         name=obj.get("name", ""),
         action=_parse_action(obj.get("action"), f"{label}.action"),
@@ -220,7 +381,68 @@ def _parse_step(raw: Any, label: str) -> ScenarioStep:
         precondition_polling=pre_poll,
         checkpoint=_parse_checkpoint(obj.get("checkpoint"), f"{label}.checkpoint"),
         continue_on_failure=bool(obj.get("continue_on_failure", False)),
+        watch_regions=_parse_watch_regions(obj.get("watch_regions"), f"{label}.watch_regions"),
+        delay_before_s=float(delay_raw),
+        tap_target=tap_target,
+        tie_states=tuple(str(item) for item in ties),
     )
+
+
+_DISMISS_POPUP_KEYS = frozenset({"name", "anchor", "tap_action", "action", "max_attempts"})
+
+
+def _parse_dismiss_popups(
+    raw: Any,
+    *,
+    base_dir: Path | None,
+    allow_external_templates: bool,
+    label: str,
+) -> tuple[DismissPopupSpec, ...]:
+    """Parse the optional top-level ``dismiss_popups`` list (PLAN-GAP-05).
+
+    Each entry: ``name``, ``anchor`` (same schema as state anchors), optional
+    ``tap_action`` (alias ``action``; pixel or normalized TAP) and optional
+    ``max_attempts`` (integer 1..3, default 3). Unknown keys are rejected.
+    """
+    if raw is None:
+        return ()
+    items = _require_list(raw, label)
+    specs: list[DismissPopupSpec] = []
+    for idx, item in enumerate(items):
+        item_label = f"{label}[{idx}]"
+        obj = _require_mapping(item, item_label)
+        unknown = sorted(str(key) for key in obj if key not in _DISMISS_POPUP_KEYS)
+        if unknown:
+            raise ScenarioConfigError(f"{item_label} has unknown keys {unknown}")
+        if "tap_action" in obj and "action" in obj:
+            raise ScenarioConfigError(f"{item_label} must not define both tap_action and action")
+        if obj.get("anchor") is None:
+            raise ScenarioConfigError(f"{item_label}.anchor is required")
+        anchor = _parse_anchor(
+            obj["anchor"],
+            base_dir=base_dir,
+            allow_external_templates=allow_external_templates,
+            label=f"{item_label}.anchor",
+        )
+        action_key = "tap_action" if "tap_action" in obj else "action"
+        raw_action = obj.get(action_key)
+        tap_action = (
+            _parse_action(raw_action, f"{item_label}.{action_key}")
+            if raw_action is not None
+            else None
+        )
+        max_attempts = obj.get("max_attempts", 3)
+        if type(max_attempts) is not int or not 1 <= max_attempts <= 3:
+            raise ScenarioConfigError(f"{item_label}.max_attempts must be an integer in [1, 3]")
+        specs.append(
+            DismissPopupSpec(
+                name=obj.get("name", ""),
+                anchor=anchor,
+                tap_action=tap_action,
+                max_attempts=max_attempts,
+            )
+        )
+    return tuple(specs)
 
 
 def parse_scenario_dict(
@@ -243,15 +465,74 @@ def parse_scenario_dict(
         for idx, item in enumerate(raw_states)
     )
     steps = tuple(
-        _parse_step(item, label=f"scenario.steps[{idx}]")
+        _parse_step(
+            item,
+            label=f"scenario.steps[{idx}]",
+            base_dir=base_dir,
+            allow_external_templates=allow_external_templates,
+        )
         for idx, item in enumerate(raw_steps)
     )
+    ui_scale_mode_raw = obj.get("ui_scale_mode")
+    if ui_scale_mode_raw is None:
+        ui_scale_mode = UiScaleMode.STRETCH
+    elif isinstance(ui_scale_mode_raw, str):
+        try:
+            ui_scale_mode = UiScaleMode(ui_scale_mode_raw)
+        except ValueError as exc:
+            raise ScenarioConfigError(
+                f"scenario.ui_scale_mode must be one of {[m.value for m in UiScaleMode]}"
+            ) from exc
+    else:
+        raise ScenarioConfigError("scenario.ui_scale_mode must be a string")
     return ScenarioSpec(
         name=obj.get("name", ""),
         states=states,
         steps=steps,
         ambiguity_margin=obj.get("ambiguity_margin", 0.05),
+        reference_resolution=_parse_reference_resolution(
+            obj.get("reference_resolution"), "scenario.reference_resolution"
+        ),
+        expected_orientation=_parse_expected_orientation(
+            obj.get("expected_orientation"), "scenario.expected_orientation"
+        ),
+        ignore_regions=_parse_ignore_regions(obj.get("ignore_regions"), "scenario.ignore_regions"),
+        dismiss_popups=_parse_dismiss_popups(
+            obj.get("dismiss_popups"),
+            base_dir=base_dir,
+            allow_external_templates=allow_external_templates,
+            label="scenario.dismiss_popups",
+        ),
+        ui_scale_mode=ui_scale_mode,
+        app_id=obj.get("app_id"),
+        platform=obj.get("platform"),
+        variants=_parse_variants(
+            obj.get("variants"),
+            name=obj.get("name", ""),
+            base_dir=base_dir,
+            allow_external_templates=allow_external_templates,
+        ),
     )
+
+
+def _parse_variants(
+    raw: Any, *, name: Any, base_dir: Path | None, allow_external_templates: bool
+) -> tuple[ScenarioSpec, ...]:
+    """The same scenario recorded on other devices; each entry is a scenario that takes over the name."""
+    if raw is None:
+        return ()
+    specs = []
+    for idx, item in enumerate(_require_list(raw, "scenario.variants")):
+        obj = _require_mapping(item, f"scenario.variants[{idx}]")
+        if obj.get("variants") is not None:
+            raise ScenarioConfigError(f"scenario.variants[{idx}] must not have its own variants")
+        try:
+            specs.append(parse_scenario_dict(
+                {**obj, "name": name}, base_dir=base_dir, allow_external_templates=allow_external_templates
+            ))
+        except ScenarioConfigError as exc:
+            raise ScenarioConfigError(f"scenario.variants[{idx}]: {exc}") from exc
+    return tuple(specs)
 
 
 def load_structured_file(

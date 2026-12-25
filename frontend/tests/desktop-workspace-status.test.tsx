@@ -33,7 +33,7 @@ describe("Frontend desktop bridge integration", () => {
   it("keeps standalone web mode free of desktop status UI when window.qaDesktop is absent", async () => {
     vi.spyOn(api, "list").mockResolvedValue({ items: [], total: 0, limit: 100, offset: 0 } as never);
     render(<Workspace />);
-    await waitFor(() => expect(screen.getByText("등록된 프로젝트 0개")).toBeVisible());
+    await waitFor(() => expect(screen.getByText(/등록된 프로젝트 0개/)).toBeVisible());
     expect(screen.queryByText(/Desktop ·/)).toBeNull();
   });
 

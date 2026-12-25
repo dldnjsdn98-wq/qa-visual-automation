@@ -1,0 +1,110 @@
+{
+  "game": "star-tap-quest",
+  "version": 1,
+  "mode": "normal",
+  "url_template": "http://127.0.0.1:4173/?lang={lang}&screen={screen}&bug=none",
+  "locales": {
+    "ko-KR": {
+      "lobby": {
+        "title": "별빛 탭 퀘스트",
+        "play": "플레이",
+        "shop": "상점",
+        "reward": "보상",
+        "settings": "설정"
+      },
+      "shop": {
+        "title": "상점",
+        "gold": "골드",
+        "item1": "별빛 검",
+        "item2": "회복 포션",
+        "item3": "행운 부적",
+        "buy": "구매",
+        "back": "뒤로"
+      },
+      "reward": {
+        "title": "일일 보상",
+        "banner": "오늘의 보상이 도착했어요!",
+        "claim": "받기",
+        "back": "뒤로"
+      },
+      "settings": {
+        "title": "설정",
+        "language": "언어",
+        "sound": "효과음",
+        "sound_on": "켜짐",
+        "lang_ko": "한국어",
+        "lang_en": "English",
+        "lang_ja": "日本語",
+        "back": "뒤로"
+      }
+    },
+    "en-US": {
+      "lobby": {
+        "title": "STAR TAP QUEST",
+        "play": "PLAY",
+        "shop": "SHOP",
+        "reward": "REWARD",
+        "settings": "SETTINGS"
+      },
+      "shop": {
+        "title": "SHOP",
+        "gold": "GOLD",
+        "item1": "STAR SWORD",
+        "item2": "HEAL POTION",
+        "item3": "LUCKY CHARM",
+        "buy": "BUY",
+        "back": "BACK"
+      },
+      "reward": {
+        "title": "DAILY REWARD",
+        "banner": "TODAY'S REWARD IS READY!",
+        "claim": "CLAIM",
+        "back": "BACK"
+      },
+      "settings": {
+        "title": "SETTINGS",
+        "language": "LANGUAGE",
+        "sound": "SOUND",
+        "sound_on": "ON",
+        "lang_ko": "한국어",
+        "lang_en": "English",
+        "lang_ja": "日本語",
+        "back": "BACK"
+      }
+    },
+    "ja-JP": {
+      "lobby": {
+        "title": "スタータップクエスト",
+        "play": "プレイ",
+        "shop": "ショップ",
+        "reward": "報酬",
+        "settings": "設定"
+      },
+      "shop": {
+        "title": "ショップ",
+        "gold": "ゴールド",
+        "item1": "星光の剣",
+        "item2": "回復ポーション",
+        "item3": "幸運のお守り",
+        "buy": "購入",
+        "back": "戻る"
+      },
+      "reward": {
+        "title": "デイリー報酬",
+        "banner": "今日の報酬が届きました！",
+        "claim": "受け取る",
+        "back": "戻る"
+      },
+      "settings": {
+        "title": "設定",
+        "language": "言語",
+        "sound": "効果音",
+        "sound_on": "オン",
+        "lang_ko": "한국어",
+        "lang_en": "English",
+        "lang_ja": "日本語",
+        "back": "戻る"
+      }
+    }
+  }
+}

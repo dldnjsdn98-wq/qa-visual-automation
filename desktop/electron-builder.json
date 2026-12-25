@@ -1,0 +1,59 @@
+{
+  "appId": "com.qavisual.automation",
+  "productName": "QA Visual Automation",
+  "electronVersion": "45.2.1",
+  "npmRebuild": false,
+  "directories": {
+    "output": "release",
+    "buildResources": "resources"
+  },
+  "files": [
+    "dist/main/**/*.cjs",
+    "dist/preload/**/*.cjs",
+    "package.json"
+  ],
+  "extraMetadata": {
+    "main": "dist/main/app.cjs"
+  },
+  "extraResources": [
+    {
+      "from": "../build/bundle-stage/frontend",
+      "to": "frontend"
+    },
+    {
+      "from": "../build/bundle-stage/backend",
+      "to": "backend"
+    },
+    {
+      "from": "../build/bundle-stage/runtime",
+      "to": "runtime"
+    }
+  ],
+  "win": {
+    "target": [
+      {
+        "target": "portable",
+        "arch": ["x64"]
+      },
+      {
+        "target": "nsis",
+        "arch": ["x64"]
+      }
+    ],
+    "artifactName": "${productName}-${version}-${arch}-${target}.${ext}"
+  },
+  "nsis": {
+    "oneClick": false,
+    "allowToChangeInstallationDirectory": true,
+    "perMachine": false
+  },
+  "mac": {
+    "target": [
+      {
+        "target": "dmg",
+        "arch": ["arm64", "x64"]
+      }
+    ],
+    "category": "public.app-category.developer-tools"
+  }
+}

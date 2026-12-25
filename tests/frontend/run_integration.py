@@ -52,6 +52,13 @@ SNAPSHOT_FILES = (
     "agent/screenshot_upload/client.py",
     "frontend/components/screenshots.tsx",
     "frontend/lib/api.ts",
+    "frontend/lib/api/client.ts",
+    "frontend/lib/api/catalog.ts",
+    "frontend/lib/api/devices.ts",
+    "frontend/lib/api/qa.ts",
+    "frontend/lib/api/diagnostics.ts",
+    "frontend/lib/api/desktop-bridge.ts",
+    "frontend/lib/api/index.ts",
     "tests/frontend/run_integration.py",
 )
 OCR_BACKEND_MANIFEST = ROOT / ".orchestration" / "reports" / "BACKEND-OCR-001-runtime-resume-source-manifest.txt"

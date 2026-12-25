@@ -22,6 +22,7 @@ COPY backend/requirements.lock /app/backend/requirements.lock
 RUN python -m pip install --no-cache-dir --require-hashes -r backend/requirements.lock
 COPY pyproject.toml alembic.ini ./
 COPY backend ./backend
+COPY agent ./agent
 COPY worker ./worker
 COPY tests/backend ./tests/backend
 COPY tests/ocr/fixtures/runtime ./tests/ocr/fixtures/runtime

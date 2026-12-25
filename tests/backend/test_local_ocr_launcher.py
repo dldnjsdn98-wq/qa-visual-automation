@@ -407,3 +407,64 @@ def test_launcher_cli_print_plan(capsys, tmp_path, monkeypatch):
     assert plan["worker_command"] is None
     assert len(plan["admission"]["profile_ids"]) >= 1
     assert len(plan["admission"]["sha256"]) == 64
+
+
+def test_local_stack_supervisor_degrades_gracefully_when_no_platform_profiles(tmp_path, monkeypatch):
+    spawned = []
+
+    class FakePopen:
+        def __init__(self, cmd, *, cwd, env):
+            self.cmd = list(cmd)
+            self.cwd = cwd
+            self.env = dict(env)
+            self.terminated = False
+            self._rc = None
+            spawned.append(self)
+
+        def poll(self):
+            return self._rc
+
+        def terminate(self):
+            self.terminated = True
+            self._rc = 0
+
+        def wait(self, timeout=None):
+            return self._rc
+
+    def fake_write(*_args, **_kwargs):
+        raise LauncherConfigError("No qualified registered OCR profiles found for platform='Darwin'")
+
+    monkeypatch.setattr(local_launcher, "write_local_admission_file", fake_write)
+    sup = LocalStackSupervisor(
+        host="127.0.0.1",
+        port=8012,
+        python_executable=sys.executable,
+        with_worker=False,
+        auto_detect=False,
+        base_env={},
+        popen_factory=FakePopen,
+        temp_root=tmp_path / "scratch",
+    )
+    plan = sup.describe_plan()
+    assert plan["admission"] is None
+    assert plan["worker_enabled"] is False
+    assert "No qualified registered OCR profiles" in str(plan["ocr_degraded_reason"])
+
+    sup.start()
+    assert len(spawned) == 1
+    assert spawned[0].cmd == build_api_command(sys.executable, "127.0.0.1", 8012)
+    sup.stop()
+    assert spawned[0].terminated
+
+
+def test_qa_runner_resolve_ocr_profile_id_selects_platform_profile():
+    from backend.app.services import qa_runner
+
+    ko_win = qa_runner.resolve_ocr_profile_id("ko", platform_system="Windows")
+    assert "korean" in ko_win and "windows" in ko_win
+    en_win = qa_runner.resolve_ocr_profile_id("en", platform_system="Windows")
+    assert "unified" in en_win and "windows" in en_win
+    ko_lin = qa_runner.resolve_ocr_profile_id("ko", platform_system="Linux")
+    assert "linux" in ko_lin
+    fallback_mac = qa_runner.resolve_ocr_profile_id("ko", platform_system="Darwin")
+    assert isinstance(fallback_mac, str) and fallback_mac

@@ -22,3 +22,12 @@ storage/local/*
 !storage/local/.gitkeep
 
 /storage/prototype-isolated-20261014/
+desktop/resources/scrcpy/
+desktop/resources/go-ios/
+devimages/
+
+# Private key that go-ios creates for the iPad tunnel
+selfIdentity.plist
+# Recordings and run results of this computer
+/storage/recordings/
+/storage/qa_runs/

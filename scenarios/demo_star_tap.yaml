@@ -1,0 +1,53 @@
+# 캐주얼 데모 게임 예제: 로비 -> 상점 -> 보상
+# 템플릿 이미지는 scenarios/templates/ 아래에 실제 PNG로 준비해야 실행할 수 있습니다.
+name: demo_star_tap
+ambiguity_margin: 0.05
+
+states:
+  - name: lobby
+    anchors:
+      - name: play_button
+        role: required
+        kind: template
+        template_path: templates/demo/lobby_play.png
+        threshold: 0.9
+      - name: lobby_title
+        role: optional
+        kind: ocr
+        ocr_text: "STAR TAP"
+        threshold: 0.8
+    min_optional_matches: 0
+  - name: shop
+    anchors:
+      - name: shop_header
+        role: required
+        kind: ocr
+        ocr_text: "SHOP"
+        threshold: 0.8
+      - name: lobby_play_gone
+        role: forbidden
+        kind: template
+        template_path: templates/demo/lobby_play.png
+        threshold: 0.9
+  - name: reward
+    anchors:
+      - name: claim_button
+        role: required
+        kind: template
+        template_path: templates/demo/reward_claim.png
+        threshold: 0.9
+
+steps:
+  - name: open_shop
+    action: {kind: tap, x: 540, y: 1600}
+    expected_before_states: [lobby]
+    expected_after_states: [shop]
+    polling: {timeout_s: 8.0, interval_s: 0.5, max_attempts: 16}
+  - name: claim_reward
+    action: {kind: tap, x: 540, y: 1200}
+    expected_after_states: [reward]
+    polling: {timeout_s: 8.0, interval_s: 0.5, max_attempts: 16}
+  - name: back_to_lobby
+    action: {kind: keyevent, keycode: BACK}
+    expected_after_states: [lobby]
+    polling: {timeout_s: 5.0, interval_s: 0.5, max_attempts: 10}

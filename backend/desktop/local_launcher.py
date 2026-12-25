@@ -28,6 +28,7 @@ from typing import Callable, Mapping, Sequence
 from urllib.error import URLError
 from urllib.request import urlopen
 
+from backend.app import runtime_paths
 from backend.app.workers.ocr import resolve_ocr_python
 from backend.app.workers.ocr_admission import load_admission_snapshot
 
@@ -37,12 +38,10 @@ DEFAULT_HOST = "127.0.0.1"
 DEFAULT_PORT = 8001
 ALLOWED_LOCAL_HOSTS = frozenset({"127.0.0.1", "::1", "localhost"})
 DEFAULT_RELEASE_ID = "local-dev"
-DEFAULT_CACHED_WINDOWS_VENV = (
-    ROOT / ".pytest_cache" / "phase3-ocr-05" / "windows-venv" / "Scripts" / "python.exe"
-)
-DEFAULT_CACHED_MODEL_ROOT = (
-    ROOT / ".pytest_cache" / "phase3-ocr-05" / "model-cache" / "official_models"
-)
+# Legacy cache locations (kept for backward-compatible imports; resolution is
+# delegated to backend.app.runtime_paths).
+DEFAULT_CACHED_WINDOWS_VENV = runtime_paths.legacy_ocr_python_path()
+DEFAULT_CACHED_MODEL_ROOT = runtime_paths.legacy_ocr_model_root()
 
 
 class LauncherConfigError(ValueError):
@@ -184,6 +183,19 @@ def write_local_admission_file(
     return admission
 
 
+def _auto_detect(
+    resolver: Callable[..., tuple[Path | None, str]],
+    env: Mapping[str, str],
+    explicit_key: str,
+) -> tuple[Path | None, str]:
+    """Run a runtime_paths auto-detection resolver without the explicit env key."""
+    scoped = {k: v for k, v in env.items() if k != explicit_key}
+    try:
+        return resolver(scoped, auto_detect=True)
+    except ValueError as exc:  # NUL bytes in QA_APP_DATA_DIR / QA_BUNDLE_ROOT
+        raise LauncherConfigError(str(exc)) from exc
+
+
 def resolve_optional_local_paths(
     *,
     ocr_python: str | None = None,
@@ -194,9 +206,15 @@ def resolve_optional_local_paths(
     """Resolve QA_OCR_PYTHON and QA_OCR_MODEL_ROOT with explicit precedence."""
     env = os.environ if base_env is None else base_env
 
+    # Auto-detection (bundle -> app data -> legacy cache) is delegated to the
+    # runtime_paths SSOT; explicit args/env values keep precedence and are
+    # validated below exactly as before. auto_detect=False disables all
+    # auto-detection (bundle/app-data/legacy) to keep the launcher fail-closed.
     chosen_python = ocr_python if ocr_python is not None else env.get("QA_OCR_PYTHON")
-    if chosen_python is None and auto_detect and DEFAULT_CACHED_WINDOWS_VENV.is_file():
-        chosen_python = str(DEFAULT_CACHED_WINDOWS_VENV)
+    if chosen_python is None and auto_detect:
+        detected, _source = _auto_detect(runtime_paths.resolve_ocr_python_path, env, "QA_OCR_PYTHON")
+        if detected is not None:
+            chosen_python = str(detected)
     if chosen_python is not None:
         try:
             resolve_ocr_python({"QA_OCR_PYTHON": chosen_python})
@@ -204,8 +222,10 @@ def resolve_optional_local_paths(
             raise LauncherConfigError(f"Invalid QA_OCR_PYTHON: {chosen_python!r}") from exc
 
     chosen_model_root = ocr_model_root if ocr_model_root is not None else env.get("QA_OCR_MODEL_ROOT")
-    if chosen_model_root is None and auto_detect and DEFAULT_CACHED_MODEL_ROOT.is_dir():
-        chosen_model_root = str(DEFAULT_CACHED_MODEL_ROOT)
+    if chosen_model_root is None and auto_detect:
+        detected_root, _source = _auto_detect(runtime_paths.resolve_ocr_model_root_path, env, "QA_OCR_MODEL_ROOT")
+        if detected_root is not None:
+            chosen_model_root = str(detected_root)
     if chosen_model_root is not None:
         if not isinstance(chosen_model_root, str) or not chosen_model_root or "\x00" in chosen_model_root:
             raise LauncherConfigError(f"Invalid QA_OCR_MODEL_ROOT: {chosen_model_root!r}")
@@ -306,14 +326,15 @@ class LocalStackSupervisor:
 
         self._temp_dir: Path | None = None
         self.admission: LocalAdmission | None = None
+        self.ocr_degraded_reason: str | None = None
         self.runtime_env: dict[str, str] | None = None
         self.api_process: subprocess.Popen | None = None
         self.worker_process: subprocess.Popen | None = None
         self.resolved_ocr_python: str | None = None
         self.resolved_ocr_model_root: str | None = None
 
-    def prepare(self) -> LocalAdmission:
-        if self.admission is not None:
+    def prepare(self) -> LocalAdmission | None:
+        if self.runtime_env is not None:
             return self.admission
         ocr_py, model_root = resolve_optional_local_paths(
             ocr_python=self.ocr_python_arg,
@@ -346,7 +367,27 @@ class LocalStackSupervisor:
                 base_env=self.base_env,
             )
             self.admission = admission
+            self.ocr_degraded_reason = None
             return admission
+        except LauncherConfigError as exc:
+            if "No qualified registered OCR profiles found" in str(exc) and (
+                not self.with_worker or ocr_py is None or model_root is None
+            ):
+                self._cleanup_temp()
+                env = dict(os.environ if self.base_env is None else self.base_env)
+                if ocr_py is not None:
+                    resolve_ocr_python({"QA_OCR_PYTHON": ocr_py})
+                    env["QA_OCR_PYTHON"] = ocr_py
+                else:
+                    env.pop("QA_OCR_PYTHON", None)
+                if model_root is not None:
+                    env["QA_OCR_MODEL_ROOT"] = os.path.abspath(model_root)
+                self.runtime_env = env
+                self.admission = None
+                self.ocr_degraded_reason = str(exc)
+                return None
+            self._cleanup_temp()
+            raise
         except BaseException:
             self._cleanup_temp()
             raise
@@ -361,7 +402,7 @@ class LocalStackSupervisor:
                 cwd=str(self.cwd),
                 env=self.runtime_env,
             )
-            if self.with_worker:
+            if self.with_worker and self.admission is not None:
                 worker_cmd = build_worker_command(self.python_executable)
                 self.worker_process = self.popen_factory(
                     worker_cmd,
@@ -401,6 +442,7 @@ class LocalStackSupervisor:
             self.api_process = None
             self._cleanup_temp()
             self.admission = None
+            self.ocr_degraded_reason = None
             self.runtime_env = None
 
     def run_until_stopped(self, *, poll_interval_s: float = 0.25) -> int:
@@ -422,21 +464,27 @@ class LocalStackSupervisor:
 
     def describe_plan(self) -> dict[str, object]:
         admission = self.prepare()
+        worker_active = self.with_worker and admission is not None
         return {
             "host": self.host,
             "port": self.port,
             "api_url": f"http://{self.host}:{self.port}",
             "api_command": build_api_command(self.python_executable, self.host, self.port),
-            "worker_enabled": self.with_worker,
-            "worker_command": build_worker_command(self.python_executable) if self.with_worker else None,
+            "worker_enabled": worker_active,
+            "worker_command": build_worker_command(self.python_executable) if worker_active else None,
             "ocr_python": self.resolved_ocr_python,
             "ocr_model_root": self.resolved_ocr_model_root,
-            "admission": {
-                "worker_target": admission.worker_target,
-                "release_id": admission.release_id,
-                "profile_ids": list(admission.profile_ids),
-                "sha256": admission.sha256,
-            },
+            "ocr_degraded_reason": self.ocr_degraded_reason,
+            "admission": (
+                {
+                    "worker_target": admission.worker_target,
+                    "release_id": admission.release_id,
+                    "profile_ids": list(admission.profile_ids),
+                    "sha256": admission.sha256,
+                }
+                if admission is not None
+                else None
+            ),
         }
 
 
